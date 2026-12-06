@@ -51,5 +51,5 @@ tools/convert/           the one-off converter from the two Markdown source book
 CLAUDE.md                conventions and workflow: read before editing
 ```
 
-The two source books (pandoc Markdown) are kept as `Organic_Chemistry_source.zip` and
-`Physical_Chemistry_source.zip`.
+The book was converted from two earlier source books in pandoc Markdown; those are kept privately by
+the author and are not part of this repository.

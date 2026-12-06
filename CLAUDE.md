@@ -18,7 +18,8 @@ from a few ideas rather than list facts, and be candid about where a model stops
 
 **Origin.** Both volumes were converted (2026-12-06) from two pandoc-Markdown source books by
 `tools/convert/md2tex.py` (kept for reference; do not rerun it, it would overwrite the chapters).
-The sources are the zips in the repository root, extracted to `sources/` (ignored by git). The
+The sources are the two zips in the repository root (kept locally, ignored by git and never pushed),
+extracted to `sources/` (also ignored). The
 conversion is mechanical; each chapter then gets an **upgrade pass** (Section "Upgrade pass" below).
 
 **Correctness is the top priority**, above style and above layout. A wrong answer in a problem
