@@ -1,0 +1,34 @@
+% fig:gas-surface-tension-viscosity: new in the review pass; (a) unbalanced pull on a surface molecule, (b) laminar flow and the velocity gradient; cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize,>=Stealth]
+% (a) surface tension
+\begin{scope}
+\fill[hlblue!10] (0,0) rectangle (4.4,2.7);
+\draw[ink,thick] (0,2.7)--(4.4,2.7);
+\node[anchor=south west] at (0,2.72){surface};
+\foreach \x in {0.3,0.9,...,4.2}{\foreach \y in {0.3,0.85,1.4,1.95,2.5}{\fill[hlblue!45] (\x,\y) circle (0.13);}}
+% bulk molecule
+\fill[hlred] (2.1,0.85) circle (0.14);
+\foreach \a in {0,45,...,315}{\draw[->,hlred,thick] (2.1,0.85)--++(\a:0.42);}
+% surface molecule
+\fill[hlred] (3.3,2.5) circle (0.14);
+\foreach \a in {180,225,270,315,0}{\draw[->,hlred,thick] (3.3,2.5)--++(\a:0.42);}
+\draw[->,ink,very thick] (3.62,2.45)--(3.62,1.75);
+\node[anchor=west,align=left] at (4.5,2.3){surface molecule:\\no neighbours above,\\net pull inwards};
+\node[anchor=west,align=left] at (4.5,0.85){bulk molecule:\\pulls balance};
+\draw[ink!60] (4.48,0.85)--(2.6,0.85);
+\node[font=\footnotesize] at (2.2,3.3){(a) surface tension};
+\end{scope}
+% (b) viscosity
+\begin{scope}[xshift=7.6cm]
+\fill[pattern=north east lines,pattern color=ink!40] (0,-0.25) rectangle (4,0);
+\draw[ink,thick] (0,0)--(4,0);
+\node[anchor=north] at (2,-0.27){fixed surface, layer at rest};
+\foreach \y/\l in {0.5/0.35,1.0/0.7,1.5/1.05,2.0/1.4,2.5/1.75}{\draw[ink!30] (0,\y)--(4,\y); \draw[->,hlblue,thick] (0.6,\y)--++(\l,0);}
+\fill[cGrey!60] (0.3,2.75) rectangle (3.7,2.95);
+\draw[->,hlred,very thick] (3.7,2.85)--(4.4,2.85) node[right]{$F$};
+\node[anchor=south] at (2,2.95){moving plate, area $A$};
+\draw[<->,ink!70] (-0.25,1.5)--(-0.25,2.0) node[midway,left]{$\mathrm{d}z$};
+\node[anchor=west,align=left] at (4.1,1.3){speed rises\\layer by layer:\\gradient $\mathrm{d}u/\mathrm{d}z$};
+\node[font=\footnotesize] at (2,3.55){(b) viscosity};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+% fig:gas-intermolecular-forces: new in the review pass; the three kinds of van der Waals attraction; cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize]
+% (a) dispersion
+\begin{scope}
+\shade[inner color=hlblue!15,outer color=hlblue!45] (0,0) ellipse (0.62 and 0.5);
+\node at (-0.3,0) {$\delta-$}; \node at (0.3,0.0) {$\delta+$};
+\shade[inner color=hlblue!15,outer color=hlblue!45] (1.75,0) ellipse (0.62 and 0.5);
+\node at (1.45,0) {$\delta-$}; \node at (2.05,0.0) {$\delta+$};
+\draw[hlred,densely dotted,thick] (0.62,0)--(1.13,0);
+\node[align=center] at (0,-0.85){atom with\\instantaneous\\dipole};
+\node[align=center] at (1.75,-0.85){atom with\\induced\\dipole};
+\node[font=\footnotesize] at (0.88,0.95){(a) dispersion (London)};
+\end{scope}
+% (b) dipole-dipole
+\begin{scope}[xshift=4.1cm]
+\draw[ink,thick,fill=hlred!12] (0,0) ellipse (0.62 and 0.36);
+\node at (-0.3,0){$\delta+$}; \node at (0.3,0){$\delta-$};
+\draw[ink,thick,fill=hlred!12] (1.75,0) ellipse (0.62 and 0.36);
+\node at (1.45,0){$\delta+$}; \node at (2.05,0){$\delta-$};
+\draw[hlred,densely dotted,thick] (0.62,0)--(1.13,0);
+\node[align=center] at (0,-0.85){H--Cl\\permanent\\dipole};
+\node[align=center] at (1.75,-0.85){H--Cl\\permanent\\dipole};
+\node[font=\footnotesize] at (0.88,0.95){(b) dipole--dipole};
+\end{scope}
+% (c) dipole-induced dipole
+\begin{scope}[xshift=8.2cm]
+\draw[ink,thick,fill=hlred!12] (0,0) ellipse (0.62 and 0.36);
+\node at (-0.3,0){$\delta+$}; \node at (0.3,0){$\delta-$};
+\shade[inner color=hlblue!15,outer color=hlblue!45] (1.75,0) ellipse (0.62 and 0.5);
+\node at (1.45,0) {$\delta+$}; \node at (2.05,0) {$\delta-$};
+\draw[hlred,densely dotted,thick] (0.62,0)--(1.13,0);
+\node[align=center] at (0,-0.85){H--Cl\\permanent\\dipole};
+\node[align=center] at (1.75,-0.85){Ar\\induced\\dipole};
+\node[font=\footnotesize] at (0.88,0.95){(c) dipole--induced dipole};
+\end{scope}
+\end{tikzpicture}
