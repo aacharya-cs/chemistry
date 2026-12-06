@@ -1,0 +1,18 @@
+% fig:bond-ozone-resonance: the two resonance structures of ozone with formal charges and curly arrows, and the hybrid; chemfig, so \figinput
+\setchemfig{atom sep=3em}%
+\chemfig{@{oa}\charge{90=\:,180=\:}{O}=[@{odb}:30]\charge{90=\:,30:5pt=$\scriptstyle+$}{O}-[@{osb}:-30]@{ob}\charge{0=\:,270=\:,90=\:,320:5pt=$\scriptstyle-$}{O}}%
+\chemmove{\draw[curly](ob) ++(0.0,0.30) .. controls +(90:0.5) and +(45:0.5) .. (osb);
+  \draw[curly](odb) .. controls +(120:0.6) and +(80:0.6) .. (oa.north);}%
+\quad\raisebox{0.7em}{$\leftrightarrow$}\quad
+\chemfig{\charge{90=\:,180=\:,270=\:,220:5pt=$\scriptstyle-$}{O}-[:30]\charge{90=\:,150:5pt=$\scriptstyle+$}{O}=[:-30]\charge{0=\:,270=\:}{O}}%
+\quad\raisebox{0.7em}{$\equiv$}\quad
+\begin{tikzpicture}[baseline={(0,0.05)},font=\small]
+\node (A) at (0,0){O}; \node (M) at (1.0,0.62){O}; \node (B) at (2.0,0){O};
+\foreach \p/\q/\s in {A/M/1,M/B/-1}{
+ \draw[line width=0.75pt] ($(\p)!0.25!(\q)$) -- ($(\p)!0.75!(\q)$);
+ \draw[line width=0.75pt,densely dashed] ($(\p)!0.25!(\q)+(\s*-0.05,0.08)$) -- ($(\p)!0.75!(\q)+(\s*-0.05,0.08)$);}
+\node[font=\scriptsize,text=cCrim,above=1pt] at (M) {$+1$};
+\node[font=\scriptsize,text=cCrim,below=1pt] at (A) {$-\tfrac12$};
+\node[font=\scriptsize,text=cCrim,below=1pt] at (B) {$-\tfrac12$};
+\node[font=\scriptsize,align=center] at (1.0,-0.95) {hybrid: both O--O 128 pm\\(O--O 148 pm, O$=$O 121 pm)};
+\end{tikzpicture}

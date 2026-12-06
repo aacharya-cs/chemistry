@@ -1,0 +1,33 @@
+% fig:bond-nh3-nf3-dipoles: lone-pair and bond-dipole contributions in NH3 (reinforce) and NF3 (oppose); \figinput (macros with parameters)
+\begin{tikzpicture}[font=\footnotesize]
+\def\wedgebond#1#2{\fill[cInk] (#1) -- ($(#2)!2.4pt!90:(#1)$) -- ($(#2)!2.4pt!-90:(#1)$) -- cycle;}
+\def\hashbond#1#2{\draw[cInk,line width=0.9pt,dash pattern=on 1.6pt off 1.4pt] (#1) -- (#2);}
+\def\plainbond#1#2{\draw[cInk,line width=0.9pt] (#1) -- (#2);}
+\def\lobe#1#2{\begin{scope}[shift={(#1)},rotate=#2-90]
+  \fill[cAmber!45,draw=cAcc!80,line width=0.4pt] (0,0.52) ellipse[x radius=0.22,y radius=0.36];
+  \fill[cAcc] (-0.07,0.6) circle(1.3pt); \fill[cAcc] (0.07,0.6) circle(1.3pt);\end{scope}}
+\def\atom#1#2#3{\node[circle,fill=#3,inner sep=1.2pt,minimum size=13pt,font=\scriptsize] at (#1) {#2};}
+\def\up#1#2#3{\draw[-bookhead,line width=1.0pt,#3] (#1) -- (#2);}
+% ---- NH3
+\begin{scope}
+\coordinate (X) at (0,0); \coordinate (B) at (-1.05,-0.6); \coordinate (C) at (0.35,-0.95); \coordinate (D) at (1.0,-0.35);
+\lobe{X}{90}
+\plainbond{X}{B}\wedgebond{X}{C}\hashbond{X}{D}
+\atom{X}{N}{cPrim!35}\atom{B}{H}{cPrim!18}\atom{C}{H}{cPrim!18}\atom{D}{H}{cPrim!18}
+\up{-0.55,0.35}{-0.55,1.2}{cAcc}\node[text=cAcc,anchor=east,align=right,font=\scriptsize] at (-0.6,0.85){lone pair};
+\up{-1.55,-0.85}{-1.55,0.0}{cPrim}\node[text=cPrim,anchor=east,align=right,font=\scriptsize] at (-1.6,-0.4){N--H bond\\dipoles\\(towards N)};
+\draw[-bookhead,line width=1.6pt,cCrim] (1.6,-0.9) -- (1.6,1.0) node[above,font=\scriptsize,align=center]{net\\$\mu = 1.47$ D};
+\node at (0,-1.6){NH$_3$: contributions reinforce};
+\end{scope}
+% ---- NF3
+\begin{scope}[xshift=7.2cm]
+\coordinate (X) at (0,0); \coordinate (B) at (-1.05,-0.6); \coordinate (C) at (0.35,-0.95); \coordinate (D) at (1.0,-0.35);
+\lobe{X}{90}
+\plainbond{X}{B}\wedgebond{X}{C}\hashbond{X}{D}
+\atom{X}{N}{cPrim!35}\atom{B}{F}{cFor!25}\atom{C}{F}{cFor!25}\atom{D}{F}{cFor!25}
+\up{-0.55,0.35}{-0.55,1.2}{cAcc}\node[text=cAcc,anchor=east,align=right,font=\scriptsize] at (-0.6,0.85){lone pair};
+\up{-1.55,0.0}{-1.55,-0.85}{cPrim}\node[text=cPrim,anchor=east,align=right,font=\scriptsize] at (-1.6,-0.4){N--F bond\\dipoles\\(towards F)};
+\draw[-bookhead,line width=1.6pt,cCrim] (1.6,0.0) -- (1.6,0.35) node[above,font=\scriptsize,align=center]{net\\$\mu = 0.24$ D};
+\node at (0,-1.6){NF$_3$: contributions largely cancel};
+\end{scope}
+\end{tikzpicture}

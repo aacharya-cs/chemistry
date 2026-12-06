@@ -1,0 +1,55 @@
+% fig:bond-overlap-types: positive (same phase, bonding), negative (opposite phase, antibonding) and zero overlap (s with p_y, or p_z with p_y, bond axis z horizontal)
+\begin{tikzpicture}[font=\scriptsize,
+  lobep/.pic={\path[fill=cPrim!35,draw=cPrim,fill opacity=0.75,thin line] (0,0) .. controls (0.1,0.38) and (0.85,0.38) .. (0.85,0) .. controls (0.85,-0.38) and (0.1,-0.38) .. (0,0);},
+  lobem/.pic={\path[fill=cAcc!35,draw=cAcc,fill opacity=0.75,thin line] (0,0) .. controls (0.1,0.38) and (0.85,0.38) .. (0.85,0) .. controls (0.85,-0.38) and (0.1,-0.38) .. (0,0);},
+  sp/.style={fill=cPrim!35,draw=cPrim,fill opacity=0.75,thin line},
+  sm/.style={fill=cAcc!35,draw=cAcc,fill opacity=0.75,thin line}]
+% ---------------- positive
+\begin{scope}
+  \node[font=\footnotesize,align=center] at (0.5,1.35) {(a) positive overlap\\same phase: bonding};
+  \draw[guide] (-0.9,0)--(1.9,0);
+  \path[sp] (0,0) circle (0.5) (1.0,0) circle (0.5);
+  \node at (0,0.22) {$+$}; \node at (1.0,0.22) {$+$};
+  \node at (0.5,-0.72) {$s$ and $s$};
+  \begin{scope}[yshift=-2.0cm]
+  \draw[guide] (-1.2,0)--(2.2,0);
+  \pic at (-0.2,0) [rotate=180] {lobem}; \pic at (-0.2,0) {lobep};
+  \pic at (1.2,0) [rotate=180] {lobep}; \pic at (1.2,0) {lobem};
+  \node at (0.15,0.1) {$+$}; \node at (0.85,0.1) {$+$};
+  \node at (0.5,-0.65) {$p_z$ and $p_z$ (head-on)};
+  \end{scope}
+\end{scope}
+% ---------------- negative
+\begin{scope}[xshift=4.6cm]
+  \node[font=\footnotesize,align=center] at (0.5,1.35) {(b) negative overlap\\opposite phase: antibonding};
+  \draw[guide] (-0.9,0)--(1.9,0);
+  \path[sp] (0,0) circle (0.5); \path[sm] (1.0,0) circle (0.5);
+  \node at (0,0.22) {$+$}; \node at (1.0,0.22) {$-$};
+  \node at (0.5,-0.72) {$s$ and $s$};
+  \begin{scope}[yshift=-2.0cm]
+  \draw[guide] (-1.2,0)--(2.2,0);
+  \pic at (-0.2,0) [rotate=180] {lobem}; \pic at (-0.2,0) {lobep};
+  \pic at (1.2,0) [rotate=180] {lobem}; \pic at (1.2,0) {lobep};
+  \node at (0.15,0.1) {$+$}; \node at (0.85,0.1) {$-$};
+  \node at (0.5,-0.65) {$p_z$ and $p_z$ (head-on)};
+  \end{scope}
+\end{scope}
+% ---------------- zero
+\begin{scope}[xshift=9.2cm]
+  \node[font=\footnotesize,align=center] at (0.5,1.35) {(c) zero overlap\\gains cancel losses: no bond};
+  \draw[guide] (-0.9,0)--(1.9,0);
+  \path[sp] (0,0) circle (0.5);
+  \pic at (0.6,0) [rotate=90] {lobep}; \pic at (0.6,0) [rotate=-90] {lobem};
+  \node at (-0.2,0.15) {$+$}; \node at (0.6,0.6) {$+$}; \node at (0.6,-0.6) {$-$};
+  
+  \node at (0.5,-1.1) {$s$ and $p_y$};
+  \begin{scope}[yshift=-2.25cm]
+  \draw[guide] (-1.2,0)--(2.2,0);
+  \pic at (-0.1,0) [rotate=180] {lobem}; \pic at (-0.1,0) {lobep};
+  \pic at (0.65,0) [rotate=90] {lobep}; \pic at (0.65,0) [rotate=-90] {lobem};
+  \node at (0.2,0.12) {$+$}; \node at (0.65,0.6) {$+$}; \node at (0.65,-0.6) {$-$};
+  \node at (0.5,-1.1) {$p_z$ and $p_y$};
+  \end{scope}
+\end{scope}
+\node[text=cSteel] at (11.4,0.2) {bond axis $z$};
+\end{tikzpicture}

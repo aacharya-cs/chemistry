@@ -1,0 +1,29 @@
+% fig:bond-lewis-co2-steps: building the Lewis structure of CO2 (skeleton, curly arrows, final), with H2O, NH3 and NH4+; chemfig, so \figinput
+\setchemfig{atom sep=2.4em}%
+\begin{tabular}{@{}c@{\hspace{1.0em}}c@{\hspace{1.0em}}c@{}}
+\rule{0pt}{2.2em}%
+\chemfig{\charge{90=\:,180=\:,270=\:}{O}-C-\charge{90=\:,0=\:,270=\:}{O}}
+&
+\chemfig{@{l1}\charge{90=\:,180=\:,270=\:}{O}-[@{b1}]C-[@{b2}]@{r1}\charge{90=\:,0=\:,270=\:}{O}}%
+\chemmove{\draw[curly](l1) ++(0.0,0.30) .. controls +(0.1,0.5) and +(0,0.5) .. (b1);
+ \draw[curly](r1) ++(0.0,0.30) .. controls +(-0.1,0.5) and +(0,0.5) .. (b2);}
+&
+\chemfig{\charge{135=\:,225=\:}{O}=C=\charge{45=\:,315=\:}{O}}
+\\[4pt]
+\parbox{13em}{\centering\scriptsize (i) skeleton; 12 electrons as lone pairs on O;\\C has only 4 electrons}
+&
+\parbox{13em}{\centering\scriptsize (ii) one lone pair from each O\\becomes a second C--O bond}
+&
+\parbox{13em}{\centering\scriptsize (iii) every atom has an octet;\\all formal charges 0}
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}c@{\hspace{2.6em}}c@{\hspace{2.6em}}c@{}}
+\chemfig{H-[:30]\charge{90=\:,0=\:}{O}-[:-30]H}
+&
+\chemfig{H-\charge{90=\:}{N}(-[6]H)-H}
+&
+$\left[\chemfig{H-N(-[2]H)(-[6]H)-H}\right]^{+}$
+\\[2pt]
+\scriptsize H$_2$O: two lone pairs on O & \scriptsize NH$_3$: one lone pair on N & \scriptsize NH$_4^+$: no lone pair; charge $+1$
+\end{tabular}

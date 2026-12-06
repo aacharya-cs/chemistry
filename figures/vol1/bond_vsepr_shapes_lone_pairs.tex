@@ -1,0 +1,70 @@
+% fig:bond-vsepr-shapes-lone-pairs: molecular shapes with lone pairs (shaded lobes); lone pairs equatorial in the trigonal bipyramid, opposite each other in the octahedron; \figinput (macros with parameters)
+\begin{tikzpicture}[font=\scriptsize]
+\def\wedgebond#1#2{\fill[cInk] (#1) -- ($(#2)!2.4pt!90:(#1)$) -- ($(#2)!2.4pt!-90:(#1)$) -- cycle;}
+\def\hashbond#1#2{\draw[cInk,line width=0.9pt,dash pattern=on 1.6pt off 1.4pt] (#1) -- (#2);}
+\def\plainbond#1#2{\draw[cInk,line width=0.9pt] (#1) -- (#2);}
+\def\lobe#1{\begin{scope}[rotate=#1-90]
+  \fill[cAmber!45,draw=cAcc!80,line width=0.4pt] (0,0.5) ellipse[x radius=0.2,y radius=0.34];
+  \fill[cAcc] (-0.065,0.58) circle(1.2pt); \fill[cAcc] (0.065,0.58) circle(1.2pt);\end{scope}}
+\def\atom#1#2#3{\node[circle,fill=#3,inner sep=0.8pt,minimum size=12pt] at (#1) {#2};}
+\def\names#1#2#3{\node[font=\footnotesize] at (0,-1.45){#1}; \node at (0,-1.82){#2: #3};}
+% ================= row 1: three and four domains
+\begin{scope}
+\lobe{90}
+\coordinate (a) at (210:0.95);\coordinate (b) at (330:0.95);
+\plainbond{0,0}{a}\plainbond{0,0}{b}
+\atom{0,0}{S}{cAmber!70}\atom{a}{O}{cCrim!25}\atom{b}{O}{cCrim!25}
+\names{SO$_2$ (3 domains)}{AX$_2$E}{bent, $\approx 119^\circ$}
+\end{scope}
+\begin{scope}[xshift=4.6cm]
+\lobe{90}
+\coordinate (a) at (-1.0,-0.45);\coordinate (b) at (0.4,-0.85);\coordinate (c) at (0.95,-0.22);
+\plainbond{0,0}{a}\wedgebond{0,0}{b}\hashbond{0,0}{c}
+\atom{0,0}{N}{cPrim!35}\atom{a}{H}{cPrim!15}\atom{b}{H}{cPrim!15}\atom{c}{H}{cPrim!15}
+\names{NH$_3$ (4 domains)}{AX$_3$E}{trigonal pyramidal}
+\end{scope}
+\begin{scope}[xshift=9.2cm]
+\lobe{125}\lobe{55}
+\coordinate (a) at (-0.78,-0.66);\coordinate (b) at (0.78,-0.66);
+\plainbond{0,0}{a}\plainbond{0,0}{b}
+\atom{0,0}{O}{cCrim!30}\atom{a}{H}{cPrim!15}\atom{b}{H}{cPrim!15}
+\names{H$_2$O (4 domains)}{AX$_2$E$_2$}{bent}
+\end{scope}
+% ================= row 2: five domains (lone pairs equatorial)
+\begin{scope}[yshift=-4.0cm]
+\lobe{26}
+\coordinate (u) at (0,1.05);\coordinate (d) at (0,-1.05);\coordinate (l) at (-0.95,-0.12);\coordinate (w) at (0.5,-0.42);
+\plainbond{0,0}{u}\plainbond{0,0}{d}\plainbond{0,0}{l}\wedgebond{0,0}{w}
+\atom{0,0}{S}{cAmber!70}\atom{u}{F}{cFor!22}\atom{d}{F}{cFor!22}\atom{l}{F}{cFor!22}\atom{w}{F}{cFor!22}
+\names{SF$_4$ (5 domains)}{AX$_4$E}{seesaw}
+\end{scope}
+\begin{scope}[yshift=-4.0cm,xshift=4.6cm]
+\lobe{26}\lobe{-40}
+\coordinate (u) at (0,1.05);\coordinate (d) at (0,-1.05);\coordinate (l) at (-0.95,-0.12);
+\plainbond{0,0}{u}\plainbond{0,0}{d}\plainbond{0,0}{l}
+\atom{0,0}{Cl}{cFor!45}\atom{u}{F}{cFor!22}\atom{d}{F}{cFor!22}\atom{l}{F}{cFor!22}
+\names{ClF$_3$ (5 domains)}{AX$_3$E$_2$}{T-shaped}
+\end{scope}
+\begin{scope}[yshift=-4.0cm,xshift=9.2cm]
+\lobe{26}\lobe{-40}\lobe{187}
+\coordinate (u) at (0,1.05);\coordinate (d) at (0,-1.05);
+\plainbond{0,0}{u}\plainbond{0,0}{d}
+\atom{0,0}{Xe}{cPlum!25}\atom{u}{F}{cFor!22}\atom{d}{F}{cFor!22}
+\names{XeF$_2$ (5 domains)}{AX$_2$E$_3$}{linear}
+\end{scope}
+% ================= row 3: six domains (lone pairs opposite)
+\begin{scope}[yshift=-8.0cm,xshift=2.3cm]
+\lobe{270}
+\coordinate (u) at (0,1.05);\coordinate (l) at (-0.95,0);\coordinate (r) at (0.95,0);\coordinate (w) at (-0.58,-0.4);\coordinate (h) at (0.58,0.4);
+\hashbond{0,0}{h}\plainbond{0,0}{u}\plainbond{0,0}{l}\plainbond{0,0}{r}\wedgebond{0,0}{w}
+\atom{0,0}{Br}{cCrim!45}\atom{u}{F}{cFor!22}\atom{l}{F}{cFor!22}\atom{r}{F}{cFor!22}\atom{w}{F}{cFor!22}\atom{h}{F}{cFor!22}
+\names{BrF$_5$ (6 domains)}{AX$_5$E}{square pyramidal}
+\end{scope}
+\begin{scope}[yshift=-8.0cm,xshift=6.9cm]
+\lobe{90}\lobe{270}
+\coordinate (l) at (-0.95,0);\coordinate (r) at (0.95,0);\coordinate (w) at (-0.58,-0.4);\coordinate (h) at (0.58,0.4);
+\hashbond{0,0}{h}\plainbond{0,0}{l}\plainbond{0,0}{r}\wedgebond{0,0}{w}
+\atom{0,0}{Xe}{cPlum!25}\atom{l}{F}{cFor!22}\atom{r}{F}{cFor!22}\atom{w}{F}{cFor!22}\atom{h}{F}{cFor!22}
+\names{XeF$_4$ (6 domains)}{AX$_4$E$_2$}{square planar}
+\end{scope}
+\end{tikzpicture}
