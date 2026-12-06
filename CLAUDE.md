@@ -166,6 +166,12 @@ A box title is never empty. Don't nest boxes. Never put a `figure` float inside 
 - Floats: `\begin{figure}[htbp]\centering\tikzfig{NAME}\figcaption{fig:label}{Caption.}\end{figure}`.
   `\tikzfig` caches the picture; use `\figinput{NAME}` for figures containing chemfig drawings,
   several pictures, or `\def` macros with `#` parameters (these cannot be cached).
+- Any `#` in a figure file (a `\def` with parameters, or a `tikzset` style taking `#1`) also forces
+  `\figinput`: the cache cannot take macro parameters.
+- When renaming a figure, change the file name, the `\tikzfig`/`\figinput` argument, the `fig:` label,
+  every `\ref` to it, and the `% fig:...` header comment in the figure file.
+- A long `\mathrm{...}` equation in running text cannot break across lines and causes overfull boxes:
+  display it, or split the `\mathrm` at the arrows.
 - One file per figure in `figures/volN/NAME.tex` holding only the drawing. The caption says what to
   notice, not just what is drawn. **Every figure is cited in the text** (`Figure~\ref{fig:...}`) where
   it is meant to be looked at.
@@ -196,7 +202,7 @@ upgraded when `tools/qualitygate.py` prints PASS for it and a reader would pass 
    what it builds on} ... \end{motivbox}`: what the chapter covers, why in this order, which earlier
    chapters it uses (`\chref`, including the other volume), what comes next.
 3. **Prose.** Remove every em dash. British spelling. Turn inline "**Worked example:** ..."
-   paragraphs into `exbox`es. Give every box a real title. Where a source `keyeq` became a bare
+   paragraphs into `exbox`es (use `exbox`, not `\wex`: the gate counts `exbox`). Give every box a real title. Where a source `keyeq` became a bare
    `keybox`, title it with the law's name. Convert major data tables into `tablebox`es with a label,
    and cite them (`Table~\ref{tab:...}`). Make sure each section says why it comes next.
 4. **Correctness.** Check every statement and every number (recompute in Python). Fix errors; follow
@@ -208,7 +214,7 @@ upgraded when `tools/qualitygate.py` prints PASS for it and a reader would pass 
 6. **Figures.** Render every figure (`tools/show.py`) and fix what is wrong (chemistry, overlaps,
    clipping, text below 6.5pt). Cite every figure in the text. Rename a figure and its label if the
    automatic name is meaningless (`halo_s_2_s` -> `halo_sn2_sn1_compare`; rename the file too).
-7. **Summary.** `\section{Summary}` with an `itemize` of at least six bold-led items (the results and
+7. **Summary.** `\section{Summary}` with an `\begin{itemize}[itemsep=2pt]` of at least six bold-led items (the results and
    rules to carry forward), then a `\smallskip\noindent\textbf{What to carry forward.}` paragraph
    linking forward with `\chref` (see `../physics/chapters/vol5/ch01-shm.tex`).
 8. **Problem Types.** Every `archetype` gets a `\tell` (how to recognise the pattern) and a `\trap`
@@ -226,4 +232,6 @@ Never declare a chapter finished while its build has errors or the gate fails.
 
 ## Status
 
-See the git log. Upgraded chapters: none yet (2026-12-06).
+See the git log. Upgraded chapters (2026-12-06): Vol I ch07 (pilot).
+Open questions for the owner: molar volume 22.4 L (1 atm, used in ch01 and ch07) or NCERT's 22.7 L (1 bar)?
+May $\Delta G^\circ=-nFE^\circ$ be stated without proof in ch07 before the electrochemistry volume exists?
