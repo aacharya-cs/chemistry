@@ -1,0 +1,16 @@
+% fig:halo-chlorobenzene-resonance: resonance structures of chlorobenzene (+R effect of Cl);
+% drawn inline by \figinput (chemfig).  Ring [:-120]*6(...): C1 top (bears Cl), C2 upper left,
+% C3 lower left, C4 bottom, C5 lower right, C6 upper right.
+{\setchemfig{atom sep=1.5em}%
+\chemfig{[:-120]*6((-[@{bcl}:90]@{cl}\charge{0=\:,90=\:,180=\:}{Cl})=[@{b12}]@{c2}-=-=-)}%
+\chemmove{\draw[curly](cl.180)..controls +(180:4mm) and +(180:3mm)..(bcl);
+          \draw[curly](b12)..controls +(120:5mm) and +(160:5mm)..(c2);}%
+\ \raisebox{-1.6em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((=[:90]\charge{90=\:,180=\:,0:1.5pt=$\scriptstyle+$}{Cl})-\charge{150:3.5pt=$\ominus$}{}-=-=-)}%
+\ \raisebox{-1.6em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((=[:90]\charge{90=\:,180=\:,0:1.5pt=$\scriptstyle+$}{Cl})-=-\charge{-145:3.5pt=$\ominus$}{}-=-)}%
+\ \raisebox{-1.6em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((=[:90]\charge{90=\:,180=\:,0:1.5pt=$\scriptstyle+$}{Cl})-=-=-\charge{30:3.5pt=$\ominus$}{}-)}%
+\ \raisebox{-1.6em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((-[:90]\charge{0=\:,90=\:,180=\:}{Cl})-=-=-=)}}
+\par\vspace{1.5ex}

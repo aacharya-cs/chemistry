@@ -21,8 +21,9 @@ primary, secondary and tertiary from \chref{ch:orgfound}. It then shows how halo
 alcohols and from the alkenes and alkanes of \chref{ch:hydrocarbons}, with one step (the Finkelstein reaction)
 driven by Le Chatelier's principle from \chref{ch:equilibrium}. The heart of the chapter is the second part:
 the two mechanisms of nucleophilic substitution, S\textsubscript{N}2 and S\textsubscript{N}1, their rate laws,
-their stereochemistry (which needs the \emph{R}/\emph{S} language of \chref{ch:isomerism}), and their
-competition with elimination. Every argument there is one of the electronic and steric arguments of
+their stereochemistry (which needs the \emph{R}/\emph{S} language of \chref{ch:isomerism}), the two
+elimination mechanisms E1 and E2 that compete with them, and how four factors (substrate, reagent, solvent,
+temperature) decide among all four. Every argument there is one of the electronic and steric arguments of
 \chref{ch:electronic}: carbocation stability, nucleophiles and electrophiles, energy profiles. The Grignard
 reagent closes that part by turning the electrophilic carbon of a haloalkane into a nucleophilic one. The third
 part explains why haloarenes refuse to do any of this, and how nitro groups make them react after all by a
@@ -77,10 +78,14 @@ shows, (b) and (c) react fast by both substitution mechanisms, (a) only by S\tex
 neither.
 \end{exbox}
 
-Halogens are more electronegative than carbon, so the C--X bond is polar,
-\(\mathrm{C}^{\delta+}{-}\mathrm{X}^{\delta-}\) (\chref{ch:bonding}, Section~\ref{sec:bond-bond-polarity}). The carbon is
-electron-poor and is the site of nucleophilic attack. Down the group the halogen atom gets larger, its
-orbitals overlap less well with carbon's, and the bond becomes longer and weaker
+Why should one halogen atom change a molecule so much? Two properties of the bond decide almost everything
+in this chapter: its \emph{polarity}, which says where a reagent will attack, and its \emph{strength}, which
+says how easily it breaks. The halogens are more electronegative than carbon (Pauling values F 4.0, Cl 3.0,
+Br 2.8, I 2.5, against C 2.5), so the bonding pair is pulled towards X and the bond is polar,
+\(\mathrm{C}^{\delta+}{-}\mathrm{X}^{\delta-}\) (\chref{ch:bonding}, Section~\ref{sec:bond-bond-polarity}). The
+carbon is left electron-poor, and it is the site where an electron-rich reagent attacks. Down the group the
+halogen atom gets larger: its bonding orbital (3\(p\), 4\(p\), 5\(p\)) is bigger and more diffuse than carbon's
+sp\(^3\) orbital, the two overlap less well, and the bond becomes longer and weaker
 (Table~\ref{tab:halo-cx-bonds}).
 
 \begin{tablebox}{The carbon--halogen bonds}
@@ -102,7 +107,11 @@ values); bond enthalpies are for the C--X bond in \(\mathrm{CH_3X}\).
 One entry looks wrong at first: fluorine is the most electronegative halogen, yet \(\mathrm{CH_3Cl}\) has a
 slightly larger dipole moment than \(\mathrm{CH_3F}\). A dipole moment is charge \emph{times distance},
 \(\mu = q\times d\) (\chref{ch:bonding}, Section~\ref{sec:bond-dipole-moment}). The C--F bond has the larger
-partial charges, but the C--Cl bond is 39 pm longer, and the two effects nearly cancel.
+partial charges, but the C--Cl bond is 39 pm longer, and the two effects nearly cancel. The electronegativity
+picture also has a limit worth seeing: by Pauling's values carbon and iodine are equally electronegative, yet
+\(\mathrm{CH_3I}\) has a dipole moment of 1.64 D. Electronegativity differences predict the direction of a
+bond dipole well, but a molecule's dipole moment also contains contributions from lone pairs and from the
+easily distorted electron cloud of a large atom, so the numbers should not be pushed too far.
 
 \begin{exbox}{Partial charges from dipole moments}\label{ex:halo-partial-charge}
 Treat the dipole moment of \(\mathrm{CH_3X}\) as if it came entirely from the C--X bond. Using
@@ -125,10 +134,13 @@ the numbers are approximate; the comparison is what matters.)
 \end{exbox}
 
 \begin{ideabox}{Polarity says where; bond strength says how fast}
-Polarity tells you \emph{where} a nucleophile attacks (the δ+ carbon); bond strength tells you \emph{how
-easily} the halide leaves. Because C--I is the weakest bond and iodide the most stable, least basic anion
-(the conjugate base of the strongest acid, HI; \chref{ch:equilibrium},
-Section~\ref{sec:eqm-conjugate-acid-base}), reactivity in substitution is
+Polarity tells you \emph{where} a nucleophile attacks (the \(\delta+\) carbon); bond strength tells you \emph{how
+easily} the halide leaves. When the C--X bond breaks heterolytically, X leaves with the bonding pair as
+\(\mathrm{X^-}\); the more stable that anion, the less energy the departure costs. Anion stability is measured
+by weakness as a base: a weak base holds its pair loosely and has little drive to take it back. HI, HBr and
+HCl are strong acids and HF is a weak one, so \(\mathrm{I^-}\) is the weakest base and \(\mathrm{F^-}\) the
+strongest (\chref{ch:equilibrium}, Section~\ref{sec:eqm-conjugate-acid-base}): a good leaving group is the
+conjugate base of a strong acid. Because C--I is also the weakest bond, reactivity in substitution is
 \(\mathrm{R{-}I > R{-}Br > R{-}Cl > R{-}F}\), the opposite of what polarity alone would suggest. Fluoroalkanes
 are so unreactive that fluorine is used in drugs and non-stick coatings precisely because the C--F bond
 survives.
@@ -242,13 +254,21 @@ Among the dichlorobenzenes the boiling points are close, but the \emph{para} iso
 (\emph{p}-dichlorobenzene 326 K; \emph{ortho} 256 K; \emph{meta} 249 K), because its symmetry lets it pack
 efficiently into a crystal: the same pattern is seen in \emph{trans} alkenes.
 
+These properties describe haloalkanes as liquids and solvents. Their chemistry, the reason they matter, comes
+from the \(\delta+\) carbon and the good leaving group described at the start of this part, and that is the
+subject of the next part.
+
 \section{Nucleophilic Substitution and Elimination}\label{sec:halo-part-nucleophilic-substitution-elimination}
 
 The polar C--X bond makes the carbon an electrophile and the halide a good leaving group, so the
 characteristic reaction of a haloalkane is \textbf{nucleophilic substitution}: a nucleophile (an electron-pair
 donor, \chref{ch:electronic}, Section~\ref{sec:elec-nucleophiles-electrophiles}) replaces the halide,
-\(\mathrm{Nu^- + R{-}X \to R{-}Nu + X^-}\). Experiment shows that this happens by two different mechanisms,
-and the rate law is what tells them apart.
+\(\mathrm{Nu^- + R{-}X \to R{-}Nu + X^-}\), where Nu stands for the nucleophile and X for the halogen.
+Experiment shows that this happens by two different mechanisms, and the rate law is what tells them apart.
+Afterwards (Section~\ref{sec:halo-elimination-substitution-elimination} and
+Section~\ref{sec:halo-choosing-mechanism}) we shall see that a base can do something else altogether, and how
+four factors (the substrate, the nucleophile or base, the solvent and the temperature) decide among all the
+possibilities.
 
 \subsection{\texorpdfstring{The $\mathrm{S_N2}$ mechanism}{The SN2 mechanism}}\label{sec:halo-sn2-mechanism}
 
@@ -257,19 +277,20 @@ proportional to the concentrations of \emph{both} reactants: rate \(= k[\mathrm{
 Both must therefore be present in the slow step. The mechanism is a single concerted step, called
 \textbf{S\textsubscript{N}2} (substitution, nucleophilic, bimolecular):
 
+\needspace{10\baselineskip}
 \begin{mechbox}{S$_\mathrm{N}$2: backside attack and inversion}
 \begin{center}
 \setchemfig{atom sep=2.0em}
-\chemfig{@{nu}HO^{-}}\ \ \chemfig{@{c}C(-[:90]H)(<[:220]H)(<:[:310]H)-[@{cb}]@{br}Br}
-\chemmove{\draw[curly](nu.east)..controls +(30:6mm) and +(150:6mm)..(c.west); \draw[curly](cb)..controls +(-90:5mm) and +(-120:5mm)..(br.south);}
+\chemfig{H-@{nu}\charge{0=\:,90=\:,270=\:,135:2pt=$\scriptstyle-$}{O}}\ \ \ \chemfig{@{c}C(-[:110]H)(<[:220]H)(<:[:255]H)-[@{cb}]@{br}Br}
+\chemmove{\draw[curly](nu.0)..controls +(40:7mm) and +(140:6mm)..(c.north west); \draw[curly](cb)..controls +(-80:5mm) and +(-110:5mm)..(br.south);}
 \ \ $\longrightarrow$\ \
 $\left[\ \chemfig{HO-[,1.1,,,dash pattern=on 2pt off 1.5pt]C(-[:90]H)(-[:220]H)(-[:320]H)-[,1.1,,,dash pattern=on 2pt off 1.5pt]Br}\ \right]^{\ddagger\,-}$
 \ \ $\longrightarrow$\ \
-\chemfig{HO-C(-[:90]H)(<[:-40]H)(<:[:230]H)}\ \ \chemfig{Br^{-}}
+\chemfig{HO-C(-[:70]H)(<[:-40]H)(<:[:-75]H)}\ \ \chemfig{Br^{-}}
 \end{center}
 
 The nucleophile attacks the carbon from the side \textbf{opposite} to the leaving group (backside attack),
-where the C--Br σ\(^*\) antibonding orbital is largest and where the nucleophile is not repelled by the
+where the C--Br \(\sigma^*\) antibonding orbital is largest and where the nucleophile is not repelled by the
 bromine's electrons. In the transition state the carbon is partly bonded to both OH and Br, which lie on a
 straight line, and the three hydrogens lie flat in a plane. As the Br leaves, the three hydrogens flip to
 the other side, like an umbrella turning inside out in the wind.
@@ -285,20 +306,47 @@ that Br had; inversion is a statement about geometry, and the label must be work
 S\textsubscript{N}2 reaction of a single enantiomer gives a single enantiomer of product.
 
 \textbf{Reactivity: steric hindrance controls the rate.} The nucleophile must reach the back of the carbon,
-which is shielded by whatever groups are attached to it. Each alkyl group in place of a hydrogen crowds the
-approach, so S\textsubscript{N}2 rates fall steeply from methyl to tertiary (Figure~\ref{fig:halo-sn2-relative-rates}).
+which is shielded by whatever groups are attached to it. In the transition state the carbon carries
+\emph{five} groups: the nucleophile and the leaving group on the axis, and the three others in a plane at
+right angles to it, only about 90° from each partial bond. A hydrogen is small enough to fit there; a methyl
+group is not, and its electron clouds repel those of the incoming and outgoing groups, raising the energy
+of the transition state. Each alkyl group in place of a hydrogen therefore raises the barrier, so
+S\textsubscript{N}2 rates fall steeply from methyl to tertiary (Figure~\ref{fig:halo-sn2-relative-rates}).
 The bulk does not even have to be on the reacting carbon: neopentyl bromide, \(\mathrm{(CH_3)_3CCH_2Br}\), is
-primary, but its \emph{tert}-butyl group sits right beside the line of attack.
+primary, but its \emph{tert}-butyl group sits right beside the line of attack. Allylic and benzylic halides,
+by contrast, react \emph{faster} than ordinary primary halides by S\textsubscript{N}2: in the transition state
+the reacting carbon uses a \(p\) orbital for its two partial bonds, and that orbital overlaps with the
+neighbouring π system, which spreads out and stabilises the electron density of the transition state.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{halo_sn2_relative_rates}
-\figcaption{fig:halo-sn2-relative-rates}{Approximate relative rates of S$_\mathrm{N}$2 reaction of alkyl bromides with a common nucleophile, on a logarithmic scale (ethyl $=1$). Each step from methyl to tertiary costs one or two powers of ten; tertiary halides essentially do not react by S$_\mathrm{N}$2. Neopentyl bromide is primary, yet it reacts a few thousand times more slowly than the secondary isopropyl bromide, because its bulky \emph{tert}-butyl group blocks the backside.}
+\figcaption{fig:halo-sn2-relative-rates}{Approximate relative rates of S$_\mathrm{N}$2 reaction of alkyl bromides with a common nucleophile, on a logarithmic scale (ethyl $=1$). Methyl to ethyl and ethyl to isopropyl each cost a factor of 30 to 40; at tertiary the rate falls so far that tertiary halides essentially do not react by S$_\mathrm{N}$2. Neopentyl bromide is primary, yet it reacts a few thousand times more slowly than the secondary isopropyl bromide, because its bulky \emph{tert}-butyl group blocks the backside.}
 \end{figure}
 
-S\textsubscript{N}2 is favoured by strong nucleophiles (\(\mathrm{OH^-}\), \(\mathrm{RO^-}\),
-\(\mathrm{CN^-}\), \(\mathrm{I^-}\)) and by \textbf{polar aprotic solvents} (acetone, DMSO, DMF), which
-dissolve ionic nucleophiles but do not hydrogen-bond to the anion, leaving it ``naked'' and reactive.
+\subsubsection{The nucleophile and the solvent}
+Because the nucleophile is in the slow step, its strength matters. \textbf{Nucleophilicity} is how fast a
+species attacks carbon; \textbf{basicity} is how strongly it binds a proton at equilibrium. The two usually run
+together (\chref{ch:electronic}, Section~\ref{sec:elec-nucleophiles-electrophiles}): an anion is a better
+nucleophile than its neutral conjugate acid (\(\mathrm{OH^- > H_2O}\), \(\mathrm{RO^- > ROH}\)), because a
+full negative charge pushes its lone pair out more readily; and along a period the order follows basicity
+(\(\mathrm{NH_2^- > OH^- > F^-}\)), because a more electronegative atom holds its lone pair more tightly. Down a
+group the two part company. In water or an alcohol, nucleophilicity \emph{rises} from \(\mathrm{F^-}\) to
+\(\mathrm{I^-}\) while basicity falls, for two reasons: the small, charge-dense \(\mathrm{F^-}\) is wrapped in
+hydrogen-bonded solvent molecules that must be stripped off before it can attack, and the large \(\mathrm{I^-}\)
+has a diffuse, easily distorted (polarisable) electron cloud that begins bonding to carbon from further away.
+
+The solvent therefore matters too. A \textbf{polar protic solvent} (water, alcohols, carboxylic acids) has O--H
+or N--H bonds and hydrogen-bonds to anions; a \textbf{polar aprotic solvent} (acetone, DMSO, DMF) has a large
+dipole but no O--H or N--H, so it surrounds cations through its negative end but leaves anions bare. A bare
+anion is higher in energy, and hence more reactive, than a hydrogen-bonded one. So S\textsubscript{N}2 is
+favoured by strong nucleophiles (\(\mathrm{OH^-}\), \(\mathrm{RO^-}\), \(\mathrm{CN^-}\), \(\mathrm{I^-}\)) in
+polar aprotic solvents, where the anion arrives ``naked''. In such solvents the halide order even moves towards
+the basicity order, with \(\mathrm{F^-}\) and \(\mathrm{Cl^-}\) becoming good nucleophiles.
+
+\textbf{Where the S\textsubscript{N}2 picture stops.} It needs an sp\(^3\) carbon whose back is open. It fails
+for tertiary carbons (too crowded), is very slow for neopentyl-type carbons, and is impossible at the sp\(^2\)
+carbons of vinyl and aryl halides (Section~\ref{sec:halo-haloarenes-resist-nucleophilic}).
 
 \subsection{\texorpdfstring{The $\mathrm{S_N1}$ mechanism}{The SN1 mechanism}}\label{sec:halo-sn1-mechanism}
 
@@ -307,11 +355,12 @@ shows that something quite different is happening. 2-Bromo-2-methylpropane react
 a rate that depends only on its own concentration: rate \(= k[\mathrm{(CH_3)_3CBr}]\). The nucleophile is not
 involved in the slow step. The mechanism, \textbf{S\textsubscript{N}1} (unimolecular), has two steps:
 
+\needspace{10\baselineskip}
 \begin{mechbox}{S$_\mathrm{N}$1: ionisation, then capture}
 \begin{center}
 \setchemfig{atom sep=2.0em}
 \chemfig{H_3C-C(-[2]CH_3)(-[6]CH_3)-[@{b}]@{br}Br}
-\chemmove{\draw[curly](b)..controls +(90:7mm) and +(90:7mm)..(br.north);}
+\chemmove{\draw[curly](b)..controls +(-80:6mm) and +(-100:6mm)..(br.south);}
 \ \ $\xrightarrow{\ \text{slow}\ }$\ \
 \chemfig{H_3C-C^{+}(-[:90]CH_3)-CH_3}\ \ \chemfig{Br^{-}}
 \ \ $\xrightarrow[\ \text{fast}\ ]{\ \mathrm{OH^-}\ \text{or}\ \mathrm{H_2O}\ }$\ \
@@ -323,14 +372,58 @@ carbocation and bromide. \textbf{Step 2 (fast).} The nucleophile bonds to the ca
 cation is planar, the nucleophile can attack from either face.
 \end{mechbox}
 
+\begin{derivbox}{Rate laws from the two mechanisms}
+The rate law is the experimental fingerprint of a mechanism, so it is worth seeing why each mechanism predicts
+the law it does. Two ideas are needed. First, for a single \emph{elementary} step (one that happens in one
+molecular encounter), the rate is proportional to the concentration of each species that takes part in it,
+because the chance of the encounter is proportional to each concentration (the same reasoning as the law of
+mass action, \chref{ch:equilibrium}, Section~\ref{sec:eqm-law-mass-action}). Second, when a reaction has
+several steps and one is much slower than the rest, the overall rate equals the rate of that
+\textbf{rate-determining step}, just as the flow along a road is set by its narrowest point.
+
+\emph{S\textsubscript{N}2.} There is one elementary step, in which RX and \(\mathrm{Nu^-}\) collide. Hence
+\[
+\text{rate} = k[\mathrm{RX}][\mathrm{Nu^-}],
+\]
+first order in each and second order overall: doubling either concentration doubles the rate.
+
+\emph{S\textsubscript{N}1.} Step 1, \(\mathrm{RX \to R^+ + X^-}\), involves RX alone, so its rate is
+\(k_1[\mathrm{RX}]\). Step 2, \(\mathrm{R^+ + Nu \to RNu}\), is so fast that every cation is captured almost as
+soon as it forms; it cannot make the reaction go faster than cations are supplied. So
+\[
+\text{rate} = k_1[\mathrm{RX}],
+\]
+and the concentration of the nucleophile does not appear: adding more nucleophile only captures the same
+cations sooner. A rate law that contains [Nu] rules out S\textsubscript{N}1; one that does not rules out
+S\textsubscript{N}2.
+\end{derivbox}
+
 The rate of S\textsubscript{N}1 depends on how easily the carbocation forms, so it follows carbocation
 stability (\chref{ch:electronic}, Section~\ref{sec:elec-carbocations}): \textbf{3° \textgreater{} 2°
 \textgreater{} 1° \textgreater{} methyl}, with allylic and benzylic halides also fast because their cations
-are resonance-stabilised. In formic acid, a strongly ionising solvent, 2-bromo-2-methylpropane reacts about
-\(10^8\) times faster than bromomethane. S\textsubscript{N}1 is favoured by weak nucleophiles (water,
-alcohols; reactions in which the solvent is the nucleophile are called \emph{solvolysis}) and by
-\textbf{polar protic solvents} (water, alcohols, formic acid), which stabilise both the carbocation and the
-leaving anion by solvation.
+are resonance-stabilised. Recall why (\chref{ch:electronic}): the cationic carbon has only six valence
+electrons and an empty \(p\) orbital, and anything that feeds electron density into that orbital spreads the
+positive charge and lowers the energy. Alkyl groups do so by their \(+I\) effect and by hyperconjugation (each
+neighbouring C--H bond overlaps a little with the empty orbital, \chref{ch:electronic},
+Section~\ref{sec:elec-hyperconjugation}); an
+adjacent C=C or benzene ring does so far more strongly by resonance. Because the transition state of the
+ionisation looks very like the cation (the Hammond postulate of \chref{ch:electronic}), whatever stabilises the
+cation lowers the barrier. In formic acid, a strongly ionising solvent, 2-bromo-2-methylpropane reacts about
+\(10^8\) times faster than bromomethane.
+
+S\textsubscript{N}1 is favoured by \textbf{polar protic solvents} (water, alcohols, formic acid). In the
+ionisation a neutral molecule separates into two ions, and the transition state already carries large partial
+charges. A polar protic solvent turns its dipoles towards those charges and hydrogen-bonds to the departing
+halide, lowering the energy of the transition state far more than that of the neutral RX; a non-polar solvent
+offers no such help, and ionisation is then too slow to observe. A strong nucleophile is not needed, since it
+does not take part until after the slow step; weak nucleophiles such as water and alcohols serve, and when the
+solvent itself is the nucleophile the reaction is called \emph{solvolysis}.
+
+\textbf{Where the S\textsubscript{N}1 picture stops.} It needs a cation that is stable enough to form. Methyl
+and ordinary primary halides do not react by S\textsubscript{N}1 (their cations are too high in energy), unless
+the cation is allylic or benzylic; vinyl and aryl halides never do (their cations would have the positive
+charge in an sp\(^2\) orbital that cannot be stabilised). Secondary halides sit on the border and can react by
+either mechanism, as the conditions decide.
 
 Figure~\ref{fig:halo-sn2-sn1-profiles} puts the two mechanisms on energy profiles, in the language of
 \chref{ch:electronic} (Section~\ref{sec:elec-energy-profiles-one}). The S\textsubscript{N}2 profile has one
@@ -345,10 +438,17 @@ appear until after it, which is why it is absent from the rate law.
 \figcaption{fig:halo-sn2-sn1-profiles}{Energy profiles for substitution. Left: S$_\mathrm{N}$2 passes through a single transition state in which the C--O bond is forming while the C--Br bond is breaking; both reactants are in it, so both appear in the rate law. Right: S$_\mathrm{N}$1 climbs first to the carbocation, a real intermediate sitting in a shallow valley; the ionisation barrier (TS$_1$) is the higher one, so ionisation is the slow step and the rate depends only on [RX]. The energies are schematic.}
 \end{figure}
 
-\textbf{Stereochemistry: racemisation.} Attack on either face of the planar carbocation is (nearly) equally
-likely, so a single enantiomer of a chiral tertiary or secondary halide gives a nearly racemic product. In
-practice there is usually a slight excess of inversion, because the departing halide partly shields the
-front face for a moment.
+\textbf{Stereochemistry: racemisation.} The carbocation is sp\(^2\) and planar, with its empty \(p\) orbital
+sticking out equally on both faces (Figure~\ref{fig:halo-sn1-racemisation}). Attack on either face is (nearly)
+equally likely, and the two faces give mirror-image products, so a single enantiomer of a chiral tertiary or
+secondary halide gives a nearly racemic product. In practice there is usually a slight excess of inversion,
+because the departing halide partly shields the front face for a moment.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{halo_sn1_racemisation}
+\figcaption{fig:halo-sn1-racemisation}{Why S$_\mathrm{N}$1 racemises. The planar carbocation is drawn edge-on: R$^1$ in the page, R$^2$ in front (wedge), R$^3$ behind (hashes), and the empty $p$ orbital (teal) pointing left and right. Water can attack either lobe; after loss of a proton, attack on the left face gives the alcohol on the left, attack on the right face gives its mirror image (compare the two across the dashed line). Equal chances give a racemic mixture.}
+\end{figure}
 
 \textbf{Rearrangement.} Because S\textsubscript{N}1 passes through a free carbocation, the cation can
 rearrange to a more stable one by a 1,2-hydride or 1,2-methyl shift before the nucleophile arrives
@@ -462,29 +562,145 @@ basis of many syntheses of medicines.
 
 So far the nucleophile has always attacked carbon. But most nucleophiles are also bases, and a base has
 another option. Instead of attacking carbon, hydroxide or an alkoxide can remove a proton from a carbon
-\emph{adjacent} to the C--X carbon (a β-hydrogen), while the halide leaves and a C=C forms. This
-\textbf{β-elimination} (dehydrohalogenation) was met in \chref{ch:hydrocarbons} as a preparation of alkenes; it
-follows Saytzeff's rule, giving mainly the more substituted alkene. The concerted, one-step version,
-\textbf{E2}, has rate \(= k[\mathrm{RX}][\mathrm{base}]\) and needs the β-H and the leaving group to be
-\emph{anti} to each other in the same plane; the two-step version, \textbf{E1}, goes through the same
-carbocation as S\textsubscript{N}1. A very bulky base such as \emph{tert}-butoxide is an exception to
-Saytzeff's rule: it cannot easily reach a hydrogen on an inner carbon, removes one from the more exposed
-terminal \(\mathrm{CH_3}\) instead, and gives mainly the less substituted (\textbf{Hofmann}) alkene.
+\emph{adjacent} to the C--X carbon (a \(\beta\)-hydrogen; the C--X carbon itself is the \(\alpha\)-carbon),
+while the halide leaves and a C=C forms. This \textbf{\(\beta\)-elimination} (dehydrohalogenation) was met in
+\chref{ch:hydrocarbons} as a preparation of alkenes. Like substitution, it has a one-step and a two-step
+mechanism, and they mirror S\textsubscript{N}2 and S\textsubscript{N}1.
 
-Substitution and elimination always compete, and the conditions decide the winner:
+\textbf{E2 (elimination, bimolecular).} In one concerted step the base pulls off the \(\beta\)-hydrogen, the
+C--H bonding pair swings in to become the new π bond, and the halide leaves with the C--X pair. Base and
+substrate are both in the single step, so rate \(= k[\mathrm{RX}][\mathrm{base}]\), exactly as for
+S\textsubscript{N}2. The geometry is not optional. The new π bond is made from two \(p\) orbitals that must be
+parallel, so the C--H bond and the C--X bond that become them must lie in one plane; and the C--H pair attacks
+the back lobe of the C--X \(\sigma^*\) orbital, just as the nucleophile does in S\textsubscript{N}2. Both
+conditions are met when H and X are \textbf{anti-periplanar}: in one plane, on opposite sides of the C--C bond.
 
-\begin{keybox}{Substitution or elimination?}
+\needspace{10\baselineskip}
+\begin{mechbox}{E2: one step, H and X anti-periplanar}
+\begin{center}
+\setchemfig{atom sep=2.8em}
+\chemfig{@{base}C_2H_5O^{-}}\ \ \ \ \
+\chemfig{@{cb}C(-[@{bh}:90]@{h}H)(<[:225]H)(<:[:135]CH_3)-[@{bcc}]@{ca}C(-[@{bx}:-90]@{x}Br)(<[:-45]CH_3)(<:[:45]H)}
+\chemmove{\draw[curly](base.north)..controls +(80:10mm) and +(180:8mm)..(h.west);
+          \draw[curly](bh)..controls +(0:5mm) and +(90:4mm)..(bcc);
+          \draw[curly](bx)..controls +(0:5mm) and +(0:6mm)..(x.east);}
+\ \ \raisebox{0.2em}{$\longrightarrow$}\ \
+\chemfig{H_3C-[:30]=[:-30]-[:30]CH_3}\ \ \raisebox{0.2em}{$+\ \mathrm{C_2H_5OH + Br^-}$}
+\end{center}
+
+2-Bromobutane is drawn in the conformation in which a \(\beta\)-H (top) and the Br (bottom) are
+anti-periplanar. Three curly arrows act together: the ethoxide lone pair takes the proton, the C--H pair
+becomes the π bond, and the C--Br pair leaves with bromine. The groups in front (wedges) end up on the same
+side of the double bond, so this conformation gives (\emph{E})-but-2-ene, the Saytzeff product.
+\end{mechbox}
+
+\textbf{E1 (elimination, unimolecular).} The halide ionises first, exactly as in S\textsubscript{N}1, and the
+carbocation then loses a \(\beta\)-proton to a weak base (often the solvent). Rate \(= k[\mathrm{RX}]\), and
+E1 always accompanies S\textsubscript{N}1, because both start from the same cation: water or ethanol either
+bonds to the positive carbon (substitution) or takes a proton from its neighbour (elimination).
+
+\textbf{Which alkene? Saytzeff and Hofmann.} When there are different \(\beta\)-hydrogens, the major product is
+usually the more substituted alkene (\textbf{Saytzeff's rule}). The reason is stability: alkyl groups on a
+C=C stabilise it by hyperconjugation (\chref{ch:electronic}), and in the transition state the double bond is
+already partly formed, so the more stable alkene is reached over the lower barrier. A very bulky base such as
+\emph{tert}-butoxide is the exception. It cannot easily reach a hydrogen on an inner, crowded carbon and
+removes one from the more exposed terminal \(\mathrm{CH_3}\) instead, giving mainly the less substituted
+(\textbf{Hofmann}) alkene: here sterics outweigh alkene stability.
+
+\subsection{Choosing among the four mechanisms}\label{sec:halo-choosing-mechanism}
+
+Substitution and elimination always compete, and an examination question rarely says which to use. The good
+news is that nothing new has to be memorised: the outcome follows from four factors, each of which has
+already been explained.
+
+\begin{ideabox}{Four factors decide S$_\mathrm{N}$1, S$_\mathrm{N}$2, E1 or E2}
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item \textbf{The substrate: sterics against cation stability.} Backside attack needs room, so
+S\textsubscript{N}2 runs methyl \textgreater{} 1° \textgreater{} 2° and stops at 3°. Ionisation needs a stable
+cation, so S\textsubscript{N}1 and E1 run 3° \textgreater{} 2° and are absent for methyl and simple 1°.
+Elimination needs a \(\beta\)-hydrogen at all (methyl and benzyl halides have none), and E2 has no steric
+problem at a crowded carbon, because the base attacks a hydrogen on the outside of the molecule.
+\item \textbf{The reagent: nucleophile, base, or neither.} A strong base that is also a good nucleophile
+(\(\mathrm{OH^-}\), \(\mathrm{RO^-}\)) does S\textsubscript{N}2 where it can reach the carbon and E2 where it
+cannot. A good nucleophile that is a weak base (\(\mathrm{I^-}\), \(\mathrm{Br^-}\), \(\mathrm{RS^-}\);
+\(\mathrm{CN^-}\) is moderately basic) substitutes. A strong but bulky base (\(\mathrm{(CH_3)_3CO^-}\)) can
+hardly reach any carbon and eliminates. A weak nucleophile and weak base (\(\mathrm{H_2O}\), ROH) does nothing
+until the substrate ionises, so it leads to S\textsubscript{N}1 and E1.
+\item \textbf{The solvent.} Polar aprotic solvents leave anions bare and speed S\textsubscript{N}2 (and E2);
+polar protic solvents stabilise the ions of the ionisation step and favour S\textsubscript{N}1 and E1.
+Ethanolic (``alcoholic'') KOH contains ethoxide, a stronger and less solvated base than hydrated hydroxide,
+and favours elimination; aqueous KOH favours substitution.
+\item \textbf{The temperature.} Elimination turns two particles into three
+(\(\mathrm{RX + B^- \to alkene + BH + X^-}\)), so it has the larger entropy increase. In
+\(\Delta G = \Delta H - T\Delta S\) (\chref{ch:thermo}) the \(-T\Delta S\) term grows with \(T\), so heating
+favours elimination over substitution.
+\end{enumerate}
+\end{ideabox}
+
+Table~\ref{tab:halo-mechanism-map} puts the first two factors together for the common cases, assuming the usual
+solvent for each reagent.
+
+\begin{tablebox}{Main pathway by substrate and reagent}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.12\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.22\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.22\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.22\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.22\linewidth-2\tabcolsep\relax}@{}}\toprule
+Substrate & weak nucleophile, weak base (\(\mathrm{H_2O}\), ROH) & good nucleophile, weak base (\(\mathrm{I^-}\), \(\mathrm{RS^-}\)) & strong base, small (\(\mathrm{OH^-}\), \(\mathrm{RO^-}\)) & strong base, bulky (\(\mathrm{(CH_3)_3CO^-}\)) \\
+\midrule
+methyl & no reaction & S\textsubscript{N}2 & S\textsubscript{N}2 & S\textsubscript{N}2 \\
+1° & no reaction & S\textsubscript{N}2 & S\textsubscript{N}2 (E2 if hot, alcoholic) & E2 \\
+2° & slow S\textsubscript{N}1 + E1 & S\textsubscript{N}2 & both: S\textsubscript{N}2 if aqueous and cool, E2 if alcoholic and hot & E2 \\
+3° & S\textsubscript{N}1 + E1 & S\textsubscript{N}1 + E1 & E2 & E2 \\
+\bottomrule
+\end{tabular}\label{tab:halo-mechanism-map}
+
+\smallskip\raggedright Allylic and benzylic halides react fast by S\textsubscript{N}2 and, in protic
+solvents, by S\textsubscript{N}1 as well. ``No reaction'' means too slow to be useful.
+\end{tablebox}
+
+\begin{methodbox}{Deciding the mechanism}
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item Classify the carbon bearing X: methyl, 1°, 2°, 3°, allylic or benzylic, vinylic or aryl (the last two
+do none of these reactions). Note whether it has \(\beta\)-hydrogens.
+\item Classify the reagent: weak nucleophile and weak base; good nucleophile and weak base; strong small base;
+strong bulky base.
+\item Read the main pathway from Table~\ref{tab:halo-mechanism-map}; adjust for solvent (aprotic favours
+S\textsubscript{N}2, protic favours ionisation) and temperature (heat favours elimination).
+\item Work out the product: for substitution, its configuration (inversion for S\textsubscript{N}2,
+racemisation for S\textsubscript{N}1) and any carbocation rearrangement; for elimination, Saytzeff unless the
+base is bulky.
+\end{enumerate}
+\end{methodbox}
+
+\begin{keybox}{Substitution or elimination? The rules of thumb}
 Elimination is favoured by a strong, bulky base (\(\mathrm{(CH_3)_3CO^-}\)), high temperature, alcoholic
 (rather than aqueous) KOH, and a tertiary substrate. Substitution is favoured by a good nucleophile that is
-a weak base (\(\mathrm{I^-}\), \(\mathrm{CN^-}\), \(\mathrm{RS^-}\)), lower temperature, aqueous solvent,
-and a primary substrate. Aqueous KOH on 1-bromopropane gives mainly propan-1-ol; alcoholic KOH on
-2-bromo-2-methylpropane gives almost entirely 2-methylpropene.
+a weak base (\(\mathrm{I^-}\), \(\mathrm{RS^-}\), and to a lesser degree \(\mathrm{CN^-}\)), lower
+temperature, aqueous solvent, and a primary substrate. Aqueous KOH on 1-bromopropane gives mainly
+propan-1-ol; alcoholic KOH on 2-bromo-2-methylpropane gives almost entirely 2-methylpropene.
 \end{keybox}
 
-Why should the solvent matter? In water, hydroxide is heavily hydrated and acts mainly as a nucleophile; in
-ethanol, KOH gives a less solvated and more basic mixture of \(\mathrm{OH^-}\) and \(\mathrm{C_2H_5O^-}\), and
-heating favours elimination because it makes two molecules into three (an increase in entropy, so a more
-negative \(\Delta G = \Delta H - T\Delta S\) at higher \(T\)).
+\begin{exbox}{Four substrates, four mechanisms}\label{ex:halo-four-cases}
+Name the main pathway and product: (a) bromoethane with NaCN in DMSO; (b) 2-bromopropane with sodium ethoxide
+in ethanol, heated; (c) 2-bromo-2-methylpropane in methanol, warmed; (d) 1-bromopropane with potassium
+\emph{tert}-butoxide.
+
+\emph{Method.} Substrate, then reagent, then solvent and temperature
+(Table~\ref{tab:halo-mechanism-map} and the method above).
+
+(a) Primary carbon, good nucleophile, polar aprotic solvent: \textbf{S\textsubscript{N}2}, giving
+propanenitrile, \(\mathrm{CH_3CH_2CN}\). (b) Secondary carbon, strong small base, ethanol, heat:
+\textbf{E2}, giving propene (with a little 2-ethoxypropane by S\textsubscript{N}2). (c) Tertiary carbon,
+weak nucleophile, polar protic solvent: \textbf{S\textsubscript{N}1}, giving 2-methoxy-2-methylpropane, with
+2-methylpropene by \textbf{E1} from the same cation. (d) Primary carbon, but the base is too bulky to reach it:
+\textbf{E2}, giving propene.
+\end{exbox}
+
+\textbf{Where the scheme stops working.} The four factors predict the \emph{main} pathway, not the only
+one: secondary substrates in particular give mixtures, and real yields depend on concentration and exact
+temperature. Examination questions are set where one pathway clearly dominates; when the factors pull in
+opposite directions, say so and give both products.
 
 \begin{exbox}{One substrate, three sets of conditions}\label{ex:halo-sub-elim}
 Give the main organic product of 2-bromo-2-methylbutane, \(\mathrm{CH_3CH_2CBr(CH_3)_2}\), with (a) water,
@@ -512,7 +728,8 @@ temperature: \textbf{2-methylbutan-2-ol} (with some alkene by E1).
 Every reaction so far has used the carbon of R--X as an electrophile. A metal can turn that round. In 1900
 Victor Grignard discovered that haloalkanes react with magnesium turnings in dry ether to form
 \textbf{organomagnesium halides}, RMgX. The Mg inserts into the C--X bond and reverses the polarity of the
-carbon: in RMgX, carbon is bonded to the electropositive metal and carries a partial \emph{negative} charge,
+carbon: in RMgX, carbon (electronegativity 2.5) is bonded to the electropositive metal (Mg, 1.2) instead of
+the halogen, and so carries a partial \emph{negative} charge,
 \(\mathrm{C}^{\delta-}{-}\mathrm{Mg}^{\delta+}\). A Grignard reagent therefore behaves as a source of a strongly basic and
 nucleophilic carbanion, which makes it one of the most useful reagents in all of synthesis
 (\chref{ch:alcohols}, \chref{ch:carbonyl} and \chref{ch:acids}).
@@ -562,15 +779,16 @@ ionise to a reasonable cation. Put the halogen on a benzene ring and both escape
 
 Chlorobenzene and chloroethane both contain a C--Cl bond, yet chloroethane is hydrolysed by warm aqueous
 NaOH while chlorobenzene survives boiling with it. Converting chlorobenzene to phenol industrially (the
-\textbf{Dow process}) needs 6--8\% NaOH at 623 K and 300 atm. Four reasons work together:
+\textbf{Dow process}) needs aqueous NaOH at typically about 623 K and 300 atm. Four reasons work together:
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
   \textbf{Resonance.} A chlorine lone pair is delocalised into the ring (+R effect, \chref{ch:electronic},
-  Section~\ref{sec:elec-mesomeric-resonance-effect}), giving the C--Cl bond partial double-bond character. It
-  is shorter (169 pm, against about 177 pm in a haloalkane; NCERT values) and harder to break.
+  Section~\ref{sec:elec-mesomeric-resonance-effect}; Figure~\ref{fig:halo-chlorobenzene-resonance}), giving
+  the C--Cl bond partial double-bond character. It is shorter (169 pm, against 178 pm in
+  \(\mathrm{CH_3Cl}\), Table~\ref{tab:halo-cx-bonds}) and harder to break.
 \item
   \textbf{Hybridisation.} The carbon is sp\(^2\); its greater \(s\)-character (33\% against 25\% for
   sp\(^3\), \chref{ch:bonding}, Section~\ref{sec:bond-problem-hybridisation-solves}) holds the bonding electrons
@@ -585,6 +803,18 @@ NaOH while chlorobenzene survives boiling with it. Converting chlorobenzene to p
 \end{enumerate}
 
 Vinyl halides (\(\mathrm{CH_2{=}CHCl}\)) are unreactive for the same reasons.
+
+\begin{figure}[htbp]
+\centering
+\figinput{halo_chlorobenzene_resonance}
+\figcaption{fig:halo-chlorobenzene-resonance}{Resonance in chlorobenzene. In the first structure the curly arrows move a chlorine lone pair into the C--Cl bond and the C1=C2 π pair onto C2. The three middle structures put a C=Cl$^+$ double bond on the ring and a negative charge ($\ominus$) on the carbons \emph{ortho} and \emph{para} to chlorine, never \emph{meta}. Their contribution is small, because chlorine is electronegative, but it gives the C--Cl bond some double-bond character and explains why chlorine directs incoming electrophiles to the \emph{ortho} and \emph{para} positions.}
+\end{figure}
+
+\begin{notepanel}
+The bond lengths quoted (169 pm in chlorobenzene, 178 pm in chloromethane) are NCERT's values and are the ones
+to use in examinations. Measured values are about 174 pm for chlorobenzene and 178 pm for chloromethane, so the
+shortening is real but smaller than NCERT's figures suggest.
+\end{notepanel}
 
 \subsection{\texorpdfstring{Activation by electron-withdrawing groups: $\mathrm{S_NAr}$}{Activation by electron-withdrawing groups: SNAr}}\label{sec:halo-activation-electron-withdrawing}
 
@@ -609,6 +839,7 @@ S\textsubscript{N}1 nor S\textsubscript{N}2. It is \emph{addition--elimination}:
 ring carbon bearing the halogen, forming a carbanion stabilised by resonance (the \textbf{Meisenheimer
 complex}), and then the halide leaves, restoring aromaticity.
 
+\needspace{10\baselineskip}
 \begin{mechbox}{S$_\mathrm{N}$Ar: addition, then elimination}
 \begin{center}
 \setchemfig{atom sep=1.55em}
@@ -667,7 +898,8 @@ positions are crowded by the halogen.
 ``Chlorine is \emph{ortho/para}-directing, so it must activate the ring.'' Direction and rate are decided by
 different effects. The \(-I\) effect of chlorine withdraws electron density from the whole ring, so every
 position reacts more slowly than in benzene: chlorine \emph{deactivates}. The \(+R\) effect donates a lone pair
-only to the \emph{ortho} and \emph{para} positions, stabilising the arenium ion for attack there more than for
+only to the \emph{ortho} and \emph{para} positions (Figure~\ref{fig:halo-chlorobenzene-resonance}), stabilising
+the arenium ion for attack there more than for
 attack at \emph{meta}: chlorine \emph{directs}. For the halogens, \(-I\) wins on rate and \(+R\) wins on
 direction; for --OH and --\(\mathrm{NH_2}\), \(+R\) wins on both.
 \end{misconception}
@@ -760,9 +992,14 @@ inversion of configuration (the \emph{R}/\emph{S} label must be recomputed), rat
 solvent; racemisation with slight excess inversion; rearrangements possible.
 \item \textbf{Ambident nucleophiles:} KCN gives nitriles (+1 carbon), AgCN isocyanides; \(\mathrm{KNO_2}\)
 gives alkyl nitrites, \(\mathrm{AgNO_2}\) nitroalkanes (the examination rule).
-\item \textbf{Substitution or elimination:} aqueous base, primary substrate, low temperature give substitution;
-alcoholic KOH, strong or bulky base, heat, tertiary substrate give elimination. Saytzeff alkene with small
-bases, Hofmann alkene with \emph{tert}-butoxide.
+\item \textbf{Elimination:} E2 is one step, rate \(= k[\mathrm{RX}][\mathrm{base}]\), with the \(\beta\)-H and X
+anti-periplanar; E1 goes through the S\textsubscript{N}1 cation and accompanies it. Saytzeff (more substituted)
+alkene with small bases, because it is more stable; Hofmann alkene with \emph{tert}-butoxide, because of sterics.
+\item \textbf{Choosing the mechanism:} four factors decide. Substrate (steric access for S\textsubscript{N}2,
+cation stability for S\textsubscript{N}1/E1), reagent (good nucleophile and weak base substitutes; strong base
+eliminates where it cannot substitute; weak nucleophile waits for ionisation), solvent (aprotic for
+S\textsubscript{N}2, protic for ionisation; alcoholic KOH eliminates, aqueous substitutes) and temperature (heat
+favours elimination, the entropy-increasing process).
 \item \textbf{Grignard reagents:} RX + Mg (dry ether) gives RMgX, with a nucleophilic, basic carbon (umpolung);
 destroyed by any acidic hydrogen, one \(\mathrm{CH_4}\) per acidic H with \(\mathrm{CH_3MgBr}\).
 \item \textbf{Haloarenes:} unreactive to nucleophiles (partial double bond, sp\(^2\) carbon, no stable cation,
@@ -923,9 +1160,11 @@ then propanoic acid: one carbon is added.
 \begin{archetype}{Substitution versus elimination}\label{arch:halo-6}
 \tell A haloalkane meets a base or nucleophile and the options include both an alcohol or ether and an
 alkene; the words ``alcoholic KOH'', ``heat'' or ``\emph{tert}-butoxide'' often appear.
-\method Aqueous \(\mathrm{OH^-}\), primary substrate, low temperature → substitution. Alcoholic KOH, bulky
-base, heat, tertiary substrate → elimination (Saytzeff; Hofmann with a bulky base). Good nucleophile/weak base
-(\(\mathrm{I^-}\), \(\mathrm{CN^-}\)) → substitution.
+\method Classify the substrate and the reagent and read Table~\ref{tab:halo-mechanism-map}: aqueous
+\(\mathrm{OH^-}\), primary substrate, low temperature → substitution; alcoholic KOH, bulky base, heat,
+tertiary substrate → elimination (Saytzeff; Hofmann with a bulky base); good nucleophile and weak base
+(\(\mathrm{I^-}\), \(\mathrm{RS^-}\)) → substitution; water or alcohol on a tertiary halide → S\textsubscript{N}1
+with some E1.
 \trap Treating aqueous and alcoholic KOH as the same reagent; and giving the Saytzeff alkene when the base is
 \emph{tert}-butoxide.
 
@@ -1086,7 +1325,7 @@ that a one-carbon extension is missed.
 \item
   Using Table~\ref{tab:halo-cx-bonds} and the method of Example~\ref{ex:halo-partial-charge}, estimate the
   partial charge on the halogen in \(\mathrm{CH_3Br}\) and in \(\mathrm{CH_3I}\). Does the trend from F to I
-  follow electronegativity?
+  run in the same direction as electronegativity?
 \item
   0.30 g of a compound \(\mathrm{C_3H_8O}\) releases 113 mL of methane (at 273 K and 1 bar, molar volume
   22.7 L) with excess \(\mathrm{CH_3MgBr}\). Is the compound an alcohol or an ether?
@@ -1142,8 +1381,9 @@ that a one-carbon extension is missed.
 \item
   \(\mathrm{CH_3Br}\): \(1.830\times3.336\times10^{-30}/(193\times10^{-12}\times1.602\times10^{-19}) = 0.20\);
   \(\mathrm{CH_3I}\): \(1.636\times3.336\times10^{-30}/(214\times10^{-12}\times1.602\times10^{-19}) = 0.16\). With
-  0.28 (F) and 0.22 (Cl) from the example, the charge separation falls steadily from F to I, as electronegativity
-  predicts, even though the dipole moments do not.
+  0.28 (F) and 0.22 (Cl) from the example, the charge separation falls steadily from F to I, in the same
+  direction as electronegativity, even though the dipole moments do not. (For C--I, with equal Pauling
+  electronegativities, the simple picture would predict almost no charge: a reminder of its limits.)
 \item
   \(n(\mathrm{C_3H_8O}) = 0.30/60.10 = 4.99\times10^{-3}\) mol; \(n(\mathrm{CH_4}) = 0.113/22.7 =
   4.98\times10^{-3}\) mol. One acidic hydrogen per molecule: an \textbf{alcohol} (propan-1-ol or propan-2-ol).
