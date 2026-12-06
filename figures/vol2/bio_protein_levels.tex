@@ -1,0 +1,41 @@
+% fig:bio-protein-levels: the four levels of protein structure (schematic)
+\begin{tikzpicture}[font=\footnotesize,
+  res/.style={circle,draw=cInk,fill=hlbluebg,thick,minimum size=7.5mm,inner sep=0pt,font=\scriptsize},
+  hb/.style={hlred,densely dashed,thick},
+  ttl/.style={anchor=west,font=\small\bfseries},
+  capt/.style={anchor=north,align=center,text=hlgrey,font=\scriptsize,text width=3.3cm}]
+% ---------------------------------------------------------------- (a) primary
+\node[ttl] at (-0.3,0.85) {(a) primary structure: the sequence of amino acids};
+\node[anchor=east] at (1.15,0) {$\mathrm{H_3\overset{+}{N}}$};
+\foreach \n/\r in {0/Gly,1/Ala,2/Val,3/Cys,4/Lys,5/Glu,6/Ser,7/Leu,8/Phe} {\node[res] (r\n) at (\n*1.05+1.6,0) {\r};}
+\foreach \i [evaluate=\i as \j using int(\i+1)] in {0,...,7} {\draw[thick] (r\i)--(r\j);}
+\node[anchor=west] at (8*1.05+2.0,0) {$\mathrm{COO^-}$};
+\node[anchor=west,text=hlgrey,font=\scriptsize,align=left] at (11.4,0) {N-terminus left,\\ C-terminus right;\\ each link a peptide bond};
+% ---------------------------------------------------------------- (b) helix
+\node[ttl] at (-0.3,-1.25) {(b) secondary structure};
+\draw[very thick,cPrim,smooth,samples=160,domain=0:1980,variable=\t]
+  plot ({1.1+0.6*cos(\t)},{-5.0+\t/1980*3.0+0.16*sin(\t)});
+\foreach \y in {-4.62,-4.08,-3.54,-3.0} {\draw[hb] (0.8,\y)--(0.8,\y+0.5);}
+\node[capt] at (1.1,-5.3) {α-helix: right-handed coil; C=O of residue $n$ bonds to N--H of $n+4$};
+% ---------------------------------------------------------------- (b) sheet
+\foreach \y/\dir in {-2.15/1,-3.35/-1,-4.55/1} {
+  \ifnum\dir=1
+    \draw[very thick,cTeal,-{Stealth[length=2.6mm]}] plot coordinates {(3.0,\y) (3.4,\y+0.18) (3.8,\y) (4.2,\y+0.18) (4.6,\y) (5.0,\y+0.18) (5.4,\y) (5.8,\y+0.18) (6.2,\y)};
+  \else
+    \draw[very thick,cTeal,-{Stealth[length=2.6mm]}] plot coordinates {(6.2,\y) (5.8,\y+0.18) (5.4,\y) (5.0,\y+0.18) (4.6,\y) (4.2,\y+0.18) (3.8,\y) (3.4,\y+0.18) (3.0,\y)};
+  \fi}
+\foreach \x in {3.4,4.2,5.0,5.8} {\draw[hb] (\x,-2.05)--(\x,-3.1); \draw[hb] (\x,-3.25)--(\x,-4.3);}
+\node[capt] at (4.6,-5.3) {β-pleated sheet: strands side by side, hydrogen-bonded across (dashed)};
+% ---------------------------------------------------------------- (c) tertiary
+\node[ttl] at (7.0,-1.25) {(c) tertiary};
+\fill[cAmber!35] (8.75,-3.55) ellipse (0.45 and 0.35);
+\draw[very thick,cPrim,smooth,tension=0.8] plot coordinates {(7.3,-2.1) (8.2,-2.0) (8.8,-2.6) (8.0,-3.1) (7.4,-2.8) (7.3,-3.7) (8.2,-4.3) (9.0,-3.7) (8.7,-3.1) (9.4,-2.7) (9.8,-3.5) (9.5,-4.6) (8.4,-4.9)};
+\draw[cAcc,very thick] (8.0,-3.1)--(8.2,-4.3);
+\node[font=\scriptsize,text=cAcc,anchor=east] at (8.05,-3.75) {S--S};
+\node[capt] at (8.5,-5.3) {whole chain folded by H-bonds, salt bridges, S--S bridges and a hydrophobic core (shaded)};
+% ---------------------------------------------------------------- (d) quaternary
+\node[ttl] at (10.6,-1.25) {(d) quaternary};
+\foreach \x/\y/\l/\c in {11.5/-2.6/α/hlbluebg,12.6/-2.6/β/hlgreenbg,11.5/-3.65/β/hlgreenbg,12.6/-3.65/α/hlbluebg} {
+  \draw[thick,fill=\c] (\x,\y) ellipse (0.55 and 0.48); \node at (\x,\y) {\l};}
+\node[capt] at (12.05,-5.3) {several chains (subunits) packed together: haemoglobin has four};
+\end{tikzpicture}

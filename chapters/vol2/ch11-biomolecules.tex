@@ -1,5 +1,5 @@
 % Volume II, Chapter 11: Biomolecules
-% Converted from the Organic Chemistry source by tools/convert/md2tex.py
+% Converted from the Organic Chemistry source by tools/convert/md2tex.py; reviewed and upgraded 2026-12-06 (log: reviews/vol2-ch11.md)
 \partdivider{D}{Molecules of Life, Materials and the Road Map}{The molecules of living things, the giant molecules of materials, and finally one map that joins every reaction in the volume.}{\chref{ch:biomolecules} Biomolecules\\[1.2mm]
 \chref{ch:polymers} Polymers and Chemistry in Everyday Life\\[1.2mm]
 \chref{ch:roadmap} The Road Map: Conversions, Named Reactions and Practical Tests}
@@ -7,303 +7,951 @@
 \ncertchapter{11}{Biomolecules}\chlabel{ch:biomolecules}
 
 A living cell is a chemical factory running thousands of reactions at once, at body temperature and
-near-neutral pH, with exquisite control. The molecules that do this --- carbohydrates, proteins, nucleic
-acids, lipids, vitamins and hormones --- obey exactly the organic chemistry of the previous chapters.
-Glucose is a polyhydroxy aldehyde that forms a hemiacetal (\chref{ch:carbonyl}); proteins are polyamides
-held together by peptide bonds (\chref{ch:acids}); DNA's double helix is held by hydrogen bonds between
-amine-bearing heterocycles (\chref{ch:amines}). Seeing biochemistry as organic chemistry is the purpose of
-this chapter. Its content is tested in NEET (Unit 19) and JEE Main.
+near-neutral pH, with exquisite control. The molecules that do this work (carbohydrates, proteins, nucleic
+acids, lipids, vitamins and hormones) obey exactly the organic chemistry of the previous chapters. Glucose
+is a polyhydroxy aldehyde that curls round and forms a hemiacetal with itself (\chref{ch:carbonyl});
+proteins are polyamides, held together by the same amide link as in \chref{ch:acids}; DNA's double helix is
+held together by hydrogen bonds between nitrogen-containing heterocycles, the amine-like bases of
+\chref{ch:amines}. A single question runs through the chapter: how does the structure of a molecule, down to
+which way one --OH group points, decide what it does? The answer explains why we can digest starch but not
+wood, why boiling an egg cannot be undone, and how a cell copies its genes.
+
+\begin{motivbox}{What this chapter does, and what it builds on}
+The chapter has three parts. The first, on carbohydrates, starts from glucose. We follow the experiments
+that proved its open-chain structure and the observations that forced chemists to replace it by a ring;
+the ring is an intramolecular hemiacetal, the reaction of \chref{ch:carbonyl}, and the two ring forms,
+the anomers, need the language of stereocentres, D/L, Fischer projections and diastereomers from
+\chref{ch:isomerism}. The same hemiacetal explains which sugars reduce Tollens' and Fehling's reagents
+(\chref{ch:carbonyl}), and turning the hemiacetal into an acetal, the glycosidic link, builds the
+disaccharides and the polysaccharides starch and cellulose. The second part, on proteins, starts from the
+amino acids: each carries an acid group and a base group, so the acid--base ideas of \chref{ch:acids},
+\chref{ch:amines} and Volume~I (\chref{ch:equilibrium}, p\(K_a\)) decide its charge at any pH. Amino acids
+are joined by amide (peptide) bonds, and the hydrogen bonding of Volume~I (\chref{ch:bonding}) folds the
+chains into working proteins and enzymes. The third part, on nucleic acids, shows how the same hydrogen
+bonds pair the bases of DNA, and ends with two families defined by what they do rather than by their
+structure: vitamins and hormones. Polymers in general follow in \chref{ch:polymers}; starch, cellulose,
+proteins and nucleic acids are the natural ones.
+\end{motivbox}
 
 \section{Carbohydrates}\label{sec:bio-part-carbohydrates}
 
+Carbohydrates are the most abundant organic compounds on Earth. Plants make them from carbon dioxide and
+water by photosynthesis and store the energy of sunlight in them; animals burn them back to carbon dioxide
+and water to release that energy, and build them into cell walls (cellulose in plants) and energy stores
+(starch, glycogen). Ribose and deoxyribose form the backbones of RNA and DNA. We start by sorting them, and
+then look closely at the most important one, glucose.
+
 \subsection{Classification}\label{sec:bio-classification}
 
-Carbohydrates are polyhydroxy aldehydes or ketones, or compounds that give them on hydrolysis. Many have the
-formula \(\mathrm{C_x(H_2O)_y}\), hence the old name ``hydrates of carbon'' --- though deoxyribose,
-\(\mathrm{C_5H_{10}O_4}\), breaks the pattern and ethanoic acid, \(\mathrm{C_2(H_2O)_2}\), fits it without
-being a carbohydrate. They are classified by their behaviour on hydrolysis:
+Early analyses showed that many of these compounds have the formula \(\mathrm{C_x(H_2O)_y}\): glucose is
+\(\mathrm{C_6H_{12}O_6} = \mathrm{C_6(H_2O)_6}\), sucrose \(\mathrm{C_{12}H_{22}O_{11}}\). Hence the old name
+``hydrates of carbon''. The name stuck but the idea is wrong: the hydrogen and oxygen are not present as
+water, deoxyribose (\(\mathrm{C_5H_{10}O_4}\)) is a carbohydrate that breaks the pattern, and ethanoic acid
+(\(\mathrm{C_2H_4O_2} = \mathrm{C_2(H_2O)_2}\)) and methanal (\(\mathrm{CH_2O}\)) fit it without being
+carbohydrates. A definition by functional groups works better.
 
+\begin{defbox}{Carbohydrate}
+A \textbf{carbohydrate} is an optically active polyhydroxy aldehyde or polyhydroxy ketone, or a compound that
+gives one on hydrolysis. Carbohydrates are classified by their behaviour on hydrolysis:
 \begin{itemize}
 \tightlist
 \item
-  \textbf{Monosaccharides} cannot be hydrolysed further: glucose, fructose, ribose. Those with an aldehyde
-  group are \textbf{aldoses}, those with a ketone group \textbf{ketoses}; the number of carbons is given by
-  \emph{-triose}, \emph{-tetrose}, \emph{-pentose}, \emph{-hexose}. Glucose is an aldohexose, fructose a
-  ketohexose.
+  \textbf{Monosaccharides} cannot be hydrolysed into simpler sugars: glucose, fructose, ribose. Those with an
+  aldehyde group are \textbf{aldoses}, those with a ketone group \textbf{ketoses}; the number of carbons is
+  shown by \emph{-triose}, \emph{-tetrose}, \emph{-pentose}, \emph{-hexose}. Glucose is an aldohexose,
+  fructose a ketohexose, ribose an aldopentose.
 \item
-  \textbf{Oligosaccharides} give two to ten monosaccharide units on hydrolysis; the most important are
-  \textbf{disaccharides} (sucrose, maltose, lactose).
+  \textbf{Oligosaccharides} give two to ten monosaccharide units on hydrolysis; the most important are the
+  \textbf{disaccharides} (sucrose, maltose, lactose), which give two.
 \item
   \textbf{Polysaccharides} give a large number of units: starch, cellulose, glycogen.
 \end{itemize}
+\end{defbox}
 
-Sweet, crystalline, water-soluble carbohydrates (mono- and disaccharides) are called \textbf{sugars}.
-Carbohydrates that reduce Tollens' reagent and Fehling's solution are \textbf{reducing sugars}: all
-monosaccharides, and disaccharides in which the hemiacetal carbon of at least one unit is free.
+Sweet, crystalline, water-soluble carbohydrates (the mono- and disaccharides) are called \textbf{sugars};
+polysaccharides are tasteless and are called non-sugars. The many --OH groups explain the solubility: each
+forms hydrogen bonds to water (Volume~I, \chref{ch:bonding}). Carbohydrates are also divided into
+\textbf{reducing} and \textbf{non-reducing sugars} according to whether they reduce Tollens' reagent and
+Fehling's solution; why some do and some do not needs the ring structure, and is explained in
+Section~\ref{sec:bio-reducing-sugars}.
 
-\subsection{Glucose: the open-chain structure}\label{sec:bio-glucose-open-chain}
+\begin{exbox}{Classifying carbohydrates}\label{ex:bio-classify}
+Classify each: (a) glucose, \(\mathrm{OHC(CHOH)_4CH_2OH}\); (b) fructose,
+\(\mathrm{HOCH_2CO(CHOH)_3CH_2OH}\); (c) ribose, \(\mathrm{OHC(CHOH)_3CH_2OH}\); (d) sucrose, which
+hydrolyses to glucose and fructose; (e) starch.
 
-Glucose, \(\mathrm{C_6H_{12}O_6}\), the most abundant organic compound on Earth (as cellulose and starch),
-was given its open-chain structure by Emil Fischer through a set of reactions, each of which reveals one
-feature:
+\emph{Method.} First ask whether the compound hydrolyses, and into how many units. For a monosaccharide,
+find the carbonyl group (CHO at the end of the chain is an aldehyde; C=O inside the chain is a ketone), then
+count the carbons.
 
-\begin{center}\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}@{}}\toprule
-Reaction & Product & What it shows \\
+(a) Six carbons, CHO: an \textbf{aldohexose}. (b) Six carbons, C=O at C2: a \textbf{ketohexose}. (c) Five
+carbons, CHO: an \textbf{aldopentose}. (d) Two units: a \textbf{disaccharide}. (e) Thousands of glucose
+units: a \textbf{polysaccharide}. Note that (a) and (b) are isomers, \(\mathrm{C_6H_{12}O_6}\), that differ in
+the position of the carbonyl group (functional-group isomers, \chref{ch:isomerism}).
+\end{exbox}
+
+\begin{misconception}
+``A carbohydrate is anything with the formula \(\mathrm{C_x(H_2O)_y}\).'' The formula is a historical
+accident, not a definition. Methanal, ethanoic acid and lactic acid (\(\mathrm{C_3H_6O_3}\)) fit it and are not
+carbohydrates; deoxyribose and rhamnose do not fit it and are. Decide from the functional groups: several
+--OH groups plus an aldehyde or ketone group (or a structure that gives one on hydrolysis).
+\end{misconception}
+
+\subsection{Glucose: preparation and the open-chain structure}\label{sec:bio-glucose-open-chain}
+
+Glucose, \(\mathrm{C_6H_{12}O_6}\), occurs free in sweet fruits and honey, and combined in sucrose, starch
+and cellulose. It is prepared in two ways:
+\begin{itemize}
+\tightlist
+\item
+  \textbf{From sucrose}, by boiling with dilute HCl or \(\mathrm{H_2SO_4}\) in alcoholic solution, which
+  hydrolyses it to equal amounts of glucose and fructose:
+  \[\mathrm{C_{12}H_{22}O_{11} + H_2O \xrightarrow{H^+} C_6H_{12}O_6\ (glucose) + C_6H_{12}O_6\ (fructose)}\]
+\item
+  \textbf{From starch}, commercially, by boiling with dilute \(\mathrm{H_2SO_4}\) at 393 K under a pressure of
+  2--3 atm: \(\mathrm{(C_6H_{10}O_5)_n + n\,H_2O \xrightarrow{H^+} n\,C_6H_{12}O_6}\).
+\end{itemize}
+
+What is the structure of the molecule? Emil Fischer answered this in the 1880s and 1890s with a set of
+reactions, each of which reveals one feature (Table~\ref{tab:bio-glucose-evidence}).
+
+\begin{tablebox}{Reactions that prove the open-chain structure of glucose}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.44\linewidth}@{}}\toprule
+Reaction & Product & What it shows, and why \\
 \midrule
-prolonged heating with HI & hexane & six carbons in an unbranched chain \\
-\(\mathrm{NH_2OH}\); HCN & oxime; cyanohydrin & a carbonyl group \\
-bromine water (mild oxidant) & gluconic acid, a six-carbon acid & the carbonyl is an \emph{aldehyde} (oxidised without losing carbon) \\
-ethanoic anhydride & glucose pentaethanoate & five --OH groups, on different carbons (glucose is stable) \\
-nitric acid (strong oxidant) & saccharic acid, a dicarboxylic acid & a primary --CH\(_2\)OH at the other end \\
+prolonged heating with HI & \emph{n}-hexane & HI reduces every --OH and the C=O to C--H, leaving the bare carbon skeleton: six carbons in an \textbf{unbranched chain} \\
+\(\mathrm{NH_2OH}\); HCN & oxime; cyanohydrin & both are additions to C=O (\chref{ch:carbonyl}): a \textbf{carbonyl group} is present \\
+bromine water (mild oxidant) & gluconic acid, \(\mathrm{HOCH_2(CHOH)_4COOH}\) & the carbonyl is oxidised to COOH \emph{without losing a carbon}: only an aldehyde can do that, so the carbonyl is an \textbf{aldehyde} at C1 \\
+ethanoic anhydride & glucose pentaethanoate & five --OH groups are acetylated; the compound is stable, so they are on \textbf{five different carbons} (two --OH on one carbon would lose water) \\
+nitric acid (strong oxidant) & saccharic acid, \(\mathrm{HOOC(CHOH)_4COOH}\) & gluconic acid gives the same dicarboxylic acid: the other end of the chain is a \textbf{primary alcohol}, \(\mathrm{{-}CH_2OH}\) \\
 \bottomrule
-\end{tabular}
-\end{center}
+\end{tabular}\label{tab:bio-glucose-evidence}
+\end{tablebox}
 
-Glucose therefore has the open-chain structure \(\mathrm{OHC{-}(CHOH)_4{-}CH_2OH}\), with four stereocentres
-(C2--C5). Of the \(2^4 = 16\) stereoisomers, natural glucose is the one shown in Figure 11.1, called
-D-(+)-glucose: ``D'' because the --OH on C5, the stereocentre furthest from the aldehyde, points right in
-the Fischer projection, like that of D-glyceraldehyde (\chref{ch:isomerism}).
+Putting the pieces together, glucose is \(\mathrm{OHC{-}CHOH{-}CHOH{-}CHOH{-}CHOH{-}CH_2OH}\), that is,
+\(\mathrm{OHC(CHOH)_4CH_2OH}\), 2,3,4,5,6-pentahydroxyhexanal. Its reduction confirms the chain: sodium
+borohydride (\(\mathrm{NaBH_4}\)) or hydrogen over nickel reduces the CHO to \(\mathrm{CH_2OH}\), giving the
+hexahydric alcohol sorbitol (glucitol), \(\mathrm{HOCH_2(CHOH)_4CH_2OH}\), used as a sweetener.
+
+\textbf{Configuration.} C2, C3, C4 and C5 each carry four different groups, so open-chain glucose has four
+stereocentres and \(2^4 = 16\) stereoisomers (\chref{ch:isomerism},
+Section~\ref{sec:isomer-more-than-one}). Natural glucose is one of them, drawn in Fischer projection in
+Figure~\ref{fig:bio-fischer-sugars}: the carbon chain vertical with C1 (the most oxidised carbon) at the top,
+horizontal bonds pointing towards the viewer (\chref{ch:isomerism},
+Section~\ref{sec:isomer-naming-configurations-r}). It is called D-(+)-glucose. The ``D'' is a statement
+about configuration: the --OH on C5, the stereocentre furthest from C1, points to the right, as the --OH on C2
+of D-glyceraldehyde does. The ``(+)'' is a separate, measured fact: the solution rotates plane-polarised light
+clockwise. Of the 16 stereoisomers, 8 are D sugars and 8 are their mirror images, the L sugars. Two sugars
+that differ in configuration at only one stereocentre are called \textbf{epimers}: D-galactose, the C4 epimer
+of glucose, has its C4 --OH on the left; D-mannose, the C2 epimer, has its C2 --OH on the left.
 
 \begin{figure}[htbp]
 \centering
-\figinput{bio_glucose_open_chain}
-\figcaption{fig:bio-glucose-open-chain}{Glucose in its open-chain and cyclic forms. In the Haworth projection the ring is viewed edge-on, with the thick edge towards the viewer. Groups on the right of the Fischer projection point down in the Haworth ring. In the α anomer the new --OH at C1 (red) is on the opposite face to the \ce{CH2OH} group; in the β anomer it is on the same face.}
+\tikzfig{bio_fischer_sugars}
+\figcaption{fig:bio-fischer-sugars}{Fischer projections of D-glyceraldehyde, D-glucose and D-fructose, with the carbons numbered from the end nearer the carbonyl group. The --OH on the lowest stereocentre (red) is on the right in all three, which is what makes them D. The sign of rotation is independent of D/L: D-glucose is (+), D-fructose is ($-$).}
 \end{figure}
+
+\begin{misconception}
+``D means dextrorotatory and L means laevorotatory.'' D and L describe the arrangement of groups (which side
+the --OH on the lowest stereocentre is on in the Fischer projection); (+) and ($-$) describe the measured
+rotation. The two are independent: D-glucose is (+) but D-fructose is ($-$). That is why the full names
+carry both, D-(+)-glucose and D-($-$)-fructose. Small d and l are an obsolete way of writing (+) and ($-$);
+do not confuse them with D and L.
+\end{misconception}
+
+\begin{exbox}{What glucose gives with common reagents}\label{ex:bio-glucose-reactions}
+Write the product of D-glucose with (a) bromine water; (b) concentrated nitric acid; (c) \(\mathrm{NaBH_4}\);
+(d) HI on prolonged heating; (e) excess ethanoic anhydride. State which products still have stereocentres.
+
+\emph{Reasoning.} Decide which group each reagent attacks: mild oxidants attack only the CHO, strong ones the
+CHO and the primary \(\mathrm{CH_2OH}\); reducing agents attack the CHO; HI removes all oxygen; anhydrides
+acetylate every --OH.
+
+(a) Gluconic acid, \(\mathrm{HOCH_2(CHOH)_4COOH}\). (b) Saccharic (glucaric) acid,
+\(\mathrm{HOOC(CHOH)_4COOH}\). (c) Sorbitol, \(\mathrm{HOCH_2(CHOH)_4CH_2OH}\). (d) \emph{n}-Hexane,
+\(\mathrm{CH_3(CH_2)_4CH_3}\). (e) The pentaethanoate, \(\mathrm{OHC(CHOCOCH_3)_4CH_2OCOCH_3}\). Products
+(a), (b), (c) and (e) keep the four stereocentres C2--C5, because none of the reactions touches the C--H and
+C--O bonds there; hexane has none. All six carbons survive in every case: none of these reagents breaks a
+C--C bond.
+\end{exbox}
 
 \subsection{Glucose: the cyclic structure and mutarotation}\label{sec:bio-glucose-cyclic-structure}
 
-The open-chain structure failed to explain several observations. Glucose does not give Schiff's test for
-aldehydes and does not form a bisulphite addition compound; its pentaethanoate does not react with
-hydroxylamine (so it has no free --CHO); and glucose exists in two crystalline forms with different specific
-rotations, \(+112^\circ\) and \(+18.7^\circ\). When either form is dissolved in water, its rotation changes
-slowly until it reaches the same equilibrium value, \(+52.7^\circ\) --- a phenomenon called
-\textbf{mutarotation}.
+The open-chain structure explains the reactions of Table~\ref{tab:bio-glucose-evidence}, but it fails to
+explain four observations:
+\begin{enumerate}
+\tightlist
+\item
+  Glucose does not give Schiff's test for aldehydes, and does not form a hydrogensulphite (bisulphite)
+  addition compound, although a free aldehyde does both readily.
+\item
+  The pentaethanoate does not react with hydroxylamine, so in the pentaethanoate there is no free --CHO at
+  all.
+\item
+  Glucose crystallises in two forms with different melting points and different specific rotations,
+  \(+112^\circ\) (from cold ethanol) and \(+18.7^\circ\) (from hot water). The open chain has only one
+  structure for a given configuration, so it cannot account for two.
+\item
+  When either form is dissolved in water, its specific rotation changes slowly until it reaches the same
+  equilibrium value, \(+52.7^\circ\). This change of rotation with time is called \textbf{mutarotation}.
+\end{enumerate}
 
-The explanation is an \textbf{intramolecular hemiacetal}
-(\chref{ch:carbonyl}, Section~\ref{sec:carbonyl-addition-hcn-bisulphite}). The --OH on C5 adds to the C1
-aldehyde group, closing a six-membered ring of five carbons and one oxygen, called a \textbf{pyranose} ring
-after the heterocycle pyran. C1 becomes a new stereocentre, the \textbf{anomeric carbon}, and two
-diastereomers, called \textbf{anomers}, result: α-D-glucose (\(+112^\circ\)) and β-D-glucose
-(\(+18.7^\circ\)). In water each ring opens to the tiny amount of open chain and recloses, interconverting
-the anomers until the equilibrium mixture (about 36\% α, 64\% β, with less than 0.02\% open chain) is
-reached:
+Each failure says the same thing: in glucose itself the aldehyde group is mostly not there, yet it can be
+regenerated (glucose \emph{is} oxidised by bromine water and \emph{does} form an oxime). That is the behaviour
+of a \textbf{hemiacetal}. In \chref{ch:carbonyl} (Section~\ref{sec:carbonyl-addition-hcn-bisulphite}) an
+alcohol adds to an aldehyde to give a hemiacetal, a carbon carrying both an --OH and an --OR group, in an
+equilibrium that can run back to the aldehyde. Glucose carries its own alcohol groups, so it can do this
+\emph{intramolecularly}. The --OH on C5 adds to the C1 aldehyde group, closing a six-membered ring of five
+carbons and one oxygen. Why C5 and not another --OH? A six-membered ring can adopt a strain-free chair
+(\chref{ch:isomerism}), and C5 is the carbon whose --OH can reach C1 to make one; a C4 --OH would give a
+five-membered ring, which glucose forms only in traces. The ring is called a \textbf{pyranose} ring, after
+the six-membered heterocycle pyran, and the cyclic glucose is glucopyranose.
+
+\begin{defbox}{Anomeric carbon and anomers}
+When the ring closes, C1 changes from a flat CHO carbon into a tetrahedral carbon carrying four different
+groups (H, OH, the ring O and C2): a new stereocentre, called the \textbf{anomeric carbon}. The --OH can end
+up on either face, giving two diastereomers that differ \emph{only} in the configuration at the anomeric
+carbon. Such a pair are called \textbf{anomers}: α-D-glucopyranose (\(+112^\circ\)) and β-D-glucopyranose
+(\(+18.7^\circ\)). In the Haworth projection of a D sugar, the anomeric --OH of the α anomer is on the
+opposite face of the ring to the \(\mathrm{CH_2OH}\) group (C6), and that of the β anomer on the same face.
+\end{defbox}
+
+Anomers are a special case of epimers (they differ at one stereocentre, C1) and, like all diastereomers, have
+different physical properties: different melting points, solubilities and specific rotations. To draw the
+rings we use the \textbf{Haworth projection}, a flat hexagon seen almost edge-on, with the ring oxygen at the
+back right and the thick edge towards the viewer; each ring carbon carries one group above and one below the
+ring.
+
+\begin{methodbox}{From Fischer projection to Haworth projection (D-hexoses)}
+\stepn{1} Draw the ring with the ring O at the back right and C1 on the right; number the carbons clockwise,
+C1 to C5.
+\stepn{2} Every group on the \emph{right} of the Fischer projection goes \emph{down} in the Haworth
+projection; every group on the \emph{left} goes \emph{up}.
+\stepn{3} In a D sugar the C5 --OH is the one used to make the ring, so C6 (the \(\mathrm{CH_2OH}\)) goes
+\emph{up}.
+\stepn{4} Put the anomeric --OH \emph{down} for α (opposite to the \(\mathrm{CH_2OH}\)) or \emph{up} for β
+(same side), and H on the other face.
+\end{methodbox}
+
+Applying the method to D-glucose (C2 --OH right, C3 left, C4 right) gives the two rings of
+Figure~\ref{fig:bio-glucose-anomers}: --OH down at C2, up at C3, down at C4, with C6 up.
+
+\begin{figure}[htbp]
+\centering
+\figinput{bio_glucose_anomers}
+\figcaption{fig:bio-glucose-anomers}{The two anomers of D-glucose interconvert through the open chain. Groups on the right of the Fischer projection (centre) point down in the Haworth rings. The rings differ only at the anomeric carbon C1 (red): in α the --OH is on the opposite face to C6 ($\mathrm{CH_2OH}$), in β on the same face. In water the open chain is present to less than 0.02\%, but because it is constantly re-formed it lets glucose react as an aldehyde.}
+\end{figure}
+
+Mutarotation is now clear. In water each ring opens to the tiny amount of open chain and closes again. When
+it closes, the C5 oxygen can attack either face of the flat C=O, giving α or β. Starting from pure α (or pure
+β), the two anomers therefore interconvert until their rates of formation balance and an equilibrium mixture
+is reached, whose rotation, \(+52.7^\circ\), is the same whichever form you start from
+(Figure~\ref{fig:bio-mutarotation-glucose-both}). Mutarotation is catalysed by both acids and bases, which
+speed up the ring opening.
+
+\begin{exbox}{The composition of glucose at equilibrium}\label{ex:bio-mutarotation}
+Use the specific rotations of α-D-glucose (\(+112^\circ\)), β-D-glucose (\(+18.7^\circ\)) and the
+equilibrium mixture (\(+52.7^\circ\)) to find the percentage of each anomer at equilibrium. Ignore the open
+chain.
+
+\emph{Reasoning.} Optical rotation is additive: each anomer rotates the light in proportion to its
+concentration. The specific rotation of a mixture is therefore the average of the two values, weighted by the
+mass fraction of each. The anomers have the same molar mass, so mass fraction equals mole fraction. Let the
+fraction of α be \(x\):
+\[
+112x + 18.7(1-x) = 52.7 \quad\Longrightarrow\quad x = \frac{52.7-18.7}{112-18.7} = \frac{34.0}{93.3} = 0.364 .
+\]
+The equilibrium mixture is about \textbf{36\% α and 64\% β}, roughly one-third α and two-thirds β. (The open
+chain, under 0.02\%, is far too little to change this.)
+\ans{36.4\% α, 63.6\% β}
+\end{exbox}
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{bio_mutarotation_glucose_both}
-\figcaption{fig:bio-mutarotation-glucose-both}{Mutarotation of glucose. Both anomers approach the same equilibrium rotation, which corresponds to about one-third α and two-thirds β. The β anomer predominates because all its large groups, including the anomeric --OH, can be equatorial in the chair conformation (\chref{ch:isomerism}).}
+\figcaption{fig:bio-mutarotation-glucose-both}{Mutarotation of glucose (schematic time scale). A freshly made solution of either anomer changes its rotation until both reach $+52.7^\circ$, the rotation of the equilibrium mixture of 36\% α and 64\% β (Example~\ref{ex:bio-mutarotation}). The β anomer predominates because in its chair conformation every large group, the anomeric --OH included, can be equatorial (\chref{ch:isomerism}); in α the anomeric --OH must be axial.}
 \end{figure}
 
-\textbf{Fructose}, \(\mathrm{C_6H_{12}O_6}\), the sweetest natural sugar, is a ketohexose with its C=O at
-C2. In solution its C5 --OH adds to the C2 ketone, giving a five-membered \textbf{furanose} ring. It is
-laevorotatory, \([\alpha]_D = -92.4^\circ\), so it is also called laevulose.
+\textbf{Glycosides.} With methanol and dry HCl, the anomeric --OH of glucose is replaced by --OCH\(_3\),
+giving methyl α- and β-D-glucopyranoside. This is the second step of acetal formation in \chref{ch:carbonyl}:
+the hemiacetal carbon becomes an \textbf{acetal} carbon, carrying two --OR groups. An acetal does not open in
+neutral or basic water, so methyl glucosides do not mutarotate and do not reduce Tollens' reagent. The same
+acetal link, made with an --OH of a second sugar instead of methanol, joins the units of disaccharides and
+polysaccharides (Section~\ref{sec:bio-disaccharides-glycosidic-link}).
+
+\begin{misconception}
+``α- and β-D-glucose are enantiomers, and mutarotation is racemisation.'' They are not mirror images: they
+differ at C1 only, while C2--C5 keep the same configuration, so they are diastereomers (anomers). Both are
+dextrorotatory, with different values, and the equilibrium mixture is still strongly dextrorotatory
+(\(+52.7^\circ\)), not optically inactive. The enantiomer of α-D-glucose is α-L-glucose, with \emph{every}
+stereocentre inverted.
+\end{misconception}
+
+The ring model has its limits too. The Haworth projection draws a flat ring, but the real ring is a chair;
+and the equilibrium in water also contains traces of five-membered (furanose) rings. For the questions in this
+book (which face a group is on, which sugars reduce, which links enzymes can cut) the Haworth picture is
+enough.
+
+\subsection{Fructose}\label{sec:bio-fructose}
+
+\textbf{Fructose}, \(\mathrm{C_6H_{12}O_6}\), the sweetest natural sugar, is an isomer of glucose: a
+ketohexose with its C=O at C2 (Figure~\ref{fig:bio-fischer-sugars}). Its open-chain structure was shown by
+the same kind of evidence as for glucose: reduction with HI gives \emph{n}-hexane (straight C6 chain), it forms
+an oxime and a cyanohydrin (C=O), and it gives a pentaethanoate (five --OH groups). Below C2 its configuration
+is the same as that of glucose: C3 --OH left, C4 and C5 --OH right. It is a D sugar because its C5 --OH is on
+the right, but it is laevorotatory, \([\alpha]_\mathrm{D} = -92.4^\circ\) (equilibrium mixture), so it was
+once called laevulose.
+
+Like glucose, fructose forms a cyclic hemiacetal (strictly, from a ketone, a hemiketal). The C5 --OH adds to
+the C2 ketone. Because the carbonyl is at C2, a C5 oxygen closes a \emph{five}-membered ring of four carbons
+and one oxygen, called a \textbf{furanose} ring after the heterocycle furan. C2 becomes the anomeric carbon,
+giving α- and β-D-fructofuranose (Figure~\ref{fig:bio-fructose-furanose}). (Free fructose in solution is
+mostly a six-membered pyranose ring formed from the C6 --OH, but in sucrose, the form that matters for
+examinations, it is a furanose.)
+
+\begin{figure}[htbp]
+\centering
+\figinput{bio_fructose_furanose}
+\figcaption{fig:bio-fructose-furanose}{The furanose forms of D-fructose. The C5 --OH adds to the C2 ketone, giving a five-membered ring; C2 becomes the anomeric carbon (red --OH) and carries C1 as a $\mathrm{CH_2OH}$ group. The rule of Fischer right = Haworth down still holds: C3 --OH (left) is up, C4 --OH (right) is down. In β the anomeric --OH is on the same face as C6, in α on the opposite face. β-D-Fructofuranose is the unit found in sucrose.}
+\end{figure}
+
+\begin{misconception}
+``Fructose is a ketone, so it cannot reduce Tollens' reagent or Fehling's solution.'' Fructose is a
+\emph{reducing} sugar. Tollens' and Fehling's reagents are alkaline, and in base fructose, an α-hydroxy
+ketone, isomerises through an enediol (the keto--enol tautomerism of \chref{ch:isomerism}) into the aldoses
+glucose and mannose, which are then oxidised. Simple ketones such as propanone do not do this. The test
+therefore distinguishes free aldehydes and α-hydroxy ketones from ordinary ketones, not aldoses from ketoses.
+\end{misconception}
+
+\subsection{Reducing and non-reducing sugars}\label{sec:bio-reducing-sugars}
+
+Tollens' reagent (ammoniacal silver nitrate) and Fehling's solution (copper(II) in alkaline tartrate) are mild
+oxidising agents that oxidise an aldehyde group to a carboxylate and are themselves reduced, to a silver mirror
+and to red-brown \(\mathrm{Cu_2O}\) (\chref{ch:carbonyl}, Section~\ref{sec:carbonyl-oxidation-tests-distinguish}).
+Glucose gives both tests even though less than 0.02\% of it is in the aldehyde form at any instant. The reason
+is Le Chatelier's principle (Volume~I, \chref{ch:equilibrium}): as the reagent removes the open chain by
+oxidising it, more ring opens to replace it, until all the glucose has reacted.
+
+\begin{ideabox}{A free hemiacetal makes a reducing sugar}
+A sugar is \textbf{reducing} if it has at least one free hemiacetal (or hemiketal) carbon, an anomeric carbon
+still carrying --OH, because that ring can open to a free carbonyl group. A sugar in which every anomeric
+carbon is tied up in an acetal (glycosidic) link cannot open and is \textbf{non-reducing}. Every
+monosaccharide is reducing (glucose and galactose as aldoses, fructose by isomerisation in base); a
+disaccharide is reducing if one of its anomeric carbons is still free. The same free hemiacetal is what lets a
+sugar mutarotate, so the two properties go together.
+\end{ideabox}
 
 \subsection{Disaccharides: the glycosidic link}\label{sec:bio-disaccharides-glycosidic-link}
 
-When the anomeric --OH of one monosaccharide condenses with an --OH of another, water is lost and an acetal
-linkage forms, called a \textbf{glycosidic linkage}. The glycosidic carbon is no longer a hemiacetal, so it
-cannot open to an aldehyde; a disaccharide is a reducing sugar only if one of its anomeric carbons is still
-free.
+Two monosaccharides combine when the anomeric --OH of one condenses with an --OH of the other. Water is lost
+and the anomeric carbon becomes an acetal carbon, joined to the second unit through an oxygen bridge called a
+\textbf{glycosidic linkage}. The link is named by the anomeric configuration of the first unit and the two
+carbons it joins: \textbf{α-1,4} means C1 of an α unit joined through O to C4 of the next. Acids and enzymes
+hydrolyse the link back to the monosaccharides, which is how disaccharides are digested.
 
-\begin{center}\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}@{}}\toprule
+\begin{tablebox}{The three common disaccharides}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}@{}}\toprule
 Disaccharide & Units and linkage & Reducing? & Source \\
 \midrule
-\textbf{sucrose} & α-D-glucose C1 -- β-D-fructose C2 & \textbf{no} (both anomeric carbons used) & cane and beet sugar \\
-\textbf{maltose} & α-D-glucose C1 -- D-glucose C4 (α-1,4) & yes & malt, from starch digestion \\
-\textbf{lactose} & β-D-galactose C1 -- D-glucose C4 (β-1,4) & yes & milk \\
+\textbf{sucrose} & α-D-glucose C1 to β-D-fructose C2 (α1--β2) & \textbf{no}: both anomeric carbons are used in the link & cane and beet sugar \\
+\textbf{maltose} & α-D-glucose C1 to C4 of a second D-glucose (α-1,4) & yes: C1 of the second unit is free & malt; from the digestion of starch \\
+\textbf{lactose} & β-D-galactose C1 to C4 of D-glucose (β-1,4) & yes: C1 of the glucose unit is free & milk \\
 \bottomrule
-\end{tabular}
-\end{center}
+\end{tabular}\label{tab:bio-disaccharides}
+\end{tablebox}
 
-\textbf{Invert sugar.} Sucrose is dextrorotatory (\(+66.5^\circ\)). Hydrolysis by dilute acid or the enzyme
-invertase gives an equimolar mixture of glucose (\(+52.7^\circ\)) and fructose (\(-92.4^\circ\)), which is
-laevorotatory overall (about \(-20^\circ\)). The sign of rotation is \emph{inverted}, so the product is
-called \textbf{invert sugar}. Honey is largely invert sugar, which is why it is sweeter than table sugar.
+Figure~\ref{fig:bio-disaccharides} draws the three. In maltose and lactose only one anomeric carbon is used,
+and the second unit keeps a hemiacetal that can open: both are reducing sugars and both mutarotate. In sucrose
+the link joins the two anomeric carbons to each other, C1 of glucose to C2 of fructose, so neither ring can
+open: sucrose is the commonest \textbf{non-reducing} sugar, and it does not mutarotate.
+
+\begin{figure}[htbp]
+\centering
+\figinput{bio_disaccharides}
+\figcaption{fig:bio-disaccharides}{Haworth structures of maltose, lactose and sucrose, with the glycosidic oxygen in red. To draw a β-1,4 link neatly, the second ring of lactose is drawn turned over (its ring O at the front, so its groups are drawn with up and down exchanged); in sucrose the fructose ring is drawn turned round so that its C2 faces the glucose. A free anomeric carbon (maltose, lactose) makes a reducing sugar; in sucrose none is free.}
+\end{figure}
+
+\textbf{Invert sugar.} Sucrose is dextrorotatory, \([\alpha]_\mathrm{D} = +66.5^\circ\). Hydrolysis by
+dilute acid, or by the enzyme invertase, gives an equimolar mixture of D-glucose (\(+52.7^\circ\)) and
+D-fructose (\(-92.4^\circ\)), which is laevorotatory overall. The sign of rotation is \emph{inverted} during
+the hydrolysis, so the product is called \textbf{invert sugar}, and the enzyme invertase. Honey is largely
+invert sugar; because free fructose is sweeter than sucrose, invert sugar tastes sweeter than the table sugar
+it was made from.
+
+\begin{exbox}{The rotation of invert sugar}\label{ex:bio-invert-sugar}
+Calculate the specific rotation of invert sugar from \([\alpha]_\mathrm{D}\) of glucose (\(+52.7^\circ\)) and
+fructose (\(-92.4^\circ\)), and explain why the sign is inverted.
+
+\emph{Reasoning.} Rotations are additive, and the specific rotation of a mixture is the mass-weighted average
+of its components'. Hydrolysis gives one mole of glucose and one of fructose, which have the same molar mass
+(\(180.2\ \mathrm{g\,mol^{-1}}\)), so equal masses: each has weight one-half.
+\[
+[\alpha]_\mathrm{D}(\text{invert sugar}) = \tfrac12(+52.7^\circ) + \tfrac12(-92.4^\circ) = -19.85^\circ \approx -20^\circ .
+\]
+The laevorotation of fructose is larger in magnitude than the dextrorotation of glucose, so the mixture is
+laevorotatory, while the sucrose it came from was dextrorotatory (\(+66.5^\circ\)). (NCERT quotes \(+52.5^\circ\)
+for glucose, which gives \(-19.95^\circ\): about \(-20^\circ\) either way.)
+\ans{about \(-20^\circ\)}
+\end{exbox}
+
+\begin{misconception}
+``Sucrose is non-reducing because it contains no glucose'', or ``because fructose is a ketone.'' Sucrose
+contains a glucose unit, and free fructose \emph{is} reducing. Sucrose is non-reducing because its glycosidic
+link uses \emph{both} anomeric carbons (C1 of glucose and C2 of fructose), so neither unit has a hemiacetal
+that can open. Hydrolyse the sucrose and the products, glucose and fructose, reduce Fehling's solution at once.
+\end{misconception}
 
 \subsection{Polysaccharides}\label{sec:bio-polysaccharides}
 
-\textbf{Starch}, the energy store of plants, is a polymer of α-D-glucose. It has two components:
-\textbf{amylose} (15--20\%), a linear chain of several thousand glucose units joined by α-1,4 links, soluble
-in water and giving a blue-black colour with iodine (iodine molecules thread into its helical coil); and
-\textbf{amylopectin} (80--85\%), branched by additional α-1,6 links every 20--25 units, insoluble in water.
+Polysaccharides are long chains of monosaccharide units joined by glycosidic links. They serve two purposes,
+storing energy and building structures, and which purpose a polysaccharide serves is decided by one
+stereochemical detail: whether its links are α or β (Figure~\ref{fig:bio-polysaccharides}).
 
-\textbf{Cellulose}, the structural material of plant cell walls and the most abundant organic compound on
-Earth, is a linear polymer of β-D-glucose with β-1,4 links. The β linkage makes the chain straight, so
-neighbouring chains lie side by side and are linked by many hydrogen bonds into strong fibres. Humans lack
-the enzyme to break β-glycosidic links and cannot digest cellulose, although cattle, whose gut bacteria can,
-live on it.
+\textbf{Starch}, the energy store of plants and the main carbohydrate of our diet (cereals, potatoes, rice), is
+a polymer of α-D-glucose. It has two components:
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Amylose} (15--20\% of starch): a linear chain of several hundred to several thousand glucose units
+  joined only by α-1,4 links. The α link puts a kink at every unit, so the chain coils into a helix. It is
+  soluble in water and gives a deep blue-black colour with iodine, because iodine molecules (as
+  polyiodide chains) thread into the helix; this is the iodine test for starch.
+\item
+  \textbf{Amylopectin} (80--85\%): α-1,4 chains with an additional α-1,6 branch about every 20--25 units,
+  where C1 of one chain is joined to the \(\mathrm{CH_2OH}\) (C6) of a glucose unit in another. It is
+  insoluble in water.
+\end{itemize}
 
-\textbf{Glycogen}, the animal energy store in liver and muscle (``animal starch''), resembles amylopectin
-but is even more highly branched, which gives many chain ends from which glucose can be released rapidly.
+\textbf{Glycogen}, the energy store of animals (in liver and muscle, hence ``animal starch''), resembles
+amylopectin but is even more highly branched. Enzymes release glucose from the chain ends, and a highly
+branched molecule has many ends, so glucose can be released quickly when it is needed.
+
+\textbf{Cellulose}, the structural material of plant cell walls, is the most abundant organic compound on
+Earth. It is a linear polymer of β-D-glucose with β-1,4 links. In a β-1,4 chain each unit is turned over
+relative to the last, which makes the chain straight. Straight chains lie side by side, and the many --OH
+groups on neighbouring chains form hydrogen bonds between them, binding the chains into strong, insoluble
+fibres. Humans lack an enzyme that can hydrolyse β-glycosidic links, so we cannot digest cellulose (it passes
+through as dietary fibre); cattle and termites can live on it because microorganisms in their gut make the
+necessary enzyme.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bio_polysaccharides}
+\figcaption{fig:bio-polysaccharides}{How the glucose units (hexagons) are linked in the polysaccharides. Amylose is a single α-1,4 chain; amylopectin and glycogen add α-1,6 branches; cellulose is a straight β-1,4 chain in which alternate units are turned over (the short ticks mark their C6 groups), and neighbouring chains are hydrogen-bonded into fibres.}
+\end{figure}
 
 \begin{connection}
-
-One stereochemical detail --- whether the oxygen bridge at C1 points down (α) or up (β) --- separates food
-from timber. Starch's α-links coil the chain into a helix that enzymes in saliva and the gut can grip and
-cut; cellulose's β-links make flat ribbons that pack into fibres too regular for our enzymes to attack.
-Cotton is almost pure cellulose, and paper, rayon and cellulose acetate are all made from it.
-
+One stereochemical detail, whether the oxygen bridge at C1 points down (α) or up (β), separates food from
+timber. Starch's α-links coil the chain into a helix that enzymes in saliva and the gut (amylases) can grip and
+cut; cellulose's β-links make flat ribbons that pack into fibres our enzymes cannot attack. Cotton is almost
+pure cellulose, and paper, rayon and cellulose acetate are all made from it.
 \end{connection}
 
 \section{Proteins}\label{sec:bio-part-proteins}
 
+Proteins do most of the work in a cell. Enzymes catalyse its reactions; haemoglobin carries oxygen; keratin
+and collagen make hair, skin and tendons; antibodies fight infection; insulin carries signals. All of them are
+polymers built from the same twenty amino acids, so we start with these, and with the acid--base chemistry
+that decides their charge.
+
 \subsection{Amino acids}\label{sec:bio-amino-acids}
 
-Proteins are polymers of \textbf{α-amino acids}, molecules with an amino group and a carboxyl group on the
-same (α) carbon: \(\mathrm{H_2N{-}CH(R){-}COOH}\). Twenty different R groups (side chains) occur in human
-proteins, ranging from H (glycine) and \(\mathrm{CH_3}\) (alanine) to acidic, basic, sulphur-containing and
-aromatic groups. Ten of them cannot be made in the human body in sufficient amounts and must come from food:
-these are the \textbf{essential amino acids} (valine, leucine, isoleucine, phenylalanine, tryptophan,
-threonine, methionine, lysine, histidine and arginine); the others are \textbf{non-essential}.
+Proteins are polymers of \textbf{α-amino acids}: molecules with an amino group and a carboxyl group on the same
+carbon, the α-carbon (the carbon next to the COOH), \(\mathrm{H_2N{-}CH(R){-}COOH}\). Twenty different R groups
+(side chains) occur in human proteins (Table~\ref{tab:bio-amino-acids}). They range from H (glycine) and
+\(\mathrm{CH_3}\) (alanine) to groups that are acidic (a second COOH), basic (a second amino group),
+sulphur-containing, hydroxylic or aromatic. Amino acids are classified by their side chain as \textbf{neutral}
+(one amino and one carboxyl group), \textbf{acidic} (more carboxyl than amino groups: aspartic and glutamic
+acids) or \textbf{basic} (more amino groups: lysine, arginine, histidine). Each has a three-letter symbol,
+used to write protein sequences.
 
-All the amino acids except glycine have a stereocentre at the α-carbon, and those in proteins are almost all
-\textbf{L}-amino acids --- with the --NH\(_2\) on the left in the Fischer projection with --COOH at the top
-(\chref{ch:isomerism}).
+\begin{tablebox}{The twenty amino acids of proteins}
+\centering\small
+\begin{tabular}{@{}lllcc@{}}\toprule
+Name & Symbol & Side chain R & Class & Essential \\
+\midrule
+glycine & Gly & \(\mathrm{H}\) & neutral &  \\
+alanine & Ala & \(\mathrm{CH_3{-}}\) & neutral &  \\
+valine & Val & \(\mathrm{(CH_3)_2CH{-}}\) & neutral & * \\
+leucine & Leu & \(\mathrm{(CH_3)_2CHCH_2{-}}\) & neutral & * \\
+isoleucine & Ile & \(\mathrm{CH_3CH_2CH(CH_3){-}}\) & neutral & * \\
+serine & Ser & \(\mathrm{HOCH_2{-}}\) & neutral &  \\
+threonine & Thr & \(\mathrm{CH_3CH(OH){-}}\) & neutral & * \\
+cysteine & Cys & \(\mathrm{HSCH_2{-}}\) & neutral &  \\
+methionine & Met & \(\mathrm{CH_3SCH_2CH_2{-}}\) & neutral & * \\
+phenylalanine & Phe & \(\mathrm{C_6H_5CH_2{-}}\) & neutral & * \\
+tyrosine & Tyr & \(\mathrm{HOC_6H_4CH_2{-}}\) (\emph{p}-) & neutral &  \\
+tryptophan & Trp & indol-3-ylmethyl & neutral & * \\
+proline & Pro & ring: N and C\(\alpha\) joined by \(\mathrm{(CH_2)_3}\) & neutral &  \\
+asparagine & Asn & \(\mathrm{H_2NCOCH_2{-}}\) & neutral &  \\
+glutamine & Gln & \(\mathrm{H_2NCO(CH_2)_2{-}}\) & neutral &  \\
+aspartic acid & Asp & \(\mathrm{HOOCCH_2{-}}\) & acidic &  \\
+glutamic acid & Glu & \(\mathrm{HOOC(CH_2)_2{-}}\) & acidic &  \\
+lysine & Lys & \(\mathrm{H_2N(CH_2)_4{-}}\) & basic & * \\
+arginine & Arg & \(\mathrm{H_2NC({=}NH)NH(CH_2)_3{-}}\) & basic & * \\
+histidine & His & imidazol-4-ylmethyl & basic & * \\
+\bottomrule
+\end{tabular}\label{tab:bio-amino-acids}
 
-\textbf{Zwitterions.} An amino acid carries both an acid and a base, and in water the proton moves from
---COOH to --NH\(_2\), giving a dipolar ion, or \textbf{zwitterion}, \(\mathrm{{}^+H_3N{-}CH(R){-}COO^-}\).
-This explains why amino acids are crystalline solids that melt (with decomposition) above 470 K, are soluble
-in water but insoluble in nonpolar solvents, and behave like salts rather than like typical organic acids or
-amines.
+\smallskip\raggedright * essential amino acid (must come from the diet). Proline is strictly an imino acid:
+its nitrogen carries only one H, because it is part of the ring.
+\end{tablebox}
+
+The body can make some amino acids from others, but not all. The ten it cannot make in sufficient amounts must
+come from food: these are the \textbf{essential amino acids} (valine, leucine, isoleucine, phenylalanine,
+tryptophan, threonine, methionine, lysine, histidine and arginine); the others are \textbf{non-essential}.
+A diet whose proteins lack one essential amino acid leads to deficiency, however much protein it contains.
+
+\textbf{Configuration.} The α-carbon of every amino acid except glycine carries four different groups (H,
+\(\mathrm{NH_2}\), COOH and R), so it is a stereocentre and the amino acid is chiral and optically active;
+glycine, with R = H, has two identical groups and is achiral. The amino acids of proteins are almost all
+\textbf{L}-amino acids: in the Fischer projection with COOH at the top and R at the bottom, the
+\(\mathrm{NH_2}\) is on the left, just as the --OH of L-glyceraldehyde is
+(Figure~\ref{fig:bio-l-amino-acid}). Sugars in nature are mostly D, amino acids mostly L: a fact of biology,
+not a rule of chemistry.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bio_l_amino_acid}
+\figcaption{fig:bio-l-amino-acid}{The L configuration of the amino acids of proteins. With COOH at the top and R at the bottom of the Fischer projection, the amino group is on the left, like the --OH of L-glyceraldehyde. Glycine has two H atoms on its α-carbon, so it has no stereocentre and no D or L form.}
+\end{figure}
+
+\textbf{Zwitterions.} An amino acid carries an acid (COOH) and a base (\(\mathrm{NH_2}\)) in one molecule.
+Which way does the proton go? The carboxyl group of an amino acid is a stronger acid than ethanoic acid
+(p\(K_a\) about 2.3 against 4.76), because the nearby \(\mathrm{{-}NH_3^+}\) group withdraws electrons and
+stabilises the carboxylate (\chref{ch:acids}, Section~\ref{sec:acid-acidity}); the conjugate acid of the
+amino group, \(\mathrm{{-}NH_3^+}\), has p\(K_a\) about 9.6, so the amino group is a base about as strong as an
+alkylamine (\chref{ch:amines}, Section~\ref{sec:amine-basicity}). A proton passes from an acid to a base
+whenever the acid is stronger than the conjugate acid of the base (Volume~I, \chref{ch:equilibrium}): here
+p\(K_a\) 2.3 against 9.6, a factor of about \(10^7\). So in water, and in the crystal, the proton moves from
+the COOH to the \(\mathrm{NH_2}\), giving a dipolar ion called a \textbf{zwitterion} (German for ``hybrid
+ion''), \(\mathrm{{}^+H_3N{-}CH(R){-}COO^-}\).
+
+The zwitterion explains why amino acids behave like salts rather than like typical organic acids or amines.
+They are crystalline solids, held together by strong attractions between the \(\mathrm{NH_3^+}\) of one ion
+and the \(\mathrm{COO^-}\) of the next, so they melt only with decomposition, above about 470 K. They dissolve
+in water, which solvates the charged ends, but not in nonpolar solvents such as benzene. And they are
+\textbf{amphoteric}: the \(\mathrm{COO^-}\) end accepts a proton from an acid, the \(\mathrm{NH_3^+}\) end gives
+one to a base (Figure~\ref{fig:bio-amino-acid-acidic}).
 
 \begin{figure}[htbp]
 \centering
 \figinput{bio_amino_acid_acidic}
-\figcaption{fig:bio-amino-acid-acidic}{An amino acid in acidic, neutral and basic solution. At the \textbf{isoelectric point} (pI) the molecule carries no net charge and does not move in an electric field (pI of glycine $\approx$ 6.0). Separating amino acids and proteins by their charge at a given pH --- electrophoresis --- is a staple of biochemistry and forensic science.}
+\figcaption{fig:bio-amino-acid-acidic}{An amino acid at low, intermediate and high pH. Acid protonates the carboxylate of the zwitterion; base removes a proton from the ammonium group. At the \textbf{isoelectric point} (pI) the zwitterion predominates and the net charge is zero, so the amino acid does not move in an electric field (pI of glycine 5.97). Separating amino acids and proteins by their charge at a given pH (electrophoresis) is a staple of biochemistry and forensic science.}
 \end{figure}
 
-\subsection{Peptides and the levels of protein structure}\label{sec:bio-peptides-levels-protein}
+\begin{defbox}{Isoelectric point}
+The \textbf{isoelectric point}, pI, of an amino acid (or protein) is the pH at which its average net charge is
+zero. Below the pI the cationic form predominates and the molecule moves towards the cathode in an electric
+field; above it the anionic form predominates and it moves towards the anode; at the pI it does not move.
+\end{defbox}
 
-The --COOH of one amino acid and the --NH\(_2\) of another condense, with loss of water, to form an amide
-link, called in biochemistry a \textbf{peptide bond}, --CO--NH--. Two amino acids give a dipeptide, three a
-tripeptide, many a \textbf{polypeptide}; a polypeptide with more than about a hundred residues (or with a
-defined biological function) is a \textbf{protein}. By convention a peptide is written from the free amino
-end (N-terminus) to the free carboxyl end (C-terminus): Gly-Ala means glycine with a free \(\mathrm{NH_2}\)
-joined through its COOH to alanine.
+\begin{derivbox}{The isoelectric point of a neutral amino acid}
+Write the two proton losses of the cation C (\(\mathrm{{}^+H_3NCHRCOOH}\)) to the zwitterion Z and then to
+the anion A (\(\mathrm{H_2NCHRCOO^-}\)), with their acid dissociation constants (Volume~I,
+\chref{ch:equilibrium}):
+\[
+K_{a1} = \frac{[\mathrm{Z}][\mathrm{H^+}]}{[\mathrm{C}]}, \qquad K_{a2} = \frac{[\mathrm{A}][\mathrm{H^+}]}{[\mathrm{Z}]} .
+\]
+Multiplying, \(K_{a1}K_{a2} = [\mathrm{A}][\mathrm{H^+}]^2/[\mathrm{C}]\). The net charge is zero when
+the positive and negative forms are equal, \([\mathrm{C}] = [\mathrm{A}]\); then
+\([\mathrm{H^+}]^2 = K_{a1}K_{a2}\), and taking \(-\log\) of both sides,
+\[
+\mathrm{pI} = \tfrac12\left(\mathrm{p}K_{a1} + \mathrm{p}K_{a2}\right).
+\]
+The result holds for amino acids whose side chain neither gives nor takes a proton. For an acidic amino acid
+the pI is the average of the two p\(K_a\) values of its \emph{carboxyl} groups (it is low, about 2.8 for
+aspartic acid); for a basic one, the average of the two highest (about 9.7 for lysine).
+\end{derivbox}
+
+\begin{exbox}{Glycine at three pH values}\label{ex:bio-glycine-charge}
+Glycine has p\(K_{a1} = 2.34\) (COOH) and p\(K_{a2} = 9.60\) (\(\mathrm{NH_3^+}\)). Find its pI, and describe
+the form present and the direction of migration in an electric field at pH 2.0, 7.4 (blood) and 11.
+
+\emph{Reasoning.} \(\mathrm{pI} = \tfrac12(2.34 + 9.60) = 5.97\). For each pH, compare with the two
+p\(K_a\) values: a group is mostly protonated when the pH is below its p\(K_a\). The ratio of the two forms
+of one group is \(10^{\,\mathrm{p}K_a - \mathrm{pH}}\).
+
+At pH 2.0 (below p\(K_{a1}\)): \([\mathrm{C}]/[\mathrm{Z}] = 10^{2.34-2.0} = 2.2\), so about 69\% is the
+cation \(\mathrm{{}^+H_3NCH_2COOH}\); the net charge is positive and glycine moves towards the
+\textbf{cathode}. At pH 7.4 (between the two p\(K_a\) values): \([\mathrm{A}]/[\mathrm{Z}] = 10^{7.4-9.60} =
+0.006\) and \([\mathrm{C}]/[\mathrm{Z}] = 10^{2.34-7.4} \approx 10^{-5}\), so over 99\% is the zwitterion;
+the net charge is slightly negative (pH above the pI) and glycine moves slowly towards the \textbf{anode}. At
+pH 11 (above p\(K_{a2}\)) the anion \(\mathrm{H_2NCH_2COO^-}\) predominates and glycine moves towards the
+\textbf{anode}.
+\ans{pI 5.97; cathode, (slowly) anode, anode}
+\end{exbox}
+
+\begin{misconception}
+``Solid glycine is \(\mathrm{H_2NCH_2COOH}\), and at the isoelectric point it carries no charges.'' Both the
+crystal and the solution at the pI consist of zwitterions, \(\mathrm{{}^+H_3NCH_2COO^-}\): every molecule
+carries one positive and one negative charge. ``No net charge'' means the charges cancel, not that they are
+absent; that is exactly why amino acids have the high melting points and water solubility of salts.
+\end{misconception}
+
+\subsection{Peptides and the peptide bond}\label{sec:bio-peptides-levels-protein}
+
+The --COOH of one amino acid and the --\(\mathrm{NH_2}\) of another condense, with loss of water, to form an
+amide link, which in biochemistry is called a \textbf{peptide bond}, --CO--NH-- (the amide formation of
+\chref{ch:acids}). Two amino acids give a dipeptide, three a tripeptide, many a \textbf{polypeptide}; a
+polypeptide with more than about a hundred residues (or with a defined biological function) is called a
+\textbf{protein}. A chain of \(n\) residues contains \(n-1\) peptide bonds. By convention a peptide is written
+from the free amino end (\textbf{N-terminus}) to the free carboxyl end (\textbf{C-terminus}): Gly-Ala means
+glycine with a free \(\mathrm{NH_2}\), joined through its COOH to the \(\mathrm{NH_2}\) of alanine, which keeps a
+free COOH (Figure~\ref{fig:bio-peptide-bond}).
 
 \begin{figure}[htbp]
 \centering
-\figinput{bio_dipeptide_because_nitrogen}
-\figcaption{fig:bio-dipeptide-because-nitrogen}{A dipeptide. Because the nitrogen lone pair is delocalised into the C=O (\chref{ch:acids}), the C--N bond has partial double-bond character: the six atoms of the peptide unit lie in one plane and cannot rotate freely about C--N, which restricts the shapes a protein chain can adopt.}
+\figinput{bio_peptide_bond}
+\figcaption{fig:bio-peptide-bond}{Top: glycine and alanine condense to the dipeptide Gly-Ala and water; the new C--N peptide bond is red. Bottom: the two resonance structures of the peptide unit (\chref{ch:electronic}). Because the nitrogen lone pair is delocalised into the C=O, as in every amide (\chref{ch:acids}), the C--N bond has partial double-bond character: the six atoms of the peptide unit lie in one plane, the C=O and N--H point to opposite sides (\emph{trans}), and there is no free rotation about C--N. This restricts the shapes a protein chain can adopt.}
 \end{figure}
 
-Protein structure is described at four levels:
+The planarity of the peptide unit is the first structural fact about proteins. The C--N bond, 132 pm, is
+shorter than a C--N single bond (147 pm) and longer than a C=N double bond (127 pm), as resonance predicts.
+Rotation is possible only about the two bonds to each α-carbon, so a protein chain is a string of rigid flat
+plates hinged at the α-carbons. The C=O and N--H of each plate are ideally placed to form hydrogen bonds with
+other plates, which is the subject of the next section.
+
+\begin{exbox}{Counting and naming peptides}\label{ex:bio-peptides}
+(a) Are Gly-Ala and Ala-Gly the same compound? (b) How many peptide bonds are there in a pentapeptide? (c) How
+many different tripeptides contain one residue each of glycine, alanine and valine? (d) Find the molar mass of
+Gly-Ala (glycine \(75.07\), alanine \(89.09\), water \(18.02\ \mathrm{g\,mol^{-1}}\)).
+
+(a) No. In Gly-Ala the free \(\mathrm{NH_2}\) belongs to glycine and the free COOH to alanine; in Ala-Gly it is
+the other way round. They are structural isomers with different properties: sequence matters. (b) A chain of
+\(n\) residues has \(n - 1\) links: \textbf{4}. (c) Each sequence is an ordering of three different residues:
+\(3! = \mathbf{6}\) (Gly-Ala-Val, Gly-Val-Ala, Ala-Gly-Val, Ala-Val-Gly, Val-Gly-Ala, Val-Ala-Gly). (d) One
+water is lost in forming the bond: \(75.07 + 89.09 - 18.02 = \mathbf{146.14\ g\,mol^{-1}}\).
+\ans{(a) no; (b) 4; (c) 6; (d) 146.1}
+\end{exbox}
+
+\subsection{The levels of protein structure}\label{sec:bio-protein-structure}
+
+A protein is active only when its chain is folded into one particular three-dimensional shape, its
+\textbf{native} state. To describe that shape we work upwards in four levels, each held by different forces
+(Figure~\ref{fig:bio-protein-levels}).
 
 \begin{itemize}
 \tightlist
 \item
-  \textbf{Primary structure}: the sequence of amino acids. A change of a single amino acid can be
-  catastrophic: in sickle-cell anaemia, one glutamic acid in each β chain of haemoglobin is replaced by
-  valine.
+  \textbf{Primary structure}: the sequence of amino acids, held by covalent peptide bonds. The sequence
+  decides everything above it, and a change of a single amino acid can be catastrophic: in sickle-cell
+  anaemia, one glutamic acid in each β chain of haemoglobin is replaced by valine. A charged side chain on the
+  surface becomes a nonpolar one, the haemoglobin molecules stick together, and the red cells distort into
+  sickle shapes.
 \item
   \textbf{Secondary structure}: regular local folding held by hydrogen bonds between the C=O of one peptide
-  unit and the N--H of another. In the \textbf{α-helix} the chain coils into a right-handed spiral, with
-  each C=O hydrogen-bonded to the N--H four residues along; in the \textbf{β-pleated sheet} neighbouring
-  chains lie side by side, hydrogen-bonded across, like a pleated fan.
+  unit and the N--H of another (Volume~I, \chref{ch:bonding}, Section~\ref{sec:bond-part-hydrogen-bonding}).
+  In the \textbf{α-helix} the chain coils into a right-handed spiral, with each C=O hydrogen-bonded to the
+  N--H four residues further along, so all the backbone C=O and N--H groups are used and the side chains point
+  outwards; keratin of hair and wool is largely α-helix. In the \textbf{β-pleated sheet} neighbouring
+  stretches of chain lie side by side and are hydrogen-bonded across, folded like a pleated fan; silk fibroin is
+  largely β-sheet.
 \item
-  \textbf{Tertiary structure}: the overall three-dimensional folding of the whole chain, held by hydrogen
-  bonds, ionic attractions (salt bridges), disulphide bridges (--S--S-- between cysteine units), and
-  hydrophobic clustering of nonpolar side chains away from water. It gives \textbf{fibrous proteins}
-  (keratin, collagen: long, insoluble) or \textbf{globular proteins} (insulin, albumin, enzymes: compact,
-  water-soluble).
+  \textbf{Tertiary structure}: the overall folding of the whole chain, which brings distant parts of the
+  sequence together. It is held by interactions between side chains: hydrogen bonds; ionic attractions (salt
+  bridges) between \(\mathrm{{-}COO^-}\) and \(\mathrm{{-}NH_3^+}\) groups; covalent disulphide bridges
+  (--S--S--) formed by oxidising the --SH groups of two cysteine units; and the clustering of nonpolar side
+  chains in the interior, away from water (hydrophobic interactions, a consequence of the hydrogen bonding of
+  water itself). The tertiary structure gives two broad classes: \textbf{fibrous proteins}, long parallel chains
+  held side by side, which are insoluble in water and form structures (keratin, collagen, myosin); and
+  \textbf{globular proteins}, chains folded into compact, roughly spherical shapes with polar groups on the
+  outside, which are water-soluble and do chemical work (insulin, albumin, haemoglobin, enzymes).
 \item
-  \textbf{Quaternary structure}: the arrangement of several polypeptide chains (subunits) in one protein;
-  haemoglobin has four.
+  \textbf{Quaternary structure}: the arrangement of several folded polypeptide chains (subunits) in one
+  protein, held by the same weak interactions; haemoglobin has four subunits, two α and two β.
 \end{itemize}
 
-\textbf{Denaturation.} Heat, changes of pH, heavy-metal ions or organic solvents disrupt the hydrogen bonds
-and other weak interactions of secondary and tertiary structure, so the protein unfolds and loses its
-biological activity, while the primary structure remains intact. Boiling an egg coagulates its albumin;
-curdling of milk by acid is the denaturation of casein.
+\begin{figure}[htbp]
+\centering
+\tikzfig{bio_protein_levels}
+\figcaption{fig:bio-protein-levels}{The four levels of protein structure (schematic). (a) Primary: the sequence, written from the N-terminus. (b) Secondary: the α-helix and the β-pleated sheet, both held by hydrogen bonds (red dashes) between backbone C=O and N--H groups. (c) Tertiary: the folding of one whole chain. (d) Quaternary: several chains packed together.}
+\end{figure}
+
+\subsection{Denaturation}\label{sec:bio-denaturation}
+
+Every level above the primary is held by weak interactions: hydrogen bonds and salt bridges are about 5 to
+30 \(\mathrm{kJ\,mol^{-1}}\) each, against about 300 to 400 \(\mathrm{kJ\,mol^{-1}}\) for a covalent bond. So it
+does not take much to undo them. Heat (molecular motion), a change of pH (which changes the charges of
+\(\mathrm{COO^-}\) and \(\mathrm{NH_3^+}\) groups and so breaks salt bridges), heavy-metal ions such as
+\(\mathrm{Hg^{2+}}\) and \(\mathrm{Pb^{2+}}\) (which bind to --SH and carboxylate groups), and organic solvents
+or detergents all disrupt the hydrogen bonds and other weak interactions. The protein unfolds, its secondary and
+tertiary structure are lost, and it loses its biological activity. This is \textbf{denaturation}. The primary
+structure survives, because no peptide bond is broken.
+
+Boiling an egg coagulates its albumin: the unfolded chains tangle and stick together into an insoluble mass.
+The curdling of milk by acid (lemon juice, or the lactic acid made by bacteria in curd) is the denaturation of
+casein. Most denaturation is irreversible in practice, though some small proteins refold spontaneously when the
+denaturing agent is removed, which shows that the primary structure alone contains the information for the
+native shape.
+
+\begin{misconception}
+``Denaturation breaks a protein down into amino acids.'' That is \emph{hydrolysis}, which breaks peptide bonds
+and needs prolonged boiling with acid or alkali, or digestive enzymes. Denaturation breaks only the weak
+interactions of the secondary, tertiary and quaternary structure: the chain unfolds, but its sequence of amino
+acids is unchanged. A boiled egg has lost the native shape of its proteins, not their amino acids.
+\end{misconception}
+
+\subsection{Enzymes}\label{sec:bio-enzymes}
+
+Almost every reaction in a living cell is catalysed by an \textbf{enzyme}, a protein (usually globular) that
+speeds up one particular reaction. Enzymes are named after their substrate or reaction, usually with the ending
+\emph{-ase}: maltase hydrolyses maltose to glucose, invertase (sucrase) hydrolyses sucrose to glucose and
+fructose, lactase hydrolyses lactose, amylases hydrolyse starch, and oxidoreductases catalyse oxidation and
+reduction.
+
+\textbf{How they work.} The tertiary structure of an enzyme creates an \textbf{active site}, a pocket shaped to
+bind one particular substrate S and hold it in the right orientation, often with acidic and basic side chains
+positioned to move protons. The enzyme E and substrate first combine to an enzyme--substrate complex, which
+reacts and releases the product P and the unchanged enzyme:
+\[
+\mathrm{E + S \rightleftharpoons ES \longrightarrow E + P}.
+\]
+The fit is often described as a \emph{lock and key}; more exactly, the site changes shape slightly as the
+substrate binds (\emph{induced fit}). Like any catalyst, an enzyme gives the reaction a new path of lower
+activation energy (Figure~\ref{fig:bio-enzyme-profile}) and does not change the position of equilibrium or the
+overall energy change. The rate enhancements are enormous, up to about \(10^{17}\) times. (Rates and
+activation energies are treated quantitatively in the planned volume on Class 12 physical chemistry; here the
+picture is enough.)
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bio_enzyme_profile}
+\figcaption{fig:bio-enzyme-profile}{Energy profiles for a reaction without (red) and with (blue) an enzyme (schematic). The enzyme binds the substrate as an ES complex and offers a path with a much lower activation energy $E_\mathrm{a}$. The starting and final energies, and so the overall energy change, are the same on both paths, and the enzyme is regenerated.}
+\end{figure}
+
+Two properties follow from the dependence on shape. Enzymes are highly \textbf{specific}: maltase hydrolyses
+the α-1,4 link of maltose but not the β-1,4 link of cellulose. And enzymes are \textbf{sensitive}: each works
+best in a narrow range of temperature (about 310 K in the body) and pH (pepsin in the stomach near pH 2,
+trypsin in the intestine near pH 8), and is destroyed by denaturation. Many drugs act by blocking the active
+site of an enzyme.
 
 \begin{connection}
-
-\textbf{Enzymes} are protein catalysts. Their tertiary structure creates an \emph{active site}, a pocket
-shaped to bind one particular substrate and hold it in the right orientation, often with acidic and basic
-side chains positioned to move protons --- the same acid--base and nucleophile--electrophile chemistry as in
-a flask, but with rate enhancements of up to \(10^{17}\). Their exquisite dependence on shape is why enzymes
-are destroyed by denaturation, and why chiral drugs act differently on them (\chref{ch:isomerism}).
-
+Enzymes do the same acid--base and nucleophile--electrophile chemistry as in a flask, but with every group held
+in exactly the right place. Their exquisite dependence on shape is why enzymes are destroyed by denaturation,
+why they distinguish α from β links, and why the two enantiomers of a chiral drug can act quite differently on
+them (\chref{ch:isomerism}).
 \end{connection}
 
 \section{Nucleic Acids, Vitamins and Hormones}\label{sec:bio-part-nucleic-acids-vitamins}
 
+A protein's sequence decides its shape and its work, which raises the next question: where is the sequence
+stored, and how is it copied? The answer is the nucleic acids, and the chemistry that makes them work is the
+hydrogen bonding we have just met in proteins.
+
 \subsection{Nucleic acids}\label{sec:bio-nucleic-acids}
 
-Nucleic acids --- \textbf{DNA} (deoxyribonucleic acid) and \textbf{RNA} (ribonucleic acid) --- store and
-transmit genetic information. They are polymers of \textbf{nucleotides}, each made of three parts:
-
+Nucleic acids, \textbf{DNA} (deoxyribonucleic acid) and \textbf{RNA} (ribonucleic acid), store and transmit
+genetic information. They are polymers of \textbf{nucleotides}, and complete hydrolysis of a nucleic acid
+gives three kinds of product:
 \begin{itemize}
 \tightlist
 \item
-  a \textbf{pentose sugar}: β-D-2-deoxyribose in DNA (no --OH at C2), β-D-ribose in RNA;
+  a \textbf{pentose sugar}: β-D-2-deoxyribose in DNA (no --OH at C2, hence ``deoxy''), β-D-ribose in RNA, both
+  in the furanose form;
 \item
-  a nitrogen-containing heterocyclic \textbf{base}: the purines adenine (A) and guanine (G), and the
-  pyrimidines cytosine (C) and thymine (T) in DNA or uracil (U) in RNA;
+  a nitrogen-containing heterocyclic \textbf{base}: the \textbf{purines} adenine (A) and guanine (G), with two
+  fused rings, and the \textbf{pyrimidines} cytosine (C) and thymine (T) in DNA or uracil (U) in RNA, with one
+  ring. The ring nitrogens carry lone pairs, as in the amines of \chref{ch:amines}, which is why these
+  compounds are called bases;
 \item
-  a \textbf{phosphate} group.
+  \textbf{phosphoric acid}, present as phosphate groups.
 \end{itemize}
 
-A base joined to the sugar (at C1') is a \textbf{nucleoside}; a nucleoside with a phosphate on C5' is a
-\textbf{nucleotide}. Nucleotides are linked into a chain by \textbf{phosphodiester} bonds between the C5' of
-one sugar and the C3' of the next, so the backbone is an alternating sugar--phosphate chain with the bases
-projecting from it.
+A base joined to C1\(^\prime\) of the sugar is a \textbf{nucleoside} (the primes number the sugar carbons, to
+distinguish them from the atoms of the base); a nucleoside with a phosphate on C5\(^\prime\) is a
+\textbf{nucleotide}. Nucleotides are linked into a chain by \textbf{phosphodiester} bonds: a phosphate joins
+C3\(^\prime\) of one sugar to C5\(^\prime\) of the next (Figure~\ref{fig:bio-nucleotide-chain}). The
+backbone is therefore an alternating sugar--phosphate chain with the bases projecting from it, and the chain
+has a direction: a free 5\(^\prime\) end and a free 3\(^\prime\) end. The sequence of bases along the chain
+is the genetic information.
 
-In 1953 James Watson and Francis Crick, using X-ray diffraction images by Rosalind Franklin and Maurice
-Wilkins, proposed that DNA is a \textbf{double helix}: two antiparallel strands wound round each other, with
-the bases inside, paired by hydrogen bonds. Adenine always pairs with thymine (two hydrogen bonds) and
-guanine with cytosine (three hydrogen bonds), so that in any DNA the amounts of A and T are equal, and so
-are those of G and C (Chargaff's rules).
+\begin{figure}[htbp]
+\centering
+\tikzfig{bio_nucleotide_chain}
+\figcaption{fig:bio-nucleotide-chain}{Two nucleotides of DNA joined by a phosphodiester link. Each sugar is 2-deoxyribose in the furanose form, with the base on C1$^\prime$ on the same face as C5$^\prime$ (β). The phosphate joins C3$^\prime$ of one sugar to C5$^\prime$ of the next, so the chain runs from a 5$^\prime$ end to a 3$^\prime$ end. In RNA, C2$^\prime$ carries an --OH instead of an H.}
+\end{figure}
+
+\textbf{Base pairing.} In 1953 James Watson and Francis Crick, using X-ray diffraction images by Rosalind
+Franklin and Maurice Wilkins, proposed that DNA is a \textbf{double helix}: two strands wound round each other,
+with the sugar--phosphate backbones outside and the bases inside, paired by hydrogen bonds. The pairing is
+fixed by the hydrogen-bonding groups of the bases (Figure~\ref{fig:bio-base-pairs}). A hydrogen bond needs a
+donor (an N--H) facing an acceptor (a lone pair on O or N). Adenine and thymine present two complementary
+donor--acceptor positions and form \textbf{two} hydrogen bonds; guanine and cytosine present three and form
+\textbf{three}. Other combinations put a donor opposite a donor or an acceptor opposite an acceptor, and a
+purine always pairs with a pyrimidine, which keeps the width of the helix constant (about 2 nm).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bio_base_pairs}
+\figcaption{fig:bio-base-pairs}{The Watson--Crick base pairs. Thymine and adenine are held by two hydrogen bonds (red dashes), N--H$\cdots$O and N--H$\cdots$N; cytosine and guanine by three. Each pair is a pyrimidine (one ring) with a purine (two rings), and the two sugars are attached on the same side, so every pair fits the same space between the backbones. The extra hydrogen bond makes G$\cdots$C pairs harder to separate.}
+\end{figure}
+
+Because A pairs only with T and G only with C, the two strands are \textbf{complementary}: the sequence of one
+fixes the sequence of the other, and the two run in opposite directions (\textbf{antiparallel}, one
+5\(^\prime\to\)3\(^\prime\), the other 3\(^\prime\to\)5\(^\prime\); Figure~\ref{fig:bio-schematic-dna-double}).
+It also explains Chargaff's rules, found before the structure: in any DNA the amounts of A and T are equal, and
+so are those of G and C.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{bio_schematic_dna_double}
-\figcaption{fig:bio-schematic-dna-double}{A schematic of the DNA double helix (flattened). The two sugar--phosphate backbones run in opposite directions; the bases pair across the middle, A with T and G with C, so each strand carries the full information needed to rebuild the other. Where the strands cross, the base pairs are seen edge-on and are not drawn.}
+\figcaption{fig:bio-schematic-dna-double}{A schematic of the DNA double helix, flattened. The two sugar--phosphate backbones run in opposite directions; the bases pair across the middle, A with T and G with C, so each strand carries the full information needed to rebuild the other. Where the strands cross, the base pairs are seen edge-on and are not drawn. In real DNA a turn of the helix (3.4 nm) holds about ten base pairs.}
 \end{figure}
 
-RNA is usually single-stranded, contains uracil in place of thymine, and comes in three main kinds:
-messenger RNA (mRNA) carries a gene's sequence from DNA to the ribosome, transfer RNA (tRNA) brings amino
-acids, and ribosomal RNA (rRNA) forms part of the ribosome itself. DNA's two functions follow from base
-pairing: \textbf{replication} (each strand serves as a template for a new partner, so the cell's DNA is
-copied exactly before division) and \textbf{protein synthesis} (a gene's DNA is transcribed into mRNA, which
-is translated into a protein, three bases coding for one amino acid).
+\begin{exbox}{Base composition and hydrogen bonds}\label{ex:bio-dna}
+A double-stranded DNA segment of 100 base pairs contains 30\% adenine (as a percentage of all its bases). Find
+the percentage of each other base and the number of hydrogen bonds holding the strands together.
 
-\subsection{Vitamins and hormones}\label{sec:bio-vitamins-hormones}
+\emph{Reasoning.} Chargaff: \%A = \%T and \%G = \%C, and the four add up to 100\%. Then count pairs.
 
-\textbf{Vitamins} are organic compounds needed in small amounts in the diet for health; most cannot be made
-by the body. They are classified by solubility, which decides how they are stored:
+\%T = 30\%, so \%G + \%C = 100 \(-\) 60 = 40\%, and \%G = \%C = 20\%. The segment has 200 bases: 60 A, 60 T,
+40 G and 40 C, that is, 60 A\(\cdots\)T pairs and 40 G\(\cdots\)C pairs (100 pairs, as required). Hydrogen
+bonds: \(60\times2 + 40\times3 = 120 + 120 = \mathbf{240}\).
+\ans{T 30\%, G 20\%, C 20\%; 240 hydrogen bonds}
+\end{exbox}
 
-\begin{center}\small
-\begin{tabular}{@{}llll@{}}\toprule
-Vitamin & Solubility & Deficiency disease & Sources \\
+\begin{misconception}
+``Chargaff's rules say all four bases are equal'', or ``\%A = \%G''. The rules pair the bases across the
+strands: \%A = \%T and \%G = \%C. The ratio (A + T)/(G + C) differs from one species to another, which is
+exactly what makes DNA informative. The rules hold only for double-stranded DNA; single-stranded RNA does not
+obey them.
+\end{misconception}
+
+\textbf{RNA and the functions of nucleic acids.} RNA is usually single-stranded, contains ribose instead of
+deoxyribose and uracil in place of thymine (uracil pairs with adenine). It comes in three main kinds: messenger
+RNA (mRNA) carries a gene's sequence from the DNA to the ribosome, transfer RNA (tRNA) brings the amino acids,
+and ribosomal RNA (rRNA) forms part of the ribosome itself. DNA's two functions follow from base pairing.
+\textbf{Replication}: the strands separate and each serves as a template for a new partner, so the cell's DNA
+is copied exactly before division. \textbf{Protein synthesis}: a gene's DNA is transcribed into mRNA, which is
+translated into a protein, each group of three bases (a codon) coding for one amino acid. Because every person's
+DNA sequence is unique (except identical twins), comparing DNA fragments, \textbf{DNA fingerprinting}, is used in
+forensic science and to establish parentage.
+
+\subsection{Vitamins}\label{sec:bio-vitamins}
+
+Early in the twentieth century it was found that animals fed on pure carbohydrate, fat, protein and minerals
+fell ill, and recovered when small amounts of certain foods were added. The missing factors were named
+\textbf{vitamins}: organic compounds needed in small amounts in the diet for normal growth and health, most of
+which the body cannot make. They are classified by solubility, which decides how they are absorbed and stored
+(Table~\ref{tab:bio-vitamins}).
+
+\begin{tablebox}{Vitamins, their deficiency diseases and sources}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.09\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}@{}}\toprule
+Vitamin & Soluble in & Deficiency disease & Sources \\
 \midrule
-A (retinol) & fat & night blindness, xerophthalmia & fish liver oil, carrots, milk \\
-D (calciferol) & fat & rickets (children), osteomalacia & sunlight on skin, fish, egg yolk \\
-E (tocopherols) & fat & fragility of red blood cells, muscular weakness & vegetable oils, nuts \\
-K (phylloquinone) & fat & delayed blood clotting & green leafy vegetables \\
+A (retinol) & fat & night blindness, xerophthalmia (hardening of the cornea) & fish liver oil, carrots, butter, milk \\
+D (calciferol) & fat & rickets (children), osteomalacia (adults) & sunlight on skin, fish, egg yolk \\
+E (tocopherols) & fat & fragility of red blood cells, muscular weakness & vegetable oils, wheat germ, nuts \\
+K (phylloquinone) & fat & increased blood-clotting time & green leafy vegetables \\
 B\(_1\) (thiamine) & water & beriberi & yeast, cereals, milk \\
 B\(_2\) (riboflavin) & water & cheilosis (cracked lips), digestive disorders & milk, eggs, liver \\
 B\(_6\) (pyridoxine) & water & convulsions & yeast, cereals, liver \\
 B\(_{12}\) (cyanocobalamin) & water & pernicious anaemia & meat, fish, eggs, curd \\
 C (ascorbic acid) & water & scurvy (bleeding gums) & citrus fruit, amla, green vegetables \\
 \bottomrule
-\end{tabular}
-\end{center}
+\end{tabular}\label{tab:bio-vitamins}
+\end{tablebox}
 
-Fat-soluble vitamins (A, D, E, K) are stored in the liver and fatty tissue, so excess intake can accumulate
-to toxic levels; water-soluble vitamins (B group, C) are excreted in urine and must be eaten regularly.
-(B\(_{12}\) is the exception among water-soluble vitamins: it is stored in the liver.)
+The division follows from structure, by the rule ``like dissolves like''. Vitamins A, D, E and K are largely
+hydrocarbon, with long chains or ring systems and only one or two polar groups, so they dissolve in fats and
+oils; the B vitamins and vitamin C carry many polar groups (vitamin C, \(\mathrm{C_6H_8O_6}\), has four --OH
+groups) and dissolve in water. Fat-soluble vitamins are absorbed with dietary fat and stored in the liver and
+fatty tissue, so excess intake can accumulate to toxic levels (vitamin A and D poisoning are known).
+Water-soluble vitamins are readily excreted in urine and cannot be stored, so they must be eaten regularly; the
+exception is vitamin B\(_{12}\), which is stored in the liver. Vitamin C is also easily destroyed by cooking,
+because it is readily oxidised.
 
-\textbf{Hormones} are chemical messengers made by endocrine glands and carried in the blood to target cells.
-Chemically they are diverse: \textbf{steroids} (testosterone, oestrogens, progesterone, cortisol), built on
-a four-ring carbon skeleton; \textbf{polypeptides} (insulin, glucagon); and \textbf{amino-acid derivatives}
-(adrenaline, thyroxine). Insulin, discovered in 1921, controls blood glucose; its deficiency causes diabetes
-mellitus.
+\begin{misconception}
+``Vitamins can never be made by the body.'' Vitamin D is made in the skin by the action of sunlight on a
+steroid, and bacteria in the gut make vitamin K and some B vitamins. Vitamins are defined by need and by the
+deficiency diseases that their absence causes, not by an inability to synthesise them; ``mostly not made in
+sufficient amounts'' is the accurate statement.
+\end{misconception}
+
+\subsection{Hormones}\label{sec:bio-vitamins-hormones}
+
+\textbf{Hormones} are chemical messengers made by the endocrine glands (ductless glands) and carried in the
+blood to target cells, where they switch processes on or off. Like vitamins they are defined by what they do,
+and chemically they are diverse:
+\begin{itemize}
+\tightlist
+\item
+  \textbf{steroids}, built on a skeleton of four fused carbon rings: the sex hormones (testosterone, an
+  androgen; oestrogens such as oestradiol; progesterone), and the hormones of the adrenal cortex
+  (glucocorticoids such as cortisol, which control carbohydrate metabolism and reduce inflammation, and
+  mineralocorticoids, which control the balance of salt and water);
+\item
+  \textbf{polypeptides}: insulin and glucagon, from the pancreas, and endorphins;
+\item
+  \textbf{amino-acid derivatives}: adrenaline (epinephrine) and noradrenaline, from the adrenal medulla, which
+  prepare the body for ``fight or flight''; and thyroxine, an iodinated derivative of tyrosine from the thyroid,
+  which controls the rate of metabolism (its deficiency causes hypothyroidism, and lack of iodine an enlarged
+  thyroid, goitre).
+\end{itemize}
+
+Hormones often work in opposing pairs, which keeps a quantity steady. Insulin (discovered in 1921) lowers blood
+glucose by making cells take it up; glucagon raises it by releasing glucose from glycogen. Lack of insulin, or
+failure of the cells to respond to it, causes diabetes mellitus. So the chapter ends where it began, with
+glucose, now as the molecule whose level in the blood is held steady by two proteins.
 
 \section{Summary}\label{sec:bio-summary}
-% TODO(upgrade): write the summary
+
+\begin{itemize}[itemsep=2pt]
+\item
+  \textbf{Carbohydrates} are polyhydroxy aldehydes or ketones (or give them on hydrolysis): monosaccharides
+  (aldoses, ketoses; trioses to hexoses), oligosaccharides (disaccharides) and polysaccharides. The formula
+  \(\mathrm{C_x(H_2O)_y}\) is not a definition.
+\item
+  \textbf{Glucose} is \(\mathrm{OHC(CHOH)_4CH_2OH}\), proved by HI (hexane: straight C6), \(\mathrm{NH_2OH}\)
+  and HCN (C=O), bromine water (gluconic acid: CHO), ethanoic anhydride (five --OH) and nitric acid
+  (saccharic acid: \(\mathrm{CH_2OH}\)). D refers to the C5 --OH on the right in the Fischer projection, (+) to
+  the measured rotation.
+\item
+  \textbf{The ring.} The open chain cannot explain the missing Schiff's and bisulphite tests, the unreactive
+  pentaethanoate, two crystalline forms and mutarotation. Glucose is an intramolecular hemiacetal (C5--OH
+  adds to C1), a pyranose ring; C1 becomes the anomeric carbon and gives α (\(+112^\circ\)) and β
+  (\(+18.7^\circ\)) anomers, which interconvert to an equilibrium of 36\% α and 64\% β (\(+52.7^\circ\)).
+  Fructose (\(-92.4^\circ\)) forms a furanose ring with C2 anomeric.
+\item
+  \textbf{Reducing sugars} have a free hemiacetal (anomeric --OH), which opens to a carbonyl group; all
+  monosaccharides (fructose included), maltose (α-1,4) and lactose (β-1,4) are reducing. Sucrose (α1--β2)
+  uses both anomeric carbons and is non-reducing; its hydrolysis inverts the rotation from \(+66.5^\circ\) to
+  about \(-20^\circ\) (invert sugar).
+\item
+  \textbf{Polysaccharides.} Starch (amylose, α-1,4, helical, blue with iodine, 15--20\%; amylopectin,
+  α-1,4 with α-1,6 branches, 80--85\%) and glycogen store energy; cellulose (β-1,4, straight, hydrogen-bonded
+  fibres) is structural and indigestible to humans.
+\item
+  \textbf{Amino acids} are \(\mathrm{H_2NCH(R)COOH}\), L-configured (except achiral glycine), and exist as
+  zwitterions \(\mathrm{{}^+H_3NCH(R)COO^-}\) because the COOH (p\(K_a\) 2.3) is far more acidic than
+  \(\mathrm{NH_3^+}\) (9.6); hence salt-like properties. At the isoelectric point,
+  \(\mathrm{pI} = \tfrac12(\mathrm{p}K_{a1} + \mathrm{p}K_{a2})\) (5.97 for glycine), the net charge is zero.
+\item
+  \textbf{Proteins.} The peptide bond is a planar amide; primary structure is the sequence, secondary the
+  hydrogen-bonded α-helix and β-sheet, tertiary the folding of one chain (H-bonds, salt bridges, S--S,
+  hydrophobic core), quaternary the packing of subunits. Denaturation destroys all but the primary structure.
+  Enzymes are specific protein catalysts that lower the activation energy.
+\item
+  \textbf{Nucleic acids} are chains of nucleotides (base + sugar + phosphate) joined 3\(^\prime\) to
+  5\(^\prime\) by phosphodiester links. DNA (deoxyribose; A, G, C, T) is an antiparallel double helix with A
+  paired to T by two hydrogen bonds and G to C by three; RNA (ribose; U for T) is single-stranded.
+\item
+  \textbf{Vitamins} A, D, E, K are fat-soluble (stored); B group and C are water-soluble (excreted, except
+  B\(_{12}\)). \textbf{Hormones} are steroids, polypeptides or amino-acid derivatives.
+\end{itemize}
+
+\textbf{What to carry forward.} Starch, cellulose, proteins and nucleic acids are natural polymers;
+\chref{ch:polymers} turns to the synthetic ones, made by the same two strategies (condensation, as in the
+peptide and glycosidic links, and addition). The tests for reducing sugars, the reactions of glucose and the
+peptide link reappear among the conversions and practical tests of \chref{ch:roadmap}. The acid--base
+reasoning that fixed the charge of an amino acid is the p\(K_a\) reasoning of Volume~I (\chref{ch:equilibrium})
+and of \chref{ch:acids} and \chref{ch:amines}; the hydrogen bonding that folds proteins and pairs DNA bases is
+that of Volume~I (\chref{ch:bonding}); and the hemiacetal and acetal chemistry of the sugars is that of
+\chref{ch:carbonyl}.
 
 \section{Problem Types}\label{sec:bio-problem-types}
 
@@ -311,67 +959,116 @@ mellitus.
 
 \begin{archetype}{Structure of glucose from its reactions}\label{arch:bio-1}
 
-\method Match each reaction to the structural feature it proves: HI → hexane (straight C6);
-\(\mathrm{NH_2OH}\)/HCN (C=O); \(\mathrm{Br_2}\) water → gluconic acid (--CHO); pentaacetate (5 OH);
-\(\mathrm{HNO_3}\) → saccharic acid (--CH\(_2\)OH). Failures of the open chain (no Schiff's test, no
-bisulphite, pentaacetate unreactive to \(\mathrm{NH_2OH}\), two anomers) → cyclic hemiacetal.
+\tell A reaction of glucose (or fructose) is named, and the question asks for the product or the structural
+feature it proves, or which observation the open-chain structure cannot explain.
+
+\method Match each reaction to the structural feature it proves: HI \(\to\) \emph{n}-hexane (straight C6
+chain); \(\mathrm{NH_2OH}\)/HCN (C=O); \(\mathrm{Br_2}\) water \(\to\) gluconic acid (--CHO, no carbon lost);
+pentaethanoate (five --OH on different carbons); \(\mathrm{HNO_3}\) \(\to\) saccharic acid (terminal
+\(\mathrm{CH_2OH}\)). Failures of the open chain (no Schiff's test, no bisulphite adduct, pentaethanoate
+unreactive to \(\mathrm{NH_2OH}\), two anomers, mutarotation) all point to the cyclic hemiacetal. For a
+product, decide which groups the reagent attacks and keep the rest, with its stereocentres, unchanged.
+
+\trap Answering ``iodohexane'' for HI (prolonged heating reduces every C--O to C--H, giving hexane), or
+thinking that bromine water oxidises both ends (only the CHO; nitric acid oxidises both).
 
 \prob{NEET}\label{prob:bio-1-1} Glucose on prolonged heating with HI gives (a) hexanoic acid (b)
-\emph{n}-hexane (c) iodohexane (d) cyclohexane. \sol (b).
+\emph{n}-hexane (c) iodohexane (d) cyclohexane. \sol (b): HI reduces all the --OH groups and the CHO, leaving
+the unbranched six-carbon chain.
 
 \prob{NEET}\label{prob:bio-1-2} Which reaction shows the presence of five --OH groups in glucose? \sol
-Acetylation with ethanoic anhydride to the pentaethanoate.
+Acetylation with ethanoic anhydride to a stable pentaethanoate.
 
 \prob{JEE Main}\label{prob:bio-1-3} Which observation cannot be explained by the open-chain structure of
 glucose: (a) oxidation by bromine water (b) formation of an oxime (c) failure to give Schiff's test (d)
-reduction by HI? \sol (c).
+reduction by HI? \sol (c): a free aldehyde would give Schiff's test; glucose is mostly a cyclic hemiacetal
+with no free CHO.
+
+\prob{JEE Advanced}\label{prob:bio-1-4} D-glucose and D-galactose (the C4 epimer of glucose: C2 --OH right,
+C3 left, C4 left, C5 right in the Fischer projection) are each oxidised by nitric acid to a dicarboxylic acid,
+\(\mathrm{HOOC(CHOH)_4COOH}\). One product is optically active and the other is not. Which is which, and why?
+\sol Galactaric acid (from galactose) is optically inactive: with COOH at both ends, its --OH groups (C2 right,
+C3 left, C4 left, C5 right) are symmetric about a mirror plane between C3 and C4, so it is a \emph{meso}
+compound. Glucaric acid (C2 right, C3 left, C4 right, C5 right) has no such plane (C3 and C4 differ), so it is
+chiral and optically active.
 
 \end{archetype}
 
 \begin{archetype}{Anomers, mutarotation and invert sugar}\label{arch:bio-2}
 
-\method Anomers differ only at C1 (hemiacetal carbon): α (OH \emph{trans} to \(\mathrm{CH_2OH}\) in
-Haworth), β (\emph{cis}). Mutarotation: approach to the same equilibrium rotation. Equilibrium fraction from
-\(x(112) + (1-x)(18.7) = 52.7\). Invert sugar: sucrose (+) → glucose + fructose (−).
+\tell The question asks how α and β forms are related, calculates an equilibrium or mixture composition from
+specific rotations, or explains the change of rotation on hydrolysis of sucrose.
+
+\method Anomers differ only at the anomeric carbon (C1 of glucose, C2 of fructose): α has the anomeric --OH
+on the opposite face to C6 in the Haworth projection, β on the same face. For a mixture, rotation is additive:
+\([\alpha]_\mathrm{mix} = x[\alpha]_\alpha + (1-x)[\alpha]_\beta\), with \(x\) the mass (here also mole)
+fraction; solve for \(x\). Invert sugar is an equimolar (and equal-mass) mixture of glucose (\(+52.7^\circ\))
+and fructose (\(-92.4^\circ\)), so its rotation is their average.
+
+\trap Calling anomers enantiomers or epimers at C4, or expecting the equilibrium mixture to be optically
+inactive; using the rotation of sucrose instead of those of its products.
 
 \prob{NEET}\label{prob:bio-2-1} α-D-glucose and β-D-glucose are (a) enantiomers (b) anomers (c) epimers at
-C4 (d) structural isomers. \sol (b).
+C4 (d) structural isomers. \sol (b): they differ only in the configuration of C1, the anomeric carbon.
 
 \prob{JEE Main}\label{prob:bio-2-2} From the specific rotations (α \(+112^\circ\), β \(+18.7^\circ\),
 equilibrium \(+52.7^\circ\)), calculate the fraction of α-glucose at equilibrium. \sol
-\(112x + 18.7(1-x) = 52.7\) gives \(x = 34.0/93.3 = 0.364\): about 36\% α.
+\(112x + 18.7(1-x) = 52.7\) gives \(x = 34.0/93.3 = 0.364\): about 36\% α (and 64\% β).
 
 \prob{JEE Main}\label{prob:bio-2-3} Why is hydrolysed sucrose called invert sugar? \sol The rotation changes
-sign, from dextrorotatory (sucrose, \(+66.5^\circ\)) to laevorotatory (equimolar glucose and fructose, about
-\(-20^\circ\)), because fructose's laevorotation outweighs glucose's dextrorotation.
+sign, from dextrorotatory (sucrose, \(+66.5^\circ\)) to laevorotatory (equimolar glucose and fructose,
+\(\tfrac12(52.7 - 92.4) = -19.85^\circ \approx -20^\circ\)), because fructose's laevorotation outweighs
+glucose's dextrorotation.
+
+\prob{JEE Advanced}\label{prob:bio-2-4} A sample of crystalline glucose is a mixture of the α and β anomers.
+Immediately after it is dissolved, the specific rotation is \(+60.2^\circ\). Find the percentage of α in the
+sample, and say how the rotation then changes with time. \sol \(112x + 18.7(1-x) = 60.2\) gives
+\(x = 41.5/93.3 = 0.445\): 44.5\% α. This is more α than at equilibrium (36\%), so some α converts to β and the
+rotation falls slowly to \(+52.7^\circ\).
 
 \end{archetype}
 
 \begin{archetype}{Reducing sugars and glycosidic linkages}\label{arch:bio-3}
 
-\method Reducing if at least one anomeric carbon is free (hemiacetal). Sucrose: C1 of glucose bonded to C2
-of fructose → both used → non-reducing. Maltose (α-1,4) and lactose (β-1,4): one free anomeric carbon →
-reducing.
+\tell The question asks which sugars reduce Tollens' or Fehling's reagent, or mutarotate, or names the units
+and linkage of a disaccharide.
+
+\method Look for a free anomeric carbon (a hemiacetal --OH on C1 of an aldose or C2 of a ketose). If there is
+one, the sugar is reducing and mutarotates. Sucrose: C1 of glucose bonded to C2 of fructose, both anomeric
+carbons used, so non-reducing. Maltose (α-1,4) and lactose (β-1,4): the second unit keeps a free anomeric
+carbon, so reducing. Glycosides (for example methyl glucoside) are acetals: non-reducing.
+
+\trap Calling fructose non-reducing because it is a ketone, or sucrose reducing because it contains glucose.
 
 \prob{NEET}\label{prob:bio-3-1} Which is a non-reducing sugar: (a) glucose (b) maltose (c) lactose (d)
-sucrose? \sol (d).
+sucrose? \sol (d): its glycosidic link uses both anomeric carbons.
 
 \prob{JEE Main}\label{prob:bio-3-2} Name the monosaccharides and the linkage in lactose. \sol β-D-galactose
 and D-glucose, joined by a β-1,4 glycosidic link (C1 of galactose to C4 of glucose).
+
+\prob{JEE Advanced}\label{prob:bio-3-3} Which of the following both reduce Fehling's solution and show
+mutarotation: fructose, sucrose, maltose, lactose, methyl α-D-glucopyranoside? \sol Fructose, maltose and
+lactose: each has a free anomeric --OH (a hemiacetal or hemiketal) that opens to the carbonyl form. Sucrose
+(both anomeric carbons in the link) and methyl glucoside (an acetal) have none, so they do neither.
 
 \end{archetype}
 
 \begin{archetype}{Polysaccharides}\label{arch:bio-4}
 
-\method Starch: α-glucose; amylose (α-1,4, linear, water-soluble, blue with iodine, 15--20\%) + amylopectin
-(α-1,4 with α-1,6 branches, 80--85\%). Glycogen: like amylopectin, more branched. Cellulose: β-glucose,
-β-1,4, linear, indigestible by humans.
+\tell The question asks which monosaccharide and which links make up starch, glycogen or cellulose, or
+connects a property (iodine colour, digestibility, solubility) to structure.
+
+\method Starch: α-D-glucose; amylose (α-1,4, linear, helical, water-soluble, blue with iodine, 15--20\%) plus
+amylopectin (α-1,4 with α-1,6 branches, insoluble, 80--85\%). Glycogen: like amylopectin, more branched.
+Cellulose: β-D-glucose, β-1,4, straight chains hydrogen-bonded into fibres, indigestible by humans.
+
+\trap Saying cellulose is made of a different sugar from starch: both are glucose; only the α/β link differs.
 
 \prob{NEET}\label{prob:bio-4-1} Cellulose is a polymer of (a) α-D-glucose (b) β-D-glucose (c) fructose (d)
-galactose. \sol (b).
+galactose. \sol (b), joined by β-1,4 links.
 
 \prob{JEE Main}\label{prob:bio-4-2} Which component of starch gives the blue colour with iodine, and what
-fraction of starch is it? \sol Amylose, about 15--20\%.
+fraction of starch is it? \sol Amylose, about 15--20\%: iodine threads into its helical α-1,4 chain.
 
 \end{archetype}
 
@@ -379,29 +1076,50 @@ fraction of starch is it? \sol Amylose, about 15--20\%.
 
 \begin{archetype}{Amino acids: zwitterions, isoelectric point, chirality}\label{arch:bio-5}
 
-\method Amino acids exist as zwitterions \(\mathrm{{}^+H_3N{-}CHR{-}COO^-}\) (salt-like: high m.p.,
-water-soluble). Below pI → cation; above pI → anion; at pI → no net migration in an electric field. All
-natural α-amino acids except glycine are chiral (L).
+\tell The question asks about the physical properties of amino acids, their charge or direction of migration
+at a given pH, their isoelectric point, or their optical activity.
+
+\method Amino acids exist as zwitterions \(\mathrm{{}^+H_3N{-}CHR{-}COO^-}\) (salt-like: high melting point,
+soluble in water, insoluble in benzene). Compare the pH with the pI: below pI \(\to\) cation (moves to the
+cathode); above pI \(\to\) anion (moves to the anode); at pI \(\to\) no net migration. For a neutral amino
+acid \(\mathrm{pI} = \tfrac12(\mathrm{p}K_{a1} + \mathrm{p}K_{a2})\); for an acidic one use the two carboxyl
+p\(K_a\) values. All natural α-amino acids except glycine are chiral (L).
+
+\trap Writing the neutral form \(\mathrm{H_2NCHRCOOH}\) for the solid, or sending the cation to the anode.
 
 \prob{NEET}\label{prob:bio-5-1} Which amino acid is optically inactive: (a) alanine (b) glycine (c) valine
-(d) leucine? \sol (b): its R group is H.
+(d) leucine? \sol (b): its R group is H, so the α-carbon carries two identical groups.
 
 \prob{JEE Main}\label{prob:bio-5-2} Why do amino acids have high melting points and low solubility in
-benzene? \sol They exist as zwitterions held by strong ionic attractions, like salts.
+benzene? \sol They exist as zwitterions held by strong ionic attractions, like salts; benzene cannot solvate the
+charged ends.
 
 \prob{JEE Main}\label{prob:bio-5-3} At pH 2, in which direction does glycine move in an electric field? \sol
-Below its pI (≈ 6), glycine is the cation \(\mathrm{{}^+H_3NCH_2COOH}\) and moves towards the cathode.
+Below its pI (5.97), glycine is mainly the cation \(\mathrm{{}^+H_3NCH_2COOH}\) and moves towards the cathode.
+
+\prob{JEE Advanced}\label{prob:bio-5-4} Aspartic acid, \(\mathrm{HOOCCH_2CH(NH_2)COOH}\), has p\(K_a\) values
+1.88 (α-COOH), 3.65 (side-chain COOH) and 9.60 (\(\mathrm{NH_3^+}\)). Find its pI and state its direction of
+migration at pH 6. \sol The neutral (zero net charge) form lies between the loss of the first and second
+carboxyl protons, so \(\mathrm{pI} = \tfrac12(1.88 + 3.65) = 2.77\). At pH 6 (above pI) both carboxyl groups
+are ionised and the amino group protonated: net charge \(-1\), so it moves towards the anode.
 
 \end{archetype}
 
 \begin{archetype}{Peptides and protein structure}\label{arch:bio-6}
 
-\method Peptide bond = amide (--CO--NH--), planar. Number of peptide bonds = residues − 1. Primary =
-sequence; secondary = α-helix / β-sheet (H-bonds C=O···H--N); tertiary = overall folding (H-bonds, ionic,
-disulphide, hydrophobic); quaternary = subunits. Denaturation destroys 2°/3° structure, not 1°.
+\tell The question counts peptide bonds or possible peptides, asks which bonds hold a level of structure, or
+what denaturation destroys.
+
+\method Peptide bond = amide (--CO--NH--), planar. Number of peptide bonds = residues \(-\) 1. Different
+residues used once each: \(n!\) sequences; with repetition allowed: \(k^n\). Primary = sequence (peptide
+bonds); secondary = α-helix / β-sheet (H-bonds C=O\(\cdots\)H--N of the backbone); tertiary = overall folding
+(H-bonds, ionic, disulphide, hydrophobic, between side chains); quaternary = subunits. Denaturation destroys
+2\(^\circ\), 3\(^\circ\) and 4\(^\circ\) structure, not 1\(^\circ\).
+
+\trap Saying denaturation breaks peptide bonds, or treating Gly-Ala and Ala-Gly as the same peptide.
 
 \prob{NEET}\label{prob:bio-6-1} Denaturation of a protein destroys its (a) primary structure (b) secondary
-and tertiary structure (c) peptide bonds (d) amino acid units. \sol (b).
+and tertiary structure (c) peptide bonds (d) amino acid units. \sol (b): only the weak interactions are broken.
 
 \prob{JEE Main}\label{prob:bio-6-2} How many peptide bonds are in a tetrapeptide, and how many different
 tripeptides can be made from glycine, alanine and valine, each used once? \sol 3 peptide bonds. Tripeptides:
@@ -410,13 +1128,25 @@ tripeptides can be made from glycine, alanine and valine, each used once? \sol 3
 \prob{JEE Main}\label{prob:bio-6-3} Which interaction stabilises the α-helix? \sol Intramolecular hydrogen
 bonds between the C=O of one residue and the N--H of the residue four places along the chain.
 
+\prob{JEE Advanced}\label{prob:bio-6-4} (a) How many tripeptides can be made from glycine, alanine and valine
+if each may be used any number of times? (b) Find the molar mass of Gly-Ala-Val (glycine 75.07, alanine 89.09,
+valine 117.15, water \(18.02\ \mathrm{g\,mol^{-1}}\)). \sol (a) Each of three positions can be any of three
+residues: \(3^3 = 27\). (b) Two peptide bonds release two water molecules:
+\(75.07 + 89.09 + 117.15 - 2(18.02) = 245.27\ \mathrm{g\,mol^{-1}}\).
+
 \end{archetype}
 
 \begin{archetype}{Nucleic acids}\label{arch:bio-7}
 
-\method DNA: deoxyribose, bases A, G, C, T; double helix, A=T (2 H-bonds), G≡C (3). RNA: ribose, A, G, C, U;
-usually single strand. Nucleoside = base + sugar; nucleotide = nucleoside + phosphate. Chargaff: \%A = \%T,
-\%G = \%C.
+\tell The question asks about the composition of DNA and RNA, base pairing, or uses Chargaff's rules to find a
+base composition or a count of hydrogen bonds.
+
+\method DNA: deoxyribose, bases A, G, C, T; antiparallel double helix, A\(\cdots\)T (2 H-bonds),
+G\(\cdots\)C (3). RNA: ribose, A, G, C, U; usually single strand. Nucleoside = base + sugar; nucleotide =
+nucleoside + phosphate. Chargaff: \%A = \%T, \%G = \%C. For hydrogen bonds, count pairs: \(2\times\)(A--T
+pairs) \(+ 3\times\)(G--C pairs).
+
+\trap Setting \%A = \%G, or counting bases instead of base pairs (a 100-base-pair segment has 200 bases).
 
 \prob{NEET}\label{prob:bio-7-1} Which base is found in RNA but not in DNA: (a) adenine (b) thymine (c)
 uracil (d) cytosine? \sol (c).
@@ -425,15 +1155,27 @@ uracil (d) cytosine? \sol (c).
 other bases? \sol T = 30\%; G + C = 40\%, so G = C = 20\%.
 
 \prob{JEE Main}\label{prob:bio-7-3} Why does DNA with a higher G + C content need a higher temperature to
-separate its strands? \sol Each G≡C pair is held by three hydrogen bonds, against two for A=T.
+separate its strands? \sol Each G\(\cdots\)C pair is held by three hydrogen bonds, against two for
+A\(\cdots\)T, so more energy is needed to separate the strands.
+
+\prob{JEE Advanced}\label{prob:bio-7-4} A double-stranded DNA segment of 50 base pairs is held by 130 hydrogen
+bonds. How many G\(\cdots\)C pairs does it contain, and what percentage of its bases is thymine? \sol Let
+\(g\) be the number of G\(\cdots\)C pairs: \(3g + 2(50 - g) = 130\) gives \(g = 30\), so there are 20
+A\(\cdots\)T pairs. Thymine: 20 of 100 bases = 20\%.
 
 \end{archetype}
 
 \begin{archetype}{Vitamins and hormones}\label{arch:bio-8}
 
-\method Fat-soluble: A, D, E, K (stored). Water-soluble: B group, C (excreted, need regular intake;
-B\(_{12}\) stored). Match deficiencies: A night blindness, D rickets, E RBC fragility, K poor clotting,
-B\(_1\) beriberi, B\(_2\) cheilosis, B\(_6\) convulsions, B\(_{12}\) pernicious anaemia, C scurvy.
+\tell The question matches a vitamin to its deficiency disease, solubility or source, or classifies a hormone.
+
+\method Fat-soluble: A, D, E, K (stored in liver and fat). Water-soluble: B group, C (excreted, need regular
+intake; B\(_{12}\) stored). Deficiencies: A night blindness, D rickets, E fragility of red blood cells, K slow
+clotting, B\(_1\) beriberi, B\(_2\) cheilosis, B\(_6\) convulsions, B\(_{12}\) pernicious anaemia, C scurvy.
+Hormones: steroids (sex hormones, cortisol), polypeptides (insulin, glucagon), amino-acid derivatives
+(adrenaline, thyroxine).
+
+\trap Calling vitamin B\(_{12}\) unstorable like the other water-soluble vitamins, or vitamin D purely dietary.
 
 \prob{NEET}\label{prob:bio-8-1} Deficiency of vitamin C causes (a) rickets (b) scurvy (c) beriberi (d) night
 blindness. \sol (b).
@@ -455,15 +1197,24 @@ Vitamin C is water-soluble and excreted in urine; vitamin A is fat-soluble and s
 \item
   What is the anomeric carbon in glucose, and what are its two configurations called?
 \item
+  Draw the Haworth projection of β-D-glucopyranose, stating which face each --OH is on.
+\item
   Why is sucrose a non-reducing sugar?
+\item
+  A freshly prepared solution of a glucose sample containing 80\% α and 20\% β is allowed to stand. Calculate
+  its initial specific rotation and state its final value.
 \item
   Distinguish amylose from amylopectin.
 \item
-  Write the structure of the zwitterion of alanine.
+  Write the structure of the zwitterion of alanine, and calculate the pI of alanine (p\(K_a\) 2.34 and 9.69).
 \item
   Name the four levels of protein structure and the bonds that hold each.
 \item
+  Why does boiling an egg denature its proteins but not hydrolyse them?
+\item
   A DNA sample has 18\% guanine. Give the percentages of A, T and C.
+\item
+  Name one fat-soluble and one water-soluble vitamin, and explain the difference in terms of their structure.
 \end{enumerate}
 
 \subsection*{Answers}
@@ -475,22 +1226,36 @@ Vitamin C is water-soluble and excreted in urine; vitamin A is fat-soluble and s
   Glucose: monosaccharide (aldohexose). Fructose: monosaccharide (ketohexose). Sucrose: disaccharide.
   Starch: polysaccharide.
 \item
-  Mild oxidation by bromine water to gluconic acid, which has the same number of carbons.
+  Mild oxidation by bromine water to gluconic acid, which has the same number of carbons: only an aldehyde
+  is oxidised without losing carbon.
 \item
-  C1, which becomes a stereocentre on ring closure; α (OH \emph{trans} to \(\mathrm{CH_2OH}\) in the Haworth
-  projection) and β (\emph{cis}).
+  C1, which becomes a stereocentre on ring closure; α (--OH \emph{trans} to \(\mathrm{CH_2OH}\) in the Haworth
+  projection) and β (\emph{cis}). The two forms are anomers.
+\item
+  Ring O at the back right, C1 on the right: C1 --OH up (β), C2 --OH down, C3 --OH up, C4 --OH down,
+  C5 \(\mathrm{CH_2OH}\) up; H on the opposite face at each carbon.
 \item
   The glycosidic link joins C1 of glucose to C2 of fructose, so neither unit has a free hemiacetal group
   that can open to a reducing carbonyl.
 \item
+  \(0.80(112) + 0.20(18.7) = 89.6 + 3.7 = +93.3^\circ\) initially; it falls by mutarotation to
+  \(+52.7^\circ\).
+\item
   Amylose: linear, α-1,4 links only, water-soluble, blue with iodine, 15--20\% of starch. Amylopectin:
   branched (α-1,4 plus α-1,6), insoluble, 80--85\%.
 \item
-  \(\mathrm{{}^+H_3N{-}CH(CH_3){-}COO^-}\).
+  \(\mathrm{{}^+H_3N{-}CH(CH_3){-}COO^-}\); \(\mathrm{pI} = \tfrac12(2.34 + 9.69) = 6.02\).
 \item
   Primary (peptide bonds, covalent); secondary (hydrogen bonds between backbone C=O and N--H); tertiary
   (hydrogen bonds, ionic, disulphide, hydrophobic interactions between side chains); quaternary (the same
   weak interactions between subunits).
 \item
+  Heat supplies enough energy to break the weak hydrogen bonds and salt bridges (tens of
+  \(\mathrm{kJ\,mol^{-1}}\)), so the chains unfold and coagulate, but not enough to hydrolyse the strong
+  covalent peptide bonds, which needs prolonged boiling with acid or alkali, or enzymes.
+\item
   C = 18\%; A + T = 64\%, so A = T = 32\%.
+\item
+  For example vitamin A (fat-soluble: largely hydrocarbon, one --OH) and vitamin C (water-soluble: four
+  --OH groups that hydrogen-bond to water).
 \end{enumerate}

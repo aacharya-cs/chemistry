@@ -1,0 +1,30 @@
+% fig:bio-l-amino-acid: L configuration of the amino acids of proteins, by comparison with L-glyceraldehyde (generated with explicit coordinates)
+\begin{tikzpicture}[font=\small]
+\node[inner sep=1pt] (gt) at (0,0) {CHO};
+\node[inner sep=1pt] (gc0) at (0,-0.62) {C};
+\draw[thick] (gt)--(gc0);
+\node[anchor=east,inner sep=1pt,text=hlred] (gl0) at (-0.62,-0.62) {HO};
+\node[anchor=west,inner sep=1pt] (gr0) at (0.62,-0.62) {H};
+\draw[thick] (gl0.east)--(gc0.west); \draw[thick] (gc0.east)--(gr0.west);
+\node[inner sep=1pt] (gb) at (0,-1.24) {$\mathrm{CH_2OH}$};
+\draw[thick] (gc0)--(gb);
+\node[anchor=north,align=center] at (0,-1.6) {L-glyceraldehyde};
+\node[inner sep=1pt] (at) at (4,0) {COOH};
+\node[inner sep=1pt] (ac0) at (4,-0.62) {C};
+\draw[thick] (at)--(ac0);
+\node[anchor=east,inner sep=1pt,text=hlred] (al0) at (3.38,-0.62) {$\mathrm{H_2N}$};
+\node[anchor=west,inner sep=1pt] (ar0) at (4.62,-0.62) {H};
+\draw[thick] (al0.east)--(ac0.west); \draw[thick] (ac0.east)--(ar0.west);
+\node[inner sep=1pt] (ab) at (4,-1.24) {R};
+\draw[thick] (ac0)--(ab);
+\node[anchor=north,align=center] at (4.0,-1.6) {an L-α-amino acid\\[-1pt]\footnotesize (L-alanine: R $=$ $\mathrm{CH_3}$)};
+\node[inner sep=1pt] (yt) at (8,0) {COOH};
+\node[inner sep=1pt] (yc0) at (8,-0.62) {C};
+\draw[thick] (yt)--(yc0);
+\node[anchor=east,inner sep=1pt] (yl0) at (7.38,-0.62) {$\mathrm{H_2N}$};
+\node[anchor=west,inner sep=1pt] (yr0) at (8.62,-0.62) {H};
+\draw[thick] (yl0.east)--(yc0.west); \draw[thick] (yc0.east)--(yr0.west);
+\node[inner sep=1pt] (yb) at (8,-1.24) {H};
+\draw[thick] (yc0)--(yb);
+\node[anchor=north,align=center] at (8.0,-1.6) {glycine (R $=$ H)\\[-1pt]\footnotesize two H on C$\alpha$: not chiral};
+\end{tikzpicture}

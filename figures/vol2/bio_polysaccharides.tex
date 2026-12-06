@@ -1,0 +1,35 @@
+% fig:bio-polysaccharides: how glucose units are linked in amylose, amylopectin (and glycogen) and cellulose (schematic)
+\begin{tikzpicture}[font=\footnotesize,
+  glc/.style={regular polygon,regular polygon sides=6,draw=cInk,thick,minimum size=7mm,inner sep=0pt,fill=hlbluebg},
+  glcb/.style={regular polygon,regular polygon sides=6,draw=cInk,thick,minimum size=7mm,inner sep=0pt,fill=hlgreenbg},
+  lnk/.style={thick,cInk}]
+% ---------------- amylose
+\node[anchor=west,font=\small\bfseries] at (-0.4,1.0) {amylose};
+\node[anchor=west] at (2.0,1.0) {linear chain, α-1,4 links only; the chain coils into a helix};
+\foreach \i in {0,...,7} {\node[glc] (a\i) at (\i*1.1,0) {};}
+\foreach \i [evaluate=\i as \j using int(\i+1)] in {0,...,6} {\draw[lnk] (a\i)--(a\j);}
+\node[text=hlred,font=\scriptsize] at (0.55,-0.42) {α-1,4};
+\draw[lnk,dotted] (a7.east)--++(0.5,0); \draw[lnk,dotted] (a0.west)--++(-0.5,0);
+% ---------------- amylopectin
+\node[anchor=west,font=\small\bfseries] at (-0.4,-1.3) {amylopectin};
+\node[anchor=west] at (2.0,-1.3) {α-1,4 chains joined by α-1,6 branches};
+\foreach \i in {0,...,7} {\node[glc] (p\i) at (\i*1.1,-2.3) {};}
+\foreach \i [evaluate=\i as \j using int(\i+1)] in {0,...,6} {\draw[lnk] (p\i)--(p\j);}
+\foreach \i in {0,...,4} {\node[glc] (q\i) at (3.3+\i*1.1,-3.5) {};}
+\foreach \i [evaluate=\i as \j using int(\i+1)] in {0,...,3} {\draw[lnk] (q\i)--(q\j);}
+\draw[lnk,hlred,very thick] (p2.south)--(q0.north west);
+\node[text=hlred,font=\scriptsize,anchor=east] at (2.45,-3.15) {α-1,6 branch point};
+\draw[lnk,dotted] (p7.east)--++(0.5,0); \draw[lnk,dotted] (p0.west)--++(-0.5,0); \draw[lnk,dotted] (q4.east)--++(0.5,0);
+% ---------------- cellulose
+\node[anchor=west,font=\small\bfseries] at (-0.4,-4.6) {cellulose};
+\node[anchor=west] at (2.0,-4.6) {β-1,4 links: alternate units turned over; straight chains};
+\foreach \r/\y in {0/-5.6,1/-6.9} {
+  \foreach \i in {0,...,7} {\node[glcb] (c\r\i) at (\i*1.1,\y) {};}
+  \foreach \i [evaluate=\i as \j using int(\i+1)] in {0,...,6} {\draw[lnk] (c\r\i)--(c\r\j);}
+  \foreach \i in {0,2,4,6} {\draw[thin line] (c\r\i.north)--++(0,0.18);}
+  \foreach \i in {1,3,5,7} {\draw[thin line] (c\r\i.south)--++(0,-0.18);}
+  \draw[lnk,dotted] (c\r7.east)--++(0.5,0); \draw[lnk,dotted] (c\r0.west)--++(-0.5,0);}
+\foreach \i in {0,...,6} {\draw[hlteal,densely dashed,thick] (\i*1.1+0.55,-5.85)--(\i*1.1+0.55,-6.65);}
+\node[text=hlgreen,font=\scriptsize] at (0.55,-5.22) {β-1,4};
+\node[anchor=north,text=hlteal,font=\scriptsize] at (3.85,-7.3) {dashed: hydrogen bonds between neighbouring chains};
+\end{tikzpicture}
