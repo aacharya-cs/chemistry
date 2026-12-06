@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One-off converter: the two pandoc-Markdown source books -> book chapters.
 
-    python3 -I tools/convert/md2tex.py SOURCES_DIR
+    python3 -I tools/convert/md2tex.py SOURCES_DIR [VOL/CH ...]   (e.g. 1/5: that chapter only)
 
 SOURCES_DIR holds Organic_Chemistry_source/ and Physical_Chemistry_source/
 (the extracted zips).  Writes chapters/vol1 (Physical Chemistry),
@@ -128,7 +128,9 @@ def load_sources(src):
         if p.startswith('# '):
             n += 1
             vol1[n] = p
-    return {1: vol1, 2: vol2}
+    # a closing fence with text on the same line (one in the Physical source)
+    fix = lambda t: re.sub(r'(?m)^```[ \t]+(?=\S)', '```\n\n', t)
+    return {1: {k: fix(v) for k, v in vol1.items()}, 2: {k: fix(v) for k, v in vol2.items()}}
 
 
 # ------------------------------------------------------- label inventory ---
@@ -512,8 +514,11 @@ def main():
         for (n, slug, chlab, pre) in CHAPTERS[vol]:
             m = re.search(r'(?m)^# (.+)$', texts[vol][n])
             chtitle[(vol, n)] = md_inline_to_tex(m.group(1))
+    only = set(sys.argv[2:])          # e.g. 1/5 to regenerate Volume I, Chapter 5 only
     for vol in (1, 2):
         for (n, slug, chlab, pre) in CHAPTERS[vol]:
+            if only and f'{vol}/{n}' not in only:
+                continue
             tex, files, title = convert_chapter(vol, n, texts[vol][n], inv, report)
             (ROOT / f'chapters/vol{vol}/ch{n:02d}-{slug}.tex').write_text(tex)
             for name, body in files.items():
