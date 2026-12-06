@@ -1,0 +1,22 @@
+% fig:eqm-gibbs-extent: new 2026-12-06; cached by \tikzfig
+% A <=> B (ideal), G in units of RT relative to pure A: G(xi) = -xi + xi ln xi + (1-xi) ln(1-xi),
+% i.e. Delta G° = -RT (K = e = 2.72); minimum at xi = K/(1+K) = 0.731, G_min = -1.313.
+\begin{tikzpicture}
+\begin{axis}[width=9.5cm,height=6cm,xmin=0,xmax=1.0,ymin=-1.75,ymax=0.35,axis lines=left,clip=false,
+  xtick={0,1},xticklabels={pure A,pure B},ytick=\empty,
+  xlabel={extent of reaction},ylabel={Gibbs energy $G$},
+  x label style={at={(axis description cs:0.5,-0.08)}}]
+\addplot[hlblue,very thick,domain=0.001:0.999,samples=200]{-x+x*ln(x)+(1-x)*ln(1-x)};
+\draw[densely dashed,cInk!60] (axis cs:0,0)--(axis cs:1,-1);
+\fill[hlred] (axis cs:0.731,-1.313) circle(2pt);
+\node[text=hlred,font=\scriptsize,align=center] (eq) at (axis cs:0.60,-0.98){equilibrium: $Q=K$\\slope zero, $\Delta G=0$};
+\draw[hlred] (eq.south east)--(axis cs:0.725,-1.29);
+\draw[->,hlgreen,thick] (axis cs:0.13,-0.70)--(axis cs:0.33,-1.02);
+\node[text=hlgreen,font=\scriptsize,align=left,anchor=north west] at (axis cs:0.03,-1.12){$Q<K$: $\Delta G<0$,\\net forward};
+\draw[->,hlamb,thick] (axis cs:0.99,-1.14)--(axis cs:0.90,-1.32);
+\node[text=hlamb,font=\scriptsize,align=right,anchor=north east] at (axis cs:1.0,-1.38){$Q>K$: $\Delta G>0$,\\net reverse};
+\draw[<->,cInk] (axis cs:1.04,0)--(axis cs:1.04,-1) node[midway,right,font=\scriptsize,align=left]{$\Delta G^\circ$};
+\draw[densely dotted,cInk!60] (axis cs:0,0)--(axis cs:1.06,0);
+\node[font=\scriptsize,anchor=south west,text=cInk!70] at (axis cs:0.36,-0.36){straight line: no mixing};
+\end{axis}
+\end{tikzpicture}

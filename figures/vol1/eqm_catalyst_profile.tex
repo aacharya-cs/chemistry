@@ -1,0 +1,20 @@
+% fig:eqm-catalyst-profile: new 2026-12-06; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth]
+\draw[->,thick] (0,0)--(8.2,0) node[below left,font=\footnotesize]{reaction coordinate};
+\draw[->,thick] (0,0)--(0,4.6) node[above,font=\footnotesize]{energy};
+% reactants at 1.6, products at 0.6
+\draw[cInk,very thick] (0.4,1.6)--(1.4,1.6) .. controls (2.6,1.6) and (3.0,4.0) .. (4.0,4.0) .. controls (5.0,4.0) and (5.4,0.6) .. (6.6,0.6)--(7.6,0.6);
+\draw[hlblue,very thick,dashed] (1.4,1.6) .. controls (2.6,1.6) and (3.1,2.8) .. (4.0,2.8) .. controls (4.9,2.8) and (5.4,0.6) .. (6.6,0.6);
+\node[font=\scriptsize,anchor=south] at (0.9,1.65){reactants};
+\node[font=\scriptsize,anchor=south] at (7.1,0.65){products};
+\node[font=\scriptsize,anchor=south] at (4.0,4.05){uncatalysed};
+\node[font=\scriptsize,text=hlblue,anchor=north] at (4.0,2.72){catalysed};
+% barrier drops are equal
+\draw[<->,hlred] (4.0,2.85)--(4.0,3.95);
+\node[font=\scriptsize,text=hlred,align=left,anchor=west] (sd) at (5.2,3.75){barrier lowered by the\\same amount both ways};
+\draw[hlred!70] (sd.west)--(4.05,3.4);
+\draw[densely dotted,cInk!60] (0.4,1.6)--(1.4,1.6) (6.6,0.6)--(8.0,0.6);
+\draw[<->,cInk] (7.9,0.62)--(7.9,1.58) node[midway,right,font=\scriptsize]{$\Delta_\mathrm{r}H$ unchanged};
+\draw[densely dotted,cInk!60] (6.6,1.6)--(8.0,1.6);
+\draw[densely dotted,cInk!60] (1.4,1.6)--(6.6,1.6);
+\end{tikzpicture}

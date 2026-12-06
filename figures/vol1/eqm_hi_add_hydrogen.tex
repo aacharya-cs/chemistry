@@ -1,0 +1,26 @@
+% fig:eqm-hi-add-hydrogen: new 2026-12-06; cached by \tikzfig
+% H2 + I2 <=> 2HI, Kc = 54.8 (700 K). Start 10.0 mM H2 and I2 -> eq 2.127, 2.127, 15.75 mM.
+% At t = 4 add 10.0 mM H2 -> new eq 10.61, 0.607, 18.79 mM (Kc unchanged).
+% The time course is schematic (first-order relaxation); the end points are calculated.
+\begin{tikzpicture}
+\begin{axis}[width=10cm,height=6cm,xmin=0,xmax=8.6,ymin=0,ymax=21,axis lines=left,clip=false,
+  xtick={4},xticklabels={H$_2$ added},ytick={0,5,10,15,20},
+  xlabel={time},ylabel={concentration / $10^{-3}\ \mathrm{mol\,L^{-1}}$}]
+\addplot[hlblue,very thick,domain=0:4,samples=60]{10-7.873*(1-exp(-1.6*x))};
+\addplot[hlamb,thick,densely dashed,domain=0:4,samples=60]{10-7.873*(1-exp(-1.6*x))};
+\addplot[hlred,very thick,domain=0:4,samples=60]{2*7.873*(1-exp(-1.6*x))};
+\addplot[hlblue,very thick,domain=4:8,samples=60]{12.127-1.520*(1-exp(-1.6*(x-4)))};
+\addplot[hlamb,very thick,domain=4:8,samples=60]{2.127-1.520*(1-exp(-1.6*(x-4)))};
+\addplot[hlred,very thick,domain=4:8,samples=60]{15.746+2*1.520*(1-exp(-1.6*(x-4)))};
+\draw[hlblue,very thick] (axis cs:4,2.127)--(axis cs:4,12.127);
+\draw[densely dotted,cInk!60] (axis cs:4,0)--(axis cs:4,2.0);
+\node[text=hlblue,font=\scriptsize,anchor=south west] at (axis cs:0.9,4.6){[H$_2$] $=$ [I$_2$]};
+\node[text=hlred,font=\scriptsize,anchor=south] at (axis cs:2.6,16.0){[HI]};
+\node[text=hlred,font=\scriptsize,anchor=west] at (axis cs:8.05,18.79){[HI] 18.8};
+\node[text=hlblue,font=\scriptsize,anchor=west] at (axis cs:8.05,10.61){[H$_2$] 10.6};
+\node[text=hlamb,font=\scriptsize,anchor=west] at (axis cs:8.05,0.9){[I$_2$] 0.61};
+\node[font=\scriptsize,anchor=east] at (axis cs:3.95,19.6){first equilibrium};
+\node[font=\scriptsize,anchor=west] at (axis cs:4.05,19.6){new equilibrium};
+\node[font=\scriptsize,align=center,text=hlblue] at (axis cs:5.3,13.4){jump, then partly\\used up};
+\end{axis}
+\end{tikzpicture}
