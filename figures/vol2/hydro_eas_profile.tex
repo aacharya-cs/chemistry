@@ -1,0 +1,26 @@
+% fig:hydro-eas-profile: energy profile of electrophilic aromatic substitution, with the
+% (not followed) addition branch from the arenium ion; cached by \tikzfig.  Half-cosine segments.
+\begin{tikzpicture}
+\begin{axis}[width=11.5cm,height=7.0cm,xmin=0,xmax=10,ymin=0,ymax=12,xtick=\empty,ytick=\empty,
+  axis lines=left,xlabel={reaction coordinate},ylabel={energy},label style={font=\small},clip=false]
+\addplot[cInk,curve,domain=0.2:1.4]{4};
+\addplot[cPrim,curve,domain=1.4:3.4,samples=50]{4+6.5*(1-cos(180*(x-1.4)/2.0))/2};
+\addplot[cPrim,curve,domain=3.4:5.0,samples=50]{10.5-2.9*(1-cos(180*(x-3.4)/1.6))/2};
+% substitution: loss of H+
+\addplot[cPrim,curve,domain=5.0:6.0,samples=40]{7.6+1.0*(1-cos(180*(x-5.0)/1.0))/2};
+\addplot[cPrim,curve,domain=6.0:8.6,samples=60]{8.6-6.0*(1-cos(180*(x-6.0)/2.6))/2};
+\addplot[cPrim,curve,domain=8.6:9.8]{2.6};
+% addition: capture by the nucleophile (not followed)
+\addplot[cSteel,curve,dash pattern=on 5pt off 2pt,domain=5.0:6.2,samples=40]{7.6+1.6*(1-cos(180*(x-5.0)/1.2))/2};
+\addplot[cSteel,curve,dash pattern=on 5pt off 2pt,domain=6.2:8.6,samples=60]{9.2-3.4*(1-cos(180*(x-6.2)/2.4))/2};
+\addplot[cSteel,curve,dash pattern=on 5pt off 2pt,domain=8.6:9.8]{5.8};
+\node[font=\small,anchor=north,align=center] at (axis cs:0.8,3.8){$\mathrm{C_6H_6}$\\$\mathrm{+\ E^+}$};
+\node[font=\small,anchor=south,align=center] at (axis cs:3.4,10.6){TS$_1$ (slow step)};
+\node[font=\small,anchor=north,align=center] at (axis cs:5.0,7.4){arenium ion\\(not aromatic)};
+\node[font=\small,anchor=west,align=left] at (axis cs:9.85,2.6){$\mathrm{C_6H_5E + H^+}$\\substitution:\\aromatic ring restored};
+\node[font=\small,anchor=west,align=left,text=cSteel] at (axis cs:9.85,6.3){addition product\\(ring not aromatic)};
+\draw[{smallhead}-{smallhead},thin line,cPlum] (axis cs:3.4,4)--(axis cs:3.4,10.4);
+\node[font=\footnotesize,text=cPlum,anchor=east] at (axis cs:3.3,6.5){$E_a$};
+\draw[guide] (axis cs:1.4,4)--(axis cs:3.4,4);
+\end{axis}
+\end{tikzpicture}

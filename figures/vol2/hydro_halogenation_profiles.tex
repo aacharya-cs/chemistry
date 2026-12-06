@@ -1,0 +1,39 @@
+% fig:hydro-halogenation-profiles: energy profiles for H-abstraction from propane by Cl and by Br
+% (primary versus secondary hydrogen); cached by \tikzfig.  Built from half-cosine segments, so
+% every maximum and plateau has zero slope where it is labelled.  1 unit = 10 kJ/mol (schematic):
+% products 10 kJ apart in both panels; TS gap 0.3 units (Cl, ~3 kJ) and 1.5 units (Br, ~15 kJ).
+\begin{tikzpicture}
+\pgfplotsset{hydro hal/.style={width=7.5cm,height=6.6cm,xmin=0,xmax=10,ymin=0,ymax=12,
+  xtick=\empty,ytick=\empty,axis lines=left,xlabel={reaction coordinate},
+  label style={font=\small},title style={font=\small},clip=false}}
+\begin{axis}[hydro hal,ylabel={enthalpy},title={(a) $\mathrm{Cl^{\bullet}}$: exothermic, early TS}]
+\addplot[cInk,curve,domain=0.3:1.5]{6};
+\addplot[cSteel,curve,domain=1.5:3.2,samples=50]{6+1.0*(1-cos(180*(x-1.5)/1.7))/2};
+\addplot[cSteel,curve,domain=3.2:8.5,samples=80]{7.0-1.8*(1-cos(180*(x-3.2)/5.3))/2};
+\addplot[cSteel,curve,domain=8.5:9.8]{5.2};
+\addplot[cTeal,curve,domain=1.5:3.2,samples=50]{6+0.7*(1-cos(180*(x-1.5)/1.7))/2};
+\addplot[cTeal,curve,domain=3.2:8.5,samples=80]{6.7-2.5*(1-cos(180*(x-3.2)/5.3))/2};
+\addplot[cTeal,curve,domain=8.5:9.8]{4.2};
+\node[font=\small,anchor=north,align=center] at (axis cs:1.9,5.8){$\mathrm{Cl^{\bullet} + C_3H_8}$};
+\node[font=\small,anchor=south] at (axis cs:3.2,7.15){TSs nearly equal};
+\node[font=\small,anchor=south,text=cSteel] at (axis cs:9.1,5.3){1° + HCl};
+\node[font=\small,anchor=north,text=cTeal] at (axis cs:9.1,4.1){2° + HCl};
+\draw[{smallhead}-{smallhead},thin line,cPlum] (axis cs:9.95,4.2)--(axis cs:9.95,5.2);
+\node[font=\footnotesize,text=cPlum,anchor=west] at (axis cs:10.0,4.7){10 kJ};
+\end{axis}
+\begin{axis}[hydro hal,xshift=8.6cm,title={(b) $\mathrm{Br^{\bullet}}$: endothermic, late TS}]
+\addplot[cInk,curve,domain=0.3:1.5]{2};
+\addplot[cSteel,curve,domain=1.5:6.6,samples=80]{2+7.7*(1-cos(180*(x-1.5)/5.1))/2};
+\addplot[cSteel,curve,domain=6.6:8.5,samples=50]{9.7-2.0*(1-cos(180*(x-6.6)/1.9))/2};
+\addplot[cSteel,curve,domain=8.5:9.8]{7.7};
+\addplot[cTeal,curve,domain=1.5:6.6,samples=80]{2+6.2*(1-cos(180*(x-1.5)/5.1))/2};
+\addplot[cTeal,curve,domain=6.6:8.5,samples=50]{8.2-1.5*(1-cos(180*(x-6.6)/1.9))/2};
+\addplot[cTeal,curve,domain=8.5:9.8]{6.7};
+\node[font=\small,anchor=north,align=center] at (axis cs:1.9,1.8){$\mathrm{Br^{\bullet} + C_3H_8}$};
+\draw[{smallhead}-{smallhead},thin line,cPlum] (axis cs:6.6,8.25)--(axis cs:6.6,9.65);
+\node[font=\footnotesize,text=cPlum,anchor=east,align=right] (lab) at (axis cs:4.3,10.6){TSs differ\\by about 15 kJ};
+\draw[thin line,cPlum] (lab.east)--(axis cs:6.5,9.0);
+\node[font=\small,anchor=south,text=cSteel] at (axis cs:9.2,7.85){1° + HBr};
+\node[font=\small,anchor=north,text=cTeal] at (axis cs:9.2,6.55){2° + HBr};
+\end{axis}
+\end{tikzpicture}

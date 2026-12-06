@@ -169,14 +169,15 @@ the signatures of a \textbf{chain reaction} carried by free radicals.
 \begin{mechbox}{Free-radical chlorination of methane}
 \begin{center}
 \setchemfig{atom sep=2.0em}
+\setchemfig{atom sep=2.8em}%
 \chemfig{@{c1}Cl-[@{h1}]@{c2}Cl}
-\chemmove{\draw[fishhook](h1)..controls +(120:7mm) and +(70:5mm)..(c1.north); \draw[fishhook](h1)..controls +(60:7mm) and +(110:5mm)..(c2.north);}
+\chemmove{\draw[fishhook]([xshift=-2pt]h1)..controls +(100:6mm) and +(80:5mm)..(c1.north); \draw[fishhook]([xshift=2pt]h1)..controls +(80:6mm) and +(100:5mm)..(c2.north);}
 \ $\xrightarrow{\ h\nu\ }$\ \chemfig{Cl^{\bullet}}\ \ \chemfig{Cl^{\bullet}}
 \qquad\qquad
-\chemfig{@{cl}Cl^{\bullet}}\hspace{1.2em}\chemfig{@{h}H-[@{hc}]C(-[2]H)(-[6]H)-H}
-\chemmove{\draw[fishhook](cl.north)..controls +(70:6mm) and +(110:6mm)..([xshift=-3pt]h.north);
-  \draw[fishhook](hc)..controls +(120:7mm) and +(60:6mm)..([xshift=3pt]h.north);
-  \draw[fishhook](hc)..controls +(-60:5mm) and +(-120:5mm)..(hc.-10);}
+\chemfig{@{c}H_3C-[@{hc}]@{h}H}\hspace{1.8em}\chemfig{@{cl}Cl^{\bullet}}
+\chemmove{\draw[fishhook](cl.north)..controls +(110:6mm) and +(70:5mm)..($(h.east)!0.5!(cl.west)+(0,5pt)$);
+  \draw[fishhook]([xshift=2pt]hc)..controls +(80:7mm) and +(110:6mm)..($(h.east)!0.5!(cl.west)+(0,5pt)$);
+  \draw[fishhook]([xshift=-2pt]hc)..controls +(-100:5mm) and +(-60:4mm)..(c.south east);}
 \ $\longrightarrow$\ \chemfig{H-Cl}\ \ \chemfig{{}^{\bullet}CH_3}
 \end{center}
 
@@ -617,14 +618,14 @@ because the species that adds first is a bromine atom instead of a proton, the r
 \begin{mechbox}{Anti-Markovnikov addition of HBr (peroxide effect)}
 \begin{center}
 \setchemfig{atom sep=2.0em}
-\chemfig{@{br}Br^{\bullet}}\hspace{1.6em}\chemfig{@{c1}CH_2=[@{pi}]@{c2}CH-CH_3}
-\chemmove{\draw[fishhook](br.north)..controls +(70:6mm) and +(110:6mm)..([xshift=-6pt]c1.north);
-  \draw[fishhook](pi)..controls +(110:7mm) and +(70:6mm)..([xshift=-3pt]c1.north);
-  \draw[fishhook](pi)..controls +(-60:6mm) and +(-110:6mm)..(c2.south);}
-\quad$\longrightarrow$\quad
+\chemfig{@{br}Br^{\bullet}}\hspace{2.0em}\chemfig{@{c1}CH_2=[@{pi}]@{c2}CH-CH_3}
+\chemmove{\draw[fishhook](br.north)..controls +(70:5mm) and +(110:5mm)..($(br.east)!0.5!(c1.west)+(0,6pt)$);
+  \draw[fishhook]([xshift=-2pt]pi)..controls +(100:7mm) and +(60:6mm)..($(br.east)!0.5!(c1.west)+(0,6pt)$);
+  \draw[fishhook]([xshift=2pt]pi)..controls +(-70:5mm) and +(-110:4mm)..(c2.south);}
+\ $\longrightarrow$\
 \chemfig{Br-CH_2-\charge{90=\.}{C}H-CH_3}
-\quad$\xrightarrow{\ \mathrm{H{-}Br}\ }$\quad
-\chemfig{Br-CH_2-CH_2-CH_3}\ \ $+\ \mathrm{Br^{\bullet}}$
+\ $\xrightarrow{\ \mathrm{HBr}\ }$\
+\chemfig{Br-CH_2-CH_2-CH_3}\,$+\,\mathrm{Br^{\bullet}}$
 \end{center}
 
 \textbf{Initiation.} \(\mathrm{RO{-}OR} \xrightarrow{\Delta} \mathrm{2RO^{\bullet}}\), then
@@ -676,7 +677,8 @@ The same π electrons react with many other reagents. Each addition below is wor
 also for what it shows about the mechanism.
 
 \textbf{Halogens.} Bromine adds rapidly to alkenes at room temperature:
-\(\mathrm{CH_2{=}CH_2 + Br_2 \to BrCH_2CH_2Br}\). The reddish-brown colour of bromine water or of bromine in
+\[\mathrm{CH_2{=}CH_2 + Br_2 \to BrCH_2CH_2Br}\]
+The reddish-brown colour of bromine water or of bromine in
 \(\mathrm{CCl_4}\) disappears at once, which is the standard test for unsaturation. Bromine is not polar, but as
 it approaches the π cloud its electrons are pushed to the far end: the near bromine becomes δ+ and is attacked by
 the π electrons, while the far one leaves as bromide. The near bromine uses one of its lone pairs to bond to
@@ -975,8 +977,8 @@ whether the molecule can be flat, decide aromaticity; the pattern of bonds in a 
 
 \textbf{Preparation and properties of benzene.} Industrially, benzene comes from petroleum (aromatisation and
 catalytic reforming) and from coal tar. In the laboratory it is made by heating sodium benzoate with soda lime
-(decarboxylation), by heating phenol with zinc dust (\(\mathrm{C_6H_5OH + Zn \to C_6H_6 + ZnO}\)), or by the
-cyclic polymerisation of ethyne. It is a colourless, nonpolar liquid (boiling point 353 K), insoluble in water,
+(decarboxylation), by heating phenol with zinc dust (which removes the oxygen as ZnO), or by the cyclic polymerisation of
+ethyne. It is a colourless, nonpolar liquid (boiling point 353 K), insoluble in water,
 and burns with a sooty flame, typical of compounds with a high C : H ratio.
 
 \subsection{Electrophilic aromatic substitution}\label{sec:hydro-electrophilic-aromatic-substitution}
@@ -1049,7 +1051,10 @@ acid, and the protonated acid loses water to give the nitronium ion:
 \mathrm{HNO_3 + 2H_2SO_4 \rightleftharpoons NO_2^+ + H_3O^+ + 2HSO_4^-}
 \]
 In \textbf{halogenation}, the Lewis acid accepts a lone pair from one halogen atom,
-\(\mathrm{Br{-}Br + FeBr_3 \to Br^{\delta+}{\cdots}Br{-}FeBr_3^{\delta-}}\), polarising the Br--Br bond so much
+\[
+\mathrm{Br{-}Br + FeBr_3} \to \mathrm{Br}^{\delta+}{\cdots}\mathrm{Br{-}FeBr_3}^{\delta-}
+\]
+polarising the Br--Br bond so much
 that the outer bromine behaves as \(\mathrm{Br^+}\); the dark prevents the radical addition described below. In
 \textbf{sulphonation}, \(\mathrm{SO_3}\) is electrophilic at sulphur, which carries three electronegative oxygens.
 Sulphonation is reversible: heating benzenesulphonic acid with dilute acid or steam removes the
@@ -1181,8 +1186,8 @@ incoming electrophile lowers the \emph{ortho} share, more so the bulkier G is. N
 given as ``the major product'', because it is the one isolated most easily (it is the more symmetrical, higher
 melting isomer), but the numbers depend on the groups.
 
-Strongly activated rings react without a catalyst: phenol with bromine water gives 2,4,6-tribromophenol at once,
-and aniline gives 2,4,6-tribromoaniline as a white precipitate (\chref{ch:alcohols}, \chref{ch:amines}).
+Strongly activated rings react without a catalyst: with bromine water, phenol gives a white precipitate of
+2,4,6-tribromophenol at once, and aniline one of 2,4,6-tribromoaniline (\chref{ch:alcohols}, \chref{ch:amines}).
 
 \begin{exbox}{Predicting the product of a second substitution}\label{ex:hydro-second-substitution}
 Give the main product(s) of (a) nitration of chlorobenzene, (b) bromination of benzoic acid with
@@ -1643,8 +1648,8 @@ methyl H). The compound is \textbf{isopropylbenzene (cumene)}.
 \item
   Explain why chlorobenzene is nitrated more slowly than benzene but gives mainly 1-chloro-4-nitrobenzene.
 \item
-  A hydrocarbon \(\mathrm{C_5H_8}\) gives a white precipitate with ammoniacal \(\mathrm{AgNO_3}\) and, with
-  \(\mathrm{HgSO_4/H_2SO_4}\), gives 3-methylbutan-2-one. Identify it.
+  A hydrocarbon \(\mathrm{C_5H_8}\) gives a white precipitate with ammoniacal silver nitrate, and on
+  hydration (\(\mathrm{HgSO_4}\), dilute \(\mathrm{H_2SO_4}\)) gives 3-methylbutan-2-one. Identify it.
 \end{enumerate}
 
 \subsection*{Answers}
@@ -1663,8 +1668,8 @@ methyl H). The compound is \textbf{isopropylbenzene (cumene)}.
 \item
   Hex-3-ene, \(\mathrm{CH_3CH_2CH{=}CHCH_2CH_3}\).
 \item
-  Sodium propynide, \(\mathrm{CH_3C{\equiv}C^-Na^+}\), which displaces bromide from \(\mathrm{CH_3Br}\):
-  but-2-yne, \(\mathrm{CH_3C{\equiv}CCH_3}\).
+  Sodamide removes the terminal proton, giving sodium propynide, \(\mathrm{CH_3C{\equiv}C^-Na^+}\); the
+  propynide ion then displaces bromide from bromomethane, giving but-2-yne, \(\mathrm{CH_3C{\equiv}CCH_3}\).
 \item
   Addition would destroy the aromatic sextet and its 150 \(\mathrm{kJ\,mol^{-1}}\) resonance energy;
   substitution, by loss of \(\mathrm{H^+}\) from the arenium ion, regenerates it.

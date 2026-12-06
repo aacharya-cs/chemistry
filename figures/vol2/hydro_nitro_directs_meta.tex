@@ -1,0 +1,21 @@
+% fig:hydro-nitro-directs-meta: arenium ions for para and meta attack of E+ on nitrobenzene;
+% drawn inline by \figinput (chemfig).  Ring [:-120]*6(...): C1 top (bears NO2), C4 bottom.
+% Para attack: sp3 C4; + on C3, C1 (next to N+, crimson), C5.  Meta attack: sp3 C3; + on C2,
+% C4, C6.  The nitro group is drawn N+(=O)O-.
+{\setchemfig{atom sep=1.45em}%
+\begin{tabular}{@{}l@{}}
+\small\emph{para} attack: one structure puts the positive charge on the carbon joined to $\mathrm{N^+}$\\[2pt]
+\chemfig{[:-120]*6((-[:90]N^{+}(=[:30,1.3]O)-[:150,1.3]O^{-})=-\charge{-150:2pt=$\scriptstyle+$}{}-(-[:-60]H)(-[:-120]E)-=-)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6(\charge{0:3pt=\textcolor{cCrim}{$\scriptstyle+$}}{}(-[:90]N^{+}(=[:30,1.3]O)-[:150,1.3]O^{-})-=-(-[:-60]H)(-[:-120]E)-=-)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((-[:90]N^{+}(=[:30,1.3]O)-[:150,1.3]O^{-})-=-(-[:-60]H)(-[:-120]E)-\charge{-30:2pt=$\scriptstyle+$}{}-=)}%
+\quad\raisebox{-1.3em}{\parbox{9.5em}{\scriptsize\textcolor{cCrim}{two positive charges on adjacent atoms: very unstable}}}\\[14pt]
+\small\emph{meta} attack: the charge never sits next to $\mathrm{N^+}$\\[2pt]
+\chemfig{[:-120]*6((-[:90]N^{+}(=[:30,1.3]O)-[:150,1.3]O^{-})-\charge{150:2pt=$\scriptstyle+$}{}-(-[:180]E)(-[:240]H)-=-=)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((-[:90]N^{+}(=[:30,1.3]O)-[:150,1.3]O^{-})=-(-[:180]E)(-[:240]H)-\charge{-90:2pt=$\scriptstyle+$}{}-=-)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((-[:90]N^{+}(=[:30,1.3]O)-[:150,1.3]O^{-})=-(-[:180]E)(-[:240]H)-=-\charge{30:2pt=$\scriptstyle+$}{}-)}%
+\quad\raisebox{-1.3em}{\parbox{9.5em}{\scriptsize the least bad of a bad set: \emph{meta} product}}
+\end{tabular}}

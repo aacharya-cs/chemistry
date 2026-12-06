@@ -3,9 +3,9 @@
 % lower lobes red = the two phases).  Middle: the two delocalised rings of pi density.
 % Right: the hexagon-and-circle symbol.  The ring is drawn tilted (y scaled by 0.38).
 \begin{tikzpicture}[font=\footnotesize]
-\def\lobe{(0,0) .. controls (0.17,0.16) and (0.15,0.55) .. (0,0.58) .. controls (-0.15,0.55) and (-0.17,0.16) .. (0,0)}
+\def\lobe{(0,0) .. controls (0.13,0.14) and (0.11,0.48) .. (0,0.5) .. controls (-0.11,0.48) and (-0.13,0.14) .. (0,0)}
 \begin{scope}
-\foreach \a in {30,90,150,210,270,330}{\coordinate (v\a) at ({1.15*cos(\a)},{0.42*sin(\a)});}
+\foreach \a in {30,90,150,210,270,330}{\coordinate (v\a) at ({1.15*cos(\a)},{0.5*sin(\a)});}
 % back lobes first (vertices at 30, 90, 150 are behind)
 \foreach \a in {30,90,150}{
   \fill[cPrim!35,draw=cPrim!70,hair line,shift={(v\a)}] \lobe;
