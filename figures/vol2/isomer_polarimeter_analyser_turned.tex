@@ -1,16 +1,19 @@
-% fig:isomer-polarimeter-analyser-turned: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\scriptsize,x=1.45cm]
-\fill[hlamb!70] (0,0) circle(0.32); \node at (0,-0.75){lamp};
+% fig:isomer-polarimeter-analyser-turned: schematic polarimeter; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,x=1.45cm]
+\fill[hlamb!70] (0,0) circle(0.32);
 \foreach \a in {0,30,...,150}{\draw[hlamb,thick] (1.1,0)+(\a:0.35)--+(\a+180:0.35);}
-\node at (1.1,-1.05){unpolarised};
-\draw[thick,fill=hlbluebg] (2.0,-0.55) rectangle (2.25,0.55); \node[align=center] at (2.12,-0.75){polariser};
-\draw[hlblue,very thick] (2.95,-0.35)--(2.95,0.35); \node at (2.95,-1.15){plane-polarised};
+\draw[thick,fill=hlbluebg] (2.0,-0.55) rectangle (2.25,0.55);
+\draw[hlblue,very thick] (2.95,-0.35)--(2.95,0.35);
 \draw[thick,fill=hltealbg] (3.6,-0.45) rectangle (6.4,0.45); \node at (5.0,0){sample tube, length $l$};
-\node at (5.0,-0.75){solution, concentration $c$};
-\draw[hlred,very thick] (7.1,0)+(70:0.36)--+(250:0.36); \draw[dashed,ink!40] (7.1,-0.36)--(7.1,0.36);
-\draw[->,hlred] (7.1,0.45) arc (90:70:0.45); \node[text=hlred] at (7.35,0.62){$\alpha$};
-\node[align=center] at (7.1,-0.75){rotated by $\alpha$};
-\draw[thick,fill=hlbluebg] (7.9,-0.55) rectangle (8.15,0.55); \node[align=center] at (8.05,-1.3){analyser};
-\draw[thick] (9.0,0) ellipse (0.3 and 0.18); \fill (9.0,0) circle (0.08); \node at (9.0,-0.75){observer};
-\draw[->,ink!40] (0.35,0)--(0.75,0); \draw[->,ink!40] (1.5,0)--(1.95,0); \draw[->,ink!40] (2.3,0)--(2.75,0); \draw[->,ink!40] (6.45,0)--(6.85,0);
+\draw[dashed,cGrey] (7.1,-0.4)--(7.1,0.4);
+\draw[hlred,very thick] (7.1,0)+(70:0.38)--+(250:0.38);
+\draw[->,hlred] (7.1,0.5) arc (90:70:0.5); \node[text=hlred] at (7.32,0.68){$\alpha$};
+\draw[thick,fill=hlbluebg,rotate around={-20:(8.02,0)}] (7.9,-0.55) rectangle (8.15,0.55);
+\draw[thick] (9.0,0) ellipse (0.3 and 0.18); \fill (9.0,0) circle (0.08);
+\foreach \x/\y in {0.35/0.75,1.5/1.95,2.3/2.75,3.15/3.55,6.45/6.85,7.4/7.85,8.2/8.65}{\draw[->,cGrey] (\x,0)--(\y,0);}
+% labels in two staggered rows so that neighbours never touch
+\foreach \x/\t in {0/lamp,2.12/polariser,5.0/{solution, concentration $c$},8.02/{analyser, turned by $\alpha$}}
+  {\node[anchor=north] at (\x,-0.68) {\t};}
+\foreach \x/\t in {1.1/unpolarised,2.95/plane-polarised,7.1/{plane rotated by $\alpha$},9.0/observer}
+  {\node[anchor=north] at (\x,-1.08) {\t};}
 \end{tikzpicture}

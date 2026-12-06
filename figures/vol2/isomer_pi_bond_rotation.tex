@@ -1,0 +1,31 @@
+% fig:isomer-pi-bond-rotation: twisting one end of ethene by 90 degrees turns its p orbital perpendicular and breaks the pi bond; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+\tikzset{lobe/.style={fill=cPrim!25,draw=cPrim,thick},lobeb/.style={fill=cPrim!12,draw=cPrim,thick,dashed}}
+% ---- planar ethene: parallel p orbitals overlap ----
+\begin{scope}
+\fill[cPrim!10] (0,0.35) rectangle (1.5,1.05); \fill[cPrim!10] (0,-0.35) rectangle (1.5,-1.05);
+\draw[lobe] (0,0) .. controls (-0.45,0.6) and (-0.3,1.1) .. (0,1.1) .. controls (0.3,1.1) and (0.45,0.6) .. (0,0);
+\draw[lobe] (0,0) .. controls (-0.45,-0.6) and (-0.3,-1.1) .. (0,-1.1) .. controls (0.3,-1.1) and (0.45,-0.6) .. (0,0);
+\draw[lobe] (1.5,0) .. controls (1.05,0.6) and (1.2,1.1) .. (1.5,1.1) .. controls (1.8,1.1) and (1.95,0.6) .. (1.5,0);
+\draw[lobe] (1.5,0) .. controls (1.05,-0.6) and (1.2,-1.1) .. (1.5,-1.1) .. controls (1.8,-1.1) and (1.95,-0.6) .. (1.5,0);
+\draw[very thick] (0,0)--(1.5,0);
+\draw[thick] (0,0)--(-0.75,0.3) node[left]{H}; \draw[thick] (0,0)--(-0.75,-0.3) node[left]{H};
+\draw[thick] (1.5,0)--(2.25,0.3) node[right]{H}; \draw[thick] (1.5,0)--(2.25,-0.3) node[right]{H};
+\fill (0,0) circle (1.6pt); \fill (1.5,0) circle (1.6pt);
+\node[align=center,anchor=north] at (0.75,-1.35) {planar: the two $p$ orbitals are parallel\\and overlap side-on (the π bond)};
+\end{scope}
+\draw[->,very thick,cGrey] (3.3,0)--(4.6,0) node[midway,above,font=\footnotesize,align=center]{twist one end\\by $90^\circ$};
+% ---- twisted: perpendicular p orbitals, no overlap ----
+\begin{scope}[xshift=6.4cm]
+\draw[lobe] (0,0) .. controls (-0.45,0.6) and (-0.3,1.1) .. (0,1.1) .. controls (0.3,1.1) and (0.45,0.6) .. (0,0);
+\draw[lobe] (0,0) .. controls (-0.45,-0.6) and (-0.3,-1.1) .. (0,-1.1) .. controls (0.3,-1.1) and (0.45,-0.6) .. (0,0);
+% right p orbital now points towards and away from the viewer (drawn in perspective along the page diagonal)
+\draw[lobeb] (1.5,0) .. controls (1.75,0.55) and (2.25,0.6) .. (2.3,0.4) .. controls (2.35,0.2) and (2.0,0.05) .. (1.5,0);
+\draw[very thick] (0,0)--(1.5,0);
+\draw[lobe] (1.5,0) .. controls (1.25,-0.55) and (0.75,-0.6) .. (0.7,-0.4) .. controls (0.65,-0.2) and (1.0,-0.05) .. (1.5,0);
+\draw[thick] (0,0)--(-0.75,0.3) node[left]{H}; \draw[thick] (0,0)--(-0.75,-0.3) node[left]{H};
+\draw[thick] (1.5,0)--(1.62,0.8) node[above]{H}; \draw[thick] (1.5,0)--(1.62,-0.8) node[below]{H};
+\fill (0,0) circle (1.6pt); \fill (1.5,0) circle (1.6pt);
+\node[align=center,anchor=north] at (0.75,-1.35) {twisted: the $p$ orbitals are perpendicular;\\no overlap, the π bond is broken};
+\end{scope}
+\end{tikzpicture}

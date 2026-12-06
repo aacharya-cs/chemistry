@@ -1,9 +1,15 @@
-% fig:isomer-three-stereoisomers-tartaric: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:isomer-three-stereoisomers-tartaric: Fischer projections of (2R,3R)-, (2S,3S)- and meso-tartaric acid; drawn inline by \figinput (chemfig)
+% configurations checked: left C2 OH right = R, C3 OH left = R; meso C2 R, C3 S
 \setchemfig{atom sep=2.1em}
-\begin{tabular}{ccc}
-\chemfig{C(-[2]COOH)(-[4]H)(-[0]OH)-[6]C(-[4]HO)(-[0]H)-[6]COOH} &
-\chemfig{C(-[2]COOH)(-[4]HO)(-[0]H)-[6]C(-[4]H)(-[0]OH)-[6]COOH} &
-\begin{tikzpicture}[baseline=(m.base)]\node(m){\chemfig{C(-[2]COOH)(-[4]H)(-[0]OH)-[6]C(-[4]H)(-[0]OH)-[6]COOH}};\draw[dashed,hlred,thick] ([xshift=-2pt]m.west|-m.center)--([xshift=2pt]m.east|-m.center);\end{tikzpicture}\\[2pt]
-\small (2\emph{R},3\emph{R})-(+) & \small (2\emph{S},3\emph{S})-(--) & \small \emph{meso} (2\emph{R},3\emph{S})\\
-\multicolumn{2}{c}{\scriptsize enantiomers: m.p.\ 170 $^\circ$C, $[\alpha]_D = \pm12^\circ$} & \scriptsize mirror plane (red): m.p.\ 165 $^\circ$C, inactive
-\end{tabular}
+\begin{tikzpicture}
+\node (A) at (0,0) {\chemfig{C(-[2]COOH)(-[4]H)(-[0]OH)-[6]C(-[4]HO)(-[0]H)-[6]COOH}};
+\node (B) at (3.6,0) {\chemfig{C(-[2]COOH)(-[4]HO)(-[0]H)-[6]C(-[4]H)(-[0]OH)-[6]COOH}};
+\node (C) at (8.4,0) {\chemfig{C(-[2]COOH)(-[4]H)(-[0]OH)-[6]C(-[4]H)(-[0]OH)-[6]COOH}};
+\draw[dashed,cGrey,thick] (1.8,-1.55)--(1.8,1.55) node[above,font=\footnotesize]{mirror};
+\draw[dashed,cCrim,thick] ($(C.west)+(-0.1,0)$)--($(C.east)+(0.1,0)$);
+\node[font=\small] at (0,-1.85) {(2\emph{R},3\emph{R})-(+)};
+\node[font=\small] at (3.6,-1.85) {(2\emph{S},3\emph{S})-($-$)};
+\node[font=\small] at (8.4,-1.85) {\emph{meso} (2\emph{R},3\emph{S})};
+\node[font=\footnotesize,align=center] at (1.8,-2.55) {enantiomers: m.p.\ 170 $^\circ$C, $[\alpha]_\mathrm{D} = \pm12^\circ$\\racemic mixture: m.p.\ 206 $^\circ$C, inactive};
+\node[font=\footnotesize,align=center] at (8.4,-2.55) {internal mirror plane (red dashes)\\m.p.\ 165 $^\circ$C, optically inactive};
+\end{tikzpicture}
