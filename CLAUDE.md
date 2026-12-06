@@ -153,7 +153,7 @@ A box title is never empty. Don't nest boxes. Never put a `figure` float inside 
   - amount `n` (mol); molar mass `M` (g mol\(^{-1}\)); number of particles `N`; Avogadro `N_A`;
     mass `m`; molarity written as concentration `c` or `[\mathrm{A}]` with unit `M` = mol L\(^{-1}\);
     molality `m` (mol kg\(^{-1}\), as NCERT; in a passage that also needs a mass, write the mass `w`,
-    as NCERT does); mole fraction `x_\mathrm{A}`; mass percentage `w`.
+    as NCERT does); mole fraction `x_\mathrm{A}`; mass percentage in words (% w/w).
   - **pressure lower-case `p`** (`pV=nRT`, `p_\mathrm{ext}`, partial pressure `p_\mathrm{A}`, total
     `p_\mathrm{total}`), volume `V`, temperature `T` in kelvin (Celsius `t`), gas constant
     `R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}} = 0.0831\ \mathrm{L\,bar\,mol^{-1}\,K^{-1}}` (also
