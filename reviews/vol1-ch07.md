@@ -77,3 +77,63 @@ Gate: `python3 tools/qualitygate.py chapters/vol1/ch07-redox.tex` PASS; build 0 
 | 1 | Problem type 20 | Mixed activity-series and electrode-potential items | Split: 20 is the activity series (3 problems, new 20.3 on H₂ from acids); new type 21, "Electrode potentials, cell potential and Gibbs energy" (5 problems, NEET to JEE Advanced), each with Tell, Method and Trap | fixed |
 | 2 | Practice problems | No problem on cells | New problem 15 (Mg/Ag: 3.16 V, −610 kJ mol⁻¹) | fixed |
 | 3 | All types | At least two problems per type? | Checked: every one of the 21 types has at least 2 | fixed |
+
+# Tutor-readiness pass 1 (2026-12-06)
+
+Read front to back as a Class 11 student who has read only Vol I ch01–06. Every number and every equation in the chapter (35 equations, existing and new) was rechecked in Python for atoms and charge; all balance. Gate PASS (worked examples 9 → 15, misconceptions 9 → 10); build 0 errors, 0 overfull; 27 pages. No label renamed. Six new labels were added: `ex:redox-assign-on`, `ex:redox-tricky-on`, `ex:redox-dichromate-iodide`, `ex:redox-chlorate-disproportionation`, `ex:redox-n-factor-media`, `ex:redox-back-titration`.
+
+## Correctness
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | derivbox ΔG = −nFE, last paragraph | ΔrG° = −RT ln K credited to ch:equilibrium; it is derived in ch05 (sec:thermo-gibbs-energy-equilibrium) | Cited to ch:thermo with section ref; K recapped from ch:equilibrium; ln K = nFE°/RT stated, F/RT ≈ 39 V⁻¹ | fixed |
+| 2 | Problem 15.2 | Used E for equivalent mass ("E = 144/3"), which clashes with E for electrode potential (the chapter itself says it avoids E) | Item replaced (see Problems 2); equivalent mass written in words throughout | fixed |
+| 3 | Archetypes 9, 10, 15, 19 | Bare n, n_ox, n_red used for the n-factor, which clashes with n in nFE | Written as "n-factor" everywhere | fixed |
+| 4 | Whole chapter | Recheck | All numbers recomputed (Daniell −212 kJ mol⁻¹, log K = 37.2; Fe³⁺/I⁻ −44; Mg/Ag −610; Cu⁺ +0.36 V; Fe³⁺/Fe −0.04 V; volume strength 1.76 M, 3.52 N, 176 mL; pyrolusite 78.2%; Cu 50.0%; new back titration 55.6%). No errors found in existing content | fixed |
+
+## Explanation and foundations
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | sec:redox-oxidation-reduction-oxygen | The three definitions were stated in two sentences, with no example of each and no electronegativity recap | Each definition has its own example (2Mg + O₂; CuO + H₂; H₂S + Cl₂; 2Na + Cl₂). In-place recap of electronegativity: definition, trend, Pauling values F 4.0 … Na 0.9, consistent with ch03. Shows why gaining O and losing H are both electron loss, wholly or partly | fixed |
+| 2 | Same | "Half-reaction", "ionic equation" and "spectator ion" were used later (problems, ion-electron method) but never defined | Defined at the Zn/Cu²⁺ example; half-reactions displayed | fixed |
+| 3 | Same | Common error that oxidation needs oxygen | New misconception (Na/Cl₂; O oxidised in OF₂) | fixed |
+| 4 | sec:redox-oxidation-number-bookkeeping | ON defined in one sentence; rules listed; only F, O(OF₂) and peroxide explained | defbox with the counting formula ON = valence e⁻ − e⁻ owned, worked on HCl; "oxidation state" given as a synonym; why gaining electrons is called *reduction*. Every rule now has its reason from electronegativity or the octet (free element, ion, F, groups 1–2, H, O incl. superoxide and O₂F₂, halogens, sum rule). The priority order (F > groups 1–2 > H > O) is stated; the rule list was reordered to match it | fixed |
+| 5 | Same | No worked example of routine assignments | New ex:redox-assign-on (H₂SO₄, NH₄⁺/NO₃⁻, CrO₄²⁻/Cr₂O₇²⁻ (chromate ⇌ dichromate is not redox), K₂MnO₄, K₄[Fe(CN)₆], treating a group as a unit) | fixed |
+| 6 | Same | Tricky cases H₂O₂, OF₂, CrO₅, H₂SO₅, Fe₃O₄ appeared only in a limits paragraph or in problems; C₃O₂ was absent; what a fraction means was not explained | Paragraph on why fractions are averages; new ex:redox-tricky-on works all six from their structures (C₃O₂ +2/0/+2 → 4/3; Fe₃O₄ as FeO·Fe₂O₃). The tetrathionate example now shows the +5 count step by step and links to the thiosulphate n-factor. Limits paragraph points to the example instead of repeating it | fixed |
+| 7 | ON ladder paragraph | Max/min ON rules stated without reason; the ladder's meaning for oxidant/reductant roles appeared only in the figure | Reason given (valence electrons / octet); paragraph on roles leads into the next section | fixed |
+| 8 | sec:redox-oxidising-reducing-agents | Nothing on species that can act both ways | Paragraph: role read from the ladder; H₂O₂ oxidising Fe²⁺ and reducing MnO₄⁻ (both balanced); forward link to electrode potentials | fixed |
+| 9 | sec:redox-types-redox-reactions | "More reactive" was undefined; only one example per type | Second examples (3Mg + N₂, 2KClO₃) with ON changes; "more reactive" defined, with a forward ref to the activity series | fixed |
+| 10 | Balancing, both methods | Procedures were run-on sentences; no reason given for using H⁺/OH⁻/H₂O, or for the order of the steps | Two methodboxes; paragraphs explaining why those species (abundant, ON unchanged), why electrons come last, why the OH⁻ step is legitimate, and that the two methods must agree | fixed |
+| 11 | Same | No full ion-electron equation in acid (only one half); no disproportionation balanced | New ex:redox-dichromate-iodide (used later in iodometry); new ex:redox-chlorate-disproportionation (3Cl₂ + 6OH⁻, by both methods, contrasted with cold alkali) | fixed |
+| 12 | sec:redox-n-factor-equivalent | Mole, molarity, n-factor and equivalent mass from ch01 used without recap; ch01 writes equivalent mass as E | Recap paragraph with refs to sec:basic-molarity-molality-dilution and sec:basic-n-factor-equivalent; note that ch01's E is written in words here | fixed |
+| 13 | Same | No worked example of the n-factor in different media | New ex:redox-n-factor-media (KMnO₄ in 3 media with normality ↔ molarity; FeC₂O₄ n-factor 3) | fixed |
+| 14 | sec:redox-redox-titrations-practice | Titration vocabulary not recapped; "primary standard" undefined; reasons missing (why permanganate is self-indicating, why oxalate is warmed, why dichromate needs an indicator, why KI is in excess); Mohr's salt formula not given | Recap of the vocabulary (standard solution, equivalence point vs end point, primary standard), noting the two senses of "standard"; each reason added; Mohr's salt formula and why it is preferred to FeSO₄ | fixed |
+| 15 | Same | Back titration existed only in problems | Explained, plus new ex:redox-back-titration (pyrolusite + Mohr's salt, excess titrated with dichromate; 55.6%) | fixed |
+| 16 | sec:redox-galvanic-cells | Charge, current and volt were used without recap; "couple" was used before it was defined | Physics recap (coulomb, e, ampere, conventional current, 1 V = 1 J C⁻¹); redox couple defined | fixed |
+| 17 | sec:redox-electrode-potentials | No picture of why an electrode has a potential; no account of how non-metal couples are measured; oxidation-potential tables in other books not mentioned | Zn/Cu charge-separation picture; inert Pt electrode for Fe³⁺/Fe²⁺ and MnO₄⁻/Mn²⁺; note on older oxidation-potential sign convention | fixed |
+| 18 | sec:redox-cell-potential-gibbs | Gibbs energy and "reversible" were used with only a chref | Recap of G = H − TS, the three sign cases and reversible processes (with section refs); n in nFE explained as electrons per formula of reaction, which is not necessarily a reagent's n-factor (example 2Fe³⁺ + 2I⁻) | fixed |
+| 19 | ex:redox-daniell-energy | K ≈ 10³⁷ asserted | Computed: ln K = 85.7, log K = 37.2 | fixed |
+
+## Figures
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | redox_hydrogen_electrode | Zinc electrode unlabelled; no polarity signs (the Daniell figure has them) | "Zn" label and −/+ terminals added; re-rendered at 150 dpi, no overlap | fixed |
+| 2 | All 12 figures | Audit at 150 dpi against captions and text | All elements present and legible; nothing clipped or overlapping; every figure cited where used | fixed |
+
+## Coherence
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | Titrations vs electrochemistry | "Standard" is used in two senses (standard solution, standard state) | Flagged explicitly where the titration sense is introduced | fixed |
+| 2 | Notation | N (normality) vs number of particles; n (amount) vs n in nFE | "N never means a number of particles here"; the recap avoids the symbol n for amount | fixed |
+| 3 | Motivbox / Summary | Motivbox did not mention the titration families or back titration; the Summary lacked the ON priority order, the tricky cases, disproportionation balancing and back titration | Both updated | fixed |
+| 4 | CaCO₃ misconception | Badly spaced justified line | Reworded | fixed |
+
+## Problems
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | Problem 4.4 (H₂SO₅) | Duplicated new ex:redox-tricky-on (d) | Replaced by H₂S₂O₈ (naive +7, true +6), cross-referenced to the example | fixed |
+| 2 | Problem 15.2 (FeC₂O₄ equivalent mass) | Duplicated new ex:redox-n-factor-media (b) and used E | Replaced by KHC₂O₄: redox 64, acid–base 128 | fixed |

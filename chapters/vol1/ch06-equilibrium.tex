@@ -20,13 +20,15 @@ why a reaction stops where it does, how to calculate the resting mixture, and ho
 It starts from the observation that reactions stop part-way and shows that the resting state is
 \emph{dynamic}: forward and reverse reactions continue at equal rates. Counting particles with the mole and
 the molar concentration of \chref{ch:basic}, it then finds the one combination of concentrations that is
-fixed at a given temperature, the equilibrium constant \(K\), and builds the tools that go with it: the
-pressure form \(K_p\), which uses the ideal-gas equation \(pV = nRT\) (treated fully in \chref{ch:gases}),
-the reaction quotient \(Q\), and Le Chatelier's principle. The Gibbs energy of \chref{ch:thermo} explains
-\emph{why} \(K\) exists, through \(\Delta G^\circ = -RT\ln K\), and why it changes with temperature. The
-second half applies the same law to ions in water: acids and bases (the Lewis picture uses the lone pairs and
-incomplete octets of \chref{ch:bonding}), the pH scale, weak acids and bases, salt hydrolysis, buffers,
-titration curves and the solubility product. \chref{ch:redox} carries \(K\) into electrode potentials, and
+fixed at a given temperature, the equilibrium constant \(K\), and builds the tools that go with it: the ICE
+table for calculating equilibrium mixtures, the pressure form \(K_p\) (which uses the ideal-gas equation
+\(pV = nRT\) and partial pressures, recalled here and treated fully in \chref{ch:gases}), the degree of
+dissociation, the reaction quotient \(Q\), and Le Chatelier's principle. The Gibbs energy of
+\chref{ch:thermo} explains \emph{why} \(K\) exists, through \(\Delta G^\circ = -RT\ln K\), and why it changes
+with temperature. The second half applies the same law to ions in water: acids and bases (the Lewis picture
+uses the lone pairs and incomplete octets of \chref{ch:bonding}), the ionic product of water and the pH scale
+(with a short refresher on logarithms), weak acids and bases, polyprotic acids, salt hydrolysis, the
+common-ion effect, buffers, titration curves and indicators, and the solubility product with precipitation. \chref{ch:redox} carries \(K\) into electrode potentials, and
 in Volume~II the acid dissociation constants met here, as p\(K_a\), measure the acidity of alcohols,
 phenols and carboxylic acids and the basicity of amines (\chref{ch:electronic}, \chref{ch:acids},
 \chref{ch:amines}).
@@ -45,7 +47,10 @@ A reaction is \textbf{reversible} when its products can react with each other to
 write it with a double harpoon, \(\mathrm{H_2(g) + I_2(g) \rightleftharpoons 2HI(g)}\); the reaction read
 left to right is the \emph{forward} reaction and right to left the \emph{reverse} (or backward) reaction.
 
-Why should a reversible reaction stop part-way? Think about rates. A molecule of \(\mathrm{H_2}\) and one of
+Why should a reversible reaction stop part-way? Think about rates. The \textbf{rate} of a reaction is how
+fast it uses up a reactant or makes a product: the change in concentration per second, in
+\(\mathrm{mol\,L^{-1}\,s^{-1}}\). (Rates are studied fully in the Class 12 chemical kinetics; here we need only
+the idea that a reaction goes faster when its reacting molecules meet more often.) A molecule of \(\mathrm{H_2}\) and one of
 \(\mathrm{I_2}\) can react only when they collide, so the forward rate is proportional to how crowded the
 reactants are, that is, to their concentrations. At the start the bulb holds only \(\mathrm{H_2}\) and
 \(\mathrm{I_2}\): the forward rate is at its largest and the reverse rate is zero, because there is no HI
@@ -175,6 +180,12 @@ concentration and pressure forms.
 
 \subsection{\texorpdfstring{The law of mass action and $K_c$}{The law of mass action and Kc}}\label{sec:eqm-law-mass-action}
 
+Concentrations here are \textbf{molar concentrations} (molarity), as in \chref{ch:basic}
+(Section~\ref{sec:basic-molarity-molality-dilution}): the amount of a substance in moles divided by the
+volume in litres, \(c = n/V\), in \(\mathrm{mol\,L^{-1}}\), written M. The concentration of a species X is
+written \([\mathrm{X}]\). For a gas the ``volume'' is that of the whole vessel: \(0.0100\ \mathrm{mol}\) of
+\(\mathrm{H_2}\) in a \(2.00\ \mathrm{L}\) bulb has \([\mathrm{H_2}] = 0.00500\ \mathrm{M}\).
+
 Table~\ref{tab:eqm-hi-data} gives three experiments on \(\mathrm{H_2(g) + I_2(g) \rightleftharpoons
 2HI(g)}\) at \(700\ \mathrm{K}\), started from different mixtures. The equilibrium concentrations differ from
 experiment to experiment. Which combination of them, if any, is the same every time?
@@ -245,9 +256,12 @@ powers come from.
 
 The derivation needs a one-step reaction, and most reactions (including, as it turns out, the HI reaction)
 go by several steps. The law of mass action holds for them all the same: the powers come from the
-coefficients of the overall balanced equation whatever the mechanism. The general reason is thermodynamic
-(Section~\ref{sec:eqm-linking-thermodynamics}); it is stated here without proof, because the proof needs the
-way Gibbs energy depends on concentration, which is beyond Class 11.
+coefficients of the overall balanced equation whatever the mechanism. The general reason is thermodynamic,
+and \chref{ch:thermo} has already met it: the Gibbs energy of each gas depends on the logarithm of its
+pressure, a coefficient \(c\) turns \(c\ln p_\mathrm{C}\) into \(\ln p_\mathrm{C}^{\,c}\), and so the
+coefficients of the balanced equation become powers in \(K\), whatever the steps
+(Section~\ref{sec:eqm-linking-thermodynamics}). The rate picture is the one to keep in mind; the
+thermodynamic one is the proof.
 
 \begin{exbox}{Writing equilibrium constants}\label{ex:eqm-writing-kc}
 Write \(K_c\) for (a) \(\mathrm{N_2(g) + 3H_2(g) \rightleftharpoons 2NH_3(g)}\);
@@ -310,7 +324,9 @@ becomes
 K_c = [\mathrm{CO_2}], \qquad K_p = p_{\mathrm{CO_2}},
 \]
 where \(K_p\) is the same constant written with the \textbf{partial pressure} \(p_{\mathrm{CO_2}}\) instead
-of the concentration (\(K_p\) is defined fully in Section~\ref{sec:eqm-relation}). The same holds for a pure
+of the concentration. (In a mixture of gases the partial pressure of one gas is the pressure it would exert
+if it alone filled the vessel; here \(\mathrm{CO_2}\) is the only gas, so it is simply the pressure of the
+gas. \(K_p\) and partial pressures are treated fully in Section~\ref{sec:eqm-relation}.) The same holds for a pure
 liquid, and for the solvent water in a dilute aqueous solution, whose concentration (\(55.5\
 \mathrm{mol\,L^{-1}}\)) is hardly changed by a little solute. Pure solids, pure liquids and the solvent are
 therefore left out of the equilibrium expression.
@@ -399,6 +415,37 @@ amounts. Every such problem uses the same bookkeeping.
 
 \end{methodbox}
 
+The table can run in either direction. If the equilibrium composition is measured, it gives \(K\); if \(K\)
+is known, it gives the equilibrium composition. The three examples below cover both, and the case where an
+approximation makes the algebra easy.
+
+\begin{exbox}{\texorpdfstring{$K_c$ from equilibrium amounts}{Kc from equilibrium amounts}}\label{ex:eqm-kc-from-data}
+\(1.00\ \mathrm{mol}\) of \(\mathrm{N_2}\) and \(3.00\ \mathrm{mol}\) of \(\mathrm{H_2}\) are sealed in a
+\(10.0\ \mathrm{L}\) vessel and held at a fixed temperature. At equilibrium the vessel contains \(0.400\
+\mathrm{mol}\) of \(\mathrm{NH_3}\). Find \(K_c\) for \(\mathrm{N_2(g) + 3H_2(g) \rightleftharpoons 2NH_3(g)}\).
+
+\emph{Reasoning.} Only one equilibrium amount is measured, so the table supplies the others. Work in moles,
+then divide by the volume. Making \(0.400\ \mathrm{mol}\) of \(\mathrm{NH_3}\) (\(+2x\)) needs \(x = 0.200\
+\mathrm{mol}\) of \(\mathrm{N_2}\) and \(3x = 0.600\ \mathrm{mol}\) of \(\mathrm{H_2}\).
+\begin{center}
+\begin{tabular}{@{}lccc@{}}\toprule
+ & \(\mathrm{N_2}\) & \(\mathrm{H_2}\) & \(\mathrm{NH_3}\) \\ \midrule
+I / mol & 1.00 & 3.00 & 0 \\
+C / mol & \(-0.200\) & \(-0.600\) & \(+0.400\) \\
+E / mol & 0.800 & 2.40 & 0.400 \\
+E / M (divide by 10.0 L) & 0.0800 & 0.240 & 0.0400 \\ \bottomrule
+\end{tabular}
+\end{center}
+\[
+K_c = \frac{[\mathrm{NH_3}]^2}{[\mathrm{N_2}][\mathrm{H_2}]^3}
+    = \frac{(0.0400\ \mathrm{M})^2}{(0.0800\ \mathrm{M})(0.240\ \mathrm{M})^3}
+    = \frac{1.60\times10^{-3}}{1.106\times10^{-3}}\ \mathrm{M^{-2}} = 1.45\ \mathrm{L^2\,mol^{-2}}.
+\]
+The unit is \(\mathrm{M^{2-4}} = \mathrm{M^{-2}}\), as \(\Delta n = 2 - 4 = -2\) predicts. Putting the amounts
+in moles straight into \(K_c\), without dividing by the volume, would give \(0.0145\), wrong by a factor of
+\(10.0^2\): the volume cancels only when \(\Delta n = 0\).
+\end{exbox}
+
 \begin{exbox}{An equilibrium mixture from \texorpdfstring{$K_c$}{Kc}}\label{ex:eqm-ice-hi}
 \(0.0100\ \mathrm{mol}\) each of \(\mathrm{H_2}\) and \(\mathrm{I_2}\) are sealed in a \(1.00\ \mathrm{L}\)
 vessel at \(700\ \mathrm{K}\), where \(K_c = 54.8\). Find the equilibrium concentrations.
@@ -420,6 +467,33 @@ giving \(x = 0.07403/9.403 = 7.87\times10^{-3}\ \mathrm{M}\). Hence \([\mathrm{H
 2.13\times10^{-3}\ \mathrm{M}\) and \([\mathrm{HI}] = 1.57\times10^{-2}\ \mathrm{M}\), the first row of
 Table~\ref{tab:eqm-hi-data}. Check: \((0.01575)^2/(0.00213)^2 = 54.7\), equal to \(K_c\) within rounding.
 \end{exbox}
+
+\begin{exbox}{A small \texorpdfstring{$K$}{K}: the approximation and the 5\% check}\label{ex:eqm-ice-small-k}
+In the cylinder of a car engine air is briefly heated to about \(2000\ \mathrm{K}\), where
+\(\mathrm{N_2(g) + O_2(g) \rightleftharpoons 2NO(g)}\) has \(K_c = 4.0\times10^{-4}\). Starting from
+\([\mathrm{N_2}] = 0.0400\ \mathrm{M}\) and \([\mathrm{O_2}] = 0.0100\ \mathrm{M}\), find the equilibrium
+concentration of NO.
+
+\emph{Reasoning.} I: \(0.0400\), \(0.0100\), \(0\). C: \(-x\), \(-x\), \(+2x\). E: \(0.0400-x\),
+\(0.0100-x\), \(2x\). So
+\[
+\frac{(2x)^2}{(0.0400-x)(0.0100-x)} = 4.0\times10^{-4}.
+\]
+This is a quadratic, but \(K\) is so small that very little NO forms, so \(x\) should be tiny compared with
+both starting concentrations. \emph{Try} \(0.0400 - x \approx 0.0400\) and \(0.0100 - x \approx 0.0100\):
+\[
+4x^2 = 4.0\times10^{-4}\times0.0400\times0.0100 = 1.6\times10^{-7}, \qquad x^2 = 4.0\times10^{-8},
+\qquad x = 2.0\times10^{-4}\ \mathrm{M}.
+\]
+\emph{Check}: \(x\) is \(2.0\times10^{-4}/0.0100 = 2\%\) of the smaller starting concentration, under the
+working limit of \(5\%\), so the approximation stands (solving the full quadratic gives \(x = 1.98\times10^{-4}\
+\mathrm{M}\), \(1\%\) different). Hence \([\mathrm{NO}] = 2x = 4.0\times10^{-4}\ \mathrm{M}\). Had \(x\) come
+out above \(5\%\), we would have gone back and solved the quadratic (one of the practice problems at the end of the chapter is such a case).
+\end{exbox}
+
+The \(5\%\) rule is a working convention, not a law: it says the error made by dropping \(x\) is smaller than
+the uncertainty of data quoted to two or three significant figures. The same rule returns, unchanged, for weak
+acids in Section~\ref{sec:eqm-weak-acid-approximation}.
 
 \subsection{Manipulating equilibrium constants}\label{sec:eqm-manipulating-equilibrium-constants}
 
@@ -459,11 +533,22 @@ cancels), with \(K_1K_2 = 0.10\). The target is half of this, so \(K = (0.10)^{1
 
 \subsection{\texorpdfstring{$K_p$ and its relation to $K_c$}{Kp and its relation to Kc}}\label{sec:eqm-relation}
 
-For reactions between gases it is often easier to measure pressures than concentrations. In a mixture of
-gases each gas contributes a \textbf{partial pressure}, the pressure it would exert if it alone filled the
-vessel; by Dalton's law the partial pressures add up to the total pressure, and the partial pressure of a gas
-is its mole fraction times the total, \(p_\mathrm{A} = x_\mathrm{A}\,p_\mathrm{total}\)
-(\chref{ch:gases}). The equilibrium constant written with partial pressures is \(K_p\):
+For reactions between gases it is often easier to measure pressures than concentrations. Two facts about
+gases are needed, both used already in \chref{ch:basic} and \chref{ch:thermo} and developed fully in
+\chref{ch:gases}. First, an ideal gas obeys \(pV = nRT\): at a fixed temperature its pressure is set by how
+many moles share each litre. Second, in a mixture each gas behaves as if the others were absent. Each gas
+therefore contributes a \textbf{partial pressure}, the pressure it would exert if it alone filled the vessel,
+\(p_\mathrm{A} = n_\mathrm{A}RT/V\), and the partial pressures add up to the total pressure
+(\textbf{Dalton's law of partial pressures}):
+\[
+p_\mathrm{total} = p_\mathrm{A} + p_\mathrm{B} + \cdots = (n_\mathrm{A} + n_\mathrm{B} + \cdots)\frac{RT}{V}.
+\]
+Dividing \(p_\mathrm{A}\) by \(p_\mathrm{total}\), the \(RT/V\) cancels and leaves
+\(p_\mathrm{A}/p_\mathrm{total} = n_\mathrm{A}/n_\mathrm{total} = x_\mathrm{A}\), the mole fraction of
+\chref{ch:basic}. So the partial pressure of a gas is its mole fraction times the total,
+\(p_\mathrm{A} = x_\mathrm{A}\,p_\mathrm{total}\): in air at \(1.00\ \mathrm{bar}\), with
+\(x_{\mathrm{O_2}} = 0.21\), \(p_{\mathrm{O_2}} = 0.21\ \mathrm{bar}\). The equilibrium constant written with
+partial pressures is \(K_p\):
 \[
 K_p = \frac{p_\mathrm{C}^{\,c}\,p_\mathrm{D}^{\,d}}{p_\mathrm{A}^{\,a}\,p_\mathrm{B}^{\,b}}
 \qquad(\text{all gases; pressures in bar}).
@@ -535,7 +620,9 @@ For \(\mathrm{AB \rightleftharpoons A + B}\) (such as \(\mathrm{PCl_5}\)) the sa
 \(K_p = \alpha^2 p/(1-\alpha^2)\).
 
 Dissociation also changes the density of the gas. At fixed temperature and pressure the volume of a gas is
-proportional to the number of moles, so its density is inversely proportional to the moles present. If each
+proportional to the number of moles, so its density is inversely proportional to the moles present. (Recall
+from \chref{ch:basic} that the \emph{vapour density} of a gas is its density relative to hydrogen at the same
+temperature and pressure, equal to half its molar mass.) If each
 molecule splits into \(n\) particles, \(1\) mol becomes \(1 + (n-1)\alpha\) mol. Writing \(D\) for the
 vapour density the undissociated gas would have (half its molar mass) and \(d\) for the observed vapour
 density,
@@ -611,9 +698,10 @@ proceeds. A statement such as ``adding reactant lowers \(K\)'' confuses them: ad
 \subsection{\texorpdfstring{Linking $K$ to thermodynamics}{Linking K to thermodynamics}}\label{sec:eqm-linking-thermodynamics}
 
 \chref{ch:thermo} showed that a process at constant temperature and pressure goes forward when its Gibbs
-energy change is negative, and introduced \(\Delta G^\circ = -RT\ln K\)
-(Section~\ref{sec:thermo-gibbs-energy-equilibrium}). Here is where that equation comes from, and why a
-reaction stops part-way at all.
+energy change is negative, \(\Delta G = \Delta H - T\Delta S < 0\), and ended with \(\Delta G^\circ = -RT\ln K\)
+(Section~\ref{sec:thermo-gibbs-energy-equilibrium}). We now have \(Q\) and \(K\) in hand, so this is the place
+to recall where that equation comes from, what it says about the direction of a reaction, and why a reaction
+stops part-way at all.
 
 \(\Delta G^\circ\) is the Gibbs energy change when the reactants, each in its standard state (\(1\ \mathrm{bar}\)
 for gases, \(1\ \mathrm{mol\,L^{-1}}\) for solutes), turn completely into products in their standard states.
@@ -622,8 +710,14 @@ A real mixture is not in standard states, and its Gibbs energy change depends on
 \[
 \Delta G = \Delta G^\circ + RT\ln Q .
 \]
-This equation is stated without proof, because deriving it needs the way the Gibbs energy of each substance
-depends on its concentration, a topic beyond Class 11. It behaves sensibly: when \(Q\) is small (little
+\chref{ch:thermo} derived this for gases (Section~\ref{sec:thermo-gibbs-energy-equilibrium}). The key step was
+that the molar Gibbs energy of an ideal gas at pressure \(p\) (in bar) is \(G_\mathrm{m} =
+G_\mathrm{m}^\circ + RT\ln p\): squeezing a gas raises its Gibbs energy, and only logarithmically. Adding these
+terms for products and subtracting them for reactants, with each multiplied by its coefficient, collects the
+logarithms into \(RT\ln Q\). For solutes the same form holds with concentrations in \(\mathrm{mol\,L^{-1}}\)
+in place of pressures in bar; that is stated without proof, because it needs the theory of solutions. Here
+\(\ln\) is the natural logarithm, and \(\ln x = 2.303\log x\), where \(\log\) is the ordinary logarithm to base
+ten (the rules of logarithms are recalled in Section~\ref{sec:eqm-ph-scale}). The equation behaves sensibly: when \(Q\) is small (little
 product) \(\ln Q\) is large and negative, so \(\Delta G < 0\) and the reaction goes forward; when \(Q\) is
 large, \(\Delta G > 0\) and it goes in reverse. Equilibrium is the composition at which neither direction
 lowers the Gibbs energy, \(\Delta G = 0\), and there \(Q = K\):
@@ -851,10 +945,15 @@ wrong: it increases the yield of ammonia at the same \(K\).
 
 \subsection{Catalysts}\label{sec:eqm-catalysts}
 
-A catalyst provides a different reaction pathway with a lower activation energy
-(Figure~\ref{fig:eqm-catalyst-profile}). The barrier is lowered by the same amount whichever way it is
+Not every collision leads to reaction. Old bonds must be stretched and partly broken before new ones form,
+so the colliding molecules must bring in at least a certain minimum energy, the \textbf{activation energy}.
+On an energy diagram this is a hill between reactants and products (Figure~\ref{fig:eqm-catalyst-profile}),
+and the higher the hill, the smaller the fraction of collisions energetic enough to cross it and the slower
+the reaction. A \textbf{catalyst} is a substance that speeds up a reaction without being used up: it provides
+a different reaction pathway with a lower hill, a lower activation energy. The barrier is lowered by the same amount whichever way it is
 crossed, because the forward and reverse reactions pass over the same summit; so the forward and reverse
-rates are increased by the same factor, and their ratio \(k_\mathrm{f}/k_\mathrm{b} = K\) does not change.
+rates are increased by the same factor, and their ratio \(k_\mathrm{f}/k_\mathrm{b} = K\) (Section~\ref{sec:eqm-law-mass-action}) does not
+change.
 A catalyst therefore brings a system to equilibrium \textbf{faster} but does \textbf{not} change the
 equilibrium composition or the value of \(K\). It also leaves \(\Delta_\mathrm{r}H\) and
 \(\Delta_\mathrm{r}G^\circ\) unchanged, since the start and end points are the same.
@@ -864,6 +963,13 @@ equilibrium composition or the value of \(K\). It also leaves \(\Delta_\mathrm{r
 \tikzfig{eqm_catalyst_profile}
 \figcaption{fig:eqm-catalyst-profile}{A catalyst lowers the energy barrier by the same amount in both directions, so it speeds up the forward and reverse reactions equally. The energies of reactants and products, and so \(\Delta_\mathrm{r}H\) and \(K\), are unchanged.}
 \end{figure}
+
+\begin{misconception}
+``A catalyst increases the yield'' is wrong. It gives the same equilibrium yield sooner. A catalyst that
+favoured the forward reaction alone would let a system run forward, then (with the catalyst removed) relax
+back, round and round, a perpetual-motion machine that the second law of \chref{ch:thermo} forbids. In
+industry the time saved is what matters: the yield reached in seconds rather than years.
+\end{misconception}
 
 \begin{connection}
 The Haber--Bosch synthesis of ammonia, \(\mathrm{N_2 + 3H_2 \rightleftharpoons 2NH_3}\)
@@ -885,7 +991,7 @@ The second half of the chapter turns to the most important family of equilibria 
 in water, above all the transfer of protons. Blood holds its pH within a few hundredths of a unit, the
 oceans buffer the carbon cycle, and every titration in a laboratory is an acid--base equilibrium being
 steered. Before calculating anything we need to know which substances give ions in water, and what
-``acid'' and ``base'' mean; the definition was sharpened three times in fifty years.
+``acid'' and ``base'' mean; three successive definitions, each wider than the last, were proposed within forty years.
 
 \subsection{Strong and weak electrolytes}\label{sec:eqm-electrolytes}
 
@@ -906,7 +1012,7 @@ and everything learned in the first half of the chapter applies to it. This is \
 \textbf{Arrhenius (1884).} An acid is a substance that gives hydrogen ions, \(\mathrm{H^+}\), in water; a
 base gives hydroxide ions, \(\mathrm{OH^-}\). Neutralisation is then simply
 \(\mathrm{H^+ + OH^- \to H_2O}\), which explains why the heat of neutralisation of any strong acid by any
-strong base is the same (about \(-57\ \mathrm{kJ\,mol^{-1}}\)). A bare proton, a particle about \(10^{-15}\
+strong base is the same (about \(-57.1\ \mathrm{kJ\,mol^{-1}}\), as measured in \chref{ch:thermo}). A bare proton, a particle about \(10^{-15}\
 \mathrm{m}\) across carrying a full positive charge, cannot exist alone in water: it attaches to the lone
 pair of a water molecule to form the \textbf{hydronium ion} \(\mathrm{H_3O^+}\), itself further hydrated.
 \(\mathrm{H^+(aq)}\) and \(\mathrm{H_3O^+(aq)}\) mean the same thing, and this chapter uses both. The
@@ -1045,7 +1151,32 @@ powers of ten. Sørensen (1909) tamed that range with a logarithmic scale:
 \mathrm{pH} = -\log_{10}[\mathrm{H^+}], \qquad \mathrm{pOH} = -\log_{10}[\mathrm{OH^-}], \qquad
 \mathrm{p}K_w = -\log_{10}K_w .
 \]
-Taking \(-\log_{10}\) of \(K_w = [\mathrm{H^+}][\mathrm{OH^-}]\) turns the product into a sum:
+The ``p'' means ``take minus the logarithm to base ten of''. Every calculation from here to the end of the
+chapter uses logarithms, so it is worth a minute to recall how they work.
+
+\begin{methodbox}{Working with logarithms}
+
+The logarithm to base ten of a number is the power to which 10 must be raised to give that number:
+\(\log 1000 = 3\) because \(10^3 = 1000\), and \(\log 10^{-7} = -7\). In this book \(\log\) always means
+\(\log_{10}\), and \(\ln\) the natural logarithm, with \(\ln x = 2.303\log x\).
+\begin{enumerate}
+\tightlist
+\item \textbf{Product}: \(\log(ab) = \log a + \log b\). So \(\log(2.0\times10^{-3}) = \log 2.0 + \log 10^{-3}
+  = 0.30 - 3 = -2.70\).
+\item \textbf{Quotient}: \(\log(a/b) = \log a - \log b\), so \(-\log(a/b) = \log(b/a)\).
+\item \textbf{Power}: \(\log(a^n) = n\log a\). So \(\log\sqrt{a} = \tfrac12\log a\).
+\item Worth remembering: \(\log 1 = 0\), \(\log 2 = 0.30\), \(\log 3 = 0.48\), \(\log 5 = 0.70\). A number
+  between 1 and 10 has a logarithm between 0 and 1; a number below 1 has a negative logarithm.
+\item \textbf{Antilogarithm} (going back from pH to \([\mathrm{H^+}]\)): \([\mathrm{H^+}] = 10^{-\mathrm{pH}}\).
+  For pH \(2.88\), split the power into a whole number and a part between 0 and 1:
+  \(10^{-2.88} = 10^{0.12}\times10^{-3} = 1.32\times10^{-3}\ \mathrm{M}\) (a calculator does it in one step).
+\end{enumerate}
+Applied to pH: \([\mathrm{H^+}] = 1.0\times10^{-3}\ \mathrm{M}\) gives pH \(3.00\); \(2.0\times10^{-3}\
+\mathrm{M}\) gives pH \(2.70\) (rule 1); and a pH that is one unit lower means ten times the \([\mathrm{H^+}]\).
+
+\end{methodbox}
+
+Taking \(-\log_{10}\) of \(K_w = [\mathrm{H^+}][\mathrm{OH^-}]\) turns the product into a sum (rule 1):
 
 \begin{keybox}{pH, pOH and \texorpdfstring{p$K_w$}{pKw}}
 
@@ -1269,9 +1400,32 @@ The overall constant for \(\mathrm{H_2S \rightleftharpoons 2H^+ + S^{2-}}\) is t
 \(K_a = K_{a1}K_{a2}\), by the addition rule. Successive constants always fall, usually by a factor of
 \(10^4\) or more (for phosphoric acid \(7.5\times10^{-3}\), \(6.2\times10^{-8}\), \(4.2\times10^{-13}\)),
 because the second proton has to be pulled away from an ion that is already negative, which holds it more
-strongly. In practice the first step supplies almost all the \(\mathrm{H^+}\): for \(0.10\ \mathrm{M}\)
-\(\mathrm{H_2S}\), \([\mathrm{H^+}] \approx \sqrt{K_{a1}c} = 9.5\times10^{-5}\ \mathrm{M}\) (pH 4.02), and the
-second step barely adds to it, leaving \([\mathrm{S^{2-}}] \approx K_{a2} = 1.2\times10^{-13}\ \mathrm{M}\).
+strongly. In practice the first step supplies almost all the \(\mathrm{H^+}\), and a polyprotic acid can be
+treated as a monoprotic weak acid with \(K_{a1}\).
+
+\begin{exbox}{A diprotic acid}\label{ex:eqm-polyprotic}
+Find \([\mathrm{H^+}]\), the pH and \([\mathrm{S^{2-}}]\) in \(0.10\ \mathrm{M}\) \(\mathrm{H_2S}\)
+(\(K_{a1} = 9.1\times10^{-8}\), \(K_{a2} = 1.2\times10^{-13}\)).
+
+\emph{Reasoning.} \emph{First step} (a weak acid with \(K_{a1}\)): \([\mathrm{H^+}] \approx
+\sqrt{K_{a1}c} = \sqrt{9.1\times10^{-8}\times0.10} = 9.5\times10^{-5}\ \mathrm{M}\), so pH \(= 4.02\). Check:
+\(\alpha = 9.5\times10^{-5}/0.10 = 0.095\%\), so the approximation is excellent, and
+\([\mathrm{HS^-}] = [\mathrm{H^+}] = 9.5\times10^{-5}\ \mathrm{M}\).
+
+\emph{Second step}: \(K_{a2} = [\mathrm{H^+}][\mathrm{S^{2-}}]/[\mathrm{HS^-}]\). Because \(K_{a2}\) is a
+million times smaller than \(K_{a1}\), this step changes \([\mathrm{H^+}]\) and \([\mathrm{HS^-}]\)
+negligibly, so they stay equal and cancel:
+\[
+[\mathrm{S^{2-}}] = K_{a2}\,\frac{[\mathrm{HS^-}]}{[\mathrm{H^+}]} \approx K_{a2} = 1.2\times10^{-13}\ \mathrm{M}.
+\]
+The second step adds only about \(10^{-13}\ \mathrm{M}\) of \(\mathrm{H^+}\) to the \(10^{-4}\ \mathrm{M}\)
+from the first. In a solution of the acid alone, the concentration of the doubly charged ion equals
+\(K_{a2}\), whatever the concentration of the acid.
+\end{exbox}
+
+That tiny \([\mathrm{S^{2-}}]\) can be tuned. Adding a strong acid raises \([\mathrm{H^+}]\) and, by Le
+Chatelier, pushes both steps back, lowering \([\mathrm{S^{2-}}]\) further; qualitative analysis uses exactly
+this to precipitate some metal sulphides and not others (Section~\ref{sec:eqm-common-ion-effect-28}).
 
 \subsection{Acid strength and molecular structure}\label{sec:eqm-acid-strength-structure}
 
@@ -1297,40 +1451,19 @@ acids are stronger than alcohols and phenols (\chref{ch:electronic}, \chref{ch:a
 \section{Salts, Buffers, and Solubility}\label{sec:eqm-part-salts-buffers-solubility}
 
 The final part applies everything so far (equilibrium constants, Le Chatelier, the weak-acid mathematics) to
-the situations that dominate laboratory work: an equilibrium pushed by a shared ion, salts that are not
-neutral, solutions that refuse to change their pH, the course of a titration, and salts that barely
-dissolve.
-
-\subsection{The common-ion effect}\label{sec:eqm-common-ion-effect}
-
-Adding an ion that already takes part in an equilibrium \textbf{suppresses} the process that produces it. This
-is Le Chatelier's principle with a shared (\emph{common}) ion. Add sodium ethanoate, which is fully ionised,
-to ethanoic acid: the extra ethanoate raises \(Q\) above \(K_a\) for
-\(\mathrm{CH_3COOH \rightleftharpoons H^+ + CH_3COO^-}\), the equilibrium shifts to the left, and
-\([\mathrm{H^+}]\) falls.
-
-\begin{exbox}{Suppressing ionisation with a common ion}\label{ex:eqm-common-ion}
-Find \([\mathrm{H^+}]\) and \(\alpha\) in a solution that is \(0.10\ \mathrm{M}\) in ethanoic acid
-(\(K_a = 1.74\times10^{-5}\)) and \(0.10\ \mathrm{M}\) in sodium ethanoate, and compare with the acid alone.
-
-\emph{Reasoning.} Let \(x\) be the acid that ionises: \([\mathrm{H^+}] = x\), \([\mathrm{CH_3COO^-}] = 0.10 +
-x\), \([\mathrm{CH_3COOH}] = 0.10 - x\). Because the common ion pushes the ionisation back, \(x\) is tiny
-compared with \(0.10\), so
-\[
-K_a = \frac{x(0.10 + x)}{0.10 - x} \approx \frac{x(0.10)}{0.10} = x, \qquad [\mathrm{H^+}] = 1.74\times10^{-5}\ \mathrm{M}, \quad \mathrm{pH} = 4.76 .
-\]
-Check: \(x/0.10 = 1.7\times10^{-4}\), negligible. So \(\alpha = 1.7\times10^{-4}\), against \(1.3\times10^{-2}\)
-for the acid alone (Example~\ref{ex:eqm-weak-acid}): the common ion has cut ionisation about 75-fold.
-\end{exbox}
-
-The common-ion effect is the working principle of buffers (Section~\ref{sec:eqm-buffer-solutions-henderson})
-and of the control of precipitation (Section~\ref{sec:eqm-common-ion-effect-28}).
+the situations that dominate laboratory work: salts that are not neutral, an equilibrium pushed back by a
+shared ion, solutions that refuse to change their pH, the course of a titration and the indicator that marks
+its end, and salts that barely dissolve. Each builds on the one before: hydrolysis and the common-ion effect
+together explain buffers, buffers and hydrolysis explain the shape of a titration curve, and the solubility
+product closes the chapter with the same \(Q\)-versus-\(K\) test that opened it.
 
 \subsection{Salt hydrolysis}\label{sec:eqm-salt-hydrolysis}
 
-A salt is the product of an acid and a base, and one might expect every salt solution to be neutral. It is
-not: sodium ethanoate solution is basic, ammonium chloride solution acidic. The reason is the conjugate-pair
-seesaw. The ethanoate ion is the conjugate base of a weak acid, so it is a (weak) base and takes protons from
+The conjugate-pair seesaw of Section~\ref{sec:eqm-conjugate-pair-relationship} has an immediate and
+surprising consequence. A salt is the product of an acid and a base, and one might expect every salt
+solution to be neutral. It is not: sodium ethanoate solution is basic, ammonium chloride solution acidic.
+Dissolving a salt puts its two ions into water, and the question is whether either ion is a strong enough
+acid or base to take a proton from water or give one to it. The ethanoate ion is the conjugate base of a weak acid, so it is a (weak) base and takes protons from
 water:
 \[
 \mathrm{CH_3COO^- + H_2O \rightleftharpoons CH_3COOH + OH^-}.
@@ -1366,15 +1499,21 @@ the \emph{stronger} parent. The pH can be calculated from the constants.
 
 \begin{derivbox}{pH of a salt solution}
 
-\emph{Salt of a weak acid and a strong base}, concentration \(c\) (sodium ethanoate). Treat
-\(\mathrm{A^-}\) as a weak base with \(K_b = K_h = K_w/K_a\). By the weak-base formula, assuming the degree of
-hydrolysis \(h\) is small,
+\emph{Salt of a weak acid and a strong base}, concentration \(c\) (sodium ethanoate). Let the
+\textbf{degree of hydrolysis} \(h\) be the fraction of \(\mathrm{A^-}\) that reacts with water. The ICE table
+for \(\mathrm{A^- + H_2O \rightleftharpoons HA + OH^-}\) gives \([\mathrm{HA}] = [\mathrm{OH^-}] = ch\) and
+\([\mathrm{A^-}] = c(1-h)\), exactly as for a weak base with \(K_b = K_h = K_w/K_a\). With \(h\) small,
+\(K_h = ch^2/(1-h) \approx ch^2\), so
 \[
-[\mathrm{OH^-}] = \sqrt{\frac{K_w}{K_a}\,c}, \qquad h = \sqrt{\frac{K_h}{c}}, \qquad
+h = \sqrt{\frac{K_h}{c}}, \qquad [\mathrm{OH^-}] = ch = \sqrt{K_h\,c} = \sqrt{\frac{K_w}{K_a}\,c}.
+\]
+Take \(-\log\) of both sides, using the power and product rules of logarithms:
+\[
 \mathrm{pOH} = \tfrac12(\mathrm{p}K_w - \mathrm{p}K_a - \log c),
 \]
 \[
-\mathrm{pH} = \mathrm{p}K_w - \mathrm{pOH} = 7 + \tfrac12(\mathrm{p}K_a + \log c)\quad(298\ \mathrm{K}).
+\mathrm{pH} = \mathrm{p}K_w - \mathrm{pOH} = \tfrac12\mathrm{p}K_w + \tfrac12(\mathrm{p}K_a + \log c)
+= 7 + \tfrac12(\mathrm{p}K_a + \log c)\quad(298\ \mathrm{K}).
 \]
 \emph{Salt of a strong acid and a weak base} (ammonium chloride): by the same steps with the cation as a weak
 acid of \(K_a = K_w/K_b\), \(\mathrm{pH} = 7 - \tfrac12(\mathrm{p}K_b + \log c)\).
@@ -1398,10 +1537,17 @@ so the approximation is excellent.
 weak, so the two hydrolyses cancel.
 \end{exbox}
 
+\begin{misconception}
+``Ammonium chloride contains HCl, so its solution is strongly acidic'' is wrong. The chloride ion is a
+spectator; only \(\mathrm{NH_4^+}\), a weak acid with \(K_a = 5.6\times10^{-10}\), gives up protons, and
+\(0.10\ \mathrm{M}\) \(\mathrm{NH_4Cl}\) has pH \(5.12\), not \(1\). The ion from the \emph{strong} parent
+does nothing; the ion from the \emph{weak} parent sets the pH, and only feebly.
+\end{misconception}
+
 \begin{beyondbox}{Salts that are not neutral}
 
 Salt hydrolysis is why many household salts are not neutral. Washing soda, \(\mathrm{Na_2CO_3}\), the salt of
-a weak acid and a strong base, gives a strongly basic solution (pH about 11.6 at \(0.1\ \mathrm{M}\)) that
+a weak acid and a strong base, gives a strongly basic solution (pH about 11.7 at \(0.1\ \mathrm{M}\)) that
 attacks grease. Baking soda, \(\mathrm{NaHCO_3}\), is only mildly basic (pH about 8.3), gentle enough for
 food. Alum contains the small, highly charged \(\mathrm{Al^{3+}}\) ion, whose hydrated form
 \(\mathrm{[Al(H_2O)_6]^{3+}}\) gives up protons to water; the solution is acidic, and as the pH rises the
@@ -1409,6 +1555,33 @@ aluminium comes down as a gelatinous hydroxide that drags suspended mud with it,
 water clarification.
 
 \end{beyondbox}
+
+\subsection{The common-ion effect}\label{sec:eqm-common-ion-effect}
+
+A salt can do more than hydrolyse: if it shares an ion with a weak acid already in the solution, it pushes
+that acid's own equilibrium back. Adding an ion that already takes part in an equilibrium \textbf{suppresses} the process that produces it. This
+is Le Chatelier's principle with a shared (\emph{common}) ion. Add sodium ethanoate, which is fully ionised,
+to ethanoic acid: the extra ethanoate raises \(Q\) above \(K_a\) for
+\(\mathrm{CH_3COOH \rightleftharpoons H^+ + CH_3COO^-}\), the equilibrium shifts to the left, and
+\([\mathrm{H^+}]\) falls.
+
+\begin{exbox}{Suppressing ionisation with a common ion}\label{ex:eqm-common-ion}
+Find \([\mathrm{H^+}]\) and \(\alpha\) in a solution that is \(0.10\ \mathrm{M}\) in ethanoic acid
+(\(K_a = 1.74\times10^{-5}\)) and \(0.10\ \mathrm{M}\) in sodium ethanoate, and compare with the acid alone.
+
+\emph{Reasoning.} Let \(x\) be the acid that ionises: \([\mathrm{H^+}] = x\), \([\mathrm{CH_3COO^-}] = 0.10 +
+x\), \([\mathrm{CH_3COOH}] = 0.10 - x\). Because the common ion pushes the ionisation back, \(x\) is tiny
+compared with \(0.10\), so
+\[
+K_a = \frac{x(0.10 + x)}{0.10 - x} \approx \frac{x(0.10)}{0.10} = x, \qquad [\mathrm{H^+}] = 1.74\times10^{-5}\ \mathrm{M}, \quad \mathrm{pH} = 4.76 .
+\]
+Check: \(x/0.10 = 1.7\times10^{-4}\), negligible. So \(\alpha = 1.7\times10^{-4}\), against \(1.3\times10^{-2}\)
+for the acid alone (Example~\ref{ex:eqm-weak-acid}): the common ion has cut ionisation about 75-fold.
+\end{exbox}
+
+The common-ion effect is the working principle of buffers, which come next, and of the control of
+precipitation (Section~\ref{sec:eqm-common-ion-effect-28}). A mixture of a weak acid and its salt is the
+simplest buffer, and Example~\ref{ex:eqm-common-ion} has already found its pH.
 
 \subsection{Buffer solutions and the Henderson--Hasselbalch equation}\label{sec:eqm-buffer-solutions-henderson}
 
@@ -1502,9 +1675,10 @@ hydrogencarbonate. A shift of a few tenths of a unit either way is a medical eme
 Henderson--Hasselbalch equation every day to interpret blood-gas measurements.
 \end{connection}
 
-\subsection{Titration curves}\label{sec:eqm-titration-curves}
+\subsection{Titration curves and indicators}\label{sec:eqm-titration-curves}
 
-A titration adds a base to an acid (or the reverse) until they are present in equivalent amounts, the
+Acid--base titrations, met in \chref{ch:basic} as a way to measure an unknown concentration, can now be
+understood point by point. A titration adds a base to an acid (or the reverse) until they are present in equivalent amounts, the
 \textbf{equivalence point}. A plot of pH against volume of titrant shows every idea of this part in one
 picture (Figure~\ref{fig:eqm-titration-weak-acid}), here for \(25.0\ \mathrm{mL}\) of \(0.100\ \mathrm{M}\)
 ethanoic acid titrated with \(0.100\ \mathrm{M}\) NaOH.
@@ -1523,12 +1697,81 @@ ethanoic acid titrated with \(0.100\ \mathrm{M}\) NaOH.
   strong acid.
 \end{itemize}
 
+\begin{exbox}{pH during a titration}\label{ex:eqm-titration-points}
+\(25.0\ \mathrm{mL}\) of \(0.100\ \mathrm{M}\) ethanoic acid (p\(K_a = 4.76\)) is titrated with \(0.100\
+\mathrm{M}\) NaOH. Find the pH after adding (a) \(10.0\ \mathrm{mL}\) and (b) \(30.0\ \mathrm{mL}\) of the base.
+
+\emph{Reasoning.} Count millimoles (\(\mathrm{mL}\times\mathrm{M} = \mathrm{mmol}\)); the acid is
+\(25.0\times0.100 = 2.50\ \mathrm{mmol}\), and \(\mathrm{OH^-}\) reacts with it completely,
+\(\mathrm{HA + OH^- \to A^- + H_2O}\).
+(a) \(\mathrm{OH^-}\) added \(= 10.0\times0.100 = 1.00\ \mathrm{mmol}\), leaving \(1.50\ \mathrm{mmol}\) HA and
+forming \(1.00\ \mathrm{mmol}\) \(\mathrm{A^-}\): a buffer. Both are in the same volume, so the ratio of
+millimoles is the ratio of concentrations:
+\[
+\mathrm{pH} = 4.76 + \log\frac{1.00}{1.50} = 4.76 - 0.18 = 4.58 .
+\]
+(b) \(\mathrm{OH^-}\) added \(= 3.00\ \mathrm{mmol}\), of which \(2.50\) is used; the excess \(0.50\
+\mathrm{mmol}\) is in \(25.0 + 30.0 = 55.0\ \mathrm{mL}\), so \([\mathrm{OH^-}] = 0.50/55.0 =
+9.1\times10^{-3}\ \mathrm{M}\), \(\mathrm{pOH} = 2.04\) and \(\mathrm{pH} = 11.96\). (The ethanoate present
+also makes a little \(\mathrm{OH^-}\), but next to the excess strong base it is negligible.)
+\end{exbox}
+
 For HCl at the same concentration (dashed curve) the start is at pH 1.00, there is no buffer region, and the
-equivalence point is at pH 7.00. Near equivalence the pH jumps by several units for a fraction of a drop, and
-an \textbf{indicator}, a weak acid whose two forms have different colours, changes colour over a range of
-about two pH units around its own p\(K_a\). The indicator must change colour inside the jump:
-phenolphthalein (8.2--10.0) suits the weak acid; methyl orange (3.1--4.4) would change colour far too early,
-in the middle of the buffer region.
+equivalence point is at pH 7.00, since \(\mathrm{Na^+}\) and \(\mathrm{Cl^-}\) do not hydrolyse. Near
+equivalence both curves rise steeply: for the strong acid, the pH goes from \(4.0\) to \(10.0\) between
+\(24.95\) and \(25.05\ \mathrm{mL}\), about two drops.
+
+\subsubsection{Indicators}\label{sec:eqm-indicators}
+
+How is the equivalence point seen? An \textbf{indicator} is itself a weak acid, HIn, whose acid form and
+conjugate base have different colours. Phenolphthalein is colourless as HIn and pink as
+\(\mathrm{In^-}\). A drop or two is added, too little to affect the pH, and its equilibrium is then
+controlled by the pH of the solution:
+\[
+\mathrm{HIn \rightleftharpoons H^+ + In^-}, \qquad
+\mathrm{pH} = \mathrm{p}K_\mathrm{In} + \log\frac{[\mathrm{In^-}]}{[\mathrm{HIn}]},
+\]
+which is the Henderson--Hasselbalch equation for the indicator. The eye sees the colour of the acid form
+when it outnumbers the base form by about ten to one, and the colour of the base form when the ratio is
+reversed. Between, at \([\mathrm{In^-}]/[\mathrm{HIn}]\) from \(\tfrac1{10}\) to \(10\), the log term runs from
+\(-1\) to \(+1\): an indicator changes colour over roughly \(\mathrm{p}K_\mathrm{In} \pm 1\), about two pH units
+(Table~\ref{tab:eqm-indicators}).
+
+\begin{tablebox}{Common acid--base indicators}
+\centering
+\begin{tabular}{@{}lccc@{}}\toprule
+Indicator & pH range of colour change & Acid colour & Base colour \\
+\midrule
+methyl orange & 3.1--4.4 & red & yellow \\
+methyl red & 4.4--6.2 & red & yellow \\
+bromothymol blue & 6.0--7.6 & yellow & blue \\
+phenolphthalein & 8.2--10.0 & colourless & pink \\
+\bottomrule
+\end{tabular}
+\label{tab:eqm-indicators}
+\end{tablebox}
+
+The rule for choosing is that the indicator must change colour \emph{inside the steep jump} of the
+titration curve, so that its colour change and the equivalence point arrive at the same drop:
+\begin{itemize}
+\tightlist
+\item \textbf{Strong acid--strong base}: the jump runs from about pH 4 to 10, so methyl orange, methyl red,
+  bromothymol blue and phenolphthalein all work.
+\item \textbf{Weak acid--strong base} (ethanoic acid with NaOH): the equivalence point is basic (8.73) and the
+  jump runs from about 7.5 to 10, so phenolphthalein suits; methyl orange would change colour far too early, in
+  the middle of the buffer region.
+\item \textbf{Strong acid--weak base} (ammonia with HCl): the equivalence point is acidic (about 5.3 at these
+  concentrations), so methyl orange or methyl red suits, and phenolphthalein does not.
+\item \textbf{Weak acid--weak base}: there is no steep jump at all, and no indicator gives a sharp end point.
+\end{itemize}
+
+\begin{misconception}
+``At the equivalence point the solution is neutral'' is true only for a strong acid with a strong base.
+Equivalence means equal \emph{amounts} of acid and base have reacted; the pH there is that of the salt formed,
+basic for a weak acid titrated with a strong base and acidic for a weak base titrated with a strong acid. The
+\emph{end point} is where the indicator changes colour; a good choice of indicator makes it coincide with the
+equivalence point.
+\end{misconception}
 
 \begin{figure}[htbp]
 \centering
@@ -1539,9 +1782,10 @@ in the middle of the buffer region.
 \subsection{\texorpdfstring{The solubility product $K_\mathrm{sp}$}{The solubility product Ksp}}\label{sec:eqm-solubility-product}
 
 Salts differ enormously in solubility: a litre of water dissolves about \(360\ \mathrm{g}\) of sodium chloride
-but only \(2\ \mathrm{mg}\) of silver chloride. Whether a salt dissolves depends on a contest between the
-lattice enthalpy that holds the ions in the crystal and the hydration enthalpy released when water molecules
-surround them, together with the entropy change. For a \emph{sparingly soluble} salt the solid stays in
+but only \(2\ \mathrm{mg}\) of silver chloride. Whether a salt dissolves depends on a contest, met in
+\chref{ch:thermo}, between the lattice enthalpy that must be supplied to pull the ions out of the crystal and
+the hydration enthalpy released when water molecules surround them, together with the entropy change; the
+balance sets \(\Delta G^\circ\) of dissolving, and so its equilibrium constant. For a \emph{sparingly soluble} salt the solid stays in
 equilibrium with its ions in a saturated solution, and the equilibrium can be treated quantitatively. For
 \(\mathrm{A_xB_y(s) \rightleftharpoons xA^{y+}(aq) + yB^{x-}(aq)}\) the solid is left out, and the constant
 is the \textbf{solubility product}:
@@ -1566,6 +1810,19 @@ Find the molar solubility of (a) AgCl (\(K_\mathrm{sp} = 1.8\times10^{-10}\)); (
 2s\), \(K_\mathrm{sp} = s(2s)^2 = 4s^3\), so \(s = (3.9\times10^{-11}/4)^{1/3} = 2.1\times10^{-4}\
 \mathrm{M}\). (c) \(\mathrm{Ag_2CrO_4(s) \rightleftharpoons 2Ag^+ + CrO_4^{2-}}\): \(K_\mathrm{sp} =
 (2s)^2s = 4s^3\), so \(s = (1.1\times10^{-12}/4)^{1/3} = 6.5\times10^{-5}\ \mathrm{M}\).
+\end{exbox}
+
+The calculation also runs backwards: a measured solubility gives \(K_\mathrm{sp}\).
+
+\begin{exbox}{\texorpdfstring{$K_\mathrm{sp}$ from a measured solubility}{Ksp from a measured solubility}}\label{ex:eqm-ksp-from-s}
+A saturated solution of barium sulphate at \(298\ \mathrm{K}\) contains \(2.45\ \mathrm{mg}\) of
+\(\mathrm{BaSO_4}\) (\(M = 233\ \mathrm{g\,mol^{-1}}\)) per litre. Find \(K_\mathrm{sp}\).
+
+\emph{Reasoning.} Convert to a molar solubility first: \(s = (2.45\times10^{-3}\ \mathrm{g\,L^{-1}})/(233\
+\mathrm{g\,mol^{-1}}) = 1.05\times10^{-5}\ \mathrm{mol\,L^{-1}}\). Each formula unit gives one
+\(\mathrm{Ba^{2+}}\) and one \(\mathrm{SO_4^{2-}}\), so \(K_\mathrm{sp} = s^2 = (1.05\times10^{-5})^2 =
+1.1\times10^{-10}\), the value in Table~\ref{tab:eqm-ksp-values}. Using the mass concentration (in
+\(\mathrm{g\,L^{-1}}\)) directly in \(K_\mathrm{sp}\) is the commonest slip here.
 \end{exbox}
 
 \begin{tablebox}{Solubility products at 298 K and the molar solubilities they give}
@@ -1595,10 +1852,20 @@ A larger \(K_\mathrm{sp}\) does \textbf{not} always mean a more soluble salt.
 for salts of the same formula type; otherwise convert each to \(s\).
 \end{misconception}
 
+The simple relation between \(s\) and \(K_\mathrm{sp}\) has limits. It assumes that the dissolved salt is
+present only as free ions, that neither ion reacts further with water, and that the solution is dilute enough
+for concentrations to stand in for activities. Ions such as \(\mathrm{CO_3^{2-}}\), \(\mathrm{S^{2-}}\) and
+\(\mathrm{PO_4^{3-}}\) hydrolyse (Section~\ref{sec:eqm-salt-hydrolysis}), so their salts dissolve more than the
+simple formula predicts; and for very insoluble hydroxides such as \(\mathrm{Fe(OH)_3}\) the
+\(\mathrm{OH^-}\) from water itself is larger than \(3s\), so the tabulated \(s\) is only a formal value. For
+the sparingly soluble salts of examination problems the formula works well.
+
 \subsection{The common-ion effect on solubility, and predicting precipitation}\label{sec:eqm-common-ion-effect-28}
 
-Adding a common ion \textbf{lowers} the solubility of a sparingly soluble salt: the extra ion raises \(Q\)
-above \(K_\mathrm{sp}\) and pushes the dissolution equilibrium back. Silver chloride is far less soluble in
+The common-ion effect of Section~\ref{sec:eqm-common-ion-effect} applies to dissolving as well. Adding a
+common ion \textbf{lowers} the solubility of a sparingly soluble salt: the extra ion makes the product of the
+ion concentrations exceed \(K_\mathrm{sp}\), and the dissolution equilibrium is pushed back until some solid
+has re-formed. Silver chloride is far less soluble in
 sodium chloride solution than in pure water.
 
 \begin{exbox}{Solubility with a common ion}\label{ex:eqm-common-ion-ksp}
@@ -1681,7 +1948,8 @@ constants. \(K > 10^3\) means nearly complete, \(K < 10^{-3}\) hardly any reacti
 \item \textbf{\(K_p\):} written with partial pressures; \(K_p = K_c(RT)^{\Delta n_g}\) with \(R = 0.0831\
 \mathrm{L\,bar\,mol^{-1}\,K^{-1}}\) for pressures in bar. For \(\mathrm{A_2 \rightleftharpoons 2A}\),
 \(K_p = 4\alpha^2p/(1-\alpha^2)\), and \(\alpha = (D-d)/[(n-1)d]\) from vapour densities. Equilibrium
-mixtures are found with an ICE table; check every approximation.
+mixtures are found with an ICE table (amounts divided by the volume); an approximation such as
+\(c - x \approx c\) is kept only if \(x\) comes out under \(5\%\) of \(c\).
 \item \textbf{\(Q\) and Gibbs energy:} \(Q\) has the form of \(K\) with current concentrations; \(Q<K\)
 forward, \(Q>K\) reverse. \(\Delta G = \Delta G^\circ + RT\ln Q\), so at equilibrium \(\Delta G^\circ =
 -RT\ln K\): equilibrium is the minimum of Gibbs energy, part-way because mixing lowers \(G\).
@@ -1694,7 +1962,8 @@ nothing; a catalyst changes rate, not \(K\).
 its conjugate base) and Lewis (electron-pair acceptor and donor). Every Brønsted base is a Lewis base;
 \(\mathrm{BF_3}\) is a Lewis acid but not a Brønsted acid.
 \item \textbf{Water and pH:} \(K_w = [\mathrm{H^+}][\mathrm{OH^-}] = 1.0\times10^{-14}\) at \(298\ \mathrm{K}\)
-and rises with temperature; \(\mathrm{pH} = -\log[\mathrm{H^+}]\), \(\mathrm{pH} + \mathrm{pOH} = 14\) at
+and rises with temperature; \(\mathrm{pH} = -\log[\mathrm{H^+}]\) and \([\mathrm{H^+}] = 10^{-\mathrm{pH}}\)
+(each unit a factor of ten), \(\mathrm{pH} + \mathrm{pOH} = 14\) at
 \(298\ \mathrm{K}\); neutral means \([\mathrm{H^+}] = [\mathrm{OH^-}]\), not pH 7. Very dilute acids need
 water's own ionisation counted.
 \item \textbf{Weak acids and bases:} \(K_a\), \(K_b\), p\(K_a\), p\(K_b\); \(K_aK_b = K_w\) for a conjugate
@@ -1702,12 +1971,15 @@ pair. \([\mathrm{H^+}] \approx \sqrt{K_ac}\) and \(\alpha \approx \sqrt{K_a/c}\)
 otherwise solve the quadratic; dilution raises \(\alpha\) but lowers \([\mathrm{H^+}]\). Polyprotic acids
 ionise stepwise with \(K_{a1} \gg K_{a2}\). Down a group bond strength, across a period electronegativity,
 controls acid strength.
-\item \textbf{Salts and buffers:} the ion from the weak parent hydrolyses (\(K_h = K_w/K_a\) or \(K_w/K_b\));
-\(\mathrm{pH} = 7 + \tfrac12(\mathrm{p}K_a + \log c)\), \(7 - \tfrac12(\mathrm{p}K_b + \log c)\) or \(7 +
-\tfrac12(\mathrm{p}K_a - \mathrm{p}K_b)\). A buffer (weak acid plus conjugate base, or weak base plus
-conjugate acid) obeys \(\mathrm{pH} = \mathrm{p}K_a + \log([\text{base}]/[\text{acid}])\) and works within
-about one unit of p\(K_a\). In a weak acid--strong base titration \(\mathrm{pH} = \mathrm{p}K_a\) at
-half-equivalence and the equivalence point is basic.
+\item \textbf{Salts, common ion and buffers:} the ion from the weak parent hydrolyses (\(K_h = K_w/K_a\) or
+\(K_w/K_b\)); \(\mathrm{pH} = 7 + \tfrac12(\mathrm{p}K_a + \log c)\), \(7 - \tfrac12(\mathrm{p}K_b + \log c)\)
+or \(7 + \tfrac12(\mathrm{p}K_a - \mathrm{p}K_b)\). A common ion suppresses the ionisation of a weak acid. A
+buffer (weak acid plus conjugate base, or weak base plus conjugate acid) obeys \(\mathrm{pH} = \mathrm{p}K_a +
+\log([\text{base}]/[\text{acid}])\) and works within about one unit of p\(K_a\).
+\item \textbf{Titrations and indicators:} in a weak acid--strong base titration \(\mathrm{pH} = \mathrm{p}K_a\)
+at half-equivalence and the equivalence point is basic (acidic for a weak base with a strong acid). An
+indicator HIn changes colour over about \(\mathrm{p}K_\mathrm{In} \pm 1\) and must change inside the steep jump:
+phenolphthalein for a weak acid, methyl orange for a weak base, almost any for strong with strong.
 \item \textbf{Solubility:} \(K_\mathrm{sp} = (xs)^x(ys)^y\) for \(\mathrm{A_xB_y}\); compare \(s\), not
 \(K_\mathrm{sp}\), across formula types. A common ion lowers solubility; a precipitate forms when
 \(Q_\mathrm{sp} > K_\mathrm{sp}\), and the salt needing the least precipitating ion comes out first.

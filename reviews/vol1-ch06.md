@@ -123,3 +123,67 @@ Every figure rendered at 150 dpi and checked against its caption and the text.
 | P3 | 5-3, 9-4 | No genuine JEE Advanced items in those types | New: Kp from vapour density (alpha 0.201, Kp 0.168 bar); Delta H° from K doubling between 300 and 310 K (+53.6 kJ/mol) | fixed |
 | P4 | 17-1, 17-2 | "The same data" referred backwards after reordering | Both made self-contained | fixed |
 | P5 | Practice problems | 10 routine items | 14, graded; new 11-14 (PCl5 quadratic where the approximation fails, partial neutralisation buffer 4.58, NH3/HCl equivalence pH 5.28 and indicator choice, AgI/AgCl selective precipitation 4.6e-9 M) | fixed |
+
+## Tutor-readiness pass 1 (2026-12-06)
+
+Read front to back as a Class 11 student who has read only Vol I ch01-05. Every number in text, examples,
+problems, answers and figure captions recomputed in Python (standard library; scripts in the session
+scratchpad, not kept). All previously checked values still correct. Every figure re-rendered at 150 dpi.
+Build: 0 errors, 0 overfull boxes; qualitygate PASS (worked examples 21 -> 26, misconceptions 13 -> 16,
+summary items 10 -> 11).
+
+### Correctness
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| T1 | Law of mass action paragraph; "Linking K to thermodynamics" | Twice said Delta G = Delta G° + RT ln Q is "stated without proof ... beyond Class 11", but ch05 (sec:thermo-gibbs-energy-equilibrium) now derives it for gases from G_m = G°_m + RT ln p. Contradiction with ch05, and log H5 is out of date | Both passages now recall the ch05 derivation (log of pressure, coefficients become powers); only the solute form is stated without proof | fixed |
+| T2 | Beyond box "Salts that are not neutral" | 0.1 M Na2CO3 "pH about 11.6": with Ka2 = 4.7e-11 the quadratic gives 11.65 | "about 11.7" | fixed |
+| T3 | Acids and Bases intro | "sharpened three times in fifty years": Arrhenius 1884 to Brønsted/Lewis 1923 is about forty years, three definitions | "three successive definitions ... within forty years" | fixed |
+| T4 | Arrhenius paragraph | Heat of neutralisation "about -57" while ch05 measures -57.1 | -57.1 kJ/mol with \chref{ch:thermo} | fixed |
+| T5 | Magnitude of K | H2 + Cl2 at 300 K, Kc 4e-31 is the NCERT value; Delta_f G°(HCl) = -95.3 kJ/mol gives about 2e33 | Kept the NCERT value (NCERT-first policy) | owner (recommend a one-line note with the thermodynamic value) |
+| T6 | Acid strength and structure | H-I bond enthalpy 299 kJ/mol (matches ch03) but ch04 gives 298 | ch06 left at 299 | owner (recommend harmonising ch04 to 299) |
+
+### Explanation and foundations
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| T7 | Dynamic equilibrium | "Rate" used with no definition (kinetics is Class 12, not yet in the book) | One-sentence definition (change in concentration per second, mol L^-1 s^-1) and the collision idea | fixed |
+| T8 | Before the HI table | Molarity and [X] used from ch01 without recap | Recap of c = n/V, M, [X], with a gas-in-a-bulb example, and \ref to sec:basic-molarity-molality-dilution | fixed |
+| T9 | Heterogeneous equilibria | Partial pressure used before it is defined | In-place one-line definition | fixed |
+| T10 | Kp section | Partial pressure, Dalton's law and pV = nRT taken from ch08, which comes later | Recap: pV = nRT, p_A = n_A RT/V, Dalton's law, derivation of p_A = x_A p_total, air example | fixed |
+| T11 | Degree of dissociation | Vapour density used without recap | Recap from ch01 (density relative to H2, = M/2) | fixed |
+| T12 | Thermodynamics link | ln and log used without saying ln = 2.303 log | Stated, with pointer to the logarithm refresher | fixed |
+| T13 | Catalysts | Activation energy and "catalyst" never defined in ch01-05 | Activation energy explained as an energy hill; catalyst defined; k_f/k_b linked back | fixed |
+| T14 | Catalysts | No misconception | New misconception "a catalyst increases the yield", with the second-law argument | fixed |
+| T15 | pH scale | No refresher on logarithms where pH first needs it | New methodbox "Working with logarithms": definition, product/quotient/power rules, log 2, 3, 5, antilog with pH 2.88 -> 1.32e-3 M | fixed |
+| T16 | Polyprotic acids | [S2-] ~ Ka2 asserted without reason; numbers inline | New worked example (H2S): first step with check, second step showing [HS-]/[H+] cancels; link to sulphide control in qualitative analysis | fixed |
+| T17 | Salt hydrolysis derivation | Degree of hydrolysis h not defined; pH formula jumped from [OH-] to pH | h defined through the ICE table; each log step shown | fixed |
+| T18 | Salt hydrolysis | No misconception | New: "NH4Cl contains HCl so it is strongly acidic" (pH 5.12, not 1) | fixed |
+| T19 | Titrations | Indicators were one sentence; pKIn +/- 1 rule unexplained; only one titration type discussed | New subsubsection "Indicators": HIn equilibrium as Henderson-Hasselbalch, 10:1 colour rule, tablebox of four indicators, choice for all four titration types (jump ranges calculated: strong 4.0-10.0 between 24.95 and 25.05 mL; weak acid 7.5-10.0) | fixed |
+| T20 | Titrations | Equivalence point = neutral misconception, and end point vs equivalence point, missing | New misconception box | fixed |
+| T21 | Ksp | Lattice/hydration enthalpy contest without link to ch05; no limits of the s-Ksp relation | \chref{ch:thermo} link; paragraph on limits (hydrolysing anions, Fe(OH)3 formal s, activities) | fixed |
+
+### Worked examples (calculation types a student will meet)
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| T22 | Calculating equilibrium concentrations | No example of Kc from equilibrium amounts | New example: N2/H2/NH3 in 10.0 L, ICE in moles then divide by volume, Kc = 1.45 L^2 mol^-2, trap of not dividing by V | fixed |
+| T23 | Same | The 5 % check appeared only for weak acids | New example: N2 + O2 -> 2NO at 2000 K, Kc 4.0e-4, x = 2.0e-4 M (2 %, exact 1.98e-4), [NO] 4.0e-4 M; paragraph on what the 5 % rule means | fixed |
+| T24 | Titration curves | No worked point on the curve | New example: pH 4.58 at 10.0 mL (buffer) and 11.96 at 30.0 mL (excess OH-), both matching the exact charge-balance curve | fixed |
+| T25 | Ksp | Only s from Ksp, not the reverse | New example: Ksp of BaSO4 from 2.45 mg/L, 1.1e-10, matching the table | fixed |
+
+### Figures
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| T26 | fig:eqm-catalyst-profile | Label "catalysed" touched the dashed curve at its summit | Moved below the summit (y 2.72 -> 2.45); re-rendered, clear | fixed |
+| T27 | all other 14 figures | Checked against captions and text at 150 dpi: curves meet at t_eq; 1/3, 2/3 levels; Gibbs minimum at K/(1+K) = 0.73; syringe N atoms conserved (16 in each panel); HI end values 10.6/0.61/18.8; titration values 2.88/4.76/8.73/7.00 | No change needed | fixed |
+
+### Coherence
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| T28 | Salts, Buffers, and Solubility | Common-ion effect came before salt hydrolysis, splitting it from the buffers it explains | Moved to directly before buffers (hydrolysis -> common ion -> buffers -> titrations -> Ksp -> common ion on solubility); part intro says why each comes next; new transitions into hydrolysis, into the common-ion effect and into buffers | fixed |
+| T29 | motivbox | Did not promise ICE tables, degree of dissociation, polyprotic acids, the common-ion effect, indicators, precipitation or the log refresher | Updated to match what the chapter delivers | fixed |
+| T30 | Summary | No indicators; antilog and the 5 % rule missing | New "Titrations and indicators" item; common ion added to the buffers item; [H+] = 10^-pH; ICE item states the 5 % rule | fixed |
+| T31 | "Linking K to thermodynamics" opening | Said ch05 "introduced" the equation and this section shows where it comes from, though ch05 derived it | Opening reworded as a recall now that Q and K are defined | fixed |
