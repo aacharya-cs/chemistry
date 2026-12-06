@@ -1,0 +1,37 @@
+% fig:poly-radical-chain-steps: free-radical polymerisation of ethene with fish-hook
+% arrows; drawn inline by \figinput (chemfig + \chemmove)
+{\setchemfig{atom sep=2.1em}%
+\begin{tabular}{@{}l@{\quad}l@{}}
+\footnotesize\textbf{initiation (1)} &
+\schemestart
+\chemfig{C_6H_5-C(=[2]O)-@{o1}O-[@{oo},1.9]@{o2}O-C(=[2]O)-C_6H_5}
+\chemmove{\draw[fishhook](oo)..controls +(130:7mm) and +(60:6mm)..(o1.north);
+          \draw[fishhook](oo)..controls +(50:7mm) and +(120:6mm)..(o2.north);}
+\arrow{->[\scriptsize heat]}
+\chemfig{2\,C_6H_5COO{}^{\bullet}}
+\arrow
+\chemfig{2\,C_6H_5{}^{\bullet}}\+\chemfig{2\,CO_2}
+\schemestop\\[16pt]
+\footnotesize\textbf{initiation (2)} &
+\schemestart
+\chemfig{@{r}C_6H_5{}^{\bullet}}\+\chemfig{@{a}CH_2=[@{pi}]@{b}CH_2}
+\chemmove{\draw[fishhook]([xshift=4pt]r.north east)..controls +(60:9mm) and +(110:8mm)..([xshift=-2pt]a.north);
+          \draw[fishhook](pi)..controls +(100:7mm) and +(60:6mm)..([xshift=4pt]a.north);
+          \draw[fishhook](pi)..controls +(-80:7mm) and +(-100:6mm)..([xshift=7pt]b.south);}
+\arrow
+\chemfig{C_6H_5-[,,,,draw=cCrim,very thick]CH_2-CH_2{}^{\bullet}}
+\schemestop\\[16pt]
+\footnotesize\textbf{propagation} &
+\schemestart
+\chemfig{R-CH_2-CH_2{}^{\bullet}}\+\chemfig{CH_2=CH_2}
+\arrow
+\chemfig{R-CH_2-CH_2-[,,,,draw=cCrim,very thick]CH_2-CH_2{}^{\bullet}}
+\schemestop\\
+& \footnotesize (the new radical adds to the next ethene, thousands of times)\\[10pt]
+\footnotesize\textbf{termination} &
+\schemestart
+\chemfig{R^{\bullet}}\+\chemfig{{}^{\bullet}R'}
+\arrow
+\chemfig{R-[,,,,draw=cCrim,very thick]R'}
+\schemestop\quad\footnotesize two growing chains meet
+\end{tabular}}

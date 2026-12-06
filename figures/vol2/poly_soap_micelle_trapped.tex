@@ -1,11 +1,26 @@
-% fig:poly-soap-micelle-trapped: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\scriptsize]
-\fill[hlamb!35] (0,0) circle (0.75); \node at (0,0){grease};
+% fig:poly-soap-micelle-trapped: a soap micelle holding grease; cached by \tikzfig
+% Tails (zig-zag) point inwards into the grease; heads (-COO-) sit at the surface in
+% the water; Na+ counter-ions are free in the surrounding water.
+\begin{tikzpicture}[font=\footnotesize]
+\fill[cAmber!30] (0,0) circle (1.35);
+\node[cInk] at (0,0){grease};
 \foreach \a in {0,24,...,359}{
- \draw[ink!70,thick,decorate,decoration={zigzag,amplitude=1.2pt,segment length=3pt}] (\a:0.8)--(\a:1.7);
- \fill[hlred] (\a:1.82) circle (0.12);}
-\node[anchor=west] at (2.3,0.9){\textcolor{hlred}{$\bullet$} polar head, \ce{-COO^-} (in water)};
-\node[anchor=west] at (2.3,0.3){zig-zag: hydrocarbon tail (in grease)};
-\node[anchor=west] at (2.3,-0.3){\ce{Na+} ions in the surrounding water};
-\node[anchor=west] at (2.3,-0.9){negatively charged micelles repel one another};
+  \draw[cInk!75,thick,decorate,decoration={zigzag,amplitude=1.3pt,segment length=3.2pt}]
+    (\a:1.48) -- (\a:0.62);
+  \fill[cCrim] (\a:1.62) circle (0.13);
+  \node[white,font=\scriptsize\bfseries,inner sep=0pt] at (\a:1.62){$-$};}
+\foreach \a/\r in {20/2.45,60/2.25,108/2.35,156/2.25,204/2.3,252/2.4,295/2.3,335/2.3}{
+  \node[cPrim,font=\scriptsize] at (\a:\r){Na$^+$};}
+\node[cPrim] at (0,2.75){water};
+% leader lines and labels
+\draw[cSteel] (36:1.75) -- (3.1,1.55) node[right,cInk,align=left]{carboxylate head, $-\mathrm{COO^-}$:\\polar, stays in the water};
+\draw[cSteel] (-12:1.05) -- (3.1,0.35) node[right,cInk,align=left]{hydrocarbon tail:\\nonpolar, dissolves in the grease};
+\draw[cSteel] (2.42,-0.97) -- (3.1,-0.85) node[right,cInk,align=left]{$\mathrm{Na^+}$ counter-ions,\\free in the water};
+% one soap anion drawn out on its own
+\begin{scope}[shift={(3.25,-2.05)}]
+\draw[cInk!75,thick,decorate,decoration={zigzag,amplitude=1.3pt,segment length=3.2pt}] (0,0) -- (2.4,0);
+\fill[cCrim] (2.55,0) circle (0.13);
+\node[white,font=\scriptsize\bfseries,inner sep=0pt] at (2.55,0){$-$};
+\node[below,cInk] at (1.3,-0.12){one stearate ion, $\mathrm{CH_3(CH_2)_{16}COO^-}$};
+\end{scope}
 \end{tikzpicture}

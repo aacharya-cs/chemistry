@@ -1,0 +1,23 @@
+% fig:poly-condensation-links: nylon-6,6 and terylene form by losing water; the new
+% amide and ester bonds are crimson; the repeat unit is in brackets.
+% Drawn inline by \figinput (chemfig + \polymerdelim, which need two runs).
+{\setchemfig{atom sep=1.9em}%
+\begin{tabular}{@{}c@{}}
+\footnotesize\textbf{nylon-6,6 (a polyamide)}\\[4pt]
+\schemestart
+\chemfig{H_2N-[,1.7]{(CH_2)_6}-[,1.7]NH_2}\+\chemfig{HO-C(=[2]O)-[,1.7]{(CH_2)_4}-[,1.7]C(=[2]O)-OH}
+\schemestop\\[2pt]
+$\big\downarrow$\ {\scriptsize 553 K, high pressure; $-$H$_2$O}\\[4pt]
+\chemfig{-[@{l1,0.45},0.9]N(-[6]H)-[,1.7]{(CH_2)_6}-[,1.7]N(-[6]H)-[,,,,draw=cCrim,very thick]C(=[2]O)-[,1.7]{(CH_2)_4}-[,1.7]C(=[2]O)-[@{r1,0.55},0.9]}%
+\polymerdelim[delimiters={[]},height=12pt,depth=12pt,indice=n]{l1}{r1}\\[2pt]
+\scriptsize the amide bond (red) joins the $-\mathrm{NH_2}$ of one monomer to the $-\mathrm{COOH}$ of the other;
+each one releases a water molecule\\[16pt]
+\footnotesize\textbf{terylene, PET (a polyester)}\\[4pt]
+\schemestart
+\chemfig{HO-CH_2-CH_2-OH}\+\chemfig{HO-C(=[2]O)-[0]*6(-=-(-C(=[2]O)-OH)=-=)}
+\schemestop\\[2pt]
+$\big\downarrow$\ {\scriptsize 420--460 K, catalyst; $-$H$_2$O}\\[4pt]
+\chemfig{-[@{l2,0.45},0.9]O-CH_2-CH_2-O-[,,,,draw=cCrim,very thick]C(=[2]O)-[0]*6(-=-(-C(=[2]O)-[@{r2,0.55},0.9])=-=)}%
+\polymerdelim[delimiters={[]},height=12pt,depth=12pt,indice=n]{l2}{r2}\\[2pt]
+\scriptsize the ester bond (red) joins the $-\mathrm{OH}$ of the diol to the $-\mathrm{COOH}$ of the acid
+\end{tabular}}
