@@ -1,0 +1,11 @@
+% fig:basic-back-titration: the bookkeeping of a back-titration (chalk example); cached by \tikzfig
+% New figure (review 2026-12-06). Bar lengths to scale: 0.3 cm per meq.
+\begin{tikzpicture}[font=\footnotesize]
+\fill[hlblue!25,draw=hlblue] (0,0) rectangle (6,0.6);
+\fill[hlamb!35,draw=hlamb] (6,0) rectangle (9,0.6);
+\node at (3,0.3){reacted with the sample: 20 meq};
+\node at (7.5,0.3){left over: 10 meq};
+\draw[decorate,decoration={brace,amplitude=5pt}] (0,0.75)--(9,0.75) node[midway,above=5pt]{acid added: 30.0 mL of 1.00 N HCl $=$ 30 meq (known)};
+\draw[decorate,decoration={brace,amplitude=5pt,mirror}] (6,-0.15)--(9,-0.15) node[midway,below=5pt,align=center,font=\scriptsize]{found by titration with NaOH\\ (10.0 mL of 1.00 N)};
+\draw[decorate,decoration={brace,amplitude=5pt,mirror}] (0,-0.15)--(6,-0.15) node[midway,below=5pt,align=center,font=\scriptsize]{found by subtraction: $30 - 10 = 20$ meq\\ $=$ equivalents of $\mathrm{CaCO_3}$};
+\end{tikzpicture}
