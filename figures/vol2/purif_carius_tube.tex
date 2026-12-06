@@ -1,0 +1,26 @@
+% fig:purif-carius-tube: the Carius method (new 2026-12-06); cached by \tikzfig
+\begin{tikzpicture}[font=\small,line width=0.7pt]
+% furnace (iron jacket in an oven)
+\draw[cGrey,line width=0.5pt,fill=hlredbg] (-0.4,-0.55) rectangle (6.6,1.55);
+\foreach \x in {0.2,0.8,...,6.2}{\draw[hlred,decorate,decoration={snake,amplitude=1.2pt,segment length=4pt}] (\x,-1.0)--(\x,-0.65);}
+% sealed hard-glass tube, closed end low; the acid lies in the low end with a level surface
+\def\tube{(0.3,-0.2) arc (270:90:0.2) -- (5.5,0.2) .. controls (5.75,0.2) and (5.9,0.08) .. (6.05,0.0) .. controls (5.9,-0.08) and (5.75,-0.2) .. (5.5,-0.2) -- cycle}
+\begin{scope}[rotate around={10:(0,0)}]
+  \fill[white] \tube;
+  \begin{scope}
+    \clip \tube;
+    \begin{scope}[rotate around={-10:(0,0)}]
+      \fill[hlamb!45] (-1,-1) rectangle (8,0.22);
+    \end{scope}
+  \end{scope}
+  \draw \tube;
+  \fill[ink!50] (0.2,-0.17) rectangle (0.5,-0.05);
+  \coordinate (acid) at (1.2,0.0);
+  \coordinate (samp) at (0.35,-0.11);
+  \coordinate (seal) at (6.0,0.0);
+\end{scope}
+\draw[leader] (samp)--(0.2,1.8) node[anchor=south,align=center] {weighed sample};
+\draw[leader] (acid)--(1.9,1.8) node[anchor=south west,align=left] {fuming \ce{HNO3}\\(+ \ce{AgNO3} for halogens)};
+\draw[leader] (seal)--(6.9,1.7) node[anchor=west] {sealed end};
+\node[anchor=north] at (3.1,-1.05) {heated in a furnace (an iron jacket guards against explosion)};
+\end{tikzpicture}

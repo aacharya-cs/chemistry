@@ -1,0 +1,20 @@
+% fig:purif-boiling-point-composition: boiling point-composition diagram for benzene-toluene at 760 mm Hg, ideal (Raoult) with Antoine data (new 2026-12-06); cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=10.5cm,height=7cm,xmin=0,xmax=1,ymin=78,ymax=112,
+  xlabel={mole fraction of benzene, $x_\mathrm{B}$ (liquid) or $y_\mathrm{B}$ (vapour)},
+  ylabel={temperature / $^\circ$C},ytick={80,85,90,95,100,105,110},
+  xtick={0,0.2,0.4,0.5,0.6,0.8,1},
+  tick label style={font=\small},label style={font=\small}]
+\addplot[hlblue,very thick,smooth] coordinates {(0.000,110.63) (0.050,108.32) (0.100,106.14) (0.150,104.07) (0.200,102.10) (0.250,100.23) (0.300,98.46) (0.350,96.76) (0.400,95.14) (0.450,93.59) (0.500,92.11) (0.550,90.69) (0.600,89.33) (0.650,88.02) (0.700,86.76) (0.750,85.55) (0.800,84.38) (0.850,83.25) (0.900,82.17) (0.950,81.12) (1.000,80.10)};
+\addplot[hlred,very thick,smooth] coordinates {(0.000,110.63) (0.111,108.32) (0.209,106.14) (0.297,104.07) (0.376,102.10) (0.447,100.23) (0.511,98.46) (0.569,96.76) (0.622,95.14) (0.670,93.59) (0.714,92.11) (0.754,90.69) (0.791,89.33) (0.824,88.02) (0.856,86.76) (0.884,85.55) (0.911,84.38) (0.936,83.25) (0.959,82.17) (0.980,81.12) (1.000,80.10)};
+% staircase: boil, then condense the vapour, three times
+\addplot[ink,thick,-{Stealth[length=1.8mm]}] coordinates {(0.5,78) (0.5,92.11)};
+\addplot[ink,thick] coordinates {(0.5,92.11) (0.714,92.11) (0.714,86.43) (0.864,86.43) (0.864,82.95) (0.942,82.95) (0.942,81.28)};
+\foreach \x/\t in {0.5/92.11,0.714/86.43,0.864/82.95}{\edef\temp{\noexpand\fill[ink] (axis cs:\x,\t) circle (1.6pt);}\temp}
+\node[hlblue,font=\small,anchor=north east,align=right] at (axis cs:0.36,96.0) {liquid curve\\(boiling point)};
+\node[hlred,font=\small,anchor=south west,align=left] at (axis cs:0.55,98.5) {vapour curve\\(condensation point)};
+\node[font=\small,anchor=east] at (axis cs:0.495,79.6) {start: $x_\mathrm{B}=0.50$};
+\node[font=\small,anchor=west,align=left] at (axis cs:0.02,111.0) {toluene, b.p.\ 110.6\,$^\circ$C};
+\node[font=\small,anchor=east] at (axis cs:0.99,79.2) {benzene, b.p.\ 80.1\,$^\circ$C};
+\end{axis}
+\end{tikzpicture}

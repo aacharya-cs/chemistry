@@ -1,0 +1,36 @@
+% fig:purif-fractional-column: fractional distillation with a packed column (new 2026-12-06); cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,line width=0.7pt]
+% heat
+\draw[fill=hlred!20] (-0.9,-1.45) rectangle (0.9,-1.2);
+\foreach \x in {-0.5,0,0.5}{\draw[hlred,thin,decorate,decoration={snake,amplitude=0.8pt,segment length=3pt}] (\x,-1.42)--(\x,-1.12);}
+\node[anchor=north] at (0,-1.5) {heat};
+% flask
+\fill[hlblue!25] (-0.94,-0.35) arc (200:340:1.0) -- cycle;
+\draw (-0.2,0.98) arc (101.5:438.5:1.0);
+\draw (-0.2,0.98)--(-0.2,1.3) (0.2,0.98)--(0.2,1.3);
+\foreach \p in {(-0.3,-0.75),(0.1,-0.85),(0.35,-0.65)}{\fill[ink!70] \p circle (0.045);}
+% fractionating column, packed with glass beads
+\draw (-0.3,1.3) rectangle (0.3,4.6);
+\foreach \y in {1.5,1.75,...,4.4}{\foreach \x in {-0.17,0,0.17}{\draw[ink!55,thin,fill=white] ({\x+0.04*mod(round(\y*4),2)},\y) circle (0.065);}}
+% still head with side arm and thermometer
+\draw (-0.2,4.6)--(-0.2,5.6) (0.2,4.6)--(0.2,5.11) (0.2,5.27)--(0.2,5.6);
+\draw[fill=ink!30] (-0.25,5.6) rectangle (0.25,5.78);
+\draw[ink!80,line width=1.1pt] (0,6.5)--(0,5.1);
+\fill[hlred] (0,5.03) circle (0.075);
+\begin{scope}[shift={(0.2,5.19)},rotate=-20]
+  \draw (0,0.08)--(3.6,0.08) (0,-0.08)--(3.6,-0.08);
+  \draw[fill=hltealbg] (1.0,-0.3) rectangle (3.4,0.3);
+  \draw (0,0.08)--(3.6,0.08) (0,-0.08)--(3.6,-0.08);
+  \coordinate (cond) at (2.2,-0.3);
+\end{scope}
+\node[anchor=west] at (3.7,3.95) {to condenser and receiver};
+% flows: vapour up (left), condensate down (right)
+\draw[->,hlamb,line width=1pt] (-0.6,1.5)--(-0.6,4.3);
+\draw[->,hlblue,line width=1pt] (0.6,4.3)--(0.6,1.5);
+% labels
+\node[anchor=east,align=right,text=hlamb] at (-0.7,2.9) {vapour rises, condensing\\and re-boiling on each bead;\\it grows richer in the\\more volatile liquid};
+\node[anchor=west,align=left,text=hlblue] at (0.7,2.6) {liquid runs back,\\richer in the less\\volatile liquid};
+\node[anchor=west] at (0.1,6.4) {thermometer};
+\draw[leader] (0.3,3.7)--(0.9,3.55) node[anchor=west] {fractionating column (glass beads)};
+\draw[leader] (-0.75,0.4)--(-1.3,0.6) node[anchor=east] {flask with the mixture};
+\end{tikzpicture}
