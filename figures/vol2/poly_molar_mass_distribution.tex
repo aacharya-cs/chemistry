@@ -1,0 +1,16 @@
+% fig:poly-molar-mass-distribution: mass distribution of chain lengths for the most
+% probable (Flory) distribution, w(M) ~ M exp(-M/M0), with Mn = M0 and Mw = 2 M0 marked;
+% cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=10.5cm,height=5.6cm,xmin=0,xmax=8,ymin=0,ymax=0.45,
+ xlabel={molar mass of a chain, $M$ (units of $\bar{M}_\mathrm{n}$)},
+ ylabel={share of the total mass},xlabel style={font=\small},ylabel style={font=\small},
+ xtick={0,1,2,3,4,5,6,7,8},ytick=\empty,tick label style={font=\footnotesize},clip=false]
+\addplot[cTeal,very thick,domain=0:8,samples=120,fill=cTeal!12] {x*exp(-x)} \closedcycle;
+\draw[cPrim,thick,dashed] (axis cs:1,0) -- (axis cs:1,0.40);
+\draw[cCrim,thick,dashed] (axis cs:2,0) -- (axis cs:2,0.40);
+\node[font=\small,cPrim,anchor=south] at (axis cs:0.85,0.40) {$\bar{M}_\mathrm{n}$};
+\node[font=\small,cCrim,anchor=south] at (axis cs:2.15,0.40) {$\bar{M}_\mathrm{w}=2\bar{M}_\mathrm{n}$};
+\node[font=\small,align=left,anchor=west] at (axis cs:3.6,0.25) {the few long chains carry\\a large share of the mass,\\so $\bar{M}_\mathrm{w}>\bar{M}_\mathrm{n}$};
+\end{axis}
+\end{tikzpicture}

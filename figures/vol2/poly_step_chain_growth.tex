@@ -1,0 +1,19 @@
+% fig:poly-step-chain-growth: number-average degree of polymerisation against conversion
+% for step growth (Carothers, 1/(1-phi)) and for chain growth (long chains from the
+% start); log scale; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=10.5cm,height=6.2cm,ymode=log,xmin=0,xmax=1.02,ymin=1,ymax=2e4,
+ xlabel={fraction of monomer (or of functional groups) reacted, $\phi$},
+ ylabel={$\bar{X}_\mathrm{n}$ (log scale)},xlabel style={font=\small},ylabel style={font=\small},
+ xtick={0,0.2,0.4,0.6,0.8,0.9,1},xticklabels={0,0.2,0.4,0.6,0.8,0.9,1},
+ ytick={1,10,100,1000,10000},yticklabels={1,10,100,1000,10\,000},
+ tick label style={font=\footnotesize},clip=false]
+\addplot[cPrim,very thick,domain=0:3.3,samples=120] ({1-10^(-x)},{10^x});
+\addplot[cCrim,very thick] coordinates {(0.03,3000) (1,3000)};
+\addplot[only marks,mark=*,mark size=1.6pt,cPrim] coordinates {(0.9,10) (0.99,100)};
+\node[font=\small,cCrim,anchor=south] at (axis cs:0.45,3600) {chain growth: long chains from the start};
+\node[font=\small,cPrim,anchor=west,align=left] at (axis cs:0.08,25) {step growth:\\$\bar{X}_\mathrm{n}=1/(1-\phi)$};
+\node[font=\small,cPrim,anchor=east] at (axis cs:0.885,10) {$\phi=0.90$, $\bar{X}_\mathrm{n}=10$};
+\node[font=\small,cPrim,anchor=east] at (axis cs:0.975,100) {$\phi=0.99$, $\bar{X}_\mathrm{n}=100$};
+\end{axis}
+\end{tikzpicture}

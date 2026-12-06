@@ -1,0 +1,34 @@
+% fig:poly-enzyme-inhibition: substrate in the active site; a competitive inhibitor
+% occupying the active site; an allosteric inhibitor binding elsewhere and distorting
+% the active site; cached by \tikzfig
+\begin{tikzpicture}[enz/.style={fill=cTeal!18,draw=cTeal,thick},
+  sub/.style={fill=cAmber!60,draw=cAmber!80!black,thick},
+  inh/.style={fill=cCrim!45,draw=cCrim,thick}]
+% ---- (a) substrate binds
+\begin{scope}
+\draw[enz] (0,0) -- (0,1.2) -- (0.8,1.2) -- (1.1,0.75) -- (1.4,1.2) -- (2.4,1.2) -- (2.4,0) -- cycle;
+\draw[sub] (0.8,1.25) -- (1.1,0.8) -- (1.4,1.25) -- (1.4,1.65) -- (0.8,1.65) -- cycle;
+\node[font=\small] at (1.2,0.35) {enzyme};
+\node[font=\small,anchor=south] at (1.1,1.7) {substrate};
+\node[font=\small,align=center,anchor=north] at (1.2,-0.15) {(a) the substrate fits\\the active site};
+\end{scope}
+% ---- (b) competitive inhibitor
+\begin{scope}[xshift=4.4cm]
+\draw[enz] (0,0) -- (0,1.2) -- (0.8,1.2) -- (1.1,0.75) -- (1.4,1.2) -- (2.4,1.2) -- (2.4,0) -- cycle;
+\draw[inh] (0.8,1.25) -- (1.1,0.8) -- (1.4,1.25) -- (1.6,1.45) -- (1.1,1.75) -- (0.6,1.45) -- cycle;
+\draw[sub] (2.0,1.95) -- (2.3,1.5) -- (2.6,1.95) -- (2.6,2.35) -- (2.0,2.35) -- cycle;
+\draw[cGrey,thick] (1.95,1.45) -- (2.65,2.4) (1.95,2.4) -- (2.65,1.45);
+\node[font=\small,anchor=south] at (1.1,1.8) {inhibitor};
+\node[font=\small,align=center,anchor=north] at (1.2,-0.15) {(b) a competitive inhibitor\\occupies the active site};
+\end{scope}
+% ---- (c) allosteric inhibitor
+\begin{scope}[xshift=8.6cm]
+\draw[enz] (0,0) -- (0,1.2) -- (0.75,1.2) -- (1.1,0.95) -- (1.45,1.2) -- (2.4,1.2) -- (2.4,0.55) -- (2.1,0.3) -- (2.4,0) -- cycle;
+\draw[inh] (2.1,0.3) -- (2.4,0.55) -- (2.75,0.55) -- (2.75,0.05) -- (2.4,0) -- cycle;
+\draw[sub] (0.8,1.6) -- (1.1,1.15) -- (1.4,1.6) -- (1.4,2.0) -- (0.8,2.0) -- cycle;
+\draw[cGrey,thick] (0.75,1.55) -- (1.45,2.05) (0.75,2.05) -- (1.45,1.55);
+\node[font=\small,anchor=west] at (2.8,0.3) {inhibitor};
+\node[font=\small,align=left,anchor=west] at (1.6,1.65) {site no\\longer fits};
+\node[font=\small,align=center,anchor=north] at (1.2,-0.15) {(c) an allosteric inhibitor\\changes the site's shape};
+\end{scope}
+\end{tikzpicture}

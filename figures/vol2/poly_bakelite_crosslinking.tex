@@ -1,0 +1,18 @@
+% fig:poly-bakelite-crosslinking: phenol + methanal -> o- and p-hydroxymethylphenol ->
+% Novolac (linear, CH2 bridges ortho to OH) -> Bakelite (every ring bridged at 2, 4 and 6);
+% drawn inline by \figinput (chemfig). New CH2 bridges are crimson. Ar = another
+% phenol ring, itself bridged in the same way.
+{\setchemfig{atom sep=1.5em}%
+\begin{tabular}{@{}c@{}}
+\footnotesize\textbf{(1) methanal attacks the activated \emph{ortho} and \emph{para} positions of phenol}\\[4pt]
+\schemestart
+\chemfig{*6(-=-=(-OH)-=)}\+\chemfig{H_2C=O}
+\arrow{->[\small H$^+$ or OH$^-$]}[,1.3]
+\chemfig{*6(-=-(-CH_2OH)=(-OH)-=)}\+\chemfig{*6(-(-CH_2OH)=-=(-OH)-=)}
+\schemestop\\[2pt]
+\footnotesize\hspace*{12em}\emph{o}-hydroxymethylphenol\hspace{3em}\emph{p}-hydroxymethylphenol\\[12pt]
+\footnotesize\textbf{(2) each $-$CH$_2$OH condenses with a ring of another phenol, losing water: Novolac (linear)}\\[4pt]
+\chemfig{*6(-=-(-[:30,,,,draw=cCrim,very thick]CH_2-[:-30,,,,draw=cCrim,very thick]*6(=-=-(-[:30,,,,draw=cCrim,very thick]CH_2-[:-30,,,,draw=cCrim,very thick]*6(=-=-(-[:30]CH_2-[:-30,1.6]{\cdots})=(-OH)-))=(-OH)-))=(-OH)-=)}\\[12pt]
+\footnotesize\textbf{(3) heated with more methanal, bridges form at all three positions: Bakelite (network)}\\[4pt]
+\chemfig{*6(-(-[,,,,draw=cCrim,very thick]CH_2-[,1.8]Ar)=-(-[,,,,draw=cCrim,very thick]CH_2-[,1.8]Ar)=(-OH)-(-[,,,,draw=cCrim,very thick]CH_2-[,1.8]Ar)=)}
+\end{tabular}}

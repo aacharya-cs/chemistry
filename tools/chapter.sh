@@ -22,7 +22,7 @@ cat > "$job.tex" <<TEX
 \\input{chapters/$ch}
 \\end{document}
 TEX
-for i in 1 2; do
+for i in 1 2 3; do
   pdflatex -shell-escape -interaction=nonstopmode "$job.tex" > /dev/null 2>&1 || true
 done
 mv -f "$job.pdf" "$job.log" build/ 2>/dev/null || true

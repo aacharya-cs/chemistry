@@ -10,8 +10,8 @@ from a few ideas rather than list facts, and be candid about where a model stops
   periodicity, bonding, thermodynamics, equilibrium, redox, gases and liquids.
 - **Volume II, Organic Chemistry** (13 chapters, parts A–D): foundations and nomenclature,
   isomerism, electronic effects, purification and analysis, hydrocarbons, haloalkanes, alcohols,
-  carbonyls, acids, amines, biomolecules, polymers and everyday chemistry (JEE Advanced only; scope under
-  the owner's review), the road map.
+  carbonyls, acids, amines, biomolecules, polymers and everyday chemistry (full JEE Advanced content, owner's
+  decision 2026-12-06; not in JEE Main or NEET), the road map.
 - Planned, not yet written (owner's decision, 2026-12-06): Class 12 physical chemistry (solutions,
   electrochemistry, kinetics) and inorganic chemistry (s-, p-, d-, f-block, coordination compounds,
   hydrogen, metallurgy) as further volumes.
