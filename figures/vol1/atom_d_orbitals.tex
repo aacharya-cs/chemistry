@@ -1,0 +1,25 @@
+% fig:atom-d-orbitals: boundary surfaces of the five d orbitals, each drawn in the plane that holds its
+% lobes; darker lobe = positive psi. d_xy, d_yz, d_xz: lobes between the axes; d_{x^2-y^2}: lobes on
+% the x and y axes; d_{z^2}: two lobes on z and a ring (negative) in the xy plane; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+ \foreach \sx/\h/\v/\rot/\name/\signs in {
+   0/x/y/45/{d_{xy}}/0,
+   3.1/y/z/45/{d_{yz}}/0,
+   6.2/x/z/45/{d_{xz}}/0,
+   9.3/x/y/0/{d_{x^2-y^2}}/1}{
+  \begin{scope}[xshift=\sx cm]
+   \draw[cInk!45] (-1.15,0)--(1.15,0) node[right]{$\h$}; \draw[cInk!45] (0,-1.15)--(0,1.15) node[above]{$\v$};
+   \foreach \a/\s in {0/55,90/22,180/55,270/22}{\fill[cFor!\s,rotate=\rot] (\a:0.47) ellipse[x radius=0.45,y radius=0.21,rotate=\a];}
+   \foreach \a/\t in {0/+,90/-,180/+,270/-}{\node[rotate=0] at (\a+\rot:0.52){$\t$};}
+   \node at (0,-1.55){$\name$};
+  \end{scope}}
+ \begin{scope}[xshift=12.4cm]
+   \draw[cInk!45] (-1.15,0)--(1.15,0) node[right]{$x$}; \draw[cInk!45] (0,-1.15)--(0,1.15) node[above]{$z$};
+   \fill[cFor!55] (0,0.5) ellipse[x radius=0.24,y radius=0.5];
+   \fill[cFor!55] (0,-0.5) ellipse[x radius=0.24,y radius=0.5];
+   \fill[cFor!22] (-0.62,0) ellipse[x radius=0.24,y radius=0.11];
+   \fill[cFor!22] (0.62,0) ellipse[x radius=0.24,y radius=0.11];
+   \node at (0,0.55){$+$}; \node at (0,-0.55){$+$}; \node at (0.62,0.27){$-$}; \node at (-0.62,0.27){$-$};
+   \node at (0,-1.55){$d_{z^2}$};
+ \end{scope}
+\end{tikzpicture}
