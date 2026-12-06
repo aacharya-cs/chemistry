@@ -137,3 +137,51 @@ Read front to back as a Class 11 student who has read only Vol I ch01–06. Ever
 |---|---|---|---|---|
 | 1 | Problem 4.4 (H₂SO₅) | Duplicated new ex:redox-tricky-on (d) | Replaced by H₂S₂O₈ (naive +7, true +6), cross-referenced to the example | fixed |
 | 2 | Problem 15.2 (FeC₂O₄ equivalent mass) | Duplicated new ex:redox-n-factor-media (b) and used E | Replaced by KHC₂O₄: redox 64, acid–base 128 | fixed |
+
+# Tutor-readiness pass 2 (independent, 2026-12-06)
+
+Read cold (source and PDF together, every page at 130 dpi) before this log was opened. Every equation in the
+chapter were checked for atom and charge balance in Python (all balanced); every number in text, examples,
+problems and answers was recomputed (all correct to the stated figures except Correctness 1).
+
+## Correctness
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | derivbox \(\Delta_\mathrm{r}G=-nFE\) | \((6.022\times10^{23})(1.602\times10^{-19})\) was said to equal 96 485 C mol⁻¹; with those digits it is 96 472 | Now \(=9.65\times10^4\ \mathrm{C\,mol^{-1}}\) (96 485 with more digits) | fixed |
+| 2 | sec:redox-types-redox-reactions | "Four familiar patterns and two special ones" introduced a list of five | Now "NCERT's four types (combination, decomposition, displacement, disproportionation), together with comproportionation" | fixed |
+| 3 | Problem 18.2 (prob:redox-18-2) | "oxidise thiosulphate to a sulphur product": the product, and so the answer 6, was not determined by the question | Question now says "all the way to sulphate (not tetrathionate, as iodine does)" | fixed |
+| 4 | Problem 3.1 (prob:redox-3-1) | "Classify 2H₂O₂ → 2H₂O + O₂" has two defensible answers (decomposition, disproportionation) | Question asks for the special redox type; solution notes that it is also a decomposition | fixed |
+
+## Explanation and foundations
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | Problem type 1 method | Rule order "F; group 1/2; O; H" contradicted the chapter's priority (H before O, which is why O is −1 in H₂O₂) | Reordered F; groups 1, 2; H; O, with exceptions named | fixed |
+| 2 | Summary (Balancing); Problem type 5 method | ON method given as "O with H₂O, H with H⁺, check charge", contradicting methodbox step 5 (charge with H⁺/OH⁻ first, then H and O with H₂O) | Both now follow the methodbox | fixed |
+| 3 | Disproportionation criterion before ex:redox-copper-disproportionation | "better oxidising agent than the product it would form on oxidation, that is, when the potential of the couple in which it is reduced exceeds ..." was hard to parse | Rewritten with Cu⁺ named: the species is the oxidised form of one couple (cathode) and the reduced form of the other (anode); disproportionates when that E°cell > 0 | fixed |
+| 4 | Iodometry paragraph | Why starch is added only near the end appeared only in a figure caption, yet the Summary relies on it | One sentence in the text (brown → pale yellow; strong iodine is held back by the complex and blurs the end point) | fixed |
+| 5 | Motivbox | "shows that the two answers are the same" read as activity series = E°, which the chapter does not show | Now: a positive cell potential and a negative Gibbs energy change are one test | fixed |
+| 6 | Summary (Oxidation number) | Priority order omitted groups 1 and 2 | Added | fixed |
+| 7 | ex:redox-daniell-energy title | "free energy" (book uses Gibbs energy) | "Gibbs energy" | fixed |
+
+## Notation
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | Problem type 10 trap | \(M_1V_1=M_2V_2\) used M for molarity where M is molar mass throughout | \(c_1V_1=c_2V_2\) with molarities | fixed |
+
+## Problems
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | Problem 5.1 (prob:redox-5-1) | In the type "Balancing by the ON method", the NEET problem asked only what H₂O₂ acts as (a Problem type 2 question) | Now: balance MnO₄⁻ + H₂O₂ → Mn²⁺ + O₂ in acid by the ON method, then name the role | fixed |
+| 2 | Practice answer 14 | "used by MnO₂ 4.50 mmol = 4.50 mmol of MnO₂" skipped the 1:1 step | Spelled out (5.00 − 0.500 = 4.50 mmol oxalic acid, 1:1 with MnO₂) | fixed |
+
+## Layout
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | Problem types and practice | Questions split from their solutions across pages (7.30.5, 7.36.4, 7.42.2, 7.46.5); "Problem Types", a problem-type subheading and "Answers" stranded at page feet; "Types of redox reactions" ended a page on a colon | `\needspace` before every `\prob`, problem type, problem-type subheading, Answers and the Types subsection; all pages re-checked | fixed |
+| 2 | tab:redox-n-factors, tab:redox-electrochemical-series | Superscripted charges crowded the row below | `\arraystretch` 1.15 / 1.1 inside the tables | fixed |
+| 3 | All 12 figures | Audited against captions and text: Daniell and SHE polarity, electron flow and salt-bridge ion directions correct; ladders, brackets and flow charts complete; nothing clipped or overlapping | No change needed | fixed |
