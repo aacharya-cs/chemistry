@@ -1,0 +1,52 @@
+% fig:carbonyl-nucleophile-approach: the Burgi--Dunitz approach of a nucleophile to a carbonyl carbon
+% (about 107 degrees to the C=O bond, from either face of the planar group) and the trigonal-to-
+% tetrahedral change it causes.  Cached by \tikzfig.
+\begin{tikzpicture}[font=\footnotesize]
+% ---- left panel: the approach
+\begin{scope}
+\coordinate (C) at (0,0); \coordinate (O) at (1.35,0);
+% pi* lobes on carbon (large) and oxygen (small), behind the drawing
+\fill[cAcc!18,draw=cAcc,thin line] (C) .. controls (-0.38,0.55) and (-0.25,1.0) .. (0,1.0) .. controls (0.25,1.0) and (0.38,0.55) .. (C);
+\fill[cAcc!18,draw=cAcc,thin line] (C) .. controls (-0.38,-0.55) and (-0.25,-1.0) .. (0,-1.0) .. controls (0.25,-1.0) and (0.38,-0.55) .. (C);
+\fill[cAcc!10,draw=cAcc,thin line] (O) .. controls (1.15,0.30) and (1.22,0.48) .. (1.35,0.48) .. controls (1.48,0.48) and (1.55,0.30) .. (O);
+\fill[cAcc!10,draw=cAcc,thin line] (O) .. controls (1.15,-0.30) and (1.22,-0.48) .. (1.35,-0.48) .. controls (1.48,-0.48) and (1.55,-0.30) .. (O);
+% molecular plane, edge-on
+\draw[guide] (-1.7,0) -- (-0.2,0) (1.55,0) -- (2.1,0);
+\node[cSteel,anchor=east,align=right] at (-1.75,0) {molecular plane\\(edge-on)};
+% the carbonyl group
+\draw[line width=0.9pt,cInk] (0.12,0.05) -- (1.20,0.05) (0.12,-0.05) -- (1.20,-0.05);
+\fill[cInk] (-0.02,0) -- (-0.80,-0.33) -- (-0.74,-0.43) -- cycle;
+\foreach \t in {0.15,0.30,...,0.90} \draw[line width=0.6pt,cInk] ($(0,0)!\t!(-0.80,0.36)+(-0.04*\t,-0.06*\t)$) -- ($(0,0)!\t!(-0.80,0.36)+(0.04*\t,0.06*\t)$);
+\node[fill=white,inner sep=1pt] at (0,0) {C};
+\node[fill=white,inner sep=1pt] at (O) {O};
+\node[left] at (-0.78,-0.40) {R}; \node[left] at (-0.80,0.38) {R$'$};
+% nucleophile above, at 107 degrees to the C=O bond
+\coordinate (N) at ({1.9*cos(107)},{1.9*sin(107)});
+\node[cCrim] (nu) at (N) {Nu$^-$};
+\draw[-bookhead,line width=1pt,cCrim] (nu.south) -- ($(C)!0.30!(N)$);
+\draw[thin line,cSteel] (0.55,0) arc[start angle=0,end angle=107,radius=0.55];
+\node[cSteel] at (0.72,0.72) {$\approx107^\circ$};
+% the other face
+\coordinate (N2) at ({1.9*cos(-107)},{1.9*sin(-107)});
+\node[cCrim!70] (nu2) at (N2) {Nu$^-$};
+\draw[-bookhead,line width=1pt,cCrim!70,dash pattern=on 3pt off 2pt] (nu2.north) -- ($(C)!0.30!(N2)$);
+\node[cSteel,align=left,anchor=west] at (0.45,-1.5) {or from the other face,\\at the same angle};
+\draw[leader,cSteel] (0.2,0.92) -- (0.95,1.45) node[right,align=left,text=cAcc!80!black] {empty $\pi^*$ orbital:\\largest lobe on carbon};
+\end{scope}
+% ---- arrow between panels
+\draw[-bookhead,thin line] (2.9,0) -- (4.0,0);
+\node[above,align=center] at (3.45,0.05) {sp$^2\to$ sp$^3$};
+% ---- right panel: tetrahedral product
+\begin{scope}[xshift=5.6cm]
+\coordinate (C) at (0,0);
+\draw[line width=0.9pt,cInk] (0,0.18) -- (0,1.05);
+\node[cCrim] at (0,1.25) {Nu};
+\draw[line width=0.9pt,cInk] (0.16,-0.08) -- (1.0,-0.45);
+\node[right] at (1.0,-0.5) {O$^-$};
+\fill[cInk] (-0.12,-0.10) -- (-0.80,-0.62) -- (-0.70,-0.72) -- cycle;
+\foreach \t in {0.2,0.35,...,0.95} \draw[line width=0.6pt,cInk] ($(0,0)!\t!(-0.95,0.05)+(0,-0.07*\t)$) -- ($(0,0)!\t!(-0.95,0.05)+(0,0.07*\t)$);
+\node[fill=white,inner sep=1pt] at (C) {C};
+\node[left] at (-0.72,-0.72) {R}; \node[left] at (-0.95,0.05) {R$'$};
+\node[cSteel,align=center] at (0.2,-1.4) {tetrahedral, $\approx109.5^\circ$;\\Nu and O now on one carbon};
+\end{scope}
+\end{tikzpicture}

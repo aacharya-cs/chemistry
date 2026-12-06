@@ -1,0 +1,37 @@
+% fig:carbonyl-orbital-picture: bonding in the carbonyl group. The sigma framework lies in a plane
+% (drawn in perspective); the unhybridised p orbitals on C and O stand perpendicular to it and overlap
+% sideways to form the pi bond, whose electron cloud is larger on oxygen.  Cached by \tikzfig.
+\begin{tikzpicture}[font=\footnotesize]
+% molecular plane (perspective parallelogram)
+\fill[cSlope] (-2.3,-0.55) -- (2.9,-0.55) -- (3.6,0.55) -- (-1.6,0.55) -- cycle;
+\draw[hair line,cGrey] (-2.3,-0.55) -- (2.9,-0.55) -- (3.6,0.55) -- (-1.6,0.55) -- cycle;
+\coordinate (C) at (0,0); \coordinate (O) at (1.55,0);
+\coordinate (R1) at (-1.05,0.38); \coordinate (R2) at (-0.85,-0.40);
+% lower p lobes (drawn first: behind the plane)
+\fill[cPrim!25,draw=cPrim,thin line] (C) .. controls (-0.42,-0.6) and (-0.30,-1.15) .. (0,-1.15) .. controls (0.30,-1.15) and (0.42,-0.6) .. (C);
+\fill[cCrim!25,draw=cCrim,thin line] (O) .. controls (1.05,-0.7) and (1.18,-1.40) .. (1.55,-1.40) .. controls (1.92,-1.40) and (2.05,-0.7) .. (O);
+% sigma bonds in the plane
+\draw[line width=1pt,cInk] (C) -- (R1) (C) -- (R2) (C) -- (O);
+\node[left] at (R1) {R}; \node[left] at (R2) {R$'$};
+% oxygen lone pairs: two sp2 lobes in the plane
+\fill[cTeal!25,draw=cTeal,thin line] (O) .. controls (1.75,0.30) and (2.05,0.50) .. (2.25,0.42) .. controls (2.38,0.30) and (2.10,0.08) .. (O);
+\fill[cTeal!25,draw=cTeal,thin line] (O) .. controls (1.85,-0.12) and (2.25,-0.40) .. (2.45,-0.30) .. controls (2.55,-0.15) and (2.15,0.02) .. (O);
+\fill[cInk] (2.06,0.30) circle (0.8pt) (2.14,0.24) circle (0.8pt);
+\fill[cInk] (2.22,-0.22) circle (0.8pt) (2.30,-0.16) circle (0.8pt);
+% upper p lobes
+\fill[cPrim!25,draw=cPrim,thin line] (C) .. controls (-0.42,0.6) and (-0.30,1.15) .. (0,1.15) .. controls (0.30,1.15) and (0.42,0.6) .. (C);
+\fill[cCrim!25,draw=cCrim,thin line] (O) .. controls (1.05,0.7) and (1.18,1.40) .. (1.55,1.40) .. controls (1.92,1.40) and (2.05,0.7) .. (O);
+% sideways overlap (pi) shown by a dashed envelope
+\draw[cSteel,thin line,dash pattern=on 2pt off 1.5pt] (0,1.15) .. controls (0.6,1.30) and (1.0,1.45) .. (1.55,1.40);
+\draw[cSteel,thin line,dash pattern=on 2pt off 1.5pt] (0,-1.15) .. controls (0.6,-1.30) and (1.0,-1.45) .. (1.55,-1.40);
+% atoms
+\fill[cInk] (C) circle (1.6pt); \fill[cInk] (O) circle (1.6pt);
+\node[font=\small] at (0.34,-0.2) {C};
+\node[font=\small] at (1.24,-0.2) {O};
+% labels
+\draw[leader,cSteel] (0.05,1.0) -- (-1.2,1.55) node[left,align=right,text=cInk] {$p$ orbital on sp$^2$ carbon\\(smaller share of the $\pi$ cloud)};
+\draw[leader,cSteel] (1.75,1.2) -- (3.1,1.55) node[right,align=left,text=cInk] {$p$ orbital on sp$^2$ oxygen\\(larger share: O is more\\electronegative)};
+\draw[leader,cSteel] (2.40,-0.28) -- (3.75,-0.20) node[right,align=left,text=cInk] {two lone pairs in\\sp$^2$ orbitals, in the plane};
+\draw[leader,cSteel] (0.78,-1.38) -- (0.78,-1.85) node[below,align=center,text=cInk] {$\pi$ bond: sideways overlap above and below the plane;\\C=O 121 pm, shorter than C--O (143 pm)};
+\node[cSteel,align=left] at (-2.05,-1.0) {$\sigma$ framework in one\\plane, angles $\approx120^\circ$};
+\end{tikzpicture}

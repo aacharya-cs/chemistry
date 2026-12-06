@@ -1,0 +1,27 @@
+% fig:carbonyl-reaction-map: the reactions of aldehydes and ketones in this chapter, grouped by the
+% three ideas behind them (nucleophilic addition, redox, the alpha-hydrogen).  Cached by \tikzfig.
+\begin{tikzpicture}[font=\footnotesize,
+  rx/.style={draw=#1,fill=#1bg,rounded corners=2pt,text width=50mm,align=flush left,inner sep=3pt,minimum height=7.5mm},
+  lk/.style={-bookhead,thin line,cSteel}]
+\node[draw=cInk,thick,rounded corners=3pt,align=center,inner sep=5pt,font=\small] (c) at (0,0)
+  {aldehyde or ketone\\ \(\mathrm{R(H)C{=}O}\)};
+% left: nucleophilic addition
+\node[font=\footnotesize\bfseries,text=hlblue] at (-5.0,3.85) {nucleophilic addition};
+\node[rx=hlblue] (a1) at (-5.0,3.15) {HCN (trace base): cyanohydrin \(\mathrm{{>}C(OH)CN}\)};
+\node[rx=hlblue] (a2) at (-5.0,1.9) {\(\mathrm{NaHSO_3}\): crystalline bisulphite adduct (aldehydes, methyl ketones)};
+\node[rx=hlblue] (a3) at (-5.0,0.65) {RMgX, then \(\mathrm{H_3O^+}\): 1°, 2° or 3° alcohol};
+\node[rx=hlblue] (a4) at (-5.0,-0.5) {ROH, dry HCl: hemiacetal, then acetal};
+\node[rx=hlblue] (a5) at (-5.0,-1.8) {\(\mathrm{H_2N{-}Z}\), pH about 4: oxime, hydrazone, 2,4-DNP derivative, semicarbazone, imine};
+% right: redox
+\node[font=\footnotesize\bfseries,text=hlgreen] at (5.0,3.85) {reduction and oxidation};
+\node[rx=hlgreen] (r1) at (5.0,3.15) {\(\mathrm{NaBH_4}\) or \(\mathrm{LiAlH_4}\): 1° or 2° alcohol};
+\node[rx=hlgreen] (r2) at (5.0,1.9) {Zn--Hg/HCl (Clemmensen) or \(\mathrm{N_2H_4}\)/KOH (Wolff--Kishner): \(\mathrm{{>}CH_2}\)};
+\node[rx=hlgreen] (r3) at (5.0,0.65) {Tollens' or Fehling's reagent: \(\mathrm{RCOO^-}\) (aldehydes only)};
+% right: alpha-H
+\node[font=\footnotesize\bfseries,text=hlred] at (5.0,-0.25) {the \(\alpha\)-hydrogen, or its absence};
+\node[rx=hlred] (h1) at (5.0,-0.95) {dilute NaOH (\(\alpha\)-H present): aldol, then enal or enone};
+\node[rx=hlred] (h2) at (5.0,-2.1) {\(\mathrm{I_2}\)/NaOH (\(\mathrm{CH_3CO{-}}\) present): \(\mathrm{CHI_3}\) + \(\mathrm{RCOO^-}\)};
+\node[rx=hlred] (h3) at (5.0,-3.25) {conc. NaOH (aldehyde, no \(\alpha\)-H): Cannizzaro, \(\mathrm{RCOO^-}\) + \(\mathrm{RCH_2OH}\)};
+\foreach \n in {a1,a2,a3,a4,a5} \draw[lk] (c.west) -- (\n.east);
+\foreach \n in {r1,r2,r3,h1,h2,h3} \draw[lk] (c.east) -- (\n.west);
+\end{tikzpicture}

@@ -1,0 +1,15 @@
+% fig:carbonyl-hydration-constants: equilibrium constants for hydration, K = [hydrate]/[carbonyl], of four
+% carbonyl compounds in water at 298 K, on a log scale (approximate literature values: HCHO 2.3e3,
+% CH3CHO 1.1, C6H5CHO 1e-2, CH3COCH3 1.4e-3).  Cached by \tikzfig.
+\begin{tikzpicture}
+\begin{axis}[ybar,width=10.5cm,height=5.6cm,bar width=24pt,ymin=-4,ymax=4.6,xtick={1,2,3,4},xmin=0.4,xmax=4.6,
+ xticklabels={methanal\\HCHO,ethanal\\\(\mathrm{CH_3CHO}\),benzaldehyde\\\(\mathrm{C_6H_5CHO}\),propanone\\\(\mathrm{CH_3COCH_3}\)},
+ x tick label style={font=\scriptsize,align=center,text width=22mm},typeset ticklabels with strut,
+ ylabel={$\log_{10} K_\mathrm{hydration}$},ytick={-4,-3,-2,-1,0,1,2,3,4},
+ extra y ticks={0},extra y tick style={grid=major,grid style={hair line,cGrey}},
+ nodes near coords,nodes near coords style={font=\scriptsize},point meta=explicit symbolic,
+ axis x line*=bottom]
+\addplot[fill=hlblue!55,draw=hlblue] coordinates {(1,3.36)[$K\approx2\times10^{3}$] (2,0.04)[$\approx1$] (3,-2.0)[$\approx10^{-2}$] (4,-2.85)[$\approx1.4\times10^{-3}$]};
+\end{axis}
+\node[font=\scriptsize,text=cSteel,align=left,anchor=north east] at (9.0,4.3) {more hydrate at equilibrium $\uparrow$\\more free carbonyl $\downarrow$};
+\end{tikzpicture}
