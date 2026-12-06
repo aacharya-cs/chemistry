@@ -6,8 +6,8 @@ Almost every reaction that releases usable energy (burning fuel, respiring gluco
 corroding iron) is a \textbf{redox} reaction: a transfer of electrons from one species to another. A car
 battery, a breathalyser and the rust on a gate are all the same event seen from different angles. This
 chapter gives that transfer a precise accounting. It builds directly on the equivalent concept of
-\chref{ch:basic}, sharpens it with the idea of an \emph{oxidation number}, and ends by pointing towards the
-electrochemistry of Class 12, where the electron transfer is made to do work through a wire.
+\chref{ch:basic}, sharpens it with the idea of an \emph{oxidation number}, and ends with a first look at
+electrochemistry, where the electron transfer is made to do work through a wire.
 
 \begin{motivbox}{What this chapter does, and what it builds on}
 It starts from the oldest idea of oxidation, the gain of oxygen, and widens it step by step to the modern one,
@@ -16,10 +16,13 @@ introduces the \emph{oxidation number}, a bookkeeping charge assigned with the e
 \chref{ch:periodic} and the Lewis structures of \chref{ch:bonding}. With oxidation numbers in hand it names the
 oxidising and reducing agents, sorts redox reactions into types, and balances them by two methods. The electron
 count then becomes the n-factor and the equivalents of \chref{ch:basic}, which is all a redox titration needs.
-Last comes the question of whether a redox reaction happens at all: the activity series, and the electrode
-potential that turns it into the Gibbs energy criterion of \chref{ch:thermo}. The same electron bookkeeping
-returns in Volume~II, where alcohols and aldehydes are oxidised by dichromate, permanganate and silver ions
-(\chref{ch:alcohols}, \chref{ch:carbonyl}), and in the electrochemistry of Class 12.
+Last comes the question of whether a redox reaction happens at all. The activity series answers it in words;
+the galvanic cell, the standard hydrogen electrode and the standard electrode potential answer it in numbers, and
+the relation \(\Delta_\mathrm{r}G^\circ = -nFE^\circ_\mathrm{cell}\), derived from the Gibbs energy of
+\chref{ch:thermo}, shows that the two answers are the same. The same electron bookkeeping returns in Volume~II,
+where alcohols and aldehydes are oxidised by dichromate, permanganate and silver ions (\chref{ch:alcohols},
+\chref{ch:carbonyl}); the full treatment of cells (the Nernst equation, electrolysis and conductance) is left to
+the planned Class 12 electrochemistry volume.
 \end{motivbox}
 
 \section{Foundations of Electron Transfer}\label{sec:redox-part-foundations-electron-transfer}
@@ -61,7 +64,7 @@ conservation of electrons.
 The simplest case is a strip of zinc dipped in copper(II) sulphate solution: the zinc dissolves, the blue
 colour fades and reddish copper coats the strip. Each zinc atom hands two electrons to a copper ion
 (Figure~\ref{fig:redox-zinc-copper-transfer}); writing the two halves separately,
-\(\mathrm{Zn \to Zn^{2+} + 2e^-}\) and \(\mathrm{Cu^{2+} + 2e^- \to Cu}\), shows the electrons cancelling
+\(\mathrm{Zn \to Zn^{2+} + 2\mathrm{e}^-}\) and \(\mathrm{Cu^{2+} + 2\mathrm{e}^- \to Cu}\), shows the electrons cancelling
 when they are added.
 
 \begin{figure}[htbp]
@@ -110,7 +113,7 @@ counting purposes, to the more electronegative oxygen (Figure~\ref{fig:redox-oxi
 \begin{figure}[htbp]
 \centering
 \tikzfig{redox_oxidation_number_bookkeeping}
-\figcaption{fig:redox-oxidation-number-bookkeeping}{Oxidation number as a bookkeeping charge. Giving both bonding pairs to the more electronegative oxygen leaves each H one electron short ($+1$) and O two electrons over ($-2$). The sum, $2(+1)+(-2)=0$, matches the neutral molecule.}
+\figcaption{fig:redox-oxidation-number-bookkeeping}{Oxidation number as a bookkeeping charge. Giving both bonding pairs to the more electronegative oxygen, O owns its two lone pairs and both bonding pairs, $8$ electrons against its $6$ valence electrons, so its ON is $-2$; each H owns none of its $1$, so its ON is $+1$. The sum, $2(+1)+(-2)=0$, matches the neutral molecule.}
 \end{figure}
 
 \begin{misconception}
@@ -132,7 +135,7 @@ their group values.
 \begin{figure}[htbp]
 \centering
 \tikzfig{redox_nitrogen_ladder}
-\figcaption{fig:redox-nitrogen-ladder}{The oxidation-number ladder for nitrogen. A species at the top can only accept electrons, one at the bottom can only give them, and one in the middle can do both: the origin of disproportionation.}
+\figcaption{fig:redox-nitrogen-ladder}{The oxidation-number ladder for nitrogen. A species at the top can only accept electrons, one at the bottom can only give them, and one in the middle can do both: the origin of disproportionation. Whether a middle species actually disproportionates is decided by electrode potentials (Section~\ref{sec:redox-cell-potential-gibbs}).}
 \end{figure}
 
 These rules let us find even fractional \emph{average} oxidation states, which signal a mixture of oxidation
@@ -190,10 +193,10 @@ does \emph{to} the other what its own name describes.
 Find the change in oxidation number of each element that changes, and name the oxidising and reducing agents.
 
 \textbf{Solution.} Chromium: in \(\mathrm{Cr_2O_7^{2-}}\), \(2x + 7(-2) = -2\) gives \(x = +6\); it ends as
-\(\mathrm{Cr^{3+}}\), so each Cr falls by \(3\) and each dichromate gains \(6e^-\). Carbon: the average in
+\(\mathrm{Cr^{3+}}\), so each Cr falls by \(3\) and each dichromate gains \(6\mathrm{e}^-\). Carbon: the average in
 ethanol is \(2x + 6(+1) + (-2) = 0\), \(x = -2\); in ethanoic acid \(2x + 4(+1) + 2(-2) = 0\), \(x = 0\). So
-each ethanol loses \(2 \times 2 = 4e^-\). (Site by site, the \(\mathrm{CH_3}\) carbon stays at \(-3\) and only
-the carbon carrying the oxygen changes, from \(-1\) to \(+3\); the total is the same \(4e^-\).) The electron
+each ethanol loses \(2 \times 2 = 4\mathrm{e}^-\). (Site by site, the \(\mathrm{CH_3}\) carbon stays at \(-3\) and only
+the carbon carrying the oxygen changes, from \(-1\) to \(+3\); the total is the same \(4\mathrm{e}^-\).) The electron
 count closes: \(2 \times 6 = 3 \times 4 = 12\). Dichromate, whose Cr is reduced, is the \textbf{oxidising
 agent}; ethanol, whose C is oxidised, is the \textbf{reducing agent}. H and O keep their oxidation numbers.
 The same reaction, seen from the organic side, is the oxidation of a primary alcohol in \chref{ch:alcohols}.
@@ -226,6 +229,12 @@ Four familiar patterns and two special ones cover almost every case:
   \(-1\) both end at \(0\)).
 \end{itemize}
 
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_chlorine_disproportionation}
+\figcaption{fig:redox-chlorine-disproportionation}{Disproportionation of chlorine, $\mathrm{Cl_2 + 2OH^- \to Cl^- + ClO^- + H_2O}$. The element starts in an intermediate state ($0$) and moves both down (reduced to $-1$) and up (oxidised to $+1$) in the same reaction. Perchlorate, on the top rung, can only be reduced.}
+\end{figure}
+
 Disproportionation needs an element in an intermediate oxidation state (one with a state both above and
 below available); an element already at its highest or lowest state cannot disproportionate. On chlorine's
 ladder (Figure~\ref{fig:redox-chlorine-disproportionation}), \(\mathrm{Cl_2}\), \(\mathrm{ClO^-}\),
@@ -233,11 +242,6 @@ ladder (Figure~\ref{fig:redox-chlorine-disproportionation}), \(\mathrm{Cl_2}\), 
 \(\mathrm{ClO_4^-}\) cannot. Fluorine never does: as the most electronegative element it has no positive
 oxidation state to go up to, so \(\mathrm{F_2}\) can only be reduced.
 
-\begin{figure}[htbp]
-\centering
-\tikzfig{redox_chlorine_disproportionation}
-\figcaption{fig:redox-chlorine-disproportionation}{Disproportionation of chlorine, $\mathrm{Cl_2 + 2OH^- \to Cl^- + ClO^- + H_2O}$. The element starts in an intermediate state ($0$) and moves both down (reduced to $-1$) and up (oxidised to $+1$) in the same reaction. Perchlorate, on the top rung, can only be reduced.}
-\end{figure}
 
 \begin{misconception}
 Not every combination or decomposition is a redox reaction. In \(\mathrm{CaCO_3 \to CaO + CO_2}\) calcium stays
@@ -245,6 +249,9 @@ Not every combination or decomposition is a redox reaction. In \(\mathrm{CaCO_3 
 is always the same: assign oxidation numbers and look for a change. The type tells you the pattern of atoms;
 only the oxidation numbers tell you whether it is redox.
 \end{misconception}
+
+With oxidants, reductants and the types of reaction named, the next task is to write their equations
+correctly, which for redox reactions means balancing electrons as well as atoms.
 
 \section{Balancing Redox Equations}\label{sec:redox-part-balancing-redox-equations}
 
@@ -303,9 +310,9 @@ acid.
 
 \textbf{Solution.} Mn is already balanced. Four O atoms on the left need \(4\mathrm{H_2O}\) on the right; their
 eight H need \(8\mathrm{H^+}\) on the left. The charge is now \(-1 + 8 = +7\) on the left and \(+2\) on the
-right, so \(5e^-\) go on the left:
+right, so \(5\mathrm{e}^-\) go on the left:
 \[
-\mathrm{MnO_4^- + 8H^+ + 5e^- \to Mn^{2+} + 4H_2O}.
+\mathrm{MnO_4^- + 8H^+ + 5\mathrm{e}^- \to Mn^{2+} + 4H_2O}.
 \]
 The \(5\) electrons are exactly the fall in Mn's oxidation number, \(+7 \to +2\), and so the permanganate
 n-factor in acid.
@@ -315,10 +322,10 @@ n-factor in acid.
 \textbf{Question.} Permanganate oxidises iodide to iodine in neutral or faintly basic solution, itself being
 reduced to \(\mathrm{MnO_2}\). Balance \(\mathrm{MnO_4^- + I^- \to MnO_2 + I_2}\) in basic medium.
 
-\textbf{Solution.} Oxidation half: \(\mathrm{2I^- \to I_2 + 2e^-}\). Reduction half, first as if in acid:
+\textbf{Solution.} Oxidation half: \(\mathrm{2I^- \to I_2 + 2\mathrm{e}^-}\). Reduction half, first as if in acid:
 \(\mathrm{MnO_4^- \to MnO_2}\) needs \(2\mathrm{H_2O}\) on the right, then \(4\mathrm{H^+}\) on the left, then
-\(3e^-\) on the left (charge \(-1+4-3=0\)):
-\(\mathrm{MnO_4^- + 4H^+ + 3e^- \to MnO_2 + 2H_2O}\). Equalise electrons (\(6\)): multiply the reduction by
+\(3\mathrm{e}^-\) on the left (charge \(-1+4-3=0\)):
+\(\mathrm{MnO_4^- + 4H^+ + 3\mathrm{e}^- \to MnO_2 + 2H_2O}\). Equalise electrons (\(6\)): multiply the reduction by
 \(2\) and the oxidation by \(3\), and add:
 \[
 \mathrm{2MnO_4^- + 6I^- + 8H^+ \to 2MnO_2 + 3I_2 + 4H_2O}.
@@ -338,6 +345,9 @@ adding \(\mathrm{OH^-}\) to one side only. Balance as if in acid, then add the s
 \(\mathrm{H_2O}\) but no \(\mathrm{H^+}\).
 \end{misconception}
 
+A balanced redox equation is the end of one job and the start of another: the electron count it contains
+is exactly what is needed to measure an unknown amount of an oxidant or reductant.
+
 \section{Equivalents, Titrations, and Their Applications}\label{sec:redox-part-equivalents-titrations-applications}
 
 A balanced equation gives mole ratios; a titration needs only the electron count. This part turns the number of
@@ -347,30 +357,38 @@ in the three families of redox titration.
 \subsection{The n-factor, equivalent mass, and redox titrations}\label{sec:redox-n-factor-equivalent}
 
 The \textbf{n-factor} of a species in a redox reaction is the number of electrons it gains or loses per
-formula unit. As in \chref{ch:basic}, the \textbf{equivalent mass} is \(M/n\text{-factor}\), and equivalents
-react one-to-one, so \(N_1V_1 = N_2V_2\). Crucially, the n-factor depends on the \emph{reaction}, not the
+formula unit. As in \chref{ch:basic}, the \textbf{equivalent mass} is \(M/\)n-factor, and the number of
+equivalents in a sample is (moles) \(\times\) (n-factor). The reason equivalents are worth defining is now
+visible: moles \(\times\) electrons per formula unit is simply the \emph{moles of electrons} the sample gives or
+takes. One equivalent of any oxidant is the amount that accepts one mole of electrons, one equivalent of any
+reductant the amount that supplies one mole, and since electrons are conserved, equivalents of oxidant and
+reductant must be equal at the end point, whatever the balanced equation. Crucially, the n-factor depends on the \emph{reaction}, not the
 formula: permanganate is a \(5\)-electron oxidant in acid, \(3\) in neutral or weakly basic solution, and \(1\)
 in strongly basic medium.
 
 \begin{keybox}{Equivalents in redox reactions}
 
 \[
-n\text{-factor} = |\Delta(\text{oxidation number})|\times(\text{atoms changing}),\qquad E = \frac{M}{n\text{-factor}},\qquad N_1V_1 = N_2V_2
+\text{n-factor} = |\Delta(\text{oxidation number})|\times(\text{atoms changing}),\qquad \text{equivalent mass} = \frac{M}{\text{n-factor}},
+\]
+\[
+\text{equivalents} = \text{moles}\times\text{n-factor} = \text{moles of electrons},\qquad N_1V_1 = N_2V_2
 \]
 
 \end{keybox}
 
 Here ``atoms changing'' is the number of atoms of the element whose oxidation number changes in one formula
-unit (two Cr in \(\mathrm{Cr_2O_7^{2-}}\)); if several elements change, their electron counts are added. \(E\) is
-the equivalent mass, \(M\) the molar mass, and in the titration relation \(N_1V_1 = N_2V_2\) each side is
-(normality \(\times\) volume): the equivalents delivered by each solution, which the law of equivalence sets
-equal. Normality is the molarity times the n-factor. Table~\ref{tab:redox-n-factors} collects the reagents that
+unit (two Cr in \(\mathrm{Cr_2O_7^{2-}}\)); if several elements change, their electron counts are added. \(M\) is
+the molar mass, and in the titration relation \(N_1V_1 = N_2V_2\) the symbol \(N\) is the \textbf{normality}
+(equivalents per litre, equal to n-factor \(\times\) molarity), so each side is the equivalents delivered by one
+solution. (In this chapter \(N\) always means normality; the letter \(E\) is kept for electrode potentials, so the
+equivalent mass is written out in words.) Table~\ref{tab:redox-n-factors} collects the reagents that
 appear in almost every problem.
 
 \begin{tablebox}{Common redox reagents, their n-factors and equivalent masses}
 \centering
 \begin{tabular}{@{}llrr@{}}
-Reagent (\(M\) in \(\mathrm{g\,mol^{-1}}\)) & Change & n-factor & \(E\)\\
+Reagent (\(M\) in \(\mathrm{g\,mol^{-1}}\)) & Change & n-factor & Equiv.\ mass (g)\\
 \hline
 \(\mathrm{KMnO_4}\) (\(158\)), acid & \(\mathrm{MnO_4^- \to Mn^{2+}}\) & \(5\) & \(31.6\)\\
 \(\mathrm{KMnO_4}\), neutral or weakly basic & \(\mathrm{MnO_4^- \to MnO_2}\) & \(3\) & \(52.7\)\\
@@ -395,7 +413,7 @@ ion stops at a different rung of the manganese ladder in acid, neutral and stron
 \begin{figure}[htbp]
 \centering
 \tikzfig{redox_permanganate_n_factor}
-\figcaption{fig:redox-permanganate-n-factor}{The n-factor of $\mathrm{KMnO_4}$ is the fall in manganese's oxidation number, which depends on the medium: $7\to2$ in acid ($n=5$, $E=31.6$), $7\to4$ in neutral solution ($n=3$, $E=52.7$), and $7\to6$ in strongly basic solution ($n=1$, $E=158$).}
+\figcaption{fig:redox-permanganate-n-factor}{The n-factor of $\mathrm{KMnO_4}$ is the fall in manganese's oxidation number, which depends on the medium: $+7\to+2$ in acid (n-factor $5$, equivalent mass $31.6$), $+7\to+4$ in neutral or weakly basic solution (n-factor $3$, equivalent mass $52.7$), and $+7\to+6$ in strongly basic solution (n-factor $1$, equivalent mass $158$). The colour of the product tells you which rung was reached.}
 \end{figure}
 
 \begin{misconception}
@@ -424,8 +442,8 @@ titrates a reductant directly with standard \(\mathrm{I_2}\).
 \(\mathrm{H_2SO_4}\) and warmed, needs \(20.0\ \mathrm{mL}\) of a \(\mathrm{KMnO_4}\) solution to reach a
 permanent pink. Find the molarity and normality of the permanganate.
 
-\textbf{Solution.} Moles of oxalic acid \(= 0.0250 \times 0.0500 = 1.25\times10^{-3}\). Each loses \(2e^-\),
-so the electrons supplied are \(2.50\times10^{-3}\ \mathrm{mol}\). Each \(\mathrm{MnO_4^-}\) takes \(5e^-\) in
+\textbf{Solution.} Moles of oxalic acid \(= 0.0250 \times 0.0500 = 1.25\times10^{-3}\). Each loses \(2\mathrm{e}^-\),
+so the electrons supplied are \(2.50\times10^{-3}\ \mathrm{mol}\). Each \(\mathrm{MnO_4^-}\) takes \(5\mathrm{e}^-\) in
 acid, so moles of \(\mathrm{KMnO_4} = 2.50\times10^{-3}/5 = 5.00\times10^{-4}\) in \(0.0200\ \mathrm{L}\):
 molarity \(0.0250\ \mathrm{M}\), normality \(5 \times 0.0250 = 0.125\ \mathrm{N}\). With equivalents directly:
 \(N \times 20.0 = (2\times0.0500) \times 25.0\) gives \(N = 0.125\ \mathrm{N}\), the same answer without the
@@ -446,7 +464,7 @@ It is converted, mole for mole of electrons, into iodine, and the iodine is what
 \begin{figure}[htbp]
 \centering
 \figinput{redox_iodometry_logic}
-\figcaption{fig:redox-iodometry-logic}{The logic of an iodometric titration. Because each step transfers the same number of electrons, the thiosulphate used measures the original oxidant. Starch is added only near the end: with a large amount of iodine present it forms a complex that releases the iodine slowly, which blurs the end point.}
+\figcaption{fig:redox-iodometry-logic}{The logic of an iodometric titration. The oxidant takes electrons from iodide, and the iodine formed gives exactly those electrons to thiosulphate; because each step transfers the same number of electrons, the thiosulphate used measures the original oxidant. Starch is added only near the end: with a large amount of iodine present it forms a complex that releases the iodine slowly, which blurs the end point.}
 \end{figure}
 
 \begin{exbox}{Copper in an alloy by iodometry}\label{ex:redox-iodometry-copper}
@@ -456,8 +474,8 @@ needs \(20.0\ \mathrm{mL}\) of \(0.250\ \mathrm{M}\) \(\mathrm{Na_2S_2O_3}\). Fi
 (\(M = 63.5\)).
 
 \textbf{Solution.} Thiosulphate used \(= 0.0200 \times 0.250 = 5.00\times10^{-3}\ \mathrm{mol}\). Follow the
-electrons: each \(\mathrm{Cu^{2+}}\) goes to CuI, copper(I), so it gains just \(1e^-\); each thiosulphate gives
-\(1e^-\). Hence moles of \(\mathrm{Cu^{2+}} = 5.00\times10^{-3}\) (equivalently, \(2\,\mathrm{Cu^{2+}}\) give
+electrons: each \(\mathrm{Cu^{2+}}\) goes to CuI, copper(I), so it gains just \(1\mathrm{e}^-\); each thiosulphate gives
+\(1\mathrm{e}^-\). Hence moles of \(\mathrm{Cu^{2+}} = 5.00\times10^{-3}\) (equivalently, \(2\,\mathrm{Cu^{2+}}\) give
 one \(\mathrm{I_2}\), which takes two thiosulphate). Mass of copper \(= 5.00\times10^{-3} \times 63.5 =
 0.318\ \mathrm{g}\), which is \(0.318/0.635 \times 100 = 50.0\%\).
 \end{exbox}
@@ -479,60 +497,259 @@ iodometry.
 
 \end{beyondbox}
 
+Every titration above relied on a reaction that goes quickly and completely. Why some redox reactions go and
+others do not is the subject of the last part.
+
 \section{Redox and Reactivity}\label{sec:redox-part-redox-reactivity}
 
 Everything so far assumed that the reaction happens and asked only how many electrons move. The last question
 is the one a chemist asks first: will it happen at all? Zinc reduces copper ions, but copper does not reduce
-zinc ions. Something ranks the two.
+zinc ions. Something ranks the two. This part finds that ranking, first as a qualitative list (the activity
+series), then as a measured number (the standard electrode potential), and finally connects the number to the
+Gibbs energy of \chref{ch:thermo}, which is the real judge of whether a reaction can go.
 
-\subsection{Activity series and cell potential}\label{sec:redox-redox-reactivity-activity}
+\subsection{The activity series}\label{sec:redox-redox-reactivity-activity}
 
 Whether a displacement will actually happen is set by the \textbf{activity (reactivity) series}: a metal
-displaces the ions of any metal below it. Zinc displaces copper from \(\mathrm{Cu^{2+}}\); copper in turn
-displaces silver, \(\mathrm{Cu + 2Ag^+ \to Cu^{2+} + 2Ag}\), turning the solution blue; but copper does nothing
-in a solution of \(\mathrm{Zn^{2+}}\). Each pair is a competition for electrons, and the series records who wins.
-This ordering is quantified in Class 12 by the \textbf{standard electrode potential} \(E^\circ\): a reaction is
-feasible when the cell potential \(E^\circ_{\text{cell}} = E^\circ_{\text{cathode}} - E^\circ_{\text{anode}}\) is
-positive, which is the same statement as \chref{ch:thermo}'s spontaneity criterion \(\Delta G^\circ < 0\),
-written in electrical form: the work a cell can do is charge times voltage, so
-\(\Delta G^\circ = -nFE^\circ_{\text{cell}}\), where \(n\) is the number of electrons transferred and
-\(F = 96\,485\ \mathrm{C\,mol^{-1}}\) is the charge on a mole of electrons. (This relation is stated here
-without proof, because it needs the electrochemistry of Class 12.) Since \(\Delta G^\circ = -RT\ln K\)
-(\chref{ch:equilibrium}), a positive \(E^\circ_{\text{cell}}\) also means \(K > 1\). Redox is where
-thermodynamics, equilibrium, and electricity meet.
-
-Two pictures make this concrete (Figure~\ref{fig:redox-activity-series-daniell}). The activity series is a
-ranking of how readily each metal gives up electrons; a galvanic cell such as the Daniell cell lets that
-electron transfer happen through an external wire, so it can be measured as a voltage.
+displaces the ions of any metal below it (Figure~\ref{fig:redox-activity-series}). Zinc displaces copper from
+\(\mathrm{Cu^{2+}}\); copper in turn displaces silver, \(\mathrm{Cu + 2Ag^+ \to Cu^{2+} + 2Ag}\), turning the
+solution blue; but copper does nothing in a solution of \(\mathrm{Zn^{2+}}\). Each pair is a competition for
+electrons, and the series records who wins: a metal high in the list gives up its electrons readily (it is a
+strong reducing agent), and the ion of a metal low in the list takes electrons readily (it is a good oxidising
+agent). Hydrogen is placed in the list as well, because the metals above it displace hydrogen gas from dilute
+acids (\(\mathrm{Zn + 2H^+ \to Zn^{2+} + H_2}\)) and those below it do not.
 
 \begin{figure}[htbp]
 \centering
-\tikzfig{redox_activity_series_daniell}
-\figcaption{fig:redox-activity-series-daniell}{Left: the activity series; any metal displaces the ions of metals below it, and metals above hydrogen displace it from dilute acids. Right: the Daniell cell, in which the reaction $\mathrm{Zn + Cu^{2+} \to Zn^{2+} + Cu}$ is split into two half-cells so that the transferred electrons flow through a wire and register as a cell potential.}
+\tikzfig{redox_activity_series}
+\figcaption{fig:redox-activity-series}{The activity series of common metals, with hydrogen as the reference. Any metal displaces the ions of the metals below it; the metals above hydrogen displace it from dilute acids. Going down, the metal holds its electrons more tightly, so it is a weaker reducing agent and its ion a stronger oxidising agent.}
 \end{figure}
 
-\begin{exbox}{Will the reaction go, and how much free energy does it release?}\label{ex:redox-daniell-energy}
-\textbf{Question.} The Daniell cell has \(E^\circ_{\text{cell}} = +1.10\ \mathrm{V}\). Find
-\(\Delta_r G^\circ\) for \(\mathrm{Zn + Cu^{2+} \to Zn^{2+} + Cu}\) and say what it implies.
+The series is a list built from experiments (does this metal dissolve in that solution?), and it has two
+weaknesses. It only orders; it cannot say \emph{how much} more strongly zinc reduces than iron, or decide a
+reaction between two non-metals or two ions. And it mixes thermodynamics with speed: aluminium sits high in the
+series yet survives in water because a thin oxide film protects it, and lead reacts only sluggishly with dilute
+hydrochloric acid because the lead chloride formed is barely soluble and coats the metal. To do better we need a
+number, and the number comes from making the electrons travel through a wire.
 
-\textbf{Solution.} Two electrons are transferred per zinc atom, so \(n = 2\):
-\(\Delta_r G^\circ = -nFE^\circ_{\text{cell}} = -2 \times 96\,485 \times 1.10\ \mathrm{J\,mol^{-1}} =
+\subsection{Galvanic cells: sending the electrons through a wire}\label{sec:redox-galvanic-cells}
+
+When a zinc strip stands in copper sulphate solution, electrons pass directly from zinc atoms to the copper ions
+touching them, and the energy released only warms the solution. Separate the two partners, and the electrons can
+reach the copper ions only by travelling through an external wire: a current flows, and the energy of the
+reaction can light a bulb. A device that turns the Gibbs energy of a spontaneous redox reaction into electrical
+work in this way is a \textbf{galvanic} (voltaic) \textbf{cell}. The classic example is the \textbf{Daniell
+cell} (Figure~\ref{fig:redox-daniell-cell}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_daniell_cell}
+\figcaption{fig:redox-daniell-cell}{The Daniell cell. Zinc is oxidised at the anode ($-$) and the released electrons travel through the wire and voltmeter to the copper cathode ($+$), where $\mathrm{Cu^{2+}}$ is reduced. Inside, no electrons flow: in the salt bridge nitrate ions drift towards the zinc side and potassium ions towards the copper side, keeping both solutions neutral. With $1\ \mathrm{M}$ solutions at $298\ \mathrm{K}$ the voltmeter reads $1.10\ \mathrm{V}$.}
+\end{figure}
+
+Each beaker, a metal dipping into a solution of its own ions, is a \textbf{half-cell}, and the metal is its
+\textbf{electrode}. Each half-cell carries out one half-reaction of \(\mathrm{Zn + Cu^{2+} \to Zn^{2+} + Cu}\):
+\begin{itemize}
+\tightlist
+\item at the zinc electrode, \(\mathrm{Zn \to Zn^{2+} + 2\mathrm{e}^-}\): oxidation. The electrode where oxidation
+  happens is the \textbf{anode}. Electrons are left behind in the zinc, so in a galvanic cell the anode is the
+  negative terminal;
+\item at the copper electrode, \(\mathrm{Cu^{2+} + 2\mathrm{e}^- \to Cu}\): reduction. The electrode where reduction
+  happens is the \textbf{cathode}. Electrons are drawn out of the copper onto the ions, so it is the positive
+  terminal.
+\end{itemize}
+Two memory aids: \emph{an ox} (anode, oxidation) and \emph{red cat} (reduction, cathode).
+
+Why is the \textbf{salt bridge} needed? Without it, the reaction stops almost at once. As zinc dissolves, the left
+beaker gains \(\mathrm{Zn^{2+}}\) ions with no new anions to match them, and as copper deposits, the right beaker
+loses \(\mathrm{Cu^{2+}}\) and is left with surplus \(\mathrm{SO_4^{2-}}\). A tiny charge imbalance builds a large
+electrical opposition that halts the electron flow. The salt bridge, an inverted U-tube of a concentrated inert
+electrolyte such as \(\mathrm{KNO_3}\) or KCl set in agar jelly, lets ions drift between the beakers without the
+solutions mixing: anions move towards the anode compartment and cations towards the cathode compartment, so each
+solution stays neutral and the circuit is complete. A cell is written in shorthand with the anode on the left,
+a single bar for each phase boundary and a double bar for the salt bridge:
+\(\mathrm{Zn(s)\,|\,Zn^{2+}(aq)\,\|\,Cu^{2+}(aq)\,|\,Cu(s)}\).
+
+\begin{misconception}
+The salt bridge does not carry electrons, and electrons never travel through a solution. Electrons move only in
+the metal wire, from anode to cathode; inside the cell the current is carried by moving ions (anions towards the
+anode, cations towards the cathode). Nor is the anode always negative: that is true of a galvanic cell, but in
+electrolysis (Class 12) the anode is the positive electrode. The safe definitions are the chemical ones:
+oxidation at the anode, reduction at the cathode.
+\end{misconception}
+
+\subsection{Electrode potentials and the standard hydrogen electrode}\label{sec:redox-electrode-potentials}
+
+The voltmeter in the Daniell cell measures a \emph{difference}: how much more strongly copper ions pull electrons
+than zinc ions do. It is natural to give each half-cell its own number, the \textbf{electrode potential} \(E\),
+measuring its tendency to be reduced, so that the cell voltage is the difference of the two. But a single
+electrode potential cannot be measured, because any measurement needs a second electrode to complete the
+circuit. The way out is the one used for heights above sea level: pick one half-cell, call its potential zero,
+and measure every other against it.
+
+The chosen zero is the \textbf{standard hydrogen electrode} (SHE): a platinum foil coated with finely divided
+platinum (platinum black), dipping into a solution with \([\mathrm{H^+}] = 1\ \mathrm{M}\), over which pure
+hydrogen gas bubbles at \(1\ \mathrm{bar}\) (Figure~\ref{fig:redox-hydrogen-electrode}). The platinum does not
+react; it only provides a surface on which the couple \(\mathrm{2H^+(aq) + 2\mathrm{e}^- \rightleftharpoons H_2(g)}\)
+can exchange electrons with the wire. By definition its potential is \(E^\circ = 0\) at every temperature.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_hydrogen_electrode}
+\figcaption{fig:redox-hydrogen-electrode}{Measuring a standard electrode potential. A $\mathrm{Zn^{2+}/Zn}$ half-cell is joined to the standard hydrogen electrode (platinum in $1\ \mathrm{M}$ $\mathrm{H^+}$ under $1\ \mathrm{bar}$ of $\mathrm{H_2}$, defined as $E^\circ=0$). Electrons flow from zinc to the platinum, so zinc is the anode and the voltmeter reading of $0.76\ \mathrm{V}$ gives $E^\circ(\mathrm{Zn^{2+}/Zn}) = -0.76\ \mathrm{V}$.}
+\end{figure}
+
+When every species is in its \textbf{standard state} (solutes at \(1\ \mathrm{M}\), gases at \(1\ \mathrm{bar}\),
+usually at \(298\ \mathrm{K}\)) the potential is the \textbf{standard electrode potential} \(E^\circ\). By the
+IUPAC convention every electrode potential is quoted for the half-reaction written as a \emph{reduction},
+\(\text{oxidised form} + n\mathrm{e^-} \to \text{reduced form}\), and the couple is written oxidised/reduced, as in
+\(E^\circ(\mathrm{Zn^{2+}/Zn})\). Joined to the SHE, zinc becomes the anode (it pushes electrons into the
+wire) and the cell reads \(0.76\ \mathrm{V}\); since zinc is less willing to be reduced than \(\mathrm{H^+}\), its
+reduction potential is negative, \(E^\circ(\mathrm{Zn^{2+}/Zn}) = -0.76\ \mathrm{V}\). Copper against the SHE is
+the cathode, and \(E^\circ(\mathrm{Cu^{2+}/Cu}) = +0.34\ \mathrm{V}\). For any cell, with both values taken as
+reduction potentials,
+
+\begin{keybox}{Standard cell potential}
+\[
+E^\circ_\mathrm{cell} = E^\circ_\mathrm{cathode} - E^\circ_\mathrm{anode} = E^\circ_\mathrm{right} - E^\circ_\mathrm{left}.
+\]
+For the Daniell cell, \(E^\circ_\mathrm{cell} = +0.34 - (-0.76) = +1.10\ \mathrm{V}\), the voltmeter reading.
+\end{keybox}
+
+Listing the standard reduction potentials in order gives the \textbf{electrochemical series}
+(Table~\ref{tab:redox-electrochemical-series}), the quantitative form of the activity series. Read it with one
+idea: the higher (more positive) \(E^\circ\), the more strongly the oxidised form on the left pulls electrons.
+So the strongest oxidising agents (\(\mathrm{F_2}\), \(\mathrm{MnO_4^-}\) in acid) sit at the top on the left,
+and the strongest reducing agents (Li, K) at the bottom on the right. A species on the left will oxidise any
+species on the right that lies \emph{below} it. The order of the metals matches the activity series closely; the
+small differences (Ca lies below Na here, though it reacts with water less violently) are differences of rate,
+not of thermodynamics.
+
+\begin{tablebox}{The electrochemical series: standard reduction potentials at 298 K}
+\centering
+\begin{tabular}{@{}lr@{\qquad}lr@{}}
+Half-reaction (reduction) & \(E^\circ/\mathrm{V}\) & Half-reaction (reduction) & \(E^\circ/\mathrm{V}\)\\
+\hline
+\(\mathrm{F_2 + 2\mathrm{e}^- \to 2F^-}\) & \(+2.87\) & \(\mathrm{Cu^{2+} + 2\mathrm{e}^- \to Cu}\) & \(+0.34\)\\
+\(\mathrm{MnO_4^- + 8H^+ + 5\mathrm{e}^- \to Mn^{2+} + 4H_2O}\) & \(+1.51\) & \(\mathrm{Cu^{2+} + \mathrm{e}^- \to Cu^+}\) & \(+0.16\)\\
+\(\mathrm{Cl_2 + 2\mathrm{e}^- \to 2Cl^-}\) & \(+1.36\) & \(\mathrm{2H^+ + 2\mathrm{e}^- \to H_2}\) & \(0.00\)\\
+\(\mathrm{Cr_2O_7^{2-} + 14H^+ + 6\mathrm{e}^- \to 2Cr^{3+} + 7H_2O}\) & \(+1.33\) & \(\mathrm{Pb^{2+} + 2\mathrm{e}^- \to Pb}\) & \(-0.13\)\\
+\(\mathrm{O_2 + 4H^+ + 4\mathrm{e}^- \to 2H_2O}\) & \(+1.23\) & \(\mathrm{Fe^{2+} + 2\mathrm{e}^- \to Fe}\) & \(-0.44\)\\
+\(\mathrm{Br_2 + 2\mathrm{e}^- \to 2Br^-}\) & \(+1.09\) & \(\mathrm{Zn^{2+} + 2\mathrm{e}^- \to Zn}\) & \(-0.76\)\\
+\(\mathrm{Ag^+ + \mathrm{e}^- \to Ag}\) & \(+0.80\) & \(\mathrm{Al^{3+} + 3\mathrm{e}^- \to Al}\) & \(-1.66\)\\
+\(\mathrm{Fe^{3+} + \mathrm{e}^- \to Fe^{2+}}\) & \(+0.77\) & \(\mathrm{Mg^{2+} + 2\mathrm{e}^- \to Mg}\) & \(-2.36\)\\
+\(\mathrm{I_2 + 2\mathrm{e}^- \to 2I^-}\) & \(+0.54\) & \(\mathrm{Na^+ + \mathrm{e}^- \to Na}\) & \(-2.71\)\\
+\(\mathrm{Cu^+ + \mathrm{e}^- \to Cu}\) & \(+0.52\) & \(\mathrm{Ca^{2+} + 2\mathrm{e}^- \to Ca}\) & \(-2.87\)\\
+ & & \(\mathrm{K^+ + \mathrm{e}^- \to K}\) & \(-2.93\)\\
+ & & \(\mathrm{Li^+ + \mathrm{e}^- \to Li}\) & \(-3.05\)\\
+\hline
+\end{tabular}
+\label{tab:redox-electrochemical-series}
+\end{tablebox}
+
+\begin{misconception}
+An electrode potential is not multiplied when its half-reaction is multiplied. \(\mathrm{Ag^+ + \mathrm{e}^- \to Ag}\)
+and \(\mathrm{2Ag^+ + 2\mathrm{e}^- \to 2Ag}\) both have \(E^\circ = +0.80\ \mathrm{V}\): the potential is energy per unit
+charge, an intensive quantity, like temperature. For \(\mathrm{Zn + 2Ag^+ \to Zn^{2+} + 2Ag}\),
+\(E^\circ_\mathrm{cell} = 0.80 - (-0.76) = 1.56\ \mathrm{V}\), not \(2(0.80) + 0.76\). (Gibbs energies, which are
+extensive, do scale; that is why potentials of two half-reactions cannot simply be added to get a third, as
+Example~\ref{ex:redox-copper-disproportionation} shows.)
+\end{misconception}
+
+\subsection{Cell potential and Gibbs energy}\label{sec:redox-cell-potential-gibbs}
+
+A positive cell potential means the reaction pushes electrons round the circuit by itself. \chref{ch:thermo}
+gave a different test of spontaneity at constant temperature and pressure: \(\Delta_\mathrm{r}G < 0\). The two
+tests must agree, and the link between them is the electrical work the cell can do.
+
+\begin{derivbox}{Why \texorpdfstring{$\Delta_\mathrm{r}G = -nFE_\mathrm{cell}$}{Delta G = -nFE}}
+Let the cell reaction transfer \(n\) moles of electrons per mole of reaction as written (\(n = 2\) for
+\(\mathrm{Zn + Cu^{2+} \to Zn^{2+} + Cu}\)). One mole of electrons carries the charge
+\(F = N_A e = (6.022\times10^{23}\ \mathrm{mol^{-1}})(1.602\times10^{-19}\ \mathrm{C}) = 96\,485\ \mathrm{C\,mol^{-1}}\),
+the \textbf{Faraday constant}, so the charge that flows is \(nF\).
+
+\emph{Step 1: electrical work.} Moving a charge \(Q\) through a potential difference \(E\) involves work \(QE\).
+The work the cell does on the outside world as \(nF\) of charge passes is therefore \(nFE_\mathrm{cell}\). With the
+IUPAC sign convention of \chref{ch:thermo} (work done \emph{on} the system is positive), the electrical work is
+\(w_\mathrm{elec} = -nFE_\mathrm{cell}\).
+
+\emph{Step 2: the maximum work is \(\Delta G\).} From \(G = H - TS\) and \(H = U + pV\), a small change at constant
+\(T\) and \(p\) gives \(\mathrm{d}G = \mathrm{d}U + p\,\mathrm{d}V - T\,\mathrm{d}S\). The first law splits the work
+into expansion work \(-p\,\mathrm{d}V\) and electrical work: \(\mathrm{d}U = q - p\,\mathrm{d}V + w_\mathrm{elec}\).
+When the cell is run reversibly (drawing an almost zero current, so the measured voltage is the full
+\(E_\mathrm{cell}\)), \(q = T\,\mathrm{d}S\). Substituting, every other term cancels and
+\(\mathrm{d}G = w_\mathrm{elec}\): the Gibbs energy change is exactly the electrical (non-expansion) work, and this
+is the most the reaction can deliver; a cell drawing a real current delivers less.
+
+\emph{Step 3: combine.} \(\Delta_\mathrm{r}G = w_\mathrm{elec} = -nFE_\mathrm{cell}\), and with every species in its
+standard state,
+\[
+\Delta_\mathrm{r}G^\circ = -nFE^\circ_\mathrm{cell}.
+\]
+So \(E^\circ_\mathrm{cell} > 0\) exactly when \(\Delta_\mathrm{r}G^\circ < 0\): the electrical and the
+thermodynamic tests are one test. Because \(\Delta_\mathrm{r}G^\circ = -RT\ln K\) (\chref{ch:equilibrium}), a
+positive \(E^\circ_\mathrm{cell}\) also means \(K > 1\), and a cell potential of even \(1\ \mathrm{V}\) means an
+enormous \(K\).
+\end{derivbox}
+
+The rule for using the series follows at once. To decide whether a redox reaction is feasible under standard
+conditions, identify the species reduced (its couple is the cathode) and the species oxidised (the anode), look
+up both reduction potentials and form \(E^\circ_\mathrm{cell} = E^\circ_\mathrm{cathode} - E^\circ_\mathrm{anode}\).
+A positive value means the reaction goes as written; a negative value means the reverse reaction goes.
+
+\begin{exbox}{Will the reaction go, and how much free energy does it release?}\label{ex:redox-daniell-energy}
+\textbf{Question.} Using Table~\ref{tab:redox-electrochemical-series}, find \(E^\circ_\mathrm{cell}\) and
+\(\Delta_\mathrm{r}G^\circ\) for \(\mathrm{Zn + Cu^{2+} \to Zn^{2+} + Cu}\), and say whether \(\mathrm{Fe^{3+}}\)
+ions can oxidise iodide ions to iodine.
+
+\textbf{Solution.} Copper ions are reduced (cathode, \(+0.34\ \mathrm{V}\)) and zinc is oxidised (anode,
+\(-0.76\ \mathrm{V}\)): \(E^\circ_\mathrm{cell} = 0.34 - (-0.76) = +1.10\ \mathrm{V}\). Two electrons move per zinc
+atom, so \(n = 2\):
+\(\Delta_\mathrm{r}G^\circ = -nFE^\circ_\mathrm{cell} = -2 \times 96\,485 \times 1.10\ \mathrm{J\,mol^{-1}} =
 -2.12\times10^{5}\ \mathrm{J\,mol^{-1}} = -212\ \mathrm{kJ\,mol^{-1}}\). The large negative value means the
-reaction is strongly spontaneous and its equilibrium lies almost completely to the right; that is why the blue
-colour of copper sulphate disappears entirely when enough zinc is added.
+reaction is strongly spontaneous and its equilibrium lies almost completely to the right (\(K \approx 10^{37}\));
+that is why the blue colour of copper sulphate disappears entirely when enough zinc is added.
+
+For \(\mathrm{2Fe^{3+} + 2I^- \to 2Fe^{2+} + I_2}\), iron(III) is reduced (\(+0.77\ \mathrm{V}\)) and iodide is
+oxidised (\(+0.54\ \mathrm{V}\)): \(E^\circ_\mathrm{cell} = 0.77 - 0.54 = +0.23\ \mathrm{V} > 0\), so yes, and
+\(\Delta_\mathrm{r}G^\circ = -2 \times 96\,485 \times 0.23\ \mathrm{J\,mol^{-1}} = -44\ \mathrm{kJ\,mol^{-1}}\). The
+\(E^\circ\) values are not doubled for the factor of \(2\) in the equation.
 \end{exbox}
 
-The series has limits. It ranks reactions in water under standard conditions, and it says what is
-thermodynamically allowed, not how fast it happens: aluminium sits high in the series yet survives in water
-because a thin oxide film protects it, and lead reacts only sluggishly with dilute hydrochloric acid because
-the lead chloride formed is barely soluble and coats the metal.
+The same reasoning decides disproportionation. A species in an intermediate state disproportionates when it is a
+better oxidising agent than the product it would form on oxidation, that is, when the potential of the couple in
+which it is reduced exceeds the potential of the couple in which it is formed from the higher state.
+
+\begin{exbox}{Does copper(I) disproportionate?}\label{ex:redox-copper-disproportionation}
+\textbf{Question.} Given \(E^\circ(\mathrm{Cu^{2+}/Cu}) = +0.34\ \mathrm{V}\) and
+\(E^\circ(\mathrm{Cu^+/Cu}) = +0.52\ \mathrm{V}\), find \(E^\circ(\mathrm{Cu^{2+}/Cu^+})\) and decide whether
+\(\mathrm{Cu^+}\) ions disproportionate in water, \(\mathrm{2Cu^+ \to Cu^{2+} + Cu}\).
+
+\textbf{Solution.} Potentials do not add, but Gibbs energies do, so convert with \(\Delta_\mathrm{r}G^\circ = -nFE^\circ\):
+\(\mathrm{Cu^{2+} + 2\mathrm{e}^- \to Cu}\) has \(\Delta_\mathrm{r}G^\circ = -2F(0.34)\), and \(\mathrm{Cu^+ + \mathrm{e}^- \to Cu}\) has
+\(-1F(0.52)\). Subtracting the second from the first gives \(\mathrm{Cu^{2+} + \mathrm{e}^- \to Cu^+}\) with
+\(\Delta_\mathrm{r}G^\circ = -F(0.68 - 0.52) = -F(0.16)\), so \(E^\circ(\mathrm{Cu^{2+}/Cu^+}) = +0.16\ \mathrm{V}\) (not
+\(0.34 - 0.52\)). In the disproportionation, one \(\mathrm{Cu^+}\) is reduced to Cu (cathode, \(+0.52\)) and the
+other oxidised to \(\mathrm{Cu^{2+}}\) (anode, \(+0.16\)): \(E^\circ_\mathrm{cell} = 0.52 - 0.16 = +0.36\ \mathrm{V}
+> 0\). Copper(I) therefore disproportionates in water, which is why it survives only in insoluble compounds such
+as the CuI of the iodometric copper estimation (Example~\ref{ex:redox-iodometry-copper}).
+\end{exbox}
+
+These are the foundations only. Electrode potentials change with concentration and temperature (the Nernst
+equation), and the same cells can be run backwards by an external supply (electrolysis); those, with the
+conductance of solutions, belong to Class 12 and are treated in the planned electrochemistry volume. Two limits
+apply already. A positive \(E^\circ_\mathrm{cell}\) says a reaction is allowed, not that it is fast: the oxidation
+of water by permanganate is thermodynamically favourable (\(+1.51\) against \(+1.23\ \mathrm{V}\)), yet a
+permanganate solution kept in the dark keeps for weeks. And standard potentials describe standard conditions; far from \(1\ \mathrm{M}\) the order of two close
+couples can reverse.
 
 \begin{connection}
 
 Everything in this chapter is one conservation law (electrons are neither created nor destroyed) wearing
 different clothes. Oxidation numbers count the electrons, the two balancing methods enforce the count, the
-n-factor turns it into equivalents, and the electrode potential turns it into a voltage. Master the electron
-count and redox becomes bookkeeping you can always close.
+n-factor turns it into equivalents, and the electrode potential turns it into a voltage and, through
+\(\Delta_\mathrm{r}G^\circ = -nFE^\circ_\mathrm{cell}\), into the Gibbs energy that decides whether the reaction
+goes. Master the electron count and redox becomes bookkeeping you can always close.
 
 \end{connection}
 
@@ -556,15 +773,20 @@ some oxidation number changes.
 mass, then charge with electrons, scale and add; in basic medium add \(\mathrm{OH^-}\) to both sides to remove
 every \(\mathrm{H^+}\).
 \item \textbf{n-factor and equivalents:} the n-factor is the electrons exchanged per formula unit in the given
-reaction; \(E = M/n\), \(N = n \times\) molarity, and equivalents react one-to-one. \(\mathrm{KMnO_4}\) is
-\(5, 3, 1\) in acid, neutral and strongly basic solution; \(\mathrm{K_2Cr_2O_7}\) is \(6\); oxalate \(2\);
-\(\mathrm{Fe^{2+}}\) and thiosulphate \(1\).
+reaction; equivalent mass \(= M/\)n-factor, normality \(=\) n-factor \(\times\) molarity, and one equivalent is one
+mole of electrons, so equivalents react one-to-one. \(\mathrm{KMnO_4}\) is \(5, 3, 1\) in acid, neutral and
+strongly basic solution; \(\mathrm{K_2Cr_2O_7}\) is \(6\); oxalate \(2\); \(\mathrm{Fe^{2+}}\) and thiosulphate
+\(1\).
 \item \textbf{Titrations:} permanganometry is self-indicating and done in dilute \(\mathrm{H_2SO_4}\);
 dichrometry uses a primary standard and diphenylamine; iodometry converts an oxidant into iodine and titrates
 the iodine with thiosulphate, adding starch near the end.
-\item \textbf{Feasibility:} a metal displaces the ions of metals below it in the activity series;
-quantitatively a redox reaction is feasible when \(E^\circ_{\text{cell}} > 0\), that is
-\(\Delta G^\circ = -nFE^\circ_{\text{cell}} < 0\).
+\item \textbf{Galvanic cells:} oxidation at the anode (negative), reduction at the cathode (positive), electrons
+through the wire, ions through the salt bridge. Standard reduction potentials are measured against the standard
+hydrogen electrode (\(E^\circ = 0\)); the higher \(E^\circ\), the stronger the oxidising agent.
+\item \textbf{Feasibility:} \(E^\circ_\mathrm{cell} = E^\circ_\mathrm{cathode} - E^\circ_\mathrm{anode}\) (never
+scaled by coefficients); \(\Delta_\mathrm{r}G^\circ = -nFE^\circ_\mathrm{cell}\), so a reaction is feasible when
+\(E^\circ_\mathrm{cell} > 0\). A species disproportionates when the cell built from its own two couples has a
+positive \(E^\circ\).
 \end{itemize}
 
 \smallskip\noindent\textbf{What to carry forward.} The electron count of this chapter is the n-factor that
@@ -573,9 +795,9 @@ quantitatively a redox reaction is feasible when \(E^\circ_{\text{cell}} > 0\), 
 alkaline permanganate (Baeyer's reagent) tests for alkenes (\chref{ch:hydrocarbons}), why acidified dichromate
 oxidises a primary alcohol to an aldehyde and then an acid while a tertiary alcohol resists
 (\chref{ch:alcohols}), and why Tollens' and Fehling's reagents tell an aldehyde from a ketone
-(\chref{ch:carbonyl}): each is a redox reaction in which carbon's oxidation number rises. In Class 12
-electrochemistry the electrons of a half-reaction are sent through a wire, and \(\Delta G^\circ = -nFE^\circ\)
-becomes a working tool.
+(\chref{ch:carbonyl}): each is a redox reaction in which carbon's oxidation number rises. The planned Class 12
+electrochemistry volume takes the galvanic cell further: the Nernst equation for non-standard concentrations,
+electrolysis and the conductance of solutions.
 
 \section{Problem Types}\label{sec:redox-problem-types}
 
@@ -708,8 +930,8 @@ gains \(5\times2\), C loses \(1\times10\)).
 
 \prob{JEE Advanced}\label{prob:redox-5-5} Balance
 \(\mathrm{As_2S_3 + HNO_3 \to H_3AsO_4 + H_2SO_4 + NO}\) (water may be added). \sol In one
-\(\mathrm{As_2S_3}\) both elements are oxidised: two As go \(+3\to+5\) (\(4e^-\)) and three S go \(-2\to+6\)
-(\(24e^-\)), \(28e^-\) in all. Each N gains \(3e^-\). So \(3\,\mathrm{As_2S_3}\) (\(84e^-\)) match
+\(\mathrm{As_2S_3}\) both elements are oxidised: two As go \(+3\to+5\) (\(4\mathrm{e}^-\)) and three S go \(-2\to+6\)
+(\(24\mathrm{e}^-\)), \(28\mathrm{e}^-\) in all. Each N gains \(3\mathrm{e}^-\). So \(3\,\mathrm{As_2S_3}\) (\(84\mathrm{e}^-\)) match
 \(28\,\mathrm{HNO_3}\); then As, S and N fix the products, and hydrogen and oxygen balance with \(4\mathrm{H_2O}\)
 on the left:
 \[
@@ -728,16 +950,16 @@ halves without first making the electrons equal.
 
 \prob{JEE Main}\label{prob:redox-6-1} Write the reduction half-reaction of \(\mathrm{MnO_4^-}\) in acid.
 \sol \[
-\mathrm{MnO_4^- + 8H^+ + 5e^- \to Mn^{2+} + 4H_2O}.
+\mathrm{MnO_4^- + 8H^+ + 5\mathrm{e}^- \to Mn^{2+} + 4H_2O}.
 \]
 
 \prob{JEE Main}\label{prob:redox-6-2} Write the reduction half-reaction of \(\mathrm{Cr_2O_7^{2-}}\) in acid.
 \sol \[
-\mathrm{Cr_2O_7^{2-} + 14H^+ + 6e^- \to 2Cr^{3+} + 7H_2O}.
+\mathrm{Cr_2O_7^{2-} + 14H^+ + 6\mathrm{e}^- \to 2Cr^{3+} + 7H_2O}.
 \]
 
 \prob{JEE Main}\label{prob:redox-6-3} Combine the half-reaction of Problem~\ref{prob:redox-6-2} with
-\(\mathrm{Fe^{2+}\to Fe^{3+}+e^-}\). \sol Multiply the iron half by \(6\) and add: \[
+\(\mathrm{Fe^{2+}\to Fe^{3+}+\mathrm{e}^-}\). \sol Multiply the iron half by \(6\) and add: \[
 \mathrm{Cr_2O_7^{2-} + 6Fe^{2+} + 14H^+ \to 2Cr^{3+} + 6Fe^{3+} + 7H_2O}.
 \]
 
@@ -751,14 +973,14 @@ contains \(\mathrm{OH^-}\).
 \trap Leaving \(\mathrm{H^+}\) in the final equation, or adding \(\mathrm{OH^-}\) to one side only.
 
 \prob{JEE Main}\label{prob:redox-7-1} Reduction half-reaction of \(\mathrm{MnO_4^-}\) in neutral/weakly basic
-medium (to \(\mathrm{MnO_2}\))? \sol \(\mathrm{MnO_4^- + 2H_2O + 3e^- \to MnO_2 + 4OH^-}\) (n-factor \(3\)).
+medium (to \(\mathrm{MnO_2}\))? \sol \(\mathrm{MnO_4^- + 2H_2O + 3\mathrm{e}^- \to MnO_2 + 4OH^-}\) (n-factor \(3\)).
 
 \prob{JEE Main}\label{prob:redox-7-2} In strongly basic medium,
-\(\mathrm{MnO_4^- + e^- \to MnO_4^{2-}}\); the n-factor is? \sol \(1\) (Mn \(+7\to+6\)).
+\(\mathrm{MnO_4^- + \mathrm{e}^- \to MnO_4^{2-}}\); the n-factor is? \sol \(1\) (Mn \(+7\to+6\)).
 
 \prob{JEE Advanced}\label{prob:redox-7-3} Balance in basic medium:
 \(\mathrm{Cl_2O_7 + H_2O_2 \to ClO_2^- + O_2}\). \sol Each Cl falls \(+7\to+3\), so one \(\mathrm{Cl_2O_7}\)
-gains \(8e^-\); each \(\mathrm{H_2O_2}\) loses \(2e^-\) (O \(-1\to0\)), so \(4\,\mathrm{H_2O_2}\) are needed.
+gains \(8\mathrm{e}^-\); each \(\mathrm{H_2O_2}\) loses \(2\mathrm{e}^-\) (O \(-1\to0\)), so \(4\,\mathrm{H_2O_2}\) are needed.
 Balancing O and H in acid gives
 \(\mathrm{Cl_2O_7 + 4H_2O_2 \to 2ClO_2^- + 4O_2 + 3H_2O + 2H^+}\); adding \(2\mathrm{OH^-}\) to both sides:
 \[
@@ -786,7 +1008,7 @@ media? \sol \(5,\ 3,\ 1\).
 \prob{JEE Main}\label{prob:redox-8-3} n-factors of oxalate \(\mathrm{C_2O_4^{2-}}\) and of \(\mathrm{FeSO_4}\)?
 \sol Oxalate \(2\) (two C, each \(+3\to+4\)); \(\mathrm{FeSO_4}\) \(1\).
 
-\prob{JEE Main}\label{prob:redox-8-4} n-factor of thiosulphate in \(\mathrm{2S_2O_3^{2-}\to S_4O_6^{2-}+2e^-}\)?
+\prob{JEE Main}\label{prob:redox-8-4} n-factor of thiosulphate in \(\mathrm{2S_2O_3^{2-}\to S_4O_6^{2-}+2\mathrm{e}^-}\)?
 \sol \(1\) per \(\mathrm{S_2O_3^{2-}}\) (average S \(+2\to+2.5\), two S).
 
 \end{archetype}
@@ -811,7 +1033,7 @@ as a reductant towards another substance? \sol \(34/2 = 17\) (n-factor \(2\) eit
 
 \prob{JEE Advanced}\label{prob:redox-9-5} Equivalent mass of \(\mathrm{H_2O_2}\) (\(M = 34\)) in its own
 decomposition \(\mathrm{2H_2O_2 \to 2H_2O + O_2}\)? \sol Of the two molecules, one has both its O atoms
-raised \(-1\to0\) (losing \(2e^-\)) and the other has both lowered \(-1\to-2\) (gaining \(2e^-\)). So \(2\)
+raised \(-1\to0\) (losing \(2\mathrm{e}^-\)) and the other has both lowered \(-1\to-2\) (gaining \(2\mathrm{e}^-\)). So \(2\)
 electrons move per \(2\) molecules: the n-factor is \(1\) per \(\mathrm{H_2O_2}\) and the equivalent mass is \(34/1 = 34\).
 
 \end{archetype}
@@ -849,7 +1071,7 @@ equivalents of iodine \(=\) equivalents (here also moles) of thiosulphate.
 \(1:2\) ratio of iodine to thiosulphate.
 
 \prob{NEET}\label{prob:redox-11-1} What is the n-factor of \(\mathrm{I_2}\) when reduced to
-\(\mathrm{I^-}\)? \sol \(2\) (\(\mathrm{I_2 + 2e^- \to 2I^-}\)).
+\(\mathrm{I^-}\)? \sol \(2\) (\(\mathrm{I_2 + 2\mathrm{e}^- \to 2I^-}\)).
 
 \prob{JEE Main}\label{prob:redox-11-2} Moles of thiosulphate needed for \(0.010\ \mathrm{mol}\)
 \(\mathrm{I_2}\)? \sol \(0.020\ \mathrm{mol}\) (\(1:2\)).
@@ -871,17 +1093,19 @@ Moles of dichromate \(= 0.490/294 = 1.667\times10^{-3}\), equivalents \(= 6\time
 \tell Hydrogen peroxide described as ``\(x\) volume'', titrated against a redox reagent or converted to a
 concentration.
 \method ``\(x\) volume'' means \(1\ \mathrm{L}\) of solution releases \(x\ \mathrm{L}\) of \(\mathrm{O_2}\) at
-\(273\ \mathrm{K}\) and \(1\ \mathrm{atm}\) (\(22.4\ \mathrm{L\,mol^{-1}}\)) by \(\mathrm{2H_2O_2 \to 2H_2O +
-O_2}\); so molarity is \(x/11.2\) and, with redox n-factor \(2\), normality is \(x/5.6\) (\chref{ch:basic}).
+STP (\(273.15\ \mathrm{K}\), \(1\ \mathrm{bar}\), \(22.7\ \mathrm{L\,mol^{-1}}\)) by \(\mathrm{2H_2O_2 \to 2H_2O +
+O_2}\). That is \(x/22.7\) mol of \(\mathrm{O_2}\) from twice as many moles of peroxide, so the molarity is
+\(2x/22.7 = x/11.35\) and, with redox n-factor \(2\), the normality is \(x/5.675\) (\chref{ch:basic}). (Older
+books use \(22.4\ \mathrm{L}\) at \(1\ \mathrm{atm}\), giving \(x/11.2\) and \(x/5.6\).)
 \trap Using n-factor \(1\) (from the decomposition) when the peroxide is titrated against another reagent,
-or mixing the \(22.4\) and \(22.7\ \mathrm{L\,mol^{-1}}\) conventions within one problem.
+or mixing the \(22.7\) and \(22.4\ \mathrm{L\,mol^{-1}}\) conventions within one problem.
 
-\prob{JEE Main}\label{prob:redox-12-1} Normality of ``\(11.2\) volume'' \(\mathrm{H_2O_2}\)? \sol
-\(11.2/5.6 = 2\ \mathrm{N}\).
+\prob{JEE Main}\label{prob:redox-12-1} Molarity and normality of ``\(20\) volume'' \(\mathrm{H_2O_2}\)? \sol
+Molarity \(= 20/11.35 = 1.76\ \mathrm{M}\); normality \(= 20/5.675 = 3.52\ \mathrm{N}\).
 
-\prob{JEE Main}\label{prob:redox-12-2} Volume of \(0.1\ \mathrm{N}\) \(\mathrm{KMnO_4}\) needed to titrate
-\(10\ \mathrm{mL}\) of ``\(5.6\) volume'' \(\mathrm{H_2O_2}\)? \sol \(\mathrm{H_2O_2}\) is
-\(1\ \mathrm{N}\); milliequivalents \(= 10\); \(V = 10/0.1 = 100\ \mathrm{mL}\).
+\prob{JEE Main}\label{prob:redox-12-2} Volume of \(0.100\ \mathrm{N}\) \(\mathrm{KMnO_4}\) needed to titrate
+\(10.0\ \mathrm{mL}\) of ``\(10\) volume'' \(\mathrm{H_2O_2}\)? \sol The peroxide is \(10/5.675 = 1.762\ \mathrm{N}\);
+milliequivalents \(= 1.762 \times 10.0 = 17.6\); \(V = 17.6/0.100 = 176\ \mathrm{mL}\).
 
 \end{archetype}
 
@@ -904,7 +1128,7 @@ changes, and is \(1:1\) only when they are equal.
 \(\mathrm{P_4 + 3OH^- + 3H_2O \to PH_3 + 3H_2PO_2^-}\). What fraction of the phosphorus atoms is oxidised,
 and how many moles of phosphine form from \(1.24\ \mathrm{g}\) of \(\mathrm{P_4}\) (\(M = 124\))? \sol In
 \(\mathrm{H_2PO_2^-}\), \(2(+1) + x + 2(-2) = -1\) gives P \(= +1\); in \(\mathrm{PH_3}\), P \(= -3\). Three P go
-\(0\to+1\) (\(3e^-\) lost) and one goes \(0\to-3\) (\(3e^-\) gained), so \(\tfrac34\) of the phosphorus is
+\(0\to+1\) (\(3\mathrm{e}^-\) lost) and one goes \(0\to-3\) (\(3\mathrm{e}^-\) gained), so \(\tfrac34\) of the phosphorus is
 oxidised. \(1.24/124 = 0.0100\ \mathrm{mol}\) of \(\mathrm{P_4}\) gives \(0.0100\ \mathrm{mol}\) of
 \(\mathrm{PH_3}\).
 
@@ -1020,14 +1244,14 @@ assuming thiosulphate always stops at tetrathionate.
 
 \prob{JEE Main}\label{prob:redox-18-1} In basic medium, how many moles of \(\mathrm{MnO_4^-}\)
 (\(\to\mathrm{MnO_2}\)) oxidise one mole of \(\mathrm{I^-}\) to \(\mathrm{IO_3^-}\)? \sol
-\(\mathrm{I^-}\to\mathrm{IO_3^-}\) loses \(6e^-\); each \(\mathrm{MnO_4^-}\) gains \(3\); so \(2\) moles: \[
+\(\mathrm{I^-}\to\mathrm{IO_3^-}\) loses \(6\mathrm{e}^-\); each \(\mathrm{MnO_4^-}\) gains \(3\); so \(2\) moles: \[
 \mathrm{2MnO_4^- + I^- + H_2O \to 2MnO_2 + IO_3^- + 2OH^-}.
 \]
 
 \prob{JEE Advanced}\label{prob:redox-18-2} In neutral or faintly alkaline solution, \(8\) moles of
 \(\mathrm{MnO_4^-}\) quantitatively oxidise thiosulphate to a sulphur product. How many moles of it form?
-\sol Here \(\mathrm{MnO_4^-}\to\mathrm{MnO_2}\) (\(3e^-\)) and
-\(\mathrm{S_2O_3^{2-}}\to2\,\mathrm{SO_4^{2-}}\) (\(8e^-\) per thiosulphate). Electrons \(= 8\times3 = 24\);
+\sol Here \(\mathrm{MnO_4^-}\to\mathrm{MnO_2}\) (\(3\mathrm{e}^-\)) and
+\(\mathrm{S_2O_3^{2-}}\to2\,\mathrm{SO_4^{2-}}\) (\(8\mathrm{e}^-\) per thiosulphate). Electrons \(= 8\times3 = 24\);
 thiosulphate \(= 3\); sulphate \(= 6\) moles.
 
 \end{archetype}
@@ -1059,37 +1283,64 @@ Structurally (in the solid it is \(\mathrm{[ClO_2]^+[ClO_4]^-}\)) one Cl is \(+5
 
 \subsection*{Redox and Reactivity}
 
-\begin{archetype}{Activity series and feasibility}\label{arch:redox-20}
-\tell ``Will A displace B?'', ``which is the stronger reducing agent?'', or an \(E^\circ\) value with a
-question about spontaneity or \(\Delta G^\circ\).
-\method A metal displaces the ions of any metal below it in the reactivity series; quantitatively, a redox
-reaction is feasible when \(E^\circ_{\text{cell}} > 0\), equivalently
-\(\Delta G^\circ = -nFE^\circ_{\text{cell}} < 0\).
-\trap Multiplying \(E^\circ\) by the stoichiometric coefficient when an equation is scaled (\(E^\circ\) is
-intensive and does not change; \(\Delta G^\circ\) does), or dropping \(n\) from \(-nFE^\circ\).
+\begin{archetype}{Activity series and displacement}\label{arch:redox-20}
+\tell ``Will metal A displace B from a solution of its salt?'', ``does this metal liberate hydrogen from dilute
+acid?'', or an order of reducing power among metals.
+\method A metal displaces the ions of any metal below it in the activity series, and the metals above hydrogen
+displace hydrogen from dilute acids. Higher in the series means more readily oxidised, so a stronger reducing
+agent.
+\trap Reading the series backwards (the metal \emph{above} does the displacing), or forgetting that the series
+says nothing about rate (aluminium's oxide film, lead in hydrochloric acid).
 
 \prob{NEET}\label{prob:redox-20-1} Will \(\mathrm{Zn}\) displace \(\mathrm{Cu^{2+}}\) from solution? \sol
 Yes: Zn lies above Cu in the activity series (it is more readily oxidised).
 
-\prob{JEE Main}\label{prob:redox-20-2} Will copper displace \(\mathrm{Fe^{2+}}\)? \sol No: Cu is below
-Fe, so the reaction is non-spontaneous (\(E^\circ_{\text{cell}} < 0\)).
+\prob{JEE Main}\label{prob:redox-20-2} Will copper displace \(\mathrm{Fe^{2+}}\) from solution? \sol No: Cu is
+below Fe, so the reaction is non-spontaneous (\(E^\circ_\mathrm{cell} = -0.44 - 0.34 = -0.78\ \mathrm{V} < 0\)).
 
-\prob{JEE Main}\label{prob:redox-20-3} A cell has \(E^\circ_{\text{cell}} = +1.10\ \mathrm{V}\) with \(n = 2\).
-Sign and value of \(\Delta G^\circ\)? \sol \(\Delta G^\circ = -nFE^\circ = -2\times96\,485\times1.10\ \mathrm{J\,mol^{-1}}
-= -212\ \mathrm{kJ\,mol^{-1}}\): negative, so spontaneous.
+\prob{JEE Main}\label{prob:redox-20-3} Which of Mg, Cu, Ag and Zn liberate hydrogen from dilute
+hydrochloric acid? \sol Mg and Zn, which lie above hydrogen; Cu and Ag lie below it.
 
-\prob{JEE Main}\label{prob:redox-20-4} Complete: a more negative \(E^\circ\) (reduction potential) means a
-\_\_\_ reducing agent. \sol \emph{Stronger}: the metal is more readily oxidised (loses electrons more easily).
+\end{archetype}
 
-\prob{JEE Advanced}\label{prob:redox-20-5} Given \(E^\circ(\mathrm{Cu^{2+}/Cu}) = +0.34\ \mathrm{V}\) and
-\(E^\circ(\mathrm{Cu^+/Cu}) = +0.52\ \mathrm{V}\), find \(E^\circ(\mathrm{Cu^{2+}/Cu^+})\) and decide whether
-\(\mathrm{Cu^+}\) disproportionates in water (\(\mathrm{2Cu^+ \to Cu^{2+} + Cu}\)). \sol Potentials do not add,
-but Gibbs energies do. \(\mathrm{Cu^{2+} + 2e^- \to Cu}\): \(\Delta G^\circ = -2F(0.34)\); \(\mathrm{Cu^+ + e^- \to
-Cu}\): \(-F(0.52)\). Subtracting, \(\mathrm{Cu^{2+} + e^- \to Cu^+}\) has \(\Delta G^\circ = -F(0.68 - 0.52) =
--F(0.16)\), so \(E^\circ = +0.16\ \mathrm{V}\). For the disproportionation, \(\mathrm{Cu^+}\) is reduced to Cu
-(cathode, \(0.52\)) and oxidised to \(\mathrm{Cu^{2+}}\) (anode, \(0.16\)): \(E^\circ_{\text{cell}} = 0.52 - 0.16
-= +0.36\ \mathrm{V} > 0\). Yes, \(\mathrm{Cu^+}\) disproportionates in water, which is why copper(I) survives
-only in insoluble compounds such as CuI.
+\begin{archetype}{Electrode potentials, cell potential and Gibbs energy}\label{arch:redox-21}
+\tell Standard reduction potentials are given (or Table~\ref{tab:redox-electrochemical-series} is to be used),
+and the question asks for \(E^\circ_\mathrm{cell}\), the stronger oxidant or reductant, \(\Delta_\mathrm{r}G^\circ\),
+feasibility or disproportionation.
+\method Decide which species is reduced (cathode) and which oxidised (anode); then
+\(E^\circ_\mathrm{cell} = E^\circ_\mathrm{cathode} - E^\circ_\mathrm{anode}\), using both values as reduction
+potentials. Feasible if positive; \(\Delta_\mathrm{r}G^\circ = -nFE^\circ_\mathrm{cell}\) with \(n\) the moles of
+electrons per mole of reaction. To combine half-reactions into a new one, add \(\Delta_\mathrm{r}G^\circ\) values, not
+potentials.
+\trap Multiplying \(E^\circ\) by a stoichiometric coefficient (it is intensive; \(\Delta_\mathrm{r}G^\circ\) is
+not), changing the sign of the anode potential twice, or dropping \(n\) from \(-nFE^\circ\).
+
+\prob{NEET}\label{prob:redox-21-1} Using Table~\ref{tab:redox-electrochemical-series}, which is the strongest
+oxidising agent: \(\mathrm{Cl_2}\), \(\mathrm{Br_2}\), \(\mathrm{I_2}\) or \(\mathrm{Ag^+}\)? \sol
+\(\mathrm{Cl_2}\), with the highest reduction potential (\(+1.36\ \mathrm{V}\)).
+
+\prob{JEE Main}\label{prob:redox-21-2} Find \(E^\circ_\mathrm{cell}\) for
+\(\mathrm{Zn(s)\,|\,Zn^{2+}(aq)\,\|\,Ag^+(aq)\,|\,Ag(s)}\). \sol Cathode \(\mathrm{Ag^+/Ag}\) (\(+0.80\)), anode
+\(\mathrm{Zn^{2+}/Zn}\) (\(-0.76\)): \(E^\circ_\mathrm{cell} = 0.80 - (-0.76) = +1.56\ \mathrm{V}\). The silver
+potential is not doubled, although the reaction is \(\mathrm{Zn + 2Ag^+ \to Zn^{2+} + 2Ag}\).
+
+\prob{JEE Main}\label{prob:redox-21-3} A cell has \(E^\circ_\mathrm{cell} = +1.10\ \mathrm{V}\) with \(n = 2\).
+Sign and value of \(\Delta_\mathrm{r}G^\circ\)? \sol \(\Delta_\mathrm{r}G^\circ = -nFE^\circ_\mathrm{cell} =
+-2\times96\,485\times1.10\ \mathrm{J\,mol^{-1}} = -212\ \mathrm{kJ\,mol^{-1}}\): negative, so spontaneous.
+
+\prob{JEE Main}\label{prob:redox-21-4} Complete: a more negative standard reduction potential means a
+\_\_\_ reducing agent. \sol \emph{Stronger}: the reduced form (the metal) is more readily oxidised, since its
+ion has little tendency to take electrons back.
+
+\prob{JEE Advanced}\label{prob:redox-21-5} Given \(E^\circ(\mathrm{Fe^{2+}/Fe}) = -0.44\ \mathrm{V}\) and
+\(E^\circ(\mathrm{Fe^{3+}/Fe^{2+}}) = +0.77\ \mathrm{V}\), find \(E^\circ(\mathrm{Fe^{3+}/Fe})\) and decide whether
+\(\mathrm{Fe^{2+}}\) disproportionates, \(\mathrm{3Fe^{2+} \to 2Fe^{3+} + Fe}\). \sol Add Gibbs energies:
+\(\mathrm{Fe^{2+} + 2\mathrm{e}^- \to Fe}\), \(\Delta_\mathrm{r}G^\circ = -2F(-0.44)\); \(\mathrm{Fe^{3+} + \mathrm{e}^- \to Fe^{2+}}\),
+\(\Delta_\mathrm{r}G^\circ = -F(0.77)\). Sum: \(\mathrm{Fe^{3+} + 3\mathrm{e}^- \to Fe}\), \(\Delta_\mathrm{r}G^\circ = -F(-0.88 + 0.77) =
+-3F E^\circ\), so \(E^\circ(\mathrm{Fe^{3+}/Fe}) = -0.11/3 = -0.04\ \mathrm{V}\). In the disproportionation
+\(\mathrm{Fe^{2+}}\) would be reduced to Fe (cathode, \(-0.44\)) and oxidised to \(\mathrm{Fe^{3+}}\) (anode,
+\(+0.77\)): \(E^\circ_\mathrm{cell} = -0.44 - 0.77 = -1.21\ \mathrm{V} < 0\). No; iron(II) is stable to
+disproportionation (the reverse, \(\mathrm{Fe + 2Fe^{3+} \to 3Fe^{2+}}\), is the spontaneous comproportionation).
 
 \end{archetype}
 
@@ -1133,6 +1384,10 @@ only in insoluble compounds such as CuI.
   (\(\mathrm{MnO_2 + C_2O_4^{2-} + 4H^+ \to Mn^{2+} + 2CO_2 + 2H_2O}\)). The excess oxalic acid needs
   \(10.0\ \mathrm{mL}\) of \(0.0200\ \mathrm{M}\) \(\mathrm{KMnO_4}\). Find the percentage of \(\mathrm{MnO_2}\)
   in the ore.
+\item
+  Using Table~\ref{tab:redox-electrochemical-series}, find \(E^\circ_\mathrm{cell}\) and
+  \(\Delta_\mathrm{r}G^\circ\) for the cell \(\mathrm{Mg(s)\,|\,Mg^{2+}(aq)\,\|\,Ag^+(aq)\,|\,Ag(s)}\), and name
+  the anode.
 \end{enumerate}
 
 \subsection*{Answers}
@@ -1166,8 +1421,8 @@ only in insoluble compounds such as CuI.
   \(\mathrm{2MnO_4^- + 10Cl^- + 16H^+ \to 2Mn^{2+} + 5Cl_2 + 8H_2O}\); permanganate oxidises chloride, so HCl
   cannot be used to acidify; use dilute \(\mathrm{H_2SO_4}\).
 \item
-  \(\mathrm{2Cr(OH)_4^- + 3H_2O_2 + 2OH^- \to 2CrO_4^{2-} + 8H_2O}\) (Cr \(+3\to+6\), \(3e^-\) each; each
-  \(\mathrm{H_2O_2}\) gains \(2e^-\)).
+  \(\mathrm{2Cr(OH)_4^- + 3H_2O_2 + 2OH^- \to 2CrO_4^{2-} + 8H_2O}\) (Cr \(+3\to+6\), \(3\mathrm{e}^-\) each; each
+  \(\mathrm{H_2O_2}\) gains \(2\mathrm{e}^-\)).
 \item
   \(6 \times 0.0200 \times 20.0 = 2.40\) milliequivalents \(=\) mmol of \(\mathrm{Fe^{2+}}\);
   \(2.40/25.0 = 0.0960\ \mathrm{M}\).
@@ -1175,4 +1430,8 @@ only in insoluble compounds such as CuI.
   Oxalic acid taken \(5.00\ \mathrm{mmol}\); \(\mathrm{KMnO_4}\) \(0.200\ \mathrm{mmol}\) takes \(1.00\ \mathrm{mmol}\) of electrons, so the excess oxalic acid is \(0.500\ \mathrm{mmol}\); used by
   \(\mathrm{MnO_2}\) \(4.50\ \mathrm{mmol}\) \(= 4.50\ \mathrm{mmol}\) of \(\mathrm{MnO_2}\) \(= 0.391\ \mathrm{g}\);
   \(78.2\%\).
+\item
+  Anode Mg (oxidised); \(E^\circ_\mathrm{cell} = 0.80 - (-2.36) = +3.16\ \mathrm{V}\); for
+  \(\mathrm{Mg + 2Ag^+ \to Mg^{2+} + 2Ag}\), \(n = 2\) and \(\Delta_\mathrm{r}G^\circ = -2\times96\,485\times3.16\
+  \mathrm{J\,mol^{-1}} = -610\ \mathrm{kJ\,mol^{-1}}\).
 \end{enumerate}

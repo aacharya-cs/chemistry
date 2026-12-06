@@ -1,0 +1,11 @@
+% fig:redox-activity-series: split from the old activity-series/Daniell figure in the review pass; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\foreach \m [count=\i] in {K,Na,Ca,Mg,Al,Zn,Fe,Pb,H$_2$,Cu,Ag,Au}{\node[draw=ink!40,fill=hlbluebg,rounded corners=1pt,minimum width=11mm,inner sep=2pt] at (0,-\i*0.42){\m};}
+\node[draw=hlamb,fill=hlambbg,rounded corners=1pt,minimum width=11mm,inner sep=2pt] at (0,-9*0.42){H$_2$};
+\node[font=\scriptsize,text=hlamb,anchor=east] at (-0.7,-9*0.42){reference};
+\node[font=\scriptsize,anchor=south] at (0,-0.25){most reactive};
+\node[font=\scriptsize,anchor=north] at (0,-5.3){least reactive};
+\draw[->,hlred,very thick] (1.0,-0.42)--(1.0,-5.04) node[midway,right,align=left,font=\scriptsize]{metal less readily oxidised:\\weaker reducing agent};
+\draw[decorate,decoration={brace,amplitude=4pt,mirror},hlgrey,thick] (-0.75,-0.25)--(-0.75,-3.55) node[midway,left=5pt,align=right,font=\scriptsize]{displace H$_2$\\from dilute acids};
+\draw[decorate,decoration={brace,amplitude=4pt,mirror},hlgrey,thick] (-0.75,-4.0)--(-0.75,-5.25) node[midway,left=5pt,align=right,font=\scriptsize]{do not};
+\end{tikzpicture}

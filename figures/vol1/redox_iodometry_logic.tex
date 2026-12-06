@@ -1,10 +1,10 @@
-% fig:redox-iodometry-logic: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\begin{tikzpicture}[font=\scriptsize,node distance=6mm]
-\tikzset{st/.style={draw=#1,fill=#1bg,rounded corners=2pt,minimum height=12mm,text width=24mm,align=center}}
-\node[st=hlblue] (1) {unknown oxidant\\(such as $\mathrm{Cu^{2+}}$, $\mathrm{Cr_2O_7^{2-}}$)};
-\node[st=hlamb,right=of 1] (2) {add \textbf{excess} KI:\\$\mathrm{2I^- \to I_2 + 2e^-}$\\brown solution};
-\node[st=hlred,right=of 2] (3) {titrate with\\$\mathrm{Na_2S_2O_3}$ until\\pale yellow};
-\node[st=hlvio,right=of 3] (4) {add starch: blue;\\last drops: blue\\$\to$ colourless};
+% fig:redox-iodometry-logic: redrawn in the review pass (both halves of each step shown); drawn inline by \figinput (style with #1)
+\begin{tikzpicture}[font=\scriptsize,node distance=5mm]
+\tikzset{st/.style={draw=#1,fill=#1bg,rounded corners=2pt,minimum height=17mm,text width=27mm,align=center}}
+\node[st=hlblue] (1) {\textbf{1.} sample: unknown\\oxidant, such as\\$\mathrm{Cu^{2+}}$ or $\mathrm{Cr_2O_7^{2-}}$};
+\node[st=hlamb,right=of 1] (2) {\textbf{2.} add \textbf{excess} KI:\\oxidant is reduced,\\$\mathrm{2I^- \to I_2 + 2\mathrm{e}^-}$;\\brown solution};
+\node[st=hlred,right=of 2] (3) {\textbf{3.} titrate with\\$\mathrm{Na_2S_2O_3}$:\\$\mathrm{I_2 + 2\mathrm{e}^- \to 2I^-}$;\\brown fades to pale yellow};
+\node[st=hlvio,right=of 3] (4) {\textbf{4.} add starch (deep\\blue); titrate on until\\blue $\to$ colourless:\\end point};
 \foreach \a/\b in {1/2,2/3,3/4}{\draw[->,thick] (\a)--(\b);}
-\node[text=hlgrey,align=center] at ($(1)!0.5!(4)+(0,-1.25)$){equivalents of oxidant $=$ equivalents of $\mathrm{I_2}$ $=$ equivalents of thiosulphate};
+\node[text=hlgrey,align=center,below=3mm of $(2.south)!0.5!(3.south)$]{equivalents of oxidant $=$ equivalents of $\mathrm{I_2}$ $=$ moles of thiosulphate (n-factor $1$)};
 \end{tikzpicture}

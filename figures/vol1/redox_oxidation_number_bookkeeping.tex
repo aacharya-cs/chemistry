@@ -1,25 +1,32 @@
-% fig:redox-oxidation-number-bookkeeping: converted from the source book; cached by \tikzfig
+% fig:redox-oxidation-number-bookkeeping: redrawn in the review pass (lone pairs and electron counts added); cached by \tikzfig
 \begin{tikzpicture}[font=\footnotesize]
 \begin{scope}
 \node[circle,draw=hlred,fill=hlredbg,minimum size=10mm] (O) at (0,0){O};
 \node[circle,draw=hlblue,fill=hlbluebg,minimum size=7mm] (H1) at (-1.6,-1.0){H};
 \node[circle,draw=hlblue,fill=hlbluebg,minimum size=7mm] (H2) at (1.6,-1.0){H};
 \draw[thick] (O)--(H1) (O)--(H2);
-\fill (-0.75,-0.38) circle(1.3pt) (-0.88,-0.55) circle(1.3pt);
-\fill (0.75,-0.38) circle(1.3pt) (0.88,-0.55) circle(1.3pt);
-\node[text=hlgrey] at (0,-1.9){real molecule: pairs \emph{shared}};
+% bonding pairs, midway along each bond
+\fill (-0.72,-0.36) circle(1.3pt) (-0.88,-0.46) circle(1.3pt);
+\fill (0.72,-0.36) circle(1.3pt) (0.88,-0.46) circle(1.3pt);
+% two lone pairs on O
+\fill (-0.45,0.58) circle(1.3pt) (-0.30,0.68) circle(1.3pt);
+\fill (0.45,0.58) circle(1.3pt) (0.30,0.68) circle(1.3pt);
+\node[text=hlgrey,align=center] at (0,-1.95){real molecule: bonding pairs \emph{shared},\\two lone pairs on O};
 \end{scope}
-\draw[->,very thick,hlamb] (2.5,-0.5)--(3.6,-0.5) node[midway,above,font=\scriptsize]{assign};
-\begin{scope}[xshift=6.2cm]
+\draw[->,very thick,hlamb] (2.45,-0.5)--(3.55,-0.5) node[midway,above,font=\scriptsize]{assign};
+\begin{scope}[xshift=6.0cm]
 \node[circle,draw=hlred,fill=hlredbg,minimum size=10mm] (O) at (0,0){O};
 \node[circle,draw=hlblue,fill=hlbluebg,minimum size=7mm] (H1) at (-1.6,-1.0){H};
 \node[circle,draw=hlblue,fill=hlbluebg,minimum size=7mm] (H2) at (1.6,-1.0){H};
 \draw[thick,dashed,ink!40] (O)--(H1) (O)--(H2);
-\fill (-0.38,-0.45) circle(1.3pt) (-0.52,-0.42) circle(1.3pt);
-\fill (0.38,-0.45) circle(1.3pt) (0.52,-0.42) circle(1.3pt);
-\node[text=hlred,font=\scriptsize\bfseries] at (0,0.75){$-2$};
-\node[text=hlblue,font=\scriptsize\bfseries] at (-1.6,-0.45){$+1$};
-\node[text=hlblue,font=\scriptsize\bfseries] at (1.6,-0.45){$+1$};
-\node[text=hlgrey] at (0,-1.9){bookkeeping: pairs \emph{given} to O};
+% bonding pairs moved onto O
+\fill (-0.54,-0.42) circle(1.3pt) (-0.66,-0.27) circle(1.3pt);
+\fill (0.54,-0.42) circle(1.3pt) (0.66,-0.27) circle(1.3pt);
+\fill (-0.45,0.58) circle(1.3pt) (-0.30,0.68) circle(1.3pt);
+\fill (0.45,0.58) circle(1.3pt) (0.30,0.68) circle(1.3pt);
+\node[text=hlred,font=\scriptsize,anchor=west] at (0.75,0.45){O: owns $8$, has $6$ valence e$^-$ $\Rightarrow -2$};
+\node[text=hlblue,font=\scriptsize,anchor=north] at (-1.6,-1.42){H: owns $0$, has $1$ $\Rightarrow +1$};
+\node[text=hlblue,font=\scriptsize,anchor=north] at (1.6,-1.42){$+1$};
+\node[text=hlgrey] at (0,-2.15){bookkeeping: bonding pairs \emph{given} to O};
 \end{scope}
 \end{tikzpicture}

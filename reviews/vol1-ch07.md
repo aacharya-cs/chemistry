@@ -1,0 +1,79 @@
+# Review log: Volume I, Chapter 7 (Redox Reactions)
+
+File: `chapters/vol1/ch07-redox.tex`, figures `figures/vol1/redox_*.tex`. Review and upgrade pass, 2026-12-06.
+Census before this pass: exbox 8, misconception 7, tablebox 1, derivbox 0, figures 10, words 8026.
+After: exbox 9, misconception 9, tablebox 2, derivbox 1, keybox 2, problem types 21, practice 15, figures 12, words 10416.
+Gate: `python3 tools/qualitygate.py chapters/vol1/ch07-redox.tex` PASS; build 0 errors, 0 overfull.
+
+## Correctness
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | Problem type 12 (volume strength), method and trap | Used 22.4 L mol⁻¹ (273 K, 1 atm): molarity x/11.2, normality x/5.6 | Owner decision: STP 273.15 K, 1 bar, 22.7 L mol⁻¹. Molarity x/11.35, normality x/5.675; one sentence notes the older 22.4 L convention | fixed |
+| 2 | Problems 12.1, 12.2 | Answers depended on 22.4 (11.2 vol → 2 N; 5.6 vol → 1 N, 100 mL) | Recast with recomputed values (Python): 20 vol → 1.76 M, 3.52 N; 10 mL of 10 vol vs 0.100 N KMnO₄ → 176 mL | fixed |
+| 3 | Section Redox and Reactivity | ΔG° = −nFE° was "stated without proof" and E° used with no definition of electrode potential, SHE or sign convention | New subsections: galvanic cells, electrode potentials and SHE, cell potential and Gibbs energy (see Explanation 1 to 4) | fixed |
+| 4 | Electrochemical series vs activity series figure | Activity series lists Na above Ca, but E°(Ca) = −2.87 V < E°(Na) = −2.71 V | Text now says the difference is rate, not thermodynamics; the activity series figure is kept in its NCERT order | fixed |
+| 5 | Problem 20.5 (old) | Duplicated the new worked example on Cu⁺ disproportionation | Moved to Example ex:redox-copper-disproportionation; new JEE Advanced problem 21.5 on Fe²⁺ (E°(Fe³⁺/Fe) = −0.04 V; E°cell = −1.21 V, so no disproportionation) | fixed |
+| 6 | Limits paragraph, new section | Draft said acidified permanganate keeps for weeks; acid in fact speeds its decomposition | Now "a permanganate solution kept in the dark keeps for weeks", with the potentials +1.51 vs +1.23 V | fixed |
+| 7 | All new numbers | — | Recomputed in Python: F = N_A e = 96 485 C mol⁻¹; Daniell 1.10 V, −212 kJ mol⁻¹, log K ≈ 37; Zn/Ag 1.56 V; Fe³⁺/I⁻ 0.23 V, −44 kJ mol⁻¹; Mg/Ag 3.16 V, −610 kJ mol⁻¹; Cu²⁺/Cu⁺ 0.16 V, disproportionation +0.36 V | fixed |
+
+## Explanation and foundations
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | New subsection Galvanic cells | No account of how a redox reaction yields a voltage | Daniell cell from the zinc-in-copper-sulphate observation: half-cells, electrodes, anode/cathode by chemistry, polarity reasoned from where electrons pile up, cell notation | fixed |
+| 2 | Same | Salt bridge not explained | Why it is needed (charge build-up stops the flow), what it contains, which ions move which way | fixed |
+| 3 | New subsection Electrode potentials | No zero of potential | Why a single potential cannot be measured; SHE as the zero (sea-level analogy); standard state; IUPAC reduction convention; Zn −0.76 V and Cu +0.34 V derived from measurements against the SHE; keybox E°cell = E°cathode − E°anode checked on the Daniell cell | fixed |
+| 4 | New subsection Cell potential and Gibbs energy | ΔG = −nFE not derived | derivbox: F = N_A e; electrical work = charge × potential (IUPAC sign); dG = w_elec at constant T and p for a reversible cell, from G = H − TS and the first law; then ΔrG° = −nFE°cell, and the link to K via ΔrG° = −RT ln K | fixed |
+| 5 | Same | Using E for feasibility and disproportionation not shown | Rule stated; ex:redox-daniell-energy (Daniell ΔrG°; Fe³⁺ oxidises I⁻); ex:redox-copper-disproportionation (Cu⁺ disproportionates; potentials combined through ΔG, not added) | fixed |
+| 6 | Same | Scope | Says the Nernst equation, electrolysis and conductance are in the planned Class 12 electrochemistry volume; limits (kinetics; standard conditions only) stated | fixed |
+| 7 | n-factor section | Why equivalents react 1:1 was asserted, not explained | Equivalents = moles × n-factor = moles of electrons; electron conservation makes them equal at the end point; added to the keybox | fixed |
+| 8 | Activity series subsection | Listed rules only | Explained as a competition for electrons; why hydrogen is in the list; two weaknesses (ordering only, thermodynamics mixed with rate) that lead into electrode potentials | fixed |
+| 9 | Fig. oxidation-number-bookkeeping and caption | Electron count for O = −2 not shown (lone pairs missing) | Lone pairs drawn; caption and figure give "owns 8, has 6 valence electrons, so −2" and "owns 0, has 1, so +1" | fixed |
+
+## Figures (all audited at 150 dpi against caption and text)
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | redox_oxidation_number_bookkeeping | Water drawn without O lone pairs, so "O two electrons over" could not be checked; bonding pairs on O overlapped the O circle | Redrawn: two lone pairs, pairs moved clear of the circle, electron-count labels | fixed |
+| 2 | redox_zinc_copper_transfer | White "Cu²⁺" label on pale blue ball nearly invisible and overflowing the ball | Dark labels, equal-size balls | fixed |
+| 3 | redox_nitrogen_ladder | Tick labels unsigned (5, 4, ...) unlike the text (+5); "intermediate ⇒ can disproportionate" overclaimed | Signed ticks; box says "can act as oxidant or reductant, and may disproportionate"; caption points to the E° test | fixed |
+| 4 | redox_permanganate_n_factor | Three arrows left one point and ran on top of each other; used "n" (clashes with amount n and nFE) and "E" for equivalent mass (clashes with electrode potential) | Redrawn with separate, non-crossing drops labelled −1, −3, −5; "n-factor" written out; caption gives equivalent masses in words | fixed |
+| 5 | redox_iodometry_logic | Step 2 showed only the iodide half, not the oxidant being reduced; step 3 lacked the thiosulphate half; equivalents line ambiguous | Each box states both halves; line reads equivalents of oxidant = equivalents of I₂ = moles of thiosulphate (n-factor 1); boxes enlarged so text clears borders | fixed |
+| 6 | redox_ion_electron_method | Basic-medium step omitted "cancel H₂O"; text touched the box edge | Box text completed and box widened | fixed |
+| 7 | redox_oxidation_number_method, redox_chlorine_disproportionation | Electron written italic e⁻ (text uses upright) | Upright e⁻ in all redox figures | fixed |
+| 8 | redox_activity_series_daniell | One figure held two unrelated pictures; Daniell cell had no polarity, no ion movement, no half-reactions; caption claims about hydrogen were not drawn | Split. redox_activity_series: braces for "displace H₂ from dilute acids" / "do not", reducing-power arrow. New redox_daniell_cell (see 9) | fixed |
+| 9 | New redox_daniell_cell | Owner asked for a labelled Daniell cell | Anode (−) and cathode (+) with half-reactions, 1 M solutions, KNO₃ salt bridge with NO₃⁻ and K⁺ moving inside its legs, voltmeter at 1.10 V, electron arrow, cell notation; electrode/label clash at 150 dpi fixed | fixed |
+| 10 | New redox_hydrogen_electrode | SHE described with no picture | Zn half-cell against the SHE (Pt black in 1 M H⁺, H₂ at 1 bar), voltmeter at 0.76 V, electron direction, both half-reactions | fixed |
+| 11 | Page layout near Fig. chlorine-disproportionation | Float placement left half of a page blank before Section 7.2 | Figure moved ahead of its paragraph; blank page gone | fixed |
+| 12 | redox_three_definitions, redox_oxidation_number_method, redox_chlorine_disproportionation | Checked against captions: complete, legible, no overlap | none needed | fixed |
+
+## Notation
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | Keybox, table, Fig. permanganate | E for equivalent mass collided with E for electrode potential | Equivalent mass written in words throughout; a sentence explains why | fixed |
+| 2 | Captions and figures | Bare n for the n-factor collided with amount n and the n of nFE | "n-factor" spelled out; n in nFE defined as moles of electrons per mole of reaction | fixed |
+| 3 | Whole chapter | \text{cell}, \Delta G^\circ, \Delta_r G^\circ mixed | E^\circ_\mathrm{cell}, \Delta_\mathrm{r}G^\circ throughout | fixed |
+| 4 | Whole chapter | Electron sometimes italic e⁻ in maths | Upright \mathrm{e}^- in chapter and figures | fixed |
+| 5 | Titration relation | N means normality here, but the book notation reserves N for number of particles | Defined locally ("in this chapter N always means normality"), as ch01 uses it | owner: recommend keeping N for normality in the titration context in ch01 and ch07 only |
+| 6 | STP | 22.4 | 22.7 L mol⁻¹ (see Correctness 1) | fixed |
+
+## Coherence
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | Opening and motivbox | Promised electrochemistry only "in Class 12" | Motivbox now lists galvanic cell, SHE, E° and ΔrG° = −nFE°cell, and points to the planned Class 12 volume | fixed |
+| 2 | Ends of Parts 1 to 3 | Parts stopped without leading into the next | One linking sentence at each part boundary | fixed |
+| 3 | Fig. nitrogen ladder ↔ Section cell potential | Disproportionation said to be "possible" in Part 1 but never decided | Caption and ex:redox-copper-disproportionation link the ladder to the E° criterion | fixed |
+| 4 | Summary | No item on cells or potentials | Items "Galvanic cells" and "Feasibility" rewritten; carry-forward points to the Class 12 volume | fixed |
+| 5 | ch01 (not this chapter) | ch01 volume-strength text and problems still use 22.4 (x/11.2, x/5.6), so the two chapters now disagree | Left for the ch01 pass (outside my files) | owner: ch01 must switch to 22.7 |
+| 6 | ch05 (not this chapter) | ch05 never states that −ΔG is the maximum non-expansion work; ch07 now derives it in a derivbox | ch07 is self-contained; ch05 could forward-reference this derivation | owner: optional |
+
+## Problems
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| 1 | Problem type 20 | Mixed activity-series and electrode-potential items | Split: 20 is the activity series (3 problems, new 20.3 on H₂ from acids); new type 21, "Electrode potentials, cell potential and Gibbs energy" (5 problems, NEET to JEE Advanced), each with Tell, Method and Trap | fixed |
+| 2 | Practice problems | No problem on cells | New problem 15 (Mg/Ag: 3.16 V, −610 kJ mol⁻¹) | fixed |
+| 3 | All types | At least two problems per type? | Checked: every one of the 21 types has at least 2 | fixed |
