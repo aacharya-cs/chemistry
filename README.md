@@ -13,6 +13,12 @@ as one PDF in volumes:
 
 Planned: Class 12 physical chemistry (solutions, electrochemistry, kinetics) and inorganic chemistry.
 
+**Read online:** https://aacharya-cs.github.io/chemistry/Chemistry.pdf (opens in the browser)<br>
+**Download:** https://github.com/aacharya-cs/chemistry/releases/latest/download/Chemistry.pdf
+
+Every push to `main` is built by CI (`.github/workflows/build.yml`), and the new PDF replaces the one
+on the **Latest build** release and on the GitHub Pages site.
+
 Every chapter ends with a summary, **problem types** (the recurring examination patterns, each with
 its tell, method and trap and problems graded NEET, JEE Main and JEE Advanced with full solutions)
 and practice problems with answers.
