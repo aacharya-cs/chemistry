@@ -187,3 +187,53 @@ summary items 10 -> 11).
 | T29 | motivbox | Did not promise ICE tables, degree of dissociation, polyprotic acids, the common-ion effect, indicators, precipitation or the log refresher | Updated to match what the chapter delivers | fixed |
 | T30 | Summary | No indicators; antilog and the 5 % rule missing | New "Titrations and indicators" item; common ion added to the buffers item; [H+] = 10^-pH; ICE item states the 5 % rule | fixed |
 | T31 | "Linking K to thermodynamics" opening | Said ch05 "introduced" the equation and this section shows where it comes from, though ch05 derived it | Opening reworded as a recall now that Q and K are defined | fixed |
+
+## Tutor-readiness pass 2 (independent, 2026-12-06)
+
+Read cold, page by page, in the built PDF and the source; every number recomputed in Python. Earlier
+entries C3 ("about 75-fold"), C13 (20-3 "2.83e-3 g") and T27 (figures) are superseded where they differ
+from the rows below.
+
+### Correctness
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| U1 | tab:eqm-hi-data, rows 1 and 3 | [H2] = [I2] = 2.13 with [HI] 15.75 gives 15.75^2/2.13^2 = 54.7 and 3470, not the 54.8 and 3480 printed (the values were computed from unrounded 2.127) | Equilibrium [H2], [I2] printed as 2.127 (exact solution for K 54.8 from 10.0 mM each); ratios 54.8 and 3480 now follow from the printed numbers | fixed |
+| U2 | ex:eqm-ice-hi | Check gave 54.7 "equal to K within rounding", with no lesson drawn | x = 7.873e-3 shown to four figures; check with 0.002127 gives 54.8; one sentence on keeping a guard figure until the end | fixed |
+| U3 | tab:eqm-kw, 273 K | pH of neutral water printed 7.47; -log sqrt(1.1e-15) = 7.48 | 7.48 | fixed |
+| U4 | tab:eqm-ka-values, methanoic acid | Ka 1.8e-4 gives pKa 3.74, but the table (and Vol II ch03, ch09) say 3.75 | Ka 1.78e-4 (pKa 3.750), so the Vol II value stands | fixed |
+| U5 | ex:eqm-common-ion vs prob:eqm-22-3 | Example said "about 75-fold", problem said "about 76" for the same ratio (0.0132/1.74e-4 = 75.9) | Both 76 | fixed |
+| U6 | tab:eqm-ksp-values, BaSO4 | s printed 1.0e-5 while ex:eqm-ksp-from-s, two lines above, gets 1.05e-5 from the same Ksp | 1.05e-5 in the table | fixed |
+| U7 | prob:eqm-4-3, prob:eqm-20-3 | Answers 1.25 bar and 2.83e-3 g quoted to three figures from two-figure data | 1.2 bar (1.25 before rounding); 2.8e-3 g (2.8 mg) | fixed |
+
+### Explanation and foundations
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| U8 | Linking K to thermodynamics, fig:eqm-gibbs-extent | Text and figure say "the minimum, where Delta G = 0" but never say that Delta G is the slope of the G curve; a student sees G non-zero at the minimum and is lost | New sentences: Delta G is the slope (change in G per mole of reaction), negative left of the minimum, positive right, zero at it | fixed |
+| U9 | ex:eqm-ph-strong (c) | "Charge balance" used with no explanation (first appearance in the book for this student) | Electrical neutrality stated: [H+] = [Cl-] + [OH-], named as the charge balance | fixed |
+| U10 | pH of a salt solution (derivbox), weak acid-weak base | "both ions hydrolyse to the same extent when the solution contains equal amounts of each" is false unless Ka = Kb | Reworded: the salt supplies cation and anion in equal amounts; both hydrolyse | fixed |
+| U11 | The principle (Le Chatelier) | Promised that the Q-K reason "tells you when it gives no answer"; the chapter never gives such a case, only a case where the slogan misleads (inert gas) | "settles the cases where the slogan is ambiguous" | fixed |
+| U12 | Indicators | "about 5.3 at these concentrations" for ammonia-HCl, with no concentrations given for that titration; methyl orange said to change "in the middle of the buffer region" (it changes at pH 3.1-4.4, before half-equivalence) | Concentrations stated (0.100 M each, matching Practice 13: 5.28); "in the early buffer region, long before equivalence" | fixed |
+| U13 | ex:eqm-ice-small-k | Pointed vaguely to "one of the practice problems" | Labelled practice problem 11 (prob:eqm-practice-pcl5) and referenced it | fixed |
+
+### Problems
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| U14 | prob:eqm-6-1 | A Le Chatelier question (SO3 dissociation) in the "equilibrium via total pressure" type; did not use the method | Replaced: NH4HS(s) to NH3 + H2S, total 0.60 bar, Kp = 0.090 bar^2 (solid left out, equal partial pressures) | fixed |
+| U15 | prob:eqm-13-3 | Word for word the same as ex:eqm-weak-acid (a) | Replaced: 0.050 M methanoic acid; approximation gives alpha 0.060 > 0.05, quadratic gives [H+] 2.90e-3 M, pH 2.54, alpha 5.8 % | fixed |
+| U16 | prob:eqm-24-1 | A plain MX2 solubility question in the "selective precipitation" type | Replaced: Ag+ into 0.010 M Cl- and Br-; AgBr first (5.0e-11 M against 1.8e-8 M) | fixed |
+| U17 | prob:eqm-26-3 | A weak acid-weak base salt pH (belongs to type 25) in the "buffers by partial neutralisation" type | Replaced: volume of 0.10 M NaOH added to 50.0 mL 0.10 M ethanoic acid for pH 5.06: ratio 2.0, 3.33 mmol, 33 mL | fixed |
+| U18 | Practice 1-2 | Same reaction and question as prob:eqm-1-2 (2SO2 + O2) | Now C(s) + H2O(g) to CO + H2: Kc = [CO][H2]/[H2O], Delta n_g = +1, Kp = Kc RT (tests leaving the solid out) | fixed |
+| U19 | Answers, item 14 | Closing "End of the equilibrium material" note sat inside answer 14 | Moved after the enumerate | fixed |
+
+### Layout
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| U20 | ex:eqm-writing-kc, ex:eqm-heterogeneous | Unbreakable equations made the question lines justify with wide gaps and stranded "(c)" | One equation per line | fixed |
+| U21 | ex:eqm-buffer, ex:eqm-buffer-design, ex:eqm-titration-points | Question split from its reasoning across a page (and across the buffer figure); buffer-design title stranded at a page foot | \needspace before each; re-rendered pages 26-28, each example whole | fixed |
+| U22 | All 15 figures | Re-checked against captions: syringe 16 N in each panel; Gibbs minimum near 0.73; HI end values; van 't Hoff slope signs; titration 2.88/4.76/8.73/7.00; pH-scale positions | No change needed | fixed |
+
+Build after this pass: 41 pages, 0 errors, 0 overfull boxes; qualitygate PASS; stylecheck 0 issues.
