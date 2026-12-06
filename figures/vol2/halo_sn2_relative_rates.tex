@@ -1,0 +1,11 @@
+% fig:halo-sn2-relative-rates: relative SN2 rates of alkyl bromides (log scale); cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[ybar,width=11.5cm,height=5.6cm,bar width=20pt,ymode=log,ymin=1e-6,ymax=300,
+ log origin=infty,xtick={1,2,3,4,5},xticklabels={methyl,ethyl\\(1$^\circ$),isopropyl\\(2$^\circ$),neopentyl\\(1$^\circ$),\emph{tert}-butyl\\(3$^\circ$)},
+ x tick label style={font=\footnotesize,align=center},ytick={1e-5,1e-3,1e-1,1e1},
+ y tick label style={font=\footnotesize},
+ ylabel={relative S$_\mathrm{N}$2 rate (log scale)},ylabel style={font=\small},xmin=0.4,xmax=5.6,
+ nodes near coords,nodes near coords style={font=\small},point meta=explicit symbolic]
+\addplot[fill=hlblue!70,draw=hlblue] coordinates {(1,30)[30] (2,1)[1] (3,0.025)[0.025] (4,1e-5)[$10^{-5}$] (5,2e-6)[$\approx 0$]};
+\end{axis}
+\end{tikzpicture}
