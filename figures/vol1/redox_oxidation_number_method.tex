@@ -1,13 +1,16 @@
-% fig:redox-oxidation-number-method: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\footnotesize]
-\node (mn) at (0,0){$\mathrm{\overset{+7}{Mn}O_4^-}$};
-\node (c) at (2.2,0){$+\ \mathrm{\overset{+3}{C}_2O_4^{2-}}$};
-\node at (3.85,0){$\to$};
-\node (mn2) at (5.3,0){$\mathrm{\overset{+2}{Mn}{}^{2+}}$};
-\node (co) at (7.4,0){$+\ \mathrm{\overset{+4}{C}O_2}$};
-\draw[hlblue,thick,->] (0,0.45)--(0,1.0)--(5.3,1.0)--(5.3,0.45);
-\node[text=hlblue,font=\scriptsize,anchor=south] at (2.65,1.02){gain $5e^-$ per Mn,\quad $\times 2 = 10e^-$};
-\draw[hlred,thick,->] (2.45,-0.35)--(2.45,-0.95)--(7.55,-0.95)--(7.55,-0.35);
-\node[text=hlred,font=\scriptsize,anchor=north] at (5.0,-0.97){lose $1e^-$ per C, 2 C per oxalate $= 2e^-$,\quad $\times 5 = 10e^-$};
-\node[draw=hlgreen,fill=hlgreenbg,rounded corners,font=\scriptsize] at (3.7,-2.0){coefficients $2$ and $5$ make electrons gained $=$ electrons lost};
+% fig:redox-oxidation-number-method: redrawn in the upgrade pass; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\node (mn) at (0,0){$\mathrm{MnO_4^-}$};
+\node at (1.15,0){$+$};
+\node (c) at (2.3,0){$\mathrm{C_2O_4^{2-}}$};
+\node at (3.6,0){$\longrightarrow$};
+\node (mn2) at (4.9,0){$\mathrm{Mn^{2+}}$};
+\node at (6.0,0){$+$};
+\node (co) at (7.0,0){$\mathrm{CO_2}$};
+\foreach \x/\t in {0/{Mn $+7$},2.3/{C $+3$},4.9/{Mn $+2$},7.0/{C $+4$}}{\node[hlgrey,font=\scriptsize] at (\x,-0.42){\t};}
+\draw[hlblue,thick,->] (0,0.3)--(0,0.85)--(4.9,0.85)--(4.9,0.3);
+\node[text=hlblue,font=\scriptsize,anchor=south] at (2.45,0.87){Mn falls by $5$: gain $5e^-$ per $\mathrm{MnO_4^-}$, $\times 2 = 10e^-$};
+\draw[hlred,thick,->] (2.3,-0.65)--(2.3,-1.05)--(7.0,-1.05)--(7.0,-0.65);
+\node[text=hlred,font=\scriptsize,anchor=north] at (4.65,-1.07){each C rises by $1$, two C: lose $2e^-$ per $\mathrm{C_2O_4^{2-}}$, $\times 5 = 10e^-$};
+\node[draw=hlgreen,fill=hlgreenbg,rounded corners,font=\scriptsize] at (3.5,-2.0){coefficients $2$ and $5$ make electrons gained $=$ electrons lost};
 \end{tikzpicture}
