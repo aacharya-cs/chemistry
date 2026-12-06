@@ -1,0 +1,28 @@
+% fig:elec-frost-circles: Frost circles for the pi molecular orbitals of benzene, the cyclopentadienyl anion
+% and cyclobutadiene; cached by \tikzfig
+% A regular n-gon inscribed vertex-down in a circle of radius r = 1.1: each vertex is one pi MO, at height
+% E = -r cos(2 pi k/n). The dashed centre line is the non-bonding energy. Electron coordinates computed in Python.
+\begin{tikzpicture}[font=\footnotesize,
+  lev/.style={very thick,cInk},
+  el/.style={-{Straight Barb[left,length=2.5pt]},thick,hlred}]
+\foreach \cx/\n/\name in {0/6/benzene: 6 π, 4.4/5/cyclopentadienyl anion: 6 π, 8.8/4/cyclobutadiene: 4 π}{
+  \draw[hlgrey,thin] (\cx,0) circle (1.1);
+  \draw[hlgrey,dashed] (\cx-1.75,0)--(\cx+1.75,0);
+  \draw[hlblue!45] (\cx,-1.1) \foreach \k in {1,...,\n}{ -- ({\cx+1.1*sin(360*\k/\n)},{-1.1*cos(360*\k/\n)}) };
+  \foreach \k in {1,...,\n}{ \draw[lev] ({\cx+1.1*sin(360*\k/\n)-0.3},{-1.1*cos(360*\k/\n)})--++(0.6,0); }
+  \node[anchor=north] at (\cx,-1.45){\name};
+}
+\draw[el] (-0.070,-1.270)--(-0.070,-0.930); \draw[el] (0.070,-0.930)--(0.070,-1.270);
+\draw[el] (0.883,-0.720)--(0.883,-0.380); \draw[el] (1.023,-0.380)--(1.023,-0.720);
+\draw[el] (-1.023,-0.720)--(-1.023,-0.380); \draw[el] (-0.883,-0.380)--(-0.883,-0.720);
+\draw[el] (4.330,-1.270)--(4.330,-0.930); \draw[el] (4.470,-0.930)--(4.470,-1.270);
+\draw[el] (5.376,-0.510)--(5.376,-0.170); \draw[el] (5.516,-0.170)--(5.516,-0.510);
+\draw[el] (3.284,-0.510)--(3.284,-0.170); \draw[el] (3.424,-0.170)--(3.424,-0.510);
+\draw[el] (8.730,-1.270)--(8.730,-0.930); \draw[el] (8.870,-0.930)--(8.870,-1.270);
+\draw[el] (9.900,-0.170)--(9.900,0.170);
+\draw[el] (7.700,-0.170)--(7.700,0.170);
+\node[anchor=west,text=hlgrey] at (10.75,0){non-bonding};
+\node[anchor=west,text=hlgrey] at (10.75,-0.8){bonding};
+\node[anchor=west,text=hlgrey] at (10.75,0.8){antibonding};
+\draw[->,thick,ink!60] (-2.0,-1.2)--(-2.0,1.3) node[above]{energy};
+\end{tikzpicture}

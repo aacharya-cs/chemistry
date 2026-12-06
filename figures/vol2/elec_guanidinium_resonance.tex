@@ -1,0 +1,14 @@
+% fig:elec-guanidinium-resonance: the three equivalent resonance structures of the guanidinium ion (the
+% conjugate acid of guanidine); drawn inline by \figinput (chemfig)
+% Arrows on the first structure: the lone pair of the lower-left N forms a C=N bond while the C=N pi pair
+% moves onto the upper N, which becomes neutral. Each N carries the + charge in one structure.
+\setchemfig{atom sep=2.2em}
+\chemfig{@{c}C(=[@{d}:90]@{nt}\chemabove{N}{\scriptstyle+}H_2)(-[@{l}:210]@{nl}H_2\charge{-90=\:}{N})-[:330]H_2\charge{-90=\:}{N}}
+\chemmove{\draw[curly]([yshift=-4pt]nl.south east)..controls +(-30:5mm) and +(-60:4mm)..(l);
+          \draw[curly](d)..controls +(180:5mm) and +(180:5mm)..(nt.west);}
+\quad\raisebox{0.5em}{$\leftrightarrow$}\quad
+\chemfig{C(-[:90]H_2\charge{0=\:}{N})(=[:210]H_2N^{+})-[:330]H_2\charge{-90=\:}{N}}
+\quad\raisebox{0.5em}{$\leftrightarrow$}\quad
+\chemfig{C(-[:90]H_2\charge{0=\:}{N})(-[:210]H_2\charge{-90=\:}{N})=[:330]N^{+}H_2}
+\par\bigskip
+{\small guanidinium: three equivalent structures share the positive charge over three nitrogen atoms}

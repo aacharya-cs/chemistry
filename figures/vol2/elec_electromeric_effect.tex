@@ -1,0 +1,21 @@
+% fig:elec-electromeric-effect: the +E effect (pi pair moves to the carbon that receives H+) and the -E effect
+% (pi pair moves to O, away from the carbon that receives the nucleophile); drawn inline by \figinput (chemfig)
+\setchemfig{atom sep=2.2em}
+\begin{tabular}{@{}c@{}}\rule{0pt}{8mm}%
+\schemestart
+\chemfig{H_2C=[@{pi}]CH_2}\quad\chemfig{@{h}H^{+}}
+\chemmove{\draw[curly](pi)..controls +(90:7mm) and +(110:6mm)..(h.north west);}
+\arrow
+\chemfig{H_3C-CH_2^{+}}
+\schemestop\\[2pt]
+\small $+$E: the π pair moves \emph{towards} the carbon to which H$^+$ becomes attached\\[18pt]
+\schemestart
+\chemfig{N{\equiv}@{nu}\charge{0=\:,60:4pt=$\scriptstyle-$}{C}}\qquad
+\chemfig{H_3C-@{c}C(-[6]CH_3)=[@{co}2]@{o}\charge{90=\:,0=\:}{O}}
+\chemmove{\draw[curly](nu.north east)..controls +(60:9mm) and +(150:7mm)..(c.north west);
+          \draw[curly](co)..controls +(180:5mm) and +(180:5mm)..(o.west);}
+\arrow
+\chemfig{H_3C-C(-[6]CH_3)(-[0]CN)-[2]\charge{90=\:,0=\:,180=\:,45:5pt=$\scriptstyle-$}{O}}
+\schemestop\\[2pt]
+\small $-$E: the π pair moves \emph{away} from the carbon attacked by the nucleophile, onto O
+\end{tabular}

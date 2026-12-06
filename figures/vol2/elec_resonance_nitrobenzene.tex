@@ -1,0 +1,19 @@
+% fig:elec-resonance-nitrobenzene: -R effect of the nitro group; resonance structures of nitrobenzene with
+% the curly arrows that generate each from the one before; drawn inline by \figinput (chemfig)
+% Ring [:-120]*6(...): C1 top (bears N), C2 upper left, C3 lower left, C4 bottom, C5 lower right, C6 upper right.
+% Positive charge appears at C2 (ortho), C4 (para) and C6 (ortho); every arrow starts at a pi bond.
+\setchemfig{atom sep=1.9em}
+\newcommand\elecpos[1]{\charge{#1:3pt=$\scriptstyle\oplus$}{}}%
+\chemfig{[:-120]*6(@{a1}(-[@{an}:90]@{n}N^{+}(=[@{no}:150,1.4]@{o}O)-[:30,1.4]O^{-})=[@{p12}]@{a2}-@{a3}=@{a4}-@{a5}=@{a6}-)}
+\chemmove{\draw[curly](p12)..controls +(150:5mm) and +(180:4mm)..(an);
+          \draw[curly](no)..controls +(240:4mm) and +(250:4mm)..(o.south west);}
+\ \raisebox{0.3em}{$\leftrightarrow$}\
+\chemfig{[:-120]*6((=[:90]N^{+}(-[:150,1.4]O^{-})-[:30,1.4]O^{-})-\elecpos{150}-[@{q23}]=[@{q34}]-=-)}
+\chemmove{\draw[curly](q34)..controls +(220:5mm) and +(220:5mm)..(q23);}
+\ \raisebox{0.3em}{$\leftrightarrow$}\
+\chemfig{[:-120]*6((=[:90]N^{+}(-[:150,1.4]O^{-})-[:30,1.4]O^{-})-=-\elecpos{-90}-[@{r45}]=[@{r56}]-)}
+\chemmove{\draw[curly](r56)..controls +(-20:5mm) and +(-20:5mm)..(r45);}
+\ \raisebox{0.3em}{$\leftrightarrow$}\
+\chemfig{[:-120]*6((=[:90]N^{+}(-[:150,1.4]O^{-})-[:30,1.4]O^{-})-=-=-\elecpos{30}-)}
+\par\bigskip
+{\small the $-$R effect of --NO$_2$ leaves positive charge at the two \emph{ortho} carbons and the \emph{para} carbon, never at \emph{meta}}
