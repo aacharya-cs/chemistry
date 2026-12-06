@@ -1,0 +1,13 @@
+% fig:amine-hofmann-rearrangement: the key step of the Hofmann bromamide degradation (the N-bromoamide
+% anion rearranges to an isocyanate) and the overall sequence; drawn inline by \figinput (chemfig, curly arrows).
+{\setchemfig{atom sep=2.0em}%
+\begin{tabular}{@{}c@{}}
+\chemfig{@{r}R-[@{rc}:0]@{c}C(=[:270]O)-[@{cn}:0]@{n}\charge{270=\:,90:3pt=$\ominus$}{N}-[@{nbr}:0]@{br}Br}%
+\chemmove{%
+\draw[curly](rc)..controls +(90:9mm) and +(150:7mm)..([yshift=2pt]n.north west);
+\draw[curly]([yshift=-3pt]n.south)..controls +(270:6mm) and +(300:5mm)..([yshift=-1pt]cn);
+\draw[curly](nbr)..controls +(90:6mm) and +(100:6mm)..(br.north);}%
+\quad\raisebox{-0.1em}{$\longrightarrow$}\quad
+\chemfig{R-N=C=O}\quad\(+\)\quad\chemfig{Br^{-}}\\[6pt]
+\footnotesize \emph{N}-bromoamide anion \hspace{9em} isocyanate
+\end{tabular}}

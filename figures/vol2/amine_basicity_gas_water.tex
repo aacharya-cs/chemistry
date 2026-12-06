@@ -1,0 +1,37 @@
+% fig:amine-basicity-gas-water: gas-phase proton affinity versus aqueous pKb for the methylamines and
+% ethylamines; cached by \tikzfig. Data: proton affinities (kJ/mol, NIST) NH3 854, MeNH2 899, Me2NH 930,
+% Me3N 949; pKb (water, 298 K, NCERT) NH3 4.75; Me 3.38, 3.27, 4.22; Et 3.29, 3.00, 3.25.
+\begin{tikzpicture}[font=\scriptsize]
+% ---- left panel: gas phase, proton affinity; y = (PA - 820)/40 cm
+\begin{scope}
+\draw[axis line] (0,0)--(0,3.6);
+\draw[line width=0.8pt,black!70] (0,0)--(5.0,0);
+\foreach \v in {840,880,920,960}{\draw (0,{(\v-820)/40})--(-0.1,{(\v-820)/40}) node[left]{\v};}
+\node[rotate=90,anchor=south] at (-0.9,1.7){proton affinity / $\mathrm{kJ\,mol^{-1}}$};
+\foreach \x/\v/\l/\c in {0.6/854/{\ce{NH3}}/cGrey, 1.7/899/1$^\circ$/cPrim, 2.8/930/2$^\circ$/cPrim, 3.9/949/3$^\circ$/cPrim}{
+  \fill[\c] ({\x-0.35},0) rectangle ({\x+0.35},{(\v-820)/40});
+  \node[above] at (\x,{(\v-820)/40}){\v};
+  \node[below] at (\x,0){\l};}
+\node[font=\footnotesize\bfseries,align=center] at (2.4,4.15){(a) gas phase: methylamines};
+\node[align=center,text=cInk] at (2.4,-0.85){steady rise: each methyl (+I)\\stabilises the cation};
+\end{scope}
+% ---- right panel: water, pKb plotted downwards-is-weaker; y = (5.0 - pKb)*1.6 cm
+\begin{scope}[xshift=7.4cm]
+\draw[axis line] (0,0)--(0,3.6);
+\draw[line width=0.8pt,black!70] (0,0)--(6.2,0);
+\foreach \v in {4.5,4.0,3.5,3.0}{\draw (0,{(5.0-\v)*1.6})--(-0.1,{(5.0-\v)*1.6}) node[left]{\v};}
+\node[rotate=90,anchor=south,align=center] at (-0.9,1.7){p$K_b$ in water (up = stronger base)};
+\fill[cGrey] (0.25,0) rectangle (0.95,{(5.0-4.75)*1.6}); \node[above] at (0.6,{(5.0-4.75)*1.6}){4.75};
+\node[below] at (0.6,0){\ce{NH3}};
+\foreach \x/\m/\e/\l in {1.9/3.38/3.29/1$^\circ$, 3.6/3.27/3.00/2$^\circ$, 5.3/4.22/3.25/3$^\circ$}{
+  \fill[cPrim] ({\x-0.65},0) rectangle ({\x-0.05},{(5.0-\m)*1.6});
+  \node[above] at ({\x-0.35},{(5.0-\m)*1.6}){\m};
+  \fill[cAcc] ({\x+0.05},0) rectangle ({\x+0.65},{(5.0-\e)*1.6});
+  \node[above] at ({\x+0.35},{(5.0-\e)*1.6}){\e};
+  \node[below] at (\x,0){\l};}
+\fill[cPrim] (0.3,-0.75) rectangle (0.55,-0.55); \node[anchor=west] at (0.6,-0.65){methyl};
+\fill[cAcc] (2.0,-0.75) rectangle (2.25,-0.55); \node[anchor=west] at (2.3,-0.65){ethyl};
+\node[anchor=west,text=cInk] at (3.4,-0.65){2$^\circ$ strongest in both series};
+\node[font=\footnotesize\bfseries,align=center] at (3.1,4.15){(b) in water: methylamines and ethylamines};
+\end{scope}
+\end{tikzpicture}
