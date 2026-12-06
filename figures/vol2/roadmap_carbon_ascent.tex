@@ -1,0 +1,23 @@
+% fig:roadmap-carbon-ascent: reactions that add carbon, followed from bromoethane and ethanal with the carbon count of every compound; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  n/.style={draw,rounded corners=3pt,minimum width=26mm,minimum height=9mm,font=\footnotesize,align=center,inner sep=2.5pt,line width=0.7pt},
+  a/.style={-{Stealth[length=2.2mm,width=1.6mm]},line width=0.8pt,draw=cInk},
+  lab/.style={font=\scriptsize,align=center,inner sep=1.5pt,text=cInk}]
+\node[n,draw=hlred,fill=hlredbg] (br) at (0,0) {$\mathrm{CH_3CH_2Br}$\\bromoethane, \textbf{2 C}};
+\node[n,draw=hlred,fill=hlredbg] (mg) at (-5,0) {$\mathrm{CH_3CH_2MgBr}$\\Grignard reagent, \textbf{2 C}};
+\node[n,draw=hlvio,fill=hlviobg] (cn) at (5,0) {$\mathrm{CH_3CH_2CN}$\\propanenitrile, \textbf{3 C}};
+\node[n,draw=hlmag,fill=hlmagbg] (acid) at (0,2.7) {$\mathrm{CH_3CH_2COOH}$\\propanoic acid, \textbf{3 C}};
+\node[n,draw=hlblue,fill=hlbluebg] (ol1) at (-5,-2.8) {$\mathrm{CH_3CH_2CH_2OH}$\\propan-1-ol, \textbf{3 C}};
+\node[n,draw=hlblue,fill=hlbluebg] (ol2) at (0,-2.8) {$\mathrm{CH_3CH_2CH(OH)CH_3}$\\butan-2-ol, \textbf{4 C}};
+\node[n,draw=hlgreen,fill=hlgreenbg] (am) at (5,-2.8) {$\mathrm{CH_3CH_2CH_2NH_2}$\\propan-1-amine, \textbf{3 C}};
+\node[n,draw=hlamb,fill=hlambbg] (cho) at (-2.8,-5.0) {$\mathrm{CH_3CHO}$\\ethanal, \textbf{2 C}};
+\node[n,draw=hlvio,fill=hlviobg] (cyh) at (2.8,-5.0) {$\mathrm{CH_3CH(OH)CN}$\\2-hydroxypropanenitrile, \textbf{3 C}};
+\draw[a] (br.west) -- (mg.east) node[lab,midway,above=1pt] {Mg,\\dry ether};
+\draw[a] (br.east) -- (cn.west) node[lab,midway,above=1pt] {KCN (alc.),\\$\Delta$\quad $+1$ C};
+\draw[a] (mg.north) |- (acid.west) node[lab,pos=0.75,above=1pt] {CO$_2$; then H$_3$O$^+$\quad $+1$ C};
+\draw[a] (cn.north) |- (acid.east) node[lab,pos=0.75,above=1pt] {H$_3$O$^+$, $\Delta$};
+\draw[a] (mg.south) -- (ol1.north) node[lab,midway,left=1pt] {HCHO; then H$_3$O$^+$\\$+1$ C};
+\draw[a] (mg.south east) -- (ol2.north west) node[lab,pos=0.55,above right=0pt] {CH$_3$CHO; H$_3$O$^+$\\$+2$ C};
+\draw[a] (cn.south) -- (am.north) node[lab,midway,right=1pt] {LiAlH$_4$, or\\Na/C$_2$H$_5$OH};
+\draw[a] (cho.east) -- (cyh.west) node[lab,midway,above=1pt] {HCN} node[lab,midway,below=1pt] {$+1$ C};
+\end{tikzpicture}

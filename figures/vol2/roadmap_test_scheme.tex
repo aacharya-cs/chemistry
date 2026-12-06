@@ -1,0 +1,22 @@
+% fig:roadmap-test-scheme: a sensible order of tests for an unknown organic compound; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  q/.style={draw=cSteel,fill=hlgreybg,rounded corners=3pt,text width=52mm,minimum height=9mm,font=\footnotesize,align=flush center,inner sep=3pt,line width=0.7pt},
+  r/.style={draw,rounded corners=3pt,text width=64mm,minimum height=9mm,font=\footnotesize,align=flush left,inner sep=3pt,line width=0.7pt},
+  a/.style={-{Stealth[length=2.2mm,width=1.6mm]},line width=0.8pt,draw=cInk},
+  lab/.style={font=\scriptsize\itshape,inner sep=1.5pt,text=cInk}]
+\node[q] (q1) at (0,0) {1. Brisk effervescence (CO$_2$) with aqueous NaHCO$_3$?};
+\node[q] (q2) at (0,-1.7) {2. Dissolves in aqueous NaOH (not NaHCO$_3$);\\violet colour with neutral FeCl$_3$?};
+\node[q] (q3) at (0,-3.4) {3. Dissolves in dilute HCl?};
+\node[q] (q4) at (0,-5.1) {4. Orange-red precipitate with 2,4-DNP?};
+\node[q] (q5) at (0,-6.8) {5. H$_2$ with sodium (dry sample);\\red colour with ceric ammonium nitrate?};
+\node[q] (q6) at (0,-8.5) {6. Decolourises bromine water or\\Baeyer's reagent?};
+\node[r,draw=hlmag,fill=hlmagbg] (r1) at (7.0,0) {\textbf{carboxylic acid}; confirm: fruity ester with C$_2$H$_5$OH/conc.\ H$_2$SO$_4$};
+\node[r,draw=hlvio,fill=hlviobg] (r2) at (7.0,-1.7) {\textbf{phenol}; confirm: white precipitate with bromine water};
+\node[r,draw=hlgreen,fill=hlgreenbg] (r3) at (7.0,-3.4) {\textbf{amine}; carbylamine smell: 1$^\circ$; Hinsberg: 1$^\circ$, 2$^\circ$ or 3$^\circ$; orange dye with 2-naphthol after diazotisation: 1$^\circ$ aromatic};
+\node[r,draw=hlamb,fill=hlambbg] (r4) at (7.0,-5.1) {\textbf{aldehyde or ketone}; Tollens' mirror: aldehyde (Fehling's red: aliphatic aldehyde); neither: ketone; yellow CHI$_3$: CH$_3$CO--};
+\node[r,draw=hlblue,fill=hlbluebg] (r5) at (7.0,-6.8) {\textbf{alcohol}; Lucas turbidity at once: 3$^\circ$, in about 5 min: 2$^\circ$, none: 1$^\circ$; yellow CHI$_3$: CH$_3$CH(OH)--};
+\node[r,draw=hlteal,fill=hltealbg] (r6) at (7.0,-8.5) {\textbf{C=C or C$\equiv$C}; precipitate with ammoniacal AgNO$_3$: terminal alkyne};
+\node[r,draw=cSteel,fill=white,text width=52mm,align=flush center] (r7) at (0,-10.2) {alkane, haloalkane, ether or ester:\\other tests (Lassaigne's test for halogen;\\hydrolysis for an ester)};
+\foreach \i/\j in {1/2,2/3,3/4,4/5,5/6,6/7} {\draw[a] (q\i.south) -- (\ifnum\j=7 r7\else q\j\fi.north) node[lab,midway,right=1pt] {no};}
+\foreach \i in {1,...,6} {\draw[a] (q\i.east) -- (r\i.west) node[lab,midway,above=1pt] {yes};}
+\end{tikzpicture}

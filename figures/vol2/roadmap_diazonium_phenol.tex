@@ -1,0 +1,36 @@
+% fig:roadmap-diazonium-phenol: aniline, the diazonium salt and phenol as the second aromatic hub; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  n/.style={draw,rounded corners=3pt,minimum width=24mm,minimum height=7.5mm,font=\footnotesize\bfseries,align=center,inner sep=3pt,line width=0.7pt},
+  a/.style={-{Stealth[length=2.2mm,width=1.6mm]},line width=0.8pt,draw=cInk},
+  lab/.style={font=\scriptsize,align=center,inner sep=1.5pt,text=cInk}]
+\node[n,draw=hlred,fill=hlredbg,text=hlred!75!black] (no2) at (-6.6,2.8) {nitrobenzene};
+\node[n,draw=hlgreen,fill=hlgreenbg,text=hlgreen!75!black] (an) at (-6.6,0) {aniline};
+\node[n,draw=hlblue,fill=hlbluebg,text=hlblue!75!black] (dz) at (-1.6,0) {$\mathrm{C_6H_5N_2^+Cl^-}$};
+\node[n,draw=hlblue,fill=hlbluebg,text=hlblue!75!black] (azo) at (-1.6,2.8) {azo dyes, Ar--N=N--Ar$'$};
+\node[n,draw=hlamb,fill=hlambbg,text=hlamb!75!black] (f1) at (4.4,3.2) {$\mathrm{C_6H_5Cl}$, $\mathrm{C_6H_5Br}$};
+\node[n,draw=hlvio,fill=hlviobg,text=hlvio!75!black] (f2) at (4.4,1.6) {$\mathrm{C_6H_5CN}$};
+\node[n,draw=hlamb,fill=hlambbg,text=hlamb!75!black] (f3) at (4.4,0) {$\mathrm{C_6H_5I}$};
+\node[n,draw=hlamb,fill=hlambbg,text=hlamb!75!black] (f4) at (4.4,-1.6) {$\mathrm{C_6H_5F}$};
+\node[n,draw=hlgrey,fill=hlgreybg,text=hlgrey!75!black] (f5) at (4.4,-3.2) {$\mathrm{C_6H_6}$};
+\node[n,draw=hlvio,fill=hlviobg,text=hlvio!75!black] (ph) at (-1.6,-2.8) {phenol};
+\node[n,draw=hlred,fill=hlredbg,text=hlred!75!black] (sa) at (-6.6,-2.8) {salicylic acid};
+\node[n,draw=hlred,fill=hlredbg,text=hlred!75!black] (sal) at (-1.6,-5.4) {salicylaldehyde};
+\node[n,draw=hlvio,fill=hlviobg,text=hlvio!75!black] (tbp) at (4.4,-5.4) {2,4,6-tribromophenol};
+% making the diazonium salt
+\draw[a] (no2.south) -- (an.north) node[lab,midway,left=1pt] {Sn/HCl or\\Fe/HCl};
+\draw[a] (an.east) -- (dz.west) node[lab,midway,above=1pt] {NaNO$_2$, HCl} node[lab,midway,below=1pt] {273--278 K};
+% the fan of replacements (all lose N2)
+\draw[a] (dz) -- (f1.west) node[lab,pos=0.62,above,sloped] {CuCl/HCl, CuBr/HBr};
+\draw[a] (dz) -- (f2.west) node[lab,pos=0.62,above,sloped] {CuCN/KCN};
+\draw[a] (dz) -- (f3.west) node[lab,pos=0.62,above] {KI, warm};
+\draw[a] (dz) -- (f4.west) node[lab,pos=0.62,above,sloped] {HBF$_4$; then heat};
+\draw[a] (dz) -- (f5.north west) node[lab,pos=0.62,above,sloped] {H$_3$PO$_2$ or C$_2$H$_5$OH};
+% coupling keeps the nitrogen
+\draw[a] (dz.north) -- (azo.south) node[lab,midway,left=1pt] {phenol (OH$^-$) or\\aniline (H$^+$), 273 K};
+% phenol and its reactions
+\draw[a] (dz.south) -- (ph.north) node[lab,midway,left=1pt] {H$_2$O, warm};
+\draw[a] (ph.west) -- (sa.east) node[lab,midway,above=1pt] {NaOH; CO$_2$, 400 K,\\4--7 atm; H$_3$O$^+$} node[lab,midway,below=1pt] {(Kolbe)};
+\draw[a] (ph.south) -- (sal.north) node[lab,pos=0.5,left=1pt] {CHCl$_3$, NaOH, 340 K;\\H$_3$O$^+$ (Reimer--Tiemann)};
+\draw[a] (ph.south east) -- (tbp.west) node[lab,pos=0.5,below,sloped] {Br$_2$ (aq), room temperature};
+\draw[a] (ph.east) -- (f5.south west) node[lab,pos=0.5,above,sloped] {Zn dust, $\Delta$};
+\end{tikzpicture}

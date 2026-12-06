@@ -1,0 +1,19 @@
+% fig:roadmap-carbon-descent: reactions that remove one carbon and reactions that join two groups, with the carbon count of every compound; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  n/.style={draw,rounded corners=3pt,minimum width=26mm,minimum height=9mm,font=\footnotesize,align=center,inner sep=2.5pt,line width=0.7pt},
+  a/.style={-{Stealth[length=2.2mm,width=1.6mm]},line width=0.8pt,draw=cInk},
+  lab/.style={font=\scriptsize,align=center,inner sep=1.5pt,text=cInk}]
+\node[n,draw=hlmag,fill=hlmagbg] (amd) at (0,2.8) {$\mathrm{CH_3CH_2CONH_2}$\\propanamide, \textbf{3 C}};
+\node[n,draw=hlgreen,fill=hlgreenbg] (am) at (5.9,2.8) {$\mathrm{CH_3CH_2NH_2}$\\ethanamine, \textbf{2 C}};
+\node[n,draw=hlamb,fill=hlambbg] (ket) at (-5.9,0) {$\mathrm{CH_3COCH_2CH_3}$\\butan-2-one, \textbf{4 C}};
+\node[n,draw=hlmag,fill=hlmagbg] (salt) at (0,0) {$\mathrm{CH_3CH_2COO^-Na^+}$\\sodium propanoate, \textbf{3 C}};
+\node[n,draw=hlgrey,fill=hlgreybg] (eth) at (5.9,0) {$\mathrm{CH_3CH_3}$\\ethane, \textbf{2 C}};
+\node[n,draw=hlgrey,fill=hlgreybg] (but) at (0,-2.8) {$\mathrm{CH_3CH_2CH_2CH_3}$\\butane, \textbf{4 C}};
+\node[n,draw=hlred,fill=hlredbg] (br) at (5.9,-2.8) {$\mathrm{CH_3CH_2Br}$\\bromoethane, \textbf{2 C}};
+\draw[a] (salt.north) -- (amd.north |- amd.south) node[lab,midway,left=1pt] {H$_3$O$^+$; SOCl$_2$;\\then NH$_3$};
+\draw[a] (amd.east) -- (am.west) node[lab,midway,above=1pt] {Br$_2$, NaOH} node[lab,midway,below=1pt] {(Hofmann)\quad $-1$ C};
+\draw[a] (ket.east) -- (salt.west) node[lab,midway,above=1pt] {I$_2$, NaOH} node[lab,midway,below=1pt] {+ CHI$_3$\quad $-1$ C};
+\draw[a] (salt.east) -- (eth.west) node[lab,midway,above=1pt] {NaOH, CaO, $\Delta$} node[lab,midway,below=1pt] {(soda lime)\quad $-1$ C};
+\draw[a] (salt.south) -- (but.north) node[lab,midway,left=1pt] {electrolysis of the\\aqueous salt (Kolbe)} node[lab,midway,right=1pt] {2 C$_2$H$_5$ joined};
+\draw[a] (br.west) -- (but.east) node[lab,midway,above=1pt] {Na, dry ether} node[lab,midway,below=1pt] {(Wurtz)\quad 2 C$_2$H$_5$ joined};
+\end{tikzpicture}

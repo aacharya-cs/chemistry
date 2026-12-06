@@ -1,0 +1,45 @@
+% fig:roadmap-oxidation-ladder: alcohols, carbonyl compounds, acids and derivatives arranged by oxidation level; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  n/.style={draw,rounded corners=3pt,minimum width=19mm,minimum height=7.5mm,font=\footnotesize\bfseries,align=center,inner sep=3pt,line width=0.7pt},
+  a/.style={-{Stealth[length=2.2mm,width=1.6mm]},line width=0.8pt,draw=cInk},
+  lab/.style={font=\scriptsize,align=center,inner sep=1.5pt,text=cInk},
+  lev/.style={font=\scriptsize\itshape,text=cSteel,align=center}]
+% oxidation levels of the carbon that changes, one per column
+\node[lev] at (0,3.2) {level 1};
+\node[lev] at (4.6,3.2) {level 2};
+\node[lev] at (9.2,3.2) {level 3};
+\node[lev] at (13.2,3.2) {level 3 (derivatives)};
+% nodes
+\node[n,draw=hlblue,fill=hlbluebg,text=hlblue!75!black] (oh1) at (0,0) {RCH$_2$OH (1$^\circ$)};
+\node[n,draw=hlamb,fill=hlambbg,text=hlamb!75!black] (cho) at (4.6,0) {RCHO};
+\node[n,draw=hlmag,fill=hlmagbg,text=hlmag!75!black] (acid) at (9.2,0) {RCOOH};
+\node[n,draw=hlmag,fill=hlmagbg,text=hlmag!75!black] (est) at (13.2,0) {RCOOR$'$};
+\node[n,draw=hlmag,fill=hlmagbg,text=hlmag!75!black] (cocl) at (13.2,-1.8) {RCOCl};
+\node[n,draw=hlmag,fill=hlmagbg,text=hlmag!75!black] (amd) at (13.2,-3.6) {RCONH$_2$};
+\node[n,draw=hlblue,fill=hlbluebg,text=hlblue!75!black] (oh2) at (0,-3.6) {R$_2$CHOH (2$^\circ$)};
+\node[n,draw=hlamb,fill=hlambbg,text=hlamb!75!black] (ket) at (4.6,-3.6) {RCOR$'$};
+\node[n,draw=hlgrey,fill=hlgreybg,text=hlgrey!75!black] (ch2) at (9.2,-3.6) {RCH$_2$R$'$ (level 0)};
+\node[n,draw=hlteal,fill=hltealbg,text=hlteal!75!black] (ene) at (0,-6.2) {alkene};
+\node[n,draw=hlteal,fill=hltealbg,text=hlteal!75!black] (yne) at (4.6,-6.2) {alkyne};
+% primary alcohol <-> aldehyde -> acid
+\draw[a] ([yshift=1.6mm]oh1.east) -- ([yshift=1.6mm]cho.west) node[lab,midway,above=1pt] {PCC; Cu, 573 K};
+\draw[a] ([yshift=-1.6mm]cho.west) -- ([yshift=-1.6mm]oh1.east) node[lab,midway,below=1pt] {NaBH$_4$ or\\LiAlH$_4$};
+\draw[a] (cho.east) -- (acid.west) node[lab,midway,above=1pt] {K$_2$Cr$_2$O$_7$/H$^+$,\\KMnO$_4$} node[lab,midway,below=1pt] {Tollens',\\Fehling's};
+% primary alcohol <-> acid, above the row
+\draw[a] ([xshift=3mm]oh1.north) .. controls +(0,1.3) and +(0,1.3) .. ([xshift=-3mm]acid.north) node[lab,pos=0.5,below=1pt] {K$_2$Cr$_2$O$_7$/H$^+$ in excess};
+\draw[a] ([xshift=3mm]acid.north) .. controls +(0,2.6) and +(0,2.6) .. ([xshift=-3mm]oh1.north) node[lab,pos=0.5,above=1pt] {LiAlH$_4$ (or B$_2$H$_6$), then H$_3$O$^+$; NaBH$_4$ does not reduce acids};
+% acid and its derivatives
+\draw[a] ([yshift=1.6mm]acid.east) -- ([yshift=1.6mm]est.west) node[lab,midway,above=1pt] {R$'$OH, H$^+$};
+\draw[a] ([yshift=-1.6mm]est.west) -- ([yshift=-1.6mm]acid.east) node[lab,midway,below=1pt] {H$_3$O$^+$ or OH$^-$};
+\draw[a] (acid.south east) -- (cocl.north west) node[lab,pos=0.62,above right=0pt] {SOCl$_2$, PCl$_5$};
+\draw[a] (cocl.south west) -- ([xshift=3mm]cho.south) node[lab,pos=0.5,below=1pt,sloped] {H$_2$, Pd--BaSO$_4$ (Rosenmund)};
+\draw[a] (cocl.south) -- (amd.north) node[lab,midway,right=1pt] {NH$_3$};
+% secondary alcohol <-> ketone -> CH2
+\draw[a] ([yshift=1.6mm]oh2.east) -- ([yshift=1.6mm]ket.west) node[lab,midway,above=1pt] {K$_2$Cr$_2$O$_7$/H$^+$;\\PCC; Cu, 573 K};
+\draw[a] ([yshift=-1.6mm]ket.west) -- ([yshift=-1.6mm]oh2.east) node[lab,midway,below=1pt] {NaBH$_4$ or\\LiAlH$_4$};
+\draw[a] ([yshift=1.6mm]ket.east) -- ([yshift=1.6mm]ch2.west) node[lab,midway,above=1pt] {Zn--Hg/conc.\ HCl\\(Clemmensen)};
+\draw[a] ([yshift=-1.6mm]ket.east) -- ([yshift=-1.6mm]ch2.west) node[lab,midway,below=1pt] {N$_2$H$_4$; KOH, glycol\\(Wolff--Kishner)};
+% hydrocarbons that give carbonyl compounds
+\draw[a] (ene.north east) -- (ket.south west) node[lab,pos=0.45,above left=0pt] {O$_3$; Zn/H$_2$O\\(RCHO and/or RCOR$'$)};
+\draw[a] (yne.north) -- (ket.south) node[lab,midway,right=1pt] {Hg$^{2+}$, dil.\ H$_2$SO$_4$, 333 K\\(ethyne gives ethanal)};
+\end{tikzpicture}

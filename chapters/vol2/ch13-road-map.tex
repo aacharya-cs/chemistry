@@ -1,414 +1,1065 @@
 % Volume II, Chapter 13: The Road Map: Conversions, Named Reactions and Practical Tests
-% Converted from the Organic Chemistry source by tools/convert/md2tex.py
+% Converted from the Organic Chemistry source by tools/convert/md2tex.py; reviewed and upgraded 2026-12-06
+% (review log: reviews/vol2-ch13.md)
 \ncertchapter{13}{The Road Map: Conversions, Named Reactions and Practical Tests}\chlabel{ch:roadmap}
 
-Chapters 5 to 12 met the families of organic compounds one at a time. In examinations, and in real
-synthesis, they meet all at once: \emph{convert propene into butan-2-one}; \emph{identify A, B and C};
-\emph{which reagent achieves this step?} This final chapter stitches the reactions of the whole book into a
-single network. It provides two maps of conversions (aliphatic and aromatic), the rules for lengthening and
-shortening carbon chains, a dictionary of reagents, a table of named reactions, and the laboratory tests by
-which functional groups are recognised --- the last of which form the JEE Main unit \emph{Principles Related
-to Practical Chemistry} and the corresponding NEET unit. Nothing here is new; everything is connected.
+Chapters~\ref{ch:hydrocarbons} to~\ref{ch:biomolecules} met the families of organic compounds one at a time.
+In examinations, and in real synthesis, they meet all at once: \emph{convert propene into butan-2-one};
+\emph{identify A, B and C}; \emph{which reagent achieves this step?} A list of two hundred reactions cannot
+answer such questions, because the question is never ``what does this reagent do?'' but ``how do I get from
+here to there?''. That is a question about connections, and this final chapter supplies them. It arranges the
+reactions of the volume as a small number of maps, organised by four questions that can be asked of any
+reaction; it shows how carbon chains are lengthened and shortened; it collects the reagents and the named
+reactions in tables that point back to the sections where each was explained; and it gathers the laboratory
+tests by which functional groups are recognised, which form the unit \emph{Principles Related to Practical
+Chemistry} of the JEE Main and NEET syllabi. Almost every reaction here has been met before and is explained
+where it was met; the few tests that are new (for example the ceric ammonium nitrate, Schiff's, Molisch's,
+biuret and ninhydrin tests) are explained in this chapter.
+
+\begin{motivbox}{What this chapter does, and what it builds on}
+The chapter is a synthesis of \chref{ch:hydrocarbons} (hydrocarbons), \chref{ch:halo} (haloalkanes and
+haloarenes), \chref{ch:alcohols} (alcohols, phenols and ethers), \chref{ch:carbonyl} (aldehydes and
+ketones), \chref{ch:acids} (carboxylic acids and their derivatives), \chref{ch:amines} (amines and diazonium
+salts) and \chref{ch:biomolecules} (the tests for carbohydrates and proteins). Its organising ideas come from
+earlier still: nucleophiles, electrophiles, carbocations and the directing effects of substituents from
+\chref{ch:electronic}; functional groups, the classification of carbons and the IUPAC names from
+\chref{ch:orgfound}; the stereochemical words (\emph{cis}, \emph{trans}, chiral) from \chref{ch:isomerism};
+and, from \chref{ch:purification}, recrystallisation and Lassaigne's test for the elements, which open the
+practical part. The idea of an \emph{oxidation level}, which sorts the maps into columns, is the oxidation
+number of \chref{ch:redox} applied to a single carbon atom. The first part builds the maps (the aliphatic hub,
+the oxidation ladder, the two aromatic hubs) and the rules for changing the length of a chain; the second part
+is the reference tables of reagents and named reactions; the third is practical organic chemistry: tests,
+a scheme for testing an unknown, and the four preparations of the JEE Main syllabus. What comes after is the
+examination itself: every problem type of this chapter is a combination of problem types met in the earlier
+chapters.
+\end{motivbox}
 
 \section{Conversion Maps}\label{sec:roadmap-part-conversion-maps}
 
-\subsection{The aliphatic network}\label{sec:roadmap-aliphatic-network}
+A map is useful only if it has a few organising principles; otherwise it is just a tangle of arrows. So
+before drawing any map we ask what every reaction has in common.
 
-Each arrow in the map below is a reaction met in an earlier chapter. Read it as a road map: to get from one
-functional group to another, find a path, and the labels tell you the reagents for each leg.
+\subsection{Four questions to ask of any reaction}\label{sec:roadmap-four-questions}
+
+Faced with a reaction, or with a conversion to plan, ask four questions.
+
+\textbf{1. Which bond is attacked, and by what?} Almost every reaction in this volume is a nucleophile (an
+electron-pair donor) meeting an electrophile (an electron-pair acceptor), as \chref{ch:electronic} explained.
+The electrophilic carbons are the \(\mathrm{C}^{\delta+}\) of a C--X bond (\chref{ch:halo}) and of a C=O
+group (\chref{ch:carbonyl}, \chref{ch:acids}); the nucleophilic carbons are those of a π bond (alkenes,
+alkynes and arenes, \chref{ch:hydrocarbons}), of an enolate (the aldol reaction) and of a Grignard reagent,
+in which magnesium reverses the polarity of the C--X carbon (\chref{ch:halo}). A reaction is predictable once
+you have named its nucleophile and its electrophile.
+
+\textbf{2. Does the oxidation level of a carbon change?} Some reactions move a carbon up or down a ladder of
+oxidation (alcohol to aldehyde to acid), and need an oxidising or a reducing agent; others only swap one
+group for another at the same level (alcohol to haloalkane) and need an acid, a base or a nucleophile. The
+ladder is defined below.
+
+\textbf{3. Does the number of carbons change?} Most reactions keep the carbon skeleton; a short list adds or
+removes carbon (Section~\ref{sec:roadmap-changing-length-carbon}). Counting carbons in the starting material
+and the target is the first step of any conversion problem.
+
+\textbf{4. Where does the new group go, and with what geometry?} The regiochemistry (Markovnikov or
+anti-Markovnikov, Saytzeff or Hofmann, \emph{ortho/para} or \emph{meta}) and the stereochemistry (\emph{syn}
+or \emph{anti} addition, inversion or racemisation) decide which isomer forms.
+
+\begin{defbox}{Oxidation level of a carbon atom}
+The \textbf{oxidation level} of a carbon atom is the number of its bonds to atoms more electronegative than
+carbon (O, N, halogen), counting a double bond twice and a triple bond three times. Level 0: alkanes. Level 1:
+alcohols, ethers, haloalkanes, amines. Level 2: aldehydes, ketones, \emph{gem}-dihalides. Level 3: carboxylic
+acids, esters, amides, acyl chlorides, nitriles. Level 4: \(\mathrm{CO_2}\), \(\mathrm{CCl_4}\). A C=C bond
+counts as level 1 for the pair of carbons, because adding water to it gives an alcohol without any oxidising
+agent; a C\(\equiv\)C bond counts as level 2, because adding water gives a ketone.
+\end{defbox}
+
+Why define such a thing? Because it tells you at a glance what kind of reagent a step needs. Going up a level
+(alcohol to aldehyde, aldehyde to acid) is an \emph{oxidation} and needs an oxidising agent such as acidified
+dichromate, permanganate, PCC, Tollens' reagent or hot copper. Going down (ketone to alcohol, ketone to
+\(\mathrm{CH_2}\), nitrile to amine) is a \emph{reduction} and needs \(\mathrm{H_2}\) on a metal,
+\(\mathrm{NaBH_4}\), \(\mathrm{LiAlH_4}\), Zn--Hg/HCl or hydrazine and base. Staying at the same level
+(alcohol to haloalkane, haloalkane to nitrile, acid to ester, alkene to alcohol) needs neither: only an acid,
+a base, a nucleophile or an electrophile. The level is the oxidation number of \chref{ch:redox} in disguise,
+as the next example shows.
+
+\begin{exbox}{Oxidation level and oxidation number}\label{ex:roadmap-oxidation-level}
+\textbf{Problem.} Find the oxidation number of carbon in \(\mathrm{CH_4}\), \(\mathrm{CH_3OH}\),
+\(\mathrm{HCHO}\), \(\mathrm{HCOOH}\) and \(\mathrm{CO_2}\), and compare it with the oxidation level.
+
+\textbf{Solution.} With H \(=+1\) and O \(=-2\) (\chref{ch:redox}) and each molecule neutral, the carbon
+oxidation number \(x\) satisfies \(x + (\text{number of H}) - 2(\text{number of O}) = 0\):
+\(\mathrm{CH_4}\): \(x=-4\); \(\mathrm{CH_3OH}\): \(x + 4 - 2 = 0\), \(x=-2\); \(\mathrm{HCHO}\): \(x + 2 - 2
+= 0\), \(x = 0\); \(\mathrm{HCOOH}\): \(x + 2 - 4 = 0\), \(x=+2\); \(\mathrm{CO_2}\): \(x=+4\). The oxidation
+levels are 0, 1, 2, 3 and 4. Each step up the ladder raises the oxidation number by exactly 2: one C--H bond
+(carbon counted as the more electronegative partner) is replaced by one C--O bond (carbon counted as the less
+electronegative partner). That is why every step up the ladder is an oxidation by two electrons and needs an
+oxidising agent, while hydration of ethene to ethanol (one carbon goes from \(-2\) to \(-1\), the other from
+\(-2\) to \(-3\)) leaves the total unchanged and is not a redox reaction at all.
+\end{exbox}
+
+\begin{misconception}
+``Adding an oxygen atom is always oxidation.'' Hydration of an alkene adds a whole water molecule, H to one
+carbon and OH to the other, and the sum of the two carbons' oxidation numbers does not change; that is why it
+needs only an acid catalyst, never an oxidising agent. Conversely, converting an alcohol into an alkyl
+chloride with \(\mathrm{SOCl_2}\) replaces O by Cl and is not a reduction: both are level 1. Judge a step by
+the level of the carbon, not by which atom is gained or lost.
+\end{misconception}
+
+\begin{ideabox}{The four questions}
+Every reaction answers four questions: which nucleophile meets which electrophile; whether the oxidation level
+changes (and so whether an oxidising or reducing agent is needed); whether the number of carbons changes; and
+where, and with what geometry, the new group is placed. The maps of this chapter are organised by the second
+and third questions; the first and fourth explain each arrow.
+\end{ideabox}
+
+\subsection{The aliphatic hub: hydrocarbons, haloalkanes, alcohols and ethers}\label{sec:roadmap-aliphatic-network}
+
+The compounds at oxidation levels 0 and 1 (alkanes, alkenes, alkynes, haloalkanes, alcohols and ethers) can
+be converted into one another without changing the oxidation level of the functionalised carbon, and they
+form the hub from which almost every aliphatic target is reached. Figure~\ref{fig:roadmap-aliphatic-conversion-network}
+draws them. Read it as a road map: to get from one functional group to another, find a path; the label on each
+leg gives the reagent, and the arrows \(\downarrow\) and \(\uparrow\) beside a pair of vertical arrows say which
+label belongs to which direction.
 
 \begin{figure}[htbp]
 \centering
-\figinput{roadmap_aliphatic_conversion_network}
-\figcaption{fig:roadmap-aliphatic-conversion-network}{The aliphatic conversion network. Alkenes, alcohols and haloalkanes form the hub: almost any target can be reached from one of them in two or three steps. Grignard reagents (from R--X and Mg) add to the carbonyl compounds in the middle row to make new C--C bonds (\chref{ch:alcohols}).}
+\tikzfig{roadmap_aliphatic_conversion_network}
+\figcaption{fig:roadmap-aliphatic-conversion-network}{The aliphatic hub. Haloalkanes and alcohols (bottom
+row) are interconverted by substitution, and both are joined to the alkene by elimination and addition; the
+alkene is the switch that moves a functional group or reverses its regiochemistry. Paired arrows go in
+opposite directions; where the two labels sit on one side, $\downarrow$ and $\uparrow$ mark the direction.
+Grignard reagents and nitriles, which leave this level, are in
+Figures~\ref{fig:roadmap-carbon-ascent} and~\ref{fig:roadmap-carbon-descent}.}
 \end{figure}
+
+Every arrow in the figure is a reaction already explained, and the explanation is what makes the map worth
+remembering:
+
+\begin{itemize}
+\item \emph{Alkane to haloalkane} by free-radical halogenation in light (\chref{ch:hydrocarbons},
+Section~\ref{sec:hydro-free-radical-halogenation}). It gives mixtures of isomers, so it is used only when all
+the hydrogens are equivalent (methane, ethane, cyclohexane, 2,2-dimethylpropane). The reverse runs through
+reduction (Zn/H\(^+\)) or, with sodium, through the Wurtz coupling, which doubles the chain
+(Section~\ref{sec:roadmap-changing-length-carbon}).
+\item \emph{Alkene and haloalkane.} HX adds through the more stable carbocation, so H goes to the carbon that
+already has more H (Markovnikov); with HBr alone, peroxides switch the mechanism to a radical chain and the
+regiochemistry to anti-Markovnikov (\chref{ch:hydrocarbons},
+Section~\ref{sec:hydro-electrophilic-addition-master}). Alcoholic KOH removes HX by E2 and gives the more
+substituted (Saytzeff) alkene, while aqueous KOH substitutes to give the alcohol
+(\chref{ch:halo}, Section~\ref{sec:halo-elimination-substitution-elimination}).
+\item \emph{Alkene and alcohol.} Acid-catalysed hydration follows Markovnikov's rule through a carbocation
+(rearrangements possible); hydroboration--oxidation places OH on the less substituted carbon, with no
+carbocation and no rearrangement (\chref{ch:alcohols}). Concentrated \(\mathrm{H_2SO_4}\) at 443 K reverses
+the hydration; at 413 K with excess ethanol the same acid gives ethoxyethane instead, because a second
+alcohol molecule attacks the protonated alcohol before water can be eliminated.
+\item \emph{Haloalkane and alcohol.} Hydroxide replaces halide (\chref{ch:halo},
+Section~\ref{sec:halo-nucleophiles-products-they}); \(\mathrm{SOCl_2}\), \(\mathrm{PCl_5}\), or HX with
+\(\mathrm{ZnCl_2}\) convert the poor leaving group OH into a good one and replace it by halide
+(\chref{ch:halo}, Section~\ref{sec:halo-preparation}).
+\item \emph{Ethers.} The Williamson synthesis is an S\textsubscript{N}2 reaction of an alkoxide with a
+\emph{primary} haloalkane, because the strongly basic alkoxide eliminates with secondary and tertiary halides;
+hot HI cleaves ethers back to an iodide and an alcohol (\chref{ch:alcohols},
+Sections~\ref{sec:alc-preparation-ethers} and~\ref{sec:alc-reactions-ethers}).
+\item \emph{Alkynes.} Lindlar's catalyst gives the \emph{cis} alkene and sodium in liquid ammonia the
+\emph{trans} alkene (\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-structure-preparation}); bromine
+followed by double dehydrohalogenation (alcoholic KOH, then the stronger base \(\mathrm{NaNH_2}\)) turns an
+alkene into an alkyne (Section~\ref{sec:hydro-structure-preparation-acidity}).
+\end{itemize}
+
+Two arrows leave the hub for the next map: hydration of an alkyne and ozonolysis of an alkene both give
+carbonyl compounds, at oxidation level 2.
+
+\begin{exbox}{Moving a functional group with the alkene switch}\label{ex:roadmap-move-group}
+\textbf{Problem.} Convert 2-bromopropane into 1-bromopropane.
+
+\textbf{Solution.} Both compounds have three carbons and one bromine at level 1; only the position changes.
+No reagent moves a bromine directly, but the map has a path through the alkene: eliminate, then add back with
+the opposite regiochemistry.
+\[
+\mathrm{CH_3CHBrCH_3} \xrightarrow{\mathrm{KOH(alc)},\ \Delta} \mathrm{CH_3CH{=}CH_2 \xrightarrow{HBr,\ (C_6H_5CO)_2O_2}
+CH_3CH_2CH_2Br}
+\]
+In the second step the peroxide makes Br\(^\bullet\) add first, to the terminal carbon, giving the more stable
+secondary radical; HBr without peroxide would simply give back 2-bromopropane. The same trick with
+\(\mathrm{B_2H_6}\), then \(\mathrm{H_2O_2/OH^-}\), converts propan-2-ol into propan-1-ol by way of propene.
+\end{exbox}
+
+\subsection{The oxidation ladder: alcohols, carbonyl compounds and acids}\label{sec:roadmap-oxidation-ladder}
+
+Above the hub lie the carbonyl compounds and the acids. Figure~\ref{fig:roadmap-oxidation-ladder} arranges
+them in columns by oxidation level, so that every arrow to the right is an oxidation, every arrow to the left a
+reduction, and every vertical or same-column arrow a substitution at constant level.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{roadmap_oxidation_ladder}
+\figcaption{fig:roadmap-oxidation-ladder}{The oxidation ladder. Columns are oxidation levels 1, 2 and 3 of
+the carbon that changes; arrows to the right are oxidations, arrows to the left reductions. Primary alcohols
+(top row) can climb to the acid, secondary alcohols (bottom row) only to the ketone, because a ketone has no
+H on its carbonyl carbon to lose. The acid derivatives (right) are all at level 3 and interconvert without
+oxidation or reduction. RCH$_2$R$'$, the product of Clemmensen and Wolff--Kishner reduction, is at level 0 and
+is drawn in the third column only for space.}
+\end{figure}
+
+The selectivities in the figure are where examination marks are won and lost:
+
+\begin{itemize}
+\item \emph{Stopping at the aldehyde.} Acidified dichromate oxidises a primary alcohol to the aldehyde and
+then, in water, on to the acid; PCC in dichloromethane, which contains no water, stops at the aldehyde, and so
+does hot copper at 573 K, which removes \(\mathrm{H_2}\) rather than adding oxygen (\chref{ch:alcohols}).
+Tertiary alcohols have no H on the carbinol carbon and resist oxidation; hot copper dehydrates them to
+alkenes instead.
+\item \emph{Mild oxidants tell aldehydes from ketones.} Tollens' and Fehling's reagents oxidise the C--H of an
+aldehyde but cannot break the C--C bonds of a ketone; aromatic aldehydes reduce Tollens' reagent but not the
+weaker Fehling's solution (\chref{ch:carbonyl}, Section~\ref{sec:carbonyl-oxidation-tests-distinguish}).
+\item \emph{Two hydride reagents.} \(\mathrm{NaBH_4}\) reduces aldehydes and ketones but not acids or esters;
+\(\mathrm{LiAlH_4}\) reduces all of them, and also amides and nitriles to amines (\chref{ch:carbonyl},
+Section~\ref{sec:carbonyl-reduction}; \chref{ch:acids}, Section~\ref{sec:acid-reactions-cooh-group}).
+\item \emph{C=O all the way to \(\mathrm{CH_2}\).} Clemmensen reduction (Zn--Hg, conc.\ HCl) works in acid and
+Wolff--Kishner reduction (hydrazine, then KOH in hot ethane-1,2-diol) in base, so the choice depends on what
+else the molecule must survive (Section~\ref{sec:carbonyl-reduction}).
+\item \emph{Into and out of the acid derivatives.} \(\mathrm{SOCl_2}\) or \(\mathrm{PCl_5}\) turns the acid
+into the acyl chloride, the most reactive derivative, from which the others are made; esters form from the
+acid and an alcohol in an equilibrium driven by excess alcohol or removal of water (Le Chatelier's principle,
+\chref{ch:equilibrium}); every derivative is hydrolysed back to the acid (\chref{ch:acids},
+Sections~\ref{sec:acid-reactions-involving-oh} and~\ref{sec:acid-reactions-individual-derivatives}). Going
+down from level 3 to level 2 needs a deliberately weakened reagent: \(\mathrm{H_2}\) on palladium poisoned
+with \(\mathrm{BaSO_4}\) (Rosenmund), \(\mathrm{SnCl_2}\)/HCl for a nitrile (Stephen), or DIBAL-H at low
+temperature (\chref{ch:carbonyl}, Section~\ref{sec:carbonyl-preparation-aldehydes-ketones}).
+\end{itemize}
+
+\begin{misconception}
+``\(\mathrm{NaBH_4}\) and \(\mathrm{LiAlH_4}\) do the same job, one more gently.'' They differ in
+\emph{what} they reduce, not just how fast. \(\mathrm{NaBH_4}\) reduces only aldehydes and ketones, so it can
+reduce a ketone in the presence of an ester (Problem~\ref{prob:roadmap-2-3}); \(\mathrm{LiAlH_4}\) reduces
+acids, esters, amides and nitriles as well, and is destroyed by water, so it is used in dry ether and the
+product is released by adding acid afterwards. Neither reduces an isolated C=C bond.
+\end{misconception}
 
 \subsection{The aromatic network}\label{sec:roadmap-aromatic-network}
 
-Aromatic chemistry has two hubs: electrophilic substitution of benzene (\chref{ch:hydrocarbons}) and
-replacement of the diazonium group (\chref{ch:amines}).
+Aromatic chemistry has two hubs, because the benzene ring can be functionalised in two quite different ways.
+The first is electrophilic substitution (\chref{ch:hydrocarbons},
+Section~\ref{sec:hydro-electrophilic-aromatic-substitution}): benzene's π cloud attacks an electrophile,
+and loss of \(\mathrm{H^+}\) restores the aromatic sextet. Figure~\ref{fig:roadmap-aromatic-conversion-network}
+shows what it makes, together with the reactions of the side chains it introduces.
 
 \begin{figure}[htbp]
 \centering
-\figinput{roadmap_aromatic_conversion_network}
-\figcaption{fig:roadmap-aromatic-conversion-network}{The aromatic conversion network. The nitro $\to$ amino $\to$ diazonium sequence (left) is the most versatile route on the ring; side-chain chemistry (right) converts alkyl groups into acids and aldehydes. Remember the directing effects of \chref{ch:hydrocarbons} when planning the order of steps.}
+\tikzfig{roadmap_aromatic_conversion_network}
+\figcaption{fig:roadmap-aromatic-conversion-network}{The first aromatic hub: electrophilic substitution of
+benzene (centre) and the reactions of the side chains it introduces (right and top). Friedel--Crafts
+acylation followed by Clemmensen reduction makes a straight-chain alkylbenzene without the rearrangement and
+polyalkylation that trouble direct alkylation; hot permanganate cuts any side chain with a benzylic
+hydrogen down to --COOH.}
 \end{figure}
+
+The second hub is the diazonium salt (\chref{ch:amines}, Sections~\ref{sec:amine-preparation-stability}
+and~\ref{sec:amine-reactions-replacing-diazo}). Nitration, reduction and diazotisation turn a ring C--H into
+C--\(\mathrm{N_2^+}\), and nitrogen gas is such a good leaving group that it can be replaced by halogen,
+cyanide, hydroxyl or hydrogen (Figure~\ref{fig:roadmap-diazonium-phenol}). Phenol, made from the diazonium
+salt or by the Dow process, is the starting point of its own family of reactions (\chref{ch:alcohols},
+Section~\ref{sec:alc-reactions-phenol}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{roadmap_diazonium_phenol}
+\figcaption{fig:roadmap-diazonium-phenol}{The second aromatic hub: aniline, the diazonium salt and phenol.
+Every replacement on the right releases N$_2$; coupling (top) keeps both nitrogen atoms and gives
+coloured azo compounds. The fluorine and iodine compounds, which direct halogenation cannot make cleanly,
+and benzonitrile (one extra carbon) are made only this way. The phenoxide ion, far more reactive than phenol,
+attacks the weak electrophiles CO$_2$ and :CCl$_2$ at the \emph{ortho} carbon (Kolbe, Reimer--Tiemann).}
+\end{figure}
+
+In aromatic conversions the \emph{order} of the steps matters as much as the steps themselves, because each
+group already on the ring decides where the next one goes (\chref{ch:hydrocarbons},
+Section~\ref{sec:hydro-directive-influence-substituents}): activating groups and halogens direct
+\emph{ortho/para}, deactivating groups \emph{meta}. Two more tools complete the kit. An amino group can be
+tamed by acetylation (the acetamido group is only moderately activating and, being bulky, favours
+\emph{para}) and freed again by hydrolysis; and an amino group can be removed altogether through the diazonium
+salt and \(\mathrm{H_3PO_2}\), after it has done its job of directing (\chref{ch:amines},
+Section~\ref{sec:amine-electrophilic-substitution-aniline}).
+
+\begin{exbox}{The order of steps decides the isomer}\label{ex:roadmap-order-steps}
+\textbf{Problem.} Make (a) 4-nitroaniline and (b) 3-nitroaniline from benzene.
+
+\textbf{Solution.} Both targets have an \(\mathrm{NH_2}\) and an \(\mathrm{NO_2}\); the difference is where
+they sit, so we ask which group is on the ring when the second one arrives.
+
+(a) \emph{Para}: the amino group must be present (it directs \emph{ortho/para}) when the nitro group is
+introduced. But aniline itself cannot be nitrated cleanly: mixed acid oxidises it and protonates it to the
+\emph{meta}-directing anilinium ion. So protect it first:
+\[
+\mathrm{C_6H_6 \xrightarrow{HNO_3/H_2SO_4} C_6H_5NO_2 \xrightarrow{Sn/HCl} C_6H_5NH_2
+\xrightarrow{(CH_3CO)_2O} C_6H_5NHCOCH_3}
+\]
+\[
+\mathrm{{}\xrightarrow{HNO_3/H_2SO_4,\ 283\ K} 4\text{-}O_2NC_6H_4NHCOCH_3
+\xrightarrow{H_3O^+,\ \Delta} 4\text{-}O_2NC_6H_4NH_2}
+\]
+
+(b) \emph{Meta}: now the nitro group must already be on the ring, as a \emph{meta} director, when the second
+nitrogen arrives. Nitrate twice (the second nitration needs fuming nitric acid and heat, because the first
+nitro group deactivates the ring) to 1,3-dinitrobenzene, then reduce only one nitro group with ammonium
+hydrogensulphide (\(\mathrm{NH_4HS}\)) or sodium sulphide, a selective reducing agent met only here; Sn/HCl
+would reduce both.
+
+\emph{Check}: in (a) the first substituent on the ring when nitration occurs is \(\mathrm{{-}NHCOCH_3}\)
+(\emph{o/p}); in (b) it is \(\mathrm{{-}NO_2}\) (\emph{m}). Same reagents, different order, different
+isomer.
+\end{exbox}
+
+\begin{misconception}
+``Any order of steps gives the same product.'' From toluene, oxidation then nitration gives 3-nitrobenzoic
+acid (--COOH directs \emph{meta}), but nitration then oxidation gives mainly 4-nitrobenzoic acid (--\(\mathrm{CH_3}\)
+directs \emph{ortho/para}, and the \emph{para} isomer is separated). Before writing a sequence, ask for each
+step which group is already on the ring and where it sends the newcomer.
+\end{misconception}
 
 \subsection{Changing the length of a carbon chain}\label{sec:roadmap-changing-length-carbon}
 
-Many conversions require a different number of carbons. Every chain-changing reaction in the syllabus
-belongs to one of two short lists:
+Many conversions need a different number of carbons from the one you start with, and the reactions that
+change the count are few enough to learn as a list. What makes the list easy to remember is that in every case
+you can see where the carbon comes from or goes to.
 
-\begin{center}\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}@{}}\toprule
-Ascent (add carbon) & +C & Descent (remove carbon) & −C \\
+\textbf{Reactions that add carbon} (Figure~\ref{fig:roadmap-carbon-ascent}). Cyanide is a carbon nucleophile,
+so \(\mathrm{RX + KCN}\) puts its carbon on the chain, and the nitrile carbon can be hydrolysed to --COOH or
+reduced to --\(\mathrm{CH_2NH_2}\) (\chref{ch:halo}, Section~\ref{sec:halo-nucleophiles-products-they};
+\chref{ch:acids}, Section~\ref{sec:acid-preparation-carboxylic-acids}; \chref{ch:amines},
+Section~\ref{sec:amine-preparation-amines}). HCN adds the same carbon to a C=O group, giving a cyanohydrin
+(\chref{ch:carbonyl}, Section~\ref{sec:carbonyl-addition-hcn-bisulphite}). A Grignard reagent is a carbon
+nucleophile too: with \(\mathrm{CO_2}\) its carbon gains a --COOH, with methanal a --\(\mathrm{CH_2OH}\), and
+with a larger aldehyde or a ketone it joins two whole chains (\chref{ch:alcohols};
+\chref{ch:halo}, Section~\ref{sec:halo-reactions-metals-grignard}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{roadmap_carbon_ascent}
+\figcaption{fig:roadmap-carbon-ascent}{Adding carbon, followed from two-carbon starting materials, with the
+carbon count of every compound in bold. The new carbon comes from cyanide (KCN, HCN), from CO$_2$ or methanal
+(with the Grignard reagent), or from a whole second chain (Grignard reagent with ethanal). Propanoic acid is
+reached by two routes, through the nitrile and through the Grignard reagent.}
+\end{figure}
+
+\textbf{Reactions that remove carbon, or join two groups} (Figure~\ref{fig:roadmap-carbon-descent}). In
+decarboxylation the carboxyl carbon leaves as carbonate (\(\mathrm{RCOONa + NaOH \to RH + Na_2CO_3}\)); in the
+Hofmann bromamide reaction the carbonyl carbon of the amide leaves as carbonate and the alkyl group migrates to
+nitrogen (\chref{ch:amines}, Section~\ref{sec:amine-preparation-amines}); in the haloform reaction the methyl
+group of a methyl ketone leaves as \(\mathrm{CHX_3}\) (\chref{ch:carbonyl},
+Section~\ref{sec:carbonyl-oxidation-tests-distinguish}). The Wurtz reaction and Kolbe's electrolysis join
+two alkyl groups into R--R (\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-structure-sources-preparation}):
+they double a chain, but only usefully when both groups are the same, since two different groups give a
+mixture of three alkanes, and neither can make methane.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{roadmap_carbon_descent}
+\figcaption{fig:roadmap-carbon-descent}{Removing one carbon (Hofmann, haloform, soda lime) and joining two
+groups (Kolbe electrolysis, Wurtz), with carbon counts in bold. The lost carbon leaves as carbonate (Hofmann,
+soda lime) or as iodoform; the two joining reactions give butane from two ethyl groups, whichever starting
+material carries them.}
+\end{figure}
+
+Table~\ref{tab:roadmap-chain-length} collects every chain-changing reaction of the syllabus, including those on
+an aromatic ring.
+
+\begin{tablebox}{Reactions that change the number of carbons}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.47\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}@{}}\toprule
+Reaction & Change & Where the carbon comes from or goes \\
 \midrule
-RX + KCN → RCN (→ RCOOH, \(\mathrm{RCH_2NH_2}\)) & 1 & RCOONa + soda lime → RH & 1 \\
-RMgX + \(\mathrm{CO_2}\) → RCOOH & 1 & \(\mathrm{RCONH_2}\) + \(\mathrm{Br_2}\)/NaOH → \(\mathrm{RNH_2}\) (Hofmann) & 1 \\
-RMgX + HCHO → \(\mathrm{RCH_2OH}\) & 1 & \(\mathrm{RCOCH_3}\) + \(\mathrm{I_2}\)/NaOH → RCOOH + \(\mathrm{CHI_3}\) (haloform) & 1 \\
-RCHO + HCN → RCH(OH)CN & 1 & ozonolysis, hot \(\mathrm{KMnO_4}\) (cleaves C=C) & varies \\
-RMgX + \(\mathrm{R'CHO}\) or \(\mathrm{R'COR''}\) (joins two chains) & many &  &  \\
-Wurtz, Kolbe electrolysis (R--R) & doubles &  &  \\
-aldol reaction & doubles &  &  \\
+\(\mathrm{RX + KCN \to RCN}\) (then \(\to\) RCOOH or \(\mathrm{RCH_2NH_2}\)) & \(+1\) & C of cyanide \\
+\(\mathrm{RCHO + HCN \to RCH(OH)CN}\) & \(+1\) & C of cyanide \\
+\(\mathrm{RMgX + CO_2 \to RCOOH}\) (after \(\mathrm{H_3O^+}\)) & \(+1\) & C of \(\mathrm{CO_2}\) \\
+\(\mathrm{RMgX + HCHO \to RCH_2OH}\) & \(+1\) & C of methanal \\
+\(\mathrm{RMgX + R'CHO}\) or \(\mathrm{R'COR''}\); \(\mathrm{RMgX + R'CN}\) & joins & a whole second chain \\
+aldol reaction of two carbonyl molecules & joins & self-aldol doubles the chain \\
+Wurtz (2RX + 2Na); Kolbe electrolysis (2RCOO\(^-\)) & R--R & two equal groups joined \\
+ring: Friedel--Crafts alkylation, acylation & \(+n\) & the R or RCO group \\
+ring: Gattermann--Koch, Kolbe (Kolbe--Schmitt), Reimer--Tiemann, ArN\(_2^+\) + CuCN & \(+1\) & CO, \(\mathrm{CO_2}\), \(\mathrm{CHCl_3}\), cyanide \\
+\midrule
+\(\mathrm{RCOONa}\) + soda lime \(\to\) RH & \(-1\) & carboxyl C, as \(\mathrm{Na_2CO_3}\) \\
+\(\mathrm{RCONH_2 + Br_2/NaOH \to RNH_2}\) (Hofmann) & \(-1\) & carbonyl C, as \(\mathrm{Na_2CO_3}\) \\
+\(\mathrm{RCOCH_3 + I_2/NaOH \to RCOO^- + CHI_3}\) (haloform) & \(-1\) & methyl C, as \(\mathrm{CHI_3}\) \\
+ozonolysis; hot \(\mathrm{KMnO_4}\) on C=C & splits & the chain is cut at the C=C \\
 \bottomrule
 \end{tabular}
-\end{center}
+\label{tab:roadmap-chain-length}
+\end{tablebox}
 
-\begin{ideabox}{}
+\begin{misconception}
+``The Hofmann reaction and reduction with \(\mathrm{LiAlH_4}\) both turn an amide into an amine, so they give
+the same amine.'' They do not. \(\mathrm{LiAlH_4}\) reduces C=O to \(\mathrm{CH_2}\) and keeps every carbon:
+propanamide gives propan-1-amine (3 C). Bromine and alkali remove the carbonyl carbon: propanamide gives
+ethanamine (2 C). Always count the carbons of the product.
+\end{misconception}
 
-Solve conversion problems \textbf{backwards}. Compare the starting material and the target: count the
-carbons (ascent, descent or neither?), note the functional groups, and note the position of each group
-(Markovnikov or anti-Markovnikov? \emph{ortho/para} or \emph{meta}?). Then ask, for the target: \emph{what
-is its immediate precursor?} --- and repeat until you reach the starting material. Most examination
-conversions need two to four steps.
-
+\begin{ideabox}{Solve conversion problems backwards}
+Compare the starting material and the target: count the carbons (ascent, descent or neither?), compare the
+oxidation levels (is an oxidation or a reduction needed?), and note the position of each group (Markovnikov
+or anti-Markovnikov? \emph{ortho/para} or \emph{meta}?). Then ask, for the target, \emph{what is its immediate
+precursor?}, and repeat until you reach the starting material. Finally check the forward route step by step:
+no step may destroy a group that a later step needs. Most examination conversions take two to four steps.
 \end{ideabox}
 
-\begin{exbox}{}
+\begin{exbox}{One carbon up: propene to butan-2-one}\label{ex:roadmap-propene-butanone}
+\textbf{Problem.} Convert propene into butan-2-one.
 
-\textbf{Convert propene into butan-2-one.} Count: 3 C → 4 C, so one carbon must be added, and the target is
-a ketone. Working back: butan-2-one comes from butan-2-ol by oxidation. Butan-2-ol is a secondary alcohol,
-so it can be made from an aldehyde and a Grignard reagent; disconnecting the methyl group gives
-\(\mathrm{CH_3MgBr}\) + propanal. Propanal comes from propan-1-ol (PCC), and propan-1-ol from propene by
-anti-Markovnikov hydroboration--oxidation. Forwards: \[
+\textbf{Solution.} Count: 3 C \(\to\) 4 C, so one carbon must be added; the target is a ketone (level 2).
+Working back: butan-2-one comes from butan-2-ol by oxidation. Butan-2-ol is a secondary alcohol, so it can be
+made from an aldehyde and a Grignard reagent; disconnecting the methyl group gives \(\mathrm{CH_3MgBr}\) +
+propanal (the Grignard step supplies the extra carbon). Propanal comes from propan-1-ol (PCC), and
+propan-1-ol from propene by anti-Markovnikov hydroboration--oxidation. Forwards:
+\[
 \begin{aligned}
 &\mathrm{CH_3CH{=}CH_2 \xrightarrow{B_2H_6;\ H_2O_2/OH^-} CH_3CH_2CH_2OH \xrightarrow{PCC} CH_3CH_2CHO}\\
 &\qquad\mathrm{{}\xrightarrow{CH_3MgBr;\ H_3O^+} CH_3CH_2CH(OH)CH_3 \xrightarrow{K_2Cr_2O_7/H^+} CH_3CH_2COCH_3}
 \end{aligned}
 \]
+\emph{Check}: PCC, not dichromate, in the second step, or the aldehyde would go on to propanoic acid, which
+destroys the Grignard reagent instead of reacting usefully with it.
+\end{exbox}
 
+\begin{exbox}{One carbon down: ethanoic acid to methanamine and to methane}\label{ex:roadmap-descent}
+\textbf{Problem.} Convert ethanoic acid into (a) methanamine and (b) methane.
+
+\textbf{Solution.} Both targets have one carbon, so the carboxyl carbon must be removed. (a) The product is a
+primary amine with one carbon fewer: Hofmann. \(\mathrm{CH_3COOH \xrightarrow{SOCl_2} CH_3COCl
+\xrightarrow{NH_3} CH_3CONH_2 \xrightarrow{Br_2,\ NaOH} CH_3NH_2}\). (b) The product is the hydrocarbon with
+one carbon fewer: decarboxylation. \(\mathrm{CH_3COOH \xrightarrow{NaOH} CH_3COONa \xrightarrow{NaOH,\ CaO,\
+\Delta} CH_4}\). Kolbe electrolysis of sodium ethanoate would \emph{not} work here: it joins two methyl groups
+and gives ethane.
 \end{exbox}
 
 \section{Reference Tables}\label{sec:roadmap-part-reference-tables}
 
+The maps show how compounds are connected; the tables below are for looking things up. Each row ends with the
+section in which the reagent or reaction was explained, and that is where to go for the mechanism and the
+reasons.
+
 \subsection{A dictionary of reagents}\label{sec:roadmap-dictionary-reagents}
 
-Many examination questions name a reagent and ask what it does. This table collects the reagents of the book
-by what they achieve:
+Many examination questions name a reagent and ask what it does. The reagents are grouped here by the second of
+the four questions: reducing agents (Table~\ref{tab:roadmap-reducing}), oxidising agents
+(Table~\ref{tab:roadmap-oxidising}), and reagents that substitute, add or eliminate at constant oxidation
+level (Tables~\ref{tab:roadmap-substitution} and~\ref{tab:roadmap-aromatic-reagents}).
 
-\begin{center}\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.490\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.490\linewidth-2\tabcolsep\relax}@{}}\toprule
-Reagent & What it does (substrate → product) \\
+\begin{tablebox}{Reducing agents}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}@{}}\toprule
+Reagent & What it does (substrate \(\to\) product) & Where \\
 \midrule
-\(\mathrm{H_2}\)/Ni, Pd, Pt & C=C, C\(\equiv\)C → alkane; C=O → alcohol; \(\mathrm{NO_2}\) → \(\mathrm{NH_2}\); CN → \(\mathrm{CH_2NH_2}\) \\
-\(\mathrm{H_2}\)/Lindlar (Pd--\(\mathrm{CaCO_3}\), quinoline) & alkyne → \emph{cis}-alkene \\
-Na/liquid \(\mathrm{NH_3}\) & alkyne → \emph{trans}-alkene \\
-\(\mathrm{H_2}\)/Pd--\(\mathrm{BaSO_4}\) & acyl chloride → aldehyde (Rosenmund) \\
-\(\mathrm{NaBH_4}\) & aldehyde → 1° alcohol; ketone → 2° alcohol (leaves C=C, esters, acids) \\
-\(\mathrm{LiAlH_4}\) & aldehydes, ketones, acids, esters → alcohols; amides, nitriles → amines \\
-DIBAL-H (low temperature) & ester or nitrile → aldehyde \\
-Zn--Hg/conc. HCl & C=O → \(\mathrm{CH_2}\) (Clemmensen) \\
-\(\mathrm{NH_2NH_2}\), then KOH/glycol & C=O → \(\mathrm{CH_2}\) (Wolff--Kishner) \\
-Sn/HCl or Fe/HCl & \(\mathrm{ArNO_2}\) → \(\mathrm{ArNH_2}\) \\
-\(\mathrm{H_3PO_2}\) or ethanol & \(\mathrm{ArN_2^+}\) → ArH \\
-PCC & 1° alcohol → aldehyde; 2° → ketone \\
-\(\mathrm{K_2Cr_2O_7/H^+}\) & 1° alcohol → acid; 2° → ketone; aldehyde → acid \\
-cold dil. alkaline \(\mathrm{KMnO_4}\) (Baeyer's) & alkene → 1,2-diol (test for unsaturation) \\
-hot \(\mathrm{KMnO_4}\) & cleaves C=C; side chain of arene → --COOH \\
-\(\mathrm{O_3}\), then Zn/\(\mathrm{H_2O}\) & C=C → two C=O (ozonolysis) \\
-\(\mathrm{CrO_2Cl_2}\) & toluene → benzaldehyde (Étard) \\
-Cu, 573 K & 1° alcohol → aldehyde; 2° → ketone; 3° → alkene \\
-\(\mathrm{SOCl_2}\), \(\mathrm{PCl_5}\), \(\mathrm{PCl_3}\) & ROH → RCl; RCOOH → RCOCl \\
-HI (hot) & ether → RI + \(\mathrm{R'OH}\) (aryl ethers → ArOH + RI) \\
-alcoholic KOH & RX → alkene (elimination) \\
-aqueous KOH & RX → ROH (substitution) \\
-\(\mathrm{NaNH_2}\) & vinyl halide → alkyne; terminal alkyne → acetylide \\
-\(\mathrm{B_2H_6}\), then \(\mathrm{H_2O_2/OH^-}\) & alkene → anti-Markovnikov alcohol \\
-HBr + peroxide & alkene → anti-Markovnikov bromide \\
-\(\mathrm{Hg^{2+}}\)/dil. \(\mathrm{H_2SO_4}\) & alkyne → ketone (ethyne → ethanal) \\
-\(\mathrm{Br_2}\)/NaOH & amide → amine with one carbon fewer (Hofmann) \\
-\(\mathrm{I_2}\)/NaOH & methyl ketone or \(\mathrm{CH_3CH(OH)}\)-- → iodoform + acid \\
-\(\mathrm{NaNO_2}\)/HCl, 273--278 K & \(\mathrm{ArNH_2}\) → \(\mathrm{ArN_2^+}\) (diazotisation) \\
-\(\mathrm{CHCl_3}\)/KOH & 1° amine → isocyanide (carbylamine); phenol → salicylaldehyde (Reimer--Tiemann) \\
-\(\mathrm{X_2}\)/red P & RCH\(_2\)COOH → α-halo acid (HVZ) \\
-\(\mathrm{AlCl_3}\) (anhydrous) & catalyst for Friedel--Crafts alkylation and acylation; isomerisation \\
+\(\mathrm{H_2}\)/Ni (523--573 K), Pd or Pt & C=C, C\(\equiv\)C \(\to\) alkane; C=O \(\to\) alcohol; \(\mathrm{NO_2 \to NH_2}\); CN \(\to\) \(\mathrm{CH_2NH_2}\); benzene \(\to\) cyclohexane (about 500 K) & \ref{sec:hydro-structure-sources-preparation} \\
+\(\mathrm{H_2}\)/Lindlar (Pd--\(\mathrm{CaCO_3}\), poisoned) & alkyne \(\to\) \emph{cis}-alkene & \ref{sec:hydro-structure-preparation} \\
+Na/liquid \(\mathrm{NH_3}\) & alkyne \(\to\) \emph{trans}-alkene & \ref{sec:hydro-structure-preparation} \\
+\(\mathrm{H_2}\)/Pd--\(\mathrm{BaSO_4}\) & acyl chloride \(\to\) aldehyde (Rosenmund) & \ref{sec:carbonyl-preparation-aldehydes-ketones} \\
+\(\mathrm{SnCl_2}\)/HCl, then \(\mathrm{H_3O^+}\) & nitrile \(\to\) aldehyde (Stephen) & \ref{sec:carbonyl-preparation-aldehydes-ketones} \\
+DIBAL-H, low temperature & ester or nitrile \(\to\) aldehyde & \ref{sec:carbonyl-preparation-aldehydes-ketones} \\
+\(\mathrm{NaBH_4}\) & aldehyde \(\to\) 1° alcohol; ketone \(\to\) 2° alcohol; leaves C=C, esters, acids & \ref{sec:carbonyl-reduction} \\
+\(\mathrm{LiAlH_4}\) (dry ether), then \(\mathrm{H_3O^+}\) & aldehydes, ketones, acids, esters \(\to\) alcohols; amides, nitriles \(\to\) amines & \ref{sec:acid-reactions-cooh-group} \\
+\(\mathrm{B_2H_6}\) & acid \(\to\) 1° alcohol (also hydroboration of alkenes) & \ref{sec:acid-reactions-cooh-group} \\
+Na/\(\mathrm{C_2H_5OH}\) & nitrile \(\to\) 1° amine (Mendius) & \ref{sec:amine-preparation-amines} \\
+Zn--Hg/conc.\ HCl & C=O \(\to\) \(\mathrm{CH_2}\) (Clemmensen; molecule must tolerate acid) & \ref{sec:carbonyl-reduction} \\
+\(\mathrm{NH_2NH_2}\), then KOH/glycol, heat & C=O \(\to\) \(\mathrm{CH_2}\) (Wolff--Kishner; molecule must tolerate base) & \ref{sec:carbonyl-reduction} \\
+Sn/HCl or Fe/HCl & \(\mathrm{ArNO_2 \to ArNH_2}\) & \ref{sec:amine-preparation-amines} \\
+\(\mathrm{NH_4HS}\) or \(\mathrm{Na_2S}\) & one \(\mathrm{NO_2}\) of a dinitroarene \(\to\) \(\mathrm{NH_2}\) & this chapter \\
+Zn/H\(^+\) & RX \(\to\) RH & \ref{sec:hydro-structure-sources-preparation} \\
+Zn dust, heat & phenol \(\to\) benzene; \emph{vic}-dihalide \(\to\) alkene & \ref{sec:alc-reactions-phenol} \\
+\(\mathrm{H_3PO_2}\) or ethanol & \(\mathrm{ArN_2^+ \to ArH}\) & \ref{sec:amine-reactions-replacing-diazo} \\
 \bottomrule
 \end{tabular}
-\end{center}
+\label{tab:roadmap-reducing}
+\end{tablebox}
+
+\begin{tablebox}{Oxidising agents}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}@{}}\toprule
+Reagent & What it does (substrate \(\to\) product) & Where \\
+\midrule
+PCC (in \(\mathrm{CH_2Cl_2}\)) & 1° alcohol \(\to\) aldehyde (stops there); 2° \(\to\) ketone & \ref{sec:carbonyl-preparation-aldehydes-ketones} \\
+\(\mathrm{K_2Cr_2O_7/H^+}\) & 1° alcohol \(\to\) acid; 2° \(\to\) ketone; aldehyde \(\to\) acid (orange to green) & \ref{sec:acid-preparation-carboxylic-acids} \\
+Cu, 573 K & 1° alcohol \(\to\) aldehyde; 2° \(\to\) ketone; 3° \(\to\) alkene (dehydration) & \ref{sec:carbonyl-preparation-aldehydes-ketones} \\
+cold dil.\ alkaline \(\mathrm{KMnO_4}\) (Baeyer's) & alkene \(\to\) 1,2-diol (\emph{syn}); test for unsaturation & \ref{sec:hydro-other-addition-reactions} \\
+hot \(\mathrm{KMnO_4}\) & cleaves C=C (\(\mathrm{{=}CH_2 \to CO_2}\), \(\mathrm{RCH{=} \to RCOOH}\), \(\mathrm{R_2C{=} \to R_2CO}\)); side chain with benzylic H \(\to\) --COOH & \ref{sec:hydro-electrophilic-aromatic-substitution} \\
+\(\mathrm{O_3}\), then Zn/\(\mathrm{H_2O}\) & C=C \(\to\) two C=O (ozonolysis) & \ref{sec:hydro-other-addition-reactions} \\
+\(\mathrm{CrO_2Cl_2}\) in \(\mathrm{CS_2}\), then \(\mathrm{H_3O^+}\) & toluene \(\to\) benzaldehyde (\'Etard) & \ref{sec:carbonyl-preparation-aldehydes-ketones} \\
+Tollens' reagent (\(\mathrm{[Ag(NH_3)_2]^+}\)) & aldehyde \(\to\) carboxylate + silver mirror & \ref{sec:carbonyl-oxidation-tests-distinguish} \\
+Fehling's or Benedict's solution (Cu\(^{2+}\)) & aliphatic aldehyde \(\to\) carboxylate + red \(\mathrm{Cu_2O}\) & \ref{sec:carbonyl-oxidation-tests-distinguish} \\
+\(\mathrm{I_2}\)/NaOH (NaOI) & \(\mathrm{CH_3CO{-}}\) or \(\mathrm{CH_3CH(OH){-}}\) \(\to\) \(\mathrm{RCOO^-}\) + \(\mathrm{CHI_3}\) (one carbon fewer) & \ref{sec:carbonyl-oxidation-tests-distinguish} \\
+\(\mathrm{Br_2}\)/NaOH & amide \(\to\) amine with one carbon fewer (Hofmann) & \ref{sec:amine-preparation-amines} \\
+\bottomrule
+\end{tabular}
+\label{tab:roadmap-oxidising}
+\end{tablebox}
+
+\begin{tablebox}{Acids, bases and nucleophiles for aliphatic chemistry}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}@{}}\toprule
+Reagent & What it does (substrate \(\to\) product) & Where \\
+\midrule
+\(\mathrm{X_2}\), light & alkane \(\to\) RX (free radical); toluene \(\to\) benzyl chloride & \ref{sec:hydro-free-radical-halogenation} \\
+HX; HBr + peroxide & alkene \(\to\) Markovnikov RX; HBr + peroxide: anti-Markovnikov RBr & \ref{sec:hydro-electrophilic-addition-master} \\
+\(\mathrm{Br_2}\) in \(\mathrm{CCl_4}\) or water & alkene or alkyne \(\to\) dibromide (\emph{anti}); test for unsaturation & \ref{sec:hydro-other-addition-reactions} \\
+dil.\ \(\mathrm{H_2SO_4}\) (\(\mathrm{H_2O/H^+}\)) & alkene \(\to\) Markovnikov alcohol & \ref{sec:hydro-other-addition-reactions} \\
+\(\mathrm{B_2H_6}\), then \(\mathrm{H_2O_2/OH^-}\) & alkene \(\to\) anti-Markovnikov alcohol, no rearrangement & \chref{ch:alcohols} \\
+\(\mathrm{Hg^{2+}}\)/dil.\ \(\mathrm{H_2SO_4}\), 333 K & alkyne \(\to\) ketone (ethyne \(\to\) ethanal) & \ref{sec:hydro-addition-reactions-alkynes} \\
+conc.\ \(\mathrm{H_2SO_4}\), 443 K; 413 K & alcohol \(\to\) alkene; at 413 K with excess ethanol \(\to\) ethoxyethane & \ref{sec:alc-preparation-ethers} \\
+\(\mathrm{SOCl_2}\), \(\mathrm{PCl_5}\), \(\mathrm{PCl_3}\) & ROH \(\to\) RCl; RCOOH \(\to\) RCOCl & \ref{sec:halo-preparation} \\
+HCl/\(\mathrm{ZnCl_2}\) (Lucas reagent) & ROH \(\to\) RCl; turbidity test for 1°, 2°, 3° & \ref{sec:halo-preparation} \\
+NaI in dry acetone; AgF & RCl/RBr \(\to\) RI (Finkelstein); \(\to\) RF (Swarts) & \ref{sec:halo-preparation} \\
+aqueous KOH; alcoholic KOH & RX \(\to\) ROH (substitution); RX \(\to\) alkene (elimination) & \ref{sec:halo-elimination-substitution-elimination} \\
+KCN; AgCN & RX \(\to\) RCN (nitrile); RX \(\to\) RNC (isocyanide) & \ref{sec:halo-nucleophiles-products-they} \\
+\(\mathrm{KNO_2}\); \(\mathrm{AgNO_2}\) & RX \(\to\) R--ONO (nitrite); RX \(\to\) \(\mathrm{RNO_2}\) (nitroalkane) & \ref{sec:halo-nucleophiles-products-they} \\
+\(\mathrm{NaNH_2}\) & vinyl halide \(\to\) alkyne; terminal alkyne \(\to\) acetylide & \ref{sec:hydro-structure-preparation-acidity} \\
+Na metal & ROH \(\to\) \(\mathrm{RO^-Na^+}\) + \(\mathrm{H_2}\); 2RX \(\to\) R--R (Wurtz, dry ether) & \ref{sec:hydro-structure-sources-preparation} \\
+Mg, dry ether & RX \(\to\) RMgX (Grignard) & \ref{sec:halo-reactions-metals-grignard} \\
+NaOH + CaO (soda lime), heat & RCOONa \(\to\) RH (one carbon fewer) & \ref{sec:acid-reactions-cooh-group} \\
+hot HI & ether \(\to\) RI + R\('\)OH (aryl alkyl ether \(\to\) ArOH + RI) & \ref{sec:alc-reactions-ethers} \\
+dil.\ NaOH; conc.\ NaOH & aldehyde or ketone with α-H \(\to\) aldol; aldehyde without α-H \(\to\) Cannizzaro & \ref{sec:carbonyl-aldol-reaction} \\
+\(\mathrm{X_2}\)/red P & \(\mathrm{RCH_2COOH}\) \(\to\) α-halo acid (HVZ) & \ref{sec:acid-substitution-carbon-ring} \\
+R\('\)OH/conc.\ \(\mathrm{H_2SO_4}\); \(\mathrm{NH_3}\), heat & RCOOH \(\to\) ester; RCOOH \(\to\) amide & \ref{sec:acid-reactions-involving-oh} \\
+\(\mathrm{NH_2OH}\), \(\mathrm{NH_2NH_2}\), 2,4-DNP, semicarbazide & C=O \(\to\) oxime, hydrazone, 2,4-DNP-hydrazone, semicarbazone & \ref{sec:carbonyl-addition-elimination-ammonia} \\
+\bottomrule
+\end{tabular}
+\label{tab:roadmap-substitution}
+\end{tablebox}
+
+\begin{tablebox}{Reagents for aromatic and nitrogen chemistry}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}@{}}\toprule
+Reagent & What it does (substrate \(\to\) product) & Where \\
+\midrule
+conc.\ \(\mathrm{HNO_3}\) + conc.\ \(\mathrm{H_2SO_4}\) & ArH \(\to\) \(\mathrm{ArNO_2}\) (electrophile \(\mathrm{NO_2^+}\)) & \ref{sec:hydro-electrophilic-aromatic-substitution} \\
+\(\mathrm{X_2}\) + \(\mathrm{FeX_3}\) or \(\mathrm{AlCl_3}\), dark & ArH \(\to\) ArX & \ref{sec:hydro-electrophilic-aromatic-substitution} \\
+oleum (fuming \(\mathrm{H_2SO_4}\)) & ArH \(\to\) \(\mathrm{ArSO_3H}\) (reversible) & \ref{sec:hydro-electrophilic-aromatic-substitution} \\
+RCl or RCOCl + anhydrous \(\mathrm{AlCl_3}\) & ArH \(\to\) ArR or ArCOR (Friedel--Crafts) & \ref{sec:hydro-electrophilic-aromatic-substitution} \\
+CO + HCl, \(\mathrm{AlCl_3}\)/CuCl & benzene \(\to\) benzaldehyde (Gattermann--Koch) & \ref{sec:carbonyl-preparation-aldehydes-ketones} \\
+bromine water & phenol \(\to\) 2,4,6-tribromophenol; aniline \(\to\) 2,4,6-tribromoaniline (white) & \ref{sec:hydro-directive-influence-substituents} \\
+NaOH, 623 K, 300 atm & chlorobenzene \(\to\) phenol (Dow) & \ref{sec:alc-preparation-phenol} \\
+NaOH; then \(\mathrm{CO_2}\), 400 K, 4--7 atm & phenol \(\to\) salicylic acid (Kolbe) & \ref{sec:alc-reactions-phenol} \\
+\(\mathrm{CHCl_3}\) + aqueous NaOH, 340 K & phenol \(\to\) salicylaldehyde (Reimer--Tiemann) & \ref{sec:alc-reactions-phenol} \\
+\(\mathrm{CHCl_3}\) + alcoholic KOH & 1° amine \(\to\) isocyanide (carbylamine test) & \ref{sec:amine-reactions-amines} \\
+\((\mathrm{CH_3CO})_2\mathrm{O}\) or \(\mathrm{CH_3COCl}\) & \(\mathrm{ArNH_2 \to ArNHCOCH_3}\) (protects and tames --\(\mathrm{NH_2}\)) & \ref{sec:amine-electrophilic-substitution-aniline} \\
+\(\mathrm{C_6H_5SO_2Cl}\) (Hinsberg's reagent) & 1° and 2° amines \(\to\) sulphonamides; distinguishes 1°, 2°, 3° & \ref{sec:amine-reactions-amines} \\
+phthalimide + KOH, then RX, then hydrolysis & RX \(\to\) pure \(\mathrm{RNH_2}\) (Gabriel) & \ref{sec:amine-preparation-amines} \\
+\(\mathrm{NH_3}\) (excess) & RX \(\to\) amines (mixture of 1°, 2°, 3°, quaternary salt) & \ref{sec:amine-preparation-amines} \\
+\(\mathrm{NaNO_2}\)/HCl, 273--278 K & \(\mathrm{ArNH_2 \to ArN_2^+}\) (diazotisation); \(\mathrm{RNH_2 \to ROH + N_2}\) & \ref{sec:amine-preparation-stability} \\
+CuCl/HCl, CuBr/HBr; Cu/HX; CuCN/KCN; KI; \(\mathrm{HBF_4}\), heat & \(\mathrm{ArN_2^+}\) \(\to\) ArCl, ArBr (Sandmeyer; Gattermann); ArCN; ArI; ArF (Balz--Schiemann) & \ref{sec:amine-reactions-replacing-diazo} \\
+\(\mathrm{H_2O}\), warm & \(\mathrm{ArN_2^+ \to ArOH}\) & \ref{sec:amine-reactions-replacing-diazo} \\
+phenol (mildly alkaline) or aniline (mildly acidic), 273 K & \(\mathrm{ArN_2^+}\) \(\to\) azo dye, coupling \emph{para} & \ref{sec:amine-coupling-reactions-azo} \\
+\bottomrule
+\end{tabular}
+\label{tab:roadmap-aromatic-reagents}
+\end{tablebox}
+
+\begin{notepanel}
+Several reagents appear twice because the conditions, not the reagent, decide the product, and questions are
+set on exactly these pairs: aqueous KOH substitutes but alcoholic KOH eliminates; concentrated
+\(\mathrm{H_2SO_4}\) gives the ether at 413 K but the alkene at 443 K; dilute NaOH gives the aldol but
+concentrated NaOH the Cannizzaro products; \(\mathrm{CHCl_3}\) with aqueous NaOH and phenol gives the
+Reimer--Tiemann aldehyde, with alcoholic KOH and a primary amine the isocyanide; bromine water brominates
+phenol at all three activated positions, while bromine in \(\mathrm{CS_2}\) at low temperature gives mainly
+4-bromophenol.
+\end{notepanel}
 
 \subsection{Named reactions}\label{sec:roadmap-named-reactions}
 
-\begin{center}\small
-\begin{tabular}{@{}lll@{}}\toprule
-Named reaction & Transformation & Chapter \\
+A named reaction is simply a reaction important enough, or old enough, to carry its discoverer's name.
+Examinations name them because the name is a compact way of asking for the reagents and the product. They are
+grouped here by the chapter that explains them (Tables~\ref{tab:roadmap-named-hydro}
+to~\ref{tab:roadmap-named-amine}); a few tests that carry names are included because they are asked in the
+same way.
+
+\begin{tablebox}{Named reactions of hydrocarbons and halogen compounds}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}@{}}\toprule
+Name & Transformation & Where \\
 \midrule
-Wurtz & 2RX + 2Na → R--R & 5, 6 \\
-Wurtz--Fittig / Fittig & ArX + RX + Na → Ar--R / ArX + Na → Ar--Ar & 6 \\
-Kolbe electrolysis & 2RCOO\(^-\) → R--R + 2\(\mathrm{CO_2}\) & 5 \\
-Sabatier--Senderens & alkene + \(\mathrm{H_2}\)/Ni → alkane & 5 \\
-Friedel--Crafts alkylation/acylation & ArH + RCl or RCOCl/\(\mathrm{AlCl_3}\) → ArR or ArCOR & 5 \\
-Kharasch (peroxide) effect & anti-Markovnikov HBr addition & 5 \\
-Finkelstein & RCl/RBr + NaI (acetone) → RI & 6 \\
-Swarts & RCl/RBr + AgF (etc.) → RF & 6 \\
-Sandmeyer / Gattermann & \(\mathrm{ArN_2^+}\) + CuX or Cu/HX → ArX & 6, 10 \\
-Balz--Schiemann & \(\mathrm{ArN_2^+BF_4^-}\), heat → ArF & 10 \\
-Dow process & chlorobenzene + NaOH, 623 K → phenol & 6, 7 \\
-Williamson synthesis & RO\(^-\) + \(\mathrm{R'X}\) → \(\mathrm{ROR'}\) & 7 \\
-Kolbe (Kolbe--Schmitt) & sodium phenoxide + \(\mathrm{CO_2}\) → salicylic acid & 7 \\
-Reimer--Tiemann & phenol + \(\mathrm{CHCl_3}\)/NaOH → salicylaldehyde & 7 \\
-Lucas test & ROH + HCl/\(\mathrm{ZnCl_2}\): turbidity, 3° \textgreater{} 2° \textgreater{} 1° & 7 \\
-Rosenmund & RCOCl + \(\mathrm{H_2}\)/Pd--\(\mathrm{BaSO_4}\) → RCHO & 8 \\
-Stephen & RCN + \(\mathrm{SnCl_2}\)/HCl, \(\mathrm{H_3O^+}\) → RCHO & 8 \\
-Étard & toluene + \(\mathrm{CrO_2Cl_2}\) → benzaldehyde & 8 \\
-Gattermann--Koch & benzene + CO + HCl → benzaldehyde & 8 \\
-Clemmensen / Wolff--Kishner & C=O → \(\mathrm{CH_2}\) (acid / base) & 8 \\
-Aldol / Claisen--Schmidt & enolate + carbonyl → β-hydroxy carbonyl → enone & 8 \\
-Cannizzaro & 2RCHO (no α-H) + conc. NaOH → RCOO\(^-\) + \(\mathrm{RCH_2OH}\) & 8 \\
-Haloform (iodoform) & \(\mathrm{RCOCH_3}\) + \(\mathrm{I_2}\)/NaOH → RCOO\(^-\) + \(\mathrm{CHI_3}\) & 8 \\
-Hell--Volhard--Zelinsky & RCH\(_2\)COOH + \(\mathrm{X_2}\)/P → RCHXCOOH & 9 \\
-Gabriel phthalimide & phthalimide + RX → \(\mathrm{RNH_2}\) & 10 \\
-Hofmann bromamide & \(\mathrm{RCONH_2}\) + \(\mathrm{Br_2}\)/NaOH → \(\mathrm{RNH_2}\) (−1 C) & 10 \\
-Carbylamine & \(\mathrm{RNH_2}\) + \(\mathrm{CHCl_3}\)/KOH → RNC (foul smell) & 10 \\
-Hinsberg test & amine + \(\mathrm{C_6H_5SO_2Cl}\): distinguishes 1°, 2°, 3° & 10 \\
-Diazo coupling & \(\mathrm{ArN_2^+}\) + phenol/amine → azo dye & 10 \\
+Wurtz & \(\mathrm{2RX + 2Na \xrightarrow{dry\ ether} R{-}R + 2NaX}\) & \ref{sec:hydro-structure-sources-preparation} \\
+Kolbe electrolysis & \(\mathrm{2RCOO^- \to R{-}R + 2CO_2 + 2e^-}\) (at the anode) & \ref{sec:hydro-structure-sources-preparation} \\
+Sabatier--Senderens & alkene + \(\mathrm{H_2}\) over Ni, 523--573 K \(\to\) alkane & \ref{sec:hydro-structure-sources-preparation} \\
+Kharasch (peroxide) effect & HBr + alkene with peroxide \(\to\) anti-Markovnikov bromide (HBr only) & \ref{sec:hydro-electrophilic-addition-master} \\
+Friedel--Crafts alkylation, acylation & ArH + RCl or RCOCl, anhydrous \(\mathrm{AlCl_3}\) \(\to\) ArR or ArCOR & \ref{sec:hydro-electrophilic-aromatic-substitution} \\
+Finkelstein & RCl or RBr + NaI in dry acetone \(\to\) RI (NaCl, NaBr precipitate) & \ref{sec:halo-preparation} \\
+Swarts & RCl or RBr + AgF (or \(\mathrm{Hg_2F_2}\), \(\mathrm{CoF_2}\), \(\mathrm{SbF_3}\)) \(\to\) RF & \ref{sec:halo-preparation} \\
+Wurtz--Fittig; Fittig & ArX + RX + 2Na \(\to\) ArR; 2ArX + 2Na \(\to\) Ar--Ar & \ref{sec:halo-other-reactions-haloarenes} \\
+Dow process & chlorobenzene + NaOH, 623 K, 300 atm, then \(\mathrm{H_3O^+}\) \(\to\) phenol & \ref{sec:halo-other-reactions-haloarenes} \\
 \bottomrule
 \end{tabular}
-\end{center}
+\label{tab:roadmap-named-hydro}
+\end{tablebox}
+
+\begin{tablebox}{Named reactions of alcohols, phenols and ethers}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}@{}}\toprule
+Name & Transformation & Where \\
+\midrule
+Lucas test & ROH + conc.\ HCl/\(\mathrm{ZnCl_2}\): turbidity at once (3°), in about 5 min (2°), not at room temperature (1°) & \chref{ch:alcohols} \\
+Williamson synthesis & \(\mathrm{RO^-Na^+ + R'X \to ROR' + NaX}\) (R\('\)X primary) & \ref{sec:alc-preparation-ethers} \\
+Kolbe (Kolbe--Schmitt) & sodium phenoxide + \(\mathrm{CO_2}\), 400 K, 4--7 atm, then \(\mathrm{H_3O^+}\) \(\to\) salicylic acid & \ref{sec:alc-reactions-phenol} \\
+Reimer--Tiemann & phenol + \(\mathrm{CHCl_3}\) + aqueous NaOH, 340 K, then \(\mathrm{H_3O^+}\) \(\to\) salicylaldehyde & \ref{sec:alc-reactions-phenol} \\
+\bottomrule
+\end{tabular}
+\label{tab:roadmap-named-alc}
+\end{tablebox}
+
+\begin{tablebox}{Named reactions of carbonyl compounds and acids}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}@{}}\toprule
+Name & Transformation & Where \\
+\midrule
+Rosenmund & \(\mathrm{RCOCl + H_2 \xrightarrow{Pd{-}BaSO_4} RCHO + HCl}\) & \ref{sec:carbonyl-preparation-aldehydes-ketones} \\
+Stephen & \(\mathrm{RCN \xrightarrow{SnCl_2,\ HCl} RCH{=}NH \xrightarrow{H_3O^+} RCHO}\) & \ref{sec:carbonyl-preparation-aldehydes-ketones} \\
+\'Etard & toluene + \(\mathrm{CrO_2Cl_2}\) in \(\mathrm{CS_2}\), then \(\mathrm{H_3O^+}\) \(\to\) benzaldehyde & \ref{sec:carbonyl-preparation-aldehydes-ketones} \\
+Gattermann--Koch & benzene + CO + HCl, anhydrous \(\mathrm{AlCl_3}\)/CuCl \(\to\) benzaldehyde & \ref{sec:carbonyl-preparation-aldehydes-ketones} \\
+Clemmensen; Wolff--Kishner & \(\mathrm{{>}C{=}O \to {>}CH_2}\) with Zn--Hg/conc.\ HCl; with \(\mathrm{NH_2NH_2}\), then KOH/glycol & \ref{sec:carbonyl-reduction} \\
+Aldol; Claisen--Schmidt & 2 molecules with α-H, dil.\ NaOH \(\to\) β-hydroxy carbonyl \(\to\) (heat) α,β-unsaturated carbonyl; crossed with an aromatic aldehyde (no α-H) & \ref{sec:carbonyl-aldol-reaction} \\
+Cannizzaro & 2RCHO (no α-H) + conc.\ NaOH \(\to\) \(\mathrm{RCOO^-}\) + \(\mathrm{RCH_2OH}\) & \ref{sec:carbonyl-cannizzaro-reaction} \\
+Haloform (iodoform) & \(\mathrm{RCOCH_3 + 3I_2 + 4NaOH}\) \(\mathrm{{}\to RCOONa + CHI_3 + 3NaI + 3H_2O}\) & \ref{sec:carbonyl-oxidation-tests-distinguish} \\
+Hell--Volhard--Zelinsky & \(\mathrm{RCH_2COOH \xrightarrow{X_2/red\ P;\ H_2O} RCHXCOOH}\) & \ref{sec:acid-substitution-carbon-ring} \\
+\bottomrule
+\end{tabular}
+\label{tab:roadmap-named-carbonyl}
+\end{tablebox}
+
+\begin{tablebox}{Named reactions of amines and diazonium salts}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}@{}}\toprule
+Name & Transformation & Where \\
+\midrule
+Gabriel phthalimide & phthalimide + KOH \(\to\) anion; + RX \(\to\) \emph{N}-alkylphthalimide; hydrolysis \(\to\) \(\mathrm{RNH_2}\) (no aryl amines) & \ref{sec:amine-preparation-amines} \\
+Hofmann bromamide & \(\mathrm{RCONH_2 + Br_2 + 4NaOH}\) \(\mathrm{{}\to RNH_2 + Na_2CO_3 + 2NaBr + 2H_2O}\) (one carbon fewer) & \ref{sec:amine-preparation-amines} \\
+Mendius & \(\mathrm{RCN \xrightarrow{Na/C_2H_5OH} RCH_2NH_2}\) & \ref{sec:amine-preparation-amines} \\
+Carbylamine test & \(\mathrm{RNH_2 + CHCl_3 + 3KOH \to RNC + 3KCl + 3H_2O}\) (1° amines only; foul smell) & \ref{sec:amine-reactions-amines} \\
+Hinsberg test & amine + \(\mathrm{C_6H_5SO_2Cl}\), then KOH: 1° gives a sulphonamide soluble in alkali, 2° one insoluble in alkali, 3° no reaction & \ref{sec:amine-reactions-amines} \\
+Sandmeyer; Gattermann & \(\mathrm{ArN_2^+}\) + CuCl/HCl or CuBr/HBr (Sandmeyer), or Cu powder/HX (Gattermann) \(\to\) ArX & \ref{sec:amine-reactions-replacing-diazo} \\
+Balz--Schiemann & \(\mathrm{ArN_2^+ \xrightarrow{HBF_4} ArN_2^+BF_4^- \xrightarrow{heat} ArF + N_2 + BF_3}\) & \ref{sec:amine-reactions-replacing-diazo} \\
+Diazo coupling & \(\mathrm{ArN_2^+}\) + phenol (alkaline) or aniline (weakly acidic), 273 K \(\to\) \emph{para} azo dye & \ref{sec:amine-coupling-reactions-azo} \\
+\bottomrule
+\end{tabular}
+\label{tab:roadmap-named-amine}
+\end{tablebox}
 
 \section{Practical Organic Chemistry}\label{sec:roadmap-part-practical-organic-chemistry}
 
+Before spectroscopy, every organic compound was identified by chemical tests: a colour, a precipitate, a gas
+or a smell. The JEE Main and NEET syllabi (2024) keep this as the unit \emph{Principles Related to Practical
+Chemistry}: detection of the extra elements (N, S, halogens), detection of the hydroxyl (alcoholic and
+phenolic), carbonyl (aldehyde and ketone), carboxyl and amino groups, and the chemistry of four
+preparations; the CBSE Class 12 practical course adds tests for carbohydrates, fats and proteins. Every test is
+a reaction chosen because its result can be \emph{seen}, and the question an examiner asks is always the
+chemistry behind the observation.
+
 \subsection{Tests for functional groups}\label{sec:roadmap-tests-functional-groups}
 
-Before spectroscopy, every functional group was identified by a characteristic colour change, precipitate or
-smell --- and these tests are still part of the JEE Main and NEET syllabi (\emph{Principles Related to
-Practical Chemistry}). Each is a reaction from an earlier chapter, chosen because its result can be seen.
+The first step with an unknown is to find which elements it contains, by Lassaigne's sodium fusion test
+(\chref{ch:purification}, Section~\ref{sec:purif-lassaigne-s-test}): the organic nitrogen, sulphur and halogen
+are converted into NaCN, \(\mathrm{Na_2S}\) and NaX, which are then detected as Prussian blue, a violet
+colour with sodium nitroprusside or black PbS, and a precipitate with \(\mathrm{AgNO_3}\). Knowing the
+elements narrows the functional group. The tests for the groups themselves are collected in
+Tables~\ref{tab:roadmap-tests-hydro} to~\ref{tab:roadmap-tests-bio}.
 
-\begin{center}\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}@{}}\toprule
-Group & Test and reagent & Positive result & Chemistry (chapter) \\
+\begin{tablebox}{Tests for hydrocarbons, alcohols and phenols}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}@{}}\toprule
+Group & Test and reagent & Positive result & Chemistry (where) \\
 \midrule
-C=C, C\(\equiv\)C & bromine water, or \(\mathrm{Br_2}\) in \(\mathrm{CCl_4}\) & red-brown colour discharged & addition (5) \\
-C=C, C\(\equiv\)C & Baeyer's reagent (cold dil. alkaline \(\mathrm{KMnO_4}\)) & purple → colourless, brown \(\mathrm{MnO_2}\) & syn-dihydroxylation (5) \\
-terminal C\(\equiv\)C--H & ammoniacal \(\mathrm{AgNO_3}\) or \(\mathrm{Cu_2Cl_2}\) & white or red-brown precipitate & acetylide formation (5) \\
-alcohol --OH & sodium metal & effervescence (\(\mathrm{H_2}\)) & O--H acidity (7) \\
-alcohol --OH & ceric ammonium nitrate & yellow → red & complex formation \\
-1°, 2°, 3° alcohol & Lucas reagent (HCl/\(\mathrm{ZnCl_2}\)) & turbidity: 3° at once, 2° in \textasciitilde5 min, 1° none & S\textsubscript{N}1 (7) \\
-phenol & neutral \(\mathrm{FeCl_3}\) & violet (blue, green) colour & iron phenoxide complex (7) \\
-phenol & bromine water & white precipitate & 2,4,6-tribromophenol (7) \\
-aldehyde & Schiff's reagent & pink-magenta colour & addition to C=O \\
-aldehyde & Tollens' reagent, warm & silver mirror & oxidation (8) \\
-aliphatic aldehyde & Fehling's or Benedict's solution & red-brown \(\mathrm{Cu_2O}\) & oxidation (8) \\
-aldehyde or ketone & 2,4-dinitrophenyl-hydrazine & orange-red precipitate & condensation (8) \\
-methyl ketone & sodium nitroprusside + NaOH & red colour & enolate complex \\
-\(\mathrm{CH_3CO{-}}\), \(\mathrm{CH_3CH(OH){-}}\) & \(\mathrm{I_2}\) + NaOH (iodoform) & yellow precipitate, antiseptic smell & haloform (8) \\
-carboxylic acid & \(\mathrm{NaHCO_3}\) solution & brisk effervescence (\(\mathrm{CO_2}\)) & acidity (9) \\
-carboxylic acid & ethanol + conc. \(\mathrm{H_2SO_4}\), warm & fruity smell & esterification (9) \\
-amide & warm with NaOH & \(\mathrm{NH_3}\) (moist red litmus → blue) & hydrolysis (9) \\
-1° amine & \(\mathrm{CHCl_3}\) + alcoholic KOH, warm & foul smell (isocyanide) & carbylamine (10) \\
-1° aromatic amine & \(\mathrm{NaNO_2}\)/HCl, 273 K, then alkaline 2-naphthol & orange-red dye & diazotisation and coupling (10) \\
-1°, 2°, 3° amine & Hinsberg's reagent, then KOH & 1°: dissolves; 2°: insoluble; 3°: no reaction & sulphonamides (10) \\
-carbohydrate & Molisch's reagent (α-naphthol, then conc. \(\mathrm{H_2SO_4}\)) & violet ring at the junction & furfural condensation \\
-starch & iodine solution & blue-black & amylose--iodine complex (11) \\
-protein & biuret test (NaOH + dilute \(\mathrm{CuSO_4}\)) & violet & Cu(II)--peptide complex (11) \\
-protein, amino acid & ninhydrin, warm & blue-violet & reaction with --NH\(_2\) \\
-protein with aromatic rings & conc. \(\mathrm{HNO_3}\) (xanthoproteic) & yellow, orange with \(\mathrm{NH_3}\) & ring nitration \\
+C=C, C\(\equiv\)C & bromine water, or \(\mathrm{Br_2}\) in \(\mathrm{CCl_4}\) & red-brown colour discharged & \emph{anti} addition (\ref{sec:hydro-other-addition-reactions}) \\
+C=C, C\(\equiv\)C & Baeyer's reagent (cold dil.\ alkaline \(\mathrm{KMnO_4}\)) & purple colour discharged, brown \(\mathrm{MnO_2}\) & \emph{syn} dihydroxylation (\ref{sec:hydro-other-addition-reactions}) \\
+terminal C\(\equiv\)C--H & ammoniacal \(\mathrm{AgNO_3}\); ammoniacal \(\mathrm{Cu_2Cl_2}\) & white precipitate; red-brown precipitate & metal acetylide (\ref{sec:hydro-structure-preparation-acidity}) \\
+alcohol --OH & sodium metal (dry sample) & effervescence (\(\mathrm{H_2}\)) & O--H acidity (\chref{ch:alcohols}) \\
+alcohol --OH & ceric ammonium nitrate & yellow \(\to\) red & Ce(IV)--alkoxide complex (below) \\
+1°, 2°, 3° alcohol & Lucas reagent (conc.\ HCl/\(\mathrm{ZnCl_2}\)) & turbidity at once (3°), in about 5 min (2°), none at room temperature (1°) & S\textsubscript{N}1 via the carbocation (\chref{ch:alcohols}) \\
+\(\mathrm{CH_3CH(OH){-}}\) & \(\mathrm{I_2}\) + NaOH (iodoform) & yellow \(\mathrm{CHI_3}\), antiseptic smell & oxidation, then haloform (\ref{sec:carbonyl-oxidation-tests-distinguish}) \\
+phenol & neutral \(\mathrm{FeCl_3}\) solution & violet (sometimes blue or green) & iron--phenoxide complex (\ref{sec:alc-reactions-phenol}) \\
+phenol & bromine water & white precipitate & 2,4,6-tribromophenol (\ref{sec:alc-reactions-phenol}) \\
 \bottomrule
 \end{tabular}
-\end{center}
+\label{tab:roadmap-tests-hydro}
+\end{tablebox}
+
+\begin{tablebox}{Tests for carbonyl compounds, acids and amides}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}@{}}\toprule
+Group & Test and reagent & Positive result & Chemistry (where) \\
+\midrule
+aldehyde or ketone & 2,4-dinitrophenylhydrazine (2,4-DNP, Brady's reagent) & orange-red (or yellow) precipitate & condensation to the hydrazone (\ref{sec:carbonyl-addition-elimination-ammonia}) \\
+aldehyde & Tollens' reagent, warm & silver mirror & oxidation of RCHO (\ref{sec:carbonyl-oxidation-tests-distinguish}) \\
+aliphatic aldehyde & Fehling's or Benedict's solution, warm & red-brown precipitate of \(\mathrm{Cu_2O}\) & oxidation of RCHO (\ref{sec:carbonyl-oxidation-tests-distinguish}) \\
+aldehyde & Schiff's reagent & pink-magenta colour restored & aldehyde adds to the decolourised dye (below) \\
+methyl ketone & sodium nitroprusside + NaOH & red colour & enolate--nitroprusside complex (below) \\
+\(\mathrm{CH_3CO{-}}\) & \(\mathrm{I_2}\) + NaOH (iodoform) & yellow \(\mathrm{CHI_3}\), antiseptic smell & haloform (\ref{sec:carbonyl-oxidation-tests-distinguish}) \\
+carboxylic acid & aqueous \(\mathrm{NaHCO_3}\) & brisk effervescence (\(\mathrm{CO_2}\)) & acid stronger than \(\mathrm{H_2CO_3}\) (\ref{sec:acid-acidity}) \\
+carboxylic acid & ethanol + conc.\ \(\mathrm{H_2SO_4}\), warm & fruity smell & esterification (\ref{sec:acid-reactions-involving-oh}) \\
+amide (\(\mathrm{RCONH_2}\)) & warm with NaOH & \(\mathrm{NH_3}\): moist red litmus turns blue & hydrolysis (\ref{sec:acid-reactions-individual-derivatives}) \\
+\bottomrule
+\end{tabular}
+\label{tab:roadmap-tests-carbonyl}
+\end{tablebox}
+
+\begin{tablebox}{Tests for amines}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}@{}}\toprule
+Group & Test and reagent & Positive result & Chemistry (where) \\
+\midrule
+any amine & dilute HCl & dissolves (the salt \(\mathrm{RNH_3^+Cl^-}\)) & basicity (\ref{sec:amine-basicity}) \\
+1° amine & \(\mathrm{CHCl_3}\) + alcoholic KOH, warm & foul smell of isocyanide & carbylamine reaction (\ref{sec:amine-reactions-amines}) \\
+1° aromatic amine & \(\mathrm{NaNO_2}\)/HCl, 273--278 K, then alkaline 2-naphthol & orange-red dye & diazotisation and coupling (\ref{sec:amine-coupling-reactions-azo}) \\
+1°, 2°, 3° amine & Hinsberg's reagent, then KOH & 1°: precipitate dissolves in KOH; 2°: precipitate insoluble in KOH; 3°: no reaction & sulphonamides (\ref{sec:amine-reactions-amines}) \\
+\bottomrule
+\end{tabular}
+\label{tab:roadmap-tests-amine}
+\end{tablebox}
+
+\begin{tablebox}{Tests for carbohydrates, proteins and fats}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}@{}}\toprule
+Group & Test and reagent & Positive result & Chemistry (where) \\
+\midrule
+any carbohydrate & Molisch's reagent (α-naphthol in ethanol), then conc.\ \(\mathrm{H_2SO_4}\) down the side & violet ring at the junction of the layers & furfural condensation (below) \\
+reducing sugar & Tollens', Fehling's or Benedict's & silver mirror; red \(\mathrm{Cu_2O}\) & free aldehyde or α-hydroxy ketone (\ref{sec:bio-classification}) \\
+starch & iodine solution & blue-black & iodine in the amylose helix (\ref{sec:bio-polysaccharides}) \\
+protein & biuret test (NaOH + dilute \(\mathrm{CuSO_4}\)) & violet & Cu(II)--peptide complex (below) \\
+protein, amino acid & ninhydrin, warm & blue-violet & reaction with free --\(\mathrm{NH_2}\) (below) \\
+protein with aromatic rings & conc.\ \(\mathrm{HNO_3}\), warm (xanthoproteic) & yellow; orange with \(\mathrm{NH_3}\) & ring nitration (below) \\
+fat or oil & heat with solid \(\mathrm{KHSO_4}\) (acrolein test) & pungent smell of propenal & glycerol dehydrated (below) \\
+\bottomrule
+\end{tabular}
+\label{tab:roadmap-tests-bio}
+\end{tablebox}
+
+\subsubsection{The chemistry of the tests met for the first time here}
+
+Most rows of the tables point back to a section. The following tests were not explained earlier, so here is
+the chemistry behind each observation.
+
+\begin{itemize}
+\item \textbf{Ceric ammonium nitrate}, \(\mathrm{(NH_4)_2[Ce(NO_3)_6]}\), is yellow. An alcohol replaces one
+nitrate on the cerium(IV) ion, \(\mathrm{[Ce(NO_3)_6]^{2-} + ROH \to [Ce(OR)(NO_3)_5]^{2-} + HNO_3}\), and the
+alkoxide complex is red. Phenols give a brown or greenish precipitate instead, so the test separates the two
+kinds of --OH.
+\item \textbf{Schiff's reagent} is the magenta dye rosaniline hydrochloride, decolourised by sulphur dioxide,
+which adds to the dye and breaks its conjugated (coloured) system. An aldehyde reacts with this colourless
+adduct and a coloured, conjugated dye is formed again: pink-magenta. Ketones react far more slowly and
+generally give no colour. (Glucose, whose aldehyde group is tied up in the ring, does not restore the colour,
+which was one of the clues to its cyclic structure, \chref{ch:biomolecules}.)
+\item \textbf{Sodium nitroprusside}, \(\mathrm{Na_2[Fe(CN)_5NO]}\), with NaOH gives a red colour with methyl
+ketones such as propanone: the alkali forms the enolate (\chref{ch:carbonyl},
+Section~\ref{sec:carbonyl-acidity-hydrogens}), which reacts with the nitrosyl ligand to give a coloured
+complex.
+\item \textbf{Molisch's test.} Concentrated sulphuric acid dehydrates any carbohydrate (a free sugar, or one
+released by hydrolysis of a di- or polysaccharide) to furfural (from pentoses) or 5-hydroxy\-methyl\-furfural
+(from hexoses). These aldehydes condense with α-naphthol to a violet dye, which forms where the dense acid
+layer meets the aqueous layer.
+\item \textbf{Biuret test.} In alkaline solution, Cu\(^{2+}\) binds to the nitrogen atoms of neighbouring
+peptide bonds and forms a violet complex; at least two peptide bonds are needed, so amino acids and dipeptides
+give no violet colour. The test is named after biuret, \(\mathrm{H_2NCONHCONH_2}\), the smallest molecule that
+gives it.
+\item \textbf{Ninhydrin} reacts with the free α-amino group of an amino acid (and with the free amino ends of
+peptides), releasing \(\mathrm{CO_2}\) and an aldehyde and forming a blue-violet dye, Ruhemann's purple. It is
+used to show up amino acids on chromatograms (\chref{ch:purification}).
+\item \textbf{Xanthoproteic test.} Warm concentrated nitric acid nitrates the benzene rings of tyrosine and
+tryptophan in the protein; the nitro compounds are yellow (the yellow stain that nitric acid leaves on skin),
+and turn orange in alkali, which deprotonates the phenolic --OH.
+\item \textbf{Acrolein test.} Heated with a dehydrating agent such as \(\mathrm{KHSO_4}\), the glycerol part of a
+fat loses two molecules of water to give propenal (acrolein), \(\mathrm{CH_2{=}CHCHO}\), which has a sharp,
+irritating smell.
+\end{itemize}
+
+\subsubsection{A scheme for an unknown compound}
+
+A sensible order of testing saves time and avoids false conclusions, because many reagents react with more
+than one group. Sodium, for example, liberates hydrogen from acids and phenols as well as alcohols, and
+bromine water is decolourised by phenols and anilines (by substitution) and by aldehydes (by oxidation) as
+well as by alkenes. Figure~\ref{fig:roadmap-test-scheme} therefore removes the acids, phenols and amines first,
+by their acid--base behaviour, then the carbonyl compounds by the 2,4-DNP test, and only then uses sodium and
+bromine water, when the groups that would interfere have already been ruled out.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{roadmap_test_scheme}
+\figcaption{fig:roadmap-test-scheme}{A scheme of tests for an unknown organic compound containing C, H, O and
+perhaps N. The general tests on the left are taken in order, and each ``no'' passes the compound to the next;
+each ``yes'' leads to the specific tests on the right. Acids, phenols and amines are removed first because they
+would also respond to the later tests (sodium, bromine water).}
+\end{figure}
 
 \begin{connection}
-
-A sensible order of testing saves time. Start with tests that sort compounds into large groups: solubility
-in water, NaOH, \(\mathrm{NaHCO_3}\) and dilute HCl (acids dissolve in base, amines in acid, phenols in NaOH
-but not \(\mathrm{NaHCO_3}\)); then the 2,4-DNP test (carbonyl or not); then the specific tests that
-distinguish within each group (Tollens', iodoform, \(\mathrm{FeCl_3}\), Lucas). This is exactly how forensic
-and quality-control laboratories proceed --- today with chromatography and spectroscopy in place of colour
-tests, but with the same logic.
-
+This is exactly how forensic and quality-control laboratories proceed: first tests that sort compounds into
+large groups, then tests that distinguish within each group. Today chromatography and spectroscopy have
+replaced most colour tests, but the logic, and the habit of checking every observation against the
+proposed structure, are the same.
 \end{connection}
+
+\begin{misconception}
+``A compound that decolourises bromine water contains C=C.'' Bromine water is decolourised by phenol and
+aniline, which are brominated on the ring (with a white precipitate), and by aldehydes, which are oxidised.
+Decolourisation shows only that something reacted with bromine; the white precipitate, or a positive
+Tollens' test, tells you that the reaction was not addition. In the same way, ``effervescence with sodium''
+proves an O--H or N--H only if acids and phenols have already been excluded and the sample is dry, since
+water itself liberates hydrogen.
+\end{misconception}
+
+\begin{exbox}{Four unlabelled bottles}\label{ex:roadmap-four-bottles}
+\textbf{Problem.} Four bottles contain propanal, propanone, propan-1-ol and propanoic acid, one in each. Give
+the shortest sequence of tests that identifies all four, with the observation for each.
+
+\textbf{Solution.} Follow Figure~\ref{fig:roadmap-test-scheme}. (1) Add aqueous \(\mathrm{NaHCO_3}\) to a little
+of each: only propanoic acid effervesces (\(\mathrm{CO_2}\)). (2) Add 2,4-DNP to the other three: propanal and
+propanone give orange precipitates; propan-1-ol gives none, so it is identified (and confirmed by
+\(\mathrm{H_2}\) with sodium, or by a red colour with ceric ammonium nitrate). (3) Warm the two carbonyl
+compounds with Tollens' reagent: propanal gives a silver mirror, propanone does not. Propanone can be
+confirmed by the iodoform test (yellow precipitate), which propanal, having no \(\mathrm{CH_3CO{-}}\) group,
+does not give. Three tests sort four compounds because each test removes one.
+\end{exbox}
 
 \subsection{Laboratory preparations in the syllabus}\label{sec:roadmap-laboratory-preparations-syllabus}
 
 Four organic preparations are named in the JEE Main practical syllabus. Each applies a reaction from the
-book under carefully chosen conditions.
+volume, under conditions chosen to make one product cleanly, and then purifies it by recrystallisation
+(\chref{ch:purification}, Section~\ref{sec:purif-crystallisation}).
 
 \begin{reactionbox}{Laboratory preparations}
-
 \begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\tightlist
-\item
-  \textbf{Acetanilide} (N-phenylethanamide): aniline is warmed with ethanoic anhydride (or with glacial
-  ethanoic acid and zinc dust, which prevents oxidation of aniline) and the mixture poured into cold water;
-  white crystals separate and are recrystallised from hot water.
-  \(\mathrm{C_6H_5NH_2 + (CH_3CO)_2O \to C_6H_5NHCOCH_3 + CH_3COOH}\). \emph{Chemistry}: nucleophilic acyl
-  substitution (\chref{ch:acids}).
-\item
-  \textbf{\emph{p}-Nitroacetanilide}: acetanilide dissolved in glacial ethanoic acid and concentrated
-  \(\mathrm{H_2SO_4}\) is nitrated with mixed acid, keeping the temperature low (below about 283 K) to
-  prevent dinitration; pouring onto ice precipitates pale yellow crystals. \emph{Chemistry}: the acetamido
-  group is a moderate \emph{o/p} director, and its bulk makes \emph{para} the major product
-  (\chref{ch:amines}).
-\item
-  \textbf{Aniline yellow} (\emph{p}-aminoazobenzene): benzenediazonium chloride, prepared from aniline with
-  \(\mathrm{NaNO_2}\)/HCl at 273--278 K, is added to a solution of aniline in dilute HCl; a yellow
-  precipitate forms. \emph{Chemistry}: diazotisation and azo coupling (\chref{ch:amines}).
-\item
-  \textbf{Iodoform}: ethanol or propanone is warmed with iodine (dissolved in KI solution) and sodium
-  hydroxide or sodium carbonate until the brown colour just disappears; yellow crystals of
-  \(\mathrm{CHI_3}\) (m.p. 392 K) separate on cooling. \emph{Chemistry}: oxidation and the haloform reaction
-  (\chref{ch:carbonyl}).
+\item \textbf{Acetanilide} (\emph{N}-phenylethanamide). Aniline is warmed with ethanoic anhydride, usually in
+glacial ethanoic acid, and the mixture is poured into ice-cold water; white crystals separate and are
+recrystallised from hot water.
+\(\mathrm{C_6H_5NH_2 + (CH_3CO)_2O \to C_6H_5NHCOCH_3 + CH_3COOH}\).
+\emph{Chemistry}: the nitrogen lone pair attacks a carbonyl carbon of the anhydride (nucleophilic acyl
+substitution, \chref{ch:acids}, Section~\ref{sec:acid-reactions-individual-derivatives}). In the older method
+with glacial ethanoic acid alone, which needs long heating, a little zinc dust is added to prevent oxidation
+of the aniline.
+\item \textbf{\emph{p}-Nitroacetanilide}. Acetanilide is dissolved in glacial ethanoic acid and concentrated
+\(\mathrm{H_2SO_4}\), and nitrated with a mixture of concentrated nitric and sulphuric acids added slowly,
+keeping the temperature below about 283 K to prevent dinitration and oxidation; pouring onto ice precipitates
+pale yellow crystals, recrystallised from ethanol (the \emph{ortho} isomer stays in solution).
+\emph{Chemistry}: the acetamido group is a moderate \emph{o/p} director, and its bulk makes \emph{para} the
+major product (\chref{ch:amines}, Section~\ref{sec:amine-electrophilic-substitution-aniline}). Hydrolysis
+then gives 4-nitroaniline (Example~\ref{ex:roadmap-order-steps}).
+\item \textbf{Aniline yellow} (\emph{p}-aminoazobenzene). Benzenediazonium chloride, prepared from aniline with
+\(\mathrm{NaNO_2}\)/HCl at 273--278 K, is added to a solution of aniline in dilute HCl; a yellow precipitate
+forms. \emph{Chemistry}: diazotisation, then azo coupling at the \emph{para} position of the amine in a
+mildly acidic solution, in which enough free amine remains unprotonated to react (\chref{ch:amines},
+Section~\ref{sec:amine-coupling-reactions-azo}).
+\item \textbf{Iodoform}. Ethanol or propanone is warmed with iodine (dissolved in KI solution) and sodium
+hydroxide or sodium carbonate solution until the brown colour of iodine just disappears; yellow crystals of
+\(\mathrm{CHI_3}\) (m.p.\ about 392 K) separate on cooling. \emph{Chemistry}: ethanol is first oxidised by the
+hypoiodite to ethanal, whose methyl group is then iodinated three times and cleaved off as iodoform: the
+haloform reaction (\chref{ch:carbonyl}, Section~\ref{sec:carbonyl-oxidation-tests-distinguish}).
 \end{enumerate}
-
 \end{reactionbox}
 
+\begin{exbox}{Theoretical and percentage yield of acetanilide}\label{ex:roadmap-yield}
+\textbf{Problem.} 5.0 g of aniline is acetylated with excess ethanoic anhydride and 5.8 g of dry, recrystallised
+acetanilide is obtained. Find the theoretical and the percentage yield.
+
+\textbf{Solution.} Molar masses: aniline \(\mathrm{C_6H_7N}\), \(M = 93.13\ \mathrm{g\,mol^{-1}}\); acetanilide
+\(\mathrm{C_8H_9NO}\), \(M = 135.17\ \mathrm{g\,mol^{-1}}\). The equation is 1 : 1, so
+\(n(\text{aniline}) = 5.0/93.13 = 0.0537\ \mathrm{mol}\) gives at most \(0.0537\ \mathrm{mol}\) of acetanilide,
+\(0.0537 \times 135.17 = 7.26\ \mathrm{g}\) (the theoretical yield). Percentage yield
+\(= 5.8/7.26 \times 100 = 80\%\). The rest is lost mainly in the mother liquor of the recrystallisation, which
+is the price of purity.
+\end{exbox}
+
 \section{Summary}\label{sec:roadmap-summary}
-% TODO(upgrade): write the summary
+
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Four questions:} which nucleophile meets which electrophile; whether the oxidation level changes
+(level = number of bonds from carbon to O, N or X; up needs an oxidant, down a reductant, sideways neither);
+whether the number of carbons changes; where the new group goes and with what geometry.
+\item \textbf{The aliphatic hub:} alkanes, alkenes, alkynes, haloalkanes, alcohols and ethers interconvert at
+levels 0 and 1. The alkene is the switch: eliminate and re-add (HBr with peroxide, or hydroboration) to move a
+group or reverse its regiochemistry. Williamson needs a primary halide; alcoholic KOH eliminates, aqueous KOH
+substitutes.
+\item \textbf{The oxidation ladder:} 1° alcohol \(\to\) aldehyde (PCC, Cu 573 K) \(\to\) acid
+(dichromate, permanganate, Tollens'); 2° alcohol \(\to\) ketone only; 3° resists. \(\mathrm{NaBH_4}\) reduces only
+aldehydes and ketones, \(\mathrm{LiAlH_4}\) also acids, esters, amides and nitriles; Clemmensen (acid) and
+Wolff--Kishner (base) go all the way to \(\mathrm{CH_2}\); Rosenmund, Stephen and DIBAL-H stop at the aldehyde.
+\item \textbf{Aromatic hubs:} electrophilic substitution (nitration, halogenation, sulphonation,
+Friedel--Crafts) and side-chain reactions (\'Etard, permanganate, Clemmensen); and the diazonium salt
+(Sandmeyer, Gattermann, KI, Balz--Schiemann, \(\mathrm{H_3PO_2}\), water, coupling). The order of steps is set
+by the directing effects; acetylation tames --\(\mathrm{NH_2}\).
+\item \textbf{Carbon count:} \(+1\) with KCN, HCN, \(\mathrm{CO_2}\) or HCHO and a Grignard reagent (and on the
+ring with CO, \(\mathrm{CO_2}\), \(\mathrm{CHCl_3}\), CuCN); two chains joined by Grignard addition, aldol,
+Wurtz and Kolbe electrolysis; \(-1\) by decarboxylation (soda lime), Hofmann bromamide and haloform.
+\item \textbf{Reference tables:} reagents grouped as reducing agents, oxidising agents and reagents that act at
+constant level; named reactions grouped by chapter, each with the section that explains it.
+\item \textbf{Tests:} unsaturation (bromine water, Baeyer's), terminal alkyne (ammoniacal \(\mathrm{AgNO_3}\)),
+alcohol (Na, ceric ammonium nitrate, Lucas), phenol (neutral \(\mathrm{FeCl_3}\), bromine water), carbonyl
+(2,4-DNP), aldehyde (Tollens', Fehling's, Schiff's), methyl ketone and \(\mathrm{CH_3CH(OH){-}}\) (iodoform),
+acid (\(\mathrm{NaHCO_3}\)), 1° amine (carbylamine), amine class (Hinsberg), carbohydrate (Molisch), starch
+(iodine), protein (biuret, ninhydrin, xanthoproteic), fat (acrolein). Test in an order that removes
+interfering groups first.
+\item \textbf{Preparations:} acetanilide (acylation of aniline), \emph{p}-nitroacetanilide (nitration below
+283 K, \emph{para} by sterics), aniline yellow (diazotisation and coupling in mild acid), iodoform (haloform
+reaction of ethanol or propanone).
+\end{itemize}
+
+\smallskip\noindent\textbf{What to carry forward.} This chapter is a map, not a destination: whenever a
+conversion or a test puzzles you, follow the reference in the table back to the section that explains it, in
+\chref{ch:hydrocarbons} to \chref{ch:biomolecules}, and from there to the electronic arguments of
+\chref{ch:electronic} on which every explanation rests. The idea of oxidation level links the organic volume
+back to the redox chemistry of \chref{ch:redox}; the practical tests continue the analysis begun in
+\chref{ch:purification}; and the polymers of \chref{ch:polymers} are built by the same addition and
+condensation reactions that appear on these maps. The planned volumes on inorganic and further physical
+chemistry will reuse the same habit of mind: name the electron donor and acceptor, then follow the electrons.
 
 \section{Problem Types}\label{sec:roadmap-problem-types}
 
 \subsection*{The Road Map}
 
 \begin{archetype}{Identifying a functional group from test results}\label{arch:roadmap-1}
-
-\method Translate each observation into a structural fact (table in
-Section~\ref{sec:roadmap-tests-functional-groups}), then combine them with the molecular formula and DoU.
-Positive 2,4-DNP but negative Tollens' → ketone; positive \(\mathrm{FeCl_3}\) → phenol; \(\mathrm{NaHCO_3}\)
-effervescence → carboxylic acid; carbylamine → 1° amine.
-
+\tell The question gives observations (a precipitate, a colour, a gas, a smell) and asks for the functional
+group, or asks which test distinguishes two compounds.
+\method Translate each observation into a structural fact using
+Tables~\ref{tab:roadmap-tests-hydro} to~\ref{tab:roadmap-tests-bio}, then combine the facts with the
+molecular formula and the degree of unsaturation. Positive 2,4-DNP but negative Tollens' \(\to\) ketone;
+positive \(\mathrm{FeCl_3}\) \(\to\) phenol; \(\mathrm{NaHCO_3}\) effervescence \(\to\) carboxylic acid;
+carbylamine \(\to\) 1° amine. To distinguish two compounds, choose a test that one passes and the other fails.
+\trap Using a test that both compounds pass (both ethanol and propan-2-ol give iodoform), or reading a
+non-specific result as specific (bromine water is decolourised by phenols and aldehydes as well as alkenes).
 \prob{NEET}\label{prob:roadmap-1-1} A compound gives an orange precipitate with 2,4-DNP and a silver mirror
-with Tollens' reagent. It contains (a) a ketone (b) an aldehyde (c) an alcohol (d) an ester. \sol (b).
-
-\prob{JEE Main}\label{prob:roadmap-1-2} Which test distinguishes a phenol from a carboxylic acid? \sol
-\(\mathrm{NaHCO_3}\): the acid effervesces, the phenol does not. (Or neutral \(\mathrm{FeCl_3}\): violet
-with the phenol.)
-
+with Tollens' reagent. It contains (a) a ketone (b) an aldehyde (c) an alcohol (d) an ester. \sol (b): the
+2,4-DNP precipitate shows a C=O group, and only an aldehyde, which has an H on the carbonyl carbon, is
+oxidised by Tollens' reagent.
+\prob{JEE Main}\label{prob:roadmap-1-2} Which reagent distinguishes phenol from benzoic acid: (a) aqueous
+\(\mathrm{NaHCO_3}\) (b) 2,4-DNP (c) Tollens' reagent (d) Lucas reagent? \sol (a): benzoic acid (p\(K_a\)
+4.20) is a stronger acid than carbonic acid and liberates \(\mathrm{CO_2}\); phenol (p\(K_a\) about 10) is
+weaker and does not. Neither compound responds to (b), (c) or (d).
 \prob{JEE Main}\label{prob:roadmap-1-3} Which pair can be distinguished by the iodoform test: (a) ethanol
 and propan-2-ol (b) ethanal and propanone (c) ethanol and methanol (d) propanone and butanone? \sol (c):
-ethanol is positive, methanol negative. All the others are both positive.
-
+ethanol is oxidised to ethanal, which has a \(\mathrm{CH_3CO{-}}\) group, so it is positive; methanol gives
+methanal, which has none. In each of the other pairs both compounds are positive.
+\prob{JEE Advanced}\label{prob:roadmap-1-4} A compound X, \(\mathrm{C_8H_8O}\), gives an orange precipitate
+with 2,4-DNP, does not reduce Tollens' reagent, and gives a yellow precipitate with \(\mathrm{I_2}\)/NaOH.
+On treatment with hot alkaline \(\mathrm{KMnO_4}\) followed by acid it gives benzoic acid. Identify X. \sol
+DoU of \(\mathrm{C_8H_8O}\) \(= (2\times8 + 2 - 8)/2 = 5\): a benzene ring (4) and a C=O (1). Ketone (DNP
+positive, Tollens' negative) with \(\mathrm{CH_3CO{-}}\) (iodoform), and a single side chain (benzoic acid):
+X is acetophenone, \(\mathrm{C_6H_5COCH_3}\). Check: the iodoform reaction would give benzoate and
+\(\mathrm{CHI_3}\), consistent with seven ring-plus-carboxyl carbons and one lost carbon.
 \end{archetype}
 
 \begin{archetype}{Naming the reagent or the named reaction}\label{arch:roadmap-2}
-
-\method Identify the change (functional group, carbon count, position, stereochemistry), then match it to
-the reagent dictionary (Section~\ref{sec:roadmap-dictionary-reagents}) or the named-reaction table
-(Section~\ref{sec:roadmap-named-reactions}). Watch for selectivity: \(\mathrm{NaBH_4}\) vs
-\(\mathrm{LiAlH_4}\); Lindlar vs Na/\(\mathrm{NH_3}\); KCN vs AgCN; aqueous vs alcoholic KOH.
-
+\tell A reaction is written with the reagent missing, or with the reagent shown and the name asked.
+\method Identify the change (functional group, oxidation level, carbon count, position, stereochemistry), then
+match it to the reagent tables (Section~\ref{sec:roadmap-dictionary-reagents}) or the named-reaction tables
+(Section~\ref{sec:roadmap-named-reactions}). If two reagents seem to fit, the selectivity decides:
+\(\mathrm{NaBH_4}\) vs \(\mathrm{LiAlH_4}\); Lindlar vs Na/\(\mathrm{NH_3}\); KCN vs AgCN; aqueous vs
+alcoholic KOH; PCC vs dichromate.
+\trap Choosing a reagent that also attacks another group in the molecule, or confusing look-alike names
+(Rosenmund reduces an acyl chloride; Stephen a nitrile; \'Etard oxidises toluene; Kolbe has two different
+reactions, electrolysis and the phenoxide carboxylation).
 \prob{NEET}\label{prob:roadmap-2-1} \(\mathrm{C_6H_5COCl + H_2 \xrightarrow{Pd{-}BaSO_4} C_6H_5CHO}\) is the
-(a) Stephen (b) Rosenmund (c) Étard (d) Cannizzaro reaction. \sol (b).
-
+(a) Stephen (b) Rosenmund (c) \'Etard (d) Cannizzaro reaction. \sol (b): hydrogenation of an acyl chloride on
+poisoned palladium, which stops at the aldehyde.
 \prob{JEE Main}\label{prob:roadmap-2-2} Which reagent converts but-2-yne into \emph{trans}-but-2-ene? \sol
-Sodium in liquid ammonia.
-
+Sodium in liquid ammonia, which adds the two hydrogens one at a time, through a radical anion that adopts the
+less crowded \emph{trans} geometry; Lindlar's catalyst would give \emph{cis}-but-2-ene.
 \prob{JEE Main}\label{prob:roadmap-2-3} Which reagent carries out this selective reduction?
 \[\mathrm{CH_3COCH_2CH_2COOC_2H_5 \longrightarrow CH_3CH(OH)CH_2CH_2COOC_2H_5}\] \sol \(\mathrm{NaBH_4}\):
-it reduces the ketone but not the ester (\(\mathrm{LiAlH_4}\) would reduce both).
-
-\prob{JEE Main}\label{prob:roadmap-2-4} Name the reaction: phenol + \(\mathrm{CHCl_3}\) + NaOH →
-2-hydroxybenzaldehyde. \sol Reimer--Tiemann.
-
+it reduces the ketone but not the ester (\(\mathrm{LiAlH_4}\) would reduce both, giving a diol).
+\prob{JEE Main}\label{prob:roadmap-2-4} Name the reaction: phenol + \(\mathrm{CHCl_3}\) + aqueous NaOH, then
+acid \(\to\) 2-hydroxybenzaldehyde. \sol The Reimer--Tiemann reaction (electrophile: dichlorocarbene).
 \end{archetype}
 
 \begin{archetype}{Multi-step conversions}\label{arch:roadmap-3}
-
-\method Work backwards from the target (Section~\ref{sec:roadmap-changing-length-carbon}). Decide ascent,
-descent or neither; place functional groups using the regiochemistry rules; use the maps to find a path;
-check that no step destroys a group you need.
-
+\tell ``Convert A into B'' in two to four steps, often with a change in the number of carbons or in the
+position of a group.
+\method Work backwards from the target (Key idea in Section~\ref{sec:roadmap-changing-length-carbon}).
+Decide ascent, descent or neither (Table~\ref{tab:roadmap-chain-length}); compare oxidation levels; place
+functional groups using the regiochemistry rules and, on a ring, the directing effects; use the maps to find a
+path; check forwards that no step destroys a group you need.
+\trap Losing or gaining a carbon unintentionally (Hofmann instead of \(\mathrm{LiAlH_4}\); Kolbe electrolysis
+instead of soda lime), or putting aromatic steps in the wrong order.
 \prob{JEE Main}\label{prob:roadmap-3-1} Convert ethanol into propan-1-amine. \sol One carbon must be added,
 and the product is a primary amine: ethanol \(\xrightarrow{SOCl_2}\) chloroethane \(\xrightarrow{KCN}\)
-propanenitrile \(\xrightarrow{LiAlH_4}\) propan-1-amine.
-
+propanenitrile \(\xrightarrow{LiAlH_4}\) propan-1-amine (2 C \(\to\) 3 C at the KCN step).
 \prob{JEE Main}\label{prob:roadmap-3-2} Convert propanoic acid into ethanamine. \sol One carbon removed,
 amine product: Hofmann. Propanoic acid \(\xrightarrow{SOCl_2}\) propanoyl chloride \(\xrightarrow{NH_3}\)
 propanamide \(\xrightarrow{Br_2/NaOH}\) ethanamine.
-
 \prob{JEE Main}\label{prob:roadmap-3-3} Convert benzene into \emph{m}-nitrophenol. \sol Nitrate twice (the
-first --NO\(_2\) directs the second \emph{meta}) → 1,3-dinitrobenzene; partial reduction of one nitro group
-with \(\mathrm{NH_4HS}\) (or \(\mathrm{Na_2S}\)) → 3-nitroaniline; diazotise (\(\mathrm{NaNO_2}\)/HCl, 273
-K) and warm with water → 3-nitrophenol.
-
-\prob{JEE Advanced}\label{prob:roadmap-3-4} Convert ethyne into butan-2-one. \sol Join two carbons and keep
-a ketone. Ethyne \(\xrightarrow{NaNH_2}\) sodium acetylide \(\xrightarrow{CH_3CH_2Br}\) but-1-yne
-\(\xrightarrow{Hg^{2+},\ H_3O^+}\) butan-2-one (Markovnikov hydration).
-
+first --\(\mathrm{NO_2}\) directs the second \emph{meta}) \(\to\) 1,3-dinitrobenzene; partial reduction of
+one nitro group with \(\mathrm{NH_4HS}\) (or \(\mathrm{Na_2S}\)) \(\to\) 3-nitroaniline; diazotise
+(\(\mathrm{NaNO_2}\)/HCl, 273 K) and warm with water \(\to\) 3-nitrophenol.
+\prob{JEE Advanced}\label{prob:roadmap-3-4} Convert ethyne into butan-2-one. \sol Two carbons must be added and
+a ketone kept. Ethyne \(\xrightarrow{NaNH_2}\) sodium acetylide \(\xrightarrow{CH_3CH_2Br}\) but-1-yne
+\(\xrightarrow{Hg^{2+},\ dil.\ H_2SO_4}\) butan-2-one (Markovnikov hydration places O on C2; the enol
+tautomerises to the ketone).
 \end{archetype}
 
 \begin{archetype}{Integrated structure determination}\label{arch:roadmap-4}
-
-\method (1) Formula → DoU. (2) Each test or reaction → a structural fact. (3) Products of degradation
-(oxidation, ozonolysis, hydrolysis) → fragments of the skeleton. (4) Assemble a candidate and check it
-against \emph{every} observation, including the ones you did not use to build it.
-
+\tell A molecular formula and several observations (tests, oxidation, reduction, ozonolysis products) are
+given, and the structures of one or more compounds are asked.
+\method (1) Formula \(\to\) degree of unsaturation. (2) Each test or reaction \(\to\) a structural fact. (3)
+Products of degradation (oxidation, ozonolysis, hydrolysis) \(\to\) fragments of the skeleton, with their
+carbon counts. (4) Assemble a candidate and check it against \emph{every} observation, including the ones you
+did not use to build it.
+\trap Stopping at the first structure that fits two observations; the third observation usually rules out an
+isomer (for example a benzylamine instead of a toluidine).
 \prob{JEE Main}\label{prob:roadmap-4-1} A compound \(\mathrm{C_3H_8O}\) reacts with sodium, gives turbidity
 with Lucas reagent in about five minutes, and gives a positive iodoform test. Identify it. \sol An alcohol
-(Na), secondary (Lucas), with \(\mathrm{CH_3CH(OH)}{-}\) (iodoform): propan-2-ol.
-
+(Na; DoU 0, so not a carbonyl), secondary (Lucas), with \(\mathrm{CH_3CH(OH)}{-}\) (iodoform): propan-2-ol.
 \prob{JEE Main}\label{prob:roadmap-4-2} A compound A, \(\mathrm{C_7H_6O}\), gives a silver mirror but no red
-precipitate with Fehling's solution, and with conc. NaOH gives B (\(\mathrm{C_7H_8O}\)) and the salt of C
+precipitate with Fehling's solution, and with conc.\ NaOH gives B (\(\mathrm{C_7H_8O}\)) and the salt of C
 (\(\mathrm{C_7H_6O_2}\)). Identify A, B, C. \sol An aromatic aldehyde (Tollens' positive, Fehling's
 negative) with no α-H (Cannizzaro): A benzaldehyde, B benzyl alcohol, C benzoic acid.
-
 \prob{JEE Advanced}\label{prob:roadmap-4-3} A compound \(\mathrm{C_4H_8O}\) gives an orange precipitate with
 2,4-DNP, does not reduce Tollens' reagent, and gives iodoform. Its reduction with \(\mathrm{NaBH_4}\) gives
 a chiral alcohol, which is dehydrated mainly to an alkene that gives only ethanal on ozonolysis. Identify
 the compound and each product. \sol Ketone (DNP, no Tollens'), methyl ketone (iodoform): butanone,
 \(\mathrm{CH_3COCH_2CH_3}\). Reduction gives butan-2-ol (chiral, C2). Saytzeff dehydration gives but-2-ene,
 whose ozonolysis gives two molecules of ethanal. All observations fit.
-
 \prob{JEE Advanced}\label{prob:roadmap-4-4} An organic compound A, \(\mathrm{C_7H_9N}\), is a liquid that
 dissolves in dilute HCl, gives the carbylamine test, and after diazotisation at 273 K gives a compound that
 couples with alkaline 2-naphthol to an orange dye. Oxidation of A's side chain (after protecting the amino
-group) gives 4-aminobenzoic acid. Identify A. \sol A basic primary aromatic amine (HCl, carbylamine, azo
-dye) with one methyl group (\(\mathrm{C_7H_9N}\)) \emph{para} to the amino group: 4-methylaniline
-(\emph{p}-toluidine).
-
+group) gives 4-aminobenzoic acid. Identify A. \sol A basic primary amine (HCl, carbylamine); aromatic, because
+its diazonium salt survives to couple. \(\mathrm{C_7H_9N}\) minus \(\mathrm{C_6H_4NH_2}\) leaves one
+\(\mathrm{CH_3}\), placed \emph{para} by the oxidation product: 4-methylaniline (\emph{p}-toluidine).
+Benzylamine (also \(\mathrm{C_7H_9N}\), primary) is ruled out because an aliphatic amine gives no stable
+diazonium salt and no dye; \emph{N}-methylaniline is ruled out by the carbylamine test.
 \end{archetype}
 
 \section{Practice Problems}\label{sec:roadmap-practice}
 
 \begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\tightlist
-\item
-  Give a reagent that distinguishes each pair: (a) pent-1-yne and pent-2-yne (b) propanal and propanone (c)
-  phenol and cyclohexanol (d) ethanamine and N-methylethanamine.
-\item
-  Convert propene into propan-1-ol and into propan-2-ol.
-\item
-  Convert benzene into benzyl alcohol.
-\item
-  Convert ethanal into butan-2-ol.
-\item
-  Name the named reaction: RCN \(\xrightarrow{SnCl_2/HCl;\ H_3O^+}\) RCHO.
-\item
-  Which reagent converts an acid chloride to a ketone without further reaction to a tertiary alcohol?
-\item
-  What would you observe on treating a protein solution with NaOH and a drop of dilute copper sulphate?
-\item
-  Which four organic compounds must JEE Main students know how to prepare in the laboratory?
+\item Give a reagent that distinguishes each pair: (a) pent-1-yne and pent-2-yne (b) propanal and propanone (c)
+phenol and cyclohexanol (d) ethanamine and \emph{N}-methylethanamine.
+\item Convert propene into propan-1-ol and into propan-2-ol.
+\item Convert benzene into benzyl alcohol.
+\item Convert ethanal into butan-2-ol.
+\item Name the reaction: \(\mathrm{RCN \xrightarrow{SnCl_2/HCl;\ H_3O^+} RCHO}\).
+\item Which reagent converts an acid chloride to a ketone without further reaction to a tertiary alcohol?
+\item What would you observe on treating a protein solution with NaOH and a drop of dilute copper sulphate,
+and why does a solution of glycine give no such result?
+\item Name the four organic preparations of the JEE Main practical syllabus and the reaction type behind each.
+\item Give the oxidation level of the carbon that changes in each step, and say whether the step needs an
+oxidising agent, a reducing agent or neither: (a) propan-2-ol \(\to\) propanone (b) propene \(\to\)
+propan-2-ol (c) propanenitrile \(\to\) propan-1-amine.
+\item How many carbon atoms are there in the organic product of each reaction? (a) butanamide + \(\mathrm{Br_2}\)/NaOH
+(b) 1-bromobutane + KCN (c) electrolysis of aqueous sodium propanoate (d) pentan-2-one + \(\mathrm{I_2}\)/NaOH.
+\item Convert toluene into (a) 3-nitrobenzoic acid and (b) 4-nitrobenzoic acid.
+\item Why does Figure~\ref{fig:roadmap-test-scheme} test with \(\mathrm{NaHCO_3}\) and NaOH before it uses
+sodium metal?
+\item 2.32 g of propanone is converted completely into iodoform. What mass of \(\mathrm{CHI_3}\) is formed?
+\item Compound P, \(\mathrm{C_3H_6O}\), does not react with 2,4-DNP, liberates hydrogen with sodium, decolourises
+bromine water without forming a precipitate, and is not oxidised by Tollens' reagent. Suggest a structure.
 \end{enumerate}
 
 \subsection*{Answers}
 
 \begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\tightlist
-\item
-  \begin{enumerate}
-  \def\labelenumii{(\alph{enumii})}
-  \tightlist
-  \item
-    Ammoniacal \(\mathrm{AgNO_3}\): white precipitate with the terminal alkyne pent-1-yne. (b) Tollens' or
-    Fehling's: positive for propanal. (c) Neutral \(\mathrm{FeCl_3}\): violet with phenol. (d) Carbylamine
-    test: positive only for the primary amine ethanamine.
-  \end{enumerate}
-\item
-  Propan-1-ol: \(\mathrm{B_2H_6}\), then \(\mathrm{H_2O_2/NaOH}\) (or HBr/peroxide, then aqueous KOH).
-  Propan-2-ol: dilute \(\mathrm{H_2SO_4}\) (hydration), or HBr then aqueous KOH.
-\item
-  \(\mathrm{CH_3Cl/AlCl_3}\) → toluene; \(\mathrm{Cl_2}\), light → benzyl chloride; aqueous KOH → benzyl
-  alcohol. (Or toluene → benzaldehyde by Étard, then \(\mathrm{NaBH_4}\).)
-\item
-  \(\mathrm{CH_3CHO + C_2H_5MgBr}\), then \(\mathrm{H_3O^+}\) → butan-2-ol.
-\item
-  The Stephen reaction.
-\item
-  A dialkylcadmium, \(\mathrm{R'_2Cd}\).
-\item
-  A violet colour (positive biuret test, from Cu(II) complexing with peptide bonds).
-\item
-  Acetanilide, \emph{p}-nitroacetanilide, aniline yellow and iodoform.
+\item (a) Ammoniacal \(\mathrm{AgNO_3}\): white precipitate with the terminal alkyne pent-1-yne. (b) Tollens'
+or Fehling's: positive for propanal. (c) Neutral \(\mathrm{FeCl_3}\): violet with phenol. (d) Carbylamine
+test: positive only for the primary amine ethanamine.
+\item Propan-1-ol: \(\mathrm{B_2H_6}\), then \(\mathrm{H_2O_2/NaOH}\) (or HBr/peroxide, then aqueous KOH).
+Propan-2-ol: dilute \(\mathrm{H_2SO_4}\) (hydration), or HBr then aqueous KOH.
+\item \(\mathrm{CH_3Cl/AlCl_3}\) \(\to\) toluene; \(\mathrm{Cl_2}\), light \(\to\) benzyl chloride; aqueous
+KOH \(\to\) benzyl alcohol. (Or toluene \(\to\) benzaldehyde by \'Etard, then \(\mathrm{NaBH_4}\).)
+\item \(\mathrm{CH_3CHO + C_2H_5MgBr}\), then \(\mathrm{H_3O^+}\) \(\to\) butan-2-ol (2 C + 2 C).
+\item The Stephen reaction.
+\item A dialkylcadmium, \(\mathrm{R'_2Cd}\), which is too weakly nucleophilic to attack the ketone formed.
+\item A violet colour (positive biuret test: Cu(II) complexed by the nitrogen atoms of neighbouring peptide
+bonds). Glycine has no peptide bond, and the test needs at least two.
+\item Acetanilide (nucleophilic acyl substitution), \emph{p}-nitroacetanilide (electrophilic aromatic
+substitution), aniline yellow (diazotisation and azo coupling), iodoform (haloform reaction).
+\item (a) Level 1 \(\to\) 2: oxidising agent. (b) The alkene pair is at level 1, the alcohol carbon at level 1:
+neither (acid catalyst only). (c) Level 3 \(\to\) 1: reducing agent (\(\mathrm{LiAlH_4}\)).
+\item (a) 3 (propan-1-amine; Hofmann removes one). (b) 5 (pentanenitrile). (c) 4 (butane; two ethyl groups
+joined). (d) 4 (butanoate; the methyl carbon leaves as \(\mathrm{CHI_3}\)).
+\item (a) \(\mathrm{KMnO_4}\), \(\mathrm{OH^-}\), heat, then acid \(\to\) benzoic acid; then
+\(\mathrm{HNO_3/H_2SO_4}\) (--COOH directs \emph{meta}). (b) \(\mathrm{HNO_3/H_2SO_4}\) \(\to\)
+2- and 4-nitrotoluene; separate the 4-isomer; then \(\mathrm{KMnO_4}\), \(\mathrm{OH^-}\), heat, then acid.
+\item Acids and phenols also liberate hydrogen with sodium; removing them first means that hydrogen from
+sodium can be read as evidence of an alcohol.
+\item \(n(\text{propanone}) = 2.32/58.08 = 0.0399\ \mathrm{mol}\); one \(\mathrm{CHI_3}\) per propanone, so
+\(0.0399 \times 393.73 = 15.7\ \mathrm{g}\).
+\item DoU 1 with no C=O (2,4-DNP negative): a C=C. An --OH (sodium) and no aldehyde: prop-2-en-1-ol (allyl
+alcohol), \(\mathrm{CH_2{=}CHCH_2OH}\).
 \end{enumerate}
