@@ -1,0 +1,25 @@
+% fig:periodic-group13-14-irregularities: new in the review pass (NCERT radii and ionisation enthalpies, groups 1, 13, 14); cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[name=rad,width=6.6cm,height=5.6cm,xmin=1.6,xmax=6.4,xtick={2,3,4,5,6},xticklabels={2,3,4,5,6},xlabel={period},
+  ylabel={atomic radius / pm},ymin=60,ymax=280,ytick={100,150,200,250},title={\footnotesize (a) radius down the group},clip=false]
+\addplot[hlgrey,thick,mark=square*,mark size=1.4pt] coordinates {(2,152)(3,186)(4,231)(5,244)(6,262)};
+\addplot[hlred,thick,mark=*,mark size=1.6pt] coordinates {(2,88)(3,143)(4,135)(5,167)(6,170)};
+\addplot[hlblue,thick,mark=triangle*,mark size=1.8pt] coordinates {(2,77)(3,118)(4,122)(5,140)(6,146)};
+\node[font=\scriptsize,text=hlgrey,anchor=west] at (axis cs:6.05,262){group 1};
+\node[font=\scriptsize,text=hlred,anchor=west] at (axis cs:6.05,174){group 13};
+\node[font=\scriptsize,text=hlblue,anchor=west] at (axis cs:6.05,142){group 14};
+\draw[hlred] (axis cs:4,135)--(axis cs:4.45,100) node[below,font=\scriptsize,text=hlred]{Ga $<$ Al};
+\node[font=\scriptsize,text=hlblue] at (axis cs:3.4,100){Ge $\approx$ Si};
+\end{axis}
+\begin{axis}[at={(rad.east)},anchor=west,xshift=2.5cm,width=6.6cm,height=5.6cm,xmin=1.6,xmax=6.4,xtick={2,3,4,5,6},xlabel={period},
+  ylabel={$\Delta_\mathrm{i}H_1$ / kJ mol$^{-1}$},ymin=300,ymax=1150,ytick={400,600,800,1000},/pgf/number format/1000 sep={},title={\footnotesize (b) ionisation enthalpy},
+  legend style={font=\scriptsize,at={(0.97,0.97)},anchor=north east,draw=none,fill=white,fill opacity=0.8,text opacity=1}]
+\addplot[hlgrey,thick,mark=square*,mark size=1.4pt] coordinates {(2,520)(3,496)(4,419)(5,403)(6,374)};
+\addplot[hlred,thick,mark=*,mark size=1.6pt] coordinates {(2,801)(3,577)(4,579)(5,558)(6,589)};
+\addplot[hlblue,thick,mark=triangle*,mark size=1.8pt] coordinates {(2,1086)(3,786)(4,761)(5,708)(6,715)};
+\legend{group 1,group 13,group 14}
+\node[font=\scriptsize,text=hlred,anchor=north] at (axis cs:4,560){Ga $\geq$ Al};
+\node[font=\scriptsize,text=hlred,anchor=north] at (axis cs:6,575){Tl $>$ In};
+\node[font=\scriptsize,text=hlblue,anchor=south] at (axis cs:6,725){Pb $>$ Sn};
+\end{axis}
+\end{tikzpicture}

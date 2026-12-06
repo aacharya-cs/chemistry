@@ -1,10 +1,18 @@
-% fig:periodic-master-periodic-trends: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[>=Stealth]
- \draw[fill=ink!6] (0,0) rectangle (8,3.6);
- \foreach \x in {1,...,7}{\draw[ink!20] (\x,0)--(\x,3.6);}
- \foreach \y in {1,...,3}{\draw[ink!20] (0,\y)--(8,\y);}
- \draw[->,hlred,very thick] (0.6,3.0)--(7.4,3.0) node[midway,above,font=\footnotesize,hlred]{$Z_{\text{eff}}$ increases across $\to$};
- \draw[->,hlblue,very thick] (7.2,3.3)--(0.8,0.4) node[midway,sloped,below,font=\footnotesize,hlblue]{atomic radius, metallic character increase};
- \draw[->,hlgreen,very thick] (0.8,0.3)--(7.2,3.2) node[midway,sloped,above,font=\footnotesize,hlgreen]{IE, electronegativity, $-\Delta_{eg}H$ increase};
- \node[font=\footnotesize,rotate=90] at (-0.4,1.8){down a group $\downarrow$};
+% fig:periodic-master-periodic-trends: redrawn in the review pass (no overlapping arrows or labels); cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,font=\footnotesize]
+ \draw[fill=ink!5,draw=ink!50] (0,0) rectangle (7,3.6);
+ \foreach \x in {1,...,6}{\draw[ink!15] (\x,0)--(\x,3.6);}
+ \foreach \y in {0.9,1.8,2.7}{\draw[ink!15] (0,\y)--(7,\y);}
+ % across a period
+ \draw[->,hlred,very thick] (0.3,4.0)--(6.7,4.0);
+ \node[above,font=\scriptsize,align=center] at (3.5,4.05){\textbf{across a period} (left to right): same shell, $Z_\mathrm{eff}$ rises};
+ \node[anchor=west,font=\scriptsize,align=left] at (7.3,3.1){\textcolor{hlred}{across $\rightarrow$}\\ radius falls\\ IE, $|\Delta_\mathrm{eg}H|$, $\chi$ rise\\ metallic character falls};
+ % down a group
+ \draw[->,hlblue,very thick] (-0.4,3.4)--(-0.4,0.2);
+ \node[rotate=90,font=\scriptsize,align=center] at (-0.85,1.8){\textbf{down a group}: one more shell};
+ \node[anchor=west,font=\scriptsize,align=left] at (7.3,0.8){\textcolor{hlblue}{down $\downarrow$}\\ radius rises\\ IE, $|\Delta_\mathrm{eg}H|$, $\chi$ fall\\ metallic character rises};
+ % corners
+ \node[font=\scriptsize,align=center,fill=white,inner sep=2pt] at (5.9,3.15){F: highest $\chi$};
+ \node[font=\scriptsize,align=center,fill=white,inner sep=2pt] at (1.2,0.45){Cs: largest,\\most metallic};
+ \node[font=\scriptsize,text=ink!60] at (3.5,1.8){(main-group elements; noble gases excluded)};
 \end{tikzpicture}

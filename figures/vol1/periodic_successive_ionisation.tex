@@ -1,0 +1,14 @@
+% fig:periodic-successive-ionisation: new in the review pass (successive ionisation enthalpies of Na, Mg, Al, log scale); cached by \tikzfig
+\begin{tikzpicture}
+\begin{semilogyaxis}[width=11cm,height=6.2cm,ybar=1pt,bar width=7pt,
+  symbolic x coords={1st,2nd,3rd,4th,5th},xtick=data,xlabel={electron removed},
+  ylabel={$\Delta_\mathrm{i}H_n$ / kJ mol$^{-1}$ (log scale)},ymin=300,ymax=30000,log origin=infty,
+  ytick={300,1000,3000,10000,30000},yticklabels={300,1000,3000,10\,000,30\,000},
+  legend style={font=\scriptsize,at={(0.02,0.98)},anchor=north west,draw=none},legend columns=3,
+  enlarge x limits=0.14]
+\addplot[fill=hlgrey!55,draw=hlgrey] coordinates {(1st,496)(2nd,4562)(3rd,6910)(4th,9543)(5th,13354)};
+\addplot[fill=hlblue!55,draw=hlblue] coordinates {(1st,738)(2nd,1451)(3rd,7733)(4th,10543)(5th,13630)};
+\addplot[fill=hlred!55,draw=hlred] coordinates {(1st,577)(2nd,1817)(3rd,2745)(4th,11577)(5th,14842)};
+\legend{Na ($3s^1$),Mg ($3s^2$),Al ($3s^2\,3p^1$)}
+\end{semilogyaxis}
+\end{tikzpicture}

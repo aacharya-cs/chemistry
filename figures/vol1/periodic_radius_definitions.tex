@@ -1,0 +1,23 @@
+% fig:periodic-radius-definitions: new in the review pass (covalent and metallic radius as half an internuclear distance); cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,font=\footnotesize]
+ % (a) covalent radius in Cl2: overlapping spheres
+ \begin{scope}
+  \fill[hlgreen!25] (0,0) circle (0.9); \fill[hlgreen!25] (1.2,0) circle (0.9);
+  \draw[hlgreen] (0,0) circle (0.9); \draw[hlgreen] (1.2,0) circle (0.9);
+  \fill (0,0) circle (1.5pt); \fill (1.2,0) circle (1.5pt);
+  \node[above,font=\scriptsize] at (0,0.05){Cl}; \node[above,font=\scriptsize] at (1.2,0.05){Cl};
+  \draw[<->] (0,-1.15)--(1.2,-1.15) node[midway,below,font=\scriptsize]{198 pm};
+  \draw[<->,hlred,thick] (0,-0.3)--(0.6,-0.3); \draw[hlred!60,densely dotted] (-0.98,-0.3)--(0,-0.3); \node[left,font=\scriptsize,text=hlred] at (-0.98,-0.3){$r=99$ pm};
+  \node[font=\scriptsize,align=center] at (0.6,-2.0){(a) covalent radius:\\half the Cl{-}Cl bond length};
+ \end{scope}
+ % (b) metallic radius in sodium: touching spheres in the crystal
+ \begin{scope}[xshift=5cm]
+  \fill[hlblue!20] (0,0) circle (0.93); \fill[hlblue!20] (1.86,0) circle (0.93);
+  \draw[hlblue] (0,0) circle (0.93); \draw[hlblue] (1.86,0) circle (0.93);
+  \fill (0,0) circle (1.5pt); \fill (1.86,0) circle (1.5pt);
+  \node[above,font=\scriptsize] at (0,0.05){Na}; \node[above,font=\scriptsize] at (1.86,0.05){Na};
+  \draw[<->] (0,-1.15)--(1.86,-1.15) node[midway,below,font=\scriptsize]{372 pm};
+  \draw[<->,hlred,thick] (0,-0.3)--(0.93,-0.3); \draw[hlred!60,densely dotted] (-1.0,-0.3)--(0,-0.3); \node[left,font=\scriptsize,text=hlred] at (-1.0,-0.3){$r=186$ pm};
+  \node[font=\scriptsize,align=center] at (0.93,-2.0){(b) metallic radius:\\half the distance between\\neighbouring nuclei in the metal};
+ \end{scope}
+\end{tikzpicture}

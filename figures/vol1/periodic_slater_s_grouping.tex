@@ -1,11 +1,19 @@
-% fig:periodic-slater-s-grouping: converted from the source book; cached by \tikzfig
+% fig:periodic-slater-s-grouping: redrawn in the review pass (worked for a 3p electron of chlorine); cached by \tikzfig
 \begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\footnotesize]
- \node[draw=hlblue,rounded corners,fill=hlblue!12] (a) at (0,0){$(1s)$};
- \node[draw=hlgreen,rounded corners,fill=hlgreen!12] (b) at (2.3,0){$(2s,2p)$};
- \node[draw=hlamb,rounded corners,fill=hlamb!14] (c) at (4.8,0){$(3s,3p)$};
- \node[draw=hlvio,rounded corners,fill=hlvio!14] (d) at (7.1,0){$(3d)$};
- \node[right,hlamb,font=\scriptsize] at (5.7,0){$\leftarrow$ electron here};
- \draw[->,ink!55] (a) to[bend left=18] node[above,font=\scriptsize]{$1.00$} (c);
- \draw[->,ink!55] (b) to[bend left=22] node[above,font=\scriptsize]{$0.85$} (c);
- \node[ink,font=\scriptsize,align=center] at (3.6,-0.95){same group screens $0.35$; shell below $0.85$; deeper shells $1.00$};
+ \node[draw=hlblue,rounded corners,fill=hlblue!12,minimum width=1.6cm,minimum height=7mm] (a) at (0,0){$(1s)^2$};
+ \node[draw=hlgreen,rounded corners,fill=hlgreen!12,minimum width=1.6cm,minimum height=7mm] (b) at (2.5,0){$(2s,2p)^8$};
+ \node[draw=hlamb,rounded corners,fill=hlamb!14,minimum width=1.6cm,minimum height=7mm,very thick] (c) at (5.0,0){$(3s,3p)^7$};
+ \node[draw=hlgrey,rounded corners,fill=white,minimum width=1.6cm,minimum height=7mm,dashed] (d) at (7.5,0){$(3d)^0$};
+ % role of each group
+ \node[font=\scriptsize,align=center] at (0,0.75){two or more\\shells below};
+ \node[font=\scriptsize,align=center] at (2.5,0.75){shell\\below ($n-1$)};
+ \node[font=\scriptsize,align=center,text=hlamb!80!black] at (5.0,0.75){same group\\(electron of interest)};
+ \node[font=\scriptsize,align=center] at (7.5,0.75){outer groups\\(empty here)};
+ % contributions
+ \node[font=\scriptsize] at (0,-0.65){$2\times1.00=2.00$};
+ \node[font=\scriptsize] at (2.5,-0.65){$8\times0.85=6.80$};
+ \node[font=\scriptsize] at (5.0,-0.65){$6\times0.35=2.10$};
+ \node[font=\scriptsize] at (7.5,-0.65){$0$};
+ \draw[ink!50] (-0.8,-1.0)--(8.3,-1.0);
+ \node[font=\scriptsize,align=center] at (3.75,-1.4){$\sigma=2.00+6.80+2.10=10.90,\qquad Z_\mathrm{eff}=17-10.90=6.10$};
 \end{tikzpicture}

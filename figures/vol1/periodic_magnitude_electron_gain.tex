@@ -1,7 +1,23 @@
-% fig:periodic-magnitude-electron-gain: converted from the source book; cached by \tikzfig
+% fig:periodic-magnitude-electron-gain: redrawn in the review pass (signed values, groups 1, 16, 17, 18; NCERT data; every bar named and valued); cached by \tikzfig
 \begin{tikzpicture}
-\begin{axis}[width=10cm,height=5.2cm,ybar,bar width=10pt,ylabel={$-\Delta_{eg}H$ / kJ mol$^{-1}$},symbolic x coords={O,S,Se,Te,gap,F,Cl,Br,I},xtick={O,S,Se,Te,F,Cl,Br,I},ymin=0,ymax=400,nodes near coords,every node near coord/.append style={font=\tiny},enlarge x limits=0.08]
-\addplot[fill=hlblue!60,draw=hlblue] coordinates {(O,141)(S,200)(Se,195)(Te,190)};
-\addplot[fill=hlgreen!60,draw=hlgreen] coordinates {(F,328)(Cl,349)(Br,325)(I,295)};
+\begin{axis}[width=13cm,height=7cm,ybar,bar width=9pt,bar shift=0pt,clip=false,
+  ylabel={$\Delta_\mathrm{eg}H$ / kJ mol$^{-1}$},
+  symbolic x coords={Li,Na,K,g1,O,S,Se,Te,g2,F,Cl,Br,I,g3,He,Ne,Ar,Kr},
+  xtick={Li,Na,K,O,S,Se,Te,F,Cl,Br,I,He,Ne,Ar,Kr},
+  ymin=-450,ymax=260,ytick={-400,-300,-200,-100,0,100,200},extra y ticks={0},extra y tick labels={},extra y tick style={grid=major,major grid style={ink!60}},
+  enlarge x limits=0.04,
+  nodes near coords,every node near coord/.append style={font=\scriptsize,rotate=90,inner sep=2pt}]
+\addplot[fill=hlgrey!50,draw=hlgrey,every node near coord/.append style={anchor=east}] coordinates {(Li,-60)(Na,-53)(K,-48)};
+\addplot[fill=hlblue!55,draw=hlblue,every node near coord/.append style={anchor=east}] coordinates {(O,-141)(S,-200)(Se,-195)(Te,-190)};
+\addplot[fill=hlgreen!55,draw=hlgreen,every node near coord/.append style={anchor=east}] coordinates {(F,-328)(Cl,-349)(Br,-325)(I,-295)};
+\addplot[fill=hlamb!55,draw=hlamb,every node near coord/.append style={anchor=west}] coordinates {(He,48)(Ne,116)(Ar,96)(Kr,96)};
+\node[font=\scriptsize] at (axis cs:Na,235){group 1};
+\node[font=\scriptsize] at ([xshift=0.3cm]axis cs:S,235){group 16};
+\node[font=\scriptsize] at ([xshift=0.3cm]axis cs:Cl,235){group 17};
+\node[font=\scriptsize] at ([xshift=0.3cm]axis cs:Ne,235){group 18};
+\draw[hlred,thick,->] (axis cs:O,45)--(axis cs:S,45);
+\node[font=\scriptsize,text=hlred,anchor=south] at ([xshift=0.15cm]axis cs:O,60){S more negative than O};
+\draw[hlred,thick,->] (axis cs:F,45)--(axis cs:Cl,45);
+\node[font=\scriptsize,text=hlred,anchor=south] at ([xshift=0.15cm]axis cs:F,60){Cl more negative than F};
 \end{axis}
 \end{tikzpicture}

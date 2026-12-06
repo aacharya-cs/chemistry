@@ -1,9 +1,15 @@
-% fig:periodic-oxides-period-3: converted from the source book; cached by \tikzfig
+% fig:periodic-oxides-period-3: redrawn in the review pass (dark labels, oxidation states and products added); cached by \tikzfig
 \begin{tikzpicture}[font=\footnotesize]
-\shade[left color=hlblue!70,right color=hlred!70,middle color=hlamb!45] (0,0) rectangle (11.2,0.9);
-\foreach \x/\o/\c in {0.8/Na$_2$O/strongly basic,2.4/MgO/basic,4.0/Al$_2$O$_3$/amphoteric,5.6/SiO$_2$/weakly acidic,7.2/P$_4$O$_{10}$/acidic,8.8/SO$_3$/strongly acidic,10.4/Cl$_2$O$_7$/strongly acidic}{
- \node[white,font=\footnotesize\bfseries] at (\x,0.45){\o}; \node[font=\scriptsize,align=center,text width=1.5cm] at (\x,-0.4){\c};}
-\draw[->,thick,ink] (0,1.25)--(11.2,1.25) node[midway,above,font=\scriptsize]{across period 3: metallic $\to$ non-metallic character};
-\node[font=\scriptsize,align=center] at (2,-1.1){oxide + water $\to$ hydroxide (OH$^-$)};
-\node[font=\scriptsize,align=center] at (9.2,-1.1){oxide + water $\to$ oxoacid (H$^+$)};
+\shade[left color=hlblue!45,right color=hlred!45,middle color=hlamb!30] (0,0) rectangle (11.2,0.9);
+\foreach \x/\o/\n/\c/\p in {0.8/Na$_2$O/$+1$/strongly basic/NaOH,2.4/MgO/$+2$/basic/Mg(OH)$_2$,4.0/Al$_2$O$_3$/$+3$/amphoteric/Al(OH)$_3$,5.6/SiO$_2$/$+4$/weakly acidic/H$_4$SiO$_4$,7.2/P$_4$O$_{10}$/$+5$/acidic/H$_3$PO$_4$,8.8/SO$_3$/$+6$/strongly acidic/H$_2$SO$_4$,10.4/Cl$_2$O$_7$/$+7$/strongly acidic/HClO$_4$}{
+ \node[ink,font=\footnotesize\bfseries] at (\x,0.45){\o};
+ \node[font=\scriptsize] at (\x,1.15){\n};
+ \node[font=\scriptsize,align=center,text width=1.5cm] at (\x,-0.4){\c};
+ \node[font=\scriptsize] at (\x,-0.95){\p};}
+\node[font=\scriptsize,anchor=east] at (-0.1,1.15){oxidation state};
+\node[font=\scriptsize,anchor=east] at (-0.1,-0.4){character};
+\node[font=\scriptsize,anchor=east] at (-0.1,-0.95){with water};
+\draw[->,thick,ink] (0,1.6)--(11.2,1.6) node[midway,above,font=\scriptsize]{across period 3: metallic $\to$ non-metallic character};
+\node[font=\scriptsize,align=center] at (1.6,-1.45){ionic oxide: O$^{2-}$ + H$_2$O $\to$ 2OH$^-$};
+\node[font=\scriptsize,align=center] at (8.8,-1.45){covalent oxide + water $\to$ oxoacid (gives H$^+$)};
 \end{tikzpicture}

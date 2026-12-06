@@ -1,9 +1,15 @@
-% fig:periodic-electronegativity-rises-steadily: converted from the source book; cached by \tikzfig
+% fig:periodic-electronegativity-rises-steadily: redrawn in the review pass (values to one decimal, labels >= 6.5 pt, period 3 and group 1 added); cached by \tikzfig
 \begin{tikzpicture}
-\begin{axis}[name=p2,width=6.4cm,height=4.6cm,ybar,bar width=8pt,symbolic x coords={Li,Be,B,C,N,O,F},xtick=data,ymin=0,ymax=4.5,ylabel={Pauling $\chi$},title={\footnotesize across period 2},enlarge x limits=0.1,nodes near coords,every node near coord/.append style={font=\tiny}]
+\begin{axis}[name=p2,width=5.6cm,height=4.8cm,ybar,bar width=7pt,symbolic x coords={Li,Be,B,C,N,O,F},xtick=data,ymin=0,ymax=4.6,ytick={0,1,2,3,4},ylabel={Pauling $\chi$},title={\footnotesize across period 2},enlarge x limits=0.1,nodes near coords,nodes near coords style={font=\scriptsize,/pgf/number format/fixed,/pgf/number format/fixed zerofill,/pgf/number format/precision=1}]
 \addplot[fill=hlblue!60,draw=hlblue] coordinates {(Li,1.0)(Be,1.5)(B,2.0)(C,2.5)(N,3.0)(O,3.5)(F,4.0)};
 \end{axis}
-\begin{axis}[xshift=7cm,width=5cm,height=4.6cm,ybar,bar width=10pt,symbolic x coords={F,Cl,Br,I},xtick=data,ymin=0,ymax=4.5,title={\footnotesize down group 17},enlarge x limits=0.18,nodes near coords,every node near coord/.append style={font=\tiny}]
-\addplot[fill=hlgreen!60,draw=hlgreen] coordinates {(F,4.0)(Cl,3.0)(Br,2.8)(I,2.5)};
+\begin{axis}[at={(p2.east)},anchor=west,xshift=0.6cm,width=5.6cm,height=4.8cm,ybar,bar width=7pt,symbolic x coords={Na,Mg,Al,Si,P,S,Cl},xtick=data,ymin=0,ymax=4.6,ytick={0,1,2,3,4},title={\footnotesize across period 3},enlarge x limits=0.1,nodes near coords,nodes near coords style={font=\scriptsize,/pgf/number format/fixed,/pgf/number format/fixed zerofill,/pgf/number format/precision=1}]
+\addplot[fill=hlteal!60,draw=hlteal] coordinates {(Na,0.9)(Mg,1.2)(Al,1.5)(Si,1.8)(P,2.1)(S,2.5)(Cl,3.0)};
+\end{axis}
+\begin{axis}[name=g1,at={(p2.south west)},anchor=north west,yshift=-1.5cm,ybar,bar width=8pt,ymin=0,ymax=4.6,ytick={0,1,2,3,4},enlarge x limits=0.15,nodes near coords,nodes near coords style={font=\scriptsize,/pgf/number format/fixed,/pgf/number format/fixed zerofill,/pgf/number format/precision=1},width=5.6cm,height=4.4cm,xtick=data,symbolic x coords={Li,Na,K,Rb,Cs},ylabel={Pauling $\chi$},title={\footnotesize down group 1}]
+\addplot[fill=hlgrey!60,draw=hlgrey] coordinates {(Li,1.0)(Na,0.9)(K,0.8)(Rb,0.8)(Cs,0.7)};
+\end{axis}
+\begin{axis}[at={(g1.east)},anchor=west,xshift=0.6cm,ybar,bar width=8pt,ymin=0,ymax=4.6,ytick={0,1,2,3,4},enlarge x limits=0.15,nodes near coords,nodes near coords style={font=\scriptsize,/pgf/number format/fixed,/pgf/number format/fixed zerofill,/pgf/number format/precision=1},width=5.6cm,height=4.4cm,xtick=data,symbolic x coords={F,Cl,Br,I,At},title={\footnotesize down group 17}]
+\addplot[fill=hlgreen!60,draw=hlgreen] coordinates {(F,4.0)(Cl,3.0)(Br,2.8)(I,2.5)(At,2.2)};
 \end{axis}
 \end{tikzpicture}

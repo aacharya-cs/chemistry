@@ -1,8 +1,30 @@
-% fig:periodic-first-ionisation-enthalpy: converted from the source book; cached by \tikzfig
+% fig:periodic-first-ionisation-enthalpy: redrawn in the review pass (every point labelled; NCERT values, kJ mol^-1); cached by \tikzfig
 \begin{tikzpicture}
-\begin{axis}[width=10.5cm,height=5.6cm,xlabel={atomic number $Z$},ylabel={IE$_1$ / kJ mol$^{-1}$},xmin=0,xmax=21,ymin=0,ymax=2600,xtick={2,4,...,20}]
-\addplot[hlblue,thick,mark=*,mark size=1.4pt] coordinates {(1,1312)(2,2372)(3,520)(4,899)(5,801)(6,1086)(7,1402)(8,1314)(9,1681)(10,2081)(11,496)(12,738)(13,578)(14,787)(15,1012)(16,1000)(17,1251)(18,1521)(19,419)(20,590)};
-\foreach \z/\v/\s in {2/2372/He,10/2081/Ne,18/1521/Ar}{\edef\temp{\noexpand\node[font=\noexpand\scriptsize,text=hlred,anchor=south] at (axis cs:\z,\v){\s};}\temp}
-\foreach \z/\v/\s in {3/520/Li,11/496/Na,19/419/K}{\edef\temp{\noexpand\node[font=\noexpand\scriptsize,text=hlgreen,anchor=north] at (axis cs:\z,\v){\s};}\temp}
+\begin{axis}[width=11.5cm,height=6.2cm,xlabel={atomic number $Z$},ylabel={$\Delta_\mathrm{i}H_1$ / kJ mol$^{-1}$},xmin=0,xmax=21,ymin=0,ymax=2600,xtick={2,4,...,20},ytick={0,500,1000,1500,2000,2500},/pgf/number format/1000 sep={}]
+\addplot[hlblue,thick,mark=*,mark size=1.4pt] coordinates {(1,1312)(2,2372)(3,520)(4,899)(5,801)(6,1086)(7,1402)(8,1314)(9,1681)(10,2081)(11,496)(12,738)(13,577)(14,786)(15,1012)(16,1000)(17,1256)(18,1521)(19,419)(20,590)};
+\node[font=\scriptsize,text=black,anchor=north,inner sep=2pt] at (axis cs:1,1312){H};
+\node[font=\scriptsize,text=hlred,anchor=south,inner sep=2pt] at (axis cs:2,2372){He};
+\node[font=\scriptsize,text=hlgreen!80!black,anchor=north,inner sep=2pt] at (axis cs:3,520){Li};
+\node[font=\scriptsize,text=black,anchor=south,inner sep=2pt] at (axis cs:4,899){Be};
+\node[font=\scriptsize,text=black,anchor=north,inner sep=2pt] at (axis cs:5,801){B};
+\node[font=\scriptsize,text=black,anchor=south east,inner sep=1pt] at (axis cs:6,1086){C};
+\node[font=\scriptsize,text=black,anchor=south,inner sep=2pt] at (axis cs:7,1402){N};
+\node[font=\scriptsize,text=black,anchor=north,inner sep=2pt] at (axis cs:8,1314){O};
+\node[font=\scriptsize,text=black,anchor=south east,inner sep=1pt] at (axis cs:9,1681){F};
+\node[font=\scriptsize,text=hlred,anchor=south,inner sep=2pt] at (axis cs:10,2081){Ne};
+\node[font=\scriptsize,text=hlgreen!80!black,anchor=north,inner sep=2pt] at (axis cs:11,496){Na};
+\node[font=\scriptsize,text=black,anchor=south,inner sep=2pt] at (axis cs:12,738){Mg};
+\node[font=\scriptsize,text=black,anchor=north,inner sep=2pt] at (axis cs:13,577){Al};
+\node[font=\scriptsize,text=black,anchor=south east,inner sep=1pt] at (axis cs:14,786){Si};
+\node[font=\scriptsize,text=black,anchor=south,inner sep=2pt] at (axis cs:15,1012){P};
+\node[font=\scriptsize,text=black,anchor=north,inner sep=2pt] at (axis cs:16,1000){S};
+\node[font=\scriptsize,text=black,anchor=south east,inner sep=1pt] at (axis cs:17,1256){Cl};
+\node[font=\scriptsize,text=hlred,anchor=south,inner sep=2pt] at (axis cs:18,1521){Ar};
+\node[font=\scriptsize,text=hlgreen!80!black,anchor=north,inner sep=2pt] at (axis cs:19,419){K};
+\node[font=\scriptsize,text=black,anchor=south,inner sep=2pt] at (axis cs:20,590){Ca};
+\draw[hlred,very thick] (axis cs:4,899)--(axis cs:5,801);
+\draw[hlred,very thick] (axis cs:7,1402)--(axis cs:8,1314);
+\draw[hlred,very thick] (axis cs:12,738)--(axis cs:13,577);
+\draw[hlred,very thick] (axis cs:15,1012)--(axis cs:16,1000);
 \end{axis}
 \end{tikzpicture}
