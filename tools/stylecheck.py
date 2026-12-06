@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""House-style checks for the book (see CLAUDE.md).
+"""House-style checks for the chemistry book (see CLAUDE.md).
 
     python3 tools/stylecheck.py                 # every chapter file
     python3 tools/stylecheck.py chapters/vol2   # one folder or file
@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 CHECKS = [
-    ('em dash', re.compile(r'(?<!-)---(?!-)')),
+    ('em dash', re.compile(r'(?<!-)---(?!-)|—')),
     ('i.e./e.g.', re.compile(r'\b(i\.e\.|e\.g\.)')),
     ('hard-coded number', re.compile(
         r'(Ch\.~?\s?\d|\\S\s?\d|\bSection~?\s?\d|\bFigure~?\s?\d|\bFig\.~?\s?\d|'
@@ -26,7 +26,10 @@ CHECKS = [
         r'\bVolume~I+,?~?\s?Chapter)')),
     ('colour in prose', re.compile(r'\\textcolor')),
     ('raw box', re.compile(r'\\begin\{tcolorbox\}|\\begin\{multicols\}|\\begin\{(whybox|summarybox)\}')),
-    ('non-native figure', re.compile(r'\\includegraphics|\\begin\{tikzpicture\}')),
+    ('non-native figure', re.compile(r'\\includegraphics')),
+    ('bare pKa', re.compile(r'\bp[Kk]a\b|\bp[Kk]b\b')),
+    ('2-word locant', re.compile(r'\b\d-(butanol|propanol|pentanol|butene|pentene|hexanol)\b')),
+    ('leftover TODO', re.compile(r'TODO\(upgrade\)')),
     ('toward', re.compile(r'\btoward\b')),
     ('American spelling', re.compile(
         # "meter" (an instrument) and "gray" (the SI unit) are correct British usage

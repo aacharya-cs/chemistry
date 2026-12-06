@@ -12,7 +12,7 @@ import re
 import sys
 from pathlib import Path
 
-KINDS = ['defbox', 'keybox', 'methodbox', 'tablebox', 'derivbox', 'exbox',
+KINDS = ['defbox', 'keybox', 'ideabox', 'reactionbox', 'mechbox', 'methodbox', 'tablebox', 'derivbox', 'exbox', 'archetype', 'prob', 'beyondbox', 'misconception',
          'archq', 'challengebox', 'remarkbox', 'trapbox', 'motivbox']
 
 
