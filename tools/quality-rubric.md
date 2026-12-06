@@ -39,5 +39,5 @@ line is PASS. For a FAIL, the reviewer cites the place (`file:line`) and says wh
 13. **Practice graded and answered.** Practice problems run from routine to demanding, cover the
     chapter, and every answer is given and correct.
 14. **Exam coverage.** Everything the current JEE Main, JEE Advanced and NEET syllabi list for the
-    chapter's topics is covered (Chapter 12 of Volume II is reference only: polymers and everyday
-    chemistry left the JEE Main and NEET syllabi in 2024).
+    chapter's topics is covered. Chapter 12 of Volume II covers topics that left the NCERT books (2022) and
+    JEE Main (2024) and are not in NEET UG 2026, but remain in JEE Advanced (unchanged since 2023).

@@ -10,7 +10,8 @@ from a few ideas rather than list facts, and be candid about where a model stops
   periodicity, bonding, thermodynamics, equilibrium, redox, gases and liquids.
 - **Volume II, Organic Chemistry** (13 chapters, parts A–D): foundations and nomenclature,
   isomerism, electronic effects, purification and analysis, hydrocarbons, haloalkanes, alcohols,
-  carbonyls, acids, amines, biomolecules, polymers (reference only), the road map.
+  carbonyls, acids, amines, biomolecules, polymers and everyday chemistry (JEE Advanced only; scope under
+  the owner's review), the road map.
 - Planned, not yet written (owner's decision, 2026-12-06): Class 12 physical chemistry (solutions,
   electrochemistry, kinetics) and inorganic chemistry (s-, p-, d-, f-block, coordination compounds,
   hydrogen, metallurgy) as further volumes.
@@ -281,7 +282,9 @@ Never declare a chapter finished while its build has errors, the gate fails, or 
 
 ## Status
 
-See the git log and `reviews/`. Pilot upgrades (2026-12-06, under the earlier, lighter brief): Vol I
+See the git log and `reviews/`. All 21 chapters have had the full review pass and the book-wide
+consistency pass (`reviews/book-consistency.md`), 2026-12-06: 596 pages, 0 errors, 0 undefined
+references, every chapter PASS. Pilot upgrades (2026-12-06, under the earlier, lighter brief): Vol I
 ch07, Vol II ch06; both get the full review pass too. Owner's decisions (2026-12-06): STP molar volume
 22.7 L; Vol I ch07 gives a basic introduction to electrode potentials and \(\Delta G^\circ=-nFE^\circ\)
 (before the Class 12 electrochemistry volume). Policy for NCERT-versus-measured data (e.g. C-Cl in
