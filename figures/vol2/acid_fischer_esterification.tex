@@ -1,0 +1,23 @@
+% fig:acid-fischer-esterification: mechanism of acid-catalysed (Fischer) esterification in five
+% steps, with curly arrows for the addition (2) and the loss of water (4); drawn inline by \figinput
+% (chemfig, remember-picture curly arrows). New figure, 2026-12-06 (review vol2-ch09).
+{\setchemfig{atom sep=2.2em}\footnotesize
+\begin{tabular}{@{}c@{}}
+\chemfig{R-C(=[:90]O)-[:0]OH}%
+\ \ $\xrightarrow[\text{(1)}]{\ \mathrm{H^+}\ }$\ \
+\chemfig{R-@{cb}C(=[@{pib}:90]@{ob}O^{+}-[:0]H)-[:270]OH}\hspace{2.2em}%
+\chemfig{@{nuo}\charge{180=\:}{O}(-[:90]H)-[:0]R'}%
+\chemmove{\draw[curly](nuo.180)..controls +(160:6mm) and +(20:6mm)..(cb.20);
+          \draw[curly](pib)..controls +(180:5mm) and +(200:4mm)..(ob.west);}%
+\ \ $\xrightarrow[\text{(2)}]{\ \text{addition}\ }$\ \
+\chemfig{R-C(-[:90]OH)(-[:270]OH)-[:0]O^{+}(-[:90]H)-[:0]R'}
+\\[30pt]
+$\xrightarrow[\text{(3)}]{\ \text{proton transfer}\ }$\ \
+\chemfig{R-C(-[@{bt}:90]@{od}\charge{180=\:}{O}H)(-[@{bw}:270]@{ow}O^{+}H_2)-[:0]OR'}%
+\chemmove{\draw[curly](od.180)..controls +(200:6mm) and +(160:5mm)..(bt);
+          \draw[curly](bw)..controls +(180:6mm) and +(170:5mm)..(ow.west);}%
+\ \ $\xrightarrow[\text{(4)}]{\ -\mathrm{H_2O}\ }$\ \
+\chemfig{R-C(=[:90]O^{+}H)-[:0]OR'}%
+\ \ $\xrightarrow[\text{(5)}]{\ -\mathrm{H^+}\ }$\ \
+\chemfig{R-C(=[:90]O)-[:0]OR'}
+\end{tabular}}

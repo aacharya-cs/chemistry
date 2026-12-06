@@ -27,7 +27,7 @@ CHECKS = [
     ('colour in prose', re.compile(r'\\textcolor')),
     ('raw box', re.compile(r'\\begin\{tcolorbox\}|\\begin\{multicols\}|\\begin\{(whybox|summarybox)\}')),
     ('non-native figure', re.compile(r'\\includegraphics')),
-    ('Greek in \\mathrm (prints as a ligature)', re.compile(r'\\mathrm\{[^}]*(\\(alpha|beta|gamma|delta|pi|sigma|mu|nu|lambda)\b|[\u03b1-\u03c9])')),
+    ('Greek in \\mathrm (prints as a ligature)', re.compile(r'\\mathrm\{[^}]*(\\(alpha|beta|gamma|delta|pi|sigma|mu|nu|lambda|Delta|Lambda|Sigma|Pi)\b|[\u03b1-\u03c9])')),
     ('pressure as capital P', re.compile(r'\bP_\{?\\(text|mathrm)\{(ext|int|total|gas)|\bPV\b|\bP_\{?(A|B|\\text\{A\})\}?\b')),
     ('bare pKa', re.compile(r'\bp[Kk]a\b|\bp[Kk]b\b')),
     ('2-word locant', re.compile(r'\b\d-(butanol|propanol|pentanol|butene|pentene|hexanol)\b')),

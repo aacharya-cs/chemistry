@@ -1,0 +1,31 @@
+% fig:acid-substituent-effects: pKa of substituted carboxylic acids in water at 298 K, in three panels
+% (number of chlorines, which halogen, distance of Cl from COOH). Data as in Vol II ch03
+% (sec:elec-alcohols-phenols-carboxylic). Cached by \tikzfig. New figure, 2026-12-06 (review vol2-ch09).
+\begin{tikzpicture}[font=\scriptsize,yscale=0.62]
+% axis
+\draw[cInk,thin] (-0.4,0)--(-0.4,5.3);
+\foreach \y in {0,1,...,5}{\draw[cInk,thin] (-0.48,\y)--(-0.4,\y) node[left=2pt]{\y};}
+\node[rotate=90,font=\footnotesize] at (-1.15,2.6) {p$K_a$ (lower = stronger acid)};
+\draw[cGrey,thin] (-0.4,0)--(14.2,0);
+% panel 1: number of chlorines
+\foreach \x/\v/\l/\c in {0.3/4.76/{\ce{CH3}\\COOH}/cSteel, 1.4/2.86/{\ce{ClCH2}\\COOH}/cPrim, 2.5/1.29/{\ce{Cl2CH}\\COOH}/cPrim, 3.6/0.65/{\ce{Cl3C}\\COOH}/cPrim}{
+  \fill[\c!75] (\x-0.35,0) rectangle (\x+0.35,\v);
+  \node[above] at (\x,\v) {\v};
+  \node[below,rotate=0,text width=11mm,align=center] at (\x,-0.05) {\l};}
+\node[font=\footnotesize\bfseries,align=center] at (1.95,6.0) {(a) more chlorines};
+% panel 2: which halogen
+\foreach \x/\v/\l in {5.3/3.18/I, 6.4/2.90/Br, 7.5/2.86/Cl, 8.6/2.59/F}{
+  \fill[cTeal!75] (\x-0.35,0) rectangle (\x+0.35,\v);
+  \node[above] at (\x,\v) {\v};
+  \node[below,text width=11mm,align=center] at (\x,-0.05) {\l};}
+\node[below] at (6.95,-1.0) {(\ce{XCH2COOH}, X as shown)};
+\node[font=\footnotesize\bfseries,align=center] at (6.95,6.0) {(b) more electronegative X};
+% panel 3: distance
+\foreach \x/\v/\l in {10.3/4.82/butanoic, 11.4/4.52/4-chloro-, 12.5/4.05/3-chloro-, 13.6/2.86/2-chloro-}{
+  \fill[cAcc!75] (\x-0.35,0) rectangle (\x+0.35,\v);
+  \node[above] at (\x,\v) {\v};
+  \node[below,text width=11mm,align=center] at (\x,-0.05) {\l};}
+\node[below] at (11.95,-1.0) {(chlorobutanoic acids)};
+\node[font=\footnotesize\bfseries,align=center] at (11.95,6.0) {(c) Cl closer to COOH};
+\draw[cGrey,dashed] (4.45,-0.2)--(4.45,6.3); \draw[cGrey,dashed] (9.45,-0.2)--(9.45,6.3);
+\end{tikzpicture}

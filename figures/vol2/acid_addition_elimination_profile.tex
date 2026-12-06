@@ -1,0 +1,18 @@
+% fig:acid-addition-elimination-profile: schematic energy profile of nucleophilic acyl substitution
+% (two transition states, tetrahedral intermediate in the valley between). Qualitative; no numbers.
+% Cached by \tikzfig. New figure, 2026-12-06 (review vol2-ch09).
+\begin{tikzpicture}[font=\scriptsize,x=1cm,y=1cm]
+\draw[->,cInk] (0,0)--(0,4.3) node[above,font=\footnotesize]{energy};
+\draw[->,cInk] (0,0)--(9.6,0) node[below left,font=\footnotesize,yshift=-2pt]{progress of reaction};
+\draw[very thick,cPrim] (0.2,1.6)--(1.5,1.6) .. controls (2.1,1.6) and (2.2,3.6) .. (2.6,3.6)
+  .. controls (3.0,3.6) and (3.8,2.4) .. (4.5,2.4) .. controls (5.2,2.4) and (6.0,3.2) .. (6.4,3.2)
+  .. controls (6.8,3.2) and (7.3,0.8) .. (8.0,0.8)--(9.3,0.8);
+\node[above] at (0.85,1.65) {RCOL + Nu$^-$};
+\node[above] at (8.65,0.85) {RCONu + L$^-$};
+\node[align=center,above] at (2.6,3.65) {TS 1\\(Nu--C bond forming)};
+\node[align=center,above] at (6.4,3.25) {TS 2\\(C--L bond breaking)};
+\node[align=center,below] at (4.5,2.3) {tetrahedral\\intermediate};
+\draw[cSteel,dashed] (1.5,1.6)--(2.6,1.6);
+\draw[cSteel,<->] (2.6,1.62)--(2.6,3.52);
+\node[right,cSteel] at (2.62,2.1) {$E_a$};
+\end{tikzpicture}

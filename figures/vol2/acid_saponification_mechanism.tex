@@ -1,0 +1,23 @@
+% fig:acid-saponification-mechanism: alkaline hydrolysis of an ester: addition of hydroxide,
+% elimination of alkoxide, then the irreversible proton transfer that gives the carboxylate;
+% drawn inline by \figinput (chemfig, remember-picture arrows). New figure, 2026-12-06 (review vol2-ch09).
+{\setchemfig{atom sep=2.2em}\footnotesize
+\begin{tabular}{@{}c@{}}
+\chemfig{@{nu}H\charge{90=\:,0:2pt=$\scriptstyle-$}{O}}\hspace{1.2em}%
+\chemfig{@{c}C(=[@{pi}:90]@{o}O)(-[:210]R)-[:-30]OR'}%
+\chemmove{\draw[curly](nu.15)..controls +(40:6mm) and +(160:5mm)..(c.170);
+          \draw[curly](pi)..controls +(0:5mm) and +(-20:4mm)..(o.east);}%
+\ \ $\longrightarrow$\ \
+\chemfig{@{c2}C(-[@{co}:90]@{om}\charge{180=\:}{O}^{-})(-[:180]HO)(-[:270]R)-[@{cl}:0]@{l}OR'}%
+\chemmove{\draw[curly](om.190)..controls +(200:6mm) and +(150:5mm)..(co);
+          \draw[curly](cl)..controls +(-90:5mm) and +(-90:5mm)..(l.south);}%
+\ \ $\longrightarrow$\ \
+\chemfig{C(=[:90]O)(-[:210]R)-[:-30]@{oh}O-[@{bh}:30]@{h}H}\hspace{1.2em}%
+\chemfig{@{ro}\charge{110=\:,45:1pt=$\scriptstyle-$}{O}-[:0]R'}%
+\chemmove{\draw[curly](ro.110)..controls +(120:7mm) and +(60:6mm)..(h.north);
+          \draw[curly](bh)..controls +(-60:5mm) and +(-20:4mm)..(oh.south east);}%
+\ \ $\longrightarrow$\ \
+\chemfig{C(=[:90]O)(-[:210]R)-[:-30]\charge{0:1.5pt=$\scriptstyle-$}{O}}\ $+$\ \chemfig{HOR'}
+\\[4pt]
+\hspace*{3.6em}addition\hspace{9.5em}elimination of $\mathrm{R'O^-}$\hspace{6.8em}proton transfer (one-way)
+\end{tabular}}

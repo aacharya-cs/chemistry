@@ -1,0 +1,22 @@
+% fig:acid-acyl-substitution-mechanism: nucleophilic acyl substitution in two steps, addition to the
+% carbonyl carbon (tetrahedral intermediate) then elimination of the leaving group L; drawn inline by
+% \figinput (chemfig, remember-picture curly arrows). New figure, 2026-12-06 (review vol2-ch09).
+{\setchemfig{atom sep=2.3em}%
+\begin{tabular}{@{}c@{\ }c@{\ }c@{\ }c@{\ }c@{}}
+\chemfig{@{nu}\charge{0=\:,70:1pt=$\scriptstyle-$}{Nu}}\hspace{1.4em}%
+\chemfig{@{c}C(=[@{pi}:90]@{o}O)(-[:210]R)-[:-30]L}%
+\chemmove{\draw[curly](nu.10)..controls +(30:6mm) and +(160:5mm)..(c.170);
+          \draw[curly](pi)..controls +(0:5mm) and +(-20:4mm)..(o.east);}
+&
+$\xrightarrow{\ \text{addition}\ }$
+&
+\chemfig{@{c2}C(-[@{co}:90]@{om}\charge{180=\:}{O}^{-})(-[:180]Nu)(-[:270]R)-[@{cl}:0]@{l}L}%
+\chemmove{\draw[curly](om.190)..controls +(200:6mm) and +(150:5mm)..(co);
+          \draw[curly](cl)..controls +(-90:5mm) and +(-90:5mm)..(l.south);}
+&
+$\xrightarrow{\ \text{elimination}\ }$
+&
+\chemfig{C(=[:90]O)(-[:210]R)-[:-30]Nu}\hspace{1em}$+$\hspace{0.6em}\chemfig{L^{-}}
+\\[6pt]
+\footnotesize trigonal, sp$^2$ carbon & & \footnotesize tetrahedral intermediate, sp$^3$ carbon & & \footnotesize trigonal again: L replaced by Nu
+\end{tabular}}
