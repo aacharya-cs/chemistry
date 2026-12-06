@@ -1,7 +1,8 @@
-% fig:atom-de-broglie-standing: converted from the source book; cached by \tikzfig
+% fig:atom-de-broglie-standing: a whole number (n = 4) of de Broglie wavelengths around a Bohr orbit; cached by \tikzfig
 \begin{tikzpicture}[>=Stealth,font=\footnotesize]
- \draw[ink!30,dashed] (0,0) circle(2);
- \draw[hlblue,thick,samples=260,domain=0:360] plot({(2+0.32*sin(4*\x))*cos(\x)},{(2+0.32*sin(4*\x))*sin(\x)});
+ \draw[ink!30,dashed] (0,0) circle(1.6);
+ \draw[hlblue,thick,samples=260,domain=0:360] plot({(1.6+0.28*sin(4*\x))*cos(\x)},{(1.6+0.28*sin(4*\x))*sin(\x)});
  \fill[hlred] (0,0) circle(2.3pt);
- \node[ink] at (0,-2.85){$2\pi r = n\lambda$\quad(here $n=4$)};
+ \node[ink] at (0,-2.3){$2\pi r = n\lambda$\quad(here $n=4$: four crests around the orbit)};
+ \draw[<->,ink!60] (0,0)--(150:1.6) node[midway,above,sloped]{$r$};
 \end{tikzpicture}

@@ -1,14 +1,72 @@
-% fig:bio-schematic-dna-double: converted from the source book; cached by \tikzfig
+% fig:bio-schematic-dna-double: schematic of the DNA double helix, flattened (generated)
 \begin{tikzpicture}[font=\scriptsize]
-\draw[very thick,hlblue] plot[smooth,domain=0:10,samples=80] (\x,{0.9*sin(deg(\x*0.9))});
-\draw[very thick,hlteal] plot[smooth,domain=0:10,samples=80] (\x,{-0.9*sin(deg(\x*0.9))});
-\foreach \x/\a/\b/\c in {0.6/A/T/hlred,1.4/G/C/hlgreen,2.2/T/A/hlred,4.1/C/G/hlgreen,4.9/A/T/hlred,5.7/G/C/hlgreen,7.6/T/A/hlred,8.4/C/G/hlgreen,9.2/A/T/hlred}{
- \pgfmathsetmacro{\y}{0.9*sin(deg(\x*0.9))}
- \draw[\c,thick] (\x,\y)--(\x,-\y);
- \node[fill=white,inner sep=0.5pt] at (\x,{\y*0.45}){\a};
- \node[fill=white,inner sep=0.5pt] at (\x,{-\y*0.45}){\b};}
-\node[text=hlblue,anchor=west] at (10.15,0.4){strand 1 (sugar--phosphate backbone)};
-\node[text=hlteal,anchor=west] at (10.15,-0.4){strand 2 (antiparallel)};
-\node[text=hlred] at (2.6,-1.5){A=T: two H-bonds};
-\node[text=hlgreen] at (6.6,-1.5){G$\equiv$C: three H-bonds};
+\draw[line width=2.2pt,hlblue] plot[smooth,domain=0:10,samples=120] (\x,{1.00*sin(deg(\x*0.90))});
+\draw[line width=2.2pt,hlteal] plot[smooth,domain=0:10,samples=120] (\x,{-1.00*sin(deg(\x*0.90))});
+\draw[hlred,line width=1.4pt] (0.85,0.61)--(0.85,0.13);
+\draw[hlred,line width=1.4pt] (0.85,-0.61)--(0.85,-0.13);
+\draw[cInk,densely dotted,thick] (0.85,0.13)--(0.85,-0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (0.85,0.39) {A};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (0.85,-0.39) {T};
+\draw[hlred,line width=1.4pt] (1.35,0.86)--(1.35,0.13);
+\draw[hlred,line width=1.4pt] (1.35,-0.86)--(1.35,-0.13);
+\draw[cInk,densely dotted,thick] (1.35,0.13)--(1.35,-0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (1.35,0.52) {T};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (1.35,-0.52) {A};
+\draw[hlgreen,line width=1.4pt] (1.85,0.92)--(1.85,0.13);
+\draw[hlgreen,line width=1.4pt] (1.85,-0.92)--(1.85,-0.13);
+\draw[cInk,densely dotted,thick] (1.85,0.13)--(1.85,-0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (1.85,0.56) {G};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (1.85,-0.56) {C};
+\draw[hlgreen,line width=1.4pt] (2.35,0.78)--(2.35,0.13);
+\draw[hlgreen,line width=1.4pt] (2.35,-0.78)--(2.35,-0.13);
+\draw[cInk,densely dotted,thick] (2.35,0.13)--(2.35,-0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (2.35,0.48) {C};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (2.35,-0.48) {G};
+\draw[hlred,line width=1.4pt] (4.35,-0.62)--(4.35,-0.13);
+\draw[hlred,line width=1.4pt] (4.35,0.62)--(4.35,0.13);
+\draw[cInk,densely dotted,thick] (4.35,-0.13)--(4.35,0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (4.35,-0.39) {T};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (4.35,0.39) {A};
+\draw[hlred,line width=1.4pt] (4.85,-0.86)--(4.85,-0.13);
+\draw[hlred,line width=1.4pt] (4.85,0.86)--(4.85,0.13);
+\draw[cInk,densely dotted,thick] (4.85,-0.13)--(4.85,0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (4.85,-0.53) {A};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (4.85,0.53) {T};
+\draw[hlgreen,line width=1.4pt] (5.35,-0.91)--(5.35,-0.13);
+\draw[hlgreen,line width=1.4pt] (5.35,0.91)--(5.35,0.13);
+\draw[cInk,densely dotted,thick] (5.35,-0.13)--(5.35,0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (5.35,-0.56) {G};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (5.35,0.56) {C};
+\draw[hlgreen,line width=1.4pt] (5.85,-0.77)--(5.85,-0.13);
+\draw[hlgreen,line width=1.4pt] (5.85,0.77)--(5.85,0.13);
+\draw[cInk,densely dotted,thick] (5.85,-0.13)--(5.85,0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (5.85,-0.48) {C};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (5.85,0.48) {G};
+\draw[hlred,line width=1.4pt] (7.85,0.62)--(7.85,0.13);
+\draw[hlred,line width=1.4pt] (7.85,-0.62)--(7.85,-0.13);
+\draw[cInk,densely dotted,thick] (7.85,0.13)--(7.85,-0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (7.85,0.39) {A};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (7.85,-0.39) {T};
+\draw[hlred,line width=1.4pt] (8.35,0.86)--(8.35,0.13);
+\draw[hlred,line width=1.4pt] (8.35,-0.86)--(8.35,-0.13);
+\draw[cInk,densely dotted,thick] (8.35,0.13)--(8.35,-0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (8.35,0.53) {T};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (8.35,-0.53) {A};
+\draw[hlgreen,line width=1.4pt] (8.85,0.91)--(8.85,0.13);
+\draw[hlgreen,line width=1.4pt] (8.85,-0.91)--(8.85,-0.13);
+\draw[cInk,densely dotted,thick] (8.85,0.13)--(8.85,-0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (8.85,0.56) {G};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (8.85,-0.56) {C};
+\draw[hlgreen,line width=1.4pt] (9.35,0.77)--(9.35,0.13);
+\draw[hlgreen,line width=1.4pt] (9.35,-0.77)--(9.35,-0.13);
+\draw[cInk,densely dotted,thick] (9.35,0.13)--(9.35,-0.13);
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (9.35,0.47) {C};
+\node[fill=white,inner sep=0.6pt,font=\scriptsize] at (9.35,-0.47) {G};
+\node[text=hlblue,anchor=east,font=\scriptsize] at (-0.08,0.12) {$5^\prime$};
+\node[text=hlteal,anchor=east,font=\scriptsize] at (-0.08,-0.22) {$3^\prime$};
+\node[text=hlblue,anchor=west,font=\scriptsize] at (10.08,0.41) {$3^\prime$};
+\node[text=hlteal,anchor=west,font=\scriptsize] at (10.08,-0.41) {$5^\prime$};
+\node[text=hlblue,anchor=west,font=\scriptsize] at (10.5,0.55) {strand 1: sugar--phosphate backbone, $5^\prime\to3^\prime$};
+\node[text=hlteal,anchor=west,font=\scriptsize] at (10.5,-0.55) {strand 2: runs the other way (antiparallel)};
+\node[anchor=north,font=\scriptsize,align=center] at (5,-1.35) {\textcolor{hlred}{A with T}, \textcolor{hlgreen}{G with C}; dotted: the hydrogen bonds (two in A$\cdots$T, three in G$\cdots$C)};
 \end{tikzpicture}

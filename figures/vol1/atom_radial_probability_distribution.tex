@@ -1,13 +1,21 @@
-% fig:atom-radial-probability-distribution: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[x=0.55cm,y=1.02cm,>=Stealth,font=\footnotesize]
- \draw[->,ink] (0,0)--(12.5,0) node[right]{$r/a_0$};
- \draw[->,ink] (0,0)--(0,3.2) node[above]{$4\pi r^2R^2$};
- \draw[hlblue,thick,samples=200,domain=0.02:12] plot(\x,{19.2*exp(-2*\x)*\x*\x});
- \draw[hlred,thick,samples=240,domain=0.02:12] plot(\x,{1.70*exp(-\x)*(2-\x)*(2-\x)*\x*\x});
- \draw[hlgreen,thick,samples=240,domain=0.02:12] plot(\x,{0.555*exp(-\x)*\x*\x*\x*\x});
- \fill[hlred] (2,0) circle(1.7pt);
- \node[hlred,below,font=\scriptsize] at (2,-0.04){radial node};
- \node[hlblue,right] at (6.4,2.9){$1s$: 1 peak, 0 nodes};
- \node[hlred,right] at (6.4,2.5){$2s$: 2 peaks, 1 node};
- \node[hlgreen,right] at (6.4,2.1){$2p$: 1 peak, 0 nodes};
+% fig:atom-radial-probability-distribution: hydrogen radial distribution functions P(r) = r^2 R^2 (= 4 pi r^2 psi^2 for s),
+% normalised (each curve encloses unit area), r in units of a0; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=11.5cm,height=5.6cm,axis lines=left,xmin=0,xmax=14.5,ymin=0,ymax=0.62,
+  xlabel={distance from the nucleus, $r/a_0$},ylabel={$P(r)=r^2R^2$ (per $a_0$)},
+  xtick={0,1,2,4,5.24,8,10,12,14},xticklabels={0,1,2,4,5.2,8,10,12,14},ytick={0,0.2,0.4,0.6},
+  tick label style={font=\footnotesize},label style={font=\footnotesize},clip=false]
+\addplot[cPrim,very thick,samples=200,domain=0:14.5]{4*x^2*exp(-2*x)};
+\addplot[cCrim,very thick,samples=300,domain=0:14.5]{x^2*(2-x)^2*exp(-x)/8};
+\addplot[cFor,very thick,samples=200,domain=0:14.5]{x^4*exp(-x)/24};
+\draw[cSteel,densely dotted] (axis cs:1,0)--(axis cs:1,0.541);
+\draw[cSteel,densely dotted] (axis cs:4,0)--(axis cs:4,0.195);
+\draw[cSteel,densely dotted] (axis cs:5.24,0)--(axis cs:5.24,0.191);
+\fill[cCrim] (axis cs:2,0) circle(1.8pt);
+\draw[cCrim,thin] (axis cs:2,0.012)--(axis cs:2.75,0.37);
+\node[cCrim,font=\footnotesize,anchor=south west] at (axis cs:2.6,0.37){radial node of $2s$ at $r=2a_0$};
+\node[cPrim,font=\footnotesize,anchor=west] at (axis cs:1.6,0.53){$1s$: 1 peak (at $a_0$), no node};
+\node[cFor,font=\footnotesize,anchor=west] at (axis cs:4.3,0.235){$2p$: 1 peak (at $4a_0$), no radial node};
+\node[cCrim,font=\footnotesize,anchor=west] at (axis cs:8.3,0.135){$2s$: 2 peaks, 1 radial node};
+\end{axis}
 \end{tikzpicture}

@@ -1,11 +1,10 @@
-% fig:hydro-hydration-propyne-water: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:hydro-hydration-propyne-water: hydration of propyne via the enol to propanone; drawn
+% inline by \figinput (chemfig).  Names set under each structure with \chemname.
 \setchemfig{atom sep=1.9em}
 \schemestart
-\chemfig{H_3C-C~CH}
-\arrow{->[\scriptsize \ce{H2O}][\scriptsize \ce{HgSO4}, dil.\ \ce{H2SO4}, 333 K]}[,1.5]
-\chemfig{H_3C-C(-[2]OH)=CH_2}
-\arrow{->[\scriptsize tautomerism]}
-\chemfig{H_3C-C(=[2]O)-CH_3}
+\chemname{\chemfig{H_3C-C~CH}}{propyne}
+\arrow{->[\scriptsize \ce{H2O}, \ce{HgSO4}][\scriptsize dil.\ \ce{H2SO4}, 333 K]}[,2.6]
+\chemname{\chemfig{H_3C-C(-[2]OH)=CH_2}}{enol (unstable)}
+\arrow{->[\scriptsize tautomerism][\scriptsize (fast)]}[,1.8]
+\chemname{\chemfig{H_3C-C(=[2]O)-CH_3}}{propanone}
 \schemestop
-\par\smallskip
-\small propyne \hspace{3.2cm} enol (unstable) \hspace{2.4cm} propanone

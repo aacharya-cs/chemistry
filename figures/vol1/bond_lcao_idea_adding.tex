@@ -1,16 +1,41 @@
-% fig:bond-lcao-idea-adding: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\footnotesize]
- \shade[ball color=hlblue!30] (0,2.2) circle(0.4);
- \shade[ball color=hlblue!30] (1.05,2.2) circle(0.4);
- \node[left,font=\scriptsize] at (-0.45,2.2){two AOs};
- \node[hlgreen,font=\scriptsize] at (2.15,3.4){add (in phase)};
- \draw[->,ink] (1.65,2.35)--(2.6,2.95);
- \shade[ball color=hlgreen!45] (3.6,3.0) ellipse[x radius=0.85,y radius=0.42];
- \node[right,align=left,font=\scriptsize,hlgreen] at (4.55,3.0){bonding $\sigma$: density piled\\\emph{between} nuclei, lower energy};
- \node[hlred,font=\scriptsize] at (2.2,1.05){subtract (out of phase)};
- \draw[->,ink] (1.65,2.05)--(2.6,1.5);
- \shade[ball color=hlred!45] (3.15,1.3) circle(0.38);
- \shade[ball color=hlred!20] (4.15,1.3) circle(0.38);
- \draw[ink,densely dashed] (3.65,0.78)--(3.65,1.82); \node[ink,font=\scriptsize,below] at (3.65,0.75){node};
- \node[right,align=left,font=\scriptsize,hlred] at (4.75,1.3){antibonding $\sigma^*$: node\\\emph{between} nuclei, higher energy};
+% fig:bond-lcao-idea-adding: two 1s orbitals added in phase (bonding sigma) and out of phase (antibonding sigma*), with the energy levels
+\begin{tikzpicture}[font=\scriptsize,
+  lev/.style={line width=1.1pt,cInk},
+  phplus/.style={fill=cPrim!35,draw=cPrim,thin line},
+  phminus/.style={fill=cAcc!35,draw=cAcc,thin line}]
+% ---- in phase
+\begin{scope}[yshift=1.5cm]
+  \path[phplus] (0,0) circle (0.45); \path[phplus] (1.15,0) circle (0.45);
+  \node[dot,cInk] at (0,0) {}; \node[dot,cInk] at (1.15,0) {};
+  \node at (0,0.25) {$+$}; \node at (1.15,0.25) {$+$};
+  \node[left,align=right] at (-0.55,0) {$1s_\mathrm{A}$ and $1s_\mathrm{B}$,\\same phase};
+  \draw[-bookhead,thin line,cInk] (1.85,0)--(2.85,0) node[midway,above] {add};
+  \path[phplus] (4.15,0) ellipse (1.0 and 0.5);
+  \node[dot,cInk] at (3.75,0) {}; \node[dot,cInk] at (4.55,0) {};
+  \node at (4.15,0.25) {$+$};
+  \node[align=center] at (4.15,-0.8) {bonding $\sigma_{1s}$: density built\\up between the nuclei};
+\end{scope}
+% ---- out of phase
+\begin{scope}[yshift=-0.9cm]
+  \path[phplus] (0,0) circle (0.45); \path[phminus] (1.15,0) circle (0.45);
+  \node[dot,cInk] at (0,0) {}; \node[dot,cInk] at (1.15,0) {};
+  \node at (0,0.25) {$+$}; \node at (1.15,0.25) {$-$};
+  \node[left,align=right] at (-0.55,0) {$1s_\mathrm{A}$ and $1s_\mathrm{B}$,\\opposite phase};
+  \draw[-bookhead,thin line,cInk] (1.85,0)--(2.85,0) node[midway,above] {subtract};
+  \path[phplus] (3.6,0) ellipse (0.5 and 0.42); \path[phminus] (4.7,0) ellipse (0.5 and 0.42);
+  \node[dot,cInk] at (3.7,0) {}; \node[dot,cInk] at (4.6,0) {};
+  \node at (3.5,0.2) {$+$}; \node at (4.8,0.2) {$-$};
+  \draw[cInk,densely dashed,thin line] (4.15,-0.65)--(4.15,0.65) node[above] {nodal plane};
+  \node[align=center] at (4.15,-1.05) {antibonding $\sigma^*_{1s}$: no density\\between the nuclei};
+\end{scope}
+% ---- energy levels
+\begin{scope}[xshift=7.3cm,yshift=-0.2cm]
+  \draw[-bookhead,thin line,cInk] (-0.5,-1.2)--(-0.5,2.0) node[above] {energy};
+  \draw[lev] (0,0.3)--(0.5,0.3) node[below,midway] {$1s_\mathrm{A}$};
+  \draw[lev] (2.5,0.3)--(3.0,0.3) node[below,midway] {$1s_\mathrm{B}$};
+  \draw[lev,cPrim] (1.0,-0.6)--(2.0,-0.6) node[below,midway,text=cInk] {$\sigma_{1s}$ (lower)};
+  \draw[lev,cAcc] (1.0,1.4)--(2.0,1.4) node[above,midway,text=cInk] {$\sigma^*_{1s}$ (higher)};
+  \draw[guide] (0.5,0.3)--(1.0,-0.6); \draw[guide] (0.5,0.3)--(1.0,1.4);
+  \draw[guide] (2.5,0.3)--(2.0,-0.6); \draw[guide] (2.5,0.3)--(2.0,1.4);
+\end{scope}
 \end{tikzpicture}

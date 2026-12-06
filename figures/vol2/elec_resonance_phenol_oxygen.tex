@@ -1,9 +1,22 @@
-% fig:elec-resonance-phenol-oxygen: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=1.65em}
-\begin{tabular}{c}
-\chemfig{[:-120]*6((-[:90]\charge{90=\:,180=\:}{O}H)=-=-=-)} $\leftrightarrow$
-\chemfig{[:-120]*6((=[:90]\chemabove{O}{+}H)-\charge{150=$\scriptstyle-$}{}-=-=-)} $\leftrightarrow$
-\chemfig{[:-120]*6((=[:90]\chemabove{O}{+}H)-=-\charge{-90=$\scriptstyle-$}{}-=-)} $\leftrightarrow$
-\chemfig{[:-120]*6((=[:90]\chemabove{O}{+}H)-=-=-\charge{30=$\scriptstyle-$}{}-)}\\[12pt]
-\small phenol: +R effect of --OH places negative charge at \emph{ortho} and \emph{para}
-\end{tabular}
+% fig:elec-resonance-phenol-oxygen: +R effect of OH in phenol; four resonance structures with the curly
+% arrows that generate each from the one before; drawn inline by \figinput (chemfig)
+% Ring [:-120]*6(...): C1 top (bears O), C2 upper left, C3 lower left, C4 bottom, C5 lower right, C6 upper right.
+% Arrows always start at a lone pair or a pi bond; negative charge lands on C2 (ortho), C4 (para), C6 (ortho).
+\setchemfig{atom sep=1.9em}
+\newcommand\elecneg[2]{\charge{#1=\:,#2:8pt=$\scriptstyle\ominus$}{}}%
+\newcommand\elecoxp{\charge{90=\:,155:3pt=$\scriptstyle\oplus$}{O}H}%
+\chemfig{[:-120]*6(@{a1}(-[@{ao},,,,]@{o}\charge{90=\:,180=\:}{O}H)=[@{p12}]@{a2}-@{a3}=@{a4}-@{a5}=@{a6}-)}
+\chemmove{\draw[curly](o.west)..controls +(190:5mm) and +(180:4mm)..(ao);
+          \draw[curly](p12)..controls +(150:5mm) and +(120:4mm)..(a2);}
+\ \raisebox{0.3em}{$\leftrightarrow$}\
+\chemfig{[:-120]*6(@{b1}(=[:90]\elecoxp)-@{b2}\elecneg{150}{150}-[@{q23}]@{b3}=[@{q34}]@{b4}-@{b5}=@{b6}-)}
+\chemmove{\draw[curly](b2)..controls +(200:5mm) and +(190:4mm)..(q23);
+          \draw[curly](q34)..controls +(250:5mm) and +(200:4mm)..(b4);}
+\ \raisebox{0.3em}{$\leftrightarrow$}\
+\chemfig{[:-120]*6(@{c1}(=[:90]\elecoxp)-@{c2}=@{c3}-@{c4}\elecneg{-90}{-150}-[@{r45}]@{c5}=[@{r56}]@{c6}-)}
+\chemmove{\draw[curly]([yshift=-3pt]c4)..controls +(-20:6mm) and +(-40:5mm)..(r45);
+          \draw[curly](r56)..controls +(-10:5mm) and +(0:5mm)..(c6);}
+\ \raisebox{0.3em}{$\leftrightarrow$}\
+\chemfig{[:-120]*6((=[:90]\elecoxp)-=-=-\elecneg{30}{30}-)}
+\par\bigskip
+{\small the +R effect of --OH places negative charge at the two \emph{ortho} carbons and the \emph{para} carbon, never at \emph{meta}}

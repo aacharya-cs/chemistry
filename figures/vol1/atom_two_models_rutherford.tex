@@ -1,16 +1,16 @@
-% fig:atom-two-models-rutherford: converted from the source book; cached by \tikzfig
+% fig:atom-two-models-rutherford: Thomson's plum pudding beside Rutherford's nuclear atom (nucleus far too large); cached by \tikzfig
 \begin{tikzpicture}[font=\footnotesize]
 \begin{scope}
 \fill[hlred!18] (0,0) circle(1.15); \draw[hlred!60] (0,0) circle(1.15);
-\foreach \p in {(0.3,0.5),(-0.5,0.2),(0.6,-0.4),(-0.2,-0.6),(-0.6,0.7),(0.0,0.05),(0.75,0.25)}{\fill[hlblue] \p circle(0.08); \node[white,font=\tiny] at \p{$-$};}
-\node[text=hlred,font=\scriptsize] at (-0.65,-0.15){$+$}; \node[text=hlred,font=\scriptsize] at (0.35,-0.15){$+$};
+\foreach \p in {(0.3,0.5),(-0.5,0.2),(0.6,-0.4),(-0.2,-0.6),(-0.6,0.7),(0.0,0.05),(0.75,0.25)}{\fill[hlblue] \p circle(0.085); \draw[white,line width=0.6pt] \p ++(-0.045,0)--++(0.09,0);}
+\node[text=hlred,font=\footnotesize] at (-0.65,-0.15){$+$}; \node[text=hlred,font=\footnotesize] at (0.35,-0.15){$+$};
 \node[align=center] at (0,-1.6){\textbf{Thomson}: electrons in a\\diffuse sphere of $+$ charge};
 \end{scope}
 \begin{scope}[xshift=5.2cm]
 \foreach \r in {0.55,0.95}{\draw[hlblue!35,dashed] (0,0) circle(\r);}
 \fill[hlred] (0,0) circle(0.07);
 \foreach \a/\r in {30/0.55,200/0.55,110/0.95,280/0.95,350/0.95}{\fill[hlblue] (\a:\r) circle(0.07);}
-\draw[->,hlred,thin] (0.6,1.15)--(0.08,0.08); \node[text=hlred,font=\scriptsize,anchor=south west] at (0.55,1.1){tiny dense nucleus};
+\draw[->,hlred,thin] (0.6,1.15)--(0.08,0.08); \node[text=hlred,font=\footnotesize,anchor=south west] at (0.55,1.1){tiny dense nucleus};
 \node[align=center] at (0,-1.6){\textbf{Rutherford}: almost all mass\\in a $+$ nucleus; mostly empty space};
 \end{scope}
 \end{tikzpicture}

@@ -1,6 +1,11 @@
-% fig:basic-si-prefixes-logarithmic: converted from the source book; cached by \tikzfig
+% fig:basic-si-prefixes-logarithmic: SI prefixes on a logarithmic length scale; cached by \tikzfig
+% Reviewed 2026-12-06: virus moved to 1e-7 m (typical 20-300 nm), "city block" at 10^3.5 m (wrong)
+% replaced by a football field at 10^2 m; centi tick added (named in the text); minor decade ticks.
 \begin{tikzpicture}[font=\footnotesize,x=0.62cm]
 \draw[->,thick,ink] (-12.5,0)--(4.6,0) node[right,font=\scriptsize]{length / m};
-\foreach \e/\p in {-12/pico (p),-9/nano (n),-6/micro ($\mu$),-3/milli (m),0/\textbf{metre},3/kilo (k)}{\draw[ink] (\e,-0.1)--(\e,0.1); \node[below,font=\scriptsize,align=center] at (\e,-0.12){$10^{\e}$\\\p};}
-\foreach \e/\t in {-10/atom ($\sim$100 pm),-8/virus,-5/cell,-3/grain of salt,0/person,3.5/city block}{\fill[hlblue] (\e,0) circle(1.8pt); \node[above,font=\scriptsize,text=hlblue,rotate=35,anchor=south west] at (\e,0.12){\t};}
+\foreach \e in {-12,...,4}{\draw[ink] (\e,-0.05)--(\e,0.05);}
+\foreach \e/\p in {-12/pico (p),-9/nano (n),-6/micro ($\mu$),-3/milli (m),0/\textbf{metre},3/kilo (k)}{\draw[ink,thick] (\e,-0.12)--(\e,0.12); \node[below,font=\scriptsize,align=center] at (\e,-0.14){$10^{\e}$\\\p};}
+\draw[ink,thick] (-2,-0.12)--(-2,0.12); \node[below,font=\scriptsize,align=center,text=hlgrey] at (-1.75,-0.95){centi\\[-1pt]($10^{-2}$)};
+\draw[hlgrey] (-2,-0.14)--(-1.85,-0.92);
+\foreach \e/\t in {-10/atom ($\sim$100 pm),-7/virus,-5/cell,-3.5/grain of salt,0.2/person,2/football field}{\fill[hlblue] (\e,0) circle(1.8pt); \node[above,font=\scriptsize,text=hlblue,rotate=35,anchor=south west] at (\e,0.12){\t};}
 \end{tikzpicture}

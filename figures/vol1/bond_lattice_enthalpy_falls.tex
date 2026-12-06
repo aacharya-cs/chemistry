@@ -1,9 +1,18 @@
-% fig:bond-lattice-enthalpy-falls: converted from the source book; cached by \tikzfig
+% fig:bond-lattice-enthalpy-falls: lattice enthalpies (positive, NCERT convention) of the alkali fluorides and the sodium halides; cached by \tikzfig
 \begin{tikzpicture}
-\begin{axis}[width=10cm,height=5cm,ybar,bar width=12pt,ylabel={$|\Delta_{\text{lattice}}H|$ / kJ mol$^{-1}$},symbolic x coords={LiF,NaF,KF,NaCl,NaBr,NaI},xtick=data,ymin=0,ymax=1200,nodes near coords,every node near coord/.append style={font=\tiny},enlarge x limits=0.1]
-\addplot[fill=hlblue!60,draw=hlblue] coordinates {(LiF,1037)(NaF,923)(KF,821)};
-\addplot[fill=hlgreen!60,draw=hlgreen] coordinates {(NaCl,787)(NaBr,747)(NaI,704)};
+\begin{axis}[name=ax1,width=6.4cm,height=5.4cm,ybar,bar width=15pt,
+  symbolic x coords={LiF,NaF,KF},xtick=data,ymin=0,ymax=1200,ytick={0,200,400,600,800,1000},
+  ylabel={$\Delta_\mathrm{lattice}H$ / kJ\,mol$^{-1}$},
+  /pgf/number format/1000 sep={},
+  nodes near coords,every node near coord/.append style={font=\scriptsize},enlarge x limits=0.25,
+  title={\footnotesize cation grows: Li$^+ <$ Na$^+ <$ K$^+$}]
+\addplot[fill=cPrim!45,draw=cPrim] coordinates {(LiF,1037)(NaF,923)(KF,821)};
 \end{axis}
-\node[font=\scriptsize,align=center,text=hlblue] at (2.2,4.25){cation grows $\to$};
-\node[font=\scriptsize,align=center,text=hlgreen] at (6.4,4.25){anion grows $\to$};
+\begin{axis}[at={(ax1.south east)},xshift=1.2cm,width=7.6cm,height=5.4cm,ybar,bar width=15pt,
+  symbolic x coords={NaF,NaCl,NaBr,NaI},xtick=data,ymin=0,ymax=1200,ytick={0,200,400,600,800,1000},
+  /pgf/number format/1000 sep={},
+  nodes near coords,every node near coord/.append style={font=\scriptsize},enlarge x limits=0.2,
+  title={\footnotesize anion grows: F$^- <$ Cl$^- <$ Br$^- <$ I$^-$}]
+\addplot[fill=cFor!45,draw=cFor] coordinates {(NaF,923)(NaCl,788)(NaBr,747)(NaI,704)};
+\end{axis}
 \end{tikzpicture}

@@ -1,13 +1,26 @@
-% fig:isomer-potential-energy-butane: converted from the source book; cached by \tikzfig
+% fig:isomer-potential-energy-butane: potential energy of butane (C2-C3 rotation) and of ethane; cached by \tikzfig
+% butane curve: E = 9.767 + 2.267 cos x - 0.267 cos 2x + 7.233 cos 3x, fitted through 19 (0), 3.8 (60), 16 (120), 0 (180) kJ/mol
+% ethane curve: E = 6.25 (1 + cos 3x), barrier 12.5 kJ/mol
 \begin{tikzpicture}
-\begin{axis}[width=12cm,height=6cm,xmin=0,xmax=360,ymin=-2,ymax=24,xtick={0,60,120,180,240,300,360},
-  xlabel={dihedral angle between the two CH$_3$ groups / degrees},ylabel={energy / kJ mol$^{-1}$},grid=major,grid style={ink!10}]
-\addplot[hlblue,very thick,samples=181,domain=0:360]{9.767+2.267*cos(x)-0.267*cos(2*x)+7.233*cos(3*x)};
-\node[font=\scriptsize,anchor=south] at (axis cs:0,19.2){fully eclipsed};
-\node[font=\scriptsize,anchor=south] at (axis cs:120,16.3){eclipsed};
-\node[font=\scriptsize,anchor=north] at (axis cs:62,3.4){gauche};
-\node[font=\scriptsize,anchor=north,text=hlgreen] at (axis cs:180,-0.2){anti};
-\node[font=\scriptsize,anchor=north] at (axis cs:298,3.4){gauche};
-\draw[<->,hlred,thick] (axis cs:180,0)--(axis cs:180,19) node[midway,right,font=\scriptsize]{19 kJ mol$^{-1}$};
+\begin{axis}[width=11.5cm,height=6.6cm,xmin=0,xmax=360,ymin=-3,ymax=25,xtick={0,60,120,180,240,300,360},
+  ytick={0,5,10,15,20},
+  xlabel={dihedral angle / degrees (CH$_3$/CH$_3$ for butane; one chosen H/H pair for ethane)},
+  ylabel={energy / kJ mol$^{-1}$},grid=major,grid style={cGrey!25},
+  tick label style={font=\small},label style={font=\small},
+  legend style={font=\small,at={(0.5,1.03)},anchor=south,legend columns=2,draw=none},clip=false]
+\addplot[cPrim,very thick,samples=181,domain=0:360]{9.767+2.267*cos(x)-0.267*cos(2*x)+7.233*cos(3*x)};
+\addlegendentry{butane}
+\addplot[cGrey,thick,dashed,samples=121,domain=0:360]{6.25*(1+cos(3*x))};
+\addlegendentry{ethane}
+\node[font=\footnotesize,anchor=west] at (axis cs:4,21.2){fully eclipsed (19)};
+\node[font=\footnotesize,anchor=east] at (axis cs:356,21.2){fully eclipsed};
+\node[font=\footnotesize,anchor=south] at (axis cs:118,16.4){eclipsed (16)};
+\node[font=\footnotesize,anchor=south] at (axis cs:242,16.4){eclipsed (16)};
+\node[font=\footnotesize,anchor=north] at (axis cs:60,-0.4){gauche (3.8)};
+\node[font=\footnotesize,anchor=north] at (axis cs:300,-0.4){gauche (3.8)};
+\node[font=\footnotesize,anchor=north,text=cFor] at (axis cs:180,-0.4){anti (0)};
+\draw[<->,cCrim,thick] (axis cs:374,0)--(axis cs:374,19) node[midway,right,font=\footnotesize,align=left]{19 kJ mol$^{-1}$\\(anti to\\fully eclipsed)};
+\draw[cCrim,densely dotted] (axis cs:360,19)--(axis cs:378,19);
+\draw[cCrim,densely dotted] (axis cs:360,0)--(axis cs:378,0);
 \end{axis}
 \end{tikzpicture}

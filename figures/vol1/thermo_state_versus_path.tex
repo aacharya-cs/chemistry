@@ -1,14 +1,22 @@
-% fig:thermo-state-versus-path: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}
-\begin{axis}[width=8.5cm,height=5.4cm,xlabel={$V$},ylabel={$P$},xmin=0,xmax=10,ymin=0,ymax=10,xtick=\empty,ytick=\empty]
-\addplot[hlblue,very thick,->] coordinates {(2,8)(2,2)}; \addplot[hlblue,very thick,->] coordinates {(2,2)(8,2)};
-\addplot[hlred,very thick,->,domain=2:8,samples=40]{16/x};
-\addplot[only marks,mark=*,mark size=2.2pt,ink] coordinates {(2,8)(8,2)};
-\addplot[draw=none,fill=hlblue!12] coordinates {(2,0)(2,2)(8,2)(8,0)} -- cycle;
-\node[anchor=south east,font=\footnotesize] at (axis cs:2,8){A};
-\node[anchor=north west,font=\footnotesize] at (axis cs:8,2){B};
-\node[text=hlred,font=\scriptsize,anchor=south west] at (axis cs:4.2,4.2){path 2};
-\node[text=hlblue,font=\scriptsize,anchor=north] at (axis cs:5,1.9){path 1};
-\node[font=\scriptsize,align=center] at (axis cs:6.4,7.5){$\Delta U$ the same for both\\$w$ = area under each path: different};
-\end{axis}
+% fig:thermo-state-versus-path: two paths between the same states, different work; cached by \tikzfig
+\begin{tikzpicture}[x=0.62cm,y=0.42cm,font=\small,>=bookhead]
+% work done by the gas = area under each path (plum = work)
+\fill[cPlum!12] (3.5,0) -- plot[domain=3.5:10,samples=60] (\x,{28/\x}) -- (10,0) -- cycle;
+\fill[cPlum!32] (3.5,0) rectangle (10,2.8);
+\draw[->,outline] (0,0)--(11.6,0) node[right]{$V$};
+\draw[->,outline] (0,0)--(0,9.8) node[above]{$p$};
+% path 1: constant volume, then constant pressure
+\draw[curve,cAcc,mid arrow] (3.5,8)--(3.5,2.8);
+\draw[curve,cFor,mid arrow=0.6] (3.5,2.8)--(10,2.8);
+% path 2: a smooth curve (an isotherm)
+\draw[curve,cPrim,mid arrow=0.42,domain=3.5:10,samples=60] plot (\x,{28/\x});
+\node[dot] at (3.5,8){}; \node[dot] at (10,2.8){};
+\node[anchor=south west] at (3.6,8.1){A $(p_1,V_1)$};
+\node[anchor=south west] at (10.0,2.9){B $(p_2,V_2)$};
+\node[cPrim,anchor=south west] at (5.6,5.0){path 2};
+\node[cAcc,anchor=east,align=right] at (3.35,5.4){path 1:\\constant $V$\\(no work)};
+\node[cFor] at (6.75,2.05){path 1: constant $p$};
+\node[cPlum!70!black] at (6.75,0.85){$|w_1|$ = dark area};
+\node[align=left,anchor=west] at (6.6,8.6){$|w_2|$ = dark + light area};
+\node[align=left,anchor=west] at (6.6,7.3){$\Delta U$ the same for both};
 \end{tikzpicture}

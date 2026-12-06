@@ -1,7 +1,18 @@
-% fig:elec-counting-electrons-pyridine: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=1.6em}
-\begin{tabular}{cccccc}
-$\vcenter{\hbox{\chemfig{*6(=-=-=-)}}}$ & $\vcenter{\hbox{\chemfig{[:-108]\charge{90=$\scriptstyle-$}{}*5(-=-=-)}}}$ & $\vcenter{\hbox{\chemfig{[:-128.6]\charge{90=$\scriptstyle+$}{}*7(-=-=-=-)}}}$ & $\vcenter{\hbox{\chemfig{*6(=-=-=N-)}}}$ & $\vcenter{\hbox{\chemfig{*5(=-=-N(-[,0.6]H)-)}}}$ & $\vcenter{\hbox{\setchemfig{atom sep=2.1em}\chemfig{*4(=-=-)}}}$\\[2pt]
-\scriptsize benzene & \scriptsize cyclopentadienyl & \scriptsize tropylium & \scriptsize pyridine & \scriptsize pyrrole & \scriptsize cyclobutadiene\\
-\scriptsize 6 π: aromatic & \scriptsize anion, 6 π: aromatic & \scriptsize cation, 6 π: aromatic & \scriptsize 6 π: aromatic & \scriptsize 6 π: aromatic & \scriptsize 4 π: antiaromatic
+% fig:elec-counting-electrons-pyridine: counting pi electrons in seven rings; drawn inline by \figinput (chemfig)
+% Cyclopentadienyl anion: lone pair on the sp2 carbanion carbon (counted). Tropylium: empty p on C+ (counts 0).
+% Pyridine: N lone pair drawn pointing out of the ring, in the ring plane (not counted). Pyrrole: N lone pair is
+% in the p orbital (counted). Furan: one O lone pair in p (counted), the other in the plane (not counted).
+\setchemfig{atom sep=1.7em}
+\setlength\tabcolsep{2pt}
+\begin{tabular}{@{}*{7}{>{\centering\arraybackslash}p{2.15cm}}@{}}
+$\vcenter{\hbox{\chemfig{*6(=-=-=-)}}}$ &
+$\vcenter{\hbox{\chemfig{[:-126]\charge{90=\:,30:5pt=$\scriptstyle\ominus$}{}*5(-=-=-)}}}$ &
+$\vcenter{\hbox{\chemfig{[:-128.6]\charge{90:2pt=$\scriptstyle\oplus$}{}*7(-=-=-=-)}}}$ &
+$\vcenter{\hbox{\chemfig{[:-120]\charge{90=\:}{N}*6(=-=-=-)}}}$ &
+$\vcenter{\hbox{\chemfig{H-[:90,0.7]\charge{0=\:}{N}*5(-=-=-)}}}$ &
+$\vcenter{\hbox{\chemfig{[:-126]\charge{90=\:,0=\:}{O}*5(-=-=-)}}}$ &
+$\vcenter{\hbox{\setchemfig{atom sep=2.1em}\chemfig{*4(=-=-)}}}$\\[4pt]
+\scriptsize benzene & \scriptsize cyclopentadienyl anion & \scriptsize tropylium cation & \scriptsize pyridine & \scriptsize pyrrole & \scriptsize furan & \scriptsize cyclobutadiene\\[2pt]
+\scriptsize 3 C=C: 6~π & \scriptsize 2 C=C $+$ lone pair on C$^-$: 6~π & \scriptsize 3 C=C $+$ empty $p$ on C$^+$: 6~π & \scriptsize 3 double bonds: 6~π; N lone pair in the ring plane, not counted & \scriptsize 2 C=C $+$ N lone pair in $p$: 6~π & \scriptsize 2 C=C $+$ one O lone pair in $p$: 6~π & \scriptsize 2 C=C: 4~π\\[2pt]
+\scriptsize\bfseries aromatic & \scriptsize\bfseries aromatic & \scriptsize\bfseries aromatic & \scriptsize\bfseries aromatic & \scriptsize\bfseries aromatic & \scriptsize\bfseries aromatic & \scriptsize\bfseries antiaromatic
 \end{tabular}

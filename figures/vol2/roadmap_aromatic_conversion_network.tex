@@ -1,38 +1,32 @@
-% fig:roadmap-aromatic-conversion-network: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\begin{tikzpicture}[font=\scriptsize,>=Stealth,scale=0.86,transform shape]
-\tikzset{fg/.style={draw=#1,fill=#1bg,rounded corners=3pt,minimum width=18mm,minimum height=7mm,font=\footnotesize\bfseries,text=#1!80!black,align=center},
-         r/.style={midway,fill=white,inner sep=1pt,font=\tiny,align=center}}
-\node[fg=hlgrey] (bz) at (0,0) {benzene};
-\node[fg=hlred] (no2) at (-4.2,0) {nitrobenzene};
-\node[fg=hlgreen] (an) at (-4.2,-2.4) {aniline};
-\node[fg=hlblue] (dz) at (-4.2,-4.8) {\ce{ArN2+}};
-\node[fg=hlvio] (ph) at (0,-4.8) {phenol};
-\node[fg=hlamb] (cl) at (0,-2.4) {chlorobenzene};
-\node[fg=hlteal] (tol) at (4.2,0) {toluene};
-\node[fg=hlmag] (bza) at (4.2,-2.4) {benzoic acid};
-\node[fg=hlamb] (cho) at (7.6,0) {benzaldehyde};
-\node[fg=hlteal] (acp) at (0,2.2) {acetophenone};
-\node[fg=hlteal] (etb) at (4.2,2.2) {ethylbenzene};
-\node[fg=hlred] (sa) at (4.2,-4.8) {salicylic acid};
-\node[fg=hlred] (sal) at (4.2,-6.6) {salicylaldehyde};
-\node[fg=hlblue] (azo) at (-4.2,-6.6) {azo dyes};
-\node[fg=hlgrey,font=\scriptsize\bfseries] (xs) at (-8.4,-4.8) {ArCl, ArBr, ArI,\\ArF, ArCN, ArH};
-\draw[->,thick] (bz)--(no2) node[r,above=1pt]{\ce{HNO3}/\ce{H2SO4}};
-\draw[->,thick] (no2)--(an) node[r]{Sn or Fe/HCl};
-\draw[->,thick] (an)--(dz) node[r]{\ce{NaNO2}/HCl\\273 K};
-\draw[->,thick] (dz)--(ph) node[r,above=1pt]{\ce{H2O}, warm};
-\draw[->,thick] (dz)--(xs) node[r,above=4pt]{CuX, KI, \ce{HBF4},\\CuCN, \ce{H3PO2}};
-\draw[->,thick] (dz)--(azo) node[r]{ArOH or \ce{ArNH2}};
-\draw[->,thick] (bz)--(cl) node[r]{\ce{Cl2}/\ce{FeCl3}};
-\draw[->,thick] (cl)--(ph) node[r]{NaOH, 623 K\\300 atm};
-\draw[->,thick] (bz)--(tol) node[r,above=1pt]{\ce{CH3Cl}/\ce{AlCl3}};
-\draw[->,thick] (tol)--(bza) node[r]{\ce{KMnO4}};
-\draw[->,thick] (tol)--(cho) node[r,above=1pt]{\ce{CrO2Cl2}};
-\draw[->,thick] (bza.200) to[out=200,in=-20] node[r,pos=0.4]{soda lime} (bz.340);
-\draw[->,thick] (bz)--(acp) node[r]{\ce{CH3COCl}/\ce{AlCl3}};
-\draw[->,thick] (acp)--(etb) node[r,above=1pt]{Zn--Hg/HCl};
-\draw[->,thick] (ph)--(sa) node[r,above=1pt]{NaOH, \ce{CO2}};
-\draw[->,thick] (ph.300) to[out=-60,in=180] node[r,pos=0.6]{\ce{CHCl3}/NaOH} (sal.180);
-\draw[->,thick] (ph.150) to[out=160,in=200,looseness=1.3] node[r,pos=0.5]{Zn dust} (bz.200);
-\draw[->,thick] (cho.270) to[out=-90,in=0] node[r,pos=0.5]{Tollens'} (bza.0);
+% fig:roadmap-aromatic-conversion-network: benzene, its electrophilic substitutions and the side-chain reactions (redrawn 2026-12-06); cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  n/.style={draw,rounded corners=3pt,minimum width=24mm,minimum height=7.5mm,font=\footnotesize\bfseries,align=center,inner sep=3pt,line width=0.7pt},
+  a/.style={-{Stealth[length=2.2mm,width=1.6mm]},line width=0.8pt,draw=cInk},
+  lab/.style={font=\scriptsize,align=center,inner sep=1.5pt,text=cInk}]
+\node[n,draw=hlgrey,fill=hlgreybg,text=hlgrey!75!black] (bz) at (0,0) {benzene};
+\node[n,draw=hlred,fill=hlredbg,text=hlred!75!black] (no2) at (-5.2,0) {nitrobenzene};
+\node[n,draw=hlred,fill=hlredbg,text=hlred!75!black] (dno2) at (-5.2,2.7) {1,3-dinitrobenzene};
+\node[n,draw=hlgreen,fill=hlgreenbg,text=hlgreen!75!black] (an) at (-5.2,-2.7) {aniline};
+\node[n,draw=hlamb,fill=hlambbg,text=hlamb!75!black] (cl) at (0,-2.7) {chlorobenzene};
+\node[n,draw=hlvio,fill=hlviobg,text=hlvio!75!black] (ph) at (0,-5.2) {phenol};
+\node[n,draw=hlteal,fill=hltealbg,text=hlteal!75!black] (acp) at (0,2.7) {acetophenone};
+\node[n,draw=hlteal,fill=hltealbg,text=hlteal!75!black] (etb) at (0,5.2) {ethylbenzene};
+\node[n,draw=hlteal,fill=hltealbg,text=hlteal!75!black] (tol) at (5.2,0) {toluene};
+\node[n,draw=hlamb,fill=hlambbg,text=hlamb!75!black] (cho) at (5.2,2.7) {benzaldehyde};
+\node[n,draw=hlmag,fill=hlmagbg,text=hlmag!75!black] (bza) at (5.2,-2.7) {benzoic acid};
+% nitration
+\draw[a] (bz.west) -- (no2.east) node[lab,midway,above=1pt] {conc.\ HNO$_3$,\\conc.\ H$_2$SO$_4$} node[lab,midway,below=1pt] {323--333 K};
+\draw[a] (no2.north) -- (dno2.south) node[lab,midway,left=1pt] {fuming HNO$_3$,\\H$_2$SO$_4$, $\Delta$\\(\emph{meta})};
+\draw[a] (no2.south) -- (an.north) node[lab,midway,left=1pt] {Sn/HCl or\\Fe/HCl};
+% halogenation and the Dow process
+\draw[a] (bz.south) -- (cl.north) node[lab,midway,left=1pt] {Cl$_2$, anhydrous\\FeCl$_3$ (dark)};
+\draw[a] (cl.south) -- (ph.north) node[lab,midway,right=1pt] {NaOH, 623 K, 300 atm; H$_3$O$^+$ (Dow)};
+% Friedel--Crafts and the side chains
+\draw[a] (bz.north) -- (acp.south) node[lab,midway,left=1pt] {CH$_3$COCl,\\anhyd.\ AlCl$_3$};
+\draw[a] (acp.north) -- (etb.south) node[lab,midway,right=1pt] {Zn--Hg/conc.\ HCl (Clemmensen)};
+\draw[a] (bz.east) -- (tol.west) node[lab,midway,below=1pt] {CH$_3$Cl, anhyd.\ AlCl$_3$};
+\draw[a] (bz.north east) -- (cho.south west) node[lab,pos=0.42,above left=0pt] {CO, HCl, AlCl$_3$/CuCl\\(Gattermann--Koch)};
+\draw[a] (tol.north) -- (cho.south) node[lab,midway,right=1pt] {CrO$_2$Cl$_2$, CS$_2$;\\H$_3$O$^+$ (\'Etard)};
+\draw[a] (tol.south) -- (bza.north) node[lab,midway,right=1pt] {KMnO$_4$, OH$^-$, $\Delta$;\\then H$_3$O$^+$};
+\draw[a] (bza.north west) -- (bz.south east) node[lab,pos=0.45,above right=0pt] {NaOH, CaO, $\Delta$\\(soda lime)};
 \end{tikzpicture}

@@ -1,15 +1,26 @@
-% fig:thermo-gibbs-energy-versus: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[x=1.4cm,y=0.8cm,>=Stealth,font=\footnotesize]
- \draw[->,ink](0,0)--(4.7,0) node[right]{$T$};
- \draw[->,ink](0,-3.2)--(0,3.3) node[above]{$\Delta G$};
- \draw[hlgreen,thick](0,-0.8)--(4.4,-2.9);
- \draw[hlred,thick](0,0.8)--(4.4,2.9);
- \draw[hlblue,thick](0,-2.3)--(4.4,1.5);
- \draw[hlamb,thick](0,2.3)--(4.4,-1.5);
- \fill[ink](2.65,0) circle(2pt);
- \draw[ink,dashed](2.65,0)--(2.65,-3.1) node[below,font=\scriptsize]{$T_c=\Delta H/\Delta S$};
- \draw[hlgreen,thick](5.1,2.1)--(5.6,2.1); \node[right,font=\scriptsize] at (5.65,2.1){$\Delta H{<}0,\Delta S{>}0$: always};
- \draw[hlred,thick](5.1,1.1)--(5.6,1.1); \node[right,font=\scriptsize] at (5.65,1.1){$\Delta H{>}0,\Delta S{<}0$: never};
- \draw[hlblue,thick](5.1,0.1)--(5.6,0.1); \node[right,font=\scriptsize] at (5.65,0.1){$\Delta H{<}0,\Delta S{<}0$: $T{<}T_c$};
- \draw[hlamb,thick](5.1,-0.9)--(5.6,-0.9); \node[right,font=\scriptsize] at (5.65,-0.9){$\Delta H{>}0,\Delta S{>}0$: $T{>}T_c$};
+% fig:thermo-gibbs-energy-versus: Delta G = Delta H - T Delta S against T for the four sign cases; cached by \tikzfig
+\begin{tikzpicture}[x=1.35cm,y=0.75cm,font=\small,>=bookhead]
+\fill[cFor!8] (0,0) rectangle (4.6,-3.3);
+\node[cFor,anchor=south west,font=\footnotesize] at (0.05,-3.3){$\Delta G<0$: spontaneous};
+\node[cCrim,anchor=north west,font=\footnotesize] at (0.05,3.4){$\Delta G>0$: non-spontaneous};
+\draw[->,outline](0,0)--(4.8,0) node[right]{$T$};
+\draw[->,outline](0,-3.3)--(0,3.5) node[above]{$\Delta G$};
+\node[left] at (0,0){0};
+% (1) dH<0, dS>0 ; (2) dH>0, dS<0 ; (3) dH<0, dS<0 ; (4) dH>0, dS>0
+\draw[curve,cFor](0,-0.6)--(4.4,-2.7);
+\draw[curve,cCrim](0,0.6)--(4.4,2.7);
+\draw[curve,cPrim](0,-2.4)--(4.4,1.4);     % crosses zero at T = 2.4/0.8636 = 2.78
+\draw[curve,cAcc](0,1.6)--(4.4,-1.6);      % crosses zero at T = 1.6/0.7273 = 2.2
+\node[dot] at (2.2,0){}; \node[dot] at (2.779,0){};
+\draw[guide](2.2,0)--(2.2,-3.3); \draw[guide](2.779,0)--(2.779,-3.3);
+\node[below,cAcc] at (2.05,-3.3){$T_\mathrm{c}$};
+\node[below,cPrim] at (2.9,-3.3){$T_\mathrm{c}'$};
+% legend
+\begin{scope}[xshift=7.1cm]
+\draw[curve,cFor](0,2.4)--(0.4,2.4);  \node[right] at (0.45,2.4){$\Delta H<0$, $\Delta S>0$: always};
+\draw[curve,cCrim](0,1.4)--(0.4,1.4); \node[right] at (0.45,1.4){$\Delta H>0$, $\Delta S<0$: never};
+\draw[curve,cPrim](0,0.4)--(0.4,0.4); \node[right] at (0.45,0.4){$\Delta H<0$, $\Delta S<0$: below $T_\mathrm{c}'$};
+\draw[curve,cAcc](0,-0.6)--(0.4,-0.6); \node[right] at (0.45,-0.6){$\Delta H>0$, $\Delta S>0$: above $T_\mathrm{c}$};
+\node[right,align=left,font=\footnotesize] at (0,-2.0){intercept at $T=0$: $\Delta H$\\slope: $-\Delta S$\\crossover: $T_\mathrm{c}=\Delta H/\Delta S$};
+\end{scope}
 \end{tikzpicture}

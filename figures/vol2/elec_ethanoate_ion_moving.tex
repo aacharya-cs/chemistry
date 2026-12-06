@@ -1,9 +1,18 @@
-% fig:elec-ethanoate-ion-moving: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=2.1em}
+% fig:elec-ethanoate-ion-moving: the two equivalent resonance structures of the ethanoate ion, with the
+% curly arrows that interconvert them, and the hybrid; drawn inline by \figinput (chemfig)
+% Arrow 1 starts at a lone pair of the lower O(-) and ends on the C-O bond (making it double);
+% arrow 2 starts at the C=O pi bond and ends on the upper O (which becomes O-).
+\setchemfig{atom sep=2.4em}
 \schemestart
-\chemfig{H_3C-C(=[1]O)-[7]O^{-}}
-\arrow{<->}
-\chemfig{H_3C-C(-[1]O^{-})=[7]O}
-\arrow(.mid east--){->[\scriptsize hybrid]}
-\chemfig{H_3C-C(-[1]O^{\frac12-})-[7]O^{\frac12-}}
+\chemfig{H_3C-@{c}C(=[@{bu}1]@{ou}\charge{90=\:,0=\:}{O})-[@{bl}7]@{ol}\charge{0=\:,-90=\:,180=\:,70:4pt=$\scriptstyle-$}{O}}
+\chemmove{\draw[curly](ol.south west)..controls +(200:6mm) and +(240:5mm)..(bl);
+          \draw[curly](bu)..controls +(150:6mm) and +(150:6mm)..(ou.west);}
+\arrow{<->}[,1.1]
+\chemfig{H_3C-C(-[1]\charge{90=\:,0=\:,180=\:,-70:4pt=$\scriptstyle-$}{O})=[7]\charge{0=\:,-90=\:}{O}}
+\arrow{0}[,0.6]
+\chemfig{H_3C-@{h}C(-[1]@{o1}O^{\frac12-})-[7]@{o2}O^{\frac12-}}
+\chemmove{\draw[-,dashed,thick,cInk]($(h)!0.3!(o1)!3.5pt!90:(o1)$)--($(h)!0.75!(o1)!3.5pt!90:(o1)$);
+          \draw[-,dashed,thick,cInk]($(h)!0.3!(o2)!3.5pt!-90:(o2)$)--($(h)!0.75!(o2)!3.5pt!-90:(o2)$);}
 \schemestop
+\par\smallskip
+{\small two equivalent resonance structures\hspace{3.2cm}the hybrid: two identical C--O bonds}

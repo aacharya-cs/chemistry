@@ -1,387 +1,1138 @@
 % Volume II, Chapter 9: Carboxylic Acids and Their Derivatives
-% Converted from the Organic Chemistry source by tools/convert/md2tex.py
+% Converted from the Organic Chemistry source by tools/convert/md2tex.py; reviewed and upgraded
+% 2026-12-06 (review log: reviews/vol2-ch09.md)
 \ncertchapter{9}{Carboxylic Acids and Their Derivatives}\chlabel{ch:acids}
 
 The sting of an ant is methanoic acid (Latin \emph{formica}, ant); the sharpness of vinegar is ethanoic
-acid; the smell of rancid butter is butanoic acid. Long-chain carboxylic acids --- palmitic, stearic, oleic
---- are the fatty acids of fats and oils, and their sodium salts are soap. Replace the --OH of the carboxyl
-group and a family of \textbf{acid derivatives} appears: acyl chlorides, anhydrides, esters and amides.
-Esters give fruits their fragrance and make up fats; amide links hold every protein together and form nylon.
-The chemistry of this chapter is unified by one pattern, \textbf{nucleophilic acyl substitution}: a
-nucleophile adds to the carbonyl carbon, and then a group \emph{leaves}, so the C=O is restored. Carboxylic
-acids and their derivatives differ from aldehydes and ketones precisely because their carbonyl carbon
-carries a group that can leave.
+acid; the smell of rancid butter is butanoic acid. Long-chain carboxylic acids (palmitic, stearic and oleic
+acids) are the fatty acids of fats and oils, and their sodium salts are soap. Replace the --OH of the
+carboxyl group and a family of \textbf{acid derivatives} appears: acyl chlorides, anhydrides, esters and
+amides. Esters give fruits their fragrance and make up fats; amide links hold every protein together and
+form nylon. The chemistry of this chapter is unified by one pattern, \textbf{nucleophilic acyl
+substitution}: a nucleophile adds to the carbonyl carbon, and then a group \emph{leaves}, so the C=O is
+restored. Carboxylic acids and their derivatives differ from aldehydes and ketones precisely because their
+carbonyl carbon carries a group that can leave.
+
+\begin{motivbox}{What this chapter does, and what it builds on}
+The chapter has two parts. The first is about the carboxylic acids themselves: their names, the structure of
+the carboxyl group, how they are made, why they boil so high, and above all why they are acids at all, when
+alcohols, which also carry an O--H group, are not. That question is answered with the resonance and
+inductive arguments of \chref{ch:electronic} and measured with the acid dissociation constant \(K_a\) and
+p\(K_a\) of \chref{ch:equilibrium}; the energy meaning of a p\(K_a\) uses \(\Delta G^\circ = -RT\ln K\) from
+the same chapter. The preparations draw on the oxidations of \chref{ch:alcohols} and \chref{ch:carbonyl}, on
+the S\textsubscript{N}2 reaction and Grignard reagents of \chref{ch:halo}, and on the hydrogen bonding of
+\chref{ch:bonding}. The first part ends with the reactions of the acids: replacing the --OH, reduction,
+decarboxylation and Kolbe electrolysis (met briefly in \chref{ch:hydrocarbons}), and the
+Hell--Volhard--Zelinsky reaction at the α-carbon. The second part is about the derivatives. It shows that
+all of their reactions are one mechanism, addition of a nucleophile to the carbonyl carbon followed by loss
+of a leaving group, which extends the nucleophilic addition of \chref{ch:carbonyl}; it explains the
+reactivity order acyl chloride \(>\) anhydride \(>\) ester \(>\) amide from leaving-group ability and
+resonance donation, and works through esterification, hydrolysis, saponification and the Hofmann bromamide
+reaction. What comes next uses all of it: \chref{ch:amines} makes amines from amides and nitriles,
+\chref{ch:biomolecules} builds proteins from amide (peptide) bonds and fats from esters, and
+\chref{ch:polymers} makes polyesters and polyamides.
+\end{motivbox}
 
 \section{Carboxylic Acids}\label{sec:acid-part-carboxylic-acids}
 
-\subsection{Structure of the carboxyl group}\label{sec:acid-structure-carboxyl-group}
+We start with what a carboxylic acid is and how it is named, then look at the carboxyl group closely enough
+to explain, later in this part, both its acidity and its reluctance to behave like an ordinary carbonyl
+group.
 
-The carboxyl group, --COOH, combines a carbonyl group and a hydroxyl group on one carbon. Its carbon is
-sp\(^2\) and the group is planar. The two parts modify each other: a lone pair on the --OH oxygen is
-delocalised into the C=O, so the carbonyl carbon is \emph{less} electrophilic than in an aldehyde, and the
-carboxyl group does not give the typical addition reactions of aldehydes and ketones (no 2,4-DNP, Tollens'
-or bisulphite reactions --- methanoic acid's Tollens' reaction, Section~\ref{sec:acid-acidity}, is the
-exception that proves the rule).
+\subsection{Names and structure of the carboxyl group}\label{sec:acid-structure-carboxyl-group}
+
+A \textbf{carboxylic acid} contains the \textbf{carboxyl group}, --COOH: a carbonyl group (C=O) and a
+hydroxyl group (--OH) on the same carbon. The name is a contraction of \emph{carb}onyl and hydr\emph{oxyl}.
+Aliphatic acids have the general formula \(\mathrm{RCOOH}\) (\(\mathrm{R = H}\) or an alkyl group);
+aromatic acids have the --COOH on a benzene ring, \(\mathrm{ArCOOH}\).
+
+\textbf{Names.} In IUPAC names (\chref{ch:orgfound}, Section~\ref{sec:found-naming-compounds-functional})
+the ending -e of the parent alkane is replaced by \textbf{-oic acid}, and the carboxyl carbon is counted as
+C1 of the chain, so it never needs a locant: \(\mathrm{CH_3CH_2COOH}\) is propanoic acid and
+\(\mathrm{CH_3CH(CH_3)COOH}\) is 2-methylpropanoic acid. When the --COOH is attached to a ring, the ending
+\textbf{-carboxylic acid} is added to the ring's name, and the carboxyl carbon is \emph{not} counted
+(cyclohexanecarboxylic acid). Acids with two --COOH groups are -dioic acids (hexanedioic acid). Many acids
+are still known by common names taken from their natural sources, and the examinations use them:
+
+\begin{tablebox}{Names of common carboxylic acids}
+\centering\small
+\begin{tabular}{@{}lll@{}}\toprule
+Formula & IUPAC name & Common name (source) \\
+\midrule
+\(\mathrm{HCOOH}\) & methanoic acid & formic acid (ants, \emph{formica}) \\
+\(\mathrm{CH_3COOH}\) & ethanoic acid & acetic acid (vinegar, \emph{acetum}) \\
+\(\mathrm{CH_3CH_2COOH}\) & propanoic acid & propionic acid \\
+\(\mathrm{CH_3CH_2CH_2COOH}\) & butanoic acid & butyric acid (butter, \emph{butyrum}) \\
+\(\mathrm{C_6H_5COOH}\) & benzenecarboxylic acid & benzoic acid (gum benzoin) \\
+\(\mathrm{HOOC{-}COOH}\) & ethanedioic acid & oxalic acid \\
+\(\mathrm{HOOC(CH_2)_4COOH}\) & hexanedioic acid & adipic acid \\
+\(\mathrm{C_6H_4(COOH)_2}\) (1,2 / 1,4) & benzene-1,2- / 1,4-dicarboxylic acid & phthalic / terephthalic acid \\
+\bottomrule
+\end{tabular}\label{tab:acid-names}
+\end{tablebox}
+
+\begin{exbox}{Naming carboxylic acids}\label{ex:acid-naming}
+Name (a) \(\mathrm{CH_3CH_2CH(Cl)COOH}\); (b) \(\mathrm{(CH_3)_3CCOOH}\); (c) \(\mathrm{HOOCCH_2COOH}\);
+(d) \(\mathrm{C_6H_4(NO_2)COOH}\) with the nitro group \emph{para} to the carboxyl group.
+
+\emph{Method.} Find the longest chain that contains the carboxyl carbon, number it from that carbon (C1), and
+name the substituents with their locants.
+
+(a) Four carbons, Cl on C2: \textbf{2-chlorobutanoic acid}. (b) Three carbons in the chain through the
+carboxyl carbon, two methyl groups on C2: \textbf{2,2-dimethylpropanoic acid}. (c) Three carbons, both ends
+carboxyl: \textbf{propanedioic acid} (malonic acid). (d) The ring carbon bearing --COOH is C1 of benzoic
+acid, so the nitro group is on C4: \textbf{4-nitrobenzoic acid}. A common slip in (a) is to count from the
+other end, which would give 3-chlorobutanoic acid, a different compound with a different p\(K_a\)
+(Section~\ref{sec:acid-acidity}).
+\end{exbox}
+
+\textbf{Structure.} The carboxyl carbon has three groups around it (R, =O and --OH), so it is sp\(^2\)
+hybridised, and the carboxyl group is planar with bond angles close to 120°
+(\chref{ch:orgfound}, Section~\ref{sec:found-hybridisation-carbon-shapes}). The carbonyl and the hydroxyl
+are not independent of each other. A lone pair on the hydroxyl oxygen sits in a \(p\) orbital parallel to the
+π bond of C=O and can be delocalised into it, exactly as in the resonance of \chref{ch:electronic},
+Section~\ref{sec:elec-mesomeric-resonance-effect}. Figure~\ref{fig:acid-resonance-carboxylic-acid} (top)
+shows the two structures. The second structure puts a negative charge on one oxygen and a positive charge on
+the other, and separating charge costs energy, so it contributes only a little to the real molecule. The
+measured bond lengths say the same thing: in ethanoic acid the C=O bond is 121 pm and the C--OH bond 134 pm,
+close to ordinary double and single C--O bonds. The ion left when the acid loses its proton, the
+\textbf{carboxylate ion} (bottom), is different, and that difference is the subject of
+Section~\ref{sec:acid-acidity}.
 
 \begin{figure}[htbp]
 \centering
 \figinput{acid_resonance_carboxylic_acid}
-\figcaption{fig:acid-resonance-carboxylic-acid}{Resonance in the carboxylic acid and in its anion. In the acid, the dipolar structure separates charge and contributes little, so the C=O (121 pm) and C--OH (134 pm) bonds remain distinct. In the carboxylate the two structures are identical and both C--O bonds are 127 pm. This difference in delocalisation is why carboxylic acids are acids (\chref{ch:electronic}).}
+\figcaption{fig:acid-resonance-carboxylic-acid}{Resonance in a carboxylic acid (top) and in its carboxylate
+ion (bottom). Curly arrows show the lone pair moving into the C--O bond while the C=O π pair moves onto the
+other oxygen. In the acid the second structure separates charge and contributes little, so the C=O (121 pm)
+and C--OH (134 pm) bonds stay distinct. In the ion the two structures are identical, the hybrid lies exactly
+halfway, each oxygen carries half the negative charge, and both C--O bonds are 127 pm. This difference in
+delocalisation is why carboxylic acids are acids (\chref{ch:electronic}).}
 \end{figure}
+
+The partial delocalisation in the acid has a second consequence. The lone pair that the --OH oxygen pushes
+into the C=O reduces the positive charge on the carbonyl carbon, so that carbon is \emph{less} electrophilic
+than in an aldehyde or ketone. Carboxylic acids therefore do not give the typical nucleophilic addition
+reactions of \chref{ch:carbonyl}: no 2,4-DNP derivative, no bisulphite compound, no cyanohydrin.
+Methanoic acid's reduction of Tollens' reagent (Section~\ref{sec:acid-acidity}) is not an exception to this
+rule; it is caused by the aldehyde-like C--H bond that only methanoic acid has.
 
 \subsection{Preparation of carboxylic acids}\label{sec:acid-preparation-carboxylic-acids}
 
-\begin{reactionbox}{Preparations of carboxylic acids}
+Carboxylic acids are made in three ways: by oxidising a carbon that already carries oxygen (or a benzylic
+carbon); by hydrolysing a compound that already has the carboxyl carbon at the right oxidation level
+(nitriles, amides, esters and other derivatives); or by adding one carbon to a chain (nitriles from
+haloalkanes, Grignard reagents with carbon dioxide). Planning a synthesis is mainly a matter of keeping count
+of the carbons.
 
+\begin{reactionbox}{Preparations of carboxylic acids}
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Oxidation of primary alcohols and aldehydes} with \(\mathrm{KMnO_4}\) (neutral, acidic or
-  alkaline) or \(\mathrm{K_2Cr_2O_7/H_2SO_4}\): \(\mathrm{RCH_2OH \to RCHO \to RCOOH}\).
+  \textbf{Oxidation of primary alcohols and aldehydes} (same carbon count) with \(\mathrm{KMnO_4}\) (neutral,
+  acidic or alkaline) or \(\mathrm{K_2Cr_2O_7/H_2SO_4}\): \(\mathrm{RCH_2OH \to RCHO \to RCOOH}\)
+  (\chref{ch:alcohols}, \chref{ch:carbonyl}). The aldehyde is an intermediate; with these strong oxidants
+  it is not isolated.
 \item
-  \textbf{Oxidation of alkylbenzenes}: any alkyl side chain with a benzylic H is oxidised by hot alkaline
-  \(\mathrm{KMnO_4}\) or chromic acid to --COOH: toluene, ethylbenzene and propylbenzene all give benzoic
-  acid.
+  \textbf{Oxidation of alkylbenzenes}: any alkyl side chain with at least one benzylic H is oxidised by hot
+  alkaline \(\mathrm{KMnO_4}\) (then acid) or by chromic acid to --COOH, whatever its length: toluene,
+  ethylbenzene and propylbenzene all give benzoic acid. The ring is untouched.
 \item
-  \textbf{Hydrolysis of nitriles and amides} (acid or base):
-  \[\mathrm{RCN \xrightarrow{H_2O} RCONH_2 \xrightarrow{H_2O} RCOOH}\] With a haloalkane and KCN first, this
+  \textbf{Hydrolysis of nitriles and amides}, by heating with aqueous acid or alkali (alkali gives the
+  carboxylate, then acid is added):
+  \[\mathrm{RC{\equiv}N \xrightarrow{H_2O,\ H^+} RCONH_2 \xrightarrow{H_2O,\ H^+} RCOOH + NH_4^+}\]
+  Making the nitrile from a haloalkane and KCN first (an S\textsubscript{N}2 reaction, \chref{ch:halo})
   adds one carbon to the chain.
 \item
-  \textbf{Grignard reagents and carbon dioxide} (dry ice):
-  \[\mathrm{RMgX + CO_2 \to RCOOMgX \xrightarrow{H_3O^+} RCOOH}\] Also adds one carbon.
+  \textbf{Grignard reagents and carbon dioxide} (dry ice), then dilute acid; this also adds one carbon:
+  \[\mathrm{RMgX + CO_2 \to RCOO^-\,{}^+MgX \xrightarrow{H_3O^+} RCOOH}\]
 \item
-  \textbf{Hydrolysis of acid derivatives}: acyl chlorides (with water), anhydrides (with water), esters
-  (with acid, or base followed by acid).
+  \textbf{Hydrolysis of acid derivatives}: acyl chlorides and anhydrides with water; esters with dilute acid,
+  or with alkali followed by acid (Section~\ref{sec:acid-reactions-individual-derivatives}).
 \end{enumerate}
-
 \end{reactionbox}
+
+Two of these routes need a word of explanation. In the \textbf{Grignard route} the carbon attached to
+magnesium is nucleophilic (\chref{ch:halo}, Section~\ref{sec:halo-reactions-metals-grignard}) and attacks
+the electrophilic carbon of \(\mathrm{O{=}C{=}O}\), exactly as it attacks the carbonyl carbon of an
+aldehyde; the new C--C bond is the one that lengthens the chain. In the \textbf{side-chain oxidation} the
+benzylic C--H bond is the weak point: it is attacked first because the radical or cation formed there is
+stabilised by the ring. A side chain with no benzylic hydrogen, such as the \emph{tert}-butyl group of
+\emph{tert}-butylbenzene, resists oxidation.
+
+\begin{exbox}{Choosing a route that adds one carbon}\label{ex:acid-prep-route}
+Which route would you use to make (a) butanoic acid from 1-bromopropane, and (b) 2,2-dimethylpropanoic acid
+from 2-bromo-2-methylpropane?
+
+\emph{Reasoning.} Both targets have one carbon more than the bromide, so the choice is between the nitrile
+route and the Grignard route. The nitrile route starts with an S\textsubscript{N}2 attack of cyanide on the
+C--Br carbon, which works on primary haloalkanes but fails on tertiary ones, where the base cyanide causes
+elimination instead (\chref{ch:halo}, Section~\ref{sec:halo-elimination-substitution-elimination}). The
+Grignard route has no such restriction.
+
+(a) Either route works: \(\mathrm{CH_3CH_2CH_2Br \xrightarrow{KCN} CH_3CH_2CH_2CN \xrightarrow{H_3O^+,\
+heat} CH_3CH_2CH_2COOH}\), or Mg in dry ether, then \(\mathrm{CO_2}\), then \(\mathrm{H_3O^+}\).
+(b) Only the Grignard route: \(\mathrm{(CH_3)_3CBr \xrightarrow{Mg,\ dry\ ether} (CH_3)_3CMgBr}\), then
+\(\mathrm{CO_2}\) and \(\mathrm{H_3O^+}\) give \(\mathrm{(CH_3)_3CCOOH}\). With KCN the tertiary bromide
+would give mainly 2-methylpropene. The same reasoning rules out the nitrile route for aromatic acids from
+haloarenes, which do not undergo S\textsubscript{N}2 at all; bromobenzene is converted into benzoic acid
+through phenylmagnesium bromide.
+\end{exbox}
+
+\begin{misconception}
+``Oxidising a longer side chain gives a longer acid: propylbenzene gives 3-phenylpropanoic acid.'' Hot
+alkaline \(\mathrm{KMnO_4}\) attacks the benzylic carbon and cuts off everything beyond it, so every
+alkylbenzene with a benzylic hydrogen gives \textbf{benzoic acid}, and each side chain becomes one --COOH
+(\emph{p}-xylene gives benzene-1,4-dicarboxylic acid). The carbon count of the product is the ring plus one
+carbon per side chain, not the carbon count of the starting material.
+\end{misconception}
 
 \subsection{Physical properties}\label{sec:acid-physical-properties}
 
-Carboxylic acids boil higher than alcohols of similar molar mass: ethanoic acid (60
-\(\mathrm{g\,mol^{-1}}\)) boils at 391 K, propan-1-ol (60 \(\mathrm{g\,mol^{-1}}\)) at 370 K. In the vapour,
-in nonpolar solvents and even in the pure liquid, carboxylic acid molecules pair up into \textbf{cyclic
-dimers} held by two hydrogen bonds, so boiling requires more energy:
+Why do carboxylic acids, which are not much heavier than alcohols, boil so much higher? The answer is in the
+way their molecules pair up. Table~\ref{tab:acid-boiling} compares compounds of almost the same molar mass.
+
+\begin{tablebox}{Boiling points of compounds of similar molar mass}
+\centering\small
+\begin{tabular}{@{}llcc@{}}\toprule
+Compound & Formula & \(M\) / \(\mathrm{g\,mol^{-1}}\) & Boiling point / K \\
+\midrule
+butane & \(\mathrm{CH_3CH_2CH_2CH_3}\) & 58 & 273 \\
+methyl methanoate & \(\mathrm{HCOOCH_3}\) & 60 & 305 \\
+propanal & \(\mathrm{CH_3CH_2CHO}\) & 58 & 322 \\
+propan-1-ol & \(\mathrm{CH_3CH_2CH_2OH}\) & 60 & 370 \\
+ethanoic acid & \(\mathrm{CH_3COOH}\) & 60 & 391 \\
+\bottomrule
+\end{tabular}\label{tab:acid-boiling}
+
+\smallskip\raggedright Butane has only London forces; methyl methanoate (an isomer of ethanoic acid) and
+propanal add dipole--dipole forces but have no O--H; propan-1-ol forms one hydrogen bond per O--H in chains;
+ethanoic acid forms cyclic dimers held by two.
+\end{tablebox}
+
+A carboxyl group is both a good hydrogen-bond donor (the O--H, made more polar by the neighbouring C=O) and a
+good acceptor (the C=O oxygen). Two molecules can therefore hold each other with \emph{two} hydrogen bonds at
+once, forming a \textbf{cyclic dimer} (Figure~\ref{fig:acid-cyclic-hydrogen-bonded};
+hydrogen bonding is described in \chref{ch:bonding}, Section~\ref{sec:bond-types-hydrogen-bonding}). The
+pair of hydrogen bonds is worth roughly 60 \(\mathrm{kJ\,mol^{-1}}\) of dimer, so the dimers persist in the
+pure liquid, in nonpolar solvents such as benzene, and even in the vapour near the boiling point. Boiling
+therefore needs more energy than for an alcohol, whose molecules are linked by single hydrogen bonds that are
+constantly breaking and re-forming. The isomeric ester, methyl methanoate, has no O--H at all and boils
+86 K lower than ethanoic acid: hydrogen bonding, not molar mass, makes the difference.
 
 \begin{figure}[htbp]
 \centering
-\tikzfig{acid_cyclic_hydrogen_bonded}
-\figcaption{fig:acid-cyclic-hydrogen-bonded}{The cyclic hydrogen-bonded dimer of ethanoic acid. Two O--H$\cdots$O bonds hold the pair together so strongly that the dimer survives into the vapour phase; the measured molar mass of ethanoic acid vapour near its boiling point is close to 120, not 60.}
+\figinput{acid_cyclic_hydrogen_bonded}
+\figcaption{fig:acid-cyclic-hydrogen-bonded}{The cyclic hydrogen-bonded dimer of ethanoic acid. The O--H of
+each molecule donates a hydrogen bond to the C=O oxygen of the other, closing an eight-membered ring. In
+benzene solution the measured molar mass of ethanoic acid is close to 120 \(\mathrm{g\,mol^{-1}}\), twice the
+formula value, and the vapour near the boiling point is still largely dimerised.}
 \end{figure}
 
-The lower acids (\(\mathrm{C_1}\)--\(\mathrm{C_4}\)) mix with water, because the --COOH group hydrogen-bonds
-to water. Solubility falls with chain length; benzoic acid is nearly insoluble in cold water but dissolves
-in hot water. Pure ethanoic acid freezes at 290 K into ice-like crystals, hence the name \emph{glacial
-acetic acid}.
+\begin{exbox}{How much of the vapour is dimerised?}\label{ex:acid-dimer-vd}
+At a certain temperature and pressure the vapour density of ethanoic acid (relative to hydrogen) is 45. What
+fraction of the \(\mathrm{CH_3COOH}\) molecules are present as dimers?
+
+\emph{Reasoning.} The apparent molar mass is twice the vapour density (\chref{ch:basic}): \(M_\text{app} =
+2\times45 = 90\ \mathrm{g\,mol^{-1}}\). Start with 1 mol of monomer and let a fraction \(\alpha\) of the
+molecules pair up, \(\mathrm{2CH_3COOH \rightleftharpoons (CH_3COOH)_2}\). The vapour then contains
+\(1-\alpha\) mol of monomer and \(\alpha/2\) mol of dimer, \(1-\alpha/2\) mol of particles in all, with the
+same total mass of 60 g. So
+\[
+M_\text{app} = \frac{60}{1-\alpha/2} = 90 \quad\Rightarrow\quad 1-\frac{\alpha}{2} = \frac{2}{3}
+\quad\Rightarrow\quad \alpha = \frac{2}{3}.
+\]
+Two-thirds of the molecules are paired. A vapour density of 30 would mean no dimers, and 60 complete
+dimerisation (the value approached in benzene solution).
+\ans{\(\alpha = 0.67\)}
+\end{exbox}
+
+\textbf{Solubility.} The lower acids (\(\mathrm{C_1}\)--\(\mathrm{C_4}\)) mix with water in all proportions,
+because the --COOH group hydrogen-bonds to water as donor and acceptor. As the hydrocarbon chain grows,
+the non-polar part dominates and solubility falls; benzoic acid is nearly insoluble in cold water but
+dissolves in hot water, which is how it is purified by recrystallisation. All the acids dissolve in
+ethanol, ether and benzene.
+
+\textbf{Melting.} Pure ethanoic acid freezes at 290 K into ice-like crystals, hence the name \emph{glacial
+acetic acid}. The lower acids have sharp, unpleasant smells (butanoic acid is the smell of rancid butter);
+the higher acids are odourless waxy solids of low volatility.
 
 \subsection{Acidity}\label{sec:acid-acidity}
 
-Carboxylic acids are weak acids (p\(K_a\) 3--5), stronger than phenols and alcohols because the carboxylate
-ion is stabilised by two equivalent resonance structures
-(\chref{ch:electronic}, Section~\ref{sec:elec-alcohols-phenols-carboxylic}). They react with metals,
-alkalis, carbonates and hydrogencarbonates:
+\textbf{The question.} Ethanoic acid turns blue litmus red, dissolves in aqueous sodium hydrogencarbonate with
+effervescence, and has a sour taste; ethanol does none of these, although it too has an O--H group. Phenol
+lies in between: it dissolves in sodium hydroxide but not in hydrogencarbonate. This section explains the
+order alcohol \(<\) phenol \(<\) carboxylic acid and then the effect of substituents.
 
+\textbf{Measuring acid strength.} A carboxylic acid ionises in water,
 \[
-\mathrm{2RCOOH + 2Na \to 2RCOONa + H_2}, \qquad \mathrm{RCOOH + NaHCO_3 \to RCOONa + H_2O + CO_2\!\uparrow}
+\mathrm{RCOOH + H_2O \rightleftharpoons RCOO^- + H_3O^+}, \qquad
+K_a = \frac{[\mathrm{RCOO^-}][\mathrm{H_3O^+}]}{[\mathrm{RCOOH}]}, \qquad \mathrm{p}K_a = -\log K_a,
 \]
+where \(K_a\) is the acid dissociation constant of \chref{ch:equilibrium},
+Section~\ref{sec:eqm-acid-base-ionisation}. The smaller the p\(K_a\), the stronger the acid, and one unit of
+p\(K_a\) is a factor of ten in \(K_a\). For ethanoic acid at 298 K, p\(K_a = 4.76\), so \(K_a = 1.74\times
+10^{-5}\) (rounded to \(1.8\times10^{-5}\) in \chref{ch:equilibrium}). Carboxylic acids are \textbf{weak
+acids}: a 0.1 M solution of ethanoic acid is only about 1.3\% ionised (pH 2.9), as the weak-acid
+approximation of \chref{ch:equilibrium}, Section~\ref{sec:eqm-weak-acid-approximation}, shows. But they are
+far stronger than the other O--H compounds of organic chemistry: p\(K_a\) about 16 for ethanol, 10.0 for
+phenol, 4.76 for ethanoic acid.
 
-The brisk effervescence with sodium hydrogencarbonate distinguishes carboxylic acids from phenols.
-Electron-withdrawing groups increase acidity and electron-releasing groups decrease it, with the effect
-falling off with distance (the tables of
-\chref{ch:electronic}, Section~\ref{sec:elec-alcohols-phenols-carboxylic}). Methanoic acid (p\(K_a\) 3.75)
-is stronger than ethanoic acid (4.76), and benzoic acid (4.20) is stronger than ethanoic acid.
+\begin{derivbox}{What a difference in p\(K_a\) means in energy}
+\chref{ch:equilibrium} links an equilibrium constant to the standard Gibbs energy change,
+\(\Delta G^\circ = -RT\ln K = -2.303\,RT\log K\). For acid ionisation \(K = K_a\) and \(\log K_a =
+-\mathrm{p}K_a\), so
+\[
+\Delta G^\circ_\text{ionisation} = 2.303\,RT\,\mathrm{p}K_a .
+\]
+At 298 K, \(2.303\,RT = 2.303\times8.314\times298.15\ \mathrm{J\,mol^{-1}} = 5.71\ \mathrm{kJ\,mol^{-1}}\).
+Each unit of p\(K_a\) is therefore worth 5.7 \(\mathrm{kJ\,mol^{-1}}\) of Gibbs energy. Ethanol (p\(K_a\)
+15.9) and ethanoic acid (4.76) differ by 11.1 units, so ionisation of ethanoic acid is easier by about
+\(11.1\times5.71 \approx 64\ \mathrm{kJ\,mol^{-1}}\), and \(K_a\) is larger by \(10^{11.1}\approx
+1\times10^{11}\). Whatever explanation we give for the acidity of carboxylic acids has to account for an
+energy of this size: something must make the carboxylate ion much more stable, relative to its acid, than
+the ethoxide ion is relative to ethanol.
+\end{derivbox}
 
-\textbf{Methanoic acid} is unusual: its ``R group'' is a hydrogen, so its carboxyl carbon also carries an H,
-like an aldehyde. It reduces Tollens' reagent and Fehling's solution, being oxidised to carbonic acid
-(\(\mathrm{CO_2 + H_2O}\)) --- a test that distinguishes it from all other carboxylic acids.
+\textbf{The explanation: compare the conjugate bases.} An acid is strong when its conjugate base is stable
+(\chref{ch:electronic}, Section~\ref{sec:elec-makes-acid-strong}). The three anions differ in where their
+negative charge can go:
 
-\subsection{Reactions involving the --OH group: forming the derivatives}\label{sec:acid-reactions-involving-oh}
+\begin{itemize}[itemsep=2pt]
+\item In the \textbf{ethoxide ion}, \(\mathrm{CH_3CH_2O^-}\), the charge is stuck on one oxygen. Worse, the
+ethyl group is electron-releasing (+I), which intensifies it. Nothing spreads the charge, so ethoxide is a
+high-energy, strongly basic ion and ethanol hardly ionises.
+\item In the \textbf{phenoxide ion}, \(\mathrm{C_6H_5O^-}\), the oxygen lone pair is delocalised into the
+ring, placing the charge partly on the \emph{ortho} and \emph{para} carbons (\chref{ch:alcohols},
+Section~\ref{sec:alc-physical-properties-acidity}). But carbon is less electronegative than oxygen, so the
+structures with the charge on carbon are poor ones and contribute less. The stabilisation is real but
+partial: phenol is about a million times stronger than ethanol.
+\item In the \textbf{carboxylate ion}, \(\mathrm{RCOO^-}\), the two resonance structures
+(Figure~\ref{fig:acid-resonance-carboxylic-acid}, bottom) are \emph{identical}: each puts the full negative
+charge on an oxygen, the most electronegative atom available. Two equivalent structures give the largest
+possible resonance stabilisation, and the charge is shared exactly equally, half on each oxygen.
+\end{itemize}
 
-All the acid derivatives are made by replacing the --OH of the carboxyl group:
+There is also a contribution from the acid side. In the acid itself, resonance needs charge separation
+(Figure~\ref{fig:acid-resonance-carboxylic-acid}, top) and is weak; in the ion it needs none and is strong.
+So ionisation \emph{gains} a large amount of resonance energy. The electron-withdrawing C=O group also pulls
+on the O--H bond inductively, polarising it and making the proton easier to remove.
 
-\begin{reactionbox}{Carboxylic acid $\to$ derivatives}
+\textbf{The evidence.} If the charge in a carboxylate really is shared equally, the two C--O bonds must be
+identical. X-ray diffraction of sodium methanoate (sodium formate) finds exactly that: both C--O bonds are
+127 pm, between the C=O (about 121 pm) and C--OH (about 134 pm) bond lengths of the free acids. The ion has
+no C=O double bond and no C--O single bond, only two bonds of order 1.5. A resonance argument has been tested
+by measurement, and it has passed.
+
+\begin{ideabox}{Why carboxylic acids are acids}
+Removing the proton from --COOH gives an anion whose charge is shared equally by two oxygen atoms through two
+identical resonance structures, so the carboxylate is far more stable, relative to its acid, than an alkoxide
+(charge on one oxygen) or a phenoxide (charge spread partly onto less electronegative carbons). The order of
+acidity, \(\mathrm{RCOOH}\) (p\(K_a\) about 5) \(>\) \(\mathrm{C_6H_5OH}\) (10) \(>\) \(\mathrm{ROH}\)
+(about 16), is the order of stability of the conjugate bases.
+\end{ideabox}
+
+\begin{misconception}
+``Phenoxide has five resonance structures and ethanoate only two, so phenoxide is more stable and phenol is
+the stronger acid.'' Resonance structures are not counted like votes. What matters is how good each
+structure is. Three of the phenoxide structures put the negative charge on carbon, an atom that holds
+negative charge poorly, and they also disrupt the aromatic ring, so they contribute little. Both ethanoate
+structures put the charge on oxygen and are equivalent, so the delocalisation is complete. Two good,
+identical structures beat several poor ones: ethanoic acid (p\(K_a\) 4.76) is about \(10^{5}\) times
+stronger than phenol (10.0).
+\end{misconception}
+
+\textbf{Reactions as acids.} Being acids, carboxylic acids react with active metals, with alkalis, and with
+carbonates and hydrogencarbonates:
+\[
+\mathrm{2RCOOH + 2Na \to 2RCOO^-Na^+ + H_2}, \qquad
+\mathrm{RCOOH + NaOH \to RCOO^-Na^+ + H_2O},
+\]
+\[
+\mathrm{RCOOH + NaHCO_3 \to RCOO^-Na^+ + H_2O + CO_2\!\uparrow}.
+\]
+The brisk effervescence with sodium hydrogencarbonate is the laboratory test that distinguishes a
+carboxylic acid from a phenol. The next example shows why the test works.
+
+\begin{exbox}{Why hydrogencarbonate separates acids from phenols}\label{ex:acid-bicarbonate}
+Carbonic acid, \(\mathrm{H_2CO_3}\) (that is, \(\mathrm{CO_2}\) dissolved in water), has p\(K_a\) = 6.4. Find
+the equilibrium constant for the reaction of hydrogencarbonate with (a) ethanoic acid (p\(K_a\) 4.76) and (b)
+phenol (p\(K_a\) 10.0).
+
+\emph{Reasoning.} For \(\mathrm{HA + HCO_3^- \rightleftharpoons A^- + H_2CO_3}\), adding the ionisation of HA
+to the reverse of the ionisation of \(\mathrm{H_2CO_3}\) gives \(K = K_a(\mathrm{HA})/K_a(\mathrm{H_2CO_3}) =
+10^{\,6.4-\mathrm{p}K_a(\mathrm{HA})}\) (\chref{ch:equilibrium},
+Section~\ref{sec:eqm-manipulating-equilibrium-constants}).
+
+(a) \(K = 10^{6.4-4.76} = 10^{1.64} = 44\). The equilibrium lies to the right, and as \(\mathrm{H_2CO_3}\)
+decomposes and \(\mathrm{CO_2}\) escapes, Le Chatelier's principle drives the reaction to completion: a
+visible fizz. (b) \(K = 10^{6.4-10.0} = 10^{-3.6} = 2.5\times10^{-4}\). Almost no reaction, no gas. The rule
+to carry away: \textbf{an acid displaces \(\mathrm{CO_2}\) from hydrogencarbonate only if its p\(K_a\) is
+below about 6.4.} Phenols with strongly electron-withdrawing groups, such as picric acid (p\(K_a\) 0.4),
+pass the test too.
+\ans{(a) \(K\approx 44\); (b) \(K\approx 2.5\times10^{-4}\)}
+\end{exbox}
+
+\textbf{Effect of substituents.} Any group that stabilises the carboxylate ion strengthens the acid; any
+group that destabilises it weakens the acid. For groups on the carbon chain the effect is mainly inductive
+(\chref{ch:electronic}, Section~\ref{sec:elec-polar-bonds-inductive}). Figure~\ref{fig:acid-substituent-effects}
+shows the data (the same values as in \chref{ch:electronic}), and three rules can be read from it:
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
-\item
-  \textbf{Acyl chlorides}: with \(\mathrm{PCl_5}\), \(\mathrm{PCl_3}\) or \(\mathrm{SOCl_2}\) (the last
-  preferred, as its by-products \(\mathrm{SO_2}\) and HCl are gases):
-  \(\mathrm{RCOOH + SOCl_2 \to RCOCl + SO_2 + HCl}\).
-\item
-  \textbf{Anhydrides}: by heating with a strong dehydrating agent such as \(\mathrm{P_2O_5}\) or
-  concentrated \(\mathrm{H_2SO_4}\): \(\mathrm{2CH_3COOH \to (CH_3CO)_2O + H_2O}\).
-\item
-  \textbf{Esters} (\emph{esterification}): heating with an alcohol and a little concentrated
-  \(\mathrm{H_2SO_4}\) or dry HCl: \(\mathrm{RCOOH + R'OH \rightleftharpoons RCOOR' + H_2O}\). The reaction
-  is reversible; it is pushed to the right by using excess alcohol or removing water.
-\item
-  \textbf{Amides}: ammonia first forms the ammonium salt, which loses water on heating:
-  \(\mathrm{RCOOH + NH_3 \rightleftharpoons RCOO^-NH_4^+ \xrightarrow{\Delta} RCONH_2 + H_2O}\).
+\item \textbf{More electron-withdrawing groups, stronger acid.} Each chlorine (−I) pulls electron density
+away from the \(\mathrm{COO^-}\) group and spreads its charge: ethanoic 4.76, chloroethanoic 2.86,
+dichloroethanoic 1.29, trichloroethanoic 0.65. Trichloroethanoic acid is \(10^{4.11}\approx1.3\times10^4\)
+times stronger than ethanoic acid.
+\item \textbf{More electronegative substituent, stronger acid}: \(\mathrm{FCH_2COOH}\) (2.59) \(>\)
+\(\mathrm{ClCH_2COOH}\) (2.86) \(>\) \(\mathrm{BrCH_2COOH}\) (2.90) \(>\) \(\mathrm{ICH_2COOH}\) (3.18).
+The −I effect follows electronegativity, F \(>\) Cl \(>\) Br \(>\) I.
+\item \textbf{The closer, the stronger.} The inductive effect is relayed along σ bonds and fades quickly with
+distance: 2-chlorobutanoic acid (2.86) is much stronger than butanoic acid (4.82), 3-chlorobutanoic acid
+(4.05) only a little stronger, and 4-chlorobutanoic acid (4.52) barely so.
 \end{enumerate}
 
+Electron-releasing (+I) alkyl groups have the opposite effect. Methanoic acid, with H in place of an alkyl
+group, is the strongest unsubstituted aliphatic acid (3.75); ethanoic (4.76) and propanoic (4.87) acids are
+weaker. Benzoic acid (4.20) is stronger than ethanoic acid because the ring carbon attached to the carboxyl
+group is sp\(^2\) hybridised and more electronegative than the sp\(^3\) carbon of a methyl group. In
+substituted benzoic acids, electron-withdrawing groups strengthen the acid (4-nitrobenzoic acid, 3.44) and
+electron-releasing groups weaken it (4-methylbenzoic acid, 4.37); almost any \emph{ortho} substituent
+strengthens it (the \emph{ortho} effect of \chref{ch:electronic},
+Section~\ref{sec:elec-alcohols-phenols-carboxylic}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{acid_substituent_effects}
+\figcaption{fig:acid-substituent-effects}{p$K_a$ values (water, 298 K) of substituted carboxylic acids; a
+shorter bar is a stronger acid. (a) Each extra chlorine on the α-carbon lowers the p$K_a$ further. (b) For one
+halogen on the α-carbon, the more electronegative the halogen, the stronger the acid. (c) Moving the chlorine
+away from the carboxyl group along the butanoic acid chain weakens its effect rapidly; by C4 it is almost
+gone.}
+\end{figure}
+
+\begin{exbox}{Ranking acids and explaining the order}\label{ex:acid-rank}
+Arrange in increasing order of acid strength, and explain: \(\mathrm{CH_3CH_2COOH}\), \(\mathrm{CCl_3COOH}\),
+\(\mathrm{HCOOH}\), \(\mathrm{ClCH_2COOH}\), \(\mathrm{C_6H_5OH}\).
+
+\emph{Method.} Decide first which compounds are carboxylic acids (resonance-stabilised anion with the charge on
+two oxygens) and which is not; then, among the acids, look for −I groups near --COOH (stronger) and +I groups
+(weaker).
+
+Phenol is the only non-carboxylic acid, and by far the weakest (10.0). Propanoic acid has an electron-releasing
+ethyl group (4.87). Methanoic acid has no alkyl group (3.75). Chloroethanoic acid has one −I chlorine on the
+α-carbon (2.86), trichloroethanoic acid three (0.65). So
+\(\mathrm{C_6H_5OH < CH_3CH_2COOH < HCOOH < ClCH_2COOH < CCl_3COOH}\). Check with the energy scale of the
+derivation box: the strongest and weakest differ by 9.35 p\(K_a\) units, about 53 \(\mathrm{kJ\,mol^{-1}}\).
+\end{exbox}
+
+\textbf{Methanoic acid} is unusual in one more way. Its ``R group'' is a hydrogen, so its carboxyl carbon
+also carries a C--H bond, as an aldehyde does. It is therefore a reducing agent: it reduces Tollens' reagent
+to a silver mirror and Fehling's solution to red copper(I) oxide, being itself oxidised to carbonic acid
+(\(\mathrm{CO_2 + H_2O}\)). No other carboxylic acid does this, which makes it a distinguishing test.
+
+\textbf{Limits of the argument.} Resonance and induction explain the \emph{order} of p\(K_a\) values, but
+the values themselves are for water. Ions are also stabilised by hydrogen bonding to the solvent, and a small
+ion with a concentrated charge (methoxide, for instance) is solvated better than a large one. In the gas
+phase, where there is no solvent, some acidity orders are different. All the comparisons in this book are for
+aqueous solution at 298 K.
+
+\subsection{Reactions involving the --OH group: forming the derivatives}\label{sec:acid-reactions-involving-oh}
+
+Having seen what happens to the O--H \emph{bond} (it ionises), we turn to the \emph{C--OH} bond. All the acid
+derivatives are made by replacing the --OH group of the acid by another group. That is harder than it sounds:
+hydroxide, \(\mathrm{OH^-}\), is a strong base and therefore a poor leaving group (p\(K_a\) of water 15.7), so
+it has to be turned into something better before it will leave. Each reagent below does this in its own way.
+
+\begin{reactionbox}{Carboxylic acid $\to$ derivatives}
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Acyl chlorides} with \(\mathrm{PCl_5}\), \(\mathrm{PCl_3}\) or \(\mathrm{SOCl_2}\):
+  \[\mathrm{RCOOH + PCl_5 \to RCOCl + POCl_3 + HCl}, \qquad \mathrm{3RCOOH + PCl_3 \to 3RCOCl + H_3PO_3},\]
+  \[\mathrm{RCOOH + SOCl_2 \to RCOCl + SO_2\!\uparrow + HCl\!\uparrow}.\]
+  Thionyl chloride is preferred because both by-products are gases and leave the pure acyl chloride behind.
+  In each case the oxygen of --OH bonds first to P or S, which converts it into a good leaving group.
+\item
+  \textbf{Anhydrides} by heating with a strong dehydrating agent such as \(\mathrm{P_2O_5}\) or concentrated
+  \(\mathrm{H_2SO_4}\), \(\mathrm{2CH_3COOH \to (CH_3CO)_2O + H_2O}\), or (better) from an acyl chloride and
+  the sodium salt of an acid, \(\mathrm{RCOCl + RCOO^-Na^+ \to (RCO)_2O + NaCl}\).
+\item
+  \textbf{Esters} (\emph{esterification}) by heating with an alcohol and a little concentrated
+  \(\mathrm{H_2SO_4}\) or dry HCl gas as catalyst:
+  \(\mathrm{RCOOH + R'OH \rightleftharpoons RCOOR' + H_2O}\). The reaction is reversible; it is pushed to the
+  right by using excess alcohol or by removing water as it forms.
+\item
+  \textbf{Amides}: ammonia first forms the ammonium salt (an acid--base reaction, much faster than any
+  attack on carbon), which loses water on strong heating:
+  \[\mathrm{RCOOH + NH_3 \rightleftharpoons RCOO^-NH_4^+} \xrightarrow{\ \text{heat}\ } \mathrm{RCONH_2 +
+  H_2O}\]
+\end{enumerate}
 \end{reactionbox}
 
-\begin{beyondbox}{}
+\textbf{The mechanism of esterification.} Esterification catalysed by acid is called \textbf{Fischer
+esterification}. A neutral alcohol is too weak a nucleophile to attack the poorly electrophilic carbon of a
+carboxylic acid (Section~\ref{sec:acid-structure-carboxyl-group}). The acid catalyst solves both problems at
+once: it protonates the carbonyl oxygen, which makes the carbon much more electrophilic, and later it
+protonates an --OH, turning it into \(\mathrm{-OH_2^+}\), which leaves as a neutral water molecule.
 
-Which bond breaks in esterification --- the acid's C--OH or the alcohol's O--H? In 1938 Irving Roberts and
-Harold Urey answered it with an isotope. Methanol labelled with oxygen-18, \(\mathrm{CH_3{}^{18}OH}\), was
-esterified with benzoic acid. All the \(^{18}\)O ended up in the ester, \(\mathrm{C_6H_5CO{}^{18}OCH_3}\),
-and none in the water. So the acid loses its --OH and the alcohol loses only its H: the alcohol oxygen acts
-as a nucleophile attacking the protonated carbonyl carbon (acyl--oxygen cleavage).
+\begin{mechbox}{Fischer esterification: acid-catalysed addition, then elimination}
+\begin{figbox}
+\figinput{acid_fischer_esterification}
+\figcaption{fig:acid-fischer-esterification}{The five steps of Fischer esterification. (1) The carbonyl oxygen
+is protonated. (2) A lone pair of the alcohol oxygen attacks the carbonyl carbon while the π electrons move onto
+the positive oxygen, giving a tetrahedral intermediate. (3) A proton moves from the former alcohol oxygen to
+one of the --OH groups. (4) A lone pair on the remaining --OH re-forms the C=O and pushes out water. (5) Loss of
+a proton gives the ester and regenerates the catalyst. Every step is reversible.}
+\end{figbox}
+The pattern is the one this whole chapter is built on: \emph{addition} of a nucleophile to the carbonyl carbon
+(step 2) to give a tetrahedral intermediate, then \emph{elimination} of a leaving group (step 4) to restore the
+C=O. The proton steps (1, 3, 5) exist only to make the carbon more electrophilic and the leaving group better.
+Because every step is reversible, so is the overall reaction; run backwards with excess water, the same steps
+describe the acid-catalysed hydrolysis of an ester.
+\end{mechbox}
 
+The mechanism predicts which oxygen ends up where: the alcohol's oxygen becomes the single-bonded O of the
+ester, and the acid's --OH leaves as water. The next box describes the experiment that tested this.
+
+\begin{beyondbox}{Which bond breaks? An isotope answers}
+Which bond breaks in esterification, the acid's C--OH or the alcohol's O--H? In 1938 Irving Roberts and Harold
+Urey answered it with an isotope. Methanol labelled with oxygen-18, \(\mathrm{CH_3{}^{18}OH}\), was esterified
+with benzoic acid. All the \(^{18}\)O ended up in the ester, \(\mathrm{C_6H_5CO{}^{18}OCH_3}\), and none in the
+water. So the acid loses its --OH and the alcohol loses only its H: the alcohol oxygen acts as a nucleophile
+attacking the protonated carbonyl carbon (acyl--oxygen cleavage), exactly as in
+Figure~\ref{fig:acid-fischer-esterification}.
 \end{beyondbox}
+
+\begin{exbox}{How far does esterification go?}\label{ex:acid-ester-yield}
+For \(\mathrm{CH_3COOH + C_2H_5OH \rightleftharpoons CH_3COOC_2H_5 + H_2O}\) the equilibrium constant is
+about \(K_c = 4\). What fraction of the ethanoic acid is converted into ester at equilibrium if (a) 1 mol of
+acid is heated with 1 mol of ethanol, (b) 1 mol of acid with 3 mol of ethanol?
+
+\emph{Reasoning.} Let \(x\) mol of ester form. The volume cancels because there are equal numbers of moles on
+each side, so \(K_c = \dfrac{x\cdot x}{(1-x)(n-x)}\), where \(n\) is the amount of ethanol
+(\chref{ch:equilibrium}, Section~\ref{sec:eqm-law-mass-action}).
+
+(a) \(n = 1\): \(x^2/(1-x)^2 = 4\), so \(x/(1-x) = 2\) and \(x = 2/3\). Only 67\% of the acid is esterified.
+(b) \(n = 3\): \(x^2 = 4(1-x)(3-x)\) gives \(3x^2 - 16x + 12 = 0\), whose root below 1 is
+\(x = (16-\sqrt{112})/6 = 0.90\). Excess alcohol raises the conversion to 90\%, as Le Chatelier's principle
+predicts (\chref{ch:equilibrium}, Section~\ref{sec:eqm-changing-concentration}). Removing the water as it
+forms (for example by distilling it off) pushes the conversion higher still.
+\ans{(a) 67\%; (b) 90\%}
+\end{exbox}
 
 \subsection{Reactions of the --COOH group as a whole}\label{sec:acid-reactions-cooh-group}
 
-\textbf{Reduction.} Carboxylic acids are reduced to primary alcohols by lithium aluminium hydride or by
-diborane; \(\mathrm{NaBH_4}\) does not reduce them.
-\(\mathrm{RCOOH \xrightarrow{(i)\ LiAlH_4/ether;\ (ii)\ H_3O^+} RCH_2OH}\).
+Two reactions change the carboxyl group as a whole: reduction to \(\mathrm{-CH_2OH}\), and loss of the carboxyl
+carbon as carbon dioxide.
 
-\textbf{Decarboxylation.} Heating the sodium salt with soda lime removes \(\mathrm{CO_2}\), giving the
-alkane with one carbon fewer
-(\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-structure-sources-preparation}); Kolbe electrolysis joins
-two alkyl groups.
+\textbf{Reduction.} Carboxylic acids are reduced to primary alcohols by lithium aluminium hydride or by
+diborane:
+\[
+\mathrm{RCOOH \xrightarrow{(i)\ LiAlH_4,\ dry\ ether;\ (ii)\ H_3O^+} RCH_2OH}
+\]
+Sodium borohydride, which reduces aldehydes and ketones (\chref{ch:carbonyl}), does not reduce carboxylic
+acids. The first thing any basic hydride does with an acid is remove its proton, giving a carboxylate ion,
+and a carboxylate is a very poor electrophile: its negative charge, spread over both oxygens, repels an
+incoming hydride. \(\mathrm{LiAlH_4}\) is reactive enough to reduce it anyway; \(\mathrm{NaBH_4}\) is not.
+Diborane works differently (boron is an electron-poor Lewis acid that binds the carbonyl oxygen first) and
+reduces carboxylic acids faster than it reduces esters, nitro groups or halogen substituents, which makes it
+useful when only the --COOH is to be reduced.
+
+\textbf{Decarboxylation.} Heating the sodium salt of a carboxylic acid with \textbf{soda lime} (NaOH mixed
+with CaO) removes the carboxyl carbon as carbonate and gives the hydrocarbon with \textbf{one carbon fewer}
+(\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-structure-sources-preparation}):
+\[
+\mathrm{RCOO^-Na^+ + NaOH} \xrightarrow{\ \mathrm{CaO},\ \text{heat}\ } \mathrm{R{-}H + Na_2CO_3}
+\]
+Sodium ethanoate gives methane; sodium benzoate gives benzene. The high temperature is needed because the R
+group must leave the carboxylate with the C--C bonding pair, as a carbanion, and an ordinary alkyl carbanion is
+very unstable (\chref{ch:electronic}, Section~\ref{sec:elec-carbanions-free-radicals}). The CaO keeps the NaOH
+dry and stops it attacking the glass.
+
+\begin{beyondbox}{Acids that lose CO$_2$ easily}
+If the carbanion left behind is stabilised, decarboxylation becomes easy. Propanedioic (malonic) acid,
+\(\mathrm{HOOCCH_2COOH}\), loses \(\mathrm{CO_2}\) simply on heating a little above its melting point, giving
+ethanoic acid, because the second carbonyl group can take the negative charge by resonance. 3-Oxo acids
+(β-keto acids) such as 3-oxobutanoic acid do the same, giving ketones. The same idea, a leaving group whose
+charge can be delocalised, runs through the whole of this chapter.
+\end{beyondbox}
+
+\textbf{Kolbe electrolysis.} Electrolysis of a concentrated aqueous solution of the sodium or potassium salt
+of a carboxylic acid gives a hydrocarbon at the anode in which \emph{two} R groups are joined, R--R. The
+carboxylate ion loses an electron at the anode; the radical formed loses \(\mathrm{CO_2}\); two alkyl radicals
+combine:
+
+\begin{reactionbox}{Kolbe electrolysis}
+\[
+\text{anode:}\quad \mathrm{2RCOO^- \to 2RCOO^{\bullet} + 2e^-}, \qquad
+\mathrm{RCOO^{\bullet} \to R^{\bullet} + CO_2}, \qquad \mathrm{2R^{\bullet} \to R{-}R}
+\]
+\[
+\text{cathode:}\quad \mathrm{2H_2O + 2e^- \to H_2 + 2OH^-}
+\]
+Overall: \(\mathrm{2RCOO^-Na^+ + 2H_2O \to R{-}R + 2CO_2 + H_2 + 2NaOH}\). Sodium ethanoate gives ethane;
+sodium propanoate gives butane. A salt with \(n\) carbons gives an alkane with \(2(n-1)\) carbons. Methane
+cannot be made this way, and a mixture of two salts gives three alkanes (\(\mathrm{R{-}R}\), \(\mathrm{R{-}R'}\), \(\mathrm{R'{-}R'}\)).
+\end{reactionbox}
+
+\begin{exbox}{Keeping count of carbons}\label{ex:acid-carbon-count}
+Sodium butanoate, \(\mathrm{CH_3CH_2CH_2COONa}\), is (a) heated with soda lime, (b) electrolysed in
+concentrated aqueous solution. Name the hydrocarbon formed in each case and give its carbon count.
+
+\emph{Reasoning.} Both reactions remove the carboxyl carbon. Decarboxylation replaces it by H; Kolbe
+electrolysis joins two of the remaining groups.
+
+(a) The propyl group gets an H: \textbf{propane}, \(\mathrm{CH_3CH_2CH_3}\), three carbons (4 \(-\) 1). (b) Two
+propyl groups join: \textbf{hexane}, \(\mathrm{CH_3(CH_2)_4CH_3}\), six carbons (\(2\times(4-1)\)). The carbon
+and hydrogen atoms of the anode product come entirely from the carboxylate; the hydrogen gas comes from water
+at the cathode.
+\ans{(a) propane, \(\mathrm{C_3}\); (b) hexane, \(\mathrm{C_6}\)}
+\end{exbox}
 
 \subsection{Substitution at the α-carbon and in the ring}\label{sec:acid-substitution-carbon-ring}
 
-\textbf{Hell--Volhard--Zelinsky (HVZ) reaction.} Carboxylic acids with α-hydrogens react with chlorine or
-bromine in the presence of a little red phosphorus to replace an α-hydrogen by halogen:
+The carbon next to the carboxyl group, the \textbf{α-carbon}, and the ring of an aromatic acid can also be
+substituted. The first needs a trick; the second follows the rules of electrophilic substitution.
 
+\textbf{Hell--Volhard--Zelinsky (HVZ) reaction.} Carboxylic acids that have at least one α-hydrogen react
+with chlorine or bromine in the presence of a small amount of red phosphorus to replace an α-hydrogen by
+halogen:
 \[
-\mathrm{RCH_2COOH \xrightarrow{(i)\ X_2/red\ P;\ (ii)\ H_2O} RCHXCOOH}
+\mathrm{RCH_2COOH \xrightarrow{(i)\ X_2/red\ P;\ (ii)\ H_2O} RCHXCOOH}\qquad (\mathrm{X = Cl, Br})
 \]
+Why is phosphorus needed? Halogenation at an α-carbon goes through the \textbf{enol}, the tautomer with a
+C=C--OH group, whose electron-rich C=C attacks the halogen; aldehydes and ketones halogenate this way
+(\chref{ch:carbonyl}, Section~\ref{sec:carbonyl-acidity-hydrogens}). A carboxylic acid hardly forms an enol,
+because its carbonyl is weakened by the --OH lone pair. The phosphorus solves this in four steps:
 
-Phosphorus forms \(\mathrm{PX_3}\), which converts a little of the acid into the acyl halide; the acyl
-halide enolises much more readily than the acid and is halogenated at the α-carbon. The α-halo acids are
-useful intermediates: substitution of the halogen by \(\mathrm{NH_3}\) gives α-amino acids.
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item \(\mathrm{P}\) and \(\mathrm{X_2}\) form \(\mathrm{PX_3}\), which converts a little of the acid into the
+acyl halide \(\mathrm{RCH_2COX}\) (as in Section~\ref{sec:acid-reactions-involving-oh}).
+\item The acyl halide, whose C=O is not weakened by donation, enolises much more readily than the acid.
+\item The enol attacks \(\mathrm{X_2}\), giving the α-halo acyl halide \(\mathrm{RCHXCOX}\).
+\item This exchanges with unreacted acid (or is hydrolysed in the final step with water) to give the α-halo
+acid and fresh acyl halide, so only a catalytic amount of phosphorus is needed.
+\end{enumerate}
 
-\textbf{Ring substitution.} The --COOH group is deactivating and \emph{meta}-directing: nitration of benzoic
-acid gives 3-nitrobenzoic acid. Benzoic acid does not undergo Friedel--Crafts reactions, because the ring is
-deactivated and the carboxyl group binds the \(\mathrm{AlCl_3}\) catalyst.
+Only α-hydrogens are replaced, because only the α-carbon is part of the enol. With excess halogen every
+α-hydrogen can be replaced in turn (\(\mathrm{CH_3COOH}\) gives \(\mathrm{ClCH_2COOH}\), then
+\(\mathrm{Cl_2CHCOOH}\), then \(\mathrm{Cl_3CCOOH}\)). Acids with no α-hydrogen, such as benzoic acid and
+2,2-dimethylpropanoic acid, do not react. The α-halo acids are useful intermediates: the halogen is easily
+displaced by nucleophiles, and substitution by ammonia gives α-amino acids, the building blocks of proteins
+(\chref{ch:biomolecules}).
+
+\textbf{Ring substitution.} The --COOH group is electron-withdrawing by both induction and resonance, so it
+\emph{deactivates} the benzene ring and directs incoming electrophiles to the \emph{meta} position
+(\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-directive-influence-substituents}): nitration of benzoic acid
+with concentrated nitric and sulphuric acids gives 3-nitrobenzoic acid, and bromination gives 3-bromobenzoic
+acid. Benzoic acid does not undergo Friedel--Crafts alkylation or acylation, for two reasons: the ring is
+deactivated, and the lone pairs of the carboxyl oxygens bind the Lewis acid catalyst \(\mathrm{AlCl_3}\),
+using it up.
 
 \section{Acid Derivatives}\label{sec:acid-part-acid-derivatives}
 
-\subsection{The family and its reactivity order}\label{sec:acid-family-reactivity-order}
+The derivatives of the first part, acyl chlorides, anhydrides, esters and amides, were made by replacing the
+--OH of a carboxylic acid. This part shows that all their reactions follow from one mechanism, explains why
+they differ so much in reactivity, and then goes through the reactions of each.
 
-Each acid derivative replaces the --OH of RCOOH by another group L: Cl in an acyl chloride, OCOR in an
-anhydride, \(\mathrm{OR'}\) in an ester, \(\mathrm{NH_2}\) (or NHR, NR\(_2\)) in an amide. All of them react
-by the same mechanism.
+\subsection{The family, their names, and nucleophilic acyl substitution}\label{sec:acid-family-reactivity-order}
 
-\begin{mechbox}{Nucleophilic acyl substitution}
+The group \(\mathrm{RC{=}O}\) is called an \textbf{acyl group} (ethanoyl, or acetyl, for \(\mathrm{CH_3CO-}\);
+benzoyl for \(\mathrm{C_6H_5CO-}\)). Each acid derivative is an acyl group joined to a group L that is not
+carbon or hydrogen: Cl in an acyl chloride, \(\mathrm{OCOR}\) in an anhydride, \(\mathrm{OR'}\) in an ester,
+\(\mathrm{NH_2}\) (or NHR, \(\mathrm{NR_2}\)) in an amide.
 
-\begin{center}
-\setchemfig{atom sep=2.0em}
-\chemfig{@{nu}Nu^{-}}\hspace{1.0em}\chemfig{@{c}C(-[:150]R)(-[:210]L)=[@{co}]@{o}O}
-\chemmove{\draw[curly](nu.east)..controls +(0:5mm) and +(120:6mm)..(c.north); \draw[curly](co)..controls +(90:6mm) and +(90:6mm)..(o.north);}
-\ \ $\longrightarrow$\ \
-\chemfig{R-C(-[2]Nu)(-[6]L)-O^{-}}
-\ \ $\longrightarrow$\ \
-\chemfig{C(-[:150]R)(-[:210]Nu)=O}\ \ $+$\ \ \chemfig{L^{-}}
-\end{center}
+\textbf{Names.} Acyl chlorides take the ending \textbf{-oyl chloride} in place of -oic acid (\(\mathrm{CH_3COCl}\), ethanoyl
+chloride; \(\mathrm{C_6H_5COCl}\), benzoyl chloride). Anhydrides replace acid by \textbf{anhydride}
+(\(\mathrm{(CH_3CO)_2O}\), ethanoic anhydride). Esters are named like salts, the alkyl group of the alcohol
+first and the anion name of the acid second, \textbf{alkyl -oate}: \(\mathrm{CH_3COOC_2H_5}\) is ethyl
+ethanoate (from ethanoic acid and ethanol), \(\mathrm{HCOOCH_3}\) methyl methanoate. Amides replace -oic acid
+by \textbf{-amide} (\(\mathrm{CH_3CONH_2}\), ethanamide), with substituents on nitrogen given the locant
+\emph{N} (\(\mathrm{CH_3CONHCH_3}\), \emph{N}-methylethanamide).
 
+\begin{exbox}{Naming esters and amides}\label{ex:acid-derivative-names}
+Name (a) \(\mathrm{CH_3CH_2COOCH_3}\); (b) \(\mathrm{HCOOCH_2CH_3}\); (c) \(\mathrm{C_6H_5COOC_2H_5}\);
+(d) \(\mathrm{CH_3CH_2CON(CH_3)_2}\), and say which acid each comes from.
+
+\emph{Method.} Split an ester at the single-bonded O: the part on the carbonyl side is the acid, the part on
+the other side the alcohol, which is named first. For an amide, the acyl part gives the name and groups on N
+take the locant \emph{N}.
+
+(a) Propanoic acid and methanol: \textbf{methyl propanoate}. (b) Methanoic acid and ethanol: \textbf{ethyl
+methanoate}. (c) Benzoic acid and ethanol: \textbf{ethyl benzoate}. (d) Propanoic acid and dimethylamine:
+\textbf{\emph{N},\emph{N}-dimethylpropanamide}. Esters are isomeric with acids and with each other: methyl
+propanoate (a) and ethyl ethanoate are both \(\mathrm{C_4H_8O_2}\), the formula of butanoic acid, while ethyl
+methanoate (b) is \(\mathrm{C_3H_6O_2}\), the formula of propanoic acid. Writing the formula from the name is
+the quickest check.
+\end{exbox}
+
+\textbf{The common mechanism.} In \chref{ch:carbonyl}, Section~\ref{sec:carbonyl-mechanism-reactivity}, a
+nucleophile added to the carbonyl carbon of an aldehyde or ketone, giving a tetrahedral alkoxide that was then
+protonated. Acid derivatives start the same way, but the tetrahedral intermediate has a third option: it can
+re-form the C=O by expelling L. The net result is that L is \emph{substituted} by the nucleophile at the acyl
+carbon, so the reaction is called \textbf{nucleophilic acyl substitution} (Figure~\ref{fig:acid-acyl-substitution-mechanism}).
+
+\begin{mechbox}{Nucleophilic acyl substitution: addition, then elimination}
+\begin{figbox}
+\figinput{acid_acyl_substitution_mechanism}
+\figcaption{fig:acid-acyl-substitution-mechanism}{Nucleophilic acyl substitution. \textbf{Addition:} a lone
+pair of the nucleophile attacks the carbonyl carbon while the C=O π electrons move onto oxygen; the carbon
+becomes sp$^3$ in a tetrahedral intermediate. \textbf{Elimination:} the oxygen lone pair re-forms the C=O
+and the C--L bonding pair leaves with L. The product has Nu where L was.}
+\end{figbox}
 \textbf{Addition.} The nucleophile adds to the carbonyl carbon, giving a tetrahedral intermediate.
-\textbf{Elimination.} The C=O re-forms, pushing out the leaving group \(\mathrm{L^-}\). The net result is
-substitution of L by Nu at the acyl carbon. Aldehydes and ketones stop at the tetrahedral stage because
-\(\mathrm{H^-}\) and \(\mathrm{R^-}\) cannot leave; acid derivatives continue because L can.
-
+\textbf{Elimination.} The C=O re-forms, pushing out the leaving group \(\mathrm{L^-}\). Aldehydes and ketones
+stop at the tetrahedral stage because the groups that would have to leave, \(\mathrm{H^-}\) and \(\mathrm{R^-}\),
+are extremely strong bases (the conjugate bases of \(\mathrm{H_2}\) and of alkanes, p\(K_a\) about 35 and 50);
+acid derivatives continue because L can leave as a much weaker base. The nucleophile may be neutral
+(\(\mathrm{H_2O}\), \(\mathrm{R'OH}\), \(\mathrm{NH_3}\)); then a proton is lost along the way, and an acid
+catalyst may be needed to make the carbon electrophilic enough, as in Fischer esterification.
 \end{mechbox}
 
-How readily a derivative reacts depends on two things, both governed by L: how electrophilic its carbonyl
-carbon is (reduced if L donates a lone pair into C=O by resonance), and how good a leaving group
-\(\mathrm{L^-}\) is (better if \(\mathrm{L^-}\) is a weak base). Both factors give the same order:
+This is not an S\textsubscript{N}2 reaction. In S\textsubscript{N}2 (\chref{ch:halo},
+Section~\ref{sec:halo-sn2-mechanism}) the nucleophile attacks an sp\(^3\) carbon from the back and the leaving
+group departs in the same step. Here the carbon is sp\(^2\), the nucleophile attacks the π bond from above
+or below the plane, and bond-making and bond-breaking happen in \emph{two} steps with a real intermediate
+between them. Figure~\ref{fig:acid-addition-elimination-profile} shows the energy profile: two transition
+states with the tetrahedral intermediate in the valley between (energy profiles were introduced in
+\chref{ch:electronic}, Section~\ref{sec:elec-energy-profiles-one}). Usually the first step, the addition, is
+the slower one, so anything that makes the carbonyl carbon more electrophilic speeds up the whole reaction.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{acid_addition_elimination_profile}
+\figcaption{fig:acid-addition-elimination-profile}{Schematic energy profile of nucleophilic acyl
+substitution. The tetrahedral intermediate sits in a valley between two transition states, so the reaction has
+two steps. The first step (addition of the nucleophile) usually has the higher barrier, $E_a$, and controls the
+rate. The profile is drawn for a derivative with a good leaving group, where the products lie well below the
+reactants.}
+\end{figure}
+
+\subsection{The reactivity order and its explanation}\label{sec:acid-reactivity-explained}
+
+Acyl chlorides fume in moist air and react with cold water in seconds; amides survive hours of boiling in
+water. The order of reactivity towards nucleophiles is
+
+\begin{keybox}{Reactivity of acid derivatives}
+\[
+\text{acyl chloride} > \text{acid anhydride} > \text{ester} > \text{amide}
+\]
+A more reactive acid derivative can be converted into a less reactive one by nucleophilic acyl substitution
+(acyl chloride \(\to\) anhydride \(\to\) ester \(\to\) amide), but not directly the other way round. Every
+derivative is hydrolysed by water, fastest for acyl chlorides and slowest for amides, to the parent carboxylic
+acid.
+\end{keybox}
+
+Two properties of L decide the order, and here they work in the same direction
+(Figure~\ref{fig:acid-reactivity-ladder-acid}).
+
+\textbf{1. How electrophilic is the carbonyl carbon?} The addition step is fastest when the carbonyl carbon is
+most positive. Every L here has a lone pair on the atom attached to carbon, and that lone pair can be donated
+into the C=O by resonance, \(\mathrm{R{-}C({=}O){-}\ddot{L} \leftrightarrow R{-}C(O^-){=}L^+}\), which reduces the
+positive charge on carbon, just as the --OH does in a carboxylic acid. The better L donates, the less reactive
+the derivative:
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Cl} hardly donates. Its lone pairs are in large 3\(p\) orbitals, which overlap poorly with the
+small 2\(p\) orbital of carbon, and chlorine is strongly electron-withdrawing by induction (−I). The carbonyl
+carbon of an acyl chloride is very electrophilic.
+\item In an \textbf{anhydride} the central oxygen donates, but its lone pairs are shared between \emph{two}
+C=O groups, so each carbonyl gets only part of the donation.
+\item In an \textbf{ester} the OR' oxygen donates into one C=O, more effectively.
+\item In an \textbf{amide} the nitrogen donates most strongly, because nitrogen is less electronegative than
+oxygen and gives up its lone pair more readily. The evidence is structural: the C--N bond in an amide is about
+133 pm, much shorter than the 147 pm of a C--N single bond, and the amide group is planar with restricted
+rotation about C--N (\chref{ch:orgfound}, Problem~\ref{prob:found-1-4}).
+\end{itemize}
+
+\textbf{2. How good is the leaving group?} In the elimination step L leaves with the bonding pair, as
+\(\mathrm{L^-}\). A good leaving group is a weak base, which means the conjugate base of a strong acid. Comparing
+the p\(K_a\) values of the conjugate acids HL: HCl (about \(-7\)), RCOOH (about 4.8), R'OH (about 16),
+\(\mathrm{NH_3}\) (about 38). Chloride is the weakest base and the best leaving group; \(\mathrm{NH_2^-}\) is an
+extremely strong base and a very poor one.
 
 \begin{figure}[htbp]
 \centering
 \figinput{acid_reactivity_ladder_acid}
-\figcaption{fig:acid-reactivity-ladder-acid}{The reactivity ladder of acid derivatives. Each can be converted into any derivative to its right, but not directly into one to its left. Acyl chlorides fume in moist air; amides survive boiling water for hours.}
+\figcaption{fig:acid-reactivity-ladder-acid}{The reactivity ladder of acid derivatives. For each, the leaving
+group, the p$K_a$ of its conjugate acid HL (higher p$K_a$ = stronger base = poorer leaving group) and the
+strength of lone-pair donation from L into C=O. Both factors fall in the same order. Each derivative can be
+converted directly into any derivative to its right, but not into one to its left.}
 \end{figure}
 
-\begin{keybox}{}
+The ladder also explains the direction of conversions. When a nucleophile Nu attacks RCOL, the tetrahedral
+intermediate can expel either \(\mathrm{L^-}\) or \(\mathrm{Nu^-}\); it expels the weaker base. An acyl
+chloride with an alcohol therefore gives an ester (chloride leaves, not alkoxide), but an ester with chloride
+ion gives nothing (alkoxide is far too poor a leaving group to be pushed out by chloride). Carboxylic acids
+themselves react with nucleophiles only with help (an acid catalyst, or a reagent such as \(\mathrm{SOCl_2}\)
+that improves the leaving group), and in basic or neutral solution they exist as carboxylate ions, which are
+the least reactive of all.
 
-A more reactive acid derivative can always be converted into a less reactive one by nucleophilic acyl
-substitution (acyl chloride → anhydride → ester → amide), but not the reverse. Every derivative is
-hydrolysed by water --- fastest for acyl chlorides, slowest for amides --- to the parent carboxylic acid.
+\begin{misconception}
+``To make an acyl chloride from an ester, treat the ester with HCl or NaCl.'' That would be climbing the
+ladder: the tetrahedral intermediate always expels the weaker base, and alkoxide is a much stronger base than
+chloride, so the chloride is simply expelled again. To go uphill, go \emph{down to the acid} first and then
+use a reagent that changes the --OH into a good leaving group:
+\(\mathrm{RCOOR' \xrightarrow{H_3O^+\ or\ OH^-/H_3O^+} RCOOH \xrightarrow{SOCl_2} RCOCl}\).
+\end{misconception}
 
-\end{keybox}
+Electron-withdrawing groups on R also speed up nucleophilic acyl substitution, by making the carbonyl carbon more
+positive: \(\mathrm{ClCH_2COOC_2H_5}\) is hydrolysed faster than \(\mathrm{CH_3COOC_2H_5}\). Bulky groups near
+the carbonyl slow it down, by crowding the tetrahedral intermediate.
 
 \subsection{Reactions of the individual derivatives}\label{sec:acid-reactions-individual-derivatives}
 
-\textbf{Acyl chlorides} react rapidly with water (to acids), alcohols (to esters), ammonia and amines (to
-amides) and carboxylate salts (to anhydrides), releasing HCl. They are reduced to aldehydes by the Rosenmund
-reduction (\chref{ch:carbonyl}) and acylate benzene in the Friedel--Crafts reaction.
+With the mechanism and the reactivity order in hand, each derivative's reactions can be predicted by asking
+two questions: what is the nucleophile, and which group will leave?
 
-\textbf{Anhydrides} react the same way, more gently, releasing a carboxylic acid instead of HCl. Ethanoic
-anhydride is used to make aspirin from salicylic acid and paracetamol from 4-aminophenol, and cellulose
-acetate for films and fibres.
+\textbf{Acyl chlorides} are the most reactive. They react rapidly with water (to acids), alcohols and phenols
+(to esters), ammonia and amines (to amides), and carboxylate salts (to anhydrides), releasing HCl:
+\[
+\mathrm{CH_3COCl + H_2O \to CH_3COOH + HCl}, \qquad \mathrm{CH_3COCl + C_2H_5OH \to CH_3COOC_2H_5 + HCl},
+\]
+\[
+\mathrm{CH_3COCl + 2NH_3 \to CH_3CONH_2 + NH_4Cl}.
+\]
+The HCl formed would protonate an amine nucleophile and stop it reacting, so either a second equivalent of the
+amine or a base such as pyridine is added to remove it. Acylation of an alcohol or amine by an acyl chloride in
+aqueous alkali is the Schotten--Baumann reaction; benzoyl chloride is the usual reagent. Acyl chlorides are also
+reduced to aldehydes by the Rosenmund reduction, \(\mathrm{H_2}\) over Pd poisoned with \(\mathrm{BaSO_4}\)
+(\chref{ch:carbonyl}, Section~\ref{sec:carbonyl-preparation-aldehydes-ketones}), and they acylate benzene in the
+Friedel--Crafts reaction to give ketones.
 
-\textbf{Esters} are hydrolysed by acid (reversibly) or by alkali. Alkaline hydrolysis is irreversible,
-because the carboxylic acid formed is immediately deprotonated to the carboxylate, which cannot be attacked
-by the alcohol:
+\textbf{Anhydrides} react in the same way, more gently, releasing a carboxylic acid instead of HCl. Ethanoic
+anhydride is the industrial acylating agent: it converts salicylic acid (2-hydroxybenzoic acid) into aspirin
+(2-ethanoyloxybenzoic acid), 4-aminophenol into paracetamol, and cellulose into cellulose acetate for films and
+fibres:
+\[
+\mathrm{HOC_6H_4COOH + (CH_3CO)_2O \to CH_3COOC_6H_4COOH + CH_3COOH}.
+\]
+
+\textbf{Esters} are hydrolysed by heating with dilute acid or with aqueous alkali. Acid hydrolysis is the
+reverse of Fischer esterification and is reversible; it needs a large excess of water. \textbf{Alkaline
+hydrolysis} is irreversible, and the reason lies in its last step
+(Figure~\ref{fig:acid-saponification-mechanism}).
+
+\begin{mechbox}{Alkaline hydrolysis of an ester (saponification)}
+\begin{figbox}
+\figinput{acid_saponification_mechanism}
+\figcaption{fig:acid-saponification-mechanism}{Alkaline hydrolysis of an ester. Hydroxide adds to the carbonyl
+carbon; the tetrahedral intermediate expels the alkoxide ion $\mathrm{R'O^-}$; the alkoxide then removes the
+proton of the carboxylic acid just formed. That proton transfer runs essentially one way, so the whole reaction
+is irreversible.}
+\end{figbox}
+The first two steps are nucleophilic acyl substitution with \(\mathrm{Nu = OH^-}\) and \(\mathrm{L = OR'}\).
+They give a carboxylic acid and an alkoxide ion together, and the two react at once: an acid of p\(K_a\) about
+4.8 meets the conjugate base of an alcohol of p\(K_a\) about 16, so the equilibrium constant for the proton
+transfer is about \(10^{16-4.8}\approx10^{11}\). The product is the carboxylate ion, whose negative charge
+repels nucleophiles; the alcohol cannot attack it, so the reaction cannot run backwards. The free acid is
+obtained by adding mineral acid afterwards. One mole of hydroxide is used up per mole of ester: the base is a
+reagent here, not a catalyst.
+\end{mechbox}
 
 \[
 \mathrm{RCOOR' + NaOH \to RCOO^-Na^+ + R'OH}
 \]
+This is \textbf{saponification} (Latin \emph{sapo}, soap). Fats and oils are triesters of glycerol
+(propane-1,2,3-triol) with long-chain fatty acids, and boiling them with NaOH gives glycerol and the sodium
+salts of the fatty acids, which are soap (\chref{ch:polymers}, Section~\ref{sec:poly-cleansing-agents-soaps}).
 
-This is \textbf{saponification} (Latin \emph{sapo}, soap): fats and oils are triesters of glycerol with
-long-chain fatty acids, and boiling them with NaOH gives glycerol and the sodium salts of the fatty acids
---- soap. Esters also react with ammonia (to amides), with excess Grignard reagent (to tertiary alcohols)
-and with \(\mathrm{LiAlH_4}\) (to two alcohols), and with another alcohol in acid or base they exchange
-their alkoxy group (\emph{transesterification}), the reaction that turns vegetable oil into biodiesel.
+Esters also react with ammonia (to amides, \(\mathrm{RCOOR' + NH_3 \to RCONH_2 + R'OH}\)); with
+\(\mathrm{LiAlH_4}\), which reduces them to two alcohols, \(\mathrm{RCOOR' \to RCH_2OH + R'OH}\); and with an
+excess of Grignard reagent, which adds twice to give a tertiary alcohol. (The first equivalent substitutes
+\(\mathrm{OR'}\) to give a ketone, which is more reactive than the ester and immediately adds the second
+equivalent.) With another alcohol in acid or base an ester exchanges its alkoxy group
+(\emph{transesterification}), the reaction that turns vegetable oil into biodiesel.
 
-\textbf{Amides} are the least reactive. They are hydrolysed only by heating with strong acid or alkali; they
-are reduced to amines by \(\mathrm{LiAlH_4}\), \(\mathrm{RCONH_2 \to RCH_2NH_2}\); with bromine and NaOH
-they lose one carbon to give a primary amine (\textbf{Hofmann bromamide degradation}, \chref{ch:amines});
-and heating with \(\mathrm{P_2O_5}\) dehydrates them to nitriles.
+\textbf{Amides} are the least reactive. They are hydrolysed only by prolonged heating with strong acid or
+alkali (to the acid and an ammonium salt, or to the carboxylate and ammonia). They are reduced to amines by
+\(\mathrm{LiAlH_4}\), \(\mathrm{RCONH_2 \to RCH_2NH_2}\), with the same carbon count; heating with
+\(\mathrm{P_2O_5}\) (or \(\mathrm{SOCl_2}\)) dehydrates them to nitriles, \(\mathrm{RCONH_2 \to RC{\equiv}N +
+H_2O}\). Their most important reaction in the syllabus removes a carbon:
+
+\begin{reactionbox}{Hofmann bromamide degradation}
+\[
+\mathrm{RCONH_2 + Br_2 + 4NaOH \to RNH_2 + Na_2CO_3 + 2NaBr + 2H_2O}
+\]
+A primary amide heated with bromine in aqueous NaOH gives a primary amine with \textbf{one carbon fewer}: the
+carbonyl carbon leaves as carbonate. The amide nitrogen is brominated, the R group migrates from carbon to
+nitrogen to give an isocyanate, \(\mathrm{R{-}N{=}C{=}O}\), and the isocyanate is hydrolysed, losing
+\(\mathrm{CO_2}\) (outline in \chref{ch:amines}, Section~\ref{sec:amine-preparation-amines}). It is the standard
+way to shorten a chain by one carbon, and it gives aromatic amines from aromatic amides (benzamide gives aniline).
+\end{reactionbox}
+
+\begin{exbox}{Same amide, two reagents}\label{ex:acid-hofmann}
+Propanamide, \(\mathrm{CH_3CH_2CONH_2}\), is treated (a) with \(\mathrm{LiAlH_4}\) and then water, (b) with
+\(\mathrm{Br_2}\) and aqueous NaOH. Give the products. Which amide would you use to make propan-2-amine,
+\(\mathrm{(CH_3)_2CHNH_2}\), by the Hofmann reaction?
+
+\emph{Reasoning.} \(\mathrm{LiAlH_4}\) turns C=O into \(\mathrm{CH_2}\) and keeps every carbon; Hofmann removes
+the carbonyl carbon and puts \(\mathrm{NH_2}\) on the carbon that was attached to it.
+
+(a) \textbf{Propan-1-amine}, \(\mathrm{CH_3CH_2CH_2NH_2}\) (three carbons). (b) \textbf{Ethanamine},
+\(\mathrm{CH_3CH_2NH_2}\) (two carbons). For propan-2-amine the \(\mathrm{NH_2}\) must end up on the middle
+carbon of a three-carbon chain, so that carbon must carry the \(\mathrm{CONH_2}\) group in the amide:
+\textbf{2-methylpropanamide}, \(\mathrm{(CH_3)_2CHCONH_2}\) (four carbons, one more than the amine).
+\end{exbox}
+
+\begin{misconception}
+``Both \(\mathrm{LiAlH_4}\) and \(\mathrm{Br_2}\)/NaOH turn an amide into an amine, so they give the same
+product.'' They do not: \(\mathrm{LiAlH_4}\) reduces \(\mathrm{RCONH_2}\) to \(\mathrm{RCH_2NH_2}\) (same
+number of carbons), while the Hofmann reaction gives \(\mathrm{RNH_2}\) (one carbon fewer). Always count the
+carbons of the product against the starting amide.
+\end{misconception}
 
 \begin{connection}
-
-Amides are unreactive because the nitrogen lone pair is delocalised into the C=O, giving the C--N bond
-partial double-bond character (\chref{ch:orgfound}, Problem~\ref{prob:found-1-4}). That is exactly what life
-needs: the \textbf{peptide bonds} linking amino acids in proteins are amide bonds, stable for years in water
-at body temperature, yet broken in seconds by the enzymes of digestion. The rigid, planar amide unit, unable
-to rotate about C--N, also shapes the helices and sheets into which proteins fold (\chref{ch:biomolecules}).
-
+Amides are unreactive because the nitrogen lone pair is delocalised into the C=O, giving the C--N bond partial
+double-bond character (\chref{ch:orgfound}, Problem~\ref{prob:found-1-4}). That is exactly what life needs: the
+\textbf{peptide bonds} linking amino acids in proteins are amide bonds, stable for years in water at body
+temperature, yet broken in seconds by the enzymes of digestion. The rigid, planar amide unit, unable to rotate
+about C--N, also shapes the helices and sheets into which proteins fold (\chref{ch:biomolecules},
+Section~\ref{sec:bio-peptides-levels-protein}).
 \end{connection}
 
 \subsection{Uses}\label{sec:acid-uses}
 
 Methanoic acid is used in tanning leather, coagulating rubber latex and dyeing textiles. Ethanoic acid is
-vinegar (6--8\% solution) and a feedstock for vinyl acetate, cellulose acetate and ethanoic anhydride.
-Benzoic acid and its sodium salt are food preservatives (E210, E211), most effective in acidic foods where
-the un-ionised acid can enter microbial cells. Esters of low molar mass are responsible for fruit smells ---
-ethyl butanoate (pineapple), pentyl ethanoate (banana), octyl ethanoate (orange) --- and are used as
-artificial flavourings. Higher fatty acids form soaps; dicarboxylic acids such as hexanedioic (adipic) and
-terephthalic acid are monomers for nylon-6,6 and polyester (\chref{ch:polymers}).
+vinegar (a 6--8\% solution) and a feedstock for vinyl acetate, cellulose acetate and ethanoic anhydride.
+Benzoic acid and its sodium salt are food preservatives (E210, E211), most effective in acidic foods: below a
+pH of about 4.2 (its p\(K_a\)) most of it is un-ionised, and only the neutral acid can pass through the membranes
+of microbial cells. Esters of low molar mass are responsible for fruit smells, ethyl butanoate (pineapple),
+pentyl ethanoate (banana) and octyl ethanoate (orange), and are used as artificial flavourings. Higher fatty
+acids form soaps; dicarboxylic acids such as hexanedioic (adipic) acid and benzene-1,4-dicarboxylic
+(terephthalic) acid are monomers for nylon-6,6 and for polyester (\chref{ch:polymers},
+Section~\ref{sec:poly-condensation-polymers}).
 
 \section{Summary}\label{sec:acid-summary}
-% TODO(upgrade): write the summary
+
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Structure and names:} --COOH, sp\(^2\) carboxyl carbon, planar; IUPAC -oic acid (carboxyl carbon
+is C1) or -carboxylic acid on rings. Lone-pair donation from --OH makes the carbonyl carbon less electrophilic
+than in aldehydes, so acids give no 2,4-DNP, bisulphite or cyanohydrin reactions.
+\item \textbf{Preparation:} oxidation of \(\mathrm{RCH_2OH}\), RCHO, or any alkylbenzene with a benzylic H
+(always to benzoic acid); hydrolysis of nitriles, amides, esters and other derivatives; +1 carbon from RX by
+KCN then hydrolysis (primary RX only) or by Mg, \(\mathrm{CO_2}\), \(\mathrm{H_3O^+}\) (any RX, including aryl).
+\item \textbf{Physical properties:} cyclic hydrogen-bonded dimers, so boiling points above alcohols of similar
+mass (ethanoic acid 391 K, propan-1-ol 370 K); apparent molar mass about 120 in benzene; \(\mathrm{C_1}\)--\(\mathrm{C_4}\)
+miscible with water.
+\item \textbf{Acidity:} p\(K_a\) about 5 (ethanoic 4.76), against 10.0 for phenol and about 16 for ethanol,
+because the carboxylate's charge is shared equally by two oxygens through two identical resonance structures
+(both C--O bonds 127 pm). One p\(K_a\) unit is 5.7 \(\mathrm{kJ\,mol^{-1}}\) at 298 K. Acids with p\(K_a <
+6.4\) release \(\mathrm{CO_2}\) from \(\mathrm{NaHCO_3}\). −I groups strengthen the acid, more so the more, the
+more electronegative and the closer they are; +I groups weaken it. HCOOH (3.75) \(>\) \(\mathrm{C_6H_5COOH}\)
+(4.20) \(>\) \(\mathrm{CH_3COOH}\) (4.76).
+\item \textbf{Reactions of acids:} \(\mathrm{SOCl_2}\), \(\mathrm{PCl_5}\), \(\mathrm{PCl_3}\) give RCOCl;
+\(\mathrm{R'OH/H^+}\) gives esters reversibly (Fischer, \(K_c\approx4\), acyl--oxygen cleavage); \(\mathrm{NH_3}\)
+then heat gives amides; \(\mathrm{LiAlH_4}\) or \(\mathrm{B_2H_6}\) (not \(\mathrm{NaBH_4}\)) give
+\(\mathrm{RCH_2OH}\); soda lime gives RH (one carbon fewer); Kolbe electrolysis gives R--R; HVZ
+(\(\mathrm{X_2}\), red P) gives α-halo acids, only with an α-H; --COOH is \emph{meta}-directing and
+deactivating.
+\item \textbf{Nucleophilic acyl substitution:} addition to the carbonyl carbon gives a tetrahedral
+intermediate, which expels the weaker base. Aldehydes and ketones cannot do the second step because
+\(\mathrm{H^-}\) and \(\mathrm{R^-}\) cannot leave.
+\item \textbf{Reactivity order:} acyl chloride \(>\) anhydride \(>\) ester \(>\) amide, because the leaving
+group gets worse (p\(K_a\) of HL: \(-7\), 4.8, 16, 38) and lone-pair donation into C=O gets stronger (Cl
+hardly donates; N donates most). Conversions go only down the ladder.
+\item \textbf{Derivatives:} acyl chlorides and anhydrides acylate water, alcohols and amines; alkaline ester
+hydrolysis (saponification) is irreversible because the carboxylic acid is deprotonated; esters with
+\(\mathrm{LiAlH_4}\) give two alcohols and with excess RMgX tertiary alcohols; amides give \(\mathrm{RCH_2NH_2}\)
+with \(\mathrm{LiAlH_4}\), nitriles with \(\mathrm{P_2O_5}\), and \(\mathrm{RNH_2}\) (one carbon fewer) with
+\(\mathrm{Br_2}\)/NaOH (Hofmann).
+\end{itemize}
+
+\smallskip\noindent\textbf{What to carry forward.} The carboxyl group and its derivatives are the oxidised end of
+the organic network, and the next chapters keep returning to them. \chref{ch:amines} makes amines from amides
+(reduction and the Hofmann reaction) and from nitriles, and protects amines by acylating them with acyl
+chlorides and anhydrides. \chref{ch:biomolecules} builds proteins from amino acids joined by amide (peptide)
+bonds and explains fats and oils as esters of glycerol. \chref{ch:polymers} makes polyesters and polyamides
+from dicarboxylic acids, and soaps by saponification. The mechanism of this chapter, addition to a carbonyl
+carbon followed by loss of the weaker base, is the key to all of these, and the carbon-counting rules (+1 by
+nitrile or \(\mathrm{CO_2}\), \(-1\) by decarboxylation or Hofmann, doubling by Kolbe) are collected in the
+conversion maps of \chref{ch:roadmap}, Section~\ref{sec:roadmap-changing-length-carbon}.
 
 \section{Problem Types}\label{sec:acid-problem-types}
 
 \subsection*{Carboxylic Acids}
 
 \begin{archetype}{Preparing carboxylic acids}\label{arch:acid-1}
-
-\method Same carbon count: oxidise RCH\(_2\)OH or RCHO; hydrolyse esters, amides, acyl derivatives. One more
-carbon: RX → RCN → RCOOH, or RMgX + \(\mathrm{CO_2}\). Aromatic: oxidise any alkyl side chain with benzylic
-H to --COOH.
+\tell The question names a starting material (alcohol, aldehyde, alkylbenzene, haloalkane, nitrile, Grignard
+reagent) and asks for the acid formed, or names a target acid and asks for a route.
+\method Count carbons first. Same carbon count: oxidise \(\mathrm{RCH_2OH}\) or RCHO; hydrolyse a nitrile,
+amide, ester or other derivative. One more carbon: RX \(\to\) RCN \(\to\) RCOOH (primary RX only, since the
+first step is S\textsubscript{N}2) or RMgX + \(\mathrm{CO_2}\), then \(\mathrm{H_3O^+}\) (any RX, including
+tertiary and aryl). Aromatic: oxidise any alkyl side chain with a benzylic H to --COOH; each side chain gives one
+--COOH regardless of its length.
+\trap Giving a longer acid from oxidation of a long side chain (propylbenzene gives benzoic acid), and using KCN on
+a tertiary or aryl halide.
 
 \prob{NEET}\label{prob:acid-1-1} Ethylmagnesium bromide with dry ice, then acid, gives (a) ethanoic acid (b)
-propanoic acid (c) propanal (d) butanoic acid. \sol (b).
+propanoic acid (c) propanal (d) butanoic acid. \sol (b): the ethyl group adds to \(\mathrm{CO_2}\), giving
+\(\mathrm{CH_3CH_2COOH}\), one carbon more than the Grignard reagent.
 
-\prob{JEE Main}\label{prob:acid-1-2} Hot alkaline \(\mathrm{KMnO_4}\) oxidises \emph{p}-ethyltoluene to?
-\sol Benzene-1,4-dicarboxylic acid (terephthalic acid): both side chains become --COOH.
+\prob{JEE Main}\label{prob:acid-1-2} Hot alkaline \(\mathrm{KMnO_4}\), followed by acidification, oxidises
+\emph{p}-ethyltoluene to? \sol Benzene-1,4-dicarboxylic acid (terephthalic acid): both side chains have benzylic
+hydrogens, and each becomes --COOH; the extra carbon of the ethyl group is lost.
 
 \prob{JEE Main}\label{prob:acid-1-3} Convert bromoethane into propanoic acid by two different routes. \sol
-(a) KCN, then acid hydrolysis of propanenitrile. (b) Mg in dry ether, then \(\mathrm{CO_2}\), then
-\(\mathrm{H_3O^+}\).
+(a) KCN (S\textsubscript{N}2), then acid hydrolysis of propanenitrile. (b) Mg in dry ether, then \(\mathrm{CO_2}\),
+then \(\mathrm{H_3O^+}\). Both add one carbon.
 
+\prob{JEE Advanced}\label{prob:acid-1-4} Which route would you use to convert bromobenzene into benzoic acid,
+and why does the other common route fail? \sol Mg in dry ether to give phenylmagnesium bromide, then
+\(\mathrm{CO_2}\), then \(\mathrm{H_3O^+}\). The nitrile route fails because its first step is an
+S\textsubscript{N}2 attack of cyanide on the C--Br carbon, and haloarenes do not undergo S\textsubscript{N}2
+(the C--Br bond has partial double-bond character and the backside of the ring carbon is blocked).
 \end{archetype}
 
 \begin{archetype}{Physical properties and acidity of carboxylic acids}\label{arch:acid-2}
+\tell ``Arrange in order of acid strength (or boiling point)'', ``explain why'', or a calculation with
+p\(K_a\), \(K_a\) or vapour density.
+\method Boiling point: acid (dimers, two hydrogen bonds) \(>\) alcohol \(>\) aldehyde or ester \(>\) alkane of
+similar mass. Acidity: compare the conjugate bases. Carboxylic acid (two equivalent O structures) \(>\) phenol
+\(>\) alcohol. Among acids, −I groups near --COOH strengthen (more groups, more electronegative, closer), +I
+groups weaken; HCOOH \(>\) \(\mathrm{C_6H_5COOH}\) \(>\) \(\mathrm{CH_3COOH}\) \(>\) \(\mathrm{CH_3CH_2COOH}\).
+For reactions between acids and bases, \(K = 10^{\Delta \mathrm{p}K_a}\); the \(\mathrm{NaHCO_3}\) test needs
+p\(K_a < 6.4\).
+\trap Counting resonance structures (phenoxide has more, but they are poorer); forgetting that the inductive
+effect fades within two or three bonds.
 
-\method Dimerisation by double hydrogen bonds → bp acid \textgreater{} alcohol \textgreater{} aldehyde
-\textgreater{} alkane of similar mass. Acidity: EWG near --COOH increase, EDG decrease; HCOOH \textgreater{}
-\(\mathrm{C_6H_5COOH}\) \textgreater{} \(\mathrm{CH_3COOH}\). \(\mathrm{NaHCO_3}\) test: acids yes, phenols
-no.
+\prob{NEET}\label{prob:acid-2-1} Why does ethanoic acid have a higher boiling point than propan-1-ol, although
+both have a molar mass of 60 \(\mathrm{g\,mol^{-1}}\)? \sol Ethanoic acid molecules form cyclic dimers held by two
+hydrogen bonds each (C=O\(\cdots\)H--O both ways), and these persist in the liquid; the alcohol forms only single
+hydrogen bonds. More energy is needed to separate the acid molecules (391 K against 370 K).
 
-\prob{NEET}\label{prob:acid-2-1} Why does ethanoic acid have a higher boiling point than propan-1-ol? \sol
-It forms hydrogen-bonded cyclic dimers, effectively doubling the mass of the boiling unit.
+\prob{JEE Main}\label{prob:acid-2-2} Arrange in increasing acidity: ethanoic, methanoic, benzoic, chloroethanoic
+acid. \sol Ethanoic (4.76) \textless{} benzoic (4.20) \textless{} methanoic (3.75) \textless{} chloroethanoic
+(2.86): the methyl group is +I; the sp\(^2\) ring carbon is more electronegative than sp\(^3\); H has no +I effect;
+Cl is −I.
 
-\prob{JEE Main}\label{prob:acid-2-2} Arrange in increasing acidity: ethanoic, methanoic, benzoic,
-chloroethanoic acid. \sol Ethanoic (4.76) \textless{} benzoic (4.20) \textless{} methanoic (3.75)
-\textless{} chloroethanoic (2.86).
+\prob{JEE Main}\label{prob:acid-2-3} Which acid gives a silver mirror with Tollens' reagent? \sol Methanoic acid,
+whose carboxyl carbon carries an aldehyde-like C--H bond; it is oxidised to \(\mathrm{CO_2}\) and water.
 
-\prob{JEE Main}\label{prob:acid-2-3} Which acid gives a silver mirror with Tollens' reagent? \sol Methanoic
-acid, which contains an aldehyde-like C--H.
-
+\prob{JEE Advanced}\label{prob:acid-2-4} The p\(K_a\) values of ethanoic acid and ethanol are 4.76 and 15.9.
+(a) By what factor do their \(K_a\) values differ? (b) What difference in the standard Gibbs energy of ionisation
+does this represent at 298 K? (c) Explain the difference structurally. \sol (a) \(10^{15.9-4.76} = 10^{11.14}
+= 1.4\times10^{11}\). (b) \(\Delta(\Delta G^\circ) = 2.303RT\,\Delta\mathrm{p}K_a = 5.71\times11.14 = 64\
+\mathrm{kJ\,mol^{-1}}\), ionisation of the acid being the more favourable. (c) The ethanoate ion shares its charge
+equally between two oxygens through two identical resonance structures (both C--O 127 pm); ethoxide has its charge
+on one oxygen, intensified by the +I ethyl group.
 \end{archetype}
 
 \begin{archetype}{Reactions at --OH, at the carbonyl, at the α-carbon}\label{arch:acid-3}
+\tell The question names a reagent and an acid and asks for the product, or asks which bond breaks, or why a
+reagent does not work.
+\method \(\mathrm{SOCl_2}\)/\(\mathrm{PCl_5}\)/\(\mathrm{PCl_3}\) \(\to\) RCOCl; \(\mathrm{P_2O_5}\), heat \(\to\)
+anhydride; \(\mathrm{R'OH}\)/\(\mathrm{H^+}\) \(\to\) ester (acyl--oxygen cleavage, reversible);
+\(\mathrm{NH_3}\), heat \(\to\) amide. \(\mathrm{LiAlH_4}\) or \(\mathrm{B_2H_6}\) \(\to\) \(\mathrm{RCH_2OH}\).
+Soda lime \(\to\) RH (one C fewer); Kolbe \(\to\) R--R. \(\mathrm{X_2}\)/red P \(\to\) α-halo acid (HVZ), only if an
+α-H is present. Ring: --COOH is \emph{meta}-directing.
+\trap Using \(\mathrm{NaBH_4}\) to reduce an acid; applying HVZ to an acid with no α-hydrogen; putting the
+\(^{18}\)O of a labelled alcohol into the water.
 
-\method \(\mathrm{SOCl_2/PCl_5}\) → RCOCl; \(\mathrm{P_2O_5}\), heat → anhydride;
-\(\mathrm{R'OH}\)/\(\mathrm{H^+}\) → ester (acyl--O cleavage); \(\mathrm{NH_3}\), heat → amide.
-\(\mathrm{LiAlH_4}\) or \(\mathrm{B_2H_6}\) → \(\mathrm{RCH_2OH}\). Soda lime → RH (one C fewer).
-\(\mathrm{X_2}\)/red P → α-halo acid (HVZ).
-
-\prob{NEET}\label{prob:acid-3-1} Ethanoic acid with \(\mathrm{Cl_2}\) and red phosphorus gives (a)
-chloroethane (b) chloroethanoic acid (c) ethanoyl chloride (d) trichloromethane. \sol (b) (HVZ).
+\prob{NEET}\label{prob:acid-3-1} Ethanoic acid with \(\mathrm{Cl_2}\) and red phosphorus gives (a) chloroethane (b)
+chloroethanoic acid (c) ethanoyl chloride (d) trichloromethane. \sol (b): HVZ replaces an α-hydrogen; ethanoyl
+chloride is only an intermediate.
 
 \prob{JEE Main}\label{prob:acid-3-2} Which reagent reduces a carboxylic acid to an alcohol: (a)
-\(\mathrm{NaBH_4}\) (b) \(\mathrm{LiAlH_4}\) (c) \(\mathrm{H_2/Pd{-}BaSO_4}\) (d) Zn--Hg/HCl? \sol (b).
+\(\mathrm{NaBH_4}\) (b) \(\mathrm{LiAlH_4}\) (c) \(\mathrm{H_2/Pd{-}BaSO_4}\) (d) Zn--Hg/HCl? \sol (b):
+\(\mathrm{NaBH_4}\) only deprotonates the acid, and the carboxylate formed is too poor an electrophile for it;
+(c) reduces acyl chlorides to aldehydes and (d) reduces ketones to alkanes.
 
-\prob{JEE Advanced}\label{prob:acid-3-3} Ethanoic acid is esterified with \(\mathrm{CH_3CH_2{}^{18}OH}\).
-Where does the label appear? \sol In the ester, \(\mathrm{CH_3CO{}^{18}OCH_2CH_3}\); the water formed is
-unlabelled, because the acid loses OH and the alcohol loses only H.
-
+\prob{JEE Advanced}\label{prob:acid-3-3} Ethanoic acid is esterified with \(\mathrm{CH_3CH_2{}^{18}OH}\) and a
+little concentrated \(\mathrm{H_2SO_4}\). Where does the label appear? \sol In the ester,
+\(\mathrm{CH_3CO{}^{18}OCH_2CH_3}\); the water formed is unlabelled, because the alcohol oxygen attacks the
+protonated carbonyl carbon and the acid's --OH leaves as water (acyl--oxygen cleavage).
 \end{archetype}
 
 \subsection*{Acid Derivatives}
 
 \begin{archetype}{Reactivity order of acid derivatives}\label{arch:acid-4}
-
-\method Acyl chloride \textgreater{} anhydride \textgreater{} ester \textgreater{} amide. Reasons:
-leaving-group basicity (\(\mathrm{Cl^-}\) weakest base) and lone-pair donation into C=O (N strongest donor).
-Electron-withdrawing groups on R increase reactivity.
+\tell ``Arrange in order of reactivity towards a nucleophile (or hydrolysis)'', ``explain why'', or ``which
+conversion is possible directly''.
+\method Acyl chloride \textgreater{} anhydride \textgreater{} ester \textgreater{} amide. Two reasons, both from
+L: leaving-group basicity (p\(K_a\) of HL: \(-7\), 4.8, 16, 38; \(\mathrm{Cl^-}\) the weakest base) and lone-pair
+donation into C=O (Cl hardly, N most). Electron-withdrawing groups on R increase reactivity. Direct conversions go
+only down the ladder; to go up, hydrolyse to the acid first.
+\trap Arguing from electronegativity alone (``N is less electronegative, so it withdraws less, so amides should be
+more reactive''): it is the \emph{donation} of N that deactivates the carbonyl.
 
 \prob{NEET}\label{prob:acid-4-1} Most reactive towards hydrolysis: (a) \(\mathrm{CH_3COCl}\) (b)
-\(\mathrm{(CH_3CO)_2O}\) (c) \(\mathrm{CH_3COOC_2H_5}\) (d) \(\mathrm{CH_3CONH_2}\)? \sol (a).
+\(\mathrm{(CH_3CO)_2O}\) (c) \(\mathrm{CH_3COOC_2H_5}\) (d) \(\mathrm{CH_3CONH_2}\)? \sol (a): chloride is the best
+leaving group, and Cl donates least into the C=O.
 
 \prob{JEE Main}\label{prob:acid-4-2} Why is an amide less reactive towards nucleophiles than an ester? \sol
 Nitrogen is less electronegative than oxygen and donates its lone pair more strongly into C=O, reducing the
-electrophilicity of the carbon; \(\mathrm{NH_2^-}\) is also a far poorer leaving group than
-\(\mathrm{RO^-}\).
+electrophilicity of the carbon (the C--N bond is shortened to about 133 pm); \(\mathrm{NH_2^-}\) (p\(K_a\) of
+\(\mathrm{NH_3}\) about 38) is also a far poorer leaving group than \(\mathrm{RO^-}\) (about 16).
 
 \prob{JEE Main}\label{prob:acid-4-3} Which conversion cannot be done directly by nucleophilic acyl
-substitution: (a) acyl chloride → ester (b) ester → amide (c) amide → acyl chloride (d) anhydride → amide?
-\sol (c): it would require going uphill on the reactivity ladder.
+substitution: (a) acyl chloride \(\to\) ester (b) ester \(\to\) amide (c) amide \(\to\) acyl chloride (d)
+anhydride \(\to\) amide? \sol (c): it would require going uphill on the reactivity ladder, expelling
+\(\mathrm{NH_2^-}\) in favour of the much weaker base \(\mathrm{Cl^-}\).
 
+\prob{JEE Advanced}\label{prob:acid-4-4} Arrange in increasing rate of alkaline hydrolysis, and explain:
+\(\mathrm{CH_3COOC_2H_5}\), \(\mathrm{ClCH_2COOC_2H_5}\), \(\mathrm{Cl_2CHCOOC_2H_5}\). \sol
+\(\mathrm{CH_3COOC_2H_5 < ClCH_2COOC_2H_5 < Cl_2CHCOOC_2H_5}\). The rate-determining step is addition of
+hydroxide to the carbonyl carbon; each −I chlorine makes that carbon more positive and stabilises the negatively
+charged tetrahedral intermediate, lowering the barrier.
 \end{archetype}
 
 \begin{archetype}{Products of acyl substitution, reduction and hydrolysis}\label{arch:acid-5}
-
-\method Identify the nucleophile: \(\mathrm{H_2O}\) → acid; \(\mathrm{R'OH}\) → ester;
-\(\mathrm{NH_3/RNH_2}\) → amide; \(\mathrm{RCOO^-}\) → anhydride; \(\mathrm{LiAlH_4}\): esters → two
-alcohols, amides → amines; excess RMgX + ester → 3° alcohol; NaOH + ester → carboxylate + alcohol
-(saponification).
+\tell The question names a derivative and a reagent and asks for the products, or asks why a reaction is
+irreversible.
+\method Identify the nucleophile and the group that leaves: \(\mathrm{H_2O}\) \(\to\) acid; \(\mathrm{R'OH}\)
+\(\to\) ester; \(\mathrm{NH_3/RNH_2}\) \(\to\) amide; \(\mathrm{RCOO^-}\) \(\to\) anhydride. \(\mathrm{LiAlH_4}\):
+esters \(\to\) two alcohols, amides \(\to\) amines (same carbons). Excess RMgX + ester \(\to\) 3° alcohol (two R
+groups added). NaOH + ester \(\to\) carboxylate + alcohol (saponification, irreversible because the acid is
+deprotonated).
+\trap Stopping a Grignard reaction of an ester at the ketone; forgetting the second equivalent of amine (or
+pyridine) that removes HCl.
 
 \prob{NEET}\label{prob:acid-5-1} Ethyl ethanoate + NaOH (aq), heat, gives (a) ethanol + sodium ethanoate (b)
-ethanoic acid + ethanol (c) ethanal (d) ethane. \sol (a).
+ethanoic acid + ethanol (c) ethanal (d) ethane. \sol (a): in alkali the ethanoic acid formed is deprotonated to
+the ethanoate ion.
 
-\prob{JEE Main}\label{prob:acid-5-2} Ethanoyl chloride + methylamine gives? \sol N-Methylethanamide,
-\(\mathrm{CH_3CONHCH_3}\) (and methylammonium chloride with a second equivalent of amine).
+\prob{JEE Main}\label{prob:acid-5-2} Ethanoyl chloride + methylamine gives? \sol \emph{N}-Methylethanamide,
+\(\mathrm{CH_3CONHCH_3}\) (and methylammonium chloride with a second equivalent of amine, which removes the HCl).
 
 \prob{JEE Main}\label{prob:acid-5-3} Methyl benzoate with excess \(\mathrm{CH_3MgBr}\), then
-\(\mathrm{H_3O^+}\), gives? \sol 2-Phenylpropan-2-ol: the first equivalent converts the ester to
-acetophenone, which immediately adds a second equivalent.
+\(\mathrm{H_3O^+}\), gives? \sol 2-Phenylpropan-2-ol, \(\mathrm{C_6H_5C(OH)(CH_3)_2}\): the first equivalent
+converts the ester to acetophenone (1-phenylethanone), which is more reactive than the ester and immediately adds
+a second equivalent.
 
-\prob{JEE Advanced}\label{prob:acid-5-4} Ethanamide is treated with \(\mathrm{LiAlH_4}\) in one experiment
-and with \(\mathrm{Br_2/NaOH}\) in another. Compare the products. \sol \(\mathrm{LiAlH_4}\): ethanamine,
+\prob{JEE Advanced}\label{prob:acid-5-4} Ethanamide is treated with \(\mathrm{LiAlH_4}\) in one experiment and
+with \(\mathrm{Br_2/NaOH}\) in another. Compare the products. \sol \(\mathrm{LiAlH_4}\): ethanamine,
 \(\mathrm{CH_3CH_2NH_2}\) (same carbon count). \(\mathrm{Br_2/NaOH}\) (Hofmann): methanamine,
-\(\mathrm{CH_3NH_2}\) (one carbon fewer).
-
+\(\mathrm{CH_3NH_2}\) (one carbon fewer; the carbonyl carbon leaves as carbonate).
 \end{archetype}
 
 \begin{archetype}{Multi-step conversions and distinguishing tests}\label{arch:acid-6}
+\tell ``Convert A into B in not more than \(n\) steps'', or ``how would you distinguish A from B by a chemical
+test''.
+\method Carbon-count bookkeeping first: +1 C via RCN or RMgX + \(\mathrm{CO_2}\); −1 C via decarboxylation,
+Hofmann degradation, or the haloform reaction; doubling via Kolbe. Then choose the functional-group steps.
+Tests: \(\mathrm{NaHCO_3}\) effervescence (carboxylic acid), Tollens' or Fehling's (methanoic acid among acids),
+neutral \(\mathrm{FeCl_3}\) (phenol), iodoform (methyl ketone or \(\mathrm{CH_3CH(OH)}\)--).
+\trap Losing or gaining a carbon without noticing; choosing a test that both compounds pass.
 
-\method Carbon-count bookkeeping: +1 C via RCN or RMgX + \(\mathrm{CO_2}\); −1 C via decarboxylation,
-Hofmann degradation, or the haloform reaction. Tests: \(\mathrm{NaHCO_3}\) effervescence (acid), Tollens'
-(methanoic acid), \(\mathrm{FeCl_3}\) (phenol), iodoform (methyl ketone).
-
-\prob{JEE Main}\label{prob:acid-6-1} Convert ethanoic acid into methanamine. \sol
+\prob{JEE Main}\label{prob:acid-6-1} Convert ethanoic acid into methanamine. \sol One carbon must be removed,
+by the Hofmann reaction:
 \[\mathrm{CH_3COOH \xrightarrow{SOCl_2} CH_3COCl \xrightarrow{NH_3} CH_3CONH_2 \xrightarrow{Br_2/NaOH} CH_3NH_2}\]
 
 \prob{JEE Main}\label{prob:acid-6-2} How would you distinguish phenol from benzoic acid? \sol Benzoic acid
-effervesces with \(\mathrm{NaHCO_3}\); phenol does not but gives a violet colour with neutral
-\(\mathrm{FeCl_3}\).
+(p\(K_a\) 4.20) effervesces with \(\mathrm{NaHCO_3}\); phenol (10.0) does not, but gives a violet colour with
+neutral \(\mathrm{FeCl_3}\).
 
-\prob{JEE Advanced}\label{prob:acid-6-3} Convert propanoic acid into ethanoic acid. \sol Remove one carbon:
-propanoic acid \(\xrightarrow{SOCl_2}\) propanoyl chloride \(\xrightarrow{NH_3}\) propanamide
-\(\xrightarrow{Br_2/NaOH}\) ethanamine \(\xrightarrow{HNO_2}\) ethanol \(\xrightarrow{K_2Cr_2O_7/H^+}\)
-ethanoic acid.
-
+\prob{JEE Advanced}\label{prob:acid-6-3} Convert propanoic acid into ethanoic acid. \sol Remove one carbon, then
+oxidise:
+\[\mathrm{CH_3CH_2COOH \xrightarrow{SOCl_2} CH_3CH_2COCl \xrightarrow{NH_3} CH_3CH_2CONH_2
+\xrightarrow{Br_2/NaOH} CH_3CH_2NH_2}\]
+\[\mathrm{CH_3CH_2NH_2 \xrightarrow{HNO_2} CH_3CH_2OH\ (main\ product) \xrightarrow{K_2Cr_2O_7/H^+} CH_3COOH}\]
 \end{archetype}
 
 \section{Practice Problems}\label{sec:acid-practice}
@@ -390,6 +1141,8 @@ ethanoic acid.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
+  Give the IUPAC names of \(\mathrm{CH_3CH(Br)CH_2COOH}\) and \(\mathrm{CH_3COOCH_2CH_2CH_3}\).
+\item
   Give two methods of converting ethanol into propanoic acid (one carbon longer).
 \item
   Why does ethanoic acid show a molar mass close to 120 in benzene?
@@ -397,16 +1150,33 @@ ethanoic acid.
   Arrange in increasing acidity: \(\mathrm{CH_3COOH}\), \(\mathrm{FCH_2COOH}\), \(\mathrm{ClCH_2COOH}\),
   \(\mathrm{CH_3CH_2COOH}\).
 \item
-  What is the product of the HVZ reaction of propanoic acid with bromine?
+  Both C--O bonds in sodium ethanoate have the same length, but those in ethanoic acid differ. Explain, giving
+  the lengths.
+\item
+  Will 4-nitrophenol (p\(K_a\) 7.15) release \(\mathrm{CO_2}\) from aqueous sodium hydrogencarbonate
+  (p\(K_a\) of carbonic acid 6.4)? Calculate the equilibrium constant.
+\item
+  What is the product of the HVZ reaction of propanoic acid with bromine? Why does benzoic acid not undergo
+  this reaction?
+\item
+  Name the hydrocarbon obtained when sodium propanoate is (a) heated with soda lime, (b) electrolysed in
+  aqueous solution.
 \item
   Write the products of the hydrolysis of ethanoic anhydride.
 \item
-  Arrange in increasing reactivity towards ammonia: ethyl ethanoate, ethanoyl chloride, ethanamide, ethanoic
-  anhydride.
+  Arrange ethyl ethanoate, ethanoyl chloride, ethanamide and ethanoic anhydride in increasing order of
+  reactivity towards ammonia.
 \item
   What is saponification? Name the products for glyceryl tristearate.
 \item
+  Why is the alkaline hydrolysis of an ester irreversible while its acid-catalysed hydrolysis is reversible?
+\item
   How would you distinguish methanoic acid from ethanoic acid?
+\item
+  For esterification of ethanoic acid with ethanol, \(K_c = 4\). Starting from 1 mol of acid and 2 mol of
+  ethanol, how many moles of ester are present at equilibrium?
+\item
+  Which amide gives 2-methylpropan-2-amine, \(\mathrm{(CH_3)_3CNH_2}\), in the Hofmann bromamide reaction?
 \end{enumerate}
 
 \subsection*{Answers}
@@ -415,23 +1185,46 @@ ethanoic acid.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  Ethanol \(\xrightarrow{SOCl_2}\) chloroethane \(\xrightarrow{KCN}\) propanenitrile
-  \(\xrightarrow{H_3O^+}\) propanoic acid; or chloroethane \(\xrightarrow{Mg}\) \(\mathrm{C_2H_5MgCl}\)
-  \(\xrightarrow{CO_2,\ H_3O^+}\) propanoic acid.
+  3-Bromobutanoic acid (number from the carboxyl carbon); propyl ethanoate (from ethanoic acid and propan-1-ol).
 \item
-  It exists as hydrogen-bonded dimers in the nonpolar solvent.
+  Via chloroethane, made with \(\mathrm{SOCl_2}\), then either
+  \[\mathrm{C_2H_5Cl \xrightarrow{KCN} C_2H_5CN \xrightarrow{H_3O^+} C_2H_5COOH}\]
+  or
+  \[\mathrm{C_2H_5Cl \xrightarrow{Mg,\ dry\ ether} C_2H_5MgCl \xrightarrow{CO_2;\ H_3O^+} C_2H_5COOH}.\]
+\item
+  In the nonpolar solvent it exists almost entirely as cyclic dimers held by two hydrogen bonds each, so each
+  dissolved particle has a mass of about 120 \(\mathrm{g\,mol^{-1}}\).
 \item
   \(\mathrm{CH_3CH_2COOH}\) (4.87) \textless{} \(\mathrm{CH_3COOH}\) (4.76) \textless{}
   \(\mathrm{ClCH_2COOH}\) (2.86) \textless{} \(\mathrm{FCH_2COOH}\) (2.59).
 \item
-  2-Bromopropanoic acid, \(\mathrm{CH_3CHBrCOOH}\).
+  The ethanoate ion has two identical resonance structures, so both bonds are of order 1.5 and equal (127 pm). In
+  the acid the dipolar resonance structure separates charge and contributes little, so C=O (121 pm) and C--OH
+  (134 pm) stay different.
 \item
-  Two molecules of ethanoic acid.
+  \(K = 10^{6.4-7.15} = 10^{-0.75} = 0.18\): the equilibrium lies to the left and there is no brisk
+  effervescence. 4-Nitrophenol, though much more acidic than phenol, is still weaker than carbonic acid.
+\item
+  2-Bromopropanoic acid, \(\mathrm{CH_3CHBrCOOH}\). Benzoic acid has no α-hydrogen: its carboxyl group is
+  attached to a ring carbon with no H, so it cannot form the enol through which HVZ goes.
+\item
+  (a) Ethane (one carbon fewer); (b) butane (two ethyl groups joined).
+\item
+  Two molecules of ethanoic acid, \(\mathrm{(CH_3CO)_2O + H_2O \to 2CH_3COOH}\).
 \item
   Ethanamide \textless{} ethyl ethanoate \textless{} ethanoic anhydride \textless{} ethanoyl chloride.
 \item
   Alkaline hydrolysis of an ester; glyceryl tristearate gives glycerol (propane-1,2,3-triol) and sodium
-  stearate (soap).
+  stearate (soap): \(\mathrm{C_3H_5(OCOC_{17}H_{35})_3 + 3NaOH \to C_3H_5(OH)_3 + 3C_{17}H_{35}COONa}\).
 \item
-  Methanoic acid reduces Tollens' reagent (silver mirror) and Fehling's solution; ethanoic acid does not.
+  In alkali the carboxylic acid formed is at once deprotonated by alkoxide (\(K\approx10^{11}\)) to a
+  carboxylate ion, which repels nucleophiles and cannot be attacked by the alcohol. In acid every step, including
+  the last, is reversible, so ester, water, acid and alcohol reach equilibrium.
+\item
+  Methanoic acid reduces Tollens' reagent (silver mirror) and Fehling's solution (red precipitate) because of its
+  aldehyde-like C--H; ethanoic acid does not.
+\item
+  \(x^2/[(1-x)(2-x)] = 4\) gives \(3x^2 - 12x + 8 = 0\), \(x = (12-\sqrt{48})/6 = 0.85\) mol of ester.
+\item
+  2,2-Dimethylpropanamide, \(\mathrm{(CH_3)_3CCONH_2}\) (five carbons; the amine has four).
 \end{enumerate}

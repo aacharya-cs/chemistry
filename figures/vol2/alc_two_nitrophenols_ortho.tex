@@ -1,9 +1,13 @@
-% fig:alc-two-nitrophenols-ortho: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=1.65em}
-\begin{tabular}{cc}
-\chemfig{[:-120]*6((-[:90]O-[:0,0.75]H)-=-=-(-[:30]N^{+}(-[:90]O^{-})=[:-30]O)=)} &
-\chemfig{[:-120]*6((-[:90]OH)=-=(-[:-90]NO_2)-=-)}\\[3pt]
+% fig:alc-two-nitrophenols-ortho: o-nitrophenol (intramolecular H-bond, dotted crimson) and
+% p-nitrophenol (H-bonds to its neighbours); drawn inline by \figinput (chemfig + \chemmove).
+% Ring [:-120]*6(...): C1 top (OH), C2 upper left, ..., C6 upper right (NO2 in the ortho isomer).
+\setchemfig{atom sep=2.1em}
+\begin{tabular}{c@{\hspace{3em}}c}
+\chemfig{[:-120]*6((-[:90]O-[:30]@{hh}H)-=-=-(-[:30]N^{+}(-[:90]@{oo}O^{-})=[:-30]O)=)}
+\chemmove{\draw[cCrim,line width=0.8pt,dash pattern=on 1.4pt off 1.4pt,shorten <=1pt,shorten >=1pt](hh)--(oo);}
+&
+\chemfig{[:-120]*6((-[:90]OH)=-=(-[:-90]N^{+}(-[:-150]O^{-})=[:-30]O)-=-)}\\[4pt]
 \small \emph{o}-nitrophenol & \small \emph{p}-nitrophenol\\
-\scriptsize O--H points at the nitro O (H-bond); b.p.\ 488 K & \scriptsize intermolecular H-bonds; b.p.\ 552 K (dec.)\\
-\scriptsize steam-volatile, less soluble in water & \scriptsize not steam-volatile
+\footnotesize intramolecular H-bond (dotted); b.p.\ 488 K & \footnotesize intermolecular H-bonds; b.p.\ 552 K (dec.)\\
+\footnotesize steam-volatile, less soluble in water & \footnotesize not steam-volatile, more soluble
 \end{tabular}

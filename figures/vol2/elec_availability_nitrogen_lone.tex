@@ -1,10 +1,13 @@
-% fig:elec-availability-nitrogen-lone: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:elec-availability-nitrogen-lone: nitrogen bases ranked by the availability of the N lone pair;
+% drawn inline by \figinput (the box style takes #1). pKb values (298 K): piperidine 2.9 (pKa of
+% conjugate acid 11.1), ammonia 4.75, pyridine 8.8 (5.2), aniline 9.38 (4.62), pyrrole about 18 (about -4;
+% it is protonated on carbon, not on N).
 \begin{tikzpicture}[font=\scriptsize]
-\tikzset{b/.style={draw=#1,fill=#1bg,rounded corners=2pt,text width=24mm,align=center,minimum height=13mm}}
-\node[b=hlgreen] at (0,0) {piperidine\\(sp$^3$ N, alkyl)\\p$K_b$ 2.9};
-\node[b=hlteal] at (2.9,0) {ammonia\\p$K_b$ 4.75};
-\node[b=hlblue] at (5.8,0) {pyridine\\(sp$^2$ N lone pair)\\p$K_b$ 8.8};
-\node[b=hlamb] at (8.7,0) {aniline\\(lone pair\\delocalised) p$K_b$ 9.4};
-\node[b=hlred] at (11.6,0) {pyrrole\\(lone pair in\\aromatic sextet) $\approx$ none};
-\draw[->,very thick,ink!60] (-1.2,-1.0)--(12.8,-1.0) node[midway,below]{decreasing basicity};
+\tikzset{b/.style={draw=#1,fill=#1bg,rounded corners=2pt,text width=25mm,align=center,minimum height=15mm}}
+\node[b=hlgreen] at (0,0) {\textbf{piperidine}\\sp$^3$ N, alkyl groups\\p$K_b$ 2.9};
+\node[b=hlteal] at (3.05,0) {\textbf{ammonia}\\sp$^3$ N\\p$K_b$ 4.75};
+\node[b=hlblue] at (6.1,0) {\textbf{pyridine}\\lone pair in sp$^2$\\(33\% $s$)\\p$K_b$ 8.8};
+\node[b=hlamb] at (9.15,0) {\textbf{aniline}\\lone pair delocalised\\into the ring\\p$K_b$ 9.38};
+\node[b=hlred] at (12.2,0) {\textbf{pyrrole}\\lone pair part of the\\aromatic sextet\\p$K_b\approx18$};
+\draw[->,very thick,ink!60] (-1.3,-1.1)--(13.5,-1.1) node[midway,below]{decreasing basicity (larger p$K_b$)};
 \end{tikzpicture}

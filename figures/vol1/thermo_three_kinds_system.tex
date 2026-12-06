@@ -1,18 +1,35 @@
-% fig:thermo-three-kinds-system: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\begin{tikzpicture}[font=\footnotesize]
-\def\beaker#1{\draw[ink,thick] (#1-0.7,1.6)--(#1-0.7,0)--(#1+0.7,0)--(#1+0.7,1.6); \fill[hlblue!20] (#1-0.68,0.02) rectangle (#1+0.68,1.0);}
-\beaker{0}
-\draw[->,hlred,very thick] (-1.6,0.5)--(-0.8,0.5) node[midway,above,font=\scriptsize]{heat};
-\draw[->,hlamb,very thick] (0,1.2)--(0,2.1) node[above,font=\scriptsize]{matter (vapour)};
-\node[align=center] at (0,-0.5){\textbf{open}\\matter + energy};
-\beaker{4} \fill[ink!60] (3.25,1.6) rectangle (4.75,1.85);
-\draw[->,hlred,very thick] (2.4,0.5)--(3.2,0.5) node[midway,above,font=\scriptsize]{heat};
-\draw[hlamb,very thick] (4,1.9)--(4,2.4); \draw[hlamb,very thick] (3.8,2.05)--(4.2,2.25) (3.8,2.25)--(4.2,2.05);
-\node[align=center] at (4,-0.5){\textbf{closed}\\energy only};
-\begin{scope}
-\draw[ink,thick,rounded corners=4pt] (7.0,-0.15) rectangle (9.0,2.0); \draw[ink,thick,rounded corners=3pt,pattern=north east lines,pattern color=ink!25] (7.15,0.0) rectangle (8.85,1.85);
-\fill[white] (7.35,0.2) rectangle (8.65,1.65); \fill[hlblue!20] (7.37,0.22) rectangle (8.63,1.1);
-\draw[hlred,very thick] (6.2,0.5)--(6.9,0.5); \draw[hlred,very thick] (6.4,0.3)--(6.7,0.7) (6.4,0.7)--(6.7,0.3);
-\node[align=center] at (8,-0.65){\textbf{isolated}\\neither};
+% fig:thermo-three-kinds-system: open, closed and isolated systems; cached by \tikzfig
+\begin{tikzpicture}[font=\small,>=bookhead]
+% ---------------- open: an open beaker
+\draw[outline] (-0.7,1.6)--(-0.7,0)--(0.7,0)--(0.7,1.6);
+\fill[cPrim!20] (-0.68,0.02) rectangle (0.68,1.0);
+\draw[->,cAcc,line width=1.1pt] (-1.75,0.5)--(-0.85,0.5) node[midway,above]{heat};
+\draw[->,cTeal,line width=1.1pt] (0,1.15)--(0,2.05) node[above]{matter (vapour)};
+\node[align=center] at (0,-0.6){\textbf{open}\\matter and energy\\cross};
+% ---------------- closed: a stoppered flask
+\begin{scope}[xshift=4.1cm]
+\draw[outline] (-0.7,1.6)--(-0.7,0)--(0.7,0)--(0.7,1.6);
+\fill[cPrim!20] (-0.68,0.02) rectangle (0.68,1.0);
+\fill[cSteel] (-0.75,1.6) rectangle (0.75,1.85);
+\draw[->,cAcc,line width=1.1pt] (-1.75,0.5)--(-0.85,0.5) node[midway,above]{heat};
+\draw[->,cTeal,line width=1.1pt] (0,1.95)--(0,2.65);
+\draw[cCrim,line width=1.1pt] (-0.18,2.12)--(0.18,2.48) (-0.18,2.48)--(0.18,2.12);
+\node[right] at (0.25,2.3){no matter};
+\node[align=center] at (0,-0.6){\textbf{closed}\\energy crosses,\\matter does not};
+\end{scope}
+% ---------------- isolated: a sealed, insulated (double-walled) vessel
+\begin{scope}[xshift=8.6cm]
+\draw[outline,rounded corners=4pt,pattern={Lines[angle=45,distance=2.2pt,line width=0.35pt]},pattern color=cSteel] (-0.95,-0.1) rectangle (0.95,2.0);
+\fill[white,rounded corners=2pt] (-0.7,0.15) rectangle (0.7,1.75);
+\draw[outline,rounded corners=2pt] (-0.7,0.15) rectangle (0.7,1.75);
+\fill[cPrim!20] (-0.68,0.17) rectangle (0.68,1.05);
+\draw[->,cAcc,line width=1.1pt] (-2.0,0.6)--(-1.05,0.6);
+\draw[cCrim,line width=1.1pt] (-1.72,0.42)--(-1.36,0.78) (-1.72,0.78)--(-1.36,0.42);
+\node[above] at (-1.55,0.8){no heat};
+\draw[->,cTeal,line width=1.1pt] (0,2.1)--(0,2.75);
+\draw[cCrim,line width=1.1pt] (-0.18,2.25)--(0.18,2.61) (-0.18,2.61)--(0.18,2.25);
+\node[right] at (0.25,2.43){no matter};
+\draw[leader] (0.95,1.4)--(1.35,1.4) node[right,align=left]{insulating\\wall};
+\node[align=center] at (0,-0.6){\textbf{isolated}\\neither crosses};
 \end{scope}
 \end{tikzpicture}

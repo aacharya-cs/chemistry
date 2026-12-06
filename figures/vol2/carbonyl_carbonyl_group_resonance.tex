@@ -1,11 +1,14 @@
-% fig:carbonyl-carbonyl-group-resonance: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=2.1em}
-\begin{tikzpicture}
-\node at (0,0) {\chemfig{C(-[:150]R)(-[:210]R')=O}};
-\node at (1.6,0) {$\longleftrightarrow$};
-\node at (3.3,0) {\chemfig{C^{+}(-[:150]R)(-[:210]R')-O^{-}}};
-\node at (5.4,0) {$\equiv$};
-\node at (7.1,0) {\chemfig{C^{\delta+}(-[:150]R)(-[:210]R')=O^{\delta-}}};
-\node[font=\scriptsize,align=center] at (3.3,-1.1){dipolar structure: carbon is electron-poor};
-\node[font=\scriptsize,align=center] at (7.2,-1.1){$\mu$ (propanone) = 2.9 D};
-\end{tikzpicture}
+% fig:carbonyl-carbonyl-group-resonance: the two contributing structures of the carbonyl group and the
+% hybrid; drawn inline by \figinput (chemfig with a curly arrow).  Delta charges are set with \charge
+% (outside \mathrm), because Greek inside a chemfig atom prints as a ligature.
+{\setchemfig{atom sep=2.1em}%
+\begin{tabular}{@{}c@{\quad}c@{\quad}c@{\quad}c@{\quad}c@{}}
+\chemfig{C(-[:150]R)(-[:210]R')=[@{pi}]@{o}\charge{90=\:,-90=\:}{O}}%
+\chemmove{\draw[curly](pi)..controls +(90:7mm) and +(60:6mm)..(o.north east);}
+&\raisebox{0.2ex}{$\longleftrightarrow$}&
+\chemfig{\charge{90:2pt=$\scriptstyle+$}{C}(-[:150]R)(-[:210]R')-\charge{90=\:,0=\:,-90=\:,30:6pt=$\scriptstyle-$}{O}}
+&\raisebox{0.2ex}{$\equiv$}&
+\chemfig{\charge{-90:3pt=$\scriptstyle\delta+$}{C}(-[:150]R)(-[:210]R')=\charge{-90:3pt=$\scriptstyle\delta-$}{O}}\\[4pt]
+\footnotesize neutral structure && \footnotesize dipolar structure && \footnotesize hybrid\\
+\footnotesize (major contributor) && \footnotesize carbon electron-poor && \footnotesize $\mu$(propanone) $=2.9$~D
+\end{tabular}}

@@ -1,10 +1,18 @@
-% fig:thermo-reaction-enthalpy-routed: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\footnotesize,y=0.006cm]
-\draw[->,ink] (-0.4,-1000)--(-0.4,120) node[above]{$H$ / kJ};
-\draw[very thick,ink] (0,0)--(8,0); \node[anchor=south] at (4,5){elements: C(graphite) + 2H$_2$ + 2O$_2$ \quad ($H\equiv0$)};
-\draw[very thick,hlblue] (0.3,-74.8)--(2.8,-74.8); \node[anchor=north,text=hlblue] at (1.55,-80){CH$_4$ + 2O$_2$ \ ($-74.8$)};
-\draw[very thick,hlred] (5.2,-965.1)--(7.7,-965.1); \node[anchor=north,text=hlred] at (6.45,-970){CO$_2$ + 2H$_2$O(l) \ ($-965.1$)};
-\draw[->,thick,hlblue] (0.5,-74.8)--(0.5,-4) node[midway,left,font=\scriptsize]{$+74.8$};
-\draw[->,thick,hlred] (6.45,-4)--(6.45,-960) node[midway,right,font=\scriptsize]{$-965.1$};
-\draw[->,very thick,hlamb] (2.9,-80)--(5.1,-960) node[midway,above right,font=\scriptsize]{$\Delta_rH^\circ = -890.3$};
+% fig:thermo-reaction-enthalpy-routed: reaction enthalpy routed through the elements (to scale); cached by \tikzfig
+\begin{tikzpicture}[font=\small,y=0.0058cm,>=bookhead]
+\draw[->,outline] (-0.4,-1020)--(-0.4,140) node[above]{$H$ / kJ mol$^{-1}$};
+\draw[outline] (-0.4,0)--(-0.55,0) node[left]{0};
+\draw[outline] (-0.4,-500)--(-0.55,-500) node[left]{$-500$};
+\draw[outline] (-0.4,-1000)--(-0.55,-1000) node[left]{$-1000$};
+\draw[curve,cInk] (0,0)--(8,0);
+\node[anchor=south] at (4,6){elements: $\mathrm{C(graphite)+2H_2(g)+2O_2(g)}$, $H\equiv0$};
+\draw[curve,cPrim] (0.3,-74.8)--(2.8,-74.8);
+\node[anchor=north,text=cPrim] at (1.75,-82){$\mathrm{CH_4(g)+2O_2(g)}$};
+\node[anchor=north,text=cPrim] at (1.75,-150){$-74.8$};
+\draw[curve,cCrim] (5.2,-965.1)--(7.7,-965.1);
+\node[anchor=north,text=cCrim] at (6.45,-972){$\mathrm{CO_2(g)+2H_2O(l)}$, $-965.1$};
+\draw[->,thick,cPrim] (0.5,-74.8)--(0.5,-4);
+\node[cPrim,right] at (0.55,-37){$+74.8$ (decompose)};
+\draw[->,thick,cCrim] (7.4,-4)--(7.4,-960) node[midway,right,align=left]{$-965.1$\\(form)};
+\draw[->,very thick,cAcc] (2.9,-80)--(5.1,-960) node[midway,right=4pt]{$\Delta_\mathrm{r}H^\circ = -890.3$};
 \end{tikzpicture}

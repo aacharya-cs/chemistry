@@ -1,267 +1,961 @@
 % Volume II, Chapter 10: Amines and Diazonium Salts
-% Converted from the Organic Chemistry source by tools/convert/md2tex.py
+% Converted from the Organic Chemistry source by tools/convert/md2tex.py; reviewed and upgraded 2026-12-06
+% (review log: reviews/vol2-ch10.md)
 \ncertchapter{10}{Amines and Diazonium Salts}\chlabel{ch:amines}
 
-Nitrogen is the element that distinguishes the chemistry of life from the chemistry of fuels. Amines ---
-organic derivatives of ammonia --- include the neurotransmitters dopamine, serotonin and adrenaline, the
-smell of rotting fish (trimethylamine), the alkaloids morphine, quinine, nicotine and caffeine, and most of
-the world's medicines: roughly four out of five drugs contain a basic nitrogen. Aniline, the simplest
-aromatic amine, launched the synthetic dye industry in 1856, when an eighteen-year-old William Perkin
-oxidised impure aniline and obtained mauveine, the first synthetic dye. Through its diazonium salt, aniline
-is also the most versatile starting point in aromatic chemistry, because the \(\mathrm{{-}N_2^+}\) group can
-be replaced by almost anything. This chapter builds on the basicity arguments of \chref{ch:electronic} and
-the substitution chemistry of \chsref{ch:hydrocarbons}{ch:halo}.
+Nitrogen is the element that distinguishes the chemistry of life from the chemistry of fuels. Amines, the
+organic derivatives of ammonia, include the neurotransmitters dopamine, serotonin and adrenaline, the smell of
+rotting fish (trimethylamine), the alkaloids morphine, quinine, nicotine and caffeine, and most of the world's
+medicines: roughly four out of five drugs contain a basic nitrogen. Aniline, the simplest aromatic amine,
+launched the synthetic dye industry in 1856, when an eighteen-year-old William Perkin oxidised impure aniline
+and obtained mauveine, the first synthetic dye. Through its diazonium salt, aniline is also the most versatile
+starting point in aromatic chemistry, because the \(\mathrm{{-}N_2^+}\) group can be replaced by almost
+anything. One feature runs through the whole chapter: the lone pair on nitrogen. Where it is free, amines are
+bases and nucleophiles; where it is shared with a ring or a carbonyl group, they are weaker at both; and when
+nitrous acid turns that nitrogen into \(\mathrm{{-}N_2^+}\), it becomes the best leaving group in organic
+chemistry.
+
+\begin{motivbox}{What this chapter does, and what it builds on}
+The chapter has two parts. The first is about amines themselves: their shape (the pyramidal, sp\(^3\)
+nitrogen of VSEPR theory and hybridisation, \chref{ch:bonding}), their names (the rules of
+\chref{ch:orgfound}), how they are made, how hydrogen bonding sets their boiling points, and, at length, why
+some amines are stronger bases than others. That last question was opened in \chref{ch:electronic}, which
+gave the tools (the inductive effect, resonance, the availability of a lone pair); here we add the
+quantitative language of \(K_b\) and p\(K_b\) from \chref{ch:equilibrium} and use it to explain the orders
+that examinations ask for, including the puzzling ones. Then come the reactions: amines as nucleophiles
+(alkylation and acylation, which rest on the S\textsubscript{N}2 reaction of \chref{ch:halo} and the
+nucleophilic acyl substitution of \chref{ch:acids}), the tests that tell primary, secondary and tertiary
+amines apart, and electrophilic substitution in aniline, where the directing rules of \chref{ch:hydrocarbons}
+meet the acid--base chemistry of the amino group. The second part is about arenediazonium salts: why they
+survive in ice-cold water while their aliphatic cousins do not, and how replacing \(\mathrm{{-}N_2^+}\) or
+coupling it to another ring makes haloarenes, phenols, nitriles and dyes. Looking forward, amino acids and
+proteins (\chref{ch:biomolecules}) are amines and amides, nylon (\chref{ch:polymers}) is made from a diamine,
+and the conversion maps of \chref{ch:roadmap} use the nitro \(\to\) amine \(\to\) diazonium sequence again
+and again.
+\end{motivbox}
 
 \section{Amines}\label{sec:amine-part-amines}
+
+Before asking what amines do, we need to know what they are: how the nitrogen is bonded, what shape it has,
+and how the compounds are named and classified. Everything that follows depends on the lone pair that these
+first sections locate.
 
 \subsection{Structure and classification}\label{sec:amine-structure-classification}
 
 Replacing one, two or three hydrogens of ammonia by alkyl or aryl groups gives \textbf{primary}
 (\(\mathrm{RNH_2}\)), \textbf{secondary} (\(\mathrm{R_2NH}\)) and \textbf{tertiary} (\(\mathrm{R_3N}\))
-amines. Note that, unlike alcohols, amines are classified by the number of carbon groups \emph{on nitrogen}:
-\emph{tert}-butylamine, \(\mathrm{(CH_3)_3CNH_2}\), is a primary amine. A nitrogen bearing four carbon
-groups carries a positive charge, as in a \textbf{quaternary ammonium salt}, \(\mathrm{R_4N^+X^-}\).
+amines. Amines in which every group on nitrogen is an alkyl group are \textbf{aliphatic} (alkylamines); those
+with nitrogen bonded directly to a benzene ring are \textbf{aromatic} (arylamines, such as aniline,
+\(\mathrm{C_6H_5NH_2}\)). Benzylamine, \(\mathrm{C_6H_5CH_2NH_2}\), contains a ring but its nitrogen is
+bonded to an sp\(^3\) carbon, so chemically it is an alkylamine. A nitrogen bearing four carbon groups has
+used its lone pair to make the fourth bond and carries a positive charge, as in a \textbf{quaternary ammonium
+salt}, \(\mathrm{R_4N^+X^-}\).
 
-The nitrogen of an alkylamine is sp\(^3\) hybridised, with three bonds and a lone pair at the corners of a
-tetrahedron; the molecule is pyramidal, with the C--N--C angle in trimethylamine about 108°. In aniline the
-nitrogen is flatter, closer to sp\(^2\), because its lone pair is partly delocalised into the ring. That
-lone pair is the source of all amine chemistry: it makes amines bases and nucleophiles.
+\begin{misconception}
+``\emph{tert}-Butylamine is a tertiary amine.'' Amines are classified by the number of carbon groups
+\emph{on nitrogen}, not (as alcohols are) by the kind of carbon that carries the functional group.
+\emph{tert}-Butylamine, \(\mathrm{(CH_3)_3CNH_2}\), has one carbon on nitrogen, so it is a \textbf{primary}
+amine, even though that carbon is tertiary. Likewise \emph{N},\emph{N}-dimethylaniline,
+\(\mathrm{C_6H_5N(CH_3)_2}\), is a tertiary amine.
+\end{misconception}
+
+\textbf{Shape.} The nitrogen of ammonia has three bond pairs and one lone pair: four electron domains, so by
+VSEPR theory (\chref{ch:bonding}, Section~\ref{sec:bond-part-molecular-shape-vsepr}) they point to the corners
+of a tetrahedron and the nitrogen is sp\(^3\) hybridised. The lone pair occupies one corner, so the molecule is
+\textbf{pyramidal}, and because a lone pair repels more strongly than a bond pair, the angles close slightly
+below 109.5° (107° in ammonia). Alkylamines keep this shape: the C--N--C angle in trimethylamine is about 108°,
+a little wider than in ammonia because the methyl groups are bulkier than hydrogen atoms
+(Figure~\ref{fig:amine-aniline-resonance}a).
+
+In aniline the nitrogen is flatter, between pyramidal and planar. Its lone pair sits next to the π system of
+the ring and overlaps with it, so it is partly delocalised onto the carbons \emph{ortho} and \emph{para} to
+the amino group, exactly as the lone pair of phenol's oxygen is (\chref{ch:electronic},
+Section~\ref{sec:elec-mesomeric-resonance-effect}). The four resonance structures of
+Figure~\ref{fig:amine-aniline-resonance}b show where the electron density goes. Overlap is best when the
+lone-pair orbital is parallel to the ring's p orbitals, which pulls the nitrogen towards sp\(^2\); the
+compromise in the real molecule is a shallow pyramid. Two consequences follow, and they organise much of this
+chapter: aniline's lone pair is less available to a proton (aniline is a much weaker base than an alkylamine,
+Section~\ref{sec:amine-basicity}), and its ring is richer in electrons than benzene's (aniline is very
+reactive towards electrophiles, Section~\ref{sec:amine-electrophilic-substitution-aniline}).
+
+\begin{figure}[htbp]
+\centering
+\figinput{amine_aniline_resonance}
+\figcaption{fig:amine-aniline-resonance}{Where the nitrogen lone pair is. (a) In trimethylamine the lone pair
+occupies the fourth corner of a tetrahedron: the molecule is a pyramid (C--N--C about 108°) and the lone pair
+is fully available. (b) In aniline the lone pair overlaps with the ring. Three of the four resonance
+structures put a negative charge on a ring carbon \emph{ortho} or \emph{para} to the nitrogen and a positive
+charge on nitrogen; no structure ever places the charge on a \emph{meta} carbon. Protonating the nitrogen
+uses the lone pair for an N--H bond and removes these structures.}
+\end{figure}
+
+\begin{beyondbox}{Why an amine like $\mathrm{CH_3NH(C_2H_5)}$ cannot be resolved}
+A nitrogen with three different groups and a lone pair is, on paper, a stereocentre. In practice such amines
+cannot be separated into enantiomers, because the pyramid turns itself inside out (like an umbrella in the
+wind) through a planar, sp\(^2\) transition state about \(10^{10}\) times a second at room temperature. This
+\textbf{nitrogen inversion} is why only quaternary ammonium salts with four different groups, which have no
+lone pair and cannot invert, are optically active.
+\end{beyondbox}
+
+\subsection{Naming amines}\label{sec:amine-naming}
+
+In IUPAC names (\chref{ch:orgfound}, Section~\ref{sec:found-naming-compounds-functional}) a primary amine is
+an \textbf{alkanamine}: the final ``e'' of the alkane is replaced by ``amine'', with a locant for the carbon
+bearing \(\mathrm{{-}NH_2}\): \(\mathrm{CH_3CH_2NH_2}\) is ethanamine, \(\mathrm{CH_3CH(NH_2)CH_3}\) is
+propan-2-amine. In secondary and tertiary amines the \textbf{largest} carbon group gives the parent name, and
+the others are prefixes with the italic locant \emph{N} to show that they sit on nitrogen:
+\(\mathrm{CH_3NHCH_2CH_3}\) is \emph{N}-methylethanamine and \(\mathrm{(CH_3)_2NCH_2CH_3}\) is
+\emph{N},\emph{N}-dimethylethanamine. Two amino groups give a diamine, keeping the final ``e'':
+\(\mathrm{H_2N(CH_2)_6NH_2}\) is hexane-1,6-diamine, the monomer of nylon-6,6. The simplest aromatic amine,
+aniline, has the IUPAC name \textbf{benzenamine}; aniline is also accepted and is the name used in practice.
+Common names, still met in examinations, name the alkyl groups followed by ``amine'' as one word: methylamine,
+dimethylamine, triethylamine, isopropylamine; the methylanilines are toluidines (\emph{p}-toluidine is
+4-methylaniline).
+
+\begin{exbox}{Naming and classifying amines}\label{ex:amine-naming}
+Name each compound and classify it as 1°, 2° or 3°: (a) \(\mathrm{CH_3CH_2CH_2NH_2}\); (b)
+\(\mathrm{(CH_3)_3CNH_2}\); (c) \(\mathrm{CH_3CH_2NHCH_2CH_3}\); (d) \(\mathrm{C_6H_5N(CH_3)_2}\); (e)
+\(\mathrm{(CH_3)_2CHCH_2N(CH_3)CH_2CH_3}\).
+
+\emph{Method.} Count the carbon groups on nitrogen (that gives the class); pick the largest carbon group as
+the parent; put the others in front with \emph{N}.
+
+(a) One carbon group on N: \textbf{propan-1-amine} (\emph{n}-propylamine), \textbf{1°}. (b) One carbon group on
+N: \textbf{2-methylpropan-2-amine} (\emph{tert}-butylamine), \textbf{1°}. (c) Two ethyl groups: the parent is
+ethanamine and the other ethyl is a prefix, \textbf{\emph{N}-ethylethanamine} (diethylamine), \textbf{2°}.
+(d) The ring is the parent: \textbf{\emph{N},\emph{N}-dimethylaniline} (\emph{N},\emph{N}-dimethylbenzenamine),
+\textbf{3°}. (e) The largest group on N is 2-methylpropyl, so the parent is 2-methylpropan-1-amine; the methyl
+and ethyl on N are prefixes in alphabetical order: \textbf{\emph{N}-ethyl-\emph{N},2-dimethylpropan-1-amine},
+\textbf{3°}.
+\end{exbox}
 
 \subsection{Preparation of amines}\label{sec:amine-preparation-amines}
 
-\begin{reactionbox}{Preparations of amines}
+Amines are seldom found ready-made in useful quantities, so they are made from compounds whose chemistry we
+already know: nitro compounds (from the nitration of \chref{ch:hydrocarbons}), haloalkanes (\chref{ch:halo}),
+nitriles and amides (\chref{ch:acids}). The methods differ in two ways that decide which to use: whether they
+give a single class of amine or a mixture, and how many carbon atoms the product has compared with the
+starting material.
 
+\begin{reactionbox}{Preparations of amines}
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Reduction of nitro compounds}:
+  \textbf{Reduction of nitro compounds} (same carbon count):
   \(\mathrm{C_6H_5NO_2 \xrightarrow{Sn/HCl\ or\ Fe/HCl} C_6H_5NH_2}\), or with \(\mathrm{H_2}\) over Ni, Pd
   or Pt. Iron scrap with HCl is preferred industrially: the \(\mathrm{FeCl_2}\) formed is hydrolysed,
   regenerating HCl, so only a little acid is needed.
 \item
-  \textbf{Ammonolysis of haloalkanes}: \(\mathrm{RX + NH_3 \to RNH_2 + HX}\). The primary amine is itself a
-  nucleophile and reacts further, giving a mixture of 1°, 2° and 3° amines and the quaternary salt. A large
-  excess of ammonia favours the primary amine. (Haloarenes do not react.)
+  \textbf{Ammonolysis of haloalkanes}: \(\mathrm{RX + NH_3 \to RNH_2 + HX}\), in ethanol in a sealed tube at
+  about 373 K. The primary amine is itself a nucleophile and reacts further, giving a mixture of 1°, 2° and
+  3° amines and the quaternary salt. A large excess of ammonia favours the primary amine. (Haloarenes do not
+  react.)
 \item
-  \textbf{Reduction of nitriles}:
-  \(\mathrm{RCN \xrightarrow{LiAlH_4\ or\ H_2/Ni\ or\ Na/C_2H_5OH} RCH_2NH_2}\) (one more carbon than RX).
-  The last is the Mendius reduction.
+  \textbf{Reduction of nitriles} (one more carbon than RX):
+  \(\mathrm{RCN \xrightarrow{LiAlH_4\ or\ H_2/Ni\ or\ Na/C_2H_5OH} RCH_2NH_2}\). The last is the Mendius
+  reduction.
 \item
-  \textbf{Reduction of amides}: \(\mathrm{RCONH_2 \xrightarrow{LiAlH_4} RCH_2NH_2}\) (same carbon count).
+  \textbf{Reduction of amides} (same carbon count): \(\mathrm{RCONH_2 \xrightarrow{LiAlH_4,\ then\ H_2O}
+  RCH_2NH_2}\).
 \item
-  \textbf{Gabriel phthalimide synthesis} (pure primary amines): phthalimide is deprotonated by KOH (its N--H
-  is acidic, flanked by two C=O groups), the anion is alkylated by RX (S\textsubscript{N}2), and the
-  N-alkylphthalimide is hydrolysed (NaOH or hydrazine) to release \(\mathrm{RNH_2}\). Because the nitrogen
-  can be alkylated only once, there is no over-alkylation.
+  \textbf{Gabriel phthalimide synthesis} (pure primary aliphatic amines): phthalimide is deprotonated by
+  ethanolic KOH, the anion is alkylated by RX (S\textsubscript{N}2), and the \emph{N}-alkylphthalimide is
+  hydrolysed (aqueous NaOH, or hydrazine) to release \(\mathrm{RNH_2}\)
+  (Figure~\ref{fig:amine-gabriel-synthesis}).
 \item
-  \textbf{Hofmann bromamide degradation}:
-  \[\mathrm{RCONH_2 + Br_2 + 4NaOH \to RNH_2 + Na_2CO_3 + 2NaBr + 2H_2O}\] The amine has \textbf{one carbon
-  fewer} than the amide: the carbonyl carbon is lost as carbonate.
+  \textbf{Hofmann bromamide degradation} (one carbon fewer):
+  \[\mathrm{RCONH_2 + Br_2 + 4NaOH \to RNH_2 + Na_2CO_3 + 2NaBr + 2H_2O}\] The carbonyl carbon is lost as
+  carbonate.
 \end{enumerate}
-
 \end{reactionbox}
 
-\begin{misconception}
+\textbf{Reducing nitro compounds.} This is how aromatic amines are made, because nitration puts a nitrogen on
+the ring easily and reduction then converts \(\mathrm{{-}NO_2}\) into \(\mathrm{{-}NH_2}\) without touching the
+ring. The metal supplies the electrons (six per nitro group: nitrogen goes from oxidation state \(+3\) to
+\(-3\)) and the acid supplies the protons; the amine comes out as its salt,
+\(\mathrm{C_6H_5NH_3^+Cl^-}\), and is freed with NaOH.
 
-The Gabriel synthesis cannot make aromatic amines such as aniline. Its key step is an S\textsubscript{N}2
-attack of the phthalimide anion on a haloalkane, and haloarenes do not undergo S\textsubscript{N}2
-(\chref{ch:halo}, Section~\ref{sec:halo-haloarenes-resist-nucleophilic}). Aniline is made by reducing
-nitrobenzene instead.
+\textbf{Ammonolysis and why it gives mixtures.} Ammonia attacks the haloalkane by S\textsubscript{N}2
+(\chref{ch:halo}, Section~\ref{sec:halo-sn2-mechanism}). The product, a primary amine, is a better nucleophile
+than ammonia (its alkyl group pushes electron density onto nitrogen, +I), so it competes for the remaining
+haloalkane and is alkylated in turn:
+\[
+\mathrm{NH_3 \xrightarrow{RX} RNH_2 \xrightarrow{RX} R_2NH \xrightarrow{RX} R_3N \xrightarrow{RX} R_4N^+X^-}
+\]
+Each amine is released from its ammonium salt by the excess ammonia or by adding base. A large excess of
+ammonia helps only statistically: a haloalkane molecule is then far more likely to meet ammonia than amine.
+The order of reactivity of the haloalkanes is that of S\textsubscript{N}2, \(\mathrm{RI > RBr > RCl}\).
+Haloarenes do not react, for the reasons of \chref{ch:halo}, Section~\ref{sec:halo-haloarenes-resist-nucleophilic}.
 
-\end{misconception}
+\textbf{Nitriles and amides.} Reduction of a nitrile, made from a haloalkane and cyanide, adds a
+\(\mathrm{CH_2}\) between R and nitrogen, so it is the standard way to \emph{lengthen} a chain by one carbon
+while making a primary amine. Reduction of an amide keeps the carbon count and can give 1°, 2° or 3° amines
+(\(\mathrm{RCONR'_2 \to RCH_2NR'_2}\)), because the groups on the amide nitrogen are carried through.
 
-\begin{beyondbox}{}
-
-The Hofmann degradation passes through a \textbf{nitrene}-like rearrangement. The amide is brominated on
-nitrogen; base removes the remaining N--H; bromide leaves, and the R group migrates from carbon to the
-electron-deficient nitrogen with its bonding pair, giving an \textbf{isocyanate}, R--N=C=O. Water adds to
-the isocyanate and \(\mathrm{CO_2}\) is lost, leaving \(\mathrm{RNH_2}\). Because R migrates with its
-electrons, a chiral R keeps its configuration.
-
-\end{beyondbox}
-
-\subsection{Physical properties}\label{sec:amine-physical-properties}
-
-Primary and secondary amines can hydrogen-bond to one another through their N--H bonds; tertiary amines
-cannot. Because nitrogen is less electronegative than oxygen, N--H···N hydrogen bonds are weaker than
-O--H···O, so amines boil higher than alkanes but lower than alcohols of similar mass. Among isomeric amines
-the boiling point falls 1° \textgreater{} 2° \textgreater{} 3°:
-
-\begin{center}\small
-\begin{tabular}{@{}ll@{}}\toprule
-Compound (molar mass ≈ 73--74) & b.p. / K \\
-\midrule
-butan-1-ol & 391 \\
-butan-1-amine (1°) & 350 \\
-N-ethylethanamine (2°) & 329 \\
-N,N-dimethylethanamine (3°) & 310 \\
-pentane & 309 \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-All three classes accept hydrogen bonds from water, so the lower amines are water-soluble.
-Low-molecular-mass amines smell of ammonia or of fish; aniline is a colourless liquid that darkens in air
-through oxidation.
-
-\subsection{Basicity}\label{sec:amine-basicity}
-
-Amines are the most important organic bases. Their basicity was analysed in
-\chref{ch:electronic}, Section~\ref{sec:elec-basicity-amines-nitrogen}; the essential results are:
-
-\begin{itemize}
-\tightlist
-\item
-  Alkylamines (p\(K_b\) 3--4.3) are stronger bases than ammonia (4.75), because alkyl groups (+I) push
-  electron density onto nitrogen and stabilise the ammonium ion. In water, solvation and steric effects
-  scramble the order: \(\mathrm{(CH_3)_2NH > CH_3NH_2 > (CH_3)_3N > NH_3}\) and
-  \(\mathrm{(C_2H_5)_2NH > (C_2H_5)_3N > C_2H_5NH_2 > NH_3}\).
-\item
-  Aniline (p\(K_b\) 9.38) is a much weaker base, because its lone pair is delocalised into the ring.
-  Electron-withdrawing ring substituents weaken it further, especially at \emph{ortho} and \emph{para};
-  electron-donating ones strengthen it slightly.
-\end{itemize}
-
-Amines react with mineral acids to form water-soluble salts: \(\mathrm{RNH_2 + HCl \to RNH_3^+Cl^-}\).
-Adding NaOH regenerates the free amine --- the basis for extracting amines from mixtures, and for selling
-amine drugs as their soluble hydrochloride salts.
-
-\subsection{Reactions of amines}\label{sec:amine-reactions-amines}
-
-\textbf{Alkylation.} Amines are nucleophiles and react with haloalkanes, successively, up to the quaternary
-salt: \(\mathrm{RNH_2 \xrightarrow{R'X} RNHR' \xrightarrow{R'X} RNR'_2 \xrightarrow{R'X} RNR'_3{}^+X^-}\).
-
-\textbf{Acylation.} Primary and secondary amines react with acyl chlorides and anhydrides (nucleophilic acyl
-substitution, \chref{ch:acids}) to give amides, usually in the presence of pyridine, which removes the HCl
-formed: \(\mathrm{C_6H_5NH_2 + (CH_3CO)_2O \to C_6H_5NHCOCH_3 + CH_3COOH}\) (acetanilide). Reaction with
-benzoyl chloride is \textbf{benzoylation} (the Schotten--Baumann reaction, in aqueous NaOH). Tertiary amines
-have no N--H and cannot be acylated.
-
-\textbf{The carbylamine reaction.} Primary amines, aliphatic or aromatic, heated with chloroform and
-alcoholic KOH, give isocyanides (carbylamines), which have an extremely foul smell:
-\(\mathrm{RNH_2 + CHCl_3 + 3KOH \to RNC + 3KCl + 3H_2O}\). The reactive species is dichlorocarbene.
-Secondary and tertiary amines do not react, so this is a test for primary amines.
-
-\textbf{Nitrous acid.} Nitrous acid, \(\mathrm{HNO_2}\), is unstable and is generated in the reaction
-mixture from sodium nitrite and dilute HCl. Its reaction distinguishes amine classes:
-
-\begin{itemize}
-\tightlist
-\item
-  \textbf{Primary aliphatic amines} give an unstable aliphatic diazonium salt that decomposes at once,
-  releasing nitrogen quantitatively and forming a mixture of alcohols and alkenes:
-  \(\mathrm{RNH_2 + HNO_2 \to [RN_2^+] \to ROH + N_2\!\uparrow}\). Measuring the nitrogen is a method for
-  estimating amino acids.
-\item
-  \textbf{Primary aromatic amines} at low temperature (273--278 K) give stable \textbf{arenediazonium salts}
-  (Section~\ref{sec:amine-preparation-stability}).
-\item
-  Secondary amines give yellow, oily N-nitrosamines; tertiary aliphatic amines form soluble salts.
-\end{itemize}
-
-\textbf{The Hinsberg test.} Benzenesulphonyl chloride, \(\mathrm{C_6H_5SO_2Cl}\) (Hinsberg's reagent),
-reacts with primary and secondary amines to give sulphonamides:
+\textbf{The Gabriel synthesis: one alkylation only.} Over-alkylation happens because the product amine is
+still nucleophilic. Gabriel's solution is to alkylate a nitrogen that can take only one alkyl group.
+Phthalimide's N--H lies between two C=O groups, and its anion is stabilised by delocalising the negative
+charge onto both oxygens, so the N--H is acidic enough (p\(K_a\) about 8) to be removed by KOH. The anion is a
+good nucleophile and is alkylated once; the product has no N--H left and its nitrogen lone pair is tied up by
+the two carbonyl groups, so it cannot react again. Hydrolysis then frees the primary amine
+(Figure~\ref{fig:amine-gabriel-synthesis}).
 
 \begin{figure}[htbp]
 \centering
-\figinput{amine_hinsberg_test_distinguishes}
-\figcaption{fig:amine-hinsberg-test-distinguishes}{The Hinsberg test distinguishes the three classes of amine in one experiment. The strongly electron-withdrawing sulphonyl group makes the remaining N--H of a primary sulphonamide acidic enough to dissolve in alkali. Benzenesulphonyl chloride is now often replaced by \emph{p}-toluenesulphonyl chloride.}
+\figinput{amine_gabriel_synthesis}
+\figcaption{fig:amine-gabriel-synthesis}{The Gabriel phthalimide synthesis. The N--H between two carbonyl
+groups is acidic, so KOH converts phthalimide into its potassium salt; the anion substitutes R--X by
+S$_\mathrm{N}$2; the \emph{N}-alkylphthalimide has no N--H left and cannot be alkylated again. Alkaline
+hydrolysis breaks both C--N bonds and releases the primary amine with sodium phthalate. Because the
+alkylation step is S$_\mathrm{N}$2, R must be a primary (or secondary) alkyl group, never an aryl group.}
 \end{figure}
 
-\subsection{Electrophilic substitution in aniline}\label{sec:amine-electrophilic-substitution-aniline}
+\begin{misconception}
+``Gabriel synthesis can make any primary amine, including aniline.'' Its key step is an S\textsubscript{N}2
+attack of the phthalimide anion on a haloalkane, and haloarenes do not undergo S\textsubscript{N}2
+(\chref{ch:halo}, Section~\ref{sec:halo-haloarenes-resist-nucleophilic}). So the Gabriel synthesis makes only
+primary \emph{aliphatic} amines (benzylamine is fine, because \(\mathrm{C_6H_5CH_2Cl}\) is a reactive
+primary halide); aniline is made by reducing nitrobenzene. Nor can it make secondary or tertiary amines,
+since the nitrogen is alkylated only once.
+\end{misconception}
 
-The --NH\(_2\) group is a powerful \emph{ortho/para} activator
-(\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-directive-influence-substituents}) --- so powerful that
-reactions are hard to control.
+\textbf{Hofmann bromamide degradation.} An amide (made from an acid chloride and ammonia, \chref{ch:acids})
+warmed with bromine and aqueous sodium hydroxide gives a primary amine with one carbon fewer. It is the
+standard way to \emph{shorten} a chain by one carbon and also a clean source of primary amines, aliphatic or
+aromatic (benzamide gives aniline). The mechanism explains where the carbon goes.
+
+\begin{mechbox}{The Hofmann bromamide degradation}
+\begin{enumerate}[label=(\arabic*),itemsep=1pt]
+\item The amide N--H is weakly acidic (the anion is delocalised onto the C=O oxygen, as in phthalimide);
+hydroxide removes a proton and the anion attacks bromine:
+\(\mathrm{RCONH_2 + OH^- + Br_2 \to RCONHBr + Br^- + H_2O}\) (an \emph{N}-bromoamide).
+\item The remaining N--H is now more acidic still (bromine is electron-withdrawing) and is removed:
+\(\mathrm{RCONHBr + OH^- \to RCON^-Br + H_2O}\).
+\item The key step (Figure~\ref{fig:amine-hofmann-rearrangement}): bromide leaves from nitrogen, and at the same
+moment the group R moves from carbon to nitrogen, taking its bonding pair with it, while the nitrogen lone
+pair forms a C=N bond. The product is an \textbf{isocyanate}, \(\mathrm{R{-}N{=}C{=}O}\).
+\item Hydroxide adds to the isocyanate carbon; the carbamate formed loses \(\mathrm{CO_2}\) (as carbonate in the
+alkaline solution): \(\mathrm{RNCO + 2OH^- \to RNH_2 + CO_3^{2-}}\).
+\end{enumerate}
+Adding (1) to (4) gives \(\mathrm{RCONH_2 + Br_2 + 4OH^- \to RNH_2 + CO_3^{2-} + 2Br^- + 2H_2O}\), the
+equation of the reaction box written with ions. The carbonyl carbon ends up in carbonate, which is why the
+amine has one carbon fewer.
+
+\begin{figbox}
+\figinput{amine_hofmann_rearrangement}
+\figcaption{fig:amine-hofmann-rearrangement}{The rearrangement step. Three pairs of electrons move at once:
+the R--C bond pair carries R to nitrogen, the N--Br bond pair leaves with bromide, and the nitrogen lone pair
+becomes the new C=N bond. The nitrogen ends with R, a double bond to carbon and one lone pair, neutral.}
+\end{figbox}
+
+Because R moves with its electron pair and never becomes free, a chiral R group keeps its configuration, and R
+groups of any kind (primary, secondary, tertiary, aryl) migrate without rearranging.
+\end{mechbox}
+
+\begin{exbox}{Choosing a preparation by carbon count}\label{ex:amine-carbon-count}
+Suggest a preparation of each amine, and say why you chose it: (a) propan-1-amine from bromoethane; (b)
+ethanamine from propanamide; (c) pure propan-1-amine from 1-bromopropane, free of secondary and tertiary
+amines; (d) aniline from benzene.
+
+\emph{Reasoning.} Compare the carbon count of starting material and product first; then ask whether a mixture
+is acceptable.
+
+(a) Two carbons to three, and a primary amine: add a carbon as a nitrile and reduce.
+\(\mathrm{CH_3CH_2Br \xrightarrow{KCN} CH_3CH_2CN \xrightarrow{LiAlH_4} CH_3CH_2CH_2NH_2}\).
+(b) Three carbons (in the amide) to two: Hofmann bromamide degradation,
+\(\mathrm{CH_3CH_2CONH_2 \xrightarrow{Br_2/NaOH} CH_3CH_2NH_2}\).
+(c) Same carbon count, but ammonolysis would give a mixture: use the Gabriel synthesis (potassium phthalimide,
+then alkaline hydrolysis).
+(d) Gabriel and ammonolysis both fail for an aryl group: nitrate (\(\mathrm{HNO_3/H_2SO_4}\)) and reduce
+(Sn/HCl or Fe/HCl, then NaOH).
+\end{exbox}
+
+\subsection{Physical properties}\label{sec:amine-physical-properties}
+
+With the compounds in hand, their physical properties follow from one question: can the molecule
+hydrogen-bond to itself? Primary and secondary amines can, through their N--H bonds (\chref{ch:bonding},
+Section~\ref{sec:bond-part-hydrogen-bonding}); tertiary amines have no N--H and cannot. Because nitrogen is
+less electronegative than oxygen (3.0 against 3.5), an N--H bond is less polar than an O--H bond, and
+N--H\(\cdots\)N hydrogen bonds are weaker than O--H\(\cdots\)O. So amines boil higher than alkanes but lower
+than alcohols of similar molar mass, and among isomeric amines the boiling point falls 1° \textgreater{} 2°
+\textgreater{} 3° as the number of N--H bonds falls from two to one to none
+(Table~\ref{tab:amine-boiling-points}).
+
+\begin{tablebox}{Boiling points of compounds of similar molar mass}
+\centering
+\begin{tabular}{@{}llcc@{}}\toprule
+Compound & Class & \(M\) / \(\mathrm{g\,mol^{-1}}\) & b.p. / K \\
+\midrule
+butan-1-ol & alcohol (O--H) & 74.1 & 391 \\
+butan-1-amine & 1° amine (two N--H) & 73.1 & 350 \\
+\emph{N}-ethylethanamine & 2° amine (one N--H) & 73.1 & 329 \\
+\emph{N},\emph{N}-dimethylethanamine & 3° amine (no N--H) & 73.1 & 310 \\
+pentane & alkane & 72.2 & 309 \\
+\bottomrule
+\end{tabular}\label{tab:amine-boiling-points}
+
+\smallskip\raggedright The three amines are isomers (\(\mathrm{C_4H_{11}N}\)), so molar mass and dispersion
+forces are nearly the same; the differences come from hydrogen bonding.
+\end{tablebox}
+
+The tertiary amine boils only 1 K above pentane: with no N--H, its only extra attraction is a weak
+dipole--dipole force. All three classes can \emph{accept} hydrogen bonds from water through the lone pair, so
+the lower amines (up to about six carbons) are water-soluble; solubility falls as the hydrocarbon part grows,
+and aniline is only sparingly soluble. Low-molecular-mass amines smell of ammonia or of fish; aniline is a
+colourless liquid that darkens in air as it is oxidised to coloured products.
+
+\subsection{Basicity}\label{sec:amine-basicity}
+
+The defining property of amines is that they are bases. That matters in the laboratory (amines are separated
+from neutral compounds by shaking with dilute acid), in medicine (amine drugs are sold as water-soluble
+hydrochlorides) and in examinations, which ask for basicity orders more than for any other amine fact. The
+reasoning was begun in \chref{ch:electronic}, Section~\ref{sec:elec-basicity-amines-nitrogen}; here we make it
+quantitative and explain the orders in full.
+
+\textbf{Measuring basicity.} An amine in water takes a proton from a water molecule:
+\[
+\mathrm{RNH_2 + H_2O \rightleftharpoons RNH_3^+ + OH^-}, \qquad
+K_b = \frac{[\mathrm{RNH_3^+}][\mathrm{OH^-}]}{[\mathrm{RNH_2}]}, \qquad \mathrm{p}K_b = -\log K_b
+\]
+(the concentration of water is constant and is absorbed into \(K_b\), \chref{ch:equilibrium},
+Section~\ref{sec:eqm-acid-base-ionisation}). A larger \(K_b\), so a \emph{smaller} p\(K_b\), means a stronger
+base. Basicity is also often quoted as the p\(K_a\) of the conjugate acid \(\mathrm{RNH_3^+}\); since
+\(K_aK_b = K_w\) for a conjugate pair (\chref{ch:equilibrium}, Section~\ref{sec:eqm-conjugate-pair-relationship}),
+p\(K_a\) + p\(K_b\) = 14 at 298 K, and a \emph{larger} p\(K_a\) of the conjugate acid means a stronger base.
+Each unit of p\(K_b\) is a factor of ten in \(K_b\).
+
+\textbf{What makes a base strong.} A base is strong when its lone pair is available and its conjugate acid is
+stable. Anything that pushes electron density onto nitrogen and helps it carry the positive charge of
+\(\mathrm{RNH_3^+}\) strengthens the base; anything that pulls the lone pair away (resonance, a \(-\mathrm{I}\)
+group, more \(s\) character) weakens it. Table~\ref{tab:amine-pkb} collects the data that the rest of this
+section explains; they are the values used in \chref{ch:electronic} and in NCERT.
+
+\begin{tablebox}{p$K_b$ values of amines in water at 298 K}
+\centering
+\begin{tabular}{@{}lc@{\qquad}lc@{\qquad}lc@{}}\toprule
+Amine & p\(K_b\) & Amine & p\(K_b\) & Amine & p\(K_b\) \\
+\midrule
+\(\mathrm{NH_3}\) & 4.75 & \(\mathrm{C_2H_5NH_2}\) & 3.29 & \(\mathrm{C_6H_5NH_2}\) (aniline) & 9.38 \\
+\(\mathrm{CH_3NH_2}\) & 3.38 & \(\mathrm{(C_2H_5)_2NH}\) & 3.00 & \(\mathrm{C_6H_5NHCH_3}\) & 9.30 \\
+\(\mathrm{(CH_3)_2NH}\) & 3.27 & \(\mathrm{(C_2H_5)_3N}\) & 3.25 & \(\mathrm{C_6H_5N(CH_3)_2}\) & 8.92 \\
+\(\mathrm{(CH_3)_3N}\) & 4.22 & & & \(\mathrm{C_6H_5CH_2NH_2}\) (benzylamine) & 4.70 \\
+\bottomrule
+\end{tabular}\label{tab:amine-pkb}
+\end{tablebox}
+
+\subsubsection{Alkylamines: the gas phase and water}
+
+Every alkylamine in Table~\ref{tab:amine-pkb} is a stronger base than ammonia: alkyl groups are electron-releasing
+(+I, \chref{ch:electronic}, Section~\ref{sec:elec-polar-bonds-inductive}), so they raise the electron density
+on nitrogen and spread the positive charge of the ammonium ion. If that were the whole story, each extra alkyl
+group would make the amine stronger, and the order would be \(3^\circ > 2^\circ > 1^\circ > \mathrm{NH_3}\).
+In the \textbf{gas phase}, where there is no solvent, that is exactly what is found
+(Figure~\ref{fig:amine-basicity-gas-water}a): the energy released when a proton adds (the proton affinity)
+rises steadily from ammonia to trimethylamine.
+
+In \textbf{water} the order is different (Figure~\ref{fig:amine-basicity-gas-water}b):
+\[
+\mathrm{(CH_3)_2NH > CH_3NH_2 > (CH_3)_3N > NH_3} \qquad\qquad
+\mathrm{(C_2H_5)_2NH > (C_2H_5)_3N > C_2H_5NH_2 > NH_3}
+\]
+A second effect is at work, and it pulls the other way. In water the ammonium ion is stabilised by
+\textbf{solvation}: water molecules hydrogen-bond to its N--H hydrogens, spreading the positive charge into the
+solvent. The more N--H bonds the ion has, the better it is solvated:
+\[
+\underbrace{\mathrm{RNH_3^+}}_{\text{three N--H}} \quad > \quad \underbrace{\mathrm{R_2NH_2^+}}_{\text{two N--H}}
+\quad > \quad \underbrace{\mathrm{R_3NH^+}}_{\text{one N--H}} \qquad \text{(stabilisation by hydrogen bonding to water)}
+\]
+and bulky alkyl groups crowd out the water molecules further (steric hindrance to solvation). So the two
+effects run in opposite directions: the inductive effect favours the tertiary amine, solvation favours the
+primary. The secondary amine gets the best of both, two alkyl groups pushing electrons and two N--H bonds
+still solvated, and it is the strongest base in both series.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{amine_basicity_gas_water}
+\figcaption{fig:amine-basicity-gas-water}{The same amines in two environments. (a) In the gas phase only the
+inductive effect operates, and proton affinity rises steadily with the number of methyl groups (the axis
+starts at 820 $\mathrm{kJ\,mol^{-1}}$, so the differences look larger than they are). (b) In water the
+p$K_b$ axis is drawn upside down so that a taller bar means a stronger base. Solvation of the ammonium ion
+through its N--H bonds favours the less substituted amines, and the tertiary amine drops back; the
+secondary amine is strongest in both series. Trimethylamine falls below methylamine, but triethylamine stays
+(just) above ethylamine.}
+\end{figure}
+
+\textbf{Why methyl and ethyl differ.} Between the primary and tertiary amines the balance is close, and it tips
+differently in the two series. For the methylamines the loss of solvation wins: trimethylamine (p\(K_b\) 4.22)
+is about seven times weaker than methylamine (3.38), since \(10^{4.22-3.38} \approx 7\). Ethyl groups push
+electrons slightly more than methyl groups, and, being larger, they already make all the ethylammonium ions
+less well solvated, so losing N--H bonds costs relatively less; triethylamine (3.25) ends up a shade stronger
+than ethylamine (3.29). The difference is 0.04 p\(K_b\) units, a factor of only 1.1. Be candid about what
+this means: the qualitative argument explains why the secondary amine is strongest and why a tertiary amine
+can fall below a primary one, but no simple rule predicts which way the tertiary--primary comparison will
+fall for a given alkyl group. Learn the two orders as data, and the reasons for their shape.
+
+\begin{ideabox}{Three effects decide the basicity of an alkylamine in water}
+(1) The \textbf{inductive effect} of alkyl groups makes the lone pair more available and stabilises the
+cation: more alkyl groups, stronger base. (2) \textbf{Solvation} of the ammonium ion by hydrogen bonding
+through its N--H bonds stabilises it: more N--H, stronger base. (3) \textbf{Steric hindrance} by bulky groups
+reduces solvation further. In the gas phase only (1) operates, giving \(3^\circ > 2^\circ > 1^\circ\); in
+water (2) and (3) oppose it, and the secondary amine comes out on top.
+\end{ideabox}
+
+\begin{misconception}
+``More alkyl groups always mean a stronger base, so trimethylamine is the strongest of the methylamines.''
+That is true only in the gas phase. In water the tertiary ammonium ion, with a single N--H, is poorly
+solvated, and trimethylamine (p\(K_b\) 4.22) is weaker than both dimethylamine (3.27) and methylamine (3.38).
+An examination question that says ``in aqueous solution'' expects the solvated order; one that says ``in the
+gas phase'' (or ``in a non-polar solvent such as chlorobenzene'') expects the inductive order.
+\end{misconception}
+
+\begin{exbox}{The pH of amine solutions}\label{ex:amine-ph}
+Calculate the pH of (a) 0.10 M methylamine (p\(K_b\) 3.38) and (b) 0.10 M aniline (p\(K_b\) 9.38) at 298 K.
+By what factor do the two \(K_b\) values differ?
+
+\emph{Method.} This is a weak base, treated exactly like the weak acids of \chref{ch:equilibrium},
+Section~\ref{sec:eqm-weak-acid-approximation}: if \(x = [\mathrm{OH^-}] = [\mathrm{RNH_3^+}]\), then
+\(K_b = x^2/(c - x)\).
+
+(a) \(K_b = 10^{-3.38} = 4.17\times10^{-4}\). The shortcut \(x \approx \sqrt{K_bc} = 6.46\times10^{-3}\ \mathrm{M}\)
+would mean 6.5\% ionisation, more than the 5\% for which neglecting \(x\) beside \(c\) is safe, so solve the
+quadratic \(x^2 + K_bx - K_bc = 0\):
+\[
+x = \frac{-K_b + \sqrt{K_b^2 + 4K_bc}}{2} = 6.25\times10^{-3}\ \mathrm{M}, \qquad
+\mathrm{pOH} = 2.20, \qquad \mathrm{pH} = 14.00 - 2.20 = 11.80
+\]
+(b) \(K_b = 10^{-9.38} = 4.17\times10^{-10}\); now \(x = \sqrt{K_bc} = 6.46\times10^{-6}\ \mathrm{M}\) (0.006\%
+ionised, so the shortcut is fine), pOH = 5.19, pH = 8.81.
+
+The \(K_b\) values differ by \(10^{9.38-3.38} = 10^6\): methylamine is a million times stronger a base than
+aniline, although both have an NH\(_2\) group on carbon. Its solution is as alkaline as dilute ammonia; aniline's
+is barely alkaline at all.
+\ans{(a) pH 11.80; (b) pH 8.81; factor \(10^6\)}
+\end{exbox}
+
+\subsubsection{Aniline and other aromatic amines}
+
+Why should a phenyl group make so much difference? Look again at
+Figure~\ref{fig:amine-aniline-resonance}b. In aniline the lone pair is delocalised over the ring, and that
+delocalisation stabilises the molecule. When aniline takes a proton, the lone pair is used for the new N--H
+bond and the resonance structures that spread it into the ring disappear: the anilinium ion,
+\(\mathrm{C_6H_5NH_3^+}\), has only the two Kekulé structures of the ring. Protonation therefore costs aniline
+its extra resonance stabilisation, while it costs methylamine nothing, so the equilibrium
+\(\mathrm{C_6H_5NH_2 + H_2O \rightleftharpoons C_6H_5NH_3^+ + OH^-}\) lies far to the left. The sp\(^2\)
+carbon bonded to nitrogen is also more electronegative than an sp\(^3\) carbon, a small \(-\mathrm{I}\) effect
+in the same direction. In benzylamine the \(\mathrm{CH_2}\) group insulates the nitrogen from the ring, no
+delocalisation is possible, and the p\(K_b\) (4.70) is close to that of ammonia.
+
+\textbf{Ring substituents} change the basicity of aniline in the direction their electronic effects
+predict (Table~\ref{tab:amine-anilines}). An electron-donating group at the \emph{para} position (\(\mathrm{{-}CH_3}\),
++I and hyperconjugation; \(\mathrm{{-}OCH_3}\), +R) feeds electron density towards nitrogen and makes the
+amine slightly stronger. An electron-withdrawing group makes it weaker, and a nitro group, which withdraws by
+resonance as well as induction (\(-\mathrm{R}\), \(-\mathrm{I}\)), has its biggest effect at \emph{ortho} or
+\emph{para}, where the ring carbons carry the lone-pair density (Figure~\ref{fig:amine-aniline-resonance}b) and
+the nitrogen lone pair can be delocalised all the way onto the nitro oxygens. At \emph{meta} only the inductive
+effect acts, so \emph{m}-nitroaniline is weaker than aniline but far stronger than \emph{p}-nitroaniline.
+
+\begin{tablebox}{Basicity of substituted anilines}
+\centering
+\begin{tabular}{@{}lccl@{}}\toprule
+Amine & Substituent effect & p\(K_b\) & Compared with aniline \\
+\midrule
+4-methoxyaniline (\emph{p}-anisidine) & +R (and \(-\)I) & 8.7 & stronger \\
+4-methylaniline (\emph{p}-toluidine) & +I, hyperconjugation & 8.9 & stronger \\
+aniline & none & 9.38 & \\
+4-chloroaniline & \(-\)I (and weak +R) & 10.0 & weaker \\
+3-nitroaniline & \(-\)I only at \emph{meta} & 11.5 & weaker \\
+4-nitroaniline & \(-\)R and \(-\)I & 13.0 & much weaker \\
+\bottomrule
+\end{tabular}\label{tab:amine-anilines}
+
+\smallskip\raggedright Values from the p\(K_a\) of the anilinium ions, p\(K_b\) = 14 \(-\) p\(K_a\); the values for
+\emph{p}-toluidine and \emph{p}-nitroaniline are those used in \chref{ch:electronic}.
+\end{tablebox}
+
+The model has limits worth knowing. A substituent \emph{ortho} to the amino group usually weakens the base
+whatever its electronic character: 2-methylaniline (\emph{o}-toluidine, p\(K_b\) 9.6) is \emph{weaker} than
+aniline, although methyl is electron-donating. This \textbf{ortho effect} is mostly steric: the neighbouring
+group hinders solvation of the \(\mathrm{{-}NH_3^+}\) group of the conjugate acid. Alkyl groups on the nitrogen
+of aniline have only a small effect (\emph{N}-methylaniline 9.30, \emph{N},\emph{N}-dimethylaniline 8.92),
+because the lone pair is still delocalised into the ring.
+
+\begin{exbox}{Ranking bases}\label{ex:amine-ranking}
+Arrange in decreasing order of basicity in water, giving reasons: aniline, ammonia, 4-nitroaniline,
+dimethylamine, benzylamine, 4-methylaniline.
+
+\emph{Method.} First sort by how available the lone pair is (alkyl nitrogen, then aryl nitrogen); then
+refine within each group by the electronic effect of the substituents.
+
+\emph{Alkyl-type nitrogen.} Dimethylamine (2°, two +I groups and two N--H bonds for solvation) is strongest,
+p\(K_b\) 3.27. Benzylamine (4.70) has its nitrogen on an sp\(^3\) carbon, so no delocalisation, but the phenyl
+group is weakly \(-\)I, which puts it just above ammonia (4.75).
+
+\emph{Aryl nitrogen.} All three anilines are about \(10^4\) to \(10^8\) times weaker than ammonia. Among them,
+4-methylaniline (8.9) is strongest (electron-donating methyl), then aniline (9.38), then 4-nitroaniline (13.0),
+in which the nitro group pulls the lone pair onto its oxygens.
+
+\(\mathrm{(CH_3)_2NH > C_6H_5CH_2NH_2 > NH_3 > \)\emph{p}\(\mathrm{{-}CH_3C_6H_4NH_2 > C_6H_5NH_2 >}\) \emph{p}\(\mathrm{{-}O_2NC_6H_4NH_2}\).
+\end{exbox}
+
+\textbf{Salt formation.} Amines react with mineral acids to form ammonium salts:
+\(\mathrm{RNH_2 + HCl \to RNH_3^+Cl^-}\), and \(\mathrm{C_6H_5NH_2 + HCl \to C_6H_5NH_3^+Cl^-}\) (anilinium
+chloride). The salts are ionic, so they are water-soluble and insoluble in ether; adding NaOH, a stronger base,
+takes the proton back and regenerates the free amine. This is the basis for extracting amines from mixtures
+(the amine dissolves in dilute HCl, neutral compounds stay in the organic layer) and for selling amine drugs
+as their soluble hydrochloride salts.
+
+\subsection{Reactions of amines}\label{sec:amine-reactions-amines}
+
+The lone pair that accepts a proton can also attack a carbon atom: amines are nucleophiles as well as bases.
+This section follows that lone pair as it attacks an alkyl carbon (alkylation), a carbonyl carbon (acylation)
+and a carbene, and then uses the reactions with nitrous acid and with benzenesulphonyl chloride to tell the
+three classes of amine apart. Each test works because the classes differ in the number of N--H bonds.
+
+\textbf{Alkylation.} Amines react with haloalkanes by S\textsubscript{N}2, successively, up to the quaternary
+salt, for the reason given under ammonolysis (each product is still a nucleophile):
+\(\mathrm{RNH_2 \xrightarrow{R'X} RNHR' \xrightarrow{R'X} RNR'_2 \xrightarrow{R'X} RNR'_3{}^+X^-}\). Heating with
+excess haloalkane drives the reaction to the quaternary salt (exhaustive alkylation).
+
+\textbf{Acylation.} Primary and secondary amines react with acid chlorides and anhydrides by nucleophilic acyl
+substitution (\chref{ch:acids}, Section~\ref{sec:acid-family-reactivity-order}): the nitrogen lone pair adds to
+the C=O carbon, and chloride (or ethanoate) is lost, giving an \textbf{amide}. Pyridine, a base stronger than
+the amide, is added to remove the HCl formed, which would otherwise protonate the remaining amine and stop the
+reaction: \(\mathrm{C_6H_5NH_2 + (CH_3CO)_2O \to C_6H_5NHCOCH_3 + CH_3COOH}\) (acetanilide,
+\emph{N}-phenylethanamide). Reaction with benzoyl chloride, \(\mathrm{C_6H_5COCl}\), is \textbf{benzoylation}
+(the Schotten--Baumann reaction, carried out in aqueous NaOH). Tertiary amines have no N--H to lose and
+cannot be acylated. The amide nitrogen is no longer basic, because its lone pair is delocalised onto the
+carbonyl oxygen; acylation therefore ``switches off'' the amino group, a fact used to protect it in
+Section~\ref{sec:amine-electrophilic-substitution-aniline}.
+
+\textbf{The carbylamine reaction.} Primary amines, aliphatic or aromatic, heated with chloroform and
+alcoholic KOH, give isocyanides (carbylamines), which have an extremely foul smell:
+\[
+\mathrm{RNH_2 + CHCl_3 + 3KOH \to RNC + 3KCl + 3H_2O}
+\]
+The reactive species is \textbf{dichlorocarbene}, \(\mathrm{:CCl_2}\) (\chref{ch:electronic},
+Section~\ref{sec:elec-carbanions-free-radicals}).
+
+\begin{mechbox}{The carbylamine reaction}
+(1) Hydroxide removes the acidic hydrogen of chloroform (three \(-\mathrm{I}\) chlorines stabilise the
+carbanion): \(\mathrm{CHCl_3 + OH^- \rightleftharpoons {}^-CCl_3 + H_2O}\). (2) The anion loses chloride,
+giving dichlorocarbene, a neutral carbon with only six valence electrons, so an electrophile:
+\(\mathrm{{}^-CCl_3 \to {:}CCl_2 + Cl^-}\). (3) The amine's lone pair attacks the carbene:
+\(\mathrm{RNH_2 + {:}CCl_2 \to RNH_2^+{-}CCl_2^-}\). (4) Base removes two molecules of HCl in turn, using
+\textbf{both} N--H hydrogens, and leaves the isocyanide \(\mathrm{R{-}N^+{\equiv}C^-}\) (written RNC).
+
+Step (4) needs two hydrogens on nitrogen. A secondary amine has only one and a tertiary amine none, so
+neither can reach an isocyanide: the foul smell is a test for primary amines.
+\end{mechbox}
+
+\textbf{Nitrous acid.} Nitrous acid, \(\mathrm{HNO_2}\), is unstable and is generated in the reaction mixture
+from sodium nitrite and dilute hydrochloric acid, \(\mathrm{NaNO_2 + HCl \to HNO_2 + NaCl}\). In acid it gives
+the real electrophile, the \textbf{nitrosonium ion}, \(\mathrm{NO^+}\), and what happens next depends on how
+many hydrogens the amine nitrogen carries.
+
+\begin{mechbox}{Nitrous acid and amines: the nitrosonium ion}
+(1) \(\mathrm{HNO_2 + H^+ \rightleftharpoons H_2O^+{-}NO \rightleftharpoons H_2O + NO^+}\). (2) The amine lone pair
+attacks \(\mathrm{NO^+}\), and loss of \(\mathrm{H^+}\) gives an \emph{N}-nitrosamine:
+\(\mathrm{RNH_2 + NO^+ \to RNH_2^+{-}N{=}O \to RNH{-}N{=}O + H^+}\). (3) A \emph{primary} nitrosamine still has an
+N--H; the hydrogen moves to oxygen, \(\mathrm{RNH{-}N{=}O \rightleftharpoons R{-}N{=}N{-}OH}\) (a
+diazohydroxide). (4) Protonation of the OH and loss of water give the \textbf{diazonium ion}:
+\(\mathrm{R{-}N{=}N{-}OH + H^+ \to R{-}N{=}N{-}OH_2^+ \to R{-}N^+{\equiv}N + H_2O}\).
+
+So the three classes part company at steps (2) and (3). A secondary amine forms the nitrosamine
+\(\mathrm{R_2N{-}N{=}O}\) and stops there, because it has no second N--H for step (3). A tertiary aliphatic
+amine has no N--H to lose at step (2); it is simply protonated and stays in solution as its salt.
+\end{mechbox}
 
 \begin{itemize}
 \tightlist
 \item
-  \textbf{Bromination}: aniline with bromine water at room temperature gives an immediate white precipitate
-  of 2,4,6-tribromoaniline.
+  \textbf{Primary aliphatic amines} give an aliphatic diazonium ion that decomposes at once, even at 273 K,
+  because \(\mathrm{N_2}\) leaves and an alkyl carbocation forms
+  (Section~\ref{sec:amine-preparation-stability} explains why). Nitrogen is released quantitatively, and the
+  carbocation reacts with water or loses a proton to give a mixture of alcohols and alkenes (often with
+  rearranged skeletons, \chref{ch:electronic}, Section~\ref{sec:elec-carbocations}):
+  \(\mathrm{RNH_2 + HNO_2 \to [RN_2^+] \xrightarrow{H_2O} ROH + N_2\!\uparrow + H^+}\), written for the alcohol.
+  Measuring the volume of nitrogen is a method (Van Slyke's) for estimating amino groups, for example in amino
+  acids.
 \item
-  \textbf{Controlling the reactivity --- protection by acetylation.} To get a monosubstituted product, the
-  amino group is first acetylated. In acetanilide, the nitrogen lone pair is shared between the ring and the
-  C=O of the amide, so the group is only moderately activating, and its bulk favours \emph{para}
-  substitution. After bromination (or nitration), the amide is hydrolysed back to the amine: aniline →
-  acetanilide → 4-bromoacetanilide → 4-bromoaniline.
+  \textbf{Primary aromatic amines} at 273--278 K give stable \textbf{arenediazonium salts}
+  (Section~\ref{sec:amine-preparation-stability}); no gas is evolved in the cold.
 \item
-  \textbf{Nitration}: direct nitration of aniline with mixed acid gives tarry oxidation products and,
-  surprisingly, a large amount of the \emph{meta} product (about 51\% \emph{para}, 47\% \emph{meta}, 2\%
-  \emph{ortho}). In the strongly acidic medium, much of the aniline is protonated to the anilinium ion,
-  \(\mathrm{C_6H_5NH_3^+}\), whose \(\mathrm{{-}NH_3^+}\) group is deactivating and \emph{meta}-directing.
-  Protecting the amine as acetanilide first gives \emph{p}-nitroaniline cleanly.
+  \textbf{Secondary amines}, aliphatic or aromatic, give yellow, oily \emph{N}-nitrosamines,
+  \(\mathrm{R_2NH + HNO_2 \to R_2N{-}N{=}O + H_2O}\), insoluble in the acid.
 \item
-  \textbf{Sulphonation}: heating anilinium hydrogensulphate at 453--473 K gives sulphanilic acid
-  (4-aminobenzene-sulphonic acid), which exists as a zwitterion,
-  \(\mathrm{{}^+H_3N{-}C_6H_4}\)\(\mathrm{{-}SO_3^-}\). Its amide relatives, the sulpha drugs, were the
-  first antibacterial medicines.
-\item
-  \textbf{No Friedel--Crafts reaction}: the basic nitrogen donates its lone pair to \(\mathrm{AlCl_3}\),
-  forming a salt in which the positively charged nitrogen strongly deactivates the ring.
+  \textbf{Tertiary aliphatic amines} only form soluble salts. \textbf{Tertiary aromatic amines} such as
+  \emph{N},\emph{N}-dimethylaniline have no N--H, but their ring is strongly activated, so
+  \(\mathrm{NO^+}\) attacks the ring at the \emph{para} position instead (an electrophilic substitution),
+  giving green 4-nitroso-\emph{N},\emph{N}-dimethylaniline.
 \end{itemize}
+
+\begin{exbox}{Counting nitrogen: identifying an amine by Van Slyke's method}\label{ex:amine-van-slyke}
+0.236 g of a primary aliphatic amine, treated with excess nitrous acid, gives 90.6 mL of nitrogen measured at
+STP (273.15 K, 1 bar; molar volume 22.7 L mol\(^{-1}\)). Find its molar mass and suggest structures.
+
+\emph{Reasoning.} One mole of \(\mathrm{RNH_2}\) gives one mole of \(\mathrm{N_2}\). So
+\(n(\mathrm{N_2}) = 0.0906\ \mathrm{L}/22.7\ \mathrm{L\,mol^{-1}} = 3.99\times10^{-3}\ \mathrm{mol}\), which is also
+the amount of amine. \(M = 0.236\ \mathrm{g}/3.99\times10^{-3}\ \mathrm{mol} = 59.1\ \mathrm{g\,mol^{-1}}\).
+
+A saturated primary amine \(\mathrm{C_nH_{2n+1}NH_2}\) has \(M = 14n + 17\) (using \(\mathrm{C}=12\),
+\(\mathrm{H}=1\), \(\mathrm{N}=14\)), so \(n = 3\): \(\mathrm{C_3H_7NH_2}\) (\(M = 59.1\)). Two primary amines
+fit, \textbf{propan-1-amine} and \textbf{propan-2-amine}; the method cannot tell them apart.
+\ans{\(M = 59.1\ \mathrm{g\,mol^{-1}}\): \(\mathrm{C_3H_9N}\), propan-1-amine or propan-2-amine}
+\end{exbox}
+
+\textbf{The Hinsberg test.} Benzenesulphonyl chloride, \(\mathrm{C_6H_5SO_2Cl}\) (Hinsberg's reagent), reacts
+with primary and secondary amines, as an acid chloride does, to give sulphonamides:
+\(\mathrm{C_6H_5SO_2Cl + RNH_2 \to C_6H_5SO_2NHR + HCl}\). The sulphonyl group is strongly electron-withdrawing, so
+the N--H left in the product of a \emph{primary} amine is acidic: its anion is stabilised by delocalisation onto
+the two S=O oxygens, much as phthalimide's is. Alkali removes that proton and the sulphonamide dissolves as its
+salt. The product of a secondary amine has no N--H left, so it cannot dissolve in alkali; a tertiary amine has
+no N--H to replace and gives no sulphonamide at all (Figure~\ref{fig:amine-hinsberg-test-distinguishes}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{amine_hinsberg_test_distinguishes}
+\figcaption{fig:amine-hinsberg-test-distinguishes}{The Hinsberg test distinguishes the three classes of amine
+in one experiment, by counting N--H bonds. A primary amine gives a sulphonamide that still has an N--H, made
+acidic by the electron-withdrawing sulphonyl group, so it dissolves in alkali and is precipitated again by
+acid. A secondary amine gives a sulphonamide with no N--H, insoluble in alkali. A tertiary amine does not
+react; it stays as an insoluble layer that dissolves when the mixture is acidified. Benzenesulphonyl chloride
+is now often replaced by \emph{p}-toluenesulphonyl chloride.}
+\end{figure}
+
+\begin{exbox}{Telling three isomeric amines apart}\label{ex:amine-distinguish}
+Three bottles contain the isomers \(\mathrm{C_3H_9N}\): propan-1-amine, \emph{N}-methylethanamine and
+\emph{N},\emph{N}-dimethylmethanamine (trimethylamine). How would you identify each?
+
+\emph{Reasoning.} The three are 1°, 2° and 3° respectively, so any test that counts N--H bonds will do.
+
+\emph{Hinsberg.} Shake each with benzenesulphonyl chloride and aqueous KOH. Propan-1-amine gives a clear
+solution, from which acid precipitates \(\mathrm{C_6H_5SO_2NHCH_2CH_2CH_3}\). \emph{N}-Methylethanamine gives an
+insoluble solid, \(\mathrm{C_6H_5SO_2N(CH_3)C_2H_5}\). Trimethylamine does not react.
+
+\emph{Confirmation.} Only propan-1-amine gives the foul smell of an isocyanide with \(\mathrm{CHCl_3}\) and
+alcoholic KOH, and only it releases \(\mathrm{N_2}\) with \(\mathrm{NaNO_2}\)/HCl; \emph{N}-methylethanamine
+gives a yellow oily nitrosamine with nitrous acid. Trimethylamine also has the lowest boiling point (277 K, a gas
+at room temperature), since it cannot hydrogen-bond to itself.
+\end{exbox}
+
+\subsection{Electrophilic substitution in aniline}\label{sec:amine-electrophilic-substitution-aniline}
+
+The amino group affects the ring as much as the ring affects the amino group. The resonance structures of
+Figure~\ref{fig:amine-aniline-resonance}b put extra electron density at the \emph{ortho} and \emph{para}
+carbons, and the same lone pair stabilises the arenium ion formed when an electrophile attacks there
+(\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-directive-influence-substituents}). So
+\(\mathrm{{-}NH_2}\) is a powerful \emph{ortho}/\emph{para}-directing activator, so powerful that reactions are
+hard to stop at one substitution. Two complications follow from the amine's other properties: it is a base, so
+in strong acid it is protonated; and it is easily oxidised.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Bromination}: aniline with bromine water at room temperature gives an immediate white precipitate of
+  2,4,6-tribromoaniline. No Lewis acid is needed, and the reaction cannot be stopped at the monobromo stage,
+  because each position \emph{ortho} and \emph{para} to \(\mathrm{{-}NH_2}\) is so strongly activated.
+\item
+  \textbf{Nitration}: direct nitration of aniline with mixed acid gives tarry oxidation products (nitric acid
+  oxidises the electron-rich ring) and, surprisingly, a large amount of the \emph{meta} product (about 51\%
+  \emph{para}, 47\% \emph{meta}, 2\% \emph{ortho}). In the strongly acidic medium, most of the aniline is
+  protonated to the anilinium ion, \(\mathrm{C_6H_5NH_3^+}\). Its nitrogen has no lone pair left, and its positive
+  charge withdraws electrons from the ring, so \(\mathrm{{-}NH_3^+}\) is deactivating and \emph{meta}-directing,
+  like \(\mathrm{{-}NO_2}\). The \emph{para} product comes from the tiny fraction of free aniline (in 1 M acid,
+  about one molecule in \(10^{4.62} \approx 40\,000\)), which reacts enormously faster than the anilinium ion.
+\item
+  \textbf{Sulphonation}: aniline and concentrated sulphuric acid form anilinium hydrogensulphate, which on
+  heating at 453--473 K gives sulphanilic acid (4-aminobenzenesulphonic acid). It exists as a zwitterion,
+  \(\mathrm{{}^+H_3N{-}C_6H_4{-}SO_3^-}\): the acidic \(\mathrm{{-}SO_3H}\) protonates the basic
+  \(\mathrm{{-}NH_2}\) within the same molecule, which is why sulphanilic acid is a high-melting solid,
+  insoluble in organic solvents. Its amides, the sulpha drugs, were the first antibacterial medicines.
+\item
+  \textbf{No Friedel--Crafts reaction}: the basic nitrogen donates its lone pair to the Lewis acid
+  \(\mathrm{AlCl_3}\), forming a salt in which the positively charged nitrogen strongly deactivates the ring.
+\end{itemize}
+
+\textbf{Controlling the reactivity: protection by acetylation.} To get a single substitution, and to keep the
+amino group from being oxidised or protonated, the amino group is first acetylated. In acetanilide the nitrogen
+lone pair is shared between the ring and the C=O of the amide (it is delocalised onto the carbonyl oxygen, as
+in any amide), so the \(\mathrm{{-}NHCOCH_3}\) group is only moderately activating, still
+\emph{ortho}/\emph{para}-directing, and too weakly basic to be protonated by the acid. Its bulk hinders the
+\emph{ortho} positions, so substitution goes mainly \emph{para}. After bromination (or nitration) the amide is
+hydrolysed back to the amine (Figure~\ref{fig:amine-acetanilide-protection}).
+
+\begin{figure}[htbp]
+\centering
+\figinput{amine_acetanilide_protection}
+\figcaption{fig:amine-acetanilide-protection}{Protecting the amino group. Acetylation turns \(\mathrm{{-}NH_2}\)
+into \(\mathrm{{-}NHCOCH_3}\), whose lone pair is shared with the carbonyl group: still
+\emph{ortho}/\emph{para}-directing, but only moderately activating, too weakly basic to be protonated, and bulky
+enough to favour \emph{para}. One bromine or one nitro group then enters, mainly \emph{para}, and hydrolysis
+removes the acetyl group. Top: aniline to 4-bromoaniline. Bottom: acetanilide to 4-nitroaniline, avoiding the
+oxidation and the \emph{meta} product of direct nitration.}
+\end{figure}
+
+\begin{misconception}
+``The amino group is \emph{ortho}/\emph{para}-directing, so aniline in any nitrating mixture must give only
+\emph{ortho} and \emph{para} products.'' Directing effects belong to the group actually present. In strong acid
+the group is \(\mathrm{{-}NH_3^+}\), which has no lone pair and carries a positive charge: it deactivates the
+ring and directs \emph{meta}. Hence the 47\% \emph{meta}-nitroaniline. The same reasoning explains why aniline
+fails in Friedel--Crafts reactions, where \(\mathrm{AlCl_3}\) plays the part of the proton.
+\end{misconception}
+
+\begin{exbox}{Making 2-bromo-4-methylaniline from 4-methylaniline}\label{ex:amine-protection}
+Bromine water converts 4-methylaniline (\emph{p}-toluidine) into 2,6-dibromo-4-methylaniline. How would you
+make the monobromo compound, 2-bromo-4-methylaniline?
+
+\emph{Reasoning.} The \emph{para} position is already taken by methyl, so substitution must go \emph{ortho} to
+nitrogen; the problem is only to stop at one bromine. Moderate the amino group by acetylation:
+\[
+\mathrm{CH_3C_6H_4NH_2 \xrightarrow{(CH_3CO)_2O} CH_3C_6H_4NHCOCH_3 \xrightarrow{Br_2,\ CH_3COOH}
+\mbox{2-bromo-4-methylacetanilide} \xrightarrow{H_3O^+,\ heat} \mbox{2-bromo-4-methylaniline}}
+\]
+The acetamido group is the stronger director (an activator beats the weakly activating methyl group), so the
+bromine goes \emph{ortho} to it; being only moderately activating, it allows one bromine at a time.
+\end{exbox}
 
 \section{Diazonium Salts}\label{sec:amine-part-diazonium-salts}
 
+The reaction of a primary aromatic amine with nitrous acid, met briefly above, deserves a part of its own,
+because its product, the arenediazonium salt, is the most useful intermediate in aromatic chemistry. We first ask
+why it is stable enough to use at all, then what it can be turned into.
+
 \subsection{Preparation and stability}\label{sec:amine-preparation-stability}
 
-When a primary aromatic amine is treated with sodium nitrite and hydrochloric acid at 273--278 K, it is
-converted into an \textbf{arenediazonium salt}, \(\mathrm{ArN_2^+X^-}\). The process is called
-\textbf{diazotisation}:
-
+When a primary aromatic amine is treated with sodium nitrite and hydrochloric acid at 273--278 K, it is converted
+into an \textbf{arenediazonium salt}, \(\mathrm{ArN_2^+X^-}\). The process is called \textbf{diazotisation}:
 \[
 \mathrm{C_6H_5NH_2 + NaNO_2 + 2HCl \xrightarrow{273\text{--}278\ K} C_6H_5N_2^+Cl^- + NaCl + 2H_2O}
 \]
+The mechanism is the nitrosonium-ion sequence of Section~\ref{sec:amine-reactions-amines}. One mole of HCl
+generates the nitrous acid and the second supplies the chloride counter-ion; in practice excess acid is used, which
+also keeps unreacted amine protonated so that it cannot couple with the diazonium salt as it forms. The salt is
+named by adding ``diazonium'' to the name of the parent hydrocarbon and then the anion:
+\(\mathrm{C_6H_5N_2^+Cl^-}\) is benzenediazonium chloride, \(\mathrm{C_6H_5N_2^+HSO_4^-}\) benzenediazonium
+hydrogensulphate. In the ion the positive charge is formally on the nitrogen bonded to the ring, the one with four
+bonds: \(\mathrm{Ar{-}N^+{\equiv}N}\).
 
-Arenediazonium salts are stable enough to use in cold aqueous solution, though not to isolate dry (the
-solids can explode); the fluoroborate, \(\mathrm{C_6H_5N_2^+BF_4^-}\), is stable at room temperature.
-Aliphatic diazonium ions, by contrast, lose nitrogen instantly. The difference is resonance: in the aryl ion
-the positive charge is delocalised between the N=N group and the ring, while an alkyl diazonium ion has no
-such stabilisation and the departure of the superb leaving group \(\mathrm{N_2}\) (one of the most stable
-molecules known) is irresistible.
+Benzenediazonium chloride is a colourless crystalline solid, readily soluble in water. It is stable enough to use
+in cold aqueous solution, but it is not isolated: if the solution warms it reacts with water, and the dry solid can
+explode. The fluoroborate, \(\mathrm{C_6H_5N_2^+BF_4^-}\), is insoluble in water and stable enough at room
+temperature to be filtered and dried. Aliphatic diazonium ions, by contrast, lose nitrogen instantly, even at
+273 K. Why the difference?
+
+Two things decide how fast a diazonium ion falls apart: how stable it is, and how stable the cation left behind
+when \(\mathrm{N_2}\) leaves would be. \textbf{(1) Resonance stabilises the aryl ion.} The N\(\equiv\)N group is
+conjugated with the ring, and the positive charge is shared with the \emph{ortho} and \emph{para} ring carbons
+(Figure~\ref{fig:amine-diazonium-resonance}); an alkyl diazonium ion has no such delocalisation. \textbf{(2) The
+aryl cation is very unstable.} If \(\mathrm{N_2}\) left, the ring carbon would be left with an empty sp\(^2\)
+orbital lying in the plane of the ring, at right angles to the π system, so the ring cannot help it; an alkyl
+cation (especially a secondary or tertiary one) is far more easily formed. In the aliphatic case, departure of
+\(\mathrm{N_2}\), one of the most stable molecules known, is therefore immediate; in the aromatic case it needs
+warming.
+
+\begin{figure}[htbp]
+\centering
+\figinput{amine_diazonium_resonance}
+\figcaption{fig:amine-diazonium-resonance}{Resonance in the benzenediazonium ion. In the first structure the
+positive charge is on the nitrogen bonded to the ring (four bonds). In the other three the ring π electrons have
+moved towards nitrogen: a ring carbon \emph{ortho} or \emph{para} to the diazonium group carries the positive
+charge and the group becomes \(\mathrm{C{=}N^+{=}N^-}\), like a diazo compound. Every atom has an octet and the
+formal charges add up to \(+1\) in each structure. Delocalisation of this kind is not available to an alkyl
+diazonium ion.}
+\end{figure}
+
+\begin{trapbox}{Temperature matters}
+Diazotisation is done in an ice bath, between 273 and 278 K, and the solution is used at once. Above about 283 K
+the diazonium salt reacts with water to give phenol and nitrogen; this is a useful reaction when wanted
+(Section~\ref{sec:amine-reactions-replacing-diazo}), but it destroys the reagent when it is not.
+\end{trapbox}
 
 \subsection{Reactions: replacing the diazo group}\label{sec:amine-reactions-replacing-diazo}
 
-The \(\mathrm{{-}N_2^+}\) group leaves as nitrogen gas --- an excellent leaving group, since
-\(\mathrm{N_2}\) escapes and cannot return --- and can be replaced by almost any group. This makes aniline
-the gateway to substituted benzenes that cannot be made by direct electrophilic substitution:
+The reactions of arenediazonium salts fall into two classes: those in which \(\mathrm{N_2}\) is lost and replaced
+by another group, and those in which both nitrogen atoms are kept (coupling,
+Section~\ref{sec:amine-coupling-reactions-azo}). Replacement works because \(\mathrm{N_2}\) is an excellent leaving
+group: the gas escapes from solution and cannot return, so every replacement is effectively irreversible. Almost
+any group can take its place, which makes aniline the gateway to substituted benzenes that cannot be made by
+direct electrophilic substitution (Figure~\ref{fig:amine-diazonium-salt-synthetic}).
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{amine_diazonium_salt_synthetic}
-\figcaption{fig:amine-diazonium-salt-synthetic}{The diazonium salt as a synthetic hub. Every reaction except coupling (top left) releases \ce{N2}; coupling keeps both nitrogen atoms in the product. Fluorine and iodine, which cannot be introduced cleanly by direct electrophilic halogenation, are easily installed this way.}
+\figcaption{fig:amine-diazonium-salt-synthetic}{The diazonium salt as a synthetic hub. Every reaction except
+coupling (top left) releases \ce{N2}; coupling keeps both nitrogen atoms in the product. Fluorine and iodine, which
+cannot be introduced cleanly by direct electrophilic halogenation, are easily installed this way, and so are
+--CN and --OH.}
 \end{figure}
 
+\begin{reactionbox}{Replacement reactions of benzenediazonium salts (\texorpdfstring{$\mathrm{N_2}$}{N2} is lost in each)}
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item \textbf{Sandmeyer reaction} (Cl, Br, CN, with copper(I) salts):
+\(\mathrm{C_6H_5N_2^+Cl^- \xrightarrow{CuCl/HCl} C_6H_5Cl + N_2}\);
+\(\mathrm{C_6H_5N_2^+Cl^- \xrightarrow{CuBr/HBr} C_6H_5Br + N_2}\);
+\(\mathrm{C_6H_5N_2^+Cl^- \xrightarrow{CuCN/KCN} C_6H_5CN + N_2}\).
+\item \textbf{Gattermann reaction} (Cl, Br, with copper powder and the halogen acid):
+\(\mathrm{C_6H_5N_2^+Cl^- \xrightarrow{Cu/HCl} C_6H_5Cl + N_2}\); yields are usually lower than in the
+Sandmeyer reaction.
+\item \textbf{Iodide}: \(\mathrm{C_6H_5N_2^+Cl^- + KI \to C_6H_5I + KCl + N_2}\) (warm; no copper needed).
+\item \textbf{Balz--Schiemann reaction} (F): \(\mathrm{C_6H_5N_2^+Cl^- + HBF_4 \to C_6H_5N_2^+BF_4^-\!\downarrow +
+HCl}\); the dry fluoroborate is then heated: \(\mathrm{C_6H_5N_2^+BF_4^- \xrightarrow{heat} C_6H_5F + BF_3 + N_2}\).
+\item \textbf{Nitro group}: \(\mathrm{C_6H_5N_2^+BF_4^- \xrightarrow{NaNO_2,\ Cu,\ heat} C_6H_5NO_2 + NaBF_4 +
+N_2}\).
+\item \textbf{Hydroxyl} (phenol): \(\mathrm{C_6H_5N_2^+Cl^- + H_2O \xrightarrow{warm,\ 283\ K} C_6H_5OH + N_2 +
+HCl}\).
+\item \textbf{Hydrogen} (removing the amino group):
+\(\mathrm{C_6H_5N_2^+Cl^- + H_3PO_2 + H_2O \to C_6H_6 + N_2 + H_3PO_3 + HCl}\), or with ethanol,
+\(\mathrm{C_6H_5N_2^+Cl^- + CH_3CH_2OH \to C_6H_6 + N_2 + CH_3CHO + HCl}\).
+\end{enumerate}
+\end{reactionbox}
+
+Why the different reagents? Chloride, bromide and cyanide on their own react only slowly with the diazonium ion;
+copper(I) catalyses the replacement (see the box below), and copper powder, which forms copper(I) at its surface, does
+the same job less efficiently (Gattermann). Iodide needs no catalyst, because \(\mathrm{I^-}\) is itself easily
+oxidised and can hand an electron to the diazonium ion directly. Fluoride cannot be introduced this way at all:
+in water \(\mathrm{F^-}\) is so strongly hydrated that it is a very poor nucleophile, so the Balz--Schiemann
+route isolates the insoluble fluoroborate and decomposes it dry, where \(\mathrm{BF_4^-}\) delivers the fluorine.
+Water itself replaces \(\mathrm{N_2}\) if the solution is warmed, which is how phenol is made from aniline
+(\chref{ch:alcohols}). Hypophosphorous acid (\(\mathrm{H_3PO_2}\)) or ethanol replaces \(\mathrm{N_2}\) by
+hydrogen; they are reducing agents and are themselves oxidised (to \(\mathrm{H_3PO_3}\) and ethanal).
+
+\begin{beyondbox}{How copper(I) works in the Sandmeyer reaction}
+The Sandmeyer reaction is not an ionic substitution but a radical one. Copper(I) gives one electron to the
+diazonium ion, which loses \(\mathrm{N_2}\) to form an aryl \emph{radical} (avoiding the unstable aryl cation):
+\(\mathrm{ArN_2^+ + CuCl \to Ar^{\bullet} + N_2 + CuCl^+}\). The radical then takes a chlorine atom from the
+copper(II) species, \(\mathrm{Ar^{\bullet} + CuCl_2 \to ArCl + CuCl}\), regenerating copper(I). A small amount
+of biaryl, \(\mathrm{Ar{-}Ar}\), formed when two radicals meet, is the evidence.
+\end{beyondbox}
+
 \begin{connection}
-
 The diazonium route solves ``impossible'' substitution patterns. 1,3,5-Tribromobenzene cannot be made by
-brominating benzene, because bromine directs \emph{ortho/para}. But aniline is brominated at once to
+brominating benzene, because bromine directs \emph{ortho}/\emph{para}. But aniline is brominated at once to
 2,4,6-tribromoaniline; diazotising it and replacing \(\mathrm{{-}N_2^+}\) by H (with \(\mathrm{H_3PO_2}\))
-removes the amino group, leaving three bromines \emph{meta} to one another. The \(\mathrm{NH_2}\) group was
-used as a temporary director and then erased.
-
+removes the amino group, leaving three bromines \emph{meta} to one another. The \(\mathrm{NH_2}\) group was used as
+a temporary director and then erased.
 \end{connection}
+
+\begin{exbox}{Using the amino group as a removable director: 3-bromotoluene}\label{ex:amine-bromotoluene}
+Make 3-bromotoluene from toluene.
+
+\emph{Reasoning.} Methyl directs \emph{ortho}/\emph{para}, so direct bromination of toluene gives 2- and
+4-bromotoluene, never the \emph{meta} isomer. We need a group, \emph{para} to methyl, that directs strongly to the
+position \emph{ortho} to itself (which is \emph{meta} to methyl) and can then be removed. An amino group, moderated
+by acetylation, does exactly that.
+\begin{enumerate}[label=(\arabic*),itemsep=0pt]
+\item \(\mathrm{HNO_3/H_2SO_4}\): toluene \(\to\) 4-nitrotoluene (separated from the 2-isomer).
+\item Sn/HCl, then NaOH: \(\to\) 4-methylaniline.
+\item \(\mathrm{(CH_3CO)_2O}\): \(\to\) 4-methylacetanilide.
+\item \(\mathrm{Br_2}\), \(\mathrm{CH_3COOH}\): bromine enters \emph{ortho} to the stronger director,
+\(\mathrm{{-}NHCOCH_3}\), giving 2-bromo-4-methylacetanilide (as in Example~\ref{ex:amine-protection}).
+\item \(\mathrm{H_3O^+}\), heat: \(\to\) 2-bromo-4-methylaniline.
+\item \(\mathrm{NaNO_2/HCl}\), 273--278 K, then \(\mathrm{H_3PO_2}\): the amino group is replaced by H.
+\end{enumerate}
+The product has Br and \(\mathrm{CH_3}\) in a 1,3 relationship: \textbf{3-bromotoluene}. The amino group did its
+directing and left no trace.
+\end{exbox}
+
+\begin{misconception}
+``Fluorobenzene and iodobenzene are made like chlorobenzene, by the Sandmeyer reaction with CuF or CuI.'' Neither
+is. Iodobenzene needs only KI (iodide transfers the electron itself), and fluorobenzene needs the Balz--Schiemann
+route through the dry fluoroborate. Another frequent slip is to write Sandmeyer with copper powder: that is the
+Gattermann reaction; Sandmeyer uses copper(I) salts.
+\end{misconception}
 
 \subsection{Coupling reactions and azo dyes}\label{sec:amine-coupling-reactions-azo}
 
-The diazonium ion is a weak electrophile. It cannot attack benzene itself, but it attacks strongly activated
-rings --- phenols and aromatic amines --- at the \emph{para} position (or \emph{ortho}, if \emph{para} is
-blocked), keeping both nitrogen atoms. The products, \textbf{azo compounds} (Ar--N=N--Ar'), have an extended
-conjugated π system that absorbs visible light, so they are intensely coloured:
+In the second class of reactions the diazonium ion keeps both nitrogens and acts as an electrophile at its
+terminal nitrogen. It is a \emph{weak} electrophile, because its positive charge is spread over the ring
+(Figure~\ref{fig:amine-diazonium-resonance}). It cannot attack benzene itself, but it attacks strongly activated
+rings, phenols (as phenoxide ions) and aromatic amines, in an electrophilic aromatic substitution
+(\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-electrophilic-aromatic-substitution}). Attack is at the
+\textbf{\emph{para}} position, which is activated by the OH or \(\mathrm{NH_2}\) group and less crowded than
+\emph{ortho}; if \emph{para} is already occupied, coupling goes \emph{ortho}. The products, \textbf{azo
+compounds} (\(\mathrm{Ar{-}N{=}N{-}Ar'}\)), have a long conjugated π system running through both rings and the
+N=N group, which absorbs visible light, so they are intensely coloured
+(Figure~\ref{fig:amine-azo-coupling-phenol}).
+\[
+\mathrm{C_6H_5N_2^+Cl^- + C_6H_5OH \xrightarrow{OH^-,\ 273\ K} \mbox{\emph{p}-}HOC_6H_4{-}N{=}N{-}C_6H_5 + Cl^- + H_2O}
+\]
 
 \begin{figure}[htbp]
 \centering
 \figinput{amine_azo_coupling_phenol}
-\figcaption{fig:amine-azo-coupling-phenol}{Azo coupling. Phenol is coupled in mildly alkaline solution, where it is present as the much more reactive phenoxide ion; aniline in mildly acidic solution, where enough free amine remains unprotonated while the diazonium salt is not converted into an unreactive diazohydroxide.}
+\figcaption{fig:amine-azo-coupling-phenol}{Azo coupling. Top: the phenoxide ion pushes electron density from oxygen
+into the ring, and the C=C bond at the carbon \emph{para} to oxygen attacks the terminal nitrogen of the
+diazonium ion, while one N\(\equiv\)N π bond moves onto the nitrogen that carried the positive charge. The
+\(\sigma\) complex loses the \emph{para} hydrogen to base and the aromatic ring is restored. Middle: the product,
+4-hydroxyazobenzene, with the azo group \emph{para} to OH. Bottom: coupling with aniline in mildly acidic solution
+gives 4-aminoazobenzene. Both products are \emph{trans} about the N=N bond.}
 \end{figure}
 
-Azo dyes account for over half of all commercial dyes. Methyl orange, an acid--base indicator, is an azo
-compound whose colour changes when its nitrogen is protonated. The dye Congo red and the food colourings
-sunset yellow and tartrazine are azo dyes too.
+\textbf{Why the pH must be just right.} Phenol is coupled in \textbf{mildly alkaline} solution (pH about 9--10).
+There it is present as the phenoxide ion, whose negative oxygen makes the ring far more reactive than phenol's;
+but in strongly alkaline solution the diazonium ion itself is destroyed, combining with hydroxide to give the
+unreactive diazohydroxide, \(\mathrm{Ar{-}N{=}N{-}OH}\), and its anion (a diazotate). Aniline is coupled in
+\textbf{mildly acidic} solution (pH about 4--5): acidic enough to keep the diazonium ion intact, but not so acidic
+that all the aniline is protonated, since the anilinium ion, with no lone pair, is deactivated. Each condition is
+a compromise between keeping the electrophile and keeping the nucleophile.
+
+\begin{misconception}
+``Coupling goes \emph{ortho} to the OH group, next to where the hydroxyl is.'' Coupling with phenol or aniline
+goes \emph{para}; the \emph{ortho} product forms only when the \emph{para} position is blocked (as in
+4-methylphenol or 2-naphthol, which couples at C-1). When you draw the product, check that the N=N group and the
+OH (or \(\mathrm{NH_2}\)) are on opposite corners of the ring.
+\end{misconception}
+
+Azo dyes account for over half of all commercial dyes. Methyl orange, an acid--base indicator, is an azo compound
+whose colour changes from yellow to red when one of its nitrogens is protonated, which changes the conjugated
+system. Coupling with alkaline 2-naphthol gives an orange-red precipitate, the standard test for a primary
+aromatic amine (after diazotisation). The dye Congo red and the food colourings sunset yellow and tartrazine are
+azo dyes too.
 
 \section{Summary}\label{sec:amine-summary}
-% TODO(upgrade): write the summary
+
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Structure and names:} amines are 1°, 2° or 3° by the number of carbon groups on N
+(\emph{tert}-butylamine is 1°). The alkylamine N is sp\(^3\) and pyramidal (C--N--C about 108°); in aniline the
+lone pair is delocalised into the ring (+R) and the N is flatter. IUPAC: alkanamine, \emph{N}-prefixes for groups
+on N, benzenamine for aniline.
+\item \textbf{Preparation:} reduce \(\mathrm{RNO_2}\) (Sn or Fe/HCl), \(\mathrm{RCONH_2}\) (\(\mathrm{LiAlH_4}\)) or
+\(\mathrm{RCN}\) (+1 C); ammonolysis gives mixtures; Gabriel gives pure 1° \emph{aliphatic} amines only (an
+S\textsubscript{N}2 step); Hofmann bromamide (\(\mathrm{Br_2}\)/NaOH) gives \(\mathrm{RNH_2}\) with one carbon
+fewer, through an isocyanate.
+\item \textbf{Physical properties:} N--H\(\cdots\)N hydrogen bonds are weaker than O--H\(\cdots\)O; boiling points
+alcohol \textgreater{} 1° \textgreater{} 2° \textgreater{} 3° amine \(\approx\) alkane of similar mass; lower amines
+are water-soluble.
+\item \textbf{Basicity:} \(K_b\), p\(K_b\) (smaller = stronger), p\(K_a\) + p\(K_b\) = 14. Gas phase
+\(3^\circ > 2^\circ > 1^\circ > \mathrm{NH_3}\) (inductive). Water: \(\mathrm{(CH_3)_2NH > CH_3NH_2 > (CH_3)_3N >
+NH_3}\) and \(\mathrm{(C_2H_5)_2NH > (C_2H_5)_3N > C_2H_5NH_2 > NH_3}\) (inductive against solvation and sterics).
+Aniline (9.38) is \(10^6\) times weaker than methylamine; electron-donating groups strengthen it,
+electron-withdrawing ones (most at \emph{o}/\emph{p}) weaken it; benzylamine behaves as an alkylamine.
+\item \textbf{Reactions and tests:} alkylation to the quaternary salt; acylation (1°, 2° only) to amides;
+carbylamine test (\(\mathrm{CHCl_3}\)/KOH, foul smell) for 1° only; Hinsberg: 1° gives an alkali-soluble
+sulphonamide, 2° an insoluble one, 3° no reaction; \(\mathrm{HNO_2}\) (via \(\mathrm{NO^+}\)): 1° aliphatic
+\(\to\) \(\mathrm{N_2}\) and alcohols, 1° aromatic \(\to\) diazonium salt, 2° \(\to\) yellow nitrosamine, 3°
+aromatic \(\to\) \emph{p}-nitroso compound.
+\item \textbf{Aniline's ring:} \(\mathrm{{-}NH_2}\) strongly activates \emph{o}/\emph{p} (bromine water gives
+2,4,6-tribromoaniline). In strong acid \(\mathrm{{-}NH_3^+}\) is \emph{meta}-directing (47\% \emph{m}-nitroaniline);
+no Friedel--Crafts. Acetylation moderates the group for monobromination and mononitration, then hydrolysis
+restores it.
+\item \textbf{Diazonium salts:} \(\mathrm{ArNH_2 + NaNO_2 + 2HCl}\) at 273--278 K gives \(\mathrm{ArN_2^+Cl^-}\),
+stable in the cold because of resonance and because the aryl cation is so unstable; aliphatic diazonium ions lose
+\(\mathrm{N_2}\) at once.
+\item \textbf{Replacement and coupling:} Sandmeyer (CuCl, CuBr, CuCN), Gattermann (Cu/HX), KI, Balz--Schiemann
+(\(\mathrm{HBF_4}\), heat), \(\mathrm{H_2O}\) (phenol), \(\mathrm{H_3PO_2}\) or ethanol (H); coupling with phenol
+(pH 9--10) or aniline (pH 4--5) at the \emph{para} position gives coloured azo dyes, keeping both N atoms.
+\end{itemize}
+
+\smallskip\noindent\textbf{What to carry forward.} The amino group returns at once in \chref{ch:biomolecules}: amino
+acids are amines and carboxylic acids in one molecule, exist as zwitterions for the reason sulphanilic acid does,
+and are joined into proteins by the amide (peptide) bond met here under acylation. \chref{ch:polymers} makes nylon-6,6
+from hexane-1,6-diamine. The conversion maps of \chref{ch:roadmap} lean heavily on this chapter: the nitro \(\to\)
+amino \(\to\) diazonium sequence is the main way to put halogens, CN and OH on a ring in positions that direct
+substitution cannot reach, and the Hofmann degradation is the standard step for removing one carbon. The basicity
+arguments here (inductive effect, resonance, solvation) are the same ones that decide the acid--base behaviour of
+drugs and of the bases in DNA.
 
 \section{Problem Types}\label{sec:amine-problem-types}
 
@@ -269,129 +963,220 @@ sunset yellow and tartrazine are azo dyes too.
 
 \begin{archetype}{Preparing amines: method and carbon count}\label{arch:amine-1}
 
-\method Same C count: reduce \(\mathrm{RNO_2}\) (Sn or Fe/HCl), \(\mathrm{RCONH_2}\) (\(\mathrm{LiAlH_4}\)).
-+1 C: RX → RCN → \(\mathrm{RCH_2NH_2}\). −1 C: Hofmann bromamide. Pure 1° aliphatic: Gabriel (not aryl).
-Ammonolysis gives mixtures.
+\tell The question names a target amine and a starting material (or asks which method makes a given amine, or
+what an amide gives with \(\mathrm{Br_2}\)/NaOH).
 
-\prob{NEET}\label{prob:amine-1-1} Hofmann bromamide degradation of propanamide gives (a) propanamine (b)
-ethanamine (c) butanamine (d) ethanamide. \sol (b).
+\method Compare carbon counts first. Same count: reduce \(\mathrm{RNO_2}\) (Sn or Fe/HCl) or \(\mathrm{RCONH_2}\)
+(\(\mathrm{LiAlH_4}\)). One more carbon: RX \(\to\) RCN (KCN) \(\to\) \(\mathrm{RCH_2NH_2}\) (\(\mathrm{LiAlH_4}\),
+\(\mathrm{H_2}\)/Ni or Na/ethanol). One fewer: Hofmann bromamide on \(\mathrm{RCONH_2}\). Then ask whether a mixture is
+acceptable: ammonolysis gives mixtures; Gabriel gives pure 1° aliphatic amines but never aryl amines.
+
+\trap Counting the carbonyl carbon as kept in the Hofmann reaction (it leaves as carbonate), and proposing Gabriel
+synthesis for aniline (the S\textsubscript{N}2 step fails on a haloarene).
+
+\prob{NEET}\label{prob:amine-1-1} Hofmann bromamide degradation of propanamide gives (a) propan-1-amine (b)
+ethanamine (c) butan-1-amine (d) ethanamide. \sol (b): the carbonyl carbon is lost as carbonate, so the
+three-carbon amide gives the two-carbon amine \(\mathrm{CH_3CH_2NH_2}\).
 
 \prob{NEET}\label{prob:amine-1-2} Which cannot be prepared by Gabriel synthesis: (a) ethanamine (b) aniline
-(c) benzylamine (d) propan-1-amine? \sol (b).
+(c) benzylamine (d) propan-1-amine? \sol (b): it would need S\textsubscript{N}2 attack on a haloarene, which does not
+occur; benzylamine is fine because benzyl chloride is a reactive primary halide.
 
-\prob{JEE Main}\label{prob:amine-1-3} Convert bromoethane into propan-1-amine. \sol KCN gives
-propanenitrile; \(\mathrm{LiAlH_4}\) (or Na/ethanol) reduces it to propan-1-amine.
+\prob{JEE Main}\label{prob:amine-1-3} Convert bromoethane into propan-1-amine. \sol One carbon must be added:
+KCN gives propanenitrile, \(\mathrm{CH_3CH_2CN}\); \(\mathrm{LiAlH_4}\) (or Na/ethanol) reduces it to
+\(\mathrm{CH_3CH_2CH_2NH_2}\).
 
 \prob{JEE Main}\label{prob:amine-1-4} Why is Fe/HCl preferred to Sn/HCl for reducing nitrobenzene on an
-industrial scale? \sol Iron is cheap, and the \(\mathrm{FeCl_2}\) formed hydrolyses to release HCl again, so
+industrial scale? \sol Iron scrap is cheap, and the \(\mathrm{FeCl_2}\) formed hydrolyses to release HCl again, so
 only a small amount of acid is needed.
+
+\prob{JEE Advanced}\label{prob:amine-1-5} An optically active amide, (\emph{S})-2-methylbutanamide,
+\(\mathrm{CH_3CH_2CH(CH_3)CONH_2}\), is treated with \(\mathrm{Br_2}\) and aqueous NaOH. Name the product and state
+whether it is optically active. \sol The \(\mathrm{CONH_2}\) carbon is lost and the butan-2-yl group migrates from C
+to N with its electron pair, so its configuration is retained: the product is optically active butan-2-amine,
+\(\mathrm{CH_3CH_2CH(CH_3)NH_2}\). (Its \emph{R}/\emph{S} label must be worked out afresh: NH\(_2\) now has the
+highest priority, but the spatial arrangement is unchanged, so it is (\emph{S})-butan-2-amine.)
 
 \end{archetype}
 
 \begin{archetype}{Basicity and physical properties of amines}\label{arch:amine-2}
 
-\method Basicity: see Problem type~\ref{arch:elec-12}. Boiling points: alcohol \textgreater{} 1°
-\textgreater{} 2° \textgreater{} 3° amine ≈ alkane of similar mass (hydrogen bonding through N--H). Amines
-form water-soluble salts with acids.
+\tell The question asks you to rank amines by basicity (in water or in the gas phase), to compare p\(K_b\) values,
+or to rank boiling points.
+
+\method For basicity, follow Problem type~\ref{arch:elec-12}: first, how available is the lone pair (alkyl N
+\textgreater{} aryl N \textgreater{} amide N)? Then, for alkylamines in water, the secondary amine is strongest and
+the orders are \(2^\circ > 1^\circ > 3^\circ > \mathrm{NH_3}\) (methyl) and \(2^\circ > 3^\circ > 1^\circ >
+\mathrm{NH_3}\) (ethyl); in the gas phase \(3^\circ > 2^\circ > 1^\circ\). For anilines, electron-donating
+\emph{para} groups strengthen, electron-withdrawing groups weaken (\(\mathrm{{-}NO_2}\) most at \emph{o}/\emph{p}).
+For boiling points count N--H bonds: alcohol \textgreater{} 1° \textgreater{} 2° \textgreater{} 3° \(\approx\)
+alkane of similar mass.
+
+\trap Applying the gas-phase (inductive) order to aqueous solution, so putting trimethylamine first; and
+forgetting that a smaller p\(K_b\) means a stronger base.
 
 \prob{NEET}\label{prob:amine-2-1} Which isomer has the lowest boiling point: (a) propan-1-amine (b)
-N-methylethanamine (c) N,N-dimethylmethanamine (d) propan-2-amine? \sol (c): the tertiary amine cannot
-hydrogen-bond to itself.
+\emph{N}-methylethanamine (c) \emph{N},\emph{N}-dimethylmethanamine (d) propan-2-amine? \sol (c): the tertiary
+amine has no N--H and cannot hydrogen-bond to itself.
 
 \prob{JEE Main}\label{prob:amine-2-2} Arrange in decreasing basicity in water: \(\mathrm{C_6H_5NH_2}\),
 \(\mathrm{C_2H_5NH_2}\), \(\mathrm{(C_2H_5)_2NH}\), \(\mathrm{NH_3}\). \sol
-\(\mathrm{(C_2H_5)_2NH > C_2H_5NH_2 > NH_3 > C_6H_5NH_2}\).
+\(\mathrm{(C_2H_5)_2NH\ (3.00) > C_2H_5NH_2\ (3.29) > NH_3\ (4.75) > C_6H_5NH_2\ (9.38)}\) (p\(K_b\) in brackets):
+the 2° amine combines two +I groups with good solvation; aniline's lone pair is delocalised.
+
+\prob{JEE Main}\label{prob:amine-2-3} The p\(K_b\) values of aniline and 4-nitroaniline are 9.38 and 13.0. By what
+factor is aniline the stronger base, and why? \sol \(10^{13.0-9.38} = 10^{3.62} \approx 4\times10^{3}\). The
+\emph{para} nitro group withdraws the lone pair by resonance onto its oxygens as well as by induction, so the lone
+pair is even less available than in aniline.
+
+\prob{JEE Advanced}\label{prob:amine-2-4} In the gas phase the proton affinities of the methylamines increase
+\(\mathrm{NH_3 < CH_3NH_2 < (CH_3)_2NH < (CH_3)_3N}\), but in water trimethylamine is a weaker base than
+methylamine. Explain both observations. \sol In the gas phase only the inductive effect operates: each methyl
+pushes electron density onto nitrogen and spreads the positive charge of the cation, so basicity rises with the
+number of methyl groups. In water the ammonium ions are also stabilised by hydrogen bonding to water through their
+N--H bonds: \(\mathrm{CH_3NH_3^+}\) has three, \(\mathrm{(CH_3)_3NH^+}\) only one, and its methyl groups also hinder
+solvation. The loss of solvation outweighs the extra inductive effect, so \(\mathrm{(CH_3)_3N}\) (p\(K_b\) 4.22) is
+weaker than \(\mathrm{CH_3NH_2}\) (3.38).
 
 \end{archetype}
 
 \begin{archetype}{Distinguishing primary, secondary and tertiary amines}\label{arch:amine-3}
 
-\method Carbylamine (\(\mathrm{CHCl_3}\)/KOH, foul smell): 1° only. Hinsberg (\(\mathrm{C_6H_5SO_2Cl}\)): 1°
-→ alkali-soluble; 2° → alkali-insoluble; 3° → no reaction. \(\mathrm{HNO_2}\): 1° aliphatic →
-\(\mathrm{N_2}\) bubbles; 1° aromatic (cold) → diazonium (couples with 2-naphthol to a red dye); 2° → yellow
-nitrosamine.
+\tell The question asks for a chemical test that tells two amines apart, or gives the result of a test and asks
+for the class of amine.
+
+\method Every test counts N--H bonds. Carbylamine (\(\mathrm{CHCl_3}\)/alcoholic KOH, foul smell): 1° only (it
+uses both N--H). Hinsberg (\(\mathrm{C_6H_5SO_2Cl}\), then KOH): 1° \(\to\) alkali-soluble sulphonamide; 2° \(\to\)
+alkali-insoluble; 3° \(\to\) no reaction. \(\mathrm{HNO_2}\): 1° aliphatic \(\to\) \(\mathrm{N_2}\) bubbles; 1°
+aromatic (cold) \(\to\) diazonium salt (couples with alkaline 2-naphthol to an orange-red dye); 2° \(\to\) yellow
+oily nitrosamine. For aromatic against aliphatic, use diazotisation and coupling, or bromine water.
+
+\trap Treating ``no reaction with Hinsberg's reagent'' and ``product insoluble in alkali'' as the same result
+(they distinguish 3° from 2°), and forgetting that aromatic primary amines also give the carbylamine test.
 
 \prob{NEET}\label{prob:amine-3-1} The carbylamine test is given by (a) \(\mathrm{(CH_3)_2NH}\) (b)
-\(\mathrm{(CH_3)_3N}\) (c) \(\mathrm{CH_3NH_2}\) (d) \(\mathrm{C_6H_5N(CH_3)_2}\). \sol (c).
+\(\mathrm{(CH_3)_3N}\) (c) \(\mathrm{CH_3NH_2}\) (d) \(\mathrm{C_6H_5N(CH_3)_2}\). \sol (c): only a primary amine has
+the two N--H hydrogens needed to form the isocyanide.
 
-\prob{JEE Main}\label{prob:amine-3-2} An amine reacts with Hinsberg's reagent to give a product insoluble in
-alkali. What class is it? \sol Secondary.
+\prob{NEET}\label{prob:amine-3-2} Which amine gives a yellow oily liquid with \(\mathrm{NaNO_2}\) and dilute HCl:
+(a) ethanamine (b) aniline (c) \emph{N}-methylethanamine (d) triethylamine? \sol (c): a secondary amine stops at
+the \emph{N}-nitrosamine.
 
-\prob{JEE Main}\label{prob:amine-3-3} How would you distinguish aniline from ethanamine? \sol With
-\(\mathrm{NaNO_2/HCl}\) in the cold, ethanamine releases \(\mathrm{N_2}\) at once; aniline forms a diazonium
-salt that gives an orange-red dye with alkaline 2-naphthol (or phenol). Aniline also gives a white
+\prob{JEE Main}\label{prob:amine-3-3} An amine reacts with Hinsberg's reagent to give a product insoluble in
+alkali. What class is it? \sol Secondary: the sulphonamide \(\mathrm{C_6H_5SO_2NR_2}\) has no N--H left to be
+removed by alkali. (A tertiary amine would give no product at all.)
+
+\prob{JEE Main}\label{prob:amine-3-4} How would you distinguish aniline from ethanamine? \sol With
+\(\mathrm{NaNO_2}\)/HCl in the cold, ethanamine releases \(\mathrm{N_2}\) at once; aniline forms a diazonium salt
+that gives an orange-red dye with alkaline 2-naphthol (or an orange dye with phenol). Aniline also gives a white
 precipitate with bromine water.
 
 \end{archetype}
 
 \begin{archetype}{Electrophilic substitution in aniline}\label{arch:amine-4}
 
-\method --NH\(_2\) strongly activates \emph{o/p}: bromine water → 2,4,6-tribromoaniline. For
-monosubstitution, acetylate first (\(\mathrm{(CH_3CO)_2O}\)), substitute (mainly \emph{para}), hydrolyse. In
-strong acid, \(\mathrm{{-}NH_3^+}\) forms → \emph{meta} product. No Friedel--Crafts.
+\tell The question asks for the product of brominating, nitrating or sulphonating aniline, or how to make a
+monosubstituted aniline.
+
+\method \(\mathrm{{-}NH_2}\) strongly activates \emph{o}/\emph{p}: bromine water gives 2,4,6-tribromoaniline. For
+monosubstitution, acetylate first (\(\mathrm{(CH_3CO)_2O}\)), substitute (mainly \emph{para}), then hydrolyse. In
+strong acid the group is \(\mathrm{{-}NH_3^+}\), which directs \emph{meta}. No Friedel--Crafts (the N binds
+\(\mathrm{AlCl_3}\)).
+
+\trap Writing only \emph{o}/\emph{p} products for direct nitration of aniline; the anilinium ion gives about 47\%
+\emph{meta}.
 
 \prob{NEET}\label{prob:amine-4-1} Aniline with bromine water gives (a) 2-bromoaniline (b) 4-bromoaniline (c)
-2,4,6-tribromoaniline (d) 3-bromoaniline. \sol (c).
+2,4,6-tribromoaniline (d) 3-bromoaniline. \sol (c): \(\mathrm{{-}NH_2}\) activates all three \emph{o}/\emph{p}
+positions so strongly that substitution cannot be stopped at one.
 
 \prob{JEE Main}\label{prob:amine-4-2} Why does direct nitration of aniline give a large proportion of
 \emph{m}-nitroaniline? \sol In the acidic nitrating mixture aniline is protonated to anilinium ion; the
-\(\mathrm{{-}NH_3^+}\) group is deactivating and \emph{meta}-directing.
+\(\mathrm{{-}NH_3^+}\) group has no lone pair, is deactivating and \emph{meta}-directing.
 
 \prob{JEE Main}\label{prob:amine-4-3} Give the sequence to convert aniline into 4-bromoaniline. \sol
-Acetylation (ethanoic anhydride) → acetanilide; bromination (\(\mathrm{Br_2}\) in ethanoic acid) →
-4-bromoacetanilide; hydrolysis (acid or base) → 4-bromoaniline.
+Acetylation (ethanoic anhydride) \(\to\) acetanilide; bromination (\(\mathrm{Br_2}\) in ethanoic acid) \(\to\)
+4-bromoacetanilide; hydrolysis (acid or base) \(\to\) 4-bromoaniline.
 
 \end{archetype}
 
 \begin{archetype}{Replacement reactions of diazonium salts}\label{arch:amine-5}
 
-\method \(\mathrm{ArN_2^+}\) + CuCl/HCl → ArCl; CuBr/HBr → ArBr; CuCN/KCN → ArCN; KI → ArI;
-\(\mathrm{HBF_4}\)/heat → ArF; \(\mathrm{H_3PO_2}\) or ethanol → ArH; \(\mathrm{H_2O}\)/warm → ArOH. All
-release \(\mathrm{N_2}\).
+\tell The question gives a diazonium salt and a reagent and asks for the product, or asks which reagent installs a
+given group.
+
+\method \(\mathrm{ArN_2^+}\) + CuCl/HCl \(\to\) ArCl; CuBr/HBr \(\to\) ArBr; CuCN/KCN \(\to\) ArCN (Sandmeyer); Cu/HCl
+or Cu/HBr (Gattermann); KI \(\to\) ArI; \(\mathrm{HBF_4}\), heat \(\to\) ArF (Balz--Schiemann); \(\mathrm{H_3PO_2}\) or
+ethanol \(\to\) ArH; \(\mathrm{H_2O}\), warm \(\to\) ArOH; \(\mathrm{HBF_4}\) then \(\mathrm{NaNO_2}\)/Cu \(\to\)
+\(\mathrm{ArNO_2}\). All release \(\mathrm{N_2}\).
+
+\trap Confusing Sandmeyer (copper(I) salts) with Gattermann (copper powder), and writing ArF or ArI by Sandmeyer;
+also mistaking CuCN for an isocyanide source (the product is the nitrile).
 
 \prob{NEET}\label{prob:amine-5-1} Benzenediazonium chloride + CuCN/KCN gives (a) benzonitrile (b) phenyl
-isocyanide (c) aniline (d) benzamide. \sol (a).
+isocyanide (c) aniline (d) benzamide. \sol (a): the Sandmeyer reaction replaces \(\mathrm{{-}N_2^+}\) by --CN,
+bonded through carbon.
 
 \prob{JEE Main}\label{prob:amine-5-2} Which reagent converts benzenediazonium chloride into benzene? \sol
-Hypophosphorous acid, \(\mathrm{H_3PO_2}\) (or ethanol).
+Hypophosphorous acid, \(\mathrm{H_3PO_2}\) (or ethanol), which reduces the diazonium salt and is itself oxidised.
 
-\prob{JEE Main}\label{prob:amine-5-3} Convert aniline into benzoic acid. \sol \(\mathrm{NaNO_2/HCl}\) at
-273--278 K → \(\mathrm{C_6H_5N_2^+Cl^-}\); CuCN/KCN → benzonitrile; acid hydrolysis → benzoic acid.
+\prob{JEE Main}\label{prob:amine-5-3} Convert aniline into benzoic acid. \sol \(\mathrm{NaNO_2}\)/HCl at
+273--278 K \(\to\) \(\mathrm{C_6H_5N_2^+Cl^-}\); CuCN/KCN \(\to\) benzonitrile; acid hydrolysis \(\to\) benzoic acid.
 
 \end{archetype}
 
 \begin{archetype}{Azo coupling}\label{arch:amine-6}
 
-\method \(\mathrm{ArN_2^+}\) is a weak electrophile: couples only with activated rings (phenols in mildly
-alkaline solution, amines in mildly acidic solution), at \emph{para}, or \emph{ortho} if \emph{para} is
-blocked. Product Ar--N=N--Ar' is coloured. \(\mathrm{N_2}\) is retained.
+\tell The question asks for the product of a diazonium salt with a phenol or an aromatic amine, the conditions, or
+why coupling needs a particular pH.
+
+\method \(\mathrm{ArN_2^+}\) is a weak electrophile: it couples only with activated rings (phenols in mildly alkaline
+solution, amines in mildly acidic solution), at \emph{para}, or \emph{ortho} if \emph{para} is blocked. The product
+\(\mathrm{Ar{-}N{=}N{-}Ar'}\) keeps both nitrogens and is coloured. Reason about pH as a compromise: the
+nucleophile must be reactive (phenoxide, free amine) and the diazonium ion must survive.
+
+\trap Drawing the azo group \emph{ortho} to OH or \(\mathrm{NH_2}\) when \emph{para} is free.
 
 \prob{NEET}\label{prob:amine-6-1} Benzenediazonium chloride + phenol in alkaline medium gives (a) phenol (b)
-\emph{p}-hydroxyazobenzene (c) chlorobenzene (d) diphenyl ether. \sol (b), an orange dye.
+\emph{p}-hydroxyazobenzene (c) chlorobenzene (d) diphenyl ether. \sol (b), an orange dye: the diazonium ion
+attacks the activated \emph{para} position of the phenoxide ion.
 
 \prob{JEE Main}\label{prob:amine-6-2} Why is coupling with phenol done in mildly alkaline rather than acidic
-solution? \sol In alkali, phenol is converted to the phenoxide ion, a much stronger nucleophile (activated
-ring). In strongly alkaline solution, however, the diazonium ion itself is converted into an unreactive
-diazotate, so the pH must be only mildly alkaline.
+solution? \sol In alkali, phenol is converted to the phenoxide ion, whose ring is far more strongly activated. In
+strongly alkaline solution, however, the diazonium ion is converted into the unreactive diazohydroxide and
+diazotate, so the pH must be only mildly alkaline (about 9--10).
+
+\prob{JEE Advanced}\label{prob:amine-6-3} 4-Methylphenol is treated with benzenediazonium chloride in mildly
+alkaline solution. Draw (in words) the product and explain its position of substitution. \sol The \emph{para}
+position is blocked by methyl, so coupling occurs \emph{ortho} to the OH (the next most activated position):
+the product is 4-methyl-2-(phenylazo)phenol, \(\mathrm{C_6H_5{-}N{=}N}\) on the carbon next to the OH.
 
 \end{archetype}
 
 \begin{archetype}{Multi-step aromatic synthesis through diazonium salts}\label{arch:amine-7}
 
-\method Use \(\mathrm{{-}NH_2}\) as a removable, strongly \emph{o/p}-directing group; nitro (reduced later)
-as a \emph{meta} director; then replace \(\mathrm{{-}N_2^+}\) by the group you need, or by H to erase it.
+\tell The target is a substituted benzene whose substitution pattern cannot be reached by direct electrophilic
+substitution (\emph{meta} halogens on an \emph{o}/\emph{p} director, F, I, CN or OH on a ring).
 
-\prob{JEE Main}\label{prob:amine-7-1} Convert nitrobenzene into fluorobenzene. \sol Sn/HCl → aniline;
-\(\mathrm{NaNO_2/HCl}\), 273 K → diazonium salt; \(\mathrm{HBF_4}\) → diazonium fluoroborate; heat →
-fluorobenzene.
+\method Use \(\mathrm{{-}NH_2}\) (from \(\mathrm{{-}NO_2}\)) as a removable, strongly \emph{o}/\emph{p}-directing
+group, moderated by acetylation if needed; use \(\mathrm{{-}NO_2}\) as a \emph{meta} director before reducing it;
+then diazotise and replace \(\mathrm{{-}N_2^+}\) by the group you need, or by H to erase it. Plan backwards from
+the target.
 
-\prob{JEE Advanced}\label{prob:amine-7-2} Make 1,3,5-tribromobenzene from aniline. \sol Bromine water →
-2,4,6-tribromoaniline; \(\mathrm{NaNO_2/HCl}\), 273 K → diazonium salt; \(\mathrm{H_3PO_2}\) →
+\trap Introducing groups in the wrong order, so that the directing effect at each step puts the next group in the
+wrong place.
+
+\prob{JEE Main}\label{prob:amine-7-1} Convert nitrobenzene into fluorobenzene. \sol Sn/HCl \(\to\) aniline;
+\(\mathrm{NaNO_2}\)/HCl, 273--278 K \(\to\) diazonium salt; \(\mathrm{HBF_4}\) \(\to\) diazonium fluoroborate; heat
+\(\to\) fluorobenzene.
+
+\prob{JEE Advanced}\label{prob:amine-7-2} Make 1,3,5-tribromobenzene from aniline. \sol Bromine water \(\to\)
+2,4,6-tribromoaniline; \(\mathrm{NaNO_2}\)/HCl, 273--278 K \(\to\) diazonium salt; \(\mathrm{H_3PO_2}\) \(\to\)
 1,3,5-tribromobenzene.
 
-\prob{JEE Advanced}\label{prob:amine-7-3} Make \emph{m}-bromophenol from benzene. \sol Nitration →
-nitrobenzene; bromination (\(\mathrm{Br_2/FeBr_3}\), \emph{meta}) → 3-bromonitrobenzene; Sn/HCl →
-3-bromoaniline; \(\mathrm{NaNO_2/HCl}\), 273 K, then warm water → 3-bromophenol.
+\prob{JEE Advanced}\label{prob:amine-7-3} Make \emph{m}-bromophenol from benzene. \sol Nitration \(\to\)
+nitrobenzene; bromination (\(\mathrm{Br_2/FeBr_3}\); --NO\(_2\) directs \emph{meta}) \(\to\) 1-bromo-3-nitrobenzene;
+Sn/HCl \(\to\) 3-bromoaniline; \(\mathrm{NaNO_2}\)/HCl, 273--278 K, then warm water \(\to\) 3-bromophenol.
 
 \end{archetype}
 
@@ -401,7 +1186,9 @@ nitrobenzene; bromination (\(\mathrm{Br_2/FeBr_3}\), \emph{meta}) → 3-bromonit
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  Classify \emph{tert}-butylamine, N-methylaniline and N,N-dimethylaniline as 1°, 2° or 3°.
+  Classify \emph{tert}-butylamine, \emph{N}-methylaniline and \emph{N},\emph{N}-dimethylaniline as 1°, 2° or 3°.
+\item
+  Give the IUPAC names of \(\mathrm{CH_3CH(NH_2)CH_2CH_3}\) and \(\mathrm{(CH_3)_2NCH_2CH_2CH_3}\).
 \item
   Write the product of the Hofmann bromamide reaction of benzamide.
 \item
@@ -409,13 +1196,22 @@ nitrobenzene; bromination (\(\mathrm{Br_2/FeBr_3}\), \emph{meta}) → 3-bromonit
 \item
   Arrange in increasing basicity: aniline, \emph{p}-nitroaniline, \emph{p}-toluidine, benzylamine.
 \item
-  How would you distinguish methanamine from N,N-dimethylmethanamine?
+  Calculate the pH of 0.050 M ethanamine (p\(K_b\) 3.29) at 298 K.
+\item
+  How would you distinguish methanamine from \emph{N},\emph{N}-dimethylmethanamine?
 \item
   Why is aniline acetylated before nitration?
 \item
   Write the products of benzenediazonium chloride with (a) KI (b) warm water (c) CuBr/HBr.
 \item
   Convert aniline into iodobenzene.
+\item
+  Why are arenediazonium salts prepared at 273--278 K and used at once, while aliphatic diazonium salts cannot be
+  kept even then?
+\item
+  An organic compound A (\(\mathrm{C_7H_9N}\)) dissolves in dilute HCl, gives the carbylamine test, and after
+  treatment with \(\mathrm{NaNO_2}\)/HCl at 273 K followed by alkaline 2-naphthol gives an orange-red dye.
+  Oxidation of A (after protecting the amino group) gives 4-aminobenzoic acid. Identify A.
 \end{enumerate}
 
 \subsection*{Answers}
@@ -424,27 +1220,38 @@ nitrobenzene; bromination (\(\mathrm{Br_2/FeBr_3}\), \emph{meta}) → 3-bromonit
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \emph{tert}-Butylamine: primary (one carbon on N). N-Methylaniline: secondary. N,N-Dimethylaniline:
-  tertiary.
+  \emph{tert}-Butylamine: primary (one carbon on N). \emph{N}-Methylaniline: secondary.
+  \emph{N},\emph{N}-Dimethylaniline: tertiary.
 \item
-  Aniline (one carbon fewer).
+  Butan-2-amine; \emph{N},\emph{N}-dimethylpropan-1-amine.
 \item
-  Primary amines have two N--H bonds and form intermolecular hydrogen bonds; tertiary amines have none.
+  Aniline, \(\mathrm{C_6H_5NH_2}\) (one carbon fewer; the carbonyl carbon leaves as carbonate).
 \item
-  \emph{p}-Nitroaniline \textless{} aniline \textless{} \emph{p}-toluidine \textless{} benzylamine.
+  Primary amines have two N--H bonds and form intermolecular hydrogen bonds; tertiary amines have none and are held
+  only by weaker dipole and dispersion forces.
 \item
-  Methanamine (1°) gives the carbylamine test (foul smell with \(\mathrm{CHCl_3}\)/KOH) and releases
-  \(\mathrm{N_2}\) with \(\mathrm{HNO_2}\); the tertiary amine does neither.
+  \emph{p}-Nitroaniline (13.0) \textless{} aniline (9.38) \textless{} \emph{p}-toluidine (8.9) \textless{}
+  benzylamine (4.70), p\(K_b\) in brackets.
 \item
-  To prevent oxidation by nitric acid, to avoid protonation (which gives the \emph{meta} product), and to
+  \(K_b = 10^{-3.29} = 5.13\times10^{-4}\); the quadratic gives \([\mathrm{OH^-}] = 4.81\times10^{-3}\ \mathrm{M}\)
+  (9.6\% ionised, so the shortcut is not safe), pOH = 2.32, \textbf{pH = 11.68}.
+\item
+  Methanamine (1°) gives the carbylamine test (foul smell with \(\mathrm{CHCl_3}\)/KOH), gives an alkali-soluble
+  product with Hinsberg's reagent and releases \(\mathrm{N_2}\) with \(\mathrm{HNO_2}\); the tertiary amine does none
+  of these.
+\item
+  To prevent oxidation of the ring by nitric acid, to avoid protonation (which gives the \emph{meta} product), and to
   moderate the activation so that a single, mainly \emph{para}, nitro group is introduced.
 \item
-  \begin{enumerate}
-  \def\labelenumii{(\alph{enumii})}
-  \tightlist
-  \item
-    Iodobenzene. (b) Phenol. (c) Bromobenzene. (Each with \(\mathrm{N_2}\).)
-  \end{enumerate}
+  (a) Iodobenzene; (b) phenol; (c) bromobenzene. Nitrogen is released in each.
 \item
-  \(\mathrm{NaNO_2/HCl}\), 273--278 K → benzenediazonium chloride; warm with KI → iodobenzene.
+  \(\mathrm{NaNO_2}\)/HCl, 273--278 K \(\to\) benzenediazonium chloride; warm with KI \(\to\) iodobenzene.
+\item
+  The aryl diazonium ion is stabilised by resonance with the ring, and losing \(\mathrm{N_2}\) would leave a very
+  unstable aryl cation, so it survives in the cold but reacts with water if warmed (giving phenol); the solid can
+  explode, so it is used in solution at once. An alkyl diazonium ion has no resonance stabilisation and gives an
+  alkyl carbocation easily, so it loses \(\mathrm{N_2}\) instantly.
+\item
+  A is a primary aromatic amine (soluble in acid, carbylamine positive, couples after diazotisation) with one methyl
+  group \emph{para} to \(\mathrm{NH_2}\): 4-methylaniline (\emph{p}-toluidine), \(\mathrm{CH_3C_6H_4NH_2}\).
 \end{enumerate}

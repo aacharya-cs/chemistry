@@ -1,14 +1,15 @@
-% fig:found-classification-organic-compounds: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\footnotesize,level distance=13mm,
-  every node/.style={draw,rounded corners=2pt,align=center,inner sep=3pt},
-  level 1/.style={sibling distance=64mm},level 2/.style={sibling distance=48mm},level 3/.style={sibling distance=26mm},
-  edge from parent/.style={draw,ink!60,thick}]
-\node[fill=hlbluebg,draw=hlblue]{organic compounds}
- child{node[fill=hltealbg,draw=hlteal]{acyclic (open chain)\\e.g.\ \ce{CH3CH2CH3}, \ce{CH3CH2OH}}}
- child{node[fill=hltealbg,draw=hlteal]{cyclic (closed chain)}
-   child{node[fill=hlgreenbg,draw=hlgreen]{homocyclic\\(ring of C only)}
-     child{node[fill=hlambbg,draw=hlamb]{alicyclic\\cyclohexane}}
-     child{node[fill=hlambbg,draw=hlamb]{aromatic\\benzene}}}
-   child{node[fill=hlgreenbg,draw=hlgreen]{heterocyclic\\(ring contains N, O, S)}
-     child{node[fill=hlambbg,draw=hlamb]{pyridine, furan,\\thiophene}}}};
+% fig:found-classification-organic-compounds: classification tree (NCERT scheme); redrawn 2026-12-06 (heterocyclic branch split into alicyclic and aromatic; benzenoid/non-benzenoid added; examples on every leaf)
+\begin{tikzpicture}[font=\footnotesize,
+  bx/.style={draw,rounded corners=2pt,align=center,inner sep=3pt},
+  ln/.style={draw,ink!60,thick}]
+\node[bx,fill=hlbluebg,draw=hlblue] (oc) at (0,0) {organic compounds};
+\node[bx,fill=hltealbg,draw=hlteal] (ac) at (-4.6,-1.3) {acyclic (open chain)\\for example \ce{CH3CH2CH3}, \ce{CH3CH2OH}};
+\node[bx,fill=hltealbg,draw=hlteal] (cy) at (2.3,-1.3) {cyclic (closed chain)};
+\node[bx,fill=hlgreenbg,draw=hlgreen] (ho) at (-0.6,-2.65) {homocyclic (carbocyclic)\\ring of C atoms only};
+\node[bx,fill=hlgreenbg,draw=hlgreen] (he) at (5.0,-2.65) {heterocyclic\\ring contains N, O or S};
+\node[bx,fill=hlambbg,draw=hlamb] (al) at (-3.7,-4.25) {alicyclic\\cyclohexane};
+\node[bx,fill=hlambbg,draw=hlamb] (ar) at (-0.6,-4.25) {aromatic\\benzenoid: benzene\\non-benzenoid: tropolone};
+\node[bx,fill=hlambbg,draw=hlamb] (hal) at (2.85,-4.25) {alicyclic\\heterocyclic\\tetrahydrofuran};
+\node[bx,fill=hlambbg,draw=hlamb] (har) at (5.9,-4.25) {aromatic\\heterocyclic\\pyridine, furan,\\thiophene, pyrrole};
+\foreach \a/\b in {oc/ac,oc/cy,cy/ho,cy/he,ho/al,ho/ar,he/hal,he/har}{\draw[ln] (\a.south)--(\b.north);}
 \end{tikzpicture}

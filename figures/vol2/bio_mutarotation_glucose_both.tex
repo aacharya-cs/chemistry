@@ -1,12 +1,13 @@
-% fig:bio-mutarotation-glucose-both: converted from the source book; cached by \tikzfig
+% fig:bio-mutarotation-glucose-both: approach of both anomers to the equilibrium rotation (schematic first-order curves; cached by \tikzfig)
 \begin{tikzpicture}
-\begin{axis}[width=10cm,height=5.4cm,xmin=0,xmax=10,ymin=0,ymax=125,xlabel={time (arbitrary units)},ylabel={specific rotation / degrees},
- grid=major,grid style={ink!10},legend pos=north east,legend style={font=\scriptsize,draw=none,fill=white}]
+\begin{axis}[width=10cm,height=5.6cm,xmin=0,xmax=10,ymin=0,ymax=125,xlabel={time after dissolving (arbitrary units)},ylabel={specific rotation $[\alpha]_\mathrm{D}$ / degrees},
+ ytick={0,18.7,52.7,112},yticklabels={0,$+18.7$,$+52.7$,$+112$},
+ grid=major,grid style={cInk!10},legend pos=north east,legend style={font=\scriptsize,draw=none,fill=white}]
 \addplot[hlred,very thick,samples=100,domain=0:10]{52.7+(112-52.7)*exp(-0.55*x)};
-\addlegendentry{start with α-D-glucose}
+\addlegendentry{start with pure α-D-glucose}
 \addplot[hlblue,very thick,samples=100,domain=0:10]{52.7+(18.7-52.7)*exp(-0.55*x)};
-\addlegendentry{start with β-D-glucose}
-\addplot[dashed,ink!60,domain=0:10]{52.7};
-\node[font=\scriptsize,anchor=south west] at (axis cs:6.5,53){equilibrium $+52.7^\circ$};
+\addlegendentry{start with pure β-D-glucose}
+\addplot[dashed,cInk!60,domain=0:10]{52.7};
+\node[font=\scriptsize,anchor=north east,align=right,fill=white,inner sep=1pt] at (axis cs:9.8,47) {equilibrium mixture:\\ 36\% α, 64\% β};
 \end{axis}
 \end{tikzpicture}

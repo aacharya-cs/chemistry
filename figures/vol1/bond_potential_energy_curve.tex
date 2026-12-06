@@ -1,27 +1,27 @@
-% fig:bond-potential-energy-curve: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\begin{tikzpicture}[>=Stealth,scale=1.05]
-  % axes
-  \draw[->,thick] (0,-3.1) -- (0,4.2) node[above] {Potential energy};
-  \draw[->,thick] (0,0) -- (7.6,0) node[right] {Internuclear distance $r$};
-  % zero reference line
-  \draw[dashed] (0,0) -- (7.4,0);
-  \node[anchor=west,align=left] at (3.35,0.6) {\small energy of separated\\ \small atoms (reference $=0$)};
-  % the curve (smooth Morse-like, hand-tuned Bezier)
-  \draw[very thick,blue!60!black]
-     (1.25,4.0) .. controls (1.55,1.2) and (1.75,-2.45) .. (2.35,-2.6)
-                .. controls (3.1,-2.75) and (4.6,-0.95) .. (7.3,-0.18);
-  % minimum point
-  \fill (2.35,-2.6) circle (1.6pt);
-  % bond length marker
-  \draw[dashed] (2.35,-2.6) -- (2.35,0);
-  \draw[<->] (0,-0.35) -- (2.35,-0.35);
-  \node[fill=white,inner sep=1pt] at (1.18,-0.35) {\small bond length};
-  % well depth = bond enthalpy
-  \draw[<->] (2.9,0) -- (2.9,-2.6);
-  \node[anchor=west,align=left] at (3.0,-1.3) {\small bond dissociation\\ \small enthalpy (well depth)};
-  % attraction/repulsion hints
-  \node[align=center] at (1.55,3.0) {\small repulsion\\ \small dominates};
-  \node[align=center] at (5.85,2.05) {\small weak attraction\\ \small at long range};
+% fig:bond-potential-energy-curve: H2 potential-energy curve (Morse form, D = 436 kJ/mol, r0 = 74 pm, a = 0.0194 /pm); cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=11.5cm,height=7.2cm,axis lines=left,
+  xmin=0,xmax=340,ymin=-520,ymax=420,
+  xtick={0,74,200,300},ytick={-436,-200,0,200,400},
+  xlabel={internuclear distance $r$ / pm},ylabel={potential energy / kJ\,mol$^{-1}$},
+  clip=false]
+  % zero reference: separated atoms
+  \draw[guide] (axis cs:0,0) -- (axis cs:340,0);
+  \node[font=\scriptsize,anchor=south east,text=cSteel] at (axis cs:338,4) {separated atoms (zero)};
+  % the curve
+  \addplot[curve,cPrim,domain=29:335,samples=160,smooth]
+     {436*((1-exp(-0.0194*(x-74)))^2-1)};
+  % minimum, bond length and well depth
+  \fill[cInk] (axis cs:74,-436) circle (1.8pt);
+  \draw[dimtick] (axis cs:74,-436) -- (axis cs:74,-520);
+  \draw[dim] (axis cs:74,-430) -- (axis cs:74,-6);
+  \node[font=\scriptsize,anchor=north west,align=left] (wd) at (axis cs:128,-275) {well depth $=$ bond\\dissociation enthalpy,\\$436$ kJ\,mol$^{-1}$};
+  \draw[leader] (wd.west) -- (axis cs:76,-330);
+  \node[font=\scriptsize,anchor=south west,align=left] at (axis cs:78,-514) {bond length $r_0 = 74$ pm};
+  % regions
+  \node[font=\scriptsize,align=left,anchor=west] at (axis cs:48,300) {repulsion dominates\\(nuclei pushed together)};
+  \draw[leader,-smallhead] (axis cs:47,300) -- (axis cs:33,230);
+  \node[font=\scriptsize,align=left,anchor=west] at (axis cs:200,-200) {attraction dominates\\(shared electrons pull\\both nuclei)};
+  \draw[leader,-smallhead] (axis cs:220,-140) -- (axis cs:200,-70);
+\end{axis}
 \end{tikzpicture}
-
-\label{fig:pecurve}

@@ -1,10 +1,18 @@
-% fig:elec-p-scale-spans: converted from the source book; cached by \tikzfig
+% fig:elec-p-scale-spans: the pKa scale from about 0 to 50, with the acids of this chapter; cached by \tikzfig
+% Labels sit to the right of their leader lines; within a crowded stretch the heights fall from left to right,
+% so no leader line crosses a label. Values (water, 298 K): Cl3CCOOH 0.65, HCOOH 3.75, C6H5COOH 4.20,
+% CH3COOH 4.76, H2CO3 6.4, p-nitrophenol 7.15, phenol 10.0, H2O 15.7, ethanol 15.9, ethyne 25, NH3 38,
+% ethene 44, ethane 50 (the last four are estimates: these are far too weak to measure in water).
 \begin{tikzpicture}[font=\scriptsize,x=0.27cm]
-\shade[left color=hlred!70,right color=hlblue!70] (-2,0) rectangle (52,0.32);
+\shade[left color=hlred!70,right color=hlblue!70] (-2,0) rectangle (52,0.3);
 \foreach \v in {0,5,...,50}{\draw (\v,0)--(\v,-0.12) node[below]{\v};}
-\node[below=12pt] at (25,-0.05){\footnotesize p$K_a$ (approximate, in water)};
-\node[text=hlred,anchor=west,font=\footnotesize\bfseries] at (-2,-1.05){$\leftarrow$ stronger acid};
-\node[text=hlblue,anchor=east,font=\footnotesize\bfseries] at (52,-1.05){weaker acid $\rightarrow$};
-\foreach \v/\t/\h in {0.7/{\ce{CCl3COOH}}/1, 4.2/{\ce{C6H5COOH}}/3, 4.8/{\ce{CH3COOH}}/5, 7.2/{\emph{p}-nitrophenol}/2, 10.0/{phenol}/4, 15.7/{\ce{H2O}}/1, 16/{ethanol}/3, 25/{ethyne}/1, 38/{\ce{NH3}}/1, 44/{ethene}/2.5, 50/{ethane}/1}{
- \draw[ink!50] (\v,0.32)--(\v,0.32+\h*0.36); \node[anchor=south,inner sep=1pt] at (\v,0.32+\h*0.36){\t};}
+\node[below=12pt] at (25,-0.05){\footnotesize p$K_a$ (in water, 298 K; values above about 16 are estimates)};
+\node[text=hlred,anchor=west,font=\footnotesize\bfseries] at (-2,-1.1){$\leftarrow$ stronger acid};
+\node[text=hlblue,anchor=east,font=\footnotesize\bfseries] at (52,-1.1){weaker acid $\rightarrow$};
+\foreach \v/\t/\h in {0.65/{\ce{Cl3CCOOH}}/7, 3.75/{\ce{HCOOH}}/6, 4.20/{\ce{C6H5COOH}}/5, 4.76/{\ce{CH3COOH}}/4,
+  6.4/{\ce{H2CO3}}/3, 7.15/{\emph{p}-nitrophenol}/2, 10.0/{phenol}/1, 15.7/{\ce{H2O}}/2, 15.9/{ethanol}/1,
+  25/{ethyne}/1, 38/{\ce{NH3}}/1, 44/{ethene}/1}{
+ \draw[ink!50] (\v,0.3)--(\v,0.3+\h*0.36);
+ \node[anchor=south west,inner sep=1pt] at (\v,0.3+\h*0.36){\t};}
+\draw[ink!50] (50,0.3)--(50,1.02); \node[anchor=south east,inner sep=1pt] at (50,1.02){ethane};
 \end{tikzpicture}

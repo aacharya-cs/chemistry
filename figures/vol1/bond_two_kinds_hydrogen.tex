@@ -1,23 +1,25 @@
-% fig:bond-two-kinds-hydrogen: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\footnotesize]
-\begin{scope}
-\foreach \i in {0,1,2,3}{
- \coordinate (F\i) at (\i*1.5,{mod(\i,2)*0.6});
- \node[circle,fill=hlgreen!60,inner sep=1.5pt] at (F\i){F};
- \node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] (H\i) at ($(F\i)+({0.55},{0.3-mod(\i,2)*0.6})$){H};
- \draw[thick] (F\i)--(H\i);}
-\foreach \i/\j in {0/1,1/2,2/3}{\draw[hlred,very thick,dotted] (H\i)--(F\j);}
-\node[align=center] at (2.3,-1.0){(a) intermolecular: zig-zag chains in HF};
-\end{scope}
-\begin{scope}[xshift=7.6cm,yshift=0.1cm]
-\foreach \a in {30,90,...,330}{\coordinate (r\a) at (\a:0.62);}
-\draw[thick] (r30)--(r90)--(r150)--(r210)--(r270)--(r330)--cycle;
-\draw[thick] (r90)--++(90:0.55) node[above,inner sep=1pt] (Oh){O};
-\node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] (Hh) at ($(Oh)+(0.6,0.1)$){H}; \draw[thick] (Oh)--(Hh);
-\draw[thick] (r30)--++(30:0.55) node[right,inner sep=1pt] (N){N};
-\node[inner sep=1pt] (On) at ($(N)+(0.05,0.62)$){O}; \draw[thick] (N)--(On);
-\node[inner sep=1pt] at ($(N)+(0.62,-0.18)$){O}; \draw[thick] (N)--++(0.45,-0.13);
-\draw[hlred,very thick,dotted] (Hh)--(On);
-\node[align=center] at (0.4,-1.1){(b) intramolecular: \emph{o}-nitrophenol};
-\end{scope}
+% fig:bond-two-kinds-hydrogen: (a) intermolecular H-bonds in an HF chain; (b) intramolecular H-bond in 2-nitrophenol closing a six-membered ring
+% drawn inline by \figinput (chemfig). Ring [:-120]*6(...): C1 top (bears OH), C6 upper right (bears NO2).
+\begin{tabular}{@{}c@{\qquad\quad}c@{}}
+\begin{tikzpicture}[font=\footnotesize,baseline=(b.base)]
+  \foreach \i/\y in {0/0,1/0.85,2/0,3/0.85} {
+    \node[inner sep=1.5pt] (F\i) at (\i*1.75,\y) {F};
+  }
+  \foreach \i/\j in {0/1,1/2,2/3} {
+    \path (F\i) -- (F\j) coordinate[pos=0.36] (h\i);
+    \node[inner sep=1pt] (H\i) at (h\i) {H};
+    \draw[line width=0.75pt] (F\i)--(H\i);
+    \draw[cCrim,line width=1pt,dotted] (H\i)--(F\j);
+  }
+  \node[inner sep=1pt] (H3) at ($(F3)+(0.7,-0.34)$) {H}; \draw[line width=0.75pt] (F3)--(H3);
+  \foreach \i/\d in {0/-90,1/90,2/-90,3/90} \node[text=cSteel,font=\scriptsize] at ($(F\i)+(\d:0.36)$) {$\delta-$};
+  \foreach \i/\d in {0/90,1/-90,2/90,3/-90} \node[text=cSteel,font=\scriptsize] at ($(H\i)+(\d:0.34)$) {$\delta+$};
+  \node (b) at (2.6,-0.9) {};
 \end{tikzpicture}
+&
+{\setchemfig{atom sep=2.2em}\chemfig{[:-120]*6((-[:90]O-[:30]@{h}H)=-=-=(-[:30]N^{+}(=[:90]@{o}O)-[:-30]O^{-})-)}%
+\chemmove{\draw[-,cCrim,line width=1pt,dotted,shorten <=2pt,shorten >=2pt](h)--(o);}}
+\\[6pt]
+\footnotesize (a) intermolecular: zig-zag chains in HF &
+\footnotesize (b) intramolecular: 2-nitrophenol (\emph{o}-nitrophenol)
+\end{tabular}

@@ -1,10 +1,12 @@
-% fig:elec-1-2-hydride: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=2.0em}
-\schemestart
-\chemfig{H_3C-C(-[2]CH_3)(-[@{hb}6]H)-@{cp}CH^{+}-CH_3}
-\chemmove{\draw[curly](hb)..controls +(0:7mm) and +(-90:7mm)..(cp.south);}
-\arrow{->[\scriptsize 1,2-H shift]}
-\chemfig{H_3C-C^{+}(-[2]CH_3)-CH_2-CH_3}
-\schemestop
-\par\smallskip
-\small 2$^\circ$ cation (3-methylbutan-2-yl) \hspace{3.3cm} 3$^\circ$ cation (2-methylbutan-2-yl)
+% fig:elec-1-2-hydride: a 1,2-hydride shift turns the secondary 3-methylbutan-2-yl cation into the tertiary
+% 2-methylbutan-2-yl cation; drawn inline by \figinput (chemfig)
+% The curly arrow starts at the C3-H bond and ends at the cationic C2: H moves with its bonding pair.
+\setchemfig{atom sep=2.4em}
+\begin{tabular}{@{}c@{\qquad}c@{\qquad}c@{}}
+$\vcenter{\hbox{\chemfig{H_3C-@{c3}C(-[2]CH_3)(-[@{ch}6]@{h}H)-@{c2}CH^{+}-CH_3}
+\chemmove{\draw[curly](ch)..controls +(0:9mm) and +(-90:7mm)..(c2.south);}}}$ &
+$\vcenter{\hbox{$\xrightarrow{\text{1,2-H shift}}$}}$ &
+$\vcenter{\hbox{\chemfig{H_3C-C^{+}(-[2]CH_3)-CH_2-CH_3}}}$\\[10pt]
+\small secondary (2$^\circ$) cation & & \small tertiary (3$^\circ$) cation\\
+\small 3-methylbutan-2-yl & & \small 2-methylbutan-2-yl
+\end{tabular}

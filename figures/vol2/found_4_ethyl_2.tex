@@ -1,3 +1,14 @@
-% fig:found-4-ethyl-2: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=2.4em}
-\chemfig{\color{hlblue}{\overset{1}{C}H_3}-\color{hlblue}{\overset{2}{C}H}(-[6]\color{hlamb}{CH_3})-\color{hlblue}{\overset{3}{C}H_2}-\color{hlblue}{\overset{4}{C}H}(-[6]\color{hlamb}{CH_2CH_3})-\color{hlblue}{\overset{5}{C}H_2}-\color{hlblue}{\overset{6}{C}H_3}}
+% fig:found-4-ethyl-2: 4-ethyl-2-methylhexane with the principal chain numbered; redrawn 2026-12-06 as a TikZ drawing (bonds had shrunk to hyphens; both numberings now shown)
+\begin{tikzpicture}[font=\normalsize,x=1cm,y=1cm]
+\tikzset{atm/.style={inner sep=1.5pt}, bd/.style={thick,ink}}
+\foreach \i/\t in {1/CH$_3$,2/CH,3/CH$_2$,4/CH,5/CH$_2$,6/CH$_3$}{
+  \node[atm,text=hlblue] (c\i) at ({1.45*(\i-1)},0) {\t};
+  \node[font=\scriptsize,text=hlblue] at ({1.45*(\i-1)},0.48) {\i};
+  \node[font=\scriptsize,text=ink!55] at ({1.45*(\i-1)},0.85) {\the\numexpr7-\i\relax};}
+\node[atm,text=hlamb] (m) at (1.45,-1.05) {CH$_3$};
+\node[atm,text=hlamb] (e) at (4.35,-1.05) {CH$_2$CH$_3$};
+\draw[bd] (c1)--(c2) (c2)--(c3) (c3)--(c4) (c4)--(c5) (c5)--(c6) (c2)--(m) (c4)--(e);
+\node[font=\scriptsize,text=hlblue,anchor=east] at (-0.55,0.48) {left to right:};
+\node[font=\scriptsize,text=ink!55,anchor=east] at (-0.55,0.85) {right to left:};
+\node[font=\scriptsize,align=left,anchor=west] at (7.85,0.66) {\textcolor{ink!55}{\{3,5\}}\\\textcolor{hlblue}{\{2,4\}: lower, chosen}};
+\end{tikzpicture}

@@ -1,17 +1,27 @@
-% fig:basic-molarity-versus-molality: converted from the source book; cached by \tikzfig
+% fig:basic-molarity-versus-molality: making a 1 M and a 1 m solution; cached by \tikzfig
+% Reviewed 2026-12-06: the balance now has a pan and a display reading 1.000 kg (the "1.000 kg of solvent"
+% the caption describes was not shown, and the beaker floated above the balance); flask given a stopper
+% and a label for the solute; labels top-aligned.
 \begin{tikzpicture}[font=\footnotesize]
 \begin{scope}
 \fill[hlblue!18] (-0.9,0) .. controls (-1.2,0.2) and (-1.2,1.1) .. (-0.25,1.5) -- (-0.25,2.6) -- (0.25,2.6) -- (0.25,1.5) .. controls (1.2,1.1) and (1.2,0.2) .. (0.9,0) -- cycle;
 \draw[ink,thick] (-0.9,0) .. controls (-1.2,0.2) and (-1.2,1.1) .. (-0.25,1.5) -- (-0.25,3.1) (0.25,3.1) -- (0.25,1.5) .. controls (1.2,1.1) and (1.2,0.2) .. (0.9,0) -- (-0.9,0);
-\draw[hlred,thick] (-0.3,2.6)--(0.3,2.6); \node[hlred,right,font=\scriptsize] at (0.35,2.6){mark: 1.000 L};
+\fill[ink!45] (-0.3,3.1) rectangle (0.3,3.35);
+\draw[hlred,thick] (-0.3,2.6)--(0.3,2.6); \node[hlred,right,font=\scriptsize] at (0.35,2.6){mark: 1.000 L of solution};
 \foreach \p in {(-0.4,0.4),(0.3,0.5),(-0.1,0.9),(0.5,0.95),(-0.5,0.85)}{\fill[hlamb] \p circle(0.07);}
-\node[align=center,below] at (0,-0.1){\textbf{1 M}: 1 mol solute,\\ topped up to 1 L of \emph{solution}};
+\fill[hlamb] (0.75,1.9) circle(0.07); \node[right,font=\scriptsize] at (0.85,1.9){solute (1 mol)};
+\node[align=center,anchor=north] at (0,-0.75){\textbf{1 M}: 1 mol of solute,\\ made up to 1 L of \emph{solution}};
 \end{scope}
-\begin{scope}[xshift=5.2cm]
-\draw[ink,thick] (-1,0)--(-1,2.2) (1,2.2)--(1,0)--(-1,0);
-\fill[hlblue!18] (-0.98,0.02) rectangle (0.98,1.7);
+\begin{scope}[xshift=5.6cm]
+% balance: base with display, pan
+\draw[ink,thick,fill=ink!8] (-1.4,-0.65) rectangle (1.4,-0.15);
+\draw[ink,fill=white] (-0.55,-0.58) rectangle (0.55,-0.22); \node[font=\scriptsize] at (0,-0.4){1.000 kg};
+\draw[ink,thick] (-1.1,-0.15) rectangle (1.1,-0.05);
+% beaker on the pan
+\draw[ink,thick] (-1,2.2)--(-1,-0.05) (1,-0.05)--(1,2.2);
+\fill[hlblue!18] (-0.98,-0.03) rectangle (0.98,1.7);
 \foreach \p in {(-0.5,0.4),(0.3,0.5),(-0.1,0.9),(0.5,1.1),(-0.6,1.2)}{\fill[hlamb] \p circle(0.07);}
-\draw[ink] (-1.4,-0.25) rectangle (1.4,-0.05); \node[font=\scriptsize] at (0,-0.4){balance};
-\node[align=center,below] at (0,-0.55){\textbf{1 m}: 1 mol solute added\\ to 1.000 kg of \emph{solvent}};
+\node[right,font=\scriptsize,align=left] at (1.05,1.2){1.000 kg of\\ water (tared)};
+\node[align=center,anchor=north] at (0,-0.75){\textbf{1 m}: 1 mol of solute added\\ to 1.000 kg of \emph{solvent}};
 \end{scope}
 \end{tikzpicture}

@@ -1,11 +1,16 @@
-% fig:hydro-stereoselective-reduction-alkynes: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=2.0em}
+% fig:hydro-stereoselective-reduction-alkynes: but-2-yne reduced to cis-but-2-ene (H2/Lindlar,
+% syn) and trans-but-2-ene (Na/liquid NH3, anti); drawn inline by \figinput (chemfig).
+% cis: both H up, both CH3 down.  trans: H up-left carbon / H down-right carbon.
+\setchemfig{atom sep=1.9em}
+\begin{tabular}{@{}c@{}}
 \schemestart
-\chemfig{H_3C-C~C-CH_3}
-\arrow(a--b){->[\scriptsize \ce{H2}, Lindlar][\scriptsize Pd/\ce{CaCO3}, quinoline]}[30,2.4]
-\chemfig{[:-30]H_3C-[:30]C(-[:90]H)=[0]C(-[:90]H)-[:-30]CH_3}
-\arrow(@a--c){->[\scriptsize Na, liq.\ \ce{NH3}][\scriptsize (dissolving metal)]}[-30,2.4]
-\chemfig{[:-30]H_3C-[:30]C(-[:90]H)=[0]C(-[:-30]H)-[:90]CH_3}
+\chemname{\chemfig{H_3C-C~C-CH_3}}{but-2-yne}
+\arrow{->[\scriptsize \ce{H2}, Lindlar catalyst][\scriptsize (Pd/\ce{CaCO3}, quinoline)]}[,3.2]
+\chemname{\chemfig{[:-30]H_3C-[:30]C(-[:90]H)=[0]C(-[:90]H)-[:-30]CH_3}}{\parbox[t]{9em}{\centering \emph{cis}-but-2-ene\\(both H added to one face)}}
+\schemestop\\[14pt]
+\schemestart
+\chemname{\chemfig{H_3C-C~C-CH_3}}{but-2-yne}
+\arrow{->[\scriptsize Na, liquid \ce{NH3}][\scriptsize (e$^-$, then H$^+$, twice)]}[,3.2]
+\chemname{\chemfig{[:-30]H_3C-[:30]C(-[:90]H)=[0]C(-[:-30]H)-[:90]CH_3}}{\parbox[t]{9em}{\centering \emph{trans}-but-2-ene\\(H added to opposite faces)}}
 \schemestop
-\par\smallskip
-\small but-2-yne \hspace{3.6cm} \emph{cis}-but-2-ene (top) \ \ \emph{trans}-but-2-ene (bottom)
+\end{tabular}

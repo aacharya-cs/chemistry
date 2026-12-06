@@ -1,11 +1,12 @@
-% fig:eqm-buffer-works-each: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\footnotesize]
-\node[draw=hlblue,fill=hlbluebg,rounded corners,minimum width=4.4cm,minimum height=1.6cm,align=center] (buf) at (0,0){large reservoirs of\\[2pt]\textbf{HA} \quad and \quad \textbf{A$^-$}};
-\node[draw=hlred,fill=hlredbg,rounded corners,align=center] (h) at (-4.6,1.2){add H$^+$};
-\node[draw=hlgreen,fill=hlgreen!10,rounded corners,align=center] (oh) at (4.6,1.2){add OH$^-$};
-\draw[->,thick,hlred] (h)--(buf.north west);
-\draw[->,thick,hlgreen] (oh)--(buf.north east);
-\node[text=hlred,align=center,font=\scriptsize] at (-4.2,-0.6){A$^-$ + H$^+$ $\to$ HA\\(base consumes acid)};
-\node[text=hlgreen,align=center,font=\scriptsize] at (4.2,-0.6){HA + OH$^-$ $\to$ A$^-$ + H$_2$O\\(acid consumes base)};
-\node[align=center,font=\scriptsize] at (0,-1.45){ratio [A$^-$]/[HA] changes only slightly $\Rightarrow$ pH $=$ p$K_a$ + log ratio barely moves};
+% fig:eqm-buffer-works-each: redrawn 2026-12-06; cached by \tikzfig
+% 1.00 L of 0.100 M CH3COOH + 0.100 M CH3COONa (pKa 4.76); add 0.010 mol H+ or OH-:
+% pH = 4.76 + log(0.090/0.110) = 4.67 ; 4.76 + log(0.110/0.090) = 4.85.
+\begin{tikzpicture}[font=\scriptsize,>=Stealth]
+\tikzset{st/.style={draw,rounded corners,align=center,minimum width=3.3cm,minimum height=1.55cm}}
+\node[st,draw=hlblue,fill=hlbluebg] (buf) at (0,0){\footnotesize buffer\\[2pt]HA $0.100$ mol\quad A$^-$ $0.100$ mol\\[1pt]ratio $1.00$, \ pH $4.76$};
+\node[st,draw=hlred,fill=hlredbg] (ac) at (-4.7,-2.3){HA $0.110$ mol\quad A$^-$ $0.090$ mol\\[1pt]ratio $0.82$, \ pH $4.67$};
+\node[st,draw=hlgreen,fill=hlgreenbg] (ba) at (4.7,-2.3){HA $0.090$ mol\quad A$^-$ $0.110$ mol\\[1pt]ratio $1.22$, \ pH $4.85$};
+\draw[->,thick,hlred] (buf.west) -| node[pos=0.25,above,align=center]{add $0.010$ mol H$^+$\\A$^-$ + H$^+$ $\to$ HA} (ac.north);
+\draw[->,thick,hlgreen] (buf.east) -| node[pos=0.25,above,align=center]{add $0.010$ mol OH$^-$\\HA + OH$^-$ $\to$ A$^-$ + H$_2$O} (ba.north);
+\node[align=center] at (0,-2.3){the same acid or base in\\$1$ L of pure water: pH $7\to2$ or $7\to12$};
 \end{tikzpicture}

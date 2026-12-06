@@ -1,12 +1,24 @@
-% fig:elec-enthalpies-hydrogenation-kj: converted from the source book; cached by \tikzfig
+% fig:elec-enthalpies-hydrogenation-kj: enthalpy levels for the hydrogenation of cyclohexene, benzene and
+% a hypothetical cyclohexatriene, all relative to cyclohexane; cached by \tikzfig
+% Values: cyclohexene -120, expected triene 3 x (-120) = -360, benzene -208; difference 152 kJ/mol.
 \begin{tikzpicture}[font=\footnotesize,y=0.011cm]
-\draw[->,thick,ink] (0,-20)--(0,420) node[above]{energy};
-\draw[very thick,hlgrey] (0.6,360)--(2.8,360) node[right,align=left]{"cyclohexatriene" + 3H$_2$\\(hypothetical)};
-\draw[very thick,hlblue] (0.6,208)--(2.8,208) node[right]{benzene + 3H$_2$};
-\draw[very thick,hlteal] (4.8,120)--(7.0,120) node[right]{cyclohexene + H$_2$};
-\draw[very thick,ink] (0.6,0)--(7.0,0) node[right]{cyclohexane};
-\draw[<->,hlgrey,thick] (1.2,360)--(1.2,0) node[pos=0.25,left]{$-360$ (expected)};
-\draw[<->,hlblue,thick] (2.3,208)--(2.3,0) node[pos=0.5,right]{$-208$ (measured)};
-\draw[<->,hlteal,thick] (5.9,120)--(5.9,0) node[midway,right]{$-120$};
-\draw[<->,hlred,very thick] (3.3,360)--(3.3,208) node[midway,right,text=hlred,align=left]{resonance energy\\$\approx 150$ kJ mol$^{-1}$};
+\draw[->,thick,ink] (0,-15)--(0,430) node[above]{enthalpy};
+% levels (labels sit above their lines, at the left end)
+\draw[very thick,hlgrey] (0.4,360)--(4.0,360);
+\node[anchor=south west,text=hlgrey,inner sep=2pt] at (0.4,360){``cyclohexatriene'' $+$ 3H$_2$ (hypothetical)};
+\draw[very thick,hlblue] (0.4,208)--(4.0,208);
+\node[anchor=south west,text=hlblue,inner sep=2pt] at (0.4,208){benzene $+$ 3H$_2$};
+\draw[very thick,hlteal] (6.2,120)--(8.6,120);
+\node[anchor=south west,text=hlteal,inner sep=2pt] at (6.2,120){cyclohexene $+$ H$_2$};
+\draw[very thick,ink] (0.4,0)--(8.6,0);
+\node[anchor=north east,inner sep=2pt] at (8.6,0){cyclohexane};
+% enthalpy changes
+\draw[->,hlgrey,thick] (2.2,360)--(2.2,4);
+\node[anchor=east,text=hlgrey,align=right] at (2.15,130){$-360$\\(expected,\\$3\times(-120)$)};
+\draw[->,hlblue,thick] (3.4,208)--(3.4,4);
+\node[anchor=east,text=hlblue,align=right] at (3.35,80){$-208$\\(measured)};
+\draw[->,hlteal,thick] (7.4,120)--(7.4,4);
+\node[anchor=west,text=hlteal] at (7.45,60){$-120$};
+\draw[<->,hlred,very thick] (4.3,360)--(4.3,208);
+\node[anchor=west,text=hlred,align=left] at (4.4,284){resonance energy\\$360-208\approx150$ kJ mol$^{-1}$};
 \end{tikzpicture}

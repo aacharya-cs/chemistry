@@ -1,18 +1,21 @@
-% fig:elec-two-ways-bond: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=2.2em}
-\begin{tabular}{c}
+% fig:elec-two-ways-bond: homolysis (two fish-hooks) and heterolysis (one curly arrow); drawn inline by \figinput (chemfig)
+% Homolysis: each fish-hook starts at the middle of the Cl-Cl bond and ends on one Cl.
+% Heterolysis: the curly arrow starts at the middle of the C-Br bond and ends on Br.
+\setchemfig{atom sep=2.4em}
+\begin{tabular}{@{}c@{}}
 \schemestart
-\chemfig{@{c1}Cl-[@{h1}]@{c2}Cl}
-\chemmove{\draw[fishhook](h1)..controls +(120:7mm) and +(70:5mm)..(c1.north); \draw[fishhook](h1)..controls +(60:7mm) and +(110:5mm)..(c2.north);}
-\arrow{->[\scriptsize UV light]}
-\chemfig{Cl^{\bullet}}\+\chemfig{Cl^{\bullet}}
-\schemestop
-\quad homolysis: two radicals\\[18pt]
+\chemfig{@{c1}\charge{90=\:,180=\:,270=\:}{Cl}-[@{h1},1.5]@{c2}\charge{90=\:,0=\:,270=\:}{Cl}}
+\chemmove{\draw[fishhook](h1)..controls +(105:8mm) and +(70:7mm)..(c1.north);
+          \draw[fishhook](h1)..controls +(75:8mm) and +(110:7mm)..(c2.north);}
+\arrow{->[\footnotesize heat or][\footnotesize UV light]}[,1.3]
+\chemfig{\charge{90=\:,180=\:,270=\:,0=\.}{Cl}}\+\chemfig{\charge{90=\:,0=\:,270=\:,180=\.}{Cl}}
+\schemestop\\[2pt]
+\small\emph{homolysis}: one electron goes to each atom, giving two radicals\\[16pt]
 \schemestart
-\chemfig{H_3C-C(-[2]CH_3)(-[6]CH_3)-[@{h2}]@{br}Br}
-\chemmove{\draw[curly](h2)..controls +(90:8mm) and +(90:8mm)..(br.north);}
-\arrow{->[\scriptsize polar solvent]}
-\chemfig{H_3C-C^{+}(-[2]CH_3)-CH_3}\+\chemfig{Br^{-}}
-\schemestop
-\quad heterolysis: two ions
+\chemfig{H_3C-C(-[2]CH_3)(-[6]CH_3)-[@{h2},1.3]@{br}\charge{90=\:,0=\:,270=\:}{Br}}
+\chemmove{\draw[curly](h2)..controls +(-90:8mm) and +(-110:8mm)..(br.south);}
+\arrow{->[\footnotesize polar][\footnotesize solvent]}[,1.3]
+\chemfig{H_3C-C^{+}(-[2]CH_3)-CH_3}\+\chemfig{\charge{90=\:,0=\:,270=\:,180=\:,45:5pt=$\scriptstyle-$}{Br}}
+\schemestop\\[2pt]
+\small\emph{heterolysis}: both electrons go to the more electronegative Br, giving two ions
 \end{tabular}

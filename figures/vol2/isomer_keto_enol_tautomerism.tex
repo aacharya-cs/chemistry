@@ -1,9 +1,12 @@
-% fig:isomer-keto-enol-tautomerism: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:isomer-keto-enol-tautomerism: keto and enol tautomers of propanone; drawn inline by \figinput (chemfig)
 \setchemfig{atom sep=2.1em}
-\schemestart
-\chemfig{H_3C-C(=[2]O)-C(-[2]\color{hlred}{H})(-[6]H)-H}
-\arrow{<=>[\scriptsize acid or base]}
-\chemfig{H_3C-C(-[2]O-[0]\color{hlred}{H})=C(-[2]H)-[0]H}
-\schemestop
-\par\smallskip
-\small keto form (propanone), $>99.99\%$ \hspace{3.5cm} enol form (prop-1-en-2-ol)
+\begin{tabular}{ccc}
+$\vcenter{\hbox{\chemfig{H_3C-[:30]C(=[:90]O)-[:-30]C(-[:-120]H)(-[:-60]H)-[:30]\textcolor{hlred}{H}}}}$ &
+$\vcenter{\hbox{\begin{tikzpicture}[font=\scriptsize]
+  \draw[thick,-{Straight Barb[left]}] (0,0.06)--(1.6,0.06) node[midway,above=1pt]{acid or base};
+  \draw[thick,-{Straight Barb[left]}] (1.6,-0.06)--(0,-0.06);
+  \end{tikzpicture}}}$ &
+$\vcenter{\hbox{\chemfig{H_3C-[:30]C(-[:90]O-[:150]\textcolor{hlred}{H})=[:-30]C(-[:30]H)-[:-90]H}}}$\\[4pt]
+\small keto form (propanone) & & \small enol form (prop-1-en-2-ol)\\
+\footnotesize more than 99.9999\% & & \footnotesize a few molecules in $10^9$
+\end{tabular}

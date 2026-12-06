@@ -1,23 +1,38 @@
-% fig:bond-lone-pairs-squeeze: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:bond-lone-pairs-squeeze: CH4, NH3, H2O drawn in 3D (wedge = towards viewer, dashed = away), lone pairs shaded; \figinput (macros with parameters)
 \begin{tikzpicture}[font=\footnotesize]
-\def\lp#1#2{\fill[hlamb!35,rotate around={#2:#1}] ($#1+(0,0.5)$) ellipse[x radius=0.22,y radius=0.38]; \fill[hlamb] ($#1+(#2+90:0.45)+(#2+180:0.06)$) circle(1.2pt); \fill[hlamb] ($#1+(#2+90:0.45)+(#2:0.06)$) circle(1.2pt);}
+\def\wedgebond#1#2{\fill[cInk] (#1) -- ($(#2)!2.4pt!90:(#1)$) -- ($(#2)!2.4pt!-90:(#1)$) -- cycle;}
+\def\hashbond#1#2{\draw[cInk,line width=0.9pt,dash pattern=on 1.6pt off 1.4pt] (#1) -- (#2);}
+\def\plainbond#1#2{\draw[cInk,line width=0.9pt] (#1) -- (#2);}
+\def\lobe#1#2{\begin{scope}[shift={(#1)},rotate=#2-90]
+  \fill[cAmber!45,draw=cAcc!80,line width=0.4pt] (0,0.52) ellipse[x radius=0.22,y radius=0.36];
+  \fill[cAcc] (-0.07,0.6) circle(1.3pt); \fill[cAcc] (0.07,0.6) circle(1.3pt);\end{scope}}
+\def\atom#1#2#3{\node[circle,fill=#3,inner sep=1.2pt,minimum size=13pt,font=\scriptsize] at (#1) {#2};}
+% ---- CH4
 \begin{scope}
-\node[circle,fill=ink!70,text=white,inner sep=1.5pt] (c) at (0,0){C};
-\foreach \a in {90,210,330}{\draw[thick] (c)--(\a:0.95); \node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] at (\a:1.1){H};}
-\draw[thick,dashed] (c)--(0,-0.45); \node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] at (0.15,-0.55){H};
-\node at (0,-1.6){CH$_4$: $109.5^\circ$}; \node[text=hlgrey,font=\scriptsize] at (0,-2.0){0 lone pairs};
+\coordinate (X) at (0,0); \coordinate (A) at (0,1.15); \coordinate (B) at (-1.05,-0.42);
+\coordinate (C) at (0.42,-0.85); \coordinate (D) at (1.0,-0.2);
+\plainbond{X}{A}\plainbond{X}{B}\wedgebond{X}{C}\hashbond{X}{D}
+\pic[draw=cCrim,thin line,angle radius=5.5mm,"$109.5^\circ$",angle eccentricity=2.1,font=\scriptsize,text=cCrim] {angle=A--X--B};
+\atom{X}{C}{cGrey!70}\atom{A}{H}{cPrim!18}\atom{B}{H}{cPrim!18}\atom{C}{H}{cPrim!18}\atom{D}{H}{cPrim!18}
+\node at (0,-1.55){CH$_4$: $109.5^\circ$}; \node[text=cSteel] at (0,-1.95){0 lone pairs};
 \end{scope}
-\begin{scope}[xshift=4cm]
-\node[circle,fill=hlblue!70,text=white,inner sep=1.5pt] (n) at (0,0){N};
-\fill[hlamb!35] (0,0.62) ellipse[x radius=0.24,y radius=0.36]; \fill[hlamb] (-0.07,0.7) circle(1.3pt); \fill[hlamb] (0.07,0.7) circle(1.3pt);
-\foreach \a in {200,270,340}{\draw[thick] (n)--(\a:0.95); \node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] at (\a:1.12){H};}
-\node at (0,-1.6){NH$_3$: $107^\circ$}; \node[text=hlgrey,font=\scriptsize] at (0,-2.0){1 lone pair};
+% ---- NH3
+\begin{scope}[xshift=4.3cm]
+\coordinate (X) at (0,0); \coordinate (B) at (-1.05,-0.42);
+\coordinate (C) at (0.42,-0.85); \coordinate (D) at (1.0,-0.2);
+\lobe{X}{90}
+\plainbond{X}{B}\wedgebond{X}{C}\hashbond{X}{D}
+\pic[draw=cCrim,thin line,angle radius=5.5mm,"$107^\circ$",angle eccentricity=1.9,font=\scriptsize,text=cCrim] {angle=B--X--C};
+\atom{X}{N}{cPrim!35}\atom{B}{H}{cPrim!18}\atom{C}{H}{cPrim!18}\atom{D}{H}{cPrim!18}
+\node at (0,-1.55){NH$_3$: $107^\circ$}; \node[text=cSteel] at (0,-1.95){1 lone pair};
 \end{scope}
-\begin{scope}[xshift=8cm]
-\node[circle,fill=hlred!75,text=white,inner sep=1.5pt] (o) at (0,0){O};
-\foreach \a in {60,120}{\fill[hlamb!35,rotate=\a-90] (0,0.62) ellipse[x radius=0.22,y radius=0.34];}
-\fill[hlamb] (60:0.66) circle(1.3pt); \fill[hlamb] (120:0.66) circle(1.3pt);
-\foreach \a in {232,308}{\draw[thick] (o)--(\a:0.95); \node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] at (\a:1.12){H};}
-\node at (0,-1.6){H$_2$O: $104.5^\circ$}; \node[text=hlgrey,font=\scriptsize] at (0,-2.0){2 lone pairs};
+% ---- H2O
+\begin{scope}[xshift=8.6cm]
+\coordinate (X) at (0,0); \coordinate (B) at (-0.8,-0.68); \coordinate (C) at (0.8,-0.68);
+\lobe{X}{125}\lobe{X}{55}
+\plainbond{X}{B}\plainbond{X}{C}
+\pic[draw=cCrim,thin line,angle radius=5.5mm,"$104.5^\circ$",angle eccentricity=1.9,font=\scriptsize,text=cCrim] {angle=B--X--C};
+\atom{X}{O}{cCrim!30}\atom{B}{H}{cPrim!18}\atom{C}{H}{cPrim!18}
+\node at (0,-1.55){H$_2$O: $104.5^\circ$}; \node[text=cSteel] at (0,-1.95){2 lone pairs};
 \end{scope}
 \end{tikzpicture}

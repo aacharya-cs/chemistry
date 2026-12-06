@@ -1,14 +1,16 @@
-% fig:gas-vapour-pressure-versus: converted from the source book; cached by \tikzfig
+% fig:gas-vapour-pressure-versus: data from the source's Antoine-equation table (figure_scripts/data/vp.txt); labels moved off the curves, boiling points marked in the review pass; cached by \tikzfig
 \begin{tikzpicture}
-\begin{axis}[width=10cm,height=5.6cm,xlabel={temperature / $^\circ$C},ylabel={vapour pressure / mmHg},xmin=0,xmax=110,ymin=0,ymax=1000,ytick={0,200,400,600,760,1000}]
+\begin{axis}[width=10cm,height=6cm,xlabel={temperature / $^\circ$C},ylabel={vapour pressure / mmHg},xmin=0,xmax=110,ymin=0,ymax=1000,ytick={0,200,400,600,760,1000},xtick={0,20,40,60,80,100},
+  extra x ticks={34.6,78.3},extra x tick labels={34.6,78.3},extra x tick style={tick label style={yshift=-9pt,font=\scriptsize\itshape}},
+  xlabel style={yshift=-6pt},clip=false]
 \addplot[hlred,very thick,smooth] coordinates {(0,186.1) (5,233.9) (10,291.4) (15,359.6) (20,440.1) (25,534.3) (30,643.8) (35,770.4) (40,915.6)};
 \addplot[hlamb,very thick,smooth] coordinates {(0,11.8) (5,16.7) (10,23.3) (15,32.1) (20,43.7) (25,58.8) (30,78.1) (35,102.7) (40,133.7) (45,172.4) (50,220.3) (55,279.1) (60,350.7) (65,437.2) (70,541.2) (75,665.2) (80,812.2) (85,985.4)};
 \addplot[hlblue,very thick,smooth] coordinates {(0,4.5) (5,6.5) (10,9.2) (15,12.7) (20,17.5) (25,23.7) (30,31.7) (35,42.1) (40,55.2) (45,71.7) (50,92.3) (55,117.8) (60,149.0) (65,187.1) (70,233.2) (75,288.5) (80,354.5) (85,432.9) (90,525.3) (95,633.6) (100,760.1) (105,906.9)};
 \addplot[ink,dashed] coordinates {(0,760) (110,760)};
-\node[font=\scriptsize,anchor=south west] at (axis cs:1,765){external pressure 1 atm};
-\foreach \t/\c in {34.6/hlred,78.3/hlamb,100.0/hlblue}{\edef\temp{\noexpand\draw[\c,densely dotted] (axis cs:\t,0)--(axis cs:\t,760);}\temp}
-\node[hlred,font=\scriptsize] at (axis cs:28,900){diethyl ether};
-\node[hlamb,font=\scriptsize] at (axis cs:66,880){ethanol};
-\node[hlblue,font=\scriptsize] at (axis cs:92,520){water};
+\node[font=\scriptsize,anchor=west,align=left] at (axis cs:111,760){1 atm\\(760 mmHg)};
+\foreach \t/\c in {34.6/hlred,78.3/hlamb,100.0/hlblue}{\edef\temp{\noexpand\draw[\c,densely dotted] (axis cs:\t,0)--(axis cs:\t,760); \noexpand\fill[\c] (axis cs:\t,760) circle (1.6pt);}\temp}
+\node[hlred,font=\scriptsize,anchor=east] at (axis cs:23,600){diethyl ether};
+\node[hlamb,font=\scriptsize,anchor=east] at (axis cs:61,480){ethanol};
+\node[hlblue,font=\scriptsize,anchor=west] at (axis cs:93,430){water};
 \end{axis}
 \end{tikzpicture}

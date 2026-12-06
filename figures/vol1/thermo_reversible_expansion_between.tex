@@ -1,11 +1,17 @@
-% fig:thermo-reversible-expansion-between: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[x=2.1cm,y=1.25cm,>=Stealth,font=\footnotesize]
- \draw[->,ink] (0.7,0)--(3.5,0) node[right]{$V$};
- \draw[->,ink] (0.7,0)--(0.7,3.5) node[above]{$P$};
- \draw[hlblue,thick,samples=80,domain=1:3] plot(\x,{3/\x});
- \draw[hlred,thick,samples=80,domain=1:3] plot(\x,{3/(\x^1.667)});
- \draw[ink,dashed](1,0)--(1,3); \draw[ink,dashed](3,0)--(3,1);
- \node[hlblue,right] at (2.15,1.5){isothermal};
- \node[hlred,right] at (2.15,0.42){adiabatic};
- \node[below] at (1,0){$V_1$}; \node[below] at (3,0){$V_2$};
+% fig:thermo-reversible-expansion-between: reversible isothermal versus reversible adiabatic expansion; cached by \tikzfig
+\begin{tikzpicture}[x=2.1cm,y=1.25cm,font=\small,>=bookhead]
+% work areas: light = isothermal only, dark = adiabatic (common to both)
+\fill[cPlum!13] (1,0) -- plot[domain=1:3,samples=80] (\x,{3/\x}) -- (3,0) -- cycle;
+\fill[cPlum!35] (1,0) -- plot[domain=1:3,samples=80] (\x,{3/(\x^1.6667)}) -- (3,0) -- cycle;
+\draw[->,outline] (0.7,0)--(3.5,0) node[right]{$V$};
+\draw[->,outline] (0.7,0)--(0.7,3.5) node[above]{$p$};
+\draw[curve,cPrim,samples=80,domain=1:3] plot(\x,{3/\x});
+\draw[curve,cTeal,samples=80,domain=1:3] plot(\x,{3/(\x^1.6667)});
+\draw[guide](1,0)--(1,3); \draw[guide](3,0)--(3,1);
+\node[dot] at (1,3){}; \node[right] at (1.03,3.05){$(V_1,p_1)$, start of both};
+\node[cPrim,anchor=west] at (2.3,1.62){isothermal, $pV=$ const};
+\node[cTeal,anchor=west] at (3.02,0.16){adiabatic,};
+\node[cTeal,anchor=west] at (3.02,0.46){$pV^{\gamma}=$ const};
+\node[below] at (1,0){$V_1$}; \node[below] at (3,0){$V_2$};
+\node[align=center,font=\footnotesize] at (1.95,0.3){work, adiabatic};
 \end{tikzpicture}

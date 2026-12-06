@@ -1,5 +1,6 @@
 % Volume II, Chapter 8: Aldehydes and Ketones
-% Converted from the Organic Chemistry source by tools/convert/md2tex.py
+% Converted from the Organic Chemistry source by tools/convert/md2tex.py; reviewed and upgraded 2026-12-06
+% (review log: reviews/vol2-ch08.md)
 \ncertchapter{8}{Aldehydes and Ketones}\chlabel{ch:carbonyl}
 
 The smell of vanilla is an aldehyde, vanillin; so is the scent of cinnamon (cinnamaldehyde) and of bitter
@@ -11,26 +12,151 @@ electrophilic, so nucleophiles add to it; the hydrogens next to it are unusually
 become a nucleophile itself. Between these two personalities lie most of the carbon--carbon bond-forming
 reactions in organic synthesis.
 
+\begin{motivbox}{What this chapter does, and what it builds on}
+The chapter is built on one bond. It starts with the structure of the C=O group: sp\(^2\) hybridisation and
+the \(\pi\) bond from \chref{ch:bonding}, and the electronegativity difference and bond polarity from the same
+chapter, which together make the carbonyl carbon electron-poor. Naming follows the rules of
+\chref{ch:orgfound}. Aldehydes and ketones are made mostly by oxidising the alcohols of \chref{ch:alcohols}
+and by reactions of the hydrocarbons of \chref{ch:hydrocarbons}. The second part is the central reaction,
+\textbf{nucleophilic addition}: it uses the nucleophiles and electrophiles, the inductive and resonance
+effects and the energy arguments of \chref{ch:electronic}, and the acid--base and equilibrium ideas of
+\chref{ch:equilibrium} (why a trace of base speeds up the addition of HCN; why imines form fastest near pH 4).
+The third part treats reduction and oxidation, and here the oxidation numbers of \chref{ch:redox} explain why
+aldehydes are oxidised so easily and ketones are not, and what Tollens' and Fehling's reagents actually do.
+The fourth part turns to the hydrogens on the carbon next to C=O: their acidity (the carbanion and resonance
+ideas of \chref{ch:electronic}, the keto--enol tautomerism of \chref{ch:isomerism}) gives the haloform and
+aldol reactions, and the absence of such a hydrogen gives the Cannizzaro reaction. What comes next uses
+almost all of it: carboxylic acids and their derivatives (\chref{ch:acids}) are carbonyl compounds whose
+reactions are nucleophilic addition followed by loss of a leaving group; amines (\chref{ch:amines}) are made by
+reducing the imines and nitriles met here; and the sugars of \chref{ch:biomolecules} are polyhydroxy
+aldehydes and ketones whose ring forms are the hemiacetals of this chapter.
+\end{motivbox}
+
 \section{The Carbonyl Group and Its Preparation}\label{sec:carbonyl-part-carbonyl-group-preparation}
+
+Every reaction in this chapter follows from the shape and the charge distribution of the C=O group, so we
+begin there, then learn to name the compounds and make them.
 
 \subsection{Structure of the carbonyl group}\label{sec:carbonyl-structure-carbonyl-group}
 
-In a carbonyl group, carbon and oxygen are both sp\(^2\) hybridised; the carbon forms three σ bonds in a
-plane at about 120°, and a π bond to oxygen formed from the two unhybridised \(p\) orbitals. Oxygen is much
-more electronegative than carbon, so both bonds are polarised, the π bond especially: the carbonyl is a
-resonance hybrid of a neutral structure and a dipolar one with positive charge on carbon.
+An alkene and a carbonyl compound both contain a double bond, one \(\sigma\) and one \(\pi\), yet they behave
+in opposite ways. Ethene adds bromine and HBr, reagents that seek electrons (electrophiles,
+\chref{ch:hydrocarbons}); propanone ignores bromine water but adds cyanide ion and hydride ion, reagents that
+bring electrons (nucleophiles). The difference lies in the oxygen atom.
+
+\textbf{Hybridisation and shape.} The carbonyl carbon forms three \(\sigma\) bonds (to the two groups R and
+R\('\) and to oxygen) and is sp\(^2\) hybridised, so those three bonds lie in one plane at about 120° to one
+another (\chref{ch:bonding}, Section~\ref{sec:bond-pi-bond} for the \(\sigma\) and \(\pi\) bonds). The
+remaining unhybridised \(2p\) orbital on carbon stands perpendicular to that plane. Oxygen is also described
+as sp\(^2\): one sp\(^2\) orbital forms the \(\sigma\) bond to carbon, the other two hold its two lone pairs in
+the molecular plane, and its own unhybridised \(2p\) orbital lies parallel to carbon's. The two \(p\) orbitals
+overlap sideways, above and below the plane, to form the \(\pi\) bond
+(Figure~\ref{fig:carbonyl-orbital-picture}). The whole group, the carbonyl carbon and the three atoms bonded
+to it, is therefore \textbf{flat (trigonal planar)}. The C=O bond in propanone is 121 pm long, much shorter
+than the C--O single bond of an alcohol (143 pm), as a double bond should be.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{carbonyl_orbital_picture}
+\figcaption{fig:carbonyl-orbital-picture}{Bonding in the carbonyl group. The carbon, the oxygen and the two atoms attached to carbon lie in one plane (shaded), with angles near 120°. The \(\pi\) bond is formed by sideways overlap of the two \(p\) orbitals above and below that plane. Notice that the \(\pi\) electron cloud is drawn larger on oxygen: oxygen is more electronegative and holds the \(\pi\) pair more tightly, which leaves carbon electron-poor. The two lone pairs of oxygen lie in the plane and play no part in the \(\pi\) bond.}
+\end{figure}
+
+\textbf{Polarity.} Oxygen (electronegativity 3.5 on the Pauling scale) is much more electronegative than
+carbon (2.5), so both bonds of C=O are polarised towards oxygen (\chref{ch:bonding},
+Section~\ref{sec:bond-bond-polarity}). The \(\pi\) bond is affected most, because its electrons are held
+further from the nuclei, in a more diffuse cloud that is easily pulled. In the language of resonance
+(\chref{ch:electronic}), the carbonyl group is a hybrid of a neutral structure and a dipolar one in which the
+\(\pi\) pair has moved entirely onto oxygen, leaving carbon with only six electrons and a positive charge
+(Figure~\ref{fig:carbonyl-carbonyl-group-resonance}). The neutral structure is the major contributor (every
+atom has an octet and there is no charge separation), but the dipolar one contributes enough to give the
+group a large dipole moment: 2.9 D for propanone, against about 0.3 D for propene, which has a C=C in place of
+C=O.
 
 \begin{figure}[htbp]
 \centering
 \figinput{carbonyl_carbonyl_group_resonance}
-\figcaption{fig:carbonyl-carbonyl-group-resonance}{The carbonyl group is a resonance hybrid. The partial positive charge on carbon makes it the target of nucleophiles; the partial negative charge on oxygen makes it the target of protons and Lewis acids.}
+\figcaption{fig:carbonyl-carbonyl-group-resonance}{The carbonyl group as a resonance hybrid. The curly arrow moves the \(\pi\) pair onto oxygen to give the dipolar structure, in which carbon has only six electrons. The real molecule (right) lies between the two: carbon carries a partial positive charge (\(\delta+\)) and is the target of nucleophiles; oxygen carries a partial negative charge (\(\delta-\)) and two lone pairs, and is the site that protons and Lewis acids attack.}
 \end{figure}
 
-In an \textbf{aldehyde} at least one of the groups on the carbonyl carbon is hydrogen (RCHO, and HCHO
-itself); in a \textbf{ketone} both are carbon groups (\(\mathrm{RCOR'}\)). Their names end in \emph{-al} and
-\emph{-one} (\chref{ch:orgfound}).
+\begin{ideabox}{Two ends, two roles}
+The carbonyl group has an electron-poor end and an electron-rich end. \textbf{Carbon} is the electrophilic
+site: a nucleophile bonds to carbon and the \(\pi\) pair is pushed onto oxygen. \textbf{Oxygen} is the basic
+site: a proton or a Lewis acid binds there, which makes carbon even more electron-poor. Every reaction of
+this chapter uses one end or the other, or both, and the hydrogens on the carbon next door (the
+\(\alpha\)-hydrogens of Section~\ref{sec:carbonyl-acidity-hydrogens}) are acidic for the same reason.
+\end{ideabox}
+
+\begin{misconception}
+``A C=O bond is a double bond like C=C, so aldehydes and ketones should decolourise bromine water and add HBr
+the way alkenes do.'' The electron-rich \(\pi\) bond of an alkene invites electrophiles; the \(\pi\) bond of
+C=O is pulled so far towards oxygen that carbon is electron-poor and attracts \emph{nucleophiles} instead. That
+is why bromine water is a test for C=C and not for C=O, and why the typical carbonyl reaction is nucleophilic
+addition, not electrophilic addition.
+\end{misconception}
+
+\begin{defbox}{Aldehyde and ketone}
+An \textbf{aldehyde} has at least one hydrogen on the carbonyl carbon: RCHO, written with the --CHO group at
+the end of a chain (R may be alkyl or aryl; in methanal, HCHO, both groups are hydrogen). A \textbf{ketone} has
+two carbon groups on the carbonyl carbon: \(\mathrm{RCOR'}\), with the C=O inside the chain. Because the
+aldehyde carbon carries an H, it can be oxidised further without breaking a C--C bond; a ketone cannot. That
+one difference runs through the whole chapter.
+\end{defbox}
+
+\subsection{Naming aldehydes and ketones}\label{sec:carbonyl-naming}
+
+The IUPAC rules of \chref{ch:orgfound} apply. For an \textbf{aldehyde}, take the longest chain that contains
+the --CHO carbon, number it from that carbon (it is always C1, so no locant is written for it), and replace the
+final \emph{-e} of the alkane by \emph{-al}: \(\mathrm{CH_3CH_2CHO}\) is propanal. When --CHO is attached to a
+ring, the suffix \emph{-carbaldehyde} is added to the name of the ring (cyclohexanecarbaldehyde); the parent
+aromatic aldehyde \(\mathrm{C_6H_5CHO}\) keeps its accepted name, benzaldehyde. For a \textbf{ketone}, replace
+\emph{-e} by \emph{-one} and give the carbonyl carbon the lowest possible locant:
+\(\mathrm{CH_3COCH_2CH_2CH_3}\) is pentan-2-one. The common names of
+Table~\ref{tab:carbonyl-common-names} are still used in laboratories and examinations; aldehydes take theirs
+from the corresponding acids (formic acid, formaldehyde), and ketones are often named by their two alkyl
+groups followed by the word ketone.
+
+\begin{tablebox}{Common and IUPAC names of important carbonyl compounds}
+\centering
+\begin{tabular}{@{}lll@{}}\toprule
+Formula & Common name & IUPAC name \\
+\midrule
+HCHO & formaldehyde & methanal \\
+\(\mathrm{CH_3CHO}\) & acetaldehyde & ethanal \\
+\(\mathrm{CH_3CH_2CHO}\) & propionaldehyde & propanal \\
+\(\mathrm{(CH_3)_2CHCHO}\) & isobutyraldehyde & 2-methylpropanal \\
+\(\mathrm{C_6H_5CHO}\) & benzaldehyde & benzenecarbaldehyde (benzaldehyde) \\
+\(\mathrm{CH_3COCH_3}\) & acetone, dimethyl ketone & propanone \\
+\(\mathrm{CH_3COCH_2CH_3}\) & ethyl methyl ketone & butanone \\
+\(\mathrm{C_6H_5COCH_3}\) & acetophenone, methyl phenyl ketone & 1-phenylethan-1-one \\
+\(\mathrm{C_6H_5COC_6H_5}\) & benzophenone, diphenyl ketone & diphenylmethanone \\
+\bottomrule
+\end{tabular}\label{tab:carbonyl-common-names}
+\end{tablebox}
+
+\begin{exbox}{Naming carbonyl compounds}\label{ex:carbonyl-naming}
+Name (a) \(\mathrm{CH_3CH(CH_3)CH_2CHO}\); (b) \(\mathrm{CH_3CH_2COCH(CH_3)_2}\); (c)
+\(\mathrm{CH_2{=}CHCHO}\); (d) \(\mathrm{OHC{-}CH_2CH_2{-}CHO}\).
+
+\emph{Method.} Find the longest chain that contains the carbonyl carbon(s); number so that the carbonyl gets
+the lowest locant (an aldehyde carbon is always C1); name substituents in alphabetical order.
+
+(a) Four carbons in the chain from the CHO carbon: C1 is CHO, the methyl is on C3. \textbf{3-Methylbutanal}.
+(b) Five carbons; numbering from the right puts C=O at C3, from the left also at C3, so the tie is broken by
+the substituent: numbering from the isopropyl end gives the methyl locant 2. \textbf{2-Methylpentan-3-one}.
+(c) Three carbons with a C=C: \textbf{prop-2-enal} (acrolein); the CHO carbon is C1, so the double bond starts
+at C2. (d) A four-carbon chain with CHO at both ends: \textbf{butanedial} (the final \emph{e} of butane is
+kept before a suffix beginning with a consonant).
+\end{exbox}
 
 \subsection{Preparation of aldehydes and ketones}\label{sec:carbonyl-preparation-aldehydes-ketones}
+
+A carbonyl carbon sits at an intermediate oxidation level, between an alcohol and a carboxylic acid, so there
+are two natural routes to it: \emph{oxidise} something lower (an alcohol, or the C--H of a methyl group on a
+benzene ring), or \emph{reduce} something higher (an acyl chloride, a nitrile, an ester). Both routes face the
+same difficulty: an aldehyde is easily oxidised further to the acid and easily reduced further to the
+alcohol, so the reagent must be chosen to stop at the right level. Ketones are less troublesome in this
+respect, because they resist further oxidation. Ozonolysis, hydration of alkynes and Friedel--Crafts
+acylation build the C=O directly.
 
 \begin{reactionbox}{General preparations}
 
@@ -38,23 +164,32 @@ itself); in a \textbf{ketone} both are carbon groups (\(\mathrm{RCOR'}\)). Their
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Oxidation of alcohols}: 1° → aldehyde (PCC, or Cu at 573 K); 2° → ketone
-  (\(\mathrm{K_2Cr_2O_7/H^+}\), Cu at 573 K) (\chref{ch:alcohols}).
+  \textbf{Oxidation of alcohols}: 1° → aldehyde (PCC in dichloromethane, or Cu at 573 K, which removes
+  \(\mathrm{H_2}\)); 2° → ketone (\(\mathrm{K_2Cr_2O_7/H^+}\), or Cu at 573 K) (\chref{ch:alcohols}). With
+  acidified dichromate a primary alcohol is oxidised past the aldehyde to the acid unless the aldehyde
+  (which boils lower, having no O--H hydrogen bonding) is distilled out as it forms; PCC, used without water,
+  stops cleanly at the aldehyde.
 \item
   \textbf{Ozonolysis of alkenes} (\chref{ch:hydrocarbons}) and \textbf{hydration of alkynes}
-  (\(\mathrm{Hg^{2+}/H^+}\); ethyne gives ethanal, other alkynes ketones).
+  (\(\mathrm{Hg^{2+}/H^+}\); ethyne gives ethanal, other alkynes ketones, following Markovnikov's rule through
+  an enol that tautomerises).
 \item
-  \textbf{From acyl chlorides --- Rosenmund reduction} (aldehydes):
+  \textbf{From acyl chlorides: Rosenmund reduction} (aldehydes):
   \(\mathrm{RCOCl + H_2 \xrightarrow{Pd{-}BaSO_4} RCHO + HCl}\). The palladium is deliberately ``poisoned''
   with barium sulphate (and sulphur or quinoline) so that the aldehyde is not reduced further to the
   alcohol.
 \item
-  \textbf{From nitriles --- Stephen reaction} (aldehydes):
-  \(\mathrm{RCN \xrightarrow{SnCl_2,\ HCl} RCH{=}NH \xrightarrow{H_3O^+} RCHO}\). Nitriles and esters are
-  also reduced to aldehydes by diisobutylaluminium hydride (DIBAL-H) at low temperature.
+  \textbf{From nitriles: Stephen reaction} (aldehydes): tin(II) chloride and HCl reduce the nitrile to an
+  imine (as its salt), which water hydrolyses:
+  \[
+  \mathrm{RCN \xrightarrow{SnCl_2,\ HCl} RCH{=}NH \xrightarrow{H_3O^+} RCHO}
+  \]
+  Nitriles and esters are also reduced to aldehydes by diisobutylaluminium hydride (DIBAL-H) at low
+  temperature.
 \item
   \textbf{From nitriles and Grignard reagents} (ketones):
-  \(\mathrm{RCN + R'MgX \to RC(R'){=}NMgX \xrightarrow{H_3O^+} RCOR'}\).
+  \(\mathrm{RCN + R'MgX \to RC(R'){=}NMgX \xrightarrow{H_3O^+} RCOR'}\). The Grignard carbon adds to the
+  electrophilic nitrile carbon, just as it adds to C=O.
 \item
   \textbf{From acyl chlorides and dialkylcadmium} (ketones):
   \(\mathrm{2RCOCl + R'_2Cd \to 2RCOR' + CdCl_2}\). (Grignard reagents would add again to the ketone; the
@@ -71,258 +206,798 @@ itself); in a \textbf{ketone} both are carbon groups (\(\mathrm{RCOR'}\)). Their
 \item
   \textbf{Étard reaction}: toluene with chromyl chloride, \(\mathrm{CrO_2Cl_2}\), in \(\mathrm{CS_2}\) forms
   a brown chromium complex, which is hydrolysed to benzaldehyde. (Chromic oxide in ethanoic anhydride
-  achieves the same, through benzylidene diacetate.)
+  achieves the same, through benzylidene diacetate, which protects the aldehyde from further oxidation until
+  it is hydrolysed.)
 \item
   \textbf{Side-chain chlorination}: toluene with \(\mathrm{Cl_2}\) in light gives benzal chloride,
-  \(\mathrm{C_6H_5CHCl_2}\), which is hydrolysed to benzaldehyde (two Cl on one carbon become C=O).
+  \(\mathrm{C_6H_5CHCl_2}\), which is hydrolysed to benzaldehyde (two Cl on one carbon become C=O, through an
+  unstable \emph{gem}-diol that loses water).
 \item
   \textbf{Gattermann--Koch reaction}: benzene with carbon monoxide and HCl, anhydrous \(\mathrm{AlCl_3}\)
   and CuCl, gives benzaldehyde directly (the electrophile behaves as \(\mathrm{HC{\equiv}O^+}\)).
 \item
   \textbf{Friedel--Crafts acylation}: benzene with an acyl chloride and \(\mathrm{AlCl_3}\) gives an aryl
-  ketone, e.g.~acetophenone (\chref{ch:hydrocarbons}).
+  ketone, for example acetophenone (\chref{ch:hydrocarbons}). The ketone product is less reactive than
+  benzene (the C=O withdraws electrons from the ring), so only one acyl group goes in.
 \end{enumerate}
 
 \end{reactionbox}
 
+\begin{exbox}{Choosing a preparation}\label{ex:carbonyl-choose-prep}
+Suggest a preparation of (a) propanal from propan-1-ol; (b) propanone from propyne; (c) ethanal from
+ethanoyl chloride; (d) butanone from propanenitrile.
+
+\emph{Reasoning.} Decide whether the target is an aldehyde (danger of over-oxidation or over-reduction) or a
+ketone, then pick the reagent that stops at the carbonyl.
+
+(a) A primary alcohol to an aldehyde: \textbf{PCC} (or Cu at 573 K); acidified dichromate would go on to
+propanoic acid unless the propanal (b.p. 49 °C) is distilled out as it forms. (b) Hydration with
+\(\mathrm{Hg^{2+}/H_2SO_4}\): Markovnikov addition puts the OH on C2, and the enol tautomerises to
+\textbf{propanone}. (c) \textbf{Rosenmund reduction}, \(\mathrm{H_2}\) over poisoned Pd--\(\mathrm{BaSO_4}\).
+(d) \(\mathrm{CH_3CH_2CN}\) with \(\mathrm{CH_3MgBr}\), then aqueous acid: the Grignard methyl joins the
+nitrile carbon, and hydrolysis of the imine salt gives \(\mathrm{CH_3CH_2COCH_3}\), \textbf{butanone} (three
+carbons from the nitrile plus one from the Grignard reagent).
+\end{exbox}
+
 \subsection{Physical properties}\label{sec:carbonyl-physical-properties}
 
-The polar C=O group gives aldehydes and ketones dipole--dipole attractions, so they boil higher than
-hydrocarbons and ethers of similar mass. But they cannot hydrogen-bond to each other (they have no O--H), so
-they boil lower than alcohols:
+The polar C=O group gives aldehydes and ketones dipole--dipole attractions: the \(\delta+\) carbon of one
+molecule attracts the \(\delta-\) oxygen of its neighbour. So they boil much higher than hydrocarbons and
+ethers of similar mass. But they cannot hydrogen-bond to each other, because they have no hydrogen on oxygen
+(the C--H hydrogens are not positive enough), so they boil lower than alcohols
+(Figure~\ref{fig:carbonyl-boiling-points-compounds}). Ketones boil slightly higher than isomeric aldehydes,
+because the C=O inside the chain is more polar (two electron-releasing alkyl groups push more charge onto
+oxygen): propanone 56 °C, propanal 49 °C.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{carbonyl_boiling_points_compounds}
-\figcaption{fig:carbonyl-boiling-points-compounds}{Boiling points of compounds of almost equal molar mass. Dipole--dipole forces lift the carbonyl compounds well above the alkane and the ether; hydrogen bonding lifts the alcohol higher still.}
+\figcaption{fig:carbonyl-boiling-points-compounds}{Boiling points of five compounds of almost equal molar mass (58--60 g mol\(^{-1}\)). Dipole--dipole forces lift the two carbonyl compounds about 40--50 °C above the alkane and the ether; hydrogen bonding lifts the alcohol about 40 °C higher still. Molar mass alone predicts five nearly equal bars: the difference is entirely in the intermolecular forces.}
 \end{figure}
 
-The lower members (methanal, ethanal, propanone) are miscible with water, because the carbonyl oxygen
-accepts hydrogen bonds from water. Solubility falls as the chain lengthens. Lower aldehydes have sharp,
-unpleasant smells; larger aldehydes and ketones often smell pleasant and are used in perfumes and
-flavourings.
+The lower members (methanal, ethanal, propanone) are miscible with water, because the carbonyl oxygen, with
+its two lone pairs, accepts hydrogen bonds from water molecules (\chref{ch:bonding}). Solubility falls as the
+hydrocarbon part lengthens, and aldehydes and ketones with more than about five carbons are only slightly
+soluble. Methanal is a gas (b.p. \(-19\) °C), sold as a 40\% aqueous solution called formalin; ethanal boils
+at 20 °C. Lower aldehydes have sharp, unpleasant smells; larger aldehydes and ketones often smell pleasant and
+are used in perfumes and flavourings.
+
+\begin{connection}
+Propanone and butanone are major industrial solvents (for paints, lacquers, nail varnish and acetylene
+cylinders). Methanal is made in millions of tonnes a year for phenol--formaldehyde (Bakelite) and
+urea--formaldehyde resins (\chref{ch:polymers}), and as formalin it preserves biological specimens.
+Benzaldehyde, vanillin, cinnamaldehyde and camphor (a ketone) are used in flavours and perfumes, and many
+hormones (progesterone, testosterone, cortisone) are ketones.
+\end{connection}
 
 \section{Nucleophilic Addition}\label{sec:carbonyl-part-nucleophilic-addition}
 
+The polarity of the first part says where a nucleophile will attack (carbon) and what happens to the \(\pi\)
+pair (it goes to oxygen). This part turns that picture into a mechanism, explains why some carbonyl compounds
+react faster than others, and then works through the important nucleophiles one by one.
+
 \subsection{The mechanism and reactivity}\label{sec:carbonyl-mechanism-reactivity}
 
-The typical reaction of the carbonyl group is \textbf{nucleophilic addition}. A nucleophile attacks the δ+
-carbon from above or below the plane of the trigonal group; the π electrons are pushed onto oxygen, and the
-carbon becomes sp\(^3\) and tetrahedral. The alkoxide is then protonated.
+The typical reaction of the carbonyl group is \textbf{nucleophilic addition}: a nucleophile, \(\mathrm{Nu^-}\)
+(an electron-pair donor, \chref{ch:electronic}), bonds to the carbonyl carbon, and a proton (or another
+electrophile) bonds to the oxygen. Overall, \(\mathrm{H{-}Nu}\) adds across C=O.
+
+\textbf{Which direction does the nucleophile come from?} The carbonyl group is flat, so the nucleophile can
+reach the carbon from above or below the plane, never from within it (the plane is crowded by R, R\('\) and
+the oxygen lone pairs). The electrons it brings must go into an empty orbital, and the lowest empty orbital of
+C=O is the \(\pi^*\) (antibonding) orbital, whose larger lobe is on carbon, the less electronegative atom.
+Overlap with that lobe is best when the nucleophile approaches at about 90° to the C=O bond; but the filled
+\(\pi\) cloud, concentrated on oxygen, repels the incoming electron pair, which pushes the approach a little
+away from oxygen. Experiment (from the crystal structures of molecules in which a nucleophilic atom sits near
+a C=O) and calculation agree on an angle of about \textbf{107°} between the incoming nucleophile and the C=O
+bond, slightly obtuse (Figure~\ref{fig:carbonyl-nucleophile-approach}). This is called the Bürgi--Dunitz
+angle; you will not be asked its name, but the picture explains two things that are examined: crowding
+around the carbonyl carbon slows the reaction (the nucleophile must get past R and R\('\) to reach the
+\(\pi^*\) lobe), and attack is equally likely from either face.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{carbonyl_nucleophile_approach}
+\figcaption{fig:carbonyl-nucleophile-approach}{How a nucleophile meets a carbonyl group, seen with the plane of the group edge-on. The nucleophile aims at the large carbon lobe of the empty \(\pi^*\) orbital, from above or below the plane, at about 107° to the C=O bond (not 90°: the electron-rich oxygen end repels it slightly). As the new bond forms, the carbon changes from trigonal planar sp\(^2\) (120°) to tetrahedral sp\(^3\) (109.5°), so the four groups around it crowd closer together.}
+\end{figure}
 
 \begin{mechbox}{Nucleophilic addition to a carbonyl group}
 
 \begin{center}
 \setchemfig{atom sep=2.0em}
-\chemfig{@{nu}Nu^{-}}\hspace{1.0em}\chemfig{@{c}C(-[:150]R)(-[:210]R')=[@{co}]@{o}O}
-\chemmove{\draw[curly](nu.east)..controls +(0:5mm) and +(120:6mm)..(c.north); \draw[curly](co)..controls +(90:6mm) and +(90:6mm)..(o.north);}
+\chemfig{@{nu}\charge{0=\:}{Nu}^{-}}\hspace{1.4em}%
+\chemfig{@{c}C(-[:-150]R)(-[:-30]R')=[@{co}2]@{o}O}%
+\chemmove{\draw[curly](nu.east)..controls +(20:5mm) and +(160:5mm)..(c.west);
+          \draw[curly](co)..controls +(0:5mm) and +(-20:5mm)..(o.east);}
 \ \ $\xrightarrow{\ \text{slow}\ }$\ \
-\chemfig{R-C(-[2]Nu)(-[6]R')-O^{-}}
-\ \ $\xrightarrow[\ \text{fast}\ ]{\ \mathrm{H^+}\ }$\ \
-\chemfig{R-C(-[2]Nu)(-[6]R')-OH}
+\chemfig{Nu-C(-[:-120]R)(-[:-60]R')-[2]O^{-}}
+\ \ $\xrightarrow[\ \text{fast}\ ]{\ \mathrm{H^+}\ \text{or}\ \mathrm{H_2O}\ }$\ \
+\chemfig{Nu-C(-[:-120]R)(-[:-60]R')-[2]OH}
 \end{center}
 
-The nucleophile adds to the planar carbonyl carbon; the trigonal sp\(^2\) carbon becomes a tetrahedral
-sp\(^3\) carbon in the alkoxide intermediate, which takes a proton from the solvent or added acid. Acid
-catalysis works the other way round: protonating the oxygen first makes the carbon even more electrophilic,
-so weak nucleophiles (water, alcohols) can add.
+\textbf{Step 1 (slow).} The nucleophile uses its lone pair to form a bond to the carbonyl carbon; at the same
+time the \(\pi\) pair moves onto oxygen. The trigonal sp\(^2\) carbon becomes a tetrahedral sp\(^3\) carbon in
+the \textbf{alkoxide} intermediate, which carries the negative charge on oxygen, the atom best able to hold
+it. \textbf{Step 2 (fast).} The alkoxide takes a proton from the solvent or from added acid.
+
+\textbf{Acid catalysis} reverses the order of events. A weak nucleophile (water, an alcohol) is not strong
+enough to attack the neutral C=O, so a proton first binds to the basic oxygen; the resulting
+\(\mathrm{{>}C{=}O^+H}\) has a full positive charge shared with carbon and is attacked even by weak
+nucleophiles. Strong, anionic nucleophiles (\(\mathrm{CN^-}\), \(\mathrm{H^-}\) from \(\mathrm{NaBH_4}\),
+\(\mathrm{R^-}\) from RMgX) need no help; weak, neutral ones (\(\mathrm{H_2O}\), ROH, \(\mathrm{H_2N{-}Z}\))
+usually need acid.
 
 \end{mechbox}
 
-\textbf{Aldehydes are more reactive than ketones}, for two reasons. \emph{Steric}: a ketone's two carbon
-groups crowd the approach of the nucleophile and the tetrahedral product more than an aldehyde's one carbon
-group and one small hydrogen. \emph{Electronic}: alkyl groups (+I) reduce the positive charge on the
-carbonyl carbon, and a ketone has two of them. Methanal, with two hydrogens, is the most reactive of all.
-Aromatic aldehydes and ketones are less reactive than their aliphatic counterparts, because the ring donates
-electrons to the carbonyl carbon by resonance.
+Whether the addition is \textbf{reversible} depends on the nucleophile. If \(\mathrm{Nu^-}\) is a good leaving
+group (a weak base such as \(\mathrm{CN^-}\), \(\mathrm{HSO_3^-}\), water or an alcohol), the alkoxide can
+expel it again and the reaction comes to equilibrium; the position of that equilibrium then measures how
+much the carbonyl compound ``wants'' to become tetrahedral. If \(\mathrm{Nu^-}\) is a very strong base
+(hydride, a carbanion from a Grignard reagent), it is never expelled and the addition is effectively
+irreversible.
 
-\begin{keybox}{}
+\subsection{Why aldehydes are more reactive than ketones}\label{sec:carbonyl-reactivity-order}
 
+Ethanal adds HCN, bisulphite and water far more readily than propanone does, and methanal more readily still.
+Two effects, both visible in Figure~\ref{fig:carbonyl-nucleophile-approach}, explain the order.
+
+\textbf{Steric.} The nucleophile must approach past the two groups on the carbonyl carbon, and in the product
+those groups are pushed from 120° apart to about 109.5° apart, closer to each other and to the new
+substituent. An aldehyde has one carbon group and one small hydrogen; a ketone has two carbon groups. So the
+approach is more hindered for a ketone and its tetrahedral product is more crowded (higher in energy).
+\textbf{Electronic.} Alkyl groups release electrons (+I effect and hyperconjugation, \chref{ch:electronic}),
+which reduces the partial positive charge on the carbonyl carbon and stabilises the starting C=O. A ketone
+has two such groups, an aldehyde one, methanal none. Both effects point the same way, so methanal is the most
+reactive and ketones the least.
+
+Aromatic carbonyl compounds are less reactive than their aliphatic counterparts, for an electronic reason:
+the benzene ring is conjugated with C=O and donates \(\pi\) electron density to the carbonyl carbon by
+resonance (+R), which stabilises the starting compound. That conjugation is lost when the carbon becomes
+sp\(^3\), so the addition costs more.
+
+The clearest measure of these effects is the equilibrium constant for adding water to give the hydrate,
+\(\mathrm{R_2C(OH)_2}\) (Figure~\ref{fig:carbonyl-hydration-constants}). Because the addition is reversible,
+the constant shows directly how much the tetrahedral product is favoured.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{carbonyl_hydration_constants}
+\figcaption{fig:carbonyl-hydration-constants}{Equilibrium constants for hydration, \(K = [\mathrm{R_2C(OH)_2}]/[\mathrm{R_2C{=}O}]\), in water at 298 K, on a logarithmic scale (approximate values). Each step along the series, replacing H by an alkyl group or the alkyl group by a benzene ring or a second alkyl group, lowers \(K\) by a factor of ten to a thousand. Notice that benzaldehyde lies between the aliphatic aldehyde and the ketone: the ring lowers reactivity by resonance, but one hydrogen is still less hindering than a second carbon group.}
+\end{figure}
+
+\begin{keybox}{Order of reactivity towards nucleophilic addition}
 \[
-\begin{aligned}&\mathrm{HCHO > CH_3CHO > C_6H_5CHO \approx CH_3COCH_3}\\ &\quad\mathrm{{}> CH_3COC_2H_5 > C_6H_5COCH_3 > C_6H_5COC_6H_5}\end{aligned}
+\begin{aligned}&\mathrm{HCHO > CH_3CHO > C_6H_5CHO > CH_3COCH_3}\\ &\quad\mathrm{{}> CH_3COC_2H_5 > C_6H_5COCH_3 > C_6H_5COC_6H_5}\end{aligned}
 \]
-
+Fewer and smaller groups on the carbonyl carbon, and less electron donation to it, mean faster addition and
+a larger equilibrium constant. Electron-withdrawing groups (−I or −R) raise reactivity; electron-donating
+groups (+I or +R) lower it.
 \end{keybox}
 
-Electron-withdrawing groups near the carbonyl increase reactivity: trichloroethanal (chloral) adds water so
-readily that it exists as a stable hydrate, chloral hydrate, \(\mathrm{Cl_3CCH(OH)_2}\).
+\begin{exbox}{How much hydrate is present?}\label{ex:carbonyl-hydrate}
+Using \(K\approx2.3\times10^3\) (methanal), \(1.1\) (ethanal) and \(1.4\times10^{-3}\) (propanone) for
+\(\mathrm{R_2C{=}O + H_2O \rightleftharpoons R_2C(OH)_2}\), find the percentage of each compound present as the
+hydrate in water at equilibrium.
+
+\emph{Reasoning.} In dilute aqueous solution water is the solvent, so its concentration is absorbed into
+\(K\) (\chref{ch:equilibrium}), and \(K\) is simply the ratio hydrate : carbonyl. The fraction hydrated is
+\(K/(1+K)\).
+
+Methanal: \(2.3\times10^3/(1+2.3\times10^3) = 0.9996\), so \(99.96\%\) hydrate; formalin is almost entirely
+\(\mathrm{CH_2(OH)_2}\). Ethanal: \(1.1/2.1 = 0.52\), so about \(52\%\) hydrate. Propanone:
+\(1.4\times10^{-3}/(1+1.4\times10^{-3}) = 1.4\times10^{-3}\), so \(0.14\%\) hydrate. Each alkyl group in place
+of a hydrogen shifts the equilibrium by about a thousandfold.
+\ans{99.96\%; 52\%; 0.14\%}
+\end{exbox}
+
+Strong electron withdrawal can reverse the usual preference completely. Trichloroethanal (chloral),
+\(\mathrm{Cl_3CCHO}\), carries three chlorine atoms whose −I effect makes the carbonyl carbon strongly
+electron-poor; it adds water so completely that it is isolated as a stable crystalline hydrate, chloral
+hydrate, \(\mathrm{Cl_3CCH(OH)_2}\), one of the few \emph{gem}-diols that can be bottled (it was an early
+sleeping drug).
+
+\begin{misconception}
+``Benzaldehyde is more reactive than ethanal, because the benzene ring is electron-withdrawing.'' The ring is
+weakly electron-withdrawing by induction, but next to a C=O its resonance donation (+R) dominates: the ring's
+\(\pi\) electrons are delocalised onto the carbonyl carbon, which lowers its positive charge and stabilises the
+planar starting material. Benzaldehyde is \emph{less} reactive than ethanal towards nucleophilic addition
+(Figure~\ref{fig:carbonyl-hydration-constants}). A nitro group on the ring (\emph{p}-nitrobenzaldehyde)
+reverses part of this, because it withdraws electrons from the ring and from the carbonyl carbon.
+\end{misconception}
 
 \subsection{Addition of HCN, bisulphite, Grignard reagents and alcohols}\label{sec:carbonyl-addition-hcn-bisulphite}
 
+With the general mechanism and the reactivity order in hand, each reagent is a variation on one theme: what
+is the nucleophile, is the addition reversible, and what happens to the product?
+
 \textbf{Hydrogen cyanide.} Aldehydes and ketones add HCN to give \textbf{cyanohydrins}, as in
-\(\mathrm{CH_3CHO + HCN}\) \(\mathrm{{}\to CH_3CH(OH)CN}\). The reaction is very slow with pure HCN (a weak
-acid, hardly ionised) and fast with a trace of base, which generates the nucleophile \(\mathrm{CN^-}\).
-Cyanohydrins are valuable because they add one carbon and carry two functional groups: hydrolysis gives
-α-hydroxy acids (lactic acid from ethanal), and reduction gives amino alcohols.
+\(\mathrm{CH_3CHO + HCN}\) \(\mathrm{{}\to CH_3CH(OH)CN}\). The reaction is very slow with pure HCN, a weak
+acid (p\(K_a\approx9.3\), \chref{ch:equilibrium}) that is hardly ionised, and fast with a trace of base, which
+generates the nucleophile \(\mathrm{CN^-}\). In practice the cyanohydrin is often made from NaCN or KCN with a
+little acid, which supplies HCN and \(\mathrm{CN^-}\) together.
 
-\textbf{Sodium hydrogensulphite.} Aldehydes and most methyl ketones add sodium hydrogensulphite (bisulphite)
-to give crystalline addition products, \(\mathrm{RCH(OH)SO_3^-Na^+}\). Because the reaction is reversed by
-dilute acid or alkali, it is used to separate aldehydes from mixtures and purify them.
+\begin{mechbox}{Base-catalysed addition of HCN}
 
-\textbf{Grignard reagents} give alcohols after hydrolysis --- 1° from methanal, 2° from other aldehydes, 3°
-from ketones (\chref{ch:alcohols}, Section~\ref{sec:alc-grignard-reagents-building}).
+\begin{center}
+\setchemfig{atom sep=2.0em}
+\(\mathrm{HCN + OH^- \rightleftharpoons CN^- + H_2O}\)\par\medskip
+\chemfig{N~[,0.9]@{cn}\charge{0=\:}{C}^{-}}\hspace{1.4em}%
+\chemfig{@{c}C(-[:-150]R)(-[:-30]R')=[@{co}2]@{o}O}%
+\chemmove{\draw[curly](cn.east)..controls +(20:5mm) and +(160:5mm)..(c.west);
+          \draw[curly](co)..controls +(0:5mm) and +(-20:5mm)..(o.east);}
+\ \ $\longrightarrow$\ \
+\chemfig{N~[,0.9]C-C(-[:-120]R)(-[:-60]R')-[2]@{o2}\charge{180=\:}{O}^{-}}\hspace{1.2em}%
+\chemfig{@{h}H-[@{hc}]@{cx}C~[,0.9]N}%
+\chemmove{\draw[curly](o2.north east)..controls +(45:6mm) and +(110:6mm)..(h.north);
+          \draw[curly](hc)..controls +(-90:4mm) and +(-120:4mm)..(cx.south);}
+\ \ $\longrightarrow$\ \
+\chemfig{N~[,0.9]C-C(-[:-120]R)(-[:-60]R')-[2]OH}\ \ \(+\ \mathrm{CN^-}\)
+\end{center}
 
-\textbf{Alcohols.} In the presence of dry HCl, an aldehyde adds one molecule of alcohol to form a
-\textbf{hemiacetal}, and then, with loss of water, a second to form an \textbf{acetal},
-\(\mathrm{RCH(OR')_2}\). Ketones react similarly, especially with ethane-1,2-diol, which forms a cyclic
-ketal. Acetals are stable to bases and nucleophiles but are hydrolysed back by aqueous acid --- so chemists
-use them to ``protect'' a carbonyl group while they react a different part of the molecule.
+Cyanide ion attacks through its carbon lone pair (forming the new C--C bond) and the alkoxide is protonated
+by a molecule of HCN, which regenerates \(\mathrm{CN^-}\). So the base is a true catalyst: a trace starts a
+chain in which each cyanide used is replaced. The addition is reversible, and for hindered ketones the
+equilibrium lies on the side of the starting materials.
+
+\end{mechbox}
+
+\begin{exbox}{Why a trace of base speeds up cyanohydrin formation}\label{ex:carbonyl-hcn-base}
+Hydrogen cyanide has p\(K_a = 9.3\). Compare the concentration of the nucleophile \(\mathrm{CN^-}\) in (a)
+0.10 M HCN alone and (b) the same solution after enough base has been added to bring the pH to 9.3.
+
+\emph{Reasoning.} (a) is a weak-acid calculation (\chref{ch:equilibrium}); in (b) pH = p\(K_a\), so the acid is
+half ionised.
+
+(a) \(K_a = 10^{-9.3} = 5.0\times10^{-10}\). For a weak acid, \([\mathrm{CN^-}] \approx \sqrt{K_a c} =
+\sqrt{5.0\times10^{-10}\times0.10} = 7.1\times10^{-6}\) M, that is, only 0.007\% of the HCN is ionised.
+(b) At pH = p\(K_a\), \([\mathrm{CN^-}] = [\mathrm{HCN}] = 0.050\) M. The nucleophile is about
+\(0.050/7.1\times10^{-6} \approx 7\times10^3\) times more concentrated, and since the slow step is the attack
+of \(\mathrm{CN^-}\), the reaction is faster by a similar factor. Too much base is not wanted either: HCN
+itself is still needed to protonate the alkoxide.
+\ans{\(7.1\times10^{-6}\) M; 0.050 M, about 7000 times more}
+\end{exbox}
+
+Cyanohydrins are valuable because they add one carbon and carry two functional groups: acid hydrolysis of
+the --CN gives \(\alpha\)-hydroxy acids (2-hydroxypropanoic acid, lactic acid, from ethanal), and reduction
+gives amino alcohols. Because the cyanide can attack either face of the planar carbonyl group with equal
+probability, an aldehyde other than methanal gives a \textbf{racemic} cyanohydrin: the new stereocentre is
+formed as a 50:50 mixture of \emph{R} and \emph{S} (\chref{ch:isomerism}).
+
+\textbf{Sodium hydrogensulphite.} Aldehydes, most methyl ketones and small cyclic ketones add sodium
+hydrogensulphite (sodium bisulphite) to give crystalline addition products,
+\(\mathrm{RCH(OH)SO_3^-Na^+}\). The nucleophile is the sulphur atom of the hydrogensulphite ion, which carries
+a lone pair; after attack, a proton moves from sulphur's OH to the alkoxide oxygen. The sulphite group is
+bulky, so the reaction is sensitive to crowding and fails with most ketones that do not have a methyl group
+on the carbonyl carbon (pentan-3-one, for example). The adducts are salts, insoluble in the organic liquid
+and easily filtered off; because the addition is reversed by dilute acid or alkali (which destroy the
+hydrogensulphite and pull the equilibrium back), the reaction is used to separate aldehydes from mixtures and
+purify them.
+
+\textbf{Grignard reagents} add their nucleophilic carbon to C=O to give, after hydrolysis, alcohols:
+1° from methanal, 2° from other aldehydes, 3° from ketones (\chref{ch:alcohols},
+Section~\ref{sec:alc-grignard-reagents-building}, where the mechanism is drawn). Every Grignard addition
+forms a new C--C bond, and the carbon of the carbonyl compound becomes the carbon that carries the OH.
+
+\begin{exbox}{Planning a Grignard synthesis from the carbonyl side}\label{ex:carbonyl-grignard}
+Which carbonyl compound and which Grignard reagent give (a) propan-2-ol; (b) 2-methylbutan-2-ol, in two
+different ways?
+
+\emph{Reasoning.} The carbon bearing OH in the product was the carbonyl carbon; one of the groups on it came
+from the Grignard reagent. Remove one group from the carbinol carbon and turn that carbon back into C=O.
+
+(a) \(\mathrm{(CH_3)_2CHOH}\) is secondary: ethanal + \(\mathrm{CH_3MgBr}\), then \(\mathrm{H_3O^+}\). (b)
+\(\mathrm{(CH_3)_2C(OH)CH_2CH_3}\) is tertiary, with groups methyl, methyl and ethyl on the carbinol carbon.
+Removing an ethyl leaves propanone: propanone + \(\mathrm{C_2H_5MgBr}\). Removing a methyl leaves butanone:
+butanone + \(\mathrm{CH_3MgBr}\). Either way, hydrolysis gives the same alcohol.
+\end{exbox}
+
+\textbf{Water and alcohols.} Water adds reversibly to give hydrates (Example~\ref{ex:carbonyl-hydrate}); most
+hydrates cannot be isolated because the equilibrium lies on the carbonyl side once the water is removed. In
+the presence of dry HCl, an aldehyde adds one molecule of alcohol to form a \textbf{hemiacetal},
+\(\mathrm{RCH(OH)OR'}\), and then, with loss of water, a second to form an \textbf{acetal},
+\(\mathrm{RCH(OR')_2}\). The acid does two jobs: it protonates the carbonyl oxygen so that the weak
+nucleophile ROH can add (giving the hemiacetal), and it then protonates the hemiacetal's --OH so that it can
+leave as water; the cation left behind, stabilised by the lone pair of the neighbouring OR\('\) oxygen, is
+captured by a second alcohol molecule. Every step is reversible, so the acetal is formed by removing the water
+as it is produced, and is hydrolysed back by excess aqueous acid.
+\[
+\mathrm{RCHO \xrightarrow[\text{dry HCl}]{R'OH} RCH(OH)OR' \xrightarrow[\text{dry HCl}]{R'OH} RCH(OR')_2 + H_2O}
+\]
+Ketones react similarly but less completely, especially well with ethane-1,2-diol, which forms a cyclic ketal
+(a five-membered ring, where the second OH group is held close to the reacting carbon). Acetals have no
+C=O, so they are stable to bases, nucleophiles, hydride reagents and Grignard reagents; chemists use them to
+``protect'' a carbonyl group while they react a different part of the molecule, then remove the protection
+with aqueous acid.
 
 \begin{connection}
 
 Your body is full of hemiacetals. Glucose exists in water mainly as a six-membered ring formed when its own
 C5 hydroxyl group adds to its C1 aldehyde group: an intramolecular hemiacetal (\chref{ch:biomolecules}). The
-linkages that join sugar units in starch and cellulose are acetal linkages. The difference between the two
---- the orientation of one acetal bond --- is the difference between a food you can digest and the wood of a
-tree.
+linkages that join sugar units in starch and cellulose are acetal linkages. The difference between the two,
+the orientation of one acetal bond, is the difference between a food you can digest and the wood of a tree.
 
 \end{connection}
 
 \subsection{Addition--elimination with ammonia derivatives}\label{sec:carbonyl-addition-elimination-ammonia}
 
-Compounds of the type \(\mathrm{H_2N{-}Z}\) add to the carbonyl group, and the tetrahedral intermediate then
-loses water to give a product with a C=N double bond. The overall reaction is a condensation:
-
+Nitrogen nucleophiles add to C=O just as oxygen nucleophiles do, but the story does not end at the
+tetrahedral product. If the nitrogen carries two hydrogens, as in \(\mathrm{H_2N{-}Z}\), the intermediate
+loses water to give a product with a C=N double bond. The overall reaction is a condensation (two molecules
+join with the loss of a small one):
 \[
 \mathrm{{>}C{=}O + H_2N{-}Z \rightleftharpoons {>}C(OH){-}NHZ \to {>}C{=}N{-}Z + H_2O}
 \]
 
-\begin{center}\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}@{}}\toprule
+\begin{mechbox}{Formation of an imine or C=N derivative}
+
+\begin{center}
+\setchemfig{atom sep=1.9em}
+\chemfig{Z-@{n}\charge{90=\:}{N}H_2}\hspace{1.2em}%
+\chemfig{@{c}C(-[:-150]R)(-[:-30]R')=[@{co}2]@{o}O}%
+\chemmove{\draw[curly](n.north)..controls +(80:7mm) and +(150:6mm)..(c.west);
+          \draw[curly](co)..controls +(0:5mm) and +(-20:5mm)..(o.east);}
+\ \ $\longrightarrow$\ \
+\chemfig{Z-N^{+}H_2-C(-[:-120]R)(-[:-60]R')-[2]O^{-}}
+\ \ $\xrightarrow{\ \text{proton transfer}\ }$\ \
+\chemfig{Z-NH-C(-[:-120]R)(-[:-60]R')-[2]OH}
+\par\bigskip
+\chemfig{Z-@{n2}\charge{90=\:}{N}H-[@{nc}]C(-[:-120]R)(-[:-60]R')-[@{co2}2]@{o2}O^{+}H_2}%
+\chemmove{\draw[curly](n2.north)..controls +(70:5mm) and +(100:5mm)..(nc);
+          \draw[curly](co2)..controls +(0:4mm) and +(-60:4mm)..(o2.south east);}
+\ \ $\xrightarrow{\ -\mathrm{H_2O}\ }$\ \
+\chemfig{Z-N^{+}(-[2]H)=C(-[:60]R)-[:-60]R'}
+\ \ $\xrightarrow{\ -\mathrm{H^+}\ }$\ \
+\chemfig{Z-N=C(-[:60]R)-[:-60]R'}
+\end{center}
+
+\textbf{Addition (top row).} The nitrogen lone pair attacks the carbonyl carbon; a proton moves from the
+positive nitrogen to the negative oxygen, giving a neutral \textbf{carbinolamine}. \textbf{Elimination (bottom
+row).} Acid protonates the --OH, turning a poor leaving group (\(\mathrm{OH^-}\)) into a good one
+(\(\mathrm{H_2O}\)); the nitrogen lone pair pushes it out, forming C=N; finally N--H loses a proton. The
+elimination is the step that needs acid.
+
+\end{mechbox}
+
+\begin{tablebox}{Ammonia derivatives and their condensation products}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}@{}}\toprule
 Reagent \(\mathrm{H_2N{-}Z}\) & Product & Notes \\
 \midrule
 hydroxylamine, \(\mathrm{H_2N{-}OH}\) & oxime, \(\mathrm{{>}C{=}N{-}OH}\) & can show geometrical isomerism \\
 hydrazine, \(\mathrm{H_2N{-}NH_2}\) & hydrazone, \(\mathrm{{>}C{=}N{-}NH_2}\) & intermediate in Wolff--Kishner reduction \\
-phenylhydrazine, \(\mathrm{H_2N{-}NHC_6H_5}\) & phenylhydrazone & crystalline \\
+phenylhydrazine, \(\mathrm{H_2N{-}NHC_6H_5}\) & phenylhydrazone, \(\mathrm{{>}C{=}N{-}NHC_6H_5}\) & crystalline \\
 2,4-dinitrophenylhydrazine (2,4-DNP, Brady's reagent) & 2,4-dinitrophenylhydrazone & orange-red precipitate: test for C=O \\
 semicarbazide, \(\mathrm{H_2N{-}NHCONH_2}\) & semicarbazone, \(\mathrm{{>}C{=}N{-}NHCONH_2}\) & crystalline, sharp m.p. \\
-primary amine, \(\mathrm{RNH_2}\) & imine (Schiff base), \(\mathrm{{>}C{=}NR}\) &  \\
+primary amine, \(\mathrm{RNH_2}\) & imine (Schiff base), \(\mathrm{{>}C{=}NR}\) & often hydrolysed back by water \\
 \bottomrule
-\end{tabular}
-\end{center}
+\end{tabular}\label{tab:carbonyl-ammonia-derivatives}
+\end{tablebox}
 
-These reactions are fastest at about pH 3.5. In more acidic solution the nitrogen nucleophile is protonated
-(\(\mathrm{H_3N^+{-}Z}\)) and can no longer attack; in less acidic solution there is too little acid to
-protonate the --OH of the intermediate so that it can leave as water. The crystalline derivatives, with
-sharp and characteristic melting points, were the classical way of identifying an unknown aldehyde or
-ketone.
+The products of Table~\ref{tab:carbonyl-ammonia-derivatives} are mostly crystalline solids with sharp,
+characteristic melting points, and before spectroscopy they were the standard way of identifying an unknown
+aldehyde or ketone: make the 2,4-dinitrophenylhydrazone or semicarbazone, measure its melting point, and look it
+up. The orange-red precipitate with 2,4-DNP is still the quickest test for the presence of a C=O group in an
+aldehyde or ketone (carboxylic acids and esters do not give it, because their C=O is stabilised by the
+lone pair of the attached oxygen).
+
+\textbf{Why pH matters.} These condensations are fastest in weakly acidic solution, at about pH 3.5 to 4.5
+depending on the reagent. The mechanism shows why there must be an optimum. The nucleophile is the
+\emph{free} base \(\mathrm{H_2N{-}Z}\): in strong acid it is converted into its conjugate acid
+\(\mathrm{H_3N^+{-}Z}\), which has no lone pair and cannot attack. But the elimination step needs acid to
+protonate the --OH of the carbinolamine so that it can leave as water; in neutral or alkaline solution that
+step is too slow. One requirement rises with pH, the other falls, and the rate, which needs both, passes
+through a maximum in between (Figure~\ref{fig:carbonyl-ph-rate-profile}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{carbonyl_ph_rate_profile}
+\figcaption{fig:carbonyl-ph-rate-profile}{Why condensation with \(\mathrm{H_2N{-}Z}\) is fastest in weakly acidic solution (schematic, for hydroxylamine, whose conjugate acid has p\(K_a\) 6.0). The fraction of free, nucleophilic \(\mathrm{H_2N{-}OH}\) rises with pH (blue); the acid available to protonate the --OH of the intermediate falls with pH (green). The rate needs both, so it is their product (red, rescaled to a maximum of 1) and peaks near pH 4. Too much acid kills the nucleophile; too little stalls the dehydration.}
+\end{figure}
 
 \begin{misconception}
 
-Semicarbazide, \(\mathrm{H_2N{-}NH{-}CO{-}NH_2}\), has two \(\mathrm{NH_2}\) groups, but only one reacts.
-The \(\mathrm{NH_2}\) attached to the carbonyl is part of an amide: its lone pair is delocalised onto the
-C=O oxygen and it is not nucleophilic. The other \(\mathrm{NH_2}\), on the end of the N--N bond, keeps its
-lone pair available and is the one that attacks.
+``Semicarbazide, \(\mathrm{H_2N{-}NH{-}CO{-}NH_2}\), has two \(\mathrm{NH_2}\) groups, so either can react.''
+Only one does. The \(\mathrm{NH_2}\) attached to the carbonyl is part of an amide: its lone pair is
+delocalised onto the C=O oxygen (\chref{ch:electronic}) and it is not nucleophilic. The other
+\(\mathrm{NH_2}\), on the end of the N--N bond, keeps its lone pair available and is the one that attacks, so
+the product is \(\mathrm{{>}C{=}N{-}NH{-}CO{-}NH_2}\).
 
 \end{misconception}
 
-\section{Reduction, Oxidation and the α-Hydrogen}\label{sec:carbonyl-part-reduction-oxidation-hydrogen}
+\begin{exbox}{Counting oximes}\label{ex:carbonyl-oximes}
+How many oximes (counting geometrical isomers) are formed from (a) propanone; (b) ethanal; (c) benzophenone;
+(d) acetophenone?
+
+\emph{Reasoning.} The C=N bond cannot rotate, like C=C (\chref{ch:isomerism}). The OH on nitrogen can lie on
+either side, so two isomers (\emph{E} and \emph{Z}) exist whenever the two groups on the carbon are
+different.
+
+(a) Two methyls: \textbf{one} oxime. (b) \(\mathrm{CH_3}\) and H differ: \textbf{two} (\emph{E} and \emph{Z}).
+(c) Two phenyls: \textbf{one}. (d) Methyl and phenyl differ: \textbf{two}. (Nitrogen's lone pair plays the
+part of the fourth group in deciding the geometry.)
+\end{exbox}
+
+\section{Reduction and Oxidation}\label{sec:carbonyl-part-reduction-oxidation-hydrogen}
+
+The nucleophilic additions of the last part leave the carbonyl carbon's oxidation level unchanged (it keeps
+two bonds to heteroatoms, O and N or O and O, or exchanges one for a C--C bond). Reduction and oxidation
+change it. Oxidation numbers (\chref{ch:redox}) make the levels precise: count each bond to H as \(-1\) for
+carbon, each bond to O as \(+1\), and bonds to carbon as 0.
+
+\begin{exbox}{Oxidation levels of carbon}\label{ex:carbonyl-oxidation-levels}
+Find the oxidation number of the functional-group carbon in ethanol, ethanal, ethanoic acid, propan-2-ol and
+propanone.
+
+\emph{Method.} Each bond from that carbon to H counts \(-1\), each bond to O counts \(+1\) (a C=O counts
+twice), each bond to C counts 0.
+
+\(\mathrm{CH_3CH_2OH}\): two C--H, one C--O: \(-2+1 = -1\). \(\mathrm{CH_3CHO}\): one C--H, C=O: \(-1+2 =
++1\). \(\mathrm{CH_3COOH}\): C=O and C--O: \(+3\). \(\mathrm{(CH_3)_2CHOH}\): one C--H, one C--O: \(0\).
+\(\mathrm{CH_3COCH_3}\): C=O only: \(+2\). So alcohol \(\to\) aldehyde \(\to\) acid is \(-1\to+1\to+3\), two
+units (two electrons) per step; a ketone (\(+2\)) can be reduced to a secondary alcohol (\(0\)), but it can be
+oxidised further only by breaking a C--C bond.
+\ans{\(-1,\ +1,\ +3,\ 0,\ +2\)}
+\end{exbox}
 
 \subsection{Reduction}\label{sec:carbonyl-reduction}
 
-Aldehydes and ketones can be reduced to two different levels:
+Aldehydes and ketones can be reduced to two different levels: to alcohols (C=O \(\to\) CH--OH) or all the
+way to hydrocarbons (C=O \(\to\) \(\mathrm{CH_2}\)).
+
+\textbf{To alcohols.} The common laboratory reagents are the metal hydrides \(\mathrm{NaBH_4}\) (sodium
+borohydride, in water or an alcohol) and \(\mathrm{LiAlH_4}\) (lithium aluminium hydride, in dry ether, then
+water or dilute acid in a separate step); hydrogen over Ni, Pd or Pt also works. Aldehydes give primary
+alcohols and ketones secondary alcohols. Neither hydride reagent contains a free hydride ion: each delivers
+a hydrogen \emph{with its bonding pair}, \(\mathrm{H^-}\) in effect, from B--H or Al--H to the carbonyl carbon.
+That is nucleophilic addition again.
+
+\begin{mechbox}{Reduction by sodium borohydride}
+
+\begin{center}
+\setchemfig{atom sep=2.0em}
+\chemfig{H_3B^{-}-[@{bh}]H}\hspace{1.2em}%
+\chemfig{@{c}C(-[:-150]R)(-[:-30]R')=[@{co}2]@{o}O}%
+\chemmove{\draw[curly](bh)..controls +(90:6mm) and +(150:6mm)..(c.west);
+          \draw[curly](co)..controls +(0:5mm) and +(-20:5mm)..(o.east);}
+\ \ $\longrightarrow$\ \
+\chemfig{H-C(-[:-120]R)(-[:-60]R')-[2]O^{-}}
+\ \ $\xrightarrow{\ \mathrm{H_2O}\ \text{or}\ \mathrm{ROH}\ }$\ \
+\chemfig{H-C(-[:-120]R)(-[:-60]R')-[2]OH}
+\end{center}
+
+The curly arrow starts on the B--H bond: the pair of electrons in that bond, together with the hydrogen, moves
+to the carbonyl carbon, and the \(\pi\) pair moves onto oxygen. The alkoxide is protonated by the solvent.
+The \(\mathrm{BH_3}\) left behind takes up alkoxide and goes on reducing, so in principle one
+\(\mathrm{BH_4^-}\) reduces four carbonyl groups. \(\mathrm{LiAlH_4}\) works the same way, with Al--H in place
+of B--H.
+
+\end{mechbox}
+
+\textbf{Why \(\mathrm{LiAlH_4}\) is stronger.} Aluminium (electronegativity 1.5) is much less electronegative
+than boron (2.0) and than hydrogen (2.1), so the Al--H bond is polarised strongly towards hydrogen, which is
+markedly hydride-like. B--H is nearly non-polar. Hence \(\mathrm{LiAlH_4}\) is a far more powerful hydride
+donor: it reduces aldehydes and ketones, and also esters, carboxylic acids, amides and nitriles; it reacts
+violently with water and alcohols (releasing \(\mathrm{H_2}\)), so it must be used in dry ether.
+\(\mathrm{NaBH_4}\) is milder: it reduces aldehydes and ketones (and acyl chlorides) but leaves esters, acids,
+amides, nitro groups and isolated C=C bonds untouched, and it is stable enough to use in water or ethanol.
+Neither reagent reduces an isolated C=C (it is not electrophilic), whereas \(\mathrm{H_2}\)/Ni reduces C=C as
+well as C=O.
+
+\textbf{To hydrocarbons} (C=O \(\to\) \(\mathrm{CH_2}\)). Two methods remove the oxygen completely:
 
 \begin{itemize}
 \tightlist
 \item
-  \textbf{To alcohols}: \(\mathrm{NaBH_4}\) (in water or alcohol) or \(\mathrm{LiAlH_4}\) (in dry ether), or
-  \(\mathrm{H_2}\) over Ni, Pd or Pt. Aldehydes give primary alcohols and ketones secondary alcohols. Both
-  hydride reagents deliver \(\mathrm{H^-}\) as a nucleophile to the carbonyl carbon (nucleophilic addition
-  again). \(\mathrm{NaBH_4}\) is milder and does not reduce C=C, esters or acids.
+  \textbf{Clemmensen reduction}: zinc amalgam (zinc coated with mercury) and concentrated HCl, heated,
+  convert \(\mathrm{RCOR'}\) into \(\mathrm{RCH_2R'}\). The reaction takes place on the metal surface; its
+  mechanism is not fully understood and is not needed. Being strongly acidic, it is unsuitable for molecules
+  that are damaged by acid (alcohols that would dehydrate, acetals that would hydrolyse).
 \item
-  \textbf{To hydrocarbons} (C=O → \(\mathrm{CH_2}\)):
-
-  \begin{itemize}
-  \tightlist
-  \item
-    \textbf{Clemmensen reduction}: zinc amalgam and concentrated HCl convert \(\mathrm{RCOR'}\) into
-    \(\mathrm{RCH_2R'}\). Unsuitable for acid-sensitive molecules.
-  \item
-    \textbf{Wolff--Kishner reduction}: hydrazine forms the hydrazone, which is heated with KOH (or potassium
-    \emph{tert}-butoxide) in ethane-1,2-diol; nitrogen is lost:
-    \(\mathrm{{>}C{=}O \xrightarrow{NH_2NH_2} {>}C{=}NNH_2 \xrightarrow{KOH,\ \Delta} {>}CH_2 + N_2}\).
-    Unsuitable for base-sensitive molecules.
-  \end{itemize}
+  \textbf{Wolff--Kishner reduction}: hydrazine first forms the hydrazone (Table~\ref{tab:carbonyl-ammonia-derivatives}),
+  which is heated with KOH (or potassium \emph{tert}-butoxide) in a high-boiling solvent such as
+  ethane-1,2-diol (about 470 K); nitrogen gas is lost:
+  \[
+  \mathrm{{>}C{=}O \xrightarrow{NH_2NH_2} {>}C{=}NNH_2} \xrightarrow{\mathrm{KOH},\ \Delta} \mathrm{{>}CH_2 + N_2}
+  \]
+  The driving force is the formation of \(\mathrm{N_2}\), with its very strong triple bond, which escapes as a
+  gas (a large gain in both enthalpy and entropy). Being strongly basic, the method is unsuitable for molecules
+  damaged by base (esters, which would be hydrolysed; haloalkanes, which would eliminate).
 \end{itemize}
 
 The two methods complement each other: choose Clemmensen when the molecule tolerates acid, Wolff--Kishner
-when it tolerates base.
+when it tolerates base. Together with Friedel--Crafts acylation they give the clean way to attach a straight
+alkyl chain to a benzene ring (Example~\ref{ex:carbonyl-choose-reduction}).
+
+\begin{exbox}{Choosing the reducing agent}\label{ex:carbonyl-choose-reduction}
+Give the reagent for each change: (a) \(\mathrm{CH_2{=}CHCH_2COCH_3 \to CH_2{=}CHCH_2CH(OH)CH_3}\); (b)
+\(\mathrm{CH_3COCH_2CH_2COOC_2H_5 \to CH_3CH(OH)CH_2CH_2COOC_2H_5}\); (c) acetophenone \(\to\) ethylbenzene;
+(d) \(\mathrm{HOCH_2CH_2COCH_3 \to HOCH_2CH_2CH_2CH_3}\).
+
+\emph{Reasoning.} Ask which groups must survive, then choose the mildest reagent that does the job.
+
+(a) The C=C must survive: \(\mathrm{NaBH_4}\) (or \(\mathrm{LiAlH_4}\)); not \(\mathrm{H_2}\)/Ni, which would
+also saturate the C=C. (b) The ester must survive: \(\mathrm{NaBH_4}\); \(\mathrm{LiAlH_4}\) would reduce the
+ester to a second alcohol group as well. (c) C=O \(\to\) \(\mathrm{CH_2}\) with nothing else sensitive:
+Clemmensen (Zn--Hg, conc. HCl) or Wolff--Kishner. (d) C=O \(\to\) \(\mathrm{CH_2}\) in a molecule with an
+alcohol group, which concentrated HCl could replace by Cl or dehydrate: \textbf{Wolff--Kishner}.
+\end{exbox}
+
+\begin{misconception}
+``\(\mathrm{LiAlH_4}\) is the stronger reducing agent, so it is always the better choice.'' Stronger means less
+selective. When a molecule has an ester, an acid or an amide that must survive, the weaker \(\mathrm{NaBH_4}\)
+is the right reagent precisely because it cannot touch them. Equally, ``hydride reagents reduce C=C'' is
+wrong: an isolated C=C has no electrophilic carbon for \(\mathrm{H^-}\) to attack; catalytic hydrogenation is
+what reduces it.
+\end{misconception}
 
 \subsection{Oxidation and the tests that distinguish aldehydes from ketones}\label{sec:carbonyl-oxidation-tests-distinguish}
 
-Aldehydes carry a hydrogen on the carbonyl carbon and are easily oxidised to carboxylic acids --- even by
-mild oxidising agents and by air. Ketones lack that hydrogen and resist oxidation; strong oxidising agents
-at high temperature cleave their C--C bonds next to the carbonyl, giving a mixture of smaller acids
-(\textbf{Popoff's rule}: the carbonyl group stays preferentially with the smaller alkyl group).
+Aldehydes carry a hydrogen on the carbonyl carbon and are easily oxidised to carboxylic acids, even by mild
+oxidising agents and by the oxygen of the air (a bottle of benzaldehyde slowly deposits crystals of benzoic
+acid). The oxidation replaces that C--H by C--OH and raises the carbon's oxidation number from \(+1\) to
+\(+3\) (Example~\ref{ex:carbonyl-oxidation-levels}); in water it is thought to go largely through the hydrate,
+\(\mathrm{RCH(OH)_2}\), which loses that hydrogen easily. Strong oxidising agents
+(\(\mathrm{KMnO_4}\), \(\mathrm{K_2Cr_2O_7/H^+}\), \(\mathrm{HNO_3}\)) oxidise aldehydes rapidly; the useful
+point is that mild ones do too.
+
+Ketones lack that hydrogen and resist oxidation: any further oxidation must break a C--C bond. Strong
+oxidising agents at high temperature do cleave the C--C bond next to the carbonyl, giving a mixture of
+smaller acids. For unsymmetrical ketones \textbf{Popoff's rule} applies: the carbonyl group stays
+preferentially with the smaller alkyl group, and cleavage happens on the side of the larger one. Butanone, for
+example, gives two molecules of ethanoic acid: the \(\mathrm{CH_3CO{-}}\) fragment becomes \(\mathrm{CH_3COOH}\),
+and the \(\mathrm{{-}CH_2CH_3}\) fragment is oxidised at its \(\mathrm{CH_2}\) to \(\mathrm{CH_3COOH}\).
+
+Because aldehydes are oxidised so easily and ketones not at all, mild oxidising agents distinguish them
+(Figure~\ref{fig:carbonyl-two-classic-tests}). Both classic reagents are complexes of a metal ion in alkaline
+solution; the ligand keeps the metal ion in solution (otherwise the hydroxide would precipitate), and the
+metal ion is reduced while the aldehyde is oxidised to its carboxylate anion.
 
 \begin{figure}[htbp]
 \centering
 \figinput{carbonyl_two_classic_tests}
-\figcaption{fig:carbonyl-two-classic-tests}{The two classic tests for the aldehyde group. Both reagents are mild oxidising agents that oxidise RCHO to the carboxylate and are themselves reduced. Benedict's solution (copper(II) citrate) behaves like Fehling's and is used to detect glucose in urine.}
+\figcaption{fig:carbonyl-two-classic-tests}{The two classic tests for the aldehyde group. Both reagents are mild oxidising agents in alkaline solution: the aldehyde is oxidised to the carboxylate (carbon \(+1\to+3\), two electrons lost) and the metal ion is reduced, silver(I) to the metal, which coats the glass as a mirror, and copper(II) to red-brown copper(I) oxide. Check that each equation balances in atoms and in charge. Benedict's solution (copper(II) citrate) behaves like Fehling's and is used to detect glucose in urine.}
 \end{figure}
 
-\textbf{The haloform reaction.} Methyl ketones (\(\mathrm{CH_3CO{-}R}\)), ethanal, and alcohols that are
-oxidised to them (\(\mathrm{CH_3CH(OH){-}R}\), ethanol) react with a halogen in sodium hydroxide (sodium
-hypohalite, NaOX). The three α-hydrogens of the methyl group are replaced by halogen one after another ---
-each substitution makes the next easier, because the halogen's −I effect makes the remaining α-H more acidic
---- and the \(\mathrm{CX_3}\) group is then cleaved off by hydroxide:
+\textbf{Tollens' reagent} is made by adding ammonia solution to silver nitrate until the brown precipitate of
+silver oxide first formed just redissolves as the complex \(\mathrm{[Ag(NH_3)_2]^+}\). Warmed with any
+aldehyde, aliphatic or aromatic, it deposits metallic silver as a mirror on a clean test tube. \textbf{Fehling's
+solution} is made by mixing equal volumes of Fehling A (aqueous copper(II) sulphate) and Fehling B (alkaline
+sodium potassium tartrate, which complexes \(\mathrm{Cu^{2+}}\)). Warmed with an \emph{aliphatic} aldehyde, the
+deep blue solution gives a red-brown precipitate of \(\mathrm{Cu_2O}\). \textbf{Aromatic aldehydes do not
+reduce Fehling's solution}, though they reduce Tollens' reagent. Fehling's copper(II) complex is the weaker
+oxidant under the test conditions, and benzaldehyde, whose aldehyde group is stabilised by conjugation with
+the ring and which has no \(\alpha\)-hydrogen to help it react in alkali, is not oxidised by it at a useful
+rate. (This explanation is the usual one at this level; the full reason is not settled, and the result is best
+learned as an experimental fact.) Ketones give neither test. A third mild test, Schiff's reagent (a dye
+decolourised by sulphur dioxide), turns magenta with aldehydes and is used in the laboratory course.
 
-\[
-\mathrm{RCOCH_3 + 3NaOX \to RCOCX_3 + 3NaOH}, \qquad \mathrm{RCOCX_3 + NaOH \to RCOONa + CHX_3}
-\]
+\begin{exbox}{Telling four carbonyl compounds apart}\label{ex:carbonyl-tests}
+Four unlabelled bottles hold propanal, propanone, benzaldehyde and acetophenone. Which tests identify them?
 
-With iodine the product is iodoform, \(\mathrm{CHI_3}\), a yellow precipitate with a characteristic
-antiseptic smell --- the \textbf{iodoform test}. The reaction removes one carbon: the methyl ketone becomes
-a carboxylic acid with one carbon fewer.
+\emph{Reasoning.} All four give an orange 2,4-DNP precipitate (they all have C=O), so that test does not
+separate them. Use the aldehyde tests first, then a test for the \(\mathrm{CH_3CO{-}}\) group.
 
-\begin{ideabox}{}
+Tollens' reagent gives a silver mirror with \textbf{propanal} and \textbf{benzaldehyde} only (the
+aldehydes). Of these two, only propanal reduces Fehling's solution (aliphatic), which identifies it. Of the
+two ketones, both are methyl ketones and both give the iodoform test of
+Section~\ref{sec:carbonyl-haloform}, so a different property is needed: acetophenone is aromatic (it burns
+with a sooty flame and is insoluble in water), propanone is miscible with water. Alternatively, nitration
+followed by tests would do, but solubility is enough.
+\end{exbox}
 
-Iodoform-positive compounds contain \(\mathrm{CH_3CO{-}}\) or a group that \(\mathrm{I_2/NaOH}\) can oxidise
-to it, \(\mathrm{CH_3CH(OH){-}}\). Positive: ethanal, propanone, butanone, acetophenone, ethanol,
-propan-2-ol, butan-2-ol. Negative: methanal, propanal, pentan-3-one, benzaldehyde, methanol, propan-1-ol.
-Ethanal is the only aldehyde, and ethanol the only primary alcohol, that gives the test.
+\section{The \texorpdfstring{$\alpha$}{Alpha}-Hydrogen, and Aldehydes Without One}\label{sec:carbonyl-part-alpha-hydrogen}
 
-\end{ideabox}
+So far the carbonyl compound has been the electrophile. Now it becomes the nucleophile. The polarity that
+makes the carbonyl carbon electron-poor also makes the hydrogens on the \emph{next} carbon acidic, and the
+anion formed by removing one of them attacks other carbonyl groups. This part explains that acidity and the
+three reactions that depend on it (halogenation and the haloform reaction, the aldol reaction) or on its
+absence (the Cannizzaro reaction).
 
 \subsection{The acidity of α-hydrogens}\label{sec:carbonyl-acidity-hydrogens}
 
-A hydrogen on the carbon next to a carbonyl group (the \textbf{α-carbon}) is far more acidic than an
-ordinary C--H: propanone has p\(K_a \approx 19\), against about 50 for ethane. The reason is the stability
-of the conjugate base, the \textbf{enolate ion}, whose negative charge is shared by resonance between the
-α-carbon and the electronegative oxygen:
+The carbon next to a carbonyl group is the \textbf{α-carbon}, and hydrogens on it are
+\textbf{α-hydrogens}; the next carbon along is β, and so on. An α-hydrogen is far more acidic than an ordinary
+C--H: propanone has p\(K_a \approx 19\), against about 50 for ethane (\chref{ch:orgfound}). The reason, as for
+every acid, is the stability of the conjugate base (\chref{ch:electronic},
+Section~\ref{sec:elec-makes-acid-strong}). Removing an α-hydrogen as \(\mathrm{H^+}\) leaves a pair of electrons
+on the α-carbon, in a \(p\) orbital parallel to the \(\pi\) bond of C=O. That pair is delocalised into the
+carbonyl group: one resonance structure has the charge on carbon, the other on the electronegative oxygen,
+which holds it much better (Figure~\ref{fig:carbonyl-enolate-ion-because}). The resulting anion is the
+\textbf{enolate ion}.
 
 \begin{figure}[htbp]
 \centering
 \figinput{carbonyl_enolate_ion_because}
-\figcaption{fig:carbonyl-enolate-ion-because}{The enolate ion. Because its charge is shared with oxygen, it forms readily with bases. It is a carbon nucleophile — the key to aldol and many other carbon--carbon bond-forming reactions. The same delocalisation explains keto--enol tautomerism (\chref{ch:isomerism}).}
+\figcaption{fig:carbonyl-enolate-ion-because}{Formation of the enolate ion of propanone. Hydroxide removes an α-hydrogen (red); the C--H bonding pair stays on the α-carbon. The two resonance structures of the enolate put the negative charge on the α-carbon or on oxygen; the structure with the charge on oxygen is the larger contributor, which is why the α-hydrogen is acidic. The enolate is nevertheless a carbon nucleophile in the reactions of this part, because new bonds to carbon (C--C, C--halogen) are stronger. Protonating the enolate on oxygen gives the enol, the minor tautomer (\chref{ch:isomerism}).}
 \end{figure}
 
-\subsection{The aldol reaction}\label{sec:carbonyl-aldol-reaction}
+\begin{exbox}{How much more acidic?}\label{ex:carbonyl-alpha-acidity}
+Propanone has p\(K_a = 19\) and ethane p\(K_a \approx 50\). By what factor is propanone the stronger acid? Can
+hydroxide (water has p\(K_a\) 15.7) convert propanone completely into its enolate?
 
-When an aldehyde or ketone with α-hydrogens is treated with dilute NaOH, its enolate attacks the carbonyl
-carbon of a second molecule. The product is a \textbf{β-hydroxy aldehyde} (an
-\emph{ald}ehyde-alcoh\emph{ol}, hence \textbf{aldol}) or β-hydroxy ketone. On heating, it loses water to
-give an \textbf{α,β-unsaturated carbonyl compound}, in which the new C=C is conjugated with C=O; the overall
-process is the \textbf{aldol condensation}.
+\emph{Reasoning.} \(K_a = 10^{-\mathrm{p}K_a}\), so the ratio of the two \(K_a\) values is \(10\) raised to the
+difference in p\(K_a\) (\chref{ch:equilibrium}).
 
-\begin{mechbox}{Aldol reaction of ethanal}
+The ratio is \(10^{50-19} = 10^{31}\). For
+\(\mathrm{CH_3COCH_3 + OH^- \rightleftharpoons CH_3COCH_2^- + H_2O}\), \(K = K_a(\text{propanone})/K_a(\text{water})
+= 10^{-19}/10^{-15.7} = 10^{-3.3} \approx 5\times10^{-4}\). So hydroxide converts only a tiny fraction of the
+ketone into enolate at any moment; but that small, constantly renewed supply of a strong nucleophile, in the
+presence of a large excess of un-ionised ketone to attack, is exactly what the aldol reaction needs.
+\ans{\(10^{31}\); no, \(K\approx5\times10^{-4}\)}
+\end{exbox}
 
-\textbf{Step 1.} \(\mathrm{OH^-}\) removes an α-hydrogen:
-\(\mathrm{CH_3CHO + OH^- \rightleftharpoons {}^-CH_2CHO + H_2O}\). \textbf{Step 2.} The enolate carbon
-attacks the carbonyl carbon of a second ethanal molecule (nucleophilic addition), forming a new C--C bond.
-\textbf{Step 3.} The alkoxide takes a proton from water: \[
-\mathrm{2CH_3CHO \xrightarrow{dil.\ NaOH} CH_3CH(OH)CH_2CHO \xrightarrow{\Delta,\ -H_2O} CH_3CH{=}CHCHO}
-\] 3-hydroxybutanal (aldol) dehydrates to but-2-enal (crotonaldehyde). Propanone similarly gives
-4-hydroxy-4-methylpentan-2-one and then 4-methylpent-3-en-2-one.
+\begin{misconception}
+``Every aldehyde has an α-hydrogen, because it has an H on the carbonyl carbon.'' The aldehydic hydrogen is on
+the carbonyl carbon itself, not on the α-carbon, and it is not acidic (removing it would leave a pair in an
+sp\(^2\) orbital in the plane, which cannot overlap with the \(\pi\) system). Methanal (no α-carbon at all),
+benzaldehyde (the α-carbon is a ring carbon with no H) and 2,2-dimethylpropanal, \(\mathrm{(CH_3)_3CCHO}\),
+have \emph{no} α-hydrogen, and so cannot form an enolate. Count hydrogens on the carbon \emph{next to} C=O.
+\end{misconception}
+
+\subsection{Halogenation and the haloform reaction}\label{sec:carbonyl-haloform}
+
+Enolates react with halogens: the electron-rich α-carbon attacks \(\mathrm{X_2}\), and a halogen replaces an
+α-hydrogen. In alkaline solution a methyl ketone does not stop at one substitution. Each halogen introduced
+withdraws electrons (−I), which makes the remaining α-hydrogens on that carbon \emph{more} acidic, so the
+second and third substitutions are faster than the first and the methyl group becomes \(\mathrm{CX_3}\). The
+\(\mathrm{CX_3}\) group, carrying three electron-withdrawing halogens, can then leave as the anion
+\(\mathrm{CX_3^-}\) when hydroxide adds to the C=O. This is the \textbf{haloform reaction}. It is given by
+methyl ketones (\(\mathrm{CH_3CO{-}R}\)), ethanal, and alcohols that the reagent oxidises to them
+(\(\mathrm{CH_3CH(OH){-}R}\), and ethanol), with a halogen in sodium hydroxide (that is, sodium hypohalite,
+NaOX).
+\[
+\mathrm{RCOCH_3 + 3NaOX \to RCOCX_3 + 3NaOH}, \qquad \mathrm{RCOCX_3 + NaOH \to RCOONa + CHX_3}
+\]
+
+\begin{mechbox}{The haloform reaction of a methyl ketone}
+
+\begin{center}
+\setchemfig{atom sep=1.9em}
+\chemfig{R-C(-[@{oc}2]@{o}\charge{0=\:,180=\:}{O}^{-})=[@{cc}]CH_2}\hspace{1.4em}%
+\chemfig{@{i1}I-[@{ii}]@{i2}I}%
+\chemmove{\draw[curly](o.east)..controls +(0:4mm) and +(20:4mm)..(oc);
+          \draw[curly](cc)..controls +(-90:6mm) and +(-120:6mm)..(i1.south west);
+          \draw[curly](ii)..controls +(90:4mm) and +(90:4mm)..(i2.north);}
+\ \ $\longrightarrow$\ \
+\chemfig{R-C(=[2]O)-CH_2I}\ \(+\ \mathrm{I^-}\)
+\ \ $\xrightarrow[\text{(faster each time)}]{\text{twice more}}$\ \
+\chemfig{R-C(=[2]O)-CI_3}
+\par\bigskip
+\chemfig{@{oh}HO^{-}}\hspace{1.2em}%
+\chemfig{@{c}C(-[:-150]R)(-[:-30]CI_3)=[@{co}2]@{o2}O}%
+\chemmove{\draw[curly](oh.east)..controls +(20:5mm) and +(160:5mm)..(c.west);
+          \draw[curly](co)..controls +(0:5mm) and +(-20:5mm)..(o2.east);}
+\ \ $\longrightarrow$\ \
+\chemfig{HO-C(-[@{oc3}2]@{o3}\charge{0=\:}{O}^{-})(-[6]R)-[@{ccx}]@{ci}CI_3}%
+\chemmove{\draw[curly](o3.east)..controls +(0:4mm) and +(30:4mm)..(oc3);
+          \draw[curly](ccx)..controls +(-90:5mm) and +(-120:5mm)..(ci.south);}
+\ \ $\longrightarrow$\ \
+\chemfig{HO-C(=[2]O)-R}\ \(+\ \mathrm{{}^-CI_3}\ \longrightarrow\ \mathrm{RCOO^-} + \mathrm{CHI_3}\!\downarrow\)
+\end{center}
+
+\textbf{Top row.} The enolate (formed as in Figure~\ref{fig:carbonyl-enolate-ion-because}) attacks iodine
+through its α-carbon: the oxygen lone pair re-forms C=O, the C=C \(\pi\) pair bonds to one iodine atom, and the
+I--I pair leaves on the other as iodide. Repeating this twice more gives \(\mathrm{RCOCI_3}\).
+\textbf{Bottom row.} Hydroxide adds to the C=O (nucleophilic addition); the alkoxide re-forms C=O and expels
+\(\mathrm{{}^-CI_3}\), an unusual carbon leaving group made stable by the three iodines. A final proton
+transfer from the acid to \(\mathrm{{}^-CI_3}\) gives the carboxylate and iodoform.
 
 \end{mechbox}
 
-\textbf{Cross-aldol reactions.} Two \emph{different} carbonyl compounds, both with α-hydrogens, give four
-products (each can be the enolate, each can be the acceptor), which is rarely useful. A cross-aldol becomes
-clean when one partner has \emph{no} α-hydrogen and so can only accept. The most important case is the
-\textbf{Claisen--Schmidt reaction}: benzaldehyde (no α-H) with ethanal, propanone or acetophenone, giving
-conjugated products such as cinnamaldehyde (\(\mathrm{C_6H_5CH{=}CHCHO}\)) and benzalacetophenone (chalcone,
-\(\mathrm{C_6H_5CH{=}CHCOC_6H_5}\)).
+With iodine the product is iodoform, \(\mathrm{CHI_3}\), a pale yellow precipitate with a characteristic
+antiseptic smell: the \textbf{iodoform test}. The reaction removes one carbon: the methyl ketone becomes a
+carboxylic acid with one carbon fewer (propanone gives ethanoate, acetophenone gives benzoate).
+
+\begin{ideabox}{Which compounds give the iodoform test}
+Iodoform-positive compounds contain \(\mathrm{CH_3CO{-}}\) bonded to H or to carbon, or a group that
+\(\mathrm{I_2/NaOH}\) can oxidise to it, \(\mathrm{CH_3CH(OH){-}}\). Positive: ethanal, propanone, butanone,
+acetophenone, ethanol, propan-2-ol, butan-2-ol. Negative: methanal, propanal, pentan-3-one, benzaldehyde,
+methanol, propan-1-ol. Ethanal is the only aldehyde, and ethanol the only primary alcohol, that gives the test.
+(Ethanoic acid and its esters have \(\mathrm{CH_3CO{-}}\) but do not give it: their α-hydrogens are much less
+acidic, and the carboxylate formed in alkali does not react.)
+\end{ideabox}
+
+\begin{exbox}{Iodoform from propanone}\label{ex:carbonyl-iodoform}
+What mass of iodoform can be obtained from 0.58 g of propanone with excess \(\mathrm{I_2}\) and NaOH? (\(M\):
+propanone 58.08, \(\mathrm{CHI_3}\) 393.73 g mol\(^{-1}\).)
+
+\emph{Reasoning.} One methyl ketone gives one \(\mathrm{CHI_3}\):
+\(\mathrm{CH_3COCH_3 + 3I_2 + 4NaOH \to CH_3COONa + CHI_3 + 3NaI + 3H_2O}\).
+
+\(n(\text{propanone}) = 0.58/58.08 = 9.99\times10^{-3}\) mol, so \(n(\mathrm{CHI_3})\) is the same, and its
+mass is \(9.99\times10^{-3}\times393.73 = 3.93\) g. (The heavy iodine atoms make the precipitate nearly
+seven times the mass of the ketone, which is why even small amounts are easily seen.)
+\ans{3.93 g}
+\end{exbox}
+
+\subsection{The aldol reaction}\label{sec:carbonyl-aldol-reaction}
+
+An enolate is a carbon nucleophile, and the most abundant electrophile around it is the C=O of other molecules
+of the same carbonyl compound. When an aldehyde or ketone with α-hydrogens is treated with dilute NaOH, its
+enolate attacks the carbonyl carbon of a second molecule. The product is a \textbf{β-hydroxy aldehyde} (an
+\emph{ald}ehyde-alcoh\emph{ol}, hence \textbf{aldol}) or β-hydroxy ketone: a new C--C bond has joined the
+α-carbon of one molecule to the carbonyl carbon of the other. On heating, it loses water to give an
+\textbf{α,β-unsaturated carbonyl compound}; the overall process is the \textbf{aldol condensation}.
+
+\begin{mechbox}{Aldol reaction of ethanal}
+
+\begin{center}
+\setchemfig{atom sep=1.9em}
+\chemfig{H-C(=[2]O)-@{ch}CH_2-[@{bh}]@{h}H}\hspace{1.4em}%
+\chemfig{@{oh}\charge{90=\:,-90=\:,180=\:}{O}H^{-}}%
+\chemmove{\draw[curly](oh.north)..controls +(110:7mm) and +(60:7mm)..(h.north);
+          \draw[curly](bh)..controls +(-90:4mm) and +(-50:4mm)..(ch.south east);}
+\ \ $\rightleftharpoons$\ \
+\chemfig{H-C(=[2]O)-\charge{90=\:}{C}H_2^{-}}\ \ \(+\ \mathrm{H_2O}\)
+\par\bigskip
+\chemfig{H_3C-@{c}C(=[@{co}2]@{o}O)-[6]H}\hspace{1.6em}%
+\chemfig{@{e}\charge{180=\:}{C}H_2^{-}-C(=[2]O)-H}%
+\chemmove{\draw[curly](e.west)..controls +(150:6mm) and +(30:6mm)..(c.east);
+          \draw[curly](co)..controls +(180:5mm) and +(-160:5mm)..(o.west);}
+\ \ $\longrightarrow$\ \
+\chemfig{H_3C-C(-[2]O^{-})(-[6]H)-CH_2-C(=[2]O)-H}
+\ \ $\xrightarrow{\ \mathrm{H_2O}\ }$\ \
+\chemfig{H_3C-C(-[2]OH)(-[6]H)-CH_2-C(=[2]O)-H}\ \ \(+\ \mathrm{OH^-}\)
+\end{center}
+
+\textbf{Step 1.} \(\mathrm{OH^-}\) removes an α-hydrogen, forming the enolate (only a small fraction at any
+time; Example~\ref{ex:carbonyl-alpha-acidity}). \textbf{Step 2.} The enolate carbon attacks the carbonyl
+carbon of a second ethanal molecule (nucleophilic addition), forming a new C--C bond. \textbf{Step 3.} The
+alkoxide takes a proton from water, giving 3-hydroxybutanal (aldol) and regenerating \(\mathrm{OH^-}\), so
+the base is a catalyst. On heating, base removes the (now doubly activated) α-hydrogen between C=O and the
+C--OH carbon, and the enolate expels \(\mathrm{OH^-}\):
+\[
+\mathrm{2CH_3CHO \xrightarrow{dil.\ NaOH} CH_3CH(OH)CH_2CHO} \xrightarrow{\Delta,\ -\mathrm{H_2O}} \mathrm{CH_3CH{=}CHCHO}
+\]
+3-Hydroxybutanal (aldol) dehydrates to but-2-enal (crotonaldehyde).
+
+\end{mechbox}
+
+The dehydration goes easily, much more easily than for an ordinary alcohol, because the product's new C=C is
+\textbf{conjugated} with C=O: the four \(p\) orbitals of C=C--C=O overlap in one delocalised \(\pi\) system,
+which lowers the energy of the product (\chref{ch:electronic}). Propanone similarly gives
+4-hydroxy-4-methylpentan-2-one (diacetone alcohol) and then 4-methylpent-3-en-2-one (mesityl oxide). The
+aldol addition is reversible, and for ketones the equilibrium lies on the side of the starting ketone (only a
+few per cent of diacetone alcohol at equilibrium), so in practice the product is removed or dehydrated as it
+forms.
+
+\begin{exbox}{Predicting an aldol product}\label{ex:carbonyl-aldol-propanal}
+Give the aldol and the aldol condensation product of propanal, \(\mathrm{CH_3CH_2CHO}\).
+
+\emph{Method.} (1) Find the α-carbon (the \(\mathrm{CH_2}\) next to CHO). (2) Join that carbon of one molecule
+to the carbonyl carbon of the other, which becomes CH--OH. (3) For the condensation, remove the OH and one
+H from the α-carbon to make C=C.
+
+The α-carbon of one molecule, carrying its methyl group, bonds to C1 of the other:
+\(\mathrm{CH_3CH_2CH(OH){-}CH(CH_3){-}CHO}\). The longest chain containing CHO has five carbons: CHO is C1, the
+methyl is on C2 and the OH on C3, so the aldol is \textbf{3-hydroxy-2-methylpentanal}. Losing water between C2
+and C3 gives \(\mathrm{CH_3CH_2CH{=}C(CH_3)CHO}\), \textbf{2-methylpent-2-enal}. Note that the new bond is not
+between the two ends of the chains: the branch (the methyl on C2) is the tell-tale sign of an aldol.
+\ans{3-hydroxy-2-methylpentanal; 2-methylpent-2-enal}
+\end{exbox}
+
+\textbf{Crossed aldol reactions.} Two \emph{different} carbonyl compounds, both with α-hydrogens, give four
+products (each can be the enolate, each can be the acceptor), which is rarely useful. A crossed aldol becomes
+clean when one partner has \emph{no} α-hydrogen and so can only accept, and is also the better acceptor (an
+aldehyde rather than a ketone). The most important case is the \textbf{Claisen--Schmidt reaction}:
+benzaldehyde (no α-H) with ethanal, propanone or acetophenone, giving conjugated products such as
+cinnamaldehyde (\(\mathrm{C_6H_5CH{=}CHCHO}\)) and benzalacetophenone (chalcone,
+\(\mathrm{C_6H_5CH{=}CHCOC_6H_5}\)). Dehydration is especially easy here because the new C=C is conjugated
+with both the ring and the C=O.
+
+\begin{exbox}{A Claisen--Schmidt reaction}\label{ex:carbonyl-claisen-schmidt}
+Benzaldehyde is warmed with propanone and dilute NaOH. What forms (a) with the two in a 1:1 ratio; (b) with
+two moles of benzaldehyde per mole of propanone?
+
+\emph{Reasoning.} Only propanone has α-hydrogens, so only it forms an enolate; benzaldehyde, the more reactive
+carbonyl compound and unable to enolise, is the acceptor. Propanone's own self-aldol is slow and reversible.
+
+(a) The enolate \(\mathrm{CH_3COCH_2^-}\) adds to benzaldehyde, and dehydration gives
+\(\mathrm{C_6H_5CH{=}CHCOCH_3}\), \textbf{4-phenylbut-3-en-2-one} (benzalacetone). (b) The remaining methyl
+group of benzalacetone is still a methyl ketone with α-hydrogens, so a second condensation occurs at the other
+side: \(\mathrm{C_6H_5CH{=}CHCOCH{=}CHC_6H_5}\), \textbf{1,5-diphenylpenta-1,4-dien-3-one} (dibenzalacetone,
+\(\mathrm{C_{17}H_{14}O}\), a yellow solid).
+\end{exbox}
 
 \begin{connection}
 
@@ -336,9 +1011,9 @@ stereoisomer.
 
 \subsection{The Cannizzaro reaction}\label{sec:carbonyl-cannizzaro-reaction}
 
-Aldehydes with \emph{no} α-hydrogen (methanal, benzaldehyde, 2,2-dimethylpropanal) cannot form an enolate.
-With concentrated NaOH they undergo \textbf{disproportionation} instead: one molecule is oxidised to the
-carboxylate and another is reduced to the alcohol.
+Aldehydes with \emph{no} α-hydrogen (methanal, benzaldehyde, 2,2-dimethylpropanal) cannot form an enolate, so
+they cannot undergo the aldol reaction. With concentrated NaOH they do something else:
+\textbf{disproportionation}. One molecule is oxidised to the carboxylate and another is reduced to the alcohol.
 
 \[
 \mathrm{2HCHO + NaOH(conc.) \to HCOONa + CH_3OH}
@@ -346,30 +1021,128 @@ carboxylate and another is reduced to the alcohol.
 \mathrm{2C_6H_5CHO + NaOH(conc.) \to C_6H_5COONa + C_6H_5CH_2OH}
 \]
 
-\begin{mechbox}{Cannizzaro reaction}
+In oxidation numbers (Example~\ref{ex:carbonyl-oxidation-levels}), the carbonyl carbon of benzaldehyde is
+\(+1\); in benzoate it is \(+3\) and in benzyl alcohol \(-1\). One molecule loses two electrons, the other
+gains two: a redox reaction between two molecules of the same compound. The electrons travel as a hydride
+ion.
 
-Hydroxide adds to one aldehyde molecule, giving a tetrahedral anion \(\mathrm{RCH(OH)O^-}\). This anion
-transfers a \textbf{hydride ion} (\(\mathrm{H^-}\), with its bonding pair) from its carbon to the carbonyl
-carbon of a second aldehyde molecule, reforming C=O to become the carboxylic acid, while the second molecule
-becomes an alkoxide. Proton exchange gives \(\mathrm{RCOO^-}\) and \(\mathrm{RCH_2OH}\). The hydride
-transfer is the rate-determining step.
+\begin{mechbox}{Cannizzaro reaction of benzaldehyde}
+
+\begin{center}
+\setchemfig{atom sep=1.9em}
+\chemfig{@{oh}HO^{-}}\hspace{1.2em}%
+\chemfig{@{c}C(-[:-150]C_6H_5)(-[:-30]H)=[@{co}2]@{o}O}%
+\chemmove{\draw[curly](oh.east)..controls +(20:5mm) and +(160:5mm)..(c.west);
+          \draw[curly](co)..controls +(0:5mm) and +(-20:5mm)..(o.east);}
+\ \ $\rightleftharpoons$\ \
+\chemfig{HO-C(-[:-120]C_6H_5)(-[:-60]H)-[2]O^{-}}
+\par\bigskip
+\chemfig{HO-C(-[@{oc}2]@{o1}\charge{180=\:}{O}^{-})(-[6]C_6H_5)-[@{ch}]H}\hspace{0.4em}%
+\chemfig{@{c2}C(=[@{co2}2]@{o2}O)(-[6]C_6H_5)-H}%
+\chemmove{\draw[curly](o1.west)..controls +(-150:5mm) and +(170:4mm)..(oc);
+          \draw[curly](ch)..controls +(90:6mm) and +(150:5mm)..(c2.north west);
+          \draw[curly](co2)..controls +(0:5mm) and +(-20:5mm)..(o2.east);}
+\ \ $\xrightarrow{\ \text{slow}\ }$\ \
+\chemfig{HO-C(=[2]O)-C_6H_5}\hspace{0.8em}%
+\chemfig{H-C(-[2]O^{-})(-[6]C_6H_5)-H}
+\ \ $\longrightarrow$\ \
+\(\mathrm{C_6H_5COO^-} + \mathrm{C_6H_5CH_2OH}\)
+\end{center}
+
+\textbf{Step 1.} Hydroxide adds to one aldehyde molecule, giving the tetrahedral anion
+\(\mathrm{C_6H_5CH(OH)O^-}\). \textbf{Step 2 (slow).} The negative oxygen pushes its lone pair back to re-form
+C=O, and the C--H bond, unable to stay on a carbon that now has four other bonds' worth of electron density,
+transfers its hydrogen \textbf{with the bonding pair} (a hydride ion) to the carbonyl carbon of a second
+aldehyde molecule. The first molecule has become benzoic acid; the second has become an alkoxide.
+\textbf{Step 3.} A fast proton transfer from the acid to the alkoxide gives benzoate and benzyl alcohol.
 
 \end{mechbox}
 
-In a \textbf{crossed Cannizzaro reaction} between methanal and another aldehyde without α-H, methanal is
-always the one oxidised (to methanoate), because it is the most reactive towards hydroxide attack, and the
-other aldehyde is reduced to its alcohol --- a clean way to make, for example, benzyl alcohol from
-benzaldehyde.
+Two pieces of evidence support this mechanism. The rate is second order in aldehyde (two molecules take part
+in the slow step). And when the reaction is run in \(\mathrm{D_2O}\), the benzyl alcohol formed has no
+deuterium on carbon: the new C--H hydrogen came from the other aldehyde molecule, not from the solvent.
+
+\begin{exbox}{A crossed Cannizzaro reaction}\label{ex:carbonyl-crossed-cannizzaro}
+Benzaldehyde is heated with an excess of methanal and concentrated NaOH. What are the products, and why is
+this a useful way to make benzyl alcohol?
+
+\emph{Reasoning.} In a crossed Cannizzaro reaction, the aldehyde that is attacked by hydroxide becomes the
+hydride donor (and is oxidised). Methanal is by far the more reactive aldehyde towards nucleophiles
+(Figure~\ref{fig:carbonyl-hydration-constants}), so hydroxide adds mainly to methanal.
+
+Methanal is oxidised to \textbf{sodium methanoate}, \(\mathrm{HCOONa}\), and benzaldehyde is reduced to
+\textbf{benzyl alcohol}, \(\mathrm{C_6H_5CH_2OH}\). In a simple Cannizzaro reaction half the benzaldehyde is
+``wasted'' as benzoate; here cheap methanal is sacrificed instead and nearly all the benzaldehyde becomes the
+alcohol.
+\end{exbox}
 
 \subsection{Electrophilic substitution in aromatic aldehydes and ketones}\label{sec:carbonyl-electrophilic-substitution-aromatic}
 
-The --CHO and --COR groups withdraw electrons from a benzene ring (−I, −R), so they deactivate it and direct
-electrophiles to the \emph{meta} position
-(\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-directive-influence-substituents}): nitration of
-benzaldehyde gives 3-nitrobenzaldehyde.
+In aromatic aldehydes and ketones the ring, too, can react, by electrophilic substitution
+(\chref{ch:hydrocarbons}). The --CHO and --COR groups withdraw electrons from the ring, by induction (−I) and,
+more importantly, by resonance (−R): the ring's \(\pi\) electrons are drawn onto the carbonyl oxygen, which
+places positive charge on the carbons \emph{ortho} and \emph{para} to the substituent. An incoming electrophile
+avoids those carbons, so the groups \textbf{deactivate} the ring and direct electrophiles to the
+\textbf{meta} position (\chref{ch:hydrocarbons},
+Section~\ref{sec:hydro-directive-influence-substituents}): nitration of benzaldehyde with concentrated
+\(\mathrm{HNO_3/H_2SO_4}\) gives 3-nitrobenzaldehyde, and bromination of acetophenone with
+\(\mathrm{Br_2/FeBr_3}\) gives 3-bromoacetophenone. The same deactivation is why Friedel--Crafts acylation
+stops after one acyl group (Section~\ref{sec:carbonyl-preparation-aldehydes-ketones}), and why Friedel--Crafts
+reactions fail altogether on a ring that already carries a carbonyl group.
+
+Figure~\ref{fig:carbonyl-reaction-map} gathers the reactions of the chapter under the three ideas that drive
+them.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{carbonyl_reaction_map}
+\figcaption{fig:carbonyl-reaction-map}{The reactions of aldehydes and ketones, grouped by the idea behind each. Left: a nucleophile adds to the electrophilic carbonyl carbon. Right, upper: the carbon's oxidation level changes. Right, lower: the α-hydrogen is removed to give an enolate, or, in aldehydes that have none, a hydride is transferred instead. Before learning a reaction as a fact, place it in one of these three groups.}
+\end{figure}
 
 \section{Summary}\label{sec:carbonyl-summary}
-% TODO(upgrade): write the summary
+
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Structure:} the carbonyl carbon is sp\(^2\), trigonal planar (about 120°); the \(\pi\) bond is
+sideways overlap of \(p\) orbitals, polarised towards oxygen (electronegativity 3.5 against 2.5). C=O is 121 pm
+and strongly polar (propanone 2.9 D): carbon is electrophilic, oxygen basic. Aldehydes RCHO (\emph{-al}),
+ketones \(\mathrm{RCOR'}\) (\emph{-one}).
+\item \textbf{Preparation:} oxidise 1° alcohols (PCC, Cu/573 K) or 2° alcohols; ozonolysis; hydration of
+alkynes; Rosenmund (RCOCl, \(\mathrm{H_2}\), poisoned Pd), Stephen (RCN, \(\mathrm{SnCl_2/HCl}\)), DIBAL-H;
+ketones from RCN + R\('\)MgX and RCOCl + \(\mathrm{R'_2Cd}\); Étard, Gattermann--Koch, side-chain chlorination,
+Friedel--Crafts acylation for aromatic compounds.
+\item \textbf{Physical properties:} dipole--dipole forces put boiling points above alkanes and ethers and
+below alcohols of similar mass; lower members are water-soluble because C=O accepts hydrogen bonds.
+\item \textbf{Nucleophilic addition:} the nucleophile attacks carbon from above or below the plane (about
+107° to C=O), carbon becomes sp\(^3\), oxygen is protonated. Reactivity \(\mathrm{HCHO > RCHO > ArCHO > R_2CO
+> ArCOR > Ar_2CO}\), from sterics and electron donation; −I groups raise it (chloral hydrate).
+\item \textbf{The reagents:} HCN with a trace of base (cyanohydrins, +1 C, racemic); \(\mathrm{NaHSO_3}\)
+(crystalline adducts of aldehydes and methyl ketones, reversible); RMgX (1°, 2°, 3° alcohols); ROH/dry HCl
+(hemiacetals, acetals, protecting groups); \(\mathrm{H_2N{-}Z}\) (oximes, hydrazones, 2,4-DNP derivatives,
+semicarbazones, imines), fastest near pH 4 because the nucleophile needs base and the dehydration needs acid.
+\item \textbf{Reduction:} \(\mathrm{NaBH_4}\) (mild, selective, in water or alcohol) and \(\mathrm{LiAlH_4}\)
+(strong, dry ether) deliver hydride to give 1° and 2° alcohols; Clemmensen (Zn--Hg/HCl, acid) and
+Wolff--Kishner (\(\mathrm{N_2H_4}\)/KOH, base) give \(\mathrm{CH_2}\).
+\item \textbf{Oxidation:} aldehydes (carbon \(+1\)) are oxidised to acids (\(+3\)) even by mild reagents;
+Tollens' silver mirror (all aldehydes), Fehling's red \(\mathrm{Cu_2O}\) (aliphatic aldehydes only); ketones
+resist, and are cleaved only by strong oxidants (Popoff's rule).
+\item \textbf{The α-hydrogen:} p\(K_a\approx19\) (enolate stabilised by resonance onto O). It gives the
+haloform reaction of \(\mathrm{CH_3CO{-}}\) and \(\mathrm{CH_3CH(OH){-}}\) compounds (yellow \(\mathrm{CHI_3}\),
+one carbon lost) and the aldol reaction (β-hydroxy carbonyl, then conjugated enal or enone); crossed aldols are
+clean when one partner has no α-H (Claisen--Schmidt).
+\item \textbf{No α-hydrogen:} concentrated NaOH gives the Cannizzaro disproportionation by hydride transfer;
+in a crossed Cannizzaro reaction methanal is oxidised. The ring of aromatic carbonyl compounds is deactivated
+and \emph{meta}-directing.
+\end{itemize}
+
+\smallskip\noindent\textbf{What to carry forward.} Nucleophilic addition to C=O is the master reaction of the
+rest of organic chemistry. In \chref{ch:acids} the same first step, attack on a carbonyl carbon to give a
+tetrahedral intermediate, is followed by loss of a leaving group, and that one change explains the whole
+reactivity order of acyl chlorides, anhydrides, esters and amides; the Hell--Volhard--Zelinsky reaction there
+uses an enol, the cousin of the enolate. In \chref{ch:amines} imines and nitriles are reduced to amines, and
+the Hofmann reaction degrades an amide. In \chref{ch:biomolecules} glucose and fructose are a polyhydroxy
+aldehyde and ketone whose ring forms are hemiacetals, and the Fehling and Tollens tests reappear as tests for
+reducing sugars. The oxidation-number bookkeeping of \chref{ch:redox} has been used here to see that Tollens'
+test, the Cannizzaro reaction and the haloform reaction are all redox reactions.
 
 \section{Problem Types}\label{sec:carbonyl-problem-types}
 
@@ -377,19 +1150,31 @@ benzaldehyde gives 3-nitrobenzaldehyde.
 
 \begin{archetype}{Named preparations of aldehydes and ketones}\label{arch:carbonyl-1}
 
+\tell The question names a starting material and a reagent (or a named reaction) and asks for the carbonyl
+product, or asks which reaction converts one compound into another.
+
 \method Aldehyde from RCOCl: Rosenmund (\(\mathrm{H_2}\), Pd--\(\mathrm{BaSO_4}\)). From RCN: Stephen
-(\(\mathrm{SnCl_2/HCl}\), then \(\mathrm{H_3O^+}\)) or DIBAL-H. Benzaldehyde: Étard
-(\(\mathrm{CrO_2Cl_2}\)), Gattermann--Koch (CO, HCl, \(\mathrm{AlCl_3}\)/CuCl), benzal chloride hydrolysis.
-Ketone from RCN + \(\mathrm{R'MgX}\), from RCOCl + \(\mathrm{R'_2Cd}\), or by Friedel--Crafts acylation.
+(\(\mathrm{SnCl_2/HCl}\), then \(\mathrm{H_3O^+}\)) or DIBAL-H. From a 1° alcohol: PCC or Cu/573 K.
+Benzaldehyde: Étard (\(\mathrm{CrO_2Cl_2}\)), Gattermann--Koch (CO, HCl, \(\mathrm{AlCl_3}\)/CuCl), benzal
+chloride hydrolysis. Ketone from a 2° alcohol, from RCN + \(\mathrm{R'MgX}\), from RCOCl + \(\mathrm{R'_2Cd}\),
+from an alkyne (\(\mathrm{Hg^{2+}/H^+}\)), or by Friedel--Crafts acylation. Count the carbons: the Grignard and
+cadmium routes join two fragments.
+
+\trap Stopping at the right level. Acidified dichromate takes a primary alcohol past the aldehyde to the acid;
+an unpoisoned Pd catalyst takes RCOCl past the aldehyde to the alcohol; a Grignard reagent takes RCOCl past
+the ketone to a tertiary alcohol.
 
 \prob{NEET}\label{prob:carbonyl-1-1} The Rosenmund reduction converts (a) acyl chloride to aldehyde (b)
-ester to alcohol (c) nitrile to amine (d) ketone to alkane. \sol (a).
+ester to alcohol (c) nitrile to amine (d) ketone to alkane. \sol (a): \(\mathrm{H_2}\) over Pd poisoned with
+\(\mathrm{BaSO_4}\) reduces RCOCl to RCHO and stops there.
 
 \prob{NEET}\label{prob:carbonyl-1-2} Toluene → benzaldehyde with chromyl chloride is called the (a) Étard
-reaction (b) Stephen reaction (c) Rosenmund reaction (d) Cannizzaro reaction. \sol (a).
+reaction (b) Stephen reaction (c) Rosenmund reaction (d) Cannizzaro reaction. \sol (a): the Étard reaction
+oxidises the side-chain methyl group to CHO through a chromium complex.
 
 \prob{JEE Main}\label{prob:carbonyl-1-3} Ethanenitrile treated with \(\mathrm{CH_3MgBr}\) and then
-hydrolysed gives? \sol Propanone.
+hydrolysed gives? \sol Propanone: the methyl group adds to the nitrile carbon,
+\(\mathrm{CH_3C(CH_3){=}NMgBr}\), and hydrolysis turns C=N into C=O.
 
 \prob{JEE Main}\label{prob:carbonyl-1-4} Why is Pd poisoned with \(\mathrm{BaSO_4}\) in the Rosenmund
 reduction? \sol To lower its activity so that the aldehyde formed is not reduced further to the primary
@@ -399,19 +1184,27 @@ alcohol.
 
 \begin{archetype}{Reactivity towards nucleophilic addition}\label{arch:carbonyl-2}
 
-\method Fewer, smaller groups on C=O and stronger electron withdrawal → faster. Aldehydes \textgreater{}
-ketones; HCHO highest; aryl groups lower reactivity (resonance); −I groups (\(\mathrm{Cl_3C}\),
-\(\mathrm{NO_2C_6H_4}\)) raise it; +R groups (\(\mathrm{CH_3OC_6H_4}\)) lower it.
+\tell The question asks which carbonyl compound reacts fastest with HCN, \(\mathrm{NaHSO_3}\), a Grignard
+reagent or water, or asks for a set to be arranged in order of reactivity.
+
+\method Fewer and smaller groups on C=O, and stronger electron withdrawal from it, mean faster addition.
+Aldehydes \textgreater{} ketones; HCHO highest; an aryl group on C=O lowers reactivity (+R donation into C=O);
+−I and −R groups on the ring or chain (\(\mathrm{Cl_3C}\), \(\mathrm{NO_2C_6H_4}\)) raise it; +I and +R groups
+(\(\mathrm{CH_3C_6H_4}\), \(\mathrm{CH_3OC_6H_4}\)) lower it, +R more than +I.
+
+\trap Treating the benzene ring as electron-withdrawing next to C=O. Its resonance donation wins, so
+benzaldehyde is less reactive than ethanal, and acetophenone less than propanone.
 
 \prob{NEET}\label{prob:carbonyl-2-1} Most reactive towards nucleophilic addition: (a) propanone (b) ethanal
-(c) methanal (d) benzaldehyde? \sol (c).
+(c) methanal (d) benzaldehyde? \sol (c): no alkyl or aryl group to hinder attack or donate electrons.
 
 \prob{JEE Main}\label{prob:carbonyl-2-2} Arrange in increasing reactivity towards HCN: propanone, ethanal,
-butanone, methanal. \sol Butanone \textless{} propanone \textless{} ethanal \textless{} methanal.
+butanone, methanal. \sol Butanone \textless{} propanone \textless{} ethanal \textless{} methanal (the ethyl
+group of butanone is larger than methyl; each H in place of an alkyl group increases reactivity).
 
 \prob{JEE Main}\label{prob:carbonyl-2-3} Arrange in decreasing reactivity: \emph{p}-nitrobenzaldehyde,
 benzaldehyde, \emph{p}-methoxybenzaldehyde, \emph{p}-tolualdehyde. \sol \emph{p}-Nitro (−R) \textgreater{}
-benzaldehyde \textgreater{} \emph{p}-methyl (+I) \textgreater{} \emph{p}-methoxy (+R).
+benzaldehyde \textgreater{} \emph{p}-methyl (+I, hyperconjugation) \textgreater{} \emph{p}-methoxy (+R).
 
 \prob{JEE Advanced}\label{prob:carbonyl-2-4} Why does trichloroethanal form a stable hydrate while ethanal
 does not? \sol The three chlorines (−I) make the carbonyl carbon strongly electrophilic and destabilise the
@@ -422,16 +1215,23 @@ chlorines.
 
 \begin{archetype}{Products of addition and addition--elimination}\label{arch:carbonyl-3}
 
-\method HCN → cyanohydrin (+1 C); \(\mathrm{NaHSO_3}\) → crystalline adduct; ROH/HCl → hemiacetal → acetal;
-\(\mathrm{NH_2OH}\) → oxime; \(\mathrm{NH_2NH_2}\) → hydrazone; \(\mathrm{PhNHNH_2}\) → phenylhydrazone;
-2,4-DNP → orange 2,4-DNP-hydrazone; \(\mathrm{NH_2NHCONH_2}\) → semicarbazone. Count geometrical isomers of
-oximes from unsymmetrical carbonyls.
+\tell The question gives a carbonyl compound and a nucleophilic reagent and asks for the product, its name,
+the number of carbons or the number of isomers.
+
+\method HCN → cyanohydrin (+1 C; hydrolysis gives an α-hydroxy acid); \(\mathrm{NaHSO_3}\) → crystalline
+adduct; RMgX then \(\mathrm{H_3O^+}\) → alcohol; ROH/HCl → hemiacetal → acetal; \(\mathrm{NH_2OH}\) → oxime;
+\(\mathrm{NH_2NH_2}\) → hydrazone; \(\mathrm{C_6H_5NHNH_2}\) → phenylhydrazone; 2,4-DNP → orange
+2,4-DNP-hydrazone; \(\mathrm{NH_2NHCONH_2}\) → semicarbazone. Oximes and hydrazones from carbonyl compounds
+with two different groups exist as \emph{E} and \emph{Z} isomers.
+
+\trap Forgetting that the C=N product has no OH on carbon (water is lost), or counting a symmetrical ketone's
+oxime as two isomers.
 
 \prob{NEET}\label{prob:carbonyl-3-1} Propanone + hydroxylamine gives (a) propanone oxime (b) propanal oxime
-(c) hydrazone (d) semicarbazone. \sol (a).
+(c) hydrazone (d) semicarbazone. \sol (a): \(\mathrm{(CH_3)_2C{=}NOH}\), formed by addition and loss of water.
 
 \prob{JEE Main}\label{prob:carbonyl-3-2} Ethanal + HCN, then acid hydrolysis, gives? \sol 2-Hydroxypropanoic
-acid (lactic acid).
+acid (lactic acid): the cyanohydrin \(\mathrm{CH_3CH(OH)CN}\) is hydrolysed at --CN to --COOH.
 
 \prob{JEE Main}\label{prob:carbonyl-3-3} How many oximes (including geometrical isomers) does butanone form?
 \sol Two (\emph{E} and \emph{Z}), since the two groups on the C=N carbon, methyl and ethyl, differ.
@@ -446,37 +1246,58 @@ acid to protonate the tetrahedral intermediate's --OH for loss as water. pH 3.5 
 
 \begin{archetype}{Choosing a reducing agent}\label{arch:carbonyl-4}
 
-\method C=O → CHOH: \(\mathrm{NaBH_4}\) (mild; leaves C=C, esters), \(\mathrm{LiAlH_4}\),
-\(\mathrm{H_2}\)/catalyst (also reduces C=C). C=O → \(\mathrm{CH_2}\): Clemmensen (Zn--Hg/HCl; avoid with
-acid-sensitive groups) or Wolff--Kishner (\(\mathrm{NH_2NH_2}\), KOH, glycol; avoid with base-sensitive
-groups).
+\tell The question asks for a reagent that reduces one group and leaves another, or asks for the product of a
+named reduction.
+
+\method C=O → CHOH: \(\mathrm{NaBH_4}\) (mild; leaves C=C, esters, acids, nitro groups), \(\mathrm{LiAlH_4}\)
+(also reduces esters, acids, amides, nitriles), \(\mathrm{H_2}\)/catalyst (also reduces C=C). C=O →
+\(\mathrm{CH_2}\): Clemmensen (Zn--Hg/HCl; avoid with acid-sensitive groups) or Wolff--Kishner
+(\(\mathrm{NH_2NH_2}\), KOH, glycol; avoid with base-sensitive groups).
+
+\trap Choosing \(\mathrm{H_2}\)/Ni when a C=C must survive, \(\mathrm{LiAlH_4}\) when an ester must survive,
+or a Clemmensen reduction on a molecule containing an alcohol or acetal group.
 
 \prob{NEET}\label{prob:carbonyl-4-1} Clemmensen reduction converts propanone into (a) propan-2-ol (b)
-propane (c) propene (d) propanal. \sol (b).
+propane (c) propene (d) propanal. \sol (b): C=O becomes \(\mathrm{CH_2}\).
 
 \prob{JEE Main}\label{prob:carbonyl-4-2} Which reagent reduces \(\mathrm{CH_2{=}CHCHO}\) to
-\(\mathrm{CH_2{=}CHCH_2OH}\) without touching the C=C? \sol \(\mathrm{NaBH_4}\).
+\(\mathrm{CH_2{=}CHCH_2OH}\) without touching the C=C: (a) \(\mathrm{H_2}\)/Ni (b) \(\mathrm{NaBH_4}\) (c)
+Zn--Hg/HCl (d) \(\mathrm{NH_2NH_2}\)/KOH? \sol (b): hydride attacks only the electrophilic C=O carbon;
+\(\mathrm{H_2}\)/Ni would also saturate C=C, and (c) and (d) remove the oxygen altogether.
 
 \prob{JEE Main}\label{prob:carbonyl-4-3} Convert acetophenone into ethylbenzene. \sol Clemmensen (Zn--Hg,
 conc. HCl) or Wolff--Kishner (\(\mathrm{NH_2NH_2}\), then KOH in ethane-1,2-diol, heat).
+
+\prob{JEE Advanced}\label{prob:carbonyl-4-4} Ethyl 4-oxopentanoate, \(\mathrm{CH_3COCH_2CH_2COOC_2H_5}\), is
+treated (i) with \(\mathrm{NaBH_4}\) in ethanol, (ii) with excess \(\mathrm{LiAlH_4}\) in ether followed by
+water. Give the products. \sol (i) Only the ketone is reduced: \(\mathrm{CH_3CH(OH)CH_2CH_2COOC_2H_5}\)
+(ethyl 4-hydroxypentanoate). (ii) Both groups are reduced: \(\mathrm{CH_3CH(OH)CH_2CH_2CH_2OH}\)
+(pentane-1,4-diol) and ethanol from the ester's alkoxy group.
 
 \end{archetype}
 
 \begin{archetype}{Distinguishing tests for carbonyl compounds}\label{arch:carbonyl-5}
 
+\tell The question asks how to distinguish two compounds by a simple chemical test, or which compound gives
+a stated set of test results.
+
 \method 2,4-DNP orange ppt: any aldehyde or ketone. Tollens' silver mirror: any aldehyde. Fehling's red ppt:
-aliphatic aldehydes only. Iodoform yellow ppt: \(\mathrm{CH_3CO{-}}\) or \(\mathrm{CH_3CH(OH){-}}\). Sodium
-bisulphite: aldehydes and methyl ketones.
+aliphatic aldehydes only. Iodoform yellow ppt: \(\mathrm{CH_3CO{-}}\) (on H or C) or \(\mathrm{CH_3CH(OH){-}}\).
+Sodium bisulphite: aldehydes and methyl ketones. State the observation for \emph{both} compounds.
+
+\trap Saying benzaldehyde reduces Fehling's solution, or forgetting that ethanal and ethanol (with their
+\(\mathrm{CH_3CO{-}}\) or \(\mathrm{CH_3CH(OH){-}}\) groups) give the iodoform test.
 
 \prob{NEET}\label{prob:carbonyl-5-1} Which reduces Fehling's solution: (a) benzaldehyde (b) propanone (c)
-ethanal (d) acetophenone? \sol (c).
+ethanal (d) acetophenone? \sol (c): it is the only aliphatic aldehyde; benzaldehyde is aromatic and the other
+two are ketones.
 
 \prob{JEE Main}\label{prob:carbonyl-5-2} How would you distinguish propanal from propanone? \sol Propanal
 gives a silver mirror with Tollens' reagent and a red precipitate with Fehling's solution; propanone gives
 neither but gives a positive iodoform test.
 
 \prob{JEE Main}\label{prob:carbonyl-5-3} Which gives both a positive iodoform test and a silver mirror? \sol
-Ethanal (\(\mathrm{CH_3CHO}\)) --- the only aldehyde with a \(\mathrm{CH_3CO{-}}\) group.
+Ethanal (\(\mathrm{CH_3CHO}\)), the only aldehyde with a \(\mathrm{CH_3CO{-}}\) group.
 
 \prob{JEE Main}\label{prob:carbonyl-5-4} How would you distinguish pentan-2-one from pentan-3-one? \sol
 Pentan-2-one is a methyl ketone and gives iodoform with \(\mathrm{I_2/NaOH}\); pentan-3-one does not.
@@ -485,9 +1306,16 @@ Pentan-2-one is a methyl ketone and gives iodoform with \(\mathrm{I_2/NaOH}\); p
 
 \begin{archetype}{Aldol reactions: products and counts}\label{arch:carbonyl-6}
 
-\method Identify the α-carbons. Enolate (from the α-C) attacks C=O of a partner → β-hydroxy carbonyl; heat →
-α,β-unsaturated. A compound without α-H can only accept. Two different enolisable partners → four aldols
-(ignoring stereoisomers). Claisen--Schmidt: ArCHO + enolisable ketone/aldehyde → conjugated product.
+\tell The question gives one or two carbonyl compounds and dilute alkali (perhaps with heating) and asks for
+the product, the number of products, or which compound cannot react.
+
+\method Identify the α-carbons and check that they carry hydrogen. The enolate (from the α-C) attacks the C=O
+of a partner → β-hydroxy carbonyl; heat → α,β-unsaturated (conjugated) product. A compound without α-H can only
+accept. Two different enolisable partners → four aldols (ignoring stereoisomers). Claisen--Schmidt: ArCHO +
+enolisable ketone or aldehyde → conjugated product.
+
+\trap Joining the two molecules end to end. The new bond is from the α-carbon of one to the carbonyl carbon of
+the other, so propanal gives a branched product, not a straight-chain one.
 
 \prob{NEET}\label{prob:carbonyl-6-1} Which does \emph{not} undergo aldol condensation: (a) ethanal (b)
 propanone (c) methanal (d) propanal? \sol (c): no α-H.
@@ -508,39 +1336,64 @@ cannot enolise); dehydration gives the conjugated chalcone, \(\mathrm{C_6H_5CH{=
 
 \begin{archetype}{Cannizzaro and crossed Cannizzaro}\label{arch:carbonyl-7}
 
+\tell The question gives an aldehyde and concentrated NaOH (or KOH) and asks for the products, or asks which
+aldehyde undergoes the reaction.
+
 \method Only aldehydes without α-H, with conc. NaOH. Self: half to \(\mathrm{RCOO^-}\), half to
 \(\mathrm{RCH_2OH}\). Crossed with HCHO: HCHO → \(\mathrm{HCOO^-}\), the other aldehyde → alcohol. Aldehydes
-with α-H undergo aldol instead.
+with α-H undergo aldol instead. The hydrogen that reduces the second molecule comes from the carbon of the
+first, as hydride.
+
+\trap Counting the aldehydic hydrogen as an α-hydrogen, and so wrongly ruling out benzaldehyde or methanal; or
+oxidising the wrong partner in a crossed reaction.
 
 \prob{NEET}\label{prob:carbonyl-7-1} Benzaldehyde with conc. NaOH gives (a) benzyl alcohol and sodium
-benzoate (b) benzoic acid only (c) benzyl alcohol only (d) an aldol. \sol (a).
+benzoate (b) benzoic acid only (c) benzyl alcohol only (d) an aldol. \sol (a): disproportionation, one molecule
+oxidised and one reduced.
 
 \prob{JEE Main}\label{prob:carbonyl-7-2} Benzaldehyde and methanal with conc. NaOH give? \sol Benzyl alcohol
-and sodium methanoate.
+and sodium methanoate: methanal, the more reactive aldehyde, is attacked by hydroxide and donates the hydride.
 
-\prob{JEE Advanced}\label{prob:carbonyl-7-3} Which aldehyde undergoes the Cannizzaro reaction: (a) ethanal
+\prob{JEE Main}\label{prob:carbonyl-7-3} Which aldehyde undergoes the Cannizzaro reaction: (a) ethanal
 (b) propanal (c) 2-methylpropanal (d) 2,2-dimethylpropanal? \sol (d): \(\mathrm{(CH_3)_3CCHO}\) has no
 α-hydrogen. (2-Methylpropanal has one α-H and gives the aldol reaction.)
+
+\prob{JEE Advanced}\label{prob:carbonyl-7-4} Benzaldehyde labelled with deuterium on the carbonyl carbon,
+\(\mathrm{C_6H_5CDO}\), is treated with concentrated NaOH in ordinary water. Where does the deuterium appear in
+the products, and what does this show? \sol In the alcohol, as \(\mathrm{C_6H_5CD_2OH}\) (one D it already had,
+one transferred from the other molecule); the benzoate has none. The deuterium moved from carbon to carbon
+without exchanging with the solvent, so the reducing agent is a hydride (here deuteride) transferred directly
+between the two aldehyde molecules.
 
 \end{archetype}
 
 \begin{archetype}{Structure determination of carbonyl compounds}\label{arch:carbonyl-8}
 
-\method Formula and DoU first. 2,4-DNP positive → C=O. Tollens/Fehling → aldehyde vs ketone. Iodoform →
-methyl ketone (or \(\mathrm{CH_3CH(OH)}\)). Cannizzaro → no α-H. Oxidation/reduction products and ozonolysis
-fix the skeleton.
+\tell The question gives a molecular formula and a set of test results or reaction products and asks for the
+structure.
+
+\method Formula and degree of unsaturation (DoU) first. 2,4-DNP positive → C=O. Tollens/Fehling → aldehyde vs
+ketone (Fehling negative but Tollens positive → aromatic aldehyde). Iodoform → methyl ketone (or
+\(\mathrm{CH_3CH(OH)}\)). Cannizzaro → no α-H. Oxidation and reduction products and ozonolysis fix the
+skeleton. Then check that no other isomer fits every clue.
+
+\trap Stopping at the first structure that fits: list all isomers of the formula that have the right
+functional group and eliminate each in turn.
 
 \prob{JEE Main}\label{prob:carbonyl-8-1} A compound \(\mathrm{C_3H_6O}\) gives a 2,4-DNP derivative and a
-positive iodoform test but does not reduce Tollens' reagent. Identify it. \sol Propanone.
+positive iodoform test but does not reduce Tollens' reagent. Identify it. \sol Propanone; the only other
+carbonyl isomer, propanal, reduces Tollens' reagent.
 
 \prob{JEE Main}\label{prob:carbonyl-8-2} A compound \(\mathrm{C_5H_{10}O}\) gives a 2,4-DNP derivative, a
-negative Tollens' test and a negative iodoform test. Identify it. \sol A ketone that is not a methyl ketone:
-pentan-3-one.
+negative Tollens' test and a negative iodoform test. Identify it. \sol A ketone that is not a methyl ketone.
+The ketones \(\mathrm{C_5H_{10}O}\) are pentan-2-one, 3-methylbutan-2-one (both methyl ketones) and
+pentan-3-one, so it is pentan-3-one.
 
 \prob{JEE Advanced}\label{prob:carbonyl-8-3} An aromatic compound \(\mathrm{C_8H_8O}\) gives a 2,4-DNP
 derivative and a yellow precipitate with \(\mathrm{I_2/NaOH}\), and on vigorous oxidation gives benzoic
 acid. Identify it. \sol DoU 5 (ring + C=O). A methyl ketone with one side chain: acetophenone,
-\(\mathrm{C_6H_5COCH_3}\).
+\(\mathrm{C_6H_5COCH_3}\). (Phenylethanal and the methylbenzaldehydes are aldehydes without
+\(\mathrm{CH_3CO{-}}\) and give no iodoform; the methylbenzaldehydes would also give phthalic acids.)
 
 \end{archetype}
 
@@ -552,7 +1405,7 @@ acid. Identify it. \sol DoU 5 (ring + C=O). A methyl ketone with one side chain:
 \item
   Give the product of the Stephen reduction of ethanenitrile.
 \item
-  Arrange in increasing reactivity towards nucleophilic addition: benzaldehyde, propanone, ethanal.
+  Arrange in increasing reactivity towards nucleophilic addition: benzaldehyde, acetophenone, ethanal.
 \item
   Write the product of propanone with (a) HCN (b) \(\mathrm{NH_2OH}\) (c) \(\mathrm{CH_3MgBr}\), then
   \(\mathrm{H_3O^+}\).
@@ -561,11 +1414,29 @@ acid. Identify it. \sol DoU 5 (ring + C=O). A methyl ketone with one side chain:
 \item
   Which of these give the iodoform test: ethanol, methanol, propanone, propanal, butan-2-ol?
 \item
+  Give a chemical test to distinguish benzaldehyde from acetophenone.
+\item
   Write the aldol and the aldol condensation product of propanone.
 \item
   Write the products of the Cannizzaro reaction of methanal.
 \item
+  Explain why \(\mathrm{NaBH_4}\) can be used in water or ethanol, while \(\mathrm{LiAlH_4}\) must be used in
+  dry ether.
+\item
+  What mass of silver is deposited when 1.16 g of propanal is completely oxidised by Tollens' reagent?
+  (\(M\): propanal 58.08, Ag 107.87 g mol\(^{-1}\).)
+\item
   Convert benzene into ethylbenzene without using a Friedel--Crafts alkylation.
+\item
+  Convert ethanal into butan-1-ol.
+\item
+  A compound A, \(\mathrm{C_4H_8O}\), gives a silver mirror with Tollens' reagent; its carbon chain is
+  branched. Identify A and give the product of its reaction with dilute NaOH. Why does this product not
+  dehydrate on warming as the aldol of ethanal does?
+\item
+  Benzaldehyde and propanone react in dilute NaOH. Give the product with (a) one mole and (b) two moles of
+  benzaldehyde per mole of propanone, and explain why benzaldehyde does not react with itself under these
+  conditions.
 \end{enumerate}
 
 \subsection*{Answers}
@@ -574,27 +1445,47 @@ acid. Identify it. \sol DoU 5 (ring + C=O). A methyl ketone with one side chain:
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  Ethanal (via the imine, then hydrolysis).
+  Ethanal (via the imine \(\mathrm{CH_3CH{=}NH}\), then hydrolysis).
 \item
-  Benzaldehyde ≈ propanone \textless{} ethanal (aromatic aldehydes and ketones are less reactive than
-  aliphatic aldehydes).
+  Acetophenone \textless{} benzaldehyde \textless{} ethanal: the aromatic ring donates electrons to C=O by
+  resonance, and the ketone has a second carbon group as well.
 \item
-  \begin{enumerate}
-  \def\labelenumii{(\alph{enumii})}
-  \tightlist
-  \item
-    2-Hydroxy-2-methylpropanenitrile (acetone cyanohydrin). (b) Propanone oxime. (c) 2-Methylpropan-2-ol.
-  \end{enumerate}
+  (a) 2-Hydroxy-2-methylpropanenitrile (acetone cyanohydrin), \(\mathrm{(CH_3)_2C(OH)CN}\). (b) Propanone
+  oxime, \(\mathrm{(CH_3)_2C{=}NOH}\). (c) 2-Methylpropan-2-ol, \(\mathrm{(CH_3)_3COH}\).
 \item
-  Fehling's solution is a weaker oxidising agent; aromatic aldehydes, stabilised by conjugation with the
-  ring, are not oxidised by it, but the stronger Tollens' reagent oxidises them.
+  Fehling's solution is the weaker oxidising agent under the test conditions; aromatic aldehydes, whose CHO
+  group is stabilised by conjugation with the ring, are not oxidised by it at a useful rate, but the stronger
+  Tollens' reagent oxidises them. (Learn the result as an experimental fact.)
 \item
   Ethanol, propanone and butan-2-ol.
 \item
-  4-Hydroxy-4-methylpentan-2-one; on heating, 4-methylpent-3-en-2-one (mesityl oxide).
+  Benzaldehyde gives a silver mirror with Tollens' reagent; acetophenone does not. Acetophenone, a methyl
+  ketone, gives a yellow precipitate of iodoform with \(\mathrm{I_2/NaOH}\); benzaldehyde does not.
+\item
+  4-Hydroxy-4-methylpentan-2-one (diacetone alcohol); on heating, 4-methylpent-3-en-2-one (mesityl oxide).
 \item
   Sodium methanoate and methanol.
 \item
+  The Al--H bond is strongly polarised towards hydrogen (Al 1.5, H 2.1), so \(\mathrm{LiAlH_4}\) is a powerful
+  hydride donor that reacts violently with any O--H, destroying itself and releasing \(\mathrm{H_2}\). The B--H
+  bond (B 2.0) is nearly non-polar, so \(\mathrm{NaBH_4}\) reacts only slowly with water or ethanol and survives
+  long enough to reduce the carbonyl group.
+\item
+  \(n(\text{propanal}) = 1.16/58.08 = 0.0200\) mol; each RCHO gives 2 Ag, so \(n(\mathrm{Ag}) = 0.0399\) mol and
+  the mass is \(0.0399\times107.87 = 4.31\) g.
+\item
   Friedel--Crafts acylation with ethanoyl chloride/\(\mathrm{AlCl_3}\) gives acetophenone; Clemmensen or
   Wolff--Kishner reduction gives ethylbenzene (no rearrangement, no polysubstitution).
+\item
+  Aldol condensation (dilute NaOH, then heat) gives but-2-enal, \(\mathrm{CH_3CH{=}CHCHO}\); hydrogen over Ni
+  reduces both C=C and C=O to give \(\mathrm{CH_3CH_2CH_2CH_2OH}\).
+\item
+  A is 2-methylpropanal, \(\mathrm{(CH_3)_2CHCHO}\) (the only branched aldehyde \(\mathrm{C_4H_8O}\)). It has one
+  α-hydrogen, so it gives an aldol: \(\mathrm{(CH_3)_2CHCH(OH)C(CH_3)_2CHO}\), 3-hydroxy-2,2,4-trimethylpentanal.
+  The α-carbon of this product (C2) carries two methyl groups and no hydrogen, so no C=C can form between C2 and
+  C3: the usual dehydration is impossible.
+\item
+  (a) 4-Phenylbut-3-en-2-one, \(\mathrm{C_6H_5CH{=}CHCOCH_3}\). (b) 1,5-Diphenylpenta-1,4-dien-3-one,
+  \(\mathrm{C_6H_5CH{=}CHCOCH{=}CHC_6H_5}\). Benzaldehyde has no α-hydrogen, so it cannot form an enolate; it
+  can only accept, and dilute NaOH is far too weak to bring about its Cannizzaro reaction.
 \end{enumerate}

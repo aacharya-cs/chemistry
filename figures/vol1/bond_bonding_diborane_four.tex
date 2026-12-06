@@ -1,17 +1,25 @@
-% fig:bond-bonding-diborane-four: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[>=Stealth,font=\footnotesize]
- \node[circle,draw=ink,fill=hlblue!15,minimum size=8mm] (bl) at (-1.1,0){B};
- \node[circle,draw=ink,fill=hlblue!15,minimum size=8mm] (br) at (1.1,0){B};
- \node[circle,draw=ink,fill=hlamb!20,minimum size=6mm] (hb1) at (0,0.9){H};
- \node[circle,draw=ink,fill=hlamb!20,minimum size=6mm] (hb2) at (0,-0.9){H};
- \node[circle,draw=ink,fill=hlgreen!16,minimum size=6mm] (t1) at (-2.4,0.8){H};
- \node[circle,draw=ink,fill=hlgreen!16,minimum size=6mm] (t2) at (-2.4,-0.8){H};
- \node[circle,draw=ink,fill=hlgreen!16,minimum size=6mm] (t3) at (2.4,0.8){H};
- \node[circle,draw=ink,fill=hlgreen!16,minimum size=6mm] (t4) at (2.4,-0.8){H};
- \draw[ink,thick] (bl)--(t1); \draw[ink,thick] (bl)--(t2);
- \draw[ink,thick] (br)--(t3); \draw[ink,thick] (br)--(t4);
- \draw[hlred,thick] (bl) to[bend left=28] (hb1) to[bend left=28] (br);
- \draw[hlred,thick] (bl) to[bend right=28] (hb2) to[bend right=28] (br);
- \node[hlred,align=center] at (0,-2.0){two 3c--2e bridge bonds};
- \node[hlgreen] at (-2.4,1.55){terminal 2c--2e};
+% fig:bond-bonding-diborane-four: structure and bonding of B2H6; four terminal 2c-2e B-H bonds in one plane, two 3c-2e B-H-B bridges above and below it
+\begin{tikzpicture}[font=\footnotesize]
+  \coordinate (B1) at (-1.0,0); \coordinate (B2) at (1.0,0);
+  \coordinate (Hb1) at (0,1.05); \coordinate (Hb2) at (0,-1.05);
+  \coordinate (T1) at (-2.15,0.75); \coordinate (T2) at (-2.15,-0.75);
+  \coordinate (T3) at (2.15,0.75); \coordinate (T4) at (2.15,-0.75);
+  % banana bonds (3c-2e), drawn under the atom labels
+  \path[fill=cAcc!25,draw=cAcc,thin line] (B1) .. controls (-0.75,1.1) and (-0.35,1.35) .. (Hb1) .. controls (0.35,1.35) and (0.75,1.1) .. (B2) .. controls (0.55,0.55) and (-0.55,0.55) .. (B1);
+  \path[fill=cAcc!25,draw=cAcc,thin line] (B1) .. controls (-0.75,-1.1) and (-0.35,-1.35) .. (Hb2) .. controls (0.35,-1.35) and (0.75,-1.1) .. (B2) .. controls (0.55,-0.55) and (-0.55,-0.55) .. (B1);
+  % terminal bonds (2c-2e)
+  % upper terminal H toward the viewer (wedge), lower one away (dashes): the B2H4 plane is perpendicular to the page
+  \fill[cInk] ($(B1)!0.13!(T1)$) -- ($(T1)!0.2!(B1)+(0.05,0.07)$) -- ($(T1)!0.2!(B1)+(-0.05,-0.07)$) -- cycle;
+  \fill[cInk] ($(B2)!0.13!(T3)$) -- ($(T3)!0.2!(B2)+(0.05,-0.07)$) -- ($(T3)!0.2!(B2)+(-0.05,0.07)$) -- cycle;
+  \draw[line width=0.75pt,cInk,dash pattern=on 1.5pt off 1.2pt,shorten <=5pt,shorten >=6pt] (B1)--(T2);
+  \draw[line width=0.75pt,cInk,dash pattern=on 1.5pt off 1.2pt,shorten <=5pt,shorten >=6pt] (B2)--(T4);
+  % atoms
+  \foreach \p in {B1,B2} \node[fill=white,inner sep=1.2pt,font=\small] at (\p) {B};
+  \foreach \p in {Hb1,Hb2,T1,T2,T3,T4} \node[fill=white,inner sep=1pt,font=\small] at (\p) {H};
+  % labels
+  \draw[leader,cInk] (-1.6,0.55)--(-2.9,1.35) node[above,align=center] {terminal B--H:\\2c--2e (119 pm)};
+  \draw[leader,cInk] (0.3,-1.0)--(1.6,-1.7) node[right,align=left] {bridge B--H--B:\\3c--2e (133 pm)};
+  \node[text=cSteel,align=left,right] at (2.6,0) {B atoms and terminal H:\\one plane, at right\\angles to the page};
+  \node[text=cSteel] at (0.95,1.4) {above it};
+  \node[text=cSteel] at (-0.95,-1.4) {below it};
 \end{tikzpicture}

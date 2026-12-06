@@ -1,9 +1,15 @@
-% fig:bond-bond-order-length: converted from the source book; cached by \tikzfig
+% fig:bond-bond-order-length: C--C, C=C, C#C bond lengths (154, 134, 120 pm) and bond enthalpies (348, 614, 839 kJ/mol); cached by \tikzfig
 \begin{tikzpicture}
-\begin{axis}[width=6.3cm,height=4.8cm,ybar,bar width=14pt,symbolic x coords={C--C,C=C,C$\equiv$C},xtick=data,ymin=0,ymax=180,ylabel={length / pm},title={\footnotesize bond length},nodes near coords,every node near coord/.append style={font=\tiny},enlarge x limits=0.3]
-\addplot[fill=hlblue!60,draw=hlblue] coordinates {(C--C,154)(C=C,134)(C$\equiv$C,120)};
+\begin{axis}[width=6.3cm,height=4.8cm,ybar,bar width=14pt,symbolic x coords={s,d,t},xtick=data,
+  xticklabels={C--C\\order 1,C$=$C\\order 2,C$\equiv$C\\order 3},xticklabel style={align=center,font=\scriptsize},
+  ymin=0,ymax=180,ylabel={bond length / pm},title={\footnotesize bond length},nodes near coords,
+  every node near coord/.append style={font=\scriptsize},enlarge x limits=0.3]
+\addplot[fill=cPrim!45,draw=cPrim] coordinates {(s,154)(d,134)(t,120)};
 \end{axis}
-\begin{axis}[xshift=6.9cm,width=6.3cm,height=4.8cm,ybar,bar width=14pt,symbolic x coords={C--C,C=C,C$\equiv$C},xtick=data,ymin=0,ymax=950,ylabel={enthalpy / kJ mol$^{-1}$},title={\footnotesize bond enthalpy},nodes near coords,every node near coord/.append style={font=\tiny},enlarge x limits=0.3]
-\addplot[fill=hlred!60,draw=hlred] coordinates {(C--C,348)(C=C,614)(C$\equiv$C,839)};
+\begin{axis}[xshift=7.0cm,width=6.3cm,height=4.8cm,ybar,bar width=14pt,symbolic x coords={s,d,t},xtick=data,
+  xticklabels={C--C\\order 1,C$=$C\\order 2,C$\equiv$C\\order 3},xticklabel style={align=center,font=\scriptsize},
+  ymin=0,ymax=950,ylabel={bond enthalpy / kJ\,mol$^{-1}$},title={\footnotesize bond enthalpy},nodes near coords,
+  every node near coord/.append style={font=\scriptsize},enlarge x limits=0.3]
+\addplot[fill=cCrim!45,draw=cCrim] coordinates {(s,348)(d,614)(t,839)};
 \end{axis}
 \end{tikzpicture}

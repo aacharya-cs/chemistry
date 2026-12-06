@@ -1,16 +1,25 @@
-% fig:purif-decision-tree-choosing: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\scriptsize]
-\tikzset{q/.style={draw=hlblue,fill=hlbluebg,rounded corners=2pt,align=center,text width=26mm,minimum height=8mm},
-         m/.style={draw=hlgreen,fill=hlgreenbg,rounded corners=2pt,align=center,text width=24mm,minimum height=13mm}}
-\node[q] (s) at (0,0) {is the compound a solid or a liquid?};
-\node[q] (sol) at (-4.1,-1.35) {solid};
-\node[q] (liq) at (3.0,-1.35) {liquid};
-\node[m] (sub) at (-5.55,-3.0) {sublimes on heating?\\\textbf{sublimation}};
-\node[m] (cry) at (-2.75,-3.0) {solubility rises with $T$?\\\textbf{crystallisation}};
-\node[m] (dis) at (0.2,-3.0) {b.p.\ differs, stable at b.p.?\\\textbf{distillation}};
-\node[m] (vac) at (3.0,-3.0) {decomposes at b.p.?\\\textbf{reduced pressure}};
-\node[m] (ste) at (5.8,-3.0) {steam-volatile, water-immiscible?\\\textbf{steam distillation}};
-\node[m,draw=hlamb,fill=hlambbg,text width=58mm] at (-3.0,-4.75) {small amounts, similar compounds, many components?\\\textbf{chromatography}};
-\node[m,draw=hlamb,fill=hlambbg,text width=58mm] at (3.6,-4.75) {more soluble in an organic solvent than in water?\\\textbf{differential extraction}};
-\foreach \a/\b in {s/sol,s/liq,sol/sub,sol/cry,liq/dis,liq/vac,liq/ste}{\draw[->,thick,ink!60] (\a)--(\b);}
+% fig:purif-decision-tree-choosing: choosing a purification method (redrawn 2026-12-06); cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,every node/.append style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}}]
+\tikzset{q/.style={draw=hlblue,fill=hlbluebg,rounded corners=2pt,align=center,text width=29mm,minimum height=10mm},
+         m/.style={draw=hlgreen,fill=hlgreenbg,rounded corners=2pt,align=center,text width=29mm,minimum height=11mm,inner sep=2pt},
+         a/.style={draw=hlamb,fill=hlambbg,rounded corners=2pt,align=center,text width=29mm,minimum height=11mm,inner sep=2pt},
+         br/.style={->,thick,ink!60}}
+\node[q,text width=95mm,minimum height=7mm] (root) at (5.7,0) {which physical property differs most between the compound and its impurities?};
+\node[q] (sol) at (0,-1.5) {the compound is\\a \textbf{solid}};
+\node[q] (liq) at (3.8,-1.5) {the compound is\\a \textbf{liquid}};
+\node[q] (aq)  at (7.6,-1.5) {the compound is\\\textbf{dissolved in water}};
+\node[q] (any) at (11.4,-1.5) {any state; \textbf{tiny amounts} or \textbf{similar compounds}};
+\foreach \n in {sol,liq,aq,any}{\draw[br] (root.south) -- (\n.north);}
+% leaves: condition, then the method
+\node[m] (s1) at (0.3,-3.05) {vapour pressure high below its m.p.?\\\textbf{sublimation}};
+\node[m] (s2) at (0.3,-4.45) {much more soluble hot than cold?\\\textbf{crystallisation}};
+\node[m] (l1) at (4.1,-3.05) {b.p.s more than about 25\,$^\circ$C apart?\\\textbf{simple distillation}};
+\node[m] (l2) at (4.1,-4.45) {b.p.s close together?\\\textbf{fractional distillation}};
+\node[m] (l3) at (4.1,-5.85) {decomposes below its b.p.?\\\textbf{reduced pressure}};
+\node[m] (l4) at (4.1,-7.25) {steam-volatile and immiscible with water?\\\textbf{steam distillation}};
+\node[a] (w1) at (7.9,-3.05) {more soluble in an immiscible organic solvent?\\\textbf{differential extraction}};
+\node[a] (c1) at (11.7,-3.05) {held differently by an adsorbent?\\\textbf{chromatography}};
+\foreach \c/\leaves in {0/{s1,s2},3.8/{l1,l2,l3,l4},7.6/{w1},11.4/{c1}}{
+  \foreach \l in \leaves {\draw[br] (\c-1.55,-2.0) |- (\l.west);}
+}
 \end{tikzpicture}

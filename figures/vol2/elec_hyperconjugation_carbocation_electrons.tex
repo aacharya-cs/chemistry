@@ -1,16 +1,21 @@
-% fig:elec-hyperconjugation-carbocation-electrons: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:elec-hyperconjugation-carbocation-electrons: hyperconjugation in a carbocation, as orbital overlap (left)
+% and as no-bond resonance (right); drawn inline by \figinput (a TikZ picture and chemfig)
+% The curly arrow on the right starts at the C-H bond and ends on the C-C bond, which becomes C=C.
 \begin{tikzpicture}[font=\footnotesize]
 \fill[hlblue!25] (2.2,0) .. controls (2.62,0.42) and (2.58,1.25) .. (2.2,1.3) .. controls (1.82,1.25) and (1.78,0.42) .. (2.2,0);
 \fill[hlblue!25] (2.2,0) .. controls (2.62,-0.42) and (2.58,-1.25) .. (2.2,-1.3) .. controls (1.82,-1.25) and (1.78,-0.42) .. (2.2,0);
-\node[text=hlblue] at (2.75,1.15){empty $p$};
-\fill[hlamb!45,rotate around={68:(0.6,0.55)}] (0.6,0.55) ellipse (0.62 and 0.17);
-\draw[thick] (0,0)--(2.2,0); \draw[thick] (0,0)--(0.75,0.9) node[above]{H};
+\node[text=hlblue,anchor=west] at (2.55,1.15){empty $2p$};
+\fill[hlamb!45,rotate around={50:(0.42,0.5)}] (0.42,0.5) ellipse (0.68 and 0.17);
+\draw[thick] (0,0)--(2.2,0); \draw[thick] (0,0)--(0.8,0.95) node[above]{H};
 \draw[thick] (0,0)--(-0.7,-0.6) node[below left]{H}; \draw[thick] (0,0)--(-0.8,0.25) node[left]{H};
 \draw[thick] (2.2,0)--(2.95,-0.55) node[right]{R}; \draw[thick] (2.2,0)--(3.0,0.35) node[right]{R};
-\fill (0,0) circle(1.5pt) (2.2,0) circle(1.5pt); \node at (2.25,-0.3){C$^+$};
-\draw[->,hlred,thick] (0.95,0.95) to[bend left=30] (1.95,0.85);
-\node[text=hlamb,align=center] at (0.1,1.55){C--H σ bond\\aligned with $p$};
+\fill (0,0) circle(1.5pt) (2.2,0) circle(1.5pt);
+\node[fill=hlblue!25,inner sep=1pt] at (2.2,-0.32){C$^+$}; \node at (-0.05,-0.3){C};
+\draw[->,hlred,thick] (0.95,0.8) to[bend left=35] (1.95,0.75);
+\node[text=hlamb!80!black,align=center] at (0.0,1.75){C--H σ bond lying\\parallel to the $p$ orbital};
 \end{tikzpicture}
 \qquad
-\setchemfig{atom sep=1.9em}
-\raisebox{1.2em}{\chemfig{H-C(-[2]H)(-[6]H)-C^{+}(-[1]R)-[7]R} $\ \leftrightarrow\ $ \chemfig{H^{+}\ \ C(-[2]H)(-[6]H)=C(-[1]R)-[7]R}}
+\setchemfig{atom sep=2.2em}
+\raisebox{1.0em}{\chemfig{H-C(-[@{ch}2]H)(-[6]H)-[@{cc}]C^{+}(-[1]R)-[7]R}%
+\chemmove{\draw[curly](ch)..controls +(0:5mm) and +(90:5mm)..(cc);}%
+$\ \leftrightarrow\ $ \chemfig{H-C(-[2]\phantom{H})(-[6]H)=C(-[1]R)-[7]R}\raisebox{2.6em}{\kern-4.6em$\mathrm{H^{+}}$}}

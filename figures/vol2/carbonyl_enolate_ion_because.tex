@@ -1,11 +1,18 @@
-% fig:carbonyl-enolate-ion-because: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=2.0em}
-\schemestart
-\chemfig{H_3C-C(=[2]O)-CH_2-H}
-\arrow{->[\scriptsize \ce{OH-}][\scriptsize $-$\ce{H2O}]}
-\chemfig{H_3C-C(=[2]O)-CH_2^{-}}
-\arrow{<->}
-\chemfig{H_3C-C(-[2]O^{-})=CH_2}
-\schemestop
-\par\smallskip
-\small propanone \hspace{2.4cm} enolate ion: charge on C \ \ $\leftrightarrow$\ \ charge on O
+% fig:carbonyl-enolate-ion-because: hydroxide removes an alpha-hydrogen of propanone; the enolate ion
+% is a resonance hybrid with the charge on the alpha-carbon or on oxygen.  Drawn inline by \figinput
+% (chemfig with curly arrows).
+{\setchemfig{atom sep=1.9em}%
+\begin{tabular}{@{}c@{\ }c@{\ }c@{\ }c@{\ }c@{}}
+\chemfig{H_3C-C(=[2]O)-@{ch}CH_2-[@{bh}]@{h}{\color{cCrim}H}}\hspace{1.4em}%
+\chemfig{@{oh}\charge{90=\:,-90=\:,180=\:}{O}H^{-}}%
+\chemmove{\draw[curly](oh.north)..controls +(110:7mm) and +(60:7mm)..(h.north);
+          \draw[curly](bh)..controls +(-90:4mm) and +(-50:4mm)..(ch.south east);}
+&$\xrightarrow{\ -\mathrm{H_2O}\ }$&
+\chemfig{H_3C-C(=[@{co}2]@{o}O)-[@{cc}]@{c}\charge{90=\:}{C}H_2^{-}}%
+\chemmove{\draw[curly](c.north)..controls +(100:6mm) and +(80:5mm)..(cc);
+          \draw[curly](co)..controls +(180:5mm) and +(150:5mm)..(o.west);}
+&$\longleftrightarrow$&
+\chemfig{H_3C-C(-[2]\charge{0=\:,180=\:,90=\:}{O}^{-})=CH_2}\\[9pt]
+\footnotesize propanone and hydroxide &&
+\footnotesize charge on the $\alpha$-carbon && \footnotesize charge on oxygen (larger contributor)
+\end{tabular}}

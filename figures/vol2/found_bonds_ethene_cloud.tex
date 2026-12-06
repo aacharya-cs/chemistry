@@ -1,4 +1,4 @@
-% fig:found-bonds-ethene-cloud: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:found-bonds-ethene-cloud: converted from the source book; drawn inline by \figinput (\def with #1); checked 2026-12-06 (σ labels for both molecules, π label added)
 \begin{tikzpicture}[font=\footnotesize]
 \def\pz#1{\begin{scope}[shift={(#1,0)}]
 \fill[hlred,opacity=0.35] (0,0) .. controls (0.42,0.4) and (0.38,1.15) .. (0,1.2) .. controls (-0.38,1.15) and (-0.42,0.4) .. (0,0);
@@ -9,7 +9,8 @@
 \draw[thick] (-1.25,0.55)--(-0.15,0.05) (-1.25,-0.55)--(-0.15,-0.05) (1.5,0.05)--(2.6,0.55) (1.5,-0.05)--(2.6,-0.55);
 \node at (-1.45,0.62){H};\node at (-1.45,-0.62){H};\node at (2.8,0.62){H};\node at (2.8,-0.62){H};
 \fill[ink] (0,0) circle(1.8pt) (1.35,0) circle(1.8pt);
-\node[text=hlamb,font=\scriptsize] at (0.68,-0.42){σ};
+\node[text=hlamb!80!black,font=\scriptsize] at (0.68,-0.42){σ};
+\node[text=hlred,font=\scriptsize] at (2.0,1.0){π};
 \draw[hlred,thick,decorate,decoration={brace,amplitude=4pt}] (-0.35,1.35)--(1.7,1.35) node[midway,above=3pt,font=\scriptsize]{sideways overlap = π bond};
 \node[align=center] at (0.68,-1.75){ethene, \ce{C2H4}: one σ + one π};
 \begin{scope}[xshift=6.2cm]
@@ -18,6 +19,7 @@
 \begin{scope}[yscale=0.42]\fill[hlvio,opacity=0.3] (0,0) circle(0.85); \fill[hlvio,opacity=0.3] (1.3,0) circle(0.85);\end{scope}
 \draw[thick] (-1.3,0)--(-0.15,0) (1.45,0)--(2.6,0);
 \node at (-1.5,0){H}; \node at (2.8,0){H};
+\node[text=hlamb!80!black,font=\scriptsize] at (0.65,-0.42){σ};
 \fill[ink] (0,0) circle(1.8pt) (1.3,0) circle(1.8pt);
 \node[align=center] at (0.65,-1.75){ethyne, \ce{C2H2}: one σ + two π\\(the two π clouds are at right angles)};
 \end{scope}

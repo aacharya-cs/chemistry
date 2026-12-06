@@ -1,11 +1,20 @@
-% fig:eqm-same-equilibrium-either: converted from the source book; cached by \tikzfig
+% fig:eqm-same-equilibrium-either: redrawn 2026-12-06; cached by \tikzfig
+% A <=> B with K = 2: [A]_eq = 1/3, [B]_eq = 2/3 of the total, from either side (k_f + k_b = 1.4)
 \begin{tikzpicture}
-\begin{axis}[width=6.4cm,height=4.6cm,xlabel={time},ylabel={concentration},xmin=0,xmax=5,ymin=0,ymax=1.05,xtick=\empty,ytick={0,0.33,0.67,1},yticklabels={0,$\frac13$,$\frac23$,1},title={\footnotesize start with pure A}]
-\addplot[hlblue,very thick,domain=0:5,samples=60]{1/3+2/3*exp(-1.4*x)}; \addplot[hlred,very thick,domain=0:5,samples=60]{2/3-2/3*exp(-1.4*x)};
-\node[text=hlblue,font=\scriptsize] at (axis cs:4.2,0.42){[A]}; \node[text=hlred,font=\scriptsize] at (axis cs:4.2,0.76){[B]};
+\begin{axis}[width=6.4cm,height=4.6cm,xlabel={time},ylabel={concentration / total},xmin=0,xmax=5,ymin=0,ymax=1.05,
+  xtick=\empty,ytick={0,0.333,0.667,1},yticklabels={0,$\frac13$,$\frac23$,1},title={\footnotesize start with pure A}]
+\draw[densely dotted,cInk!50] (axis cs:0,0.333)--(axis cs:5,0.333) (axis cs:0,0.667)--(axis cs:5,0.667);
+\addplot[hlblue,very thick,domain=0:5,samples=60]{1/3+2/3*exp(-1.4*x)};
+\addplot[hlred,very thick,domain=0:5,samples=60]{2/3-2/3*exp(-1.4*x)};
+\node[text=hlblue,font=\scriptsize,anchor=north] at (axis cs:4.1,0.31){[A]};
+\node[text=hlred,font=\scriptsize,anchor=south] at (axis cs:4.1,0.69){[B]};
 \end{axis}
-\begin{axis}[xshift=6.9cm,width=6.4cm,height=4.6cm,xlabel={time},xmin=0,xmax=5,ymin=0,ymax=1.05,xtick=\empty,ytick={0,0.33,0.67,1},yticklabels={0,$\frac13$,$\frac23$,1},title={\footnotesize start with pure B}]
-\addplot[hlblue,very thick,domain=0:5,samples=60]{1/3-1/3*exp(-1.4*x)}; \addplot[hlred,very thick,domain=0:5,samples=60]{2/3+1/3*exp(-1.4*x)};
-\node[text=hlblue,font=\scriptsize] at (axis cs:4.2,0.42){[A]}; \node[text=hlred,font=\scriptsize] at (axis cs:4.2,0.76){[B]};
+\begin{axis}[xshift=6.6cm,width=6.4cm,height=4.6cm,xlabel={time},xmin=0,xmax=5,ymin=0,ymax=1.05,
+  xtick=\empty,ytick={0,0.333,0.667,1},yticklabels={0,$\frac13$,$\frac23$,1},title={\footnotesize start with pure B}]
+\draw[densely dotted,cInk!50] (axis cs:0,0.333)--(axis cs:5,0.333) (axis cs:0,0.667)--(axis cs:5,0.667);
+\addplot[hlblue,very thick,domain=0:5,samples=60]{1/3-1/3*exp(-1.4*x)};
+\addplot[hlred,very thick,domain=0:5,samples=60]{2/3+1/3*exp(-1.4*x)};
+\node[text=hlblue,font=\scriptsize,anchor=north] at (axis cs:4.1,0.31){[A]};
+\node[text=hlred,font=\scriptsize,anchor=south] at (axis cs:4.1,0.69){[B]};
 \end{axis}
 \end{tikzpicture}

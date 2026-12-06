@@ -1,12 +1,15 @@
-% fig:atom-photoelectric-effect-graph: converted from the source book; cached by \tikzfig
+% fig:atom-photoelectric-effect-graph: K_max = h nu - phi for two metals; same slope h, intercepts -phi;
+% schematic: the thresholds are not to scale; cached by \tikzfig
 \begin{tikzpicture}
-\begin{axis}[width=9cm,height=5.4cm,xlabel={frequency $\nu$ of incident light},ylabel={$K_{\max}$ of electrons},xmin=0,xmax=10,ymin=-4.3,ymax=4.5,xtick=\empty,ytick={0},axis lines=middle,xlabel={},ylabel style={at={(ticklabel* cs:1)},anchor=south}]
-\addplot[hlblue,very thick,domain=3:9]{0.8*(x-3)}; \addplot[hlblue,dashed,domain=0:3]{0.8*(x-3)};
-\addplot[hlred,very thick,domain=5:10]{0.8*(x-5)}; \addplot[hlred,dashed,domain=0:5]{0.8*(x-5)};
-\node[text=hlblue,font=\scriptsize,anchor=north] at (axis cs:3,-0.1){$\nu_0$ (Na)};
-\node[text=hlred,font=\scriptsize,anchor=north west] at (axis cs:5.1,-0.1){$\nu_0$ (Cu)};
-\node[text=hlblue,font=\scriptsize,anchor=east] at (axis cs:0,-2.4){$-\phi_{\mathrm{Na}}$};
-\node[text=hlred,font=\scriptsize,anchor=east] at (axis cs:0,-4.0){$-\phi_{\mathrm{Cu}}$};
-\node[font=\scriptsize,align=center] at (axis cs:7.6,3.6){same slope $=h$\\for every metal}; \node[font=\scriptsize,anchor=south east] at (axis cs:10,0.1){frequency $\nu$};
+\begin{axis}[width=9cm,height=5.6cm,xmin=0,xmax=10,ymin=-4.3,ymax=4.5,xtick=\empty,ytick={0},axis lines=middle,clip=false,
+  ylabel={$K_{\max}$ of the ejected electrons},ylabel style={at={(ticklabel* cs:1)},anchor=south,font=\footnotesize}]
+\addplot[cPrim,very thick,domain=3:9]{0.8*(x-3)}; \addplot[cPrim,dashed,domain=0:3]{0.8*(x-3)};
+\addplot[cCrim,very thick,domain=5:10]{0.8*(x-5)}; \addplot[cCrim,dashed,domain=0:5]{0.8*(x-5)};
+\node[text=cPrim,font=\footnotesize,anchor=south east] at (axis cs:2.95,0.1){$\nu_0$ (Na)};
+\node[text=cCrim,font=\footnotesize,anchor=north west] at (axis cs:5.05,-0.1){$\nu_0$ (Cu)};
+\node[text=cPrim,font=\footnotesize,anchor=east] at (axis cs:-0.1,-2.4){$-\phi_{\mathrm{Na}}$};
+\node[text=cCrim,font=\footnotesize,anchor=east] at (axis cs:-0.1,-4.0){$-\phi_{\mathrm{Cu}}$};
+\node[font=\footnotesize,align=center] at (axis cs:4.0,3.4){same slope $=h$\\for every metal};
+\node[font=\footnotesize,anchor=north east] at (axis cs:10,-0.15){frequency $\nu$};
 \end{axis}
 \end{tikzpicture}

@@ -1,12 +1,32 @@
-% fig:bond-hybridisation-orbital-redistribution: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[x=1cm,y=0.8cm,>=Stealth,font=\footnotesize]
- \node[ink,font=\scriptsize] at (0.3,3.2){ground state};
- \draw[hlblue,thick] (-0.3,0)--(0.35,0) node[right,font=\scriptsize,black]{$2s$};
- \foreach \i in {0,1,2}{\draw[hlred,thick] (1.1+\i*0.7,1.6)--(1.1+\i*0.7+0.5,1.6);}
- \node[right,font=\scriptsize] at (2.85,1.6){$2p$};
- \draw[->,ink,thick] (4.0,1.2)--(5.5,1.2) node[midway,above,font=\scriptsize]{promote \& mix};
- \node[ink,font=\scriptsize] at (8.5,3.2){$sp^3$ hybridised};
- \foreach \i in {0,1,2,3}{\draw[hlvio,thick] (6.6+\i*0.85,0.9)--(6.6+\i*0.85+0.6,0.9);}
- \node[right,font=\scriptsize] at (10.0,0.9){four $sp^3$};
- \node[ink,font=\scriptsize,anchor=west] at (5.9,-0.15){one $s$ + three $p$ $\to$ four equivalent hybrids at one energy};
+% fig:bond-hybridisation-orbital-redistribution: carbon 2s2 2p2 -> promoted 2s1 2p3 -> four sp3 hybrids, each singly occupied
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize,
+  lev/.style={line width=1.1pt},
+  eu/.style={-smallhead,line width=0.8pt,cPrim},
+  ed/.style={-smallhead,line width=0.8pt,cCrim}]
+\draw[-bookhead,thin line,cInk] (-1.2,-0.4)--(-1.2,3.0) node[above] {energy};
+% ---- ground state
+\node[font=\footnotesize] at (1.0,3.2) {(a) ground state};
+\draw[lev,cPrim] (0.6,0)--(1.2,0); \node[right] at (1.25,0) {$2s$};
+\draw[eu] (0.75,-0.22)--(0.75,0.22); \draw[ed] (1.05,0.22)--(1.05,-0.22);
+\foreach \x in {0,0.75,1.5} \draw[lev,cCrim] (\x,2)--(\x+0.6,2);
+\node[right] at (2.15,2) {$2p$};
+\draw[eu] (0.3,1.78)--(0.3,2.22); \draw[eu] (1.05,1.78)--(1.05,2.22);
+\node[align=center] at (1.05,-0.85) {$2s^2\,2p_x^1\,2p_y^1$\\two unpaired electrons};
+% ---- promoted
+\draw[-bookhead,thin line,cInk] (2.9,1.0)--(3.9,1.0) node[midway,above] {promote};
+\node[font=\footnotesize] at (5.3,3.2) {(b) excited state};
+\draw[lev,cPrim] (4.9,0)--(5.5,0); \node[right] at (5.55,0) {$2s$};
+\draw[eu] (5.2,-0.22)--(5.2,0.22);
+\foreach \x in {4.3,5.05,5.8} {\draw[lev,cCrim] (\x,2)--(\x+0.6,2); \draw[eu] (\x+0.3,1.78)--(\x+0.3,2.22);}
+\node[right] at (6.45,2) {$2p$};
+\node[align=center] at (5.35,-0.85) {$2s^1\,2p_x^1\,2p_y^1\,2p_z^1$\\four unpaired electrons};
+% ---- hybridised
+\draw[-bookhead,thin line,cInk] (7.2,1.0)--(8.2,1.0) node[midway,above] {mix};
+\node[font=\footnotesize] at (9.9,3.2) {(c) $sp^3$ hybridised};
+\draw[guide] (8.4,0)--(11.6,0); \draw[guide] (8.4,2)--(11.6,2);
+\foreach \x in {8.6,9.35,10.1,10.85} {\draw[lev,cPlum] (\x,1.5)--(\x+0.6,1.5); \draw[eu] (\x+0.3,1.28)--(\x+0.3,1.72);}
+\node[right] at (11.5,1.5) {four $sp^3$};
+\node[right,text=cSteel] at (11.6,2) {$2p$ level};
+\node[right,text=cSteel] at (11.6,0) {$2s$ level};
+\node[align=center] at (9.9,-0.85) {four equivalent hybrids, one\\quarter $s$ and three quarters $p$};
 \end{tikzpicture}

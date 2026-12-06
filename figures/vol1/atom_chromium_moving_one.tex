@@ -1,19 +1,19 @@
 % fig:atom-chromium-moving-one: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
 \begin{tikzpicture}[font=\footnotesize]
 \def\bx#1#2{\draw[ink] (#1,#2) rectangle ++(0.5,0.5);}
-\def\up#1#2{\draw[->,thick,hlblue] (#1+0.17,#2+0.08)--(#1+0.17,#2+0.42);}
-\def\dn#1#2{\draw[->,thick,hlred] (#1+0.33,#2+0.42)--(#1+0.33,#2+0.08);}
+\def\up#1#2{\draw[->,thick,hlblue] (#1+0.14,#2+0.08)--(#1+0.14,#2+0.42);}
+\def\dn#1#2{\draw[->,thick,hlred] (#1+0.36,#2+0.42)--(#1+0.36,#2+0.08);}
 \node[anchor=west] at (-0.2,2.0){\textbf{expected} $3d^4\,4s^2$};
 \foreach \i in {0,...,4}{\bx{\i*0.5}{1.0}} \foreach \i in {0,...,3}{\up{\i*0.5}{1.0}}
 \bx{3.2}{1.0}\up{3.2}{1.0}\dn{3.2}{1.0}
-\node[below,font=\scriptsize] at (1.25,0.95){$3d$}; \node[below,font=\scriptsize] at (3.45,0.95){$4s$};
-\node[text=hlgrey,font=\scriptsize] at (1.9,0.3){10 parallel pairs};
+\node[below,font=\footnotesize] at (1.25,0.95){$3d$}; \node[below,font=\footnotesize] at (3.45,0.95){$4s$};
+\node[text=cSteel,font=\footnotesize] at (1.9,0.3){$3d$: 4 parallel spins, 6 exchange pairs};
 \begin{scope}[xshift=6cm]
 \node[anchor=west] at (-0.2,2.0){\textbf{actual} $3d^5\,4s^1$};
 \foreach \i in {0,...,4}{\bx{\i*0.5}{1.0}\up{\i*0.5}{1.0}}
 \bx{3.2}{1.0}\up{3.2}{1.0}
-\node[below,font=\scriptsize] at (1.25,0.95){$3d$}; \node[below,font=\scriptsize] at (3.45,0.95){$4s$};
-\node[text=hlgreen,font=\scriptsize] at (1.9,0.3){15 parallel pairs: half-filled $d$};
+\node[below,font=\footnotesize] at (1.25,0.95){$3d$}; \node[below,font=\footnotesize] at (3.45,0.95){$4s$};
+\node[text=hlgreen,font=\footnotesize] at (1.9,0.3){$3d$: 5 parallel spins, 10 exchange pairs};
 \end{scope}
 \draw[->,very thick,hlamb] (4.2,1.25)--(5.6,1.25);
 \end{tikzpicture}

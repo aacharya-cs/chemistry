@@ -1,11 +1,13 @@
-% fig:acid-cyclic-hydrogen-bonded: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\small]
-\node (c1) at (0,0) {C}; \node (o1) at (0.75,0.55) {O}; \node (o2) at (0.75,-0.55) {O}; \node (r1) at (-1.0,0) {\ce{H3C}};
-\node (h2) at (1.45,-0.55) {H};
-\node (c2) at (3.6,0) {C}; \node (o3) at (2.85,-0.55) {O}; \node (o4) at (2.85,0.55) {O}; \node (r2) at (4.6,0) {\ce{CH3}};
-\node (h4) at (2.15,0.55) {H};
-\draw[thick] (r1)--(c1); \draw[thick,double] (c1)--(o1); \draw[thick] (c1)--(o2)--(h2);
-\draw[thick] (c2)--(r2); \draw[thick,double] (c2)--(o3); \draw[thick] (c2)--(o4)--(h4);
-\draw[dashed,hlred,very thick] (h2)--(o3); \draw[dashed,hlred,very thick] (h4)--(o1);
-\node[text=hlred,font=\scriptsize] at (1.8,1.0){hydrogen bonds};
-\end{tikzpicture}
+% fig:acid-cyclic-hydrogen-bonded: the cyclic hydrogen-bonded dimer of ethanoic acid; drawn inline by
+% \figinput (chemfig, remember-picture hydrogen bonds).
+% Redrawn 2026-12-06 (review vol2-ch09): the old TikZ-node drawing had gapped, uneven bonds and
+% labelled only one of the two hydrogen bonds. The eight-membered ring is now drawn with chemfig
+% (invisible bonds position the second molecule), both O-H...O bonds are dashed and labelled.
+{\setchemfig{atom sep=2.4em}%
+\rule{0pt}{1.2em}\par
+\chemfig{H_3C-C(=[:60]@{o1}O)-[:-60]O-[:0]@{h1}H-[:0,1.25,,,draw=none]@{o2}O=[:60]C(-[:0]CH_3)-[:120]O-[:180]@{h2}H}%
+\chemmove{\draw[-,hlred,very thick,dash pattern=on 3pt off 2pt,shorten <=1pt,shorten >=1pt](h1)--(o2);
+          \draw[-,hlred,very thick,dash pattern=on 3pt off 2pt,shorten <=1pt,shorten >=1pt](h2)--(o1);
+          \node[hlred,font=\scriptsize,anchor=south] at ($(h2)!0.5!(o1)+(0,7pt)$) {hydrogen bond};
+          \node[hlred,font=\scriptsize,anchor=north] at ($(h1)!0.5!(o2)+(0,-7pt)$) {hydrogen bond};}}
+\par\vspace{1.3em}

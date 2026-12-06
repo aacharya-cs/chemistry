@@ -1,14 +1,16 @@
-% fig:amine-diazonium-salt-synthetic: converted from the source book; cached by \tikzfig
+% fig:amine-diazonium-salt-synthetic: the diazonium salt as a synthetic hub; cached by \tikzfig.
+% Seven replacement reactions (N2 lost) and coupling (both N kept, top left).
 \begin{tikzpicture}[font=\scriptsize]
-\node[draw=hlblue,fill=hlbluebg,rounded corners,inner sep=6pt,font=\small] (c) at (0,0) {\ce{C6H5N2+Cl-}};
-\foreach \a/\prod/\reag/\col in {90/{\ce{C6H5Cl}, \ce{C6H5Br}}/{CuCl/HCl, CuBr/HBr (Sandmeyer); Cu/HX (Gattermann)}/hlteal,
- 45/{\ce{C6H5CN}}/{CuCN/KCN}/hlgreen,
- 0/{\ce{C6H5I}}/{KI, warm}/hlamb,
- -45/{\ce{C6H5F}}/{\ce{HBF4}, then heat (Balz--Schiemann)}/hlred,
- -90/{\ce{C6H6}}/{\ce{H3PO2}, or \ce{CH3CH2OH}}/hlgrey,
- -135/{\ce{C6H5OH}}/{\ce{H2O}, warm}/hlvio,
- 180/{\ce{C6H5NO2}}/{\ce{HBF4}; \ce{NaNO2}, Cu, heat}/hlmag,
- 135/{azo dyes (N retained)}/{phenol (alkaline) or aniline (weakly acidic), 273 K}/hlblue}{
- \node[draw=\col,fill=\col bg,rounded corners=2pt,align=center,text width=24mm,inner sep=3pt] (n\a) at (\a:3.7) {\textbf{\prod}\\\reag};
+\node[draw=hlblue,fill=hlbluebg,rounded corners,inner sep=6pt,font=\small] (c) at (0,0) {\ce{C6H5N2+ Cl-}};
+\foreach \a/\prod/\reag/\col in {
+ 90/{\ce{C6H5Cl} or \ce{C6H5Br}}/{CuCl/HCl or CuBr/HBr\\(Sandmeyer);\\Cu powder/HCl or HBr\\(Gattermann)}/hlteal,
+ 45/{\ce{C6H5CN}}/{CuCN/KCN\\(Sandmeyer)}/hlgreen,
+ 0/{\ce{C6H5I}}/{KI, warm\\(no copper needed)}/hlamb,
+ -45/{\ce{C6H5F}}/{\ce{HBF4}, then heat\\the dry \ce{ArN2+ BF4-}\\(Balz--Schiemann)}/hlred,
+ -90/{\ce{C6H6}}/{\ce{H3PO2} and \ce{H2O},\\or \ce{CH3CH2OH}}/hlgrey,
+ -135/{\ce{C6H5OH}}/{\ce{H2O}, warm\\(warmed to 283 K)}/hlvio,
+ 180/{\ce{C6H5NO2}}/{\ce{HBF4}, then\\\ce{NaNO2}/Cu, heat}/hlmag,
+ 135/{azo dye}/{both N atoms kept;\\phenol (pH 9--10) or\\aniline (pH 4--5),\\273--278 K}/hlblue}{
+ \node[draw=\col,fill=\col bg,rounded corners=2pt,align=center,inner sep=3pt] (n\a) at ({4.3*cos(\a)},{3.1*sin(\a)}) {\textbf{\prod}\\\reag};
  \draw[->,thick,\col] (c) -- (n\a);}
 \end{tikzpicture}

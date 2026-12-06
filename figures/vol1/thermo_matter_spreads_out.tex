@@ -1,24 +1,20 @@
-% fig:thermo-matter-spreads-out: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\footnotesize]
- \foreach \k/\w/\xc in {0/1/0, 1/4/2.5, 2/6/5.0, 3/4/7.5, 4/1/10.0}{
-   \draw[ink,thick] (\xc,3.0) rectangle (\xc+1.5,3.9);
-   \draw[ink!35] (\xc+0.75,3.0)--(\xc+0.75,3.9);
-   \node[above,font=\scriptsize,ink] at (\xc+0.75,3.95){$W=\w$};
-   \fill[hlblue!55] (\xc+0.25,1.5) rectangle (\xc+1.25,1.5+\w*0.22);
-   \node[above,font=\scriptsize] at (\xc+0.75,1.5+\w*0.22){\w};
- }
- % left-column dots (filled) and right-column dots (faint), drawn explicitly per macrostate
- \foreach \yy in {1,2,3,4}{\fill[hlred!45] (0.0+1.12,3.15+0.2*\yy) circle(1.5pt);}          % k=0: 0 left, 4 right
- \fill[hlred] (2.5+0.37,3.35) circle(1.5pt);
- \foreach \yy in {1,2,3}{\fill[hlred!45] (2.5+1.12,3.15+0.2*\yy) circle(1.5pt);}             % k=1
- \foreach \yy in {1,2}{\fill[hlred] (5.0+0.37,3.15+0.2*\yy) circle(1.5pt);}
- \foreach \yy in {1,2}{\fill[hlred!45] (5.0+1.12,3.15+0.2*\yy) circle(1.5pt);}               % k=2
- \foreach \yy in {1,2,3}{\fill[hlred] (7.5+0.37,3.15+0.2*\yy) circle(1.5pt);}
- \fill[hlred!45] (7.5+1.12,3.35) circle(1.5pt);                                              % k=3
- \foreach \yy in {1,2,3,4}{\fill[hlred] (10.0+0.37,3.15+0.2*\yy) circle(1.5pt);}             % k=4
- \node[ink,font=\scriptsize] at (0.75,2.75){all left};
- \node[ink,font=\scriptsize] at (5.75,2.75){even split};
- \node[ink,font=\scriptsize] at (10.75,2.75){all right};
- \node[ink,align=center,font=\footnotesize] at (5.75,5.05){number of arrangements $W$ (4 particles, two halves)};
- \draw[->,hlgreen,thick] (1.4,1.15)--(9.6,1.15) node[midway,below,font=\scriptsize,hlgreen]{the even split has the most microstates $\Rightarrow$ highest entropy};
+% fig:thermo-matter-spreads-out: counting the arrangements of four particles between two halves; cached by \tikzfig
+\begin{tikzpicture}[font=\small,>=bookhead]
+% one box per macrostate, labelled by the number of particles in the LEFT half
+\foreach \nl/\w/\xc in {4/1/0, 3/4/2.5, 2/6/5.0, 1/4/7.5, 0/1/10.0}{
+  \draw[outline] (\xc,3.0) rectangle (\xc+1.5,4.1);
+  \draw[guide] (\xc+0.75,3.0)--(\xc+0.75,4.1);
+  \node[below] at (\xc+0.75,2.95){\nl\ left, \the\numexpr4-\nl\relax\ right};
+  \fill[cPlum!45] (\xc+0.3,0) rectangle (\xc+1.2,\w*0.3);
+  \draw[cPlum,thin line] (\xc+0.3,0) rectangle (\xc+1.2,\w*0.3);
+  \node[above] at (\xc+0.75,\w*0.3){$W=\w$};
+}
+% particles: left-half dots at x+0.37, right-half dots at x+1.12, stacked from y=3.22
+\foreach \y in {3.22,3.44,3.66,3.88}{\fill[cCrim] (0.37,\y) circle(0.075);}
+\foreach \y in {3.33,3.55,3.77}{\fill[cCrim] (2.87,\y) circle(0.075);} \fill[cCrim] (3.62,3.55) circle(0.075);
+\foreach \y in {3.44,3.66}{\fill[cCrim] (5.37,\y) circle(0.075); \fill[cCrim] (6.12,\y) circle(0.075);}
+\fill[cCrim] (7.87,3.55) circle(0.075); \foreach \y in {3.33,3.55,3.77}{\fill[cCrim] (8.62,\y) circle(0.075);}
+\foreach \y in {3.22,3.44,3.66,3.88}{\fill[cCrim] (11.12,\y) circle(0.075);}
+\draw[outline] (-0.3,0)--(11.8,0);
+\node[anchor=west,align=left] at (-0.3,4.55){top: one arrangement of each kind; bottom: number of arrangements $W$ (total $1+4+6+4+1=16$)};
 \end{tikzpicture}

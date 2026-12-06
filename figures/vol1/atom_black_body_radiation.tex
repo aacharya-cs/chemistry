@@ -1,15 +1,15 @@
-% fig:atom-black-body-radiation: converted from the source book; cached by \tikzfig
+% fig:atom-black-body-radiation: Planck curves at 5000, 4000, 3000 K (lambda in micrometres, c2 = 14388 um K) and the classical Rayleigh--Jeans curve at 5000 K; cached by \tikzfig
 \begin{tikzpicture}
 \begin{axis}[width=10cm,height=5.8cm,xlabel={wavelength $\lambda$ / $\mu$m},ylabel={intensity (relative)},xmin=0.1,xmax=2.5,ymin=0,ymax=0.13,ytick=\empty,xtick={0.5,1,1.5,2,2.5}]
 \fill[hlvio!12] (axis cs:0.4,0) rectangle (axis cs:0.7,0.13);
-\node[font=\scriptsize,text=hlvio] at (axis cs:0.55,0.122){visible};
+\node[font=\footnotesize,text=hlvio] at (axis cs:0.55,0.122){visible};
 \addplot[hlred,very thick,samples=120,domain=0.12:2.5]{x^(-5)/(exp(14388/(x*5000))-1)};
 \addplot[hlamb,very thick,samples=120,domain=0.12:2.5]{x^(-5)/(exp(14388/(x*4000))-1)};
 \addplot[hlblue,very thick,samples=120,domain=0.15:2.5]{x^(-5)/(exp(14388/(x*3000))-1)};
 \addplot[ink,dashed,thick,samples=80,domain=0.62:2.5]{5000/(14388*x^4)};
-\node[font=\scriptsize,anchor=west] at (axis cs:1.42,0.105){classical prediction (5000 K)};
-\node[text=hlred,font=\scriptsize] at (axis cs:0.9,0.095){5000 K};
-\node[text=hlamb,font=\scriptsize] at (axis cs:1.05,0.045){4000 K};
-\node[text=hlblue,font=\scriptsize] at (axis cs:1.35,0.018){3000 K};
+\node[font=\footnotesize,anchor=west,align=left] at (axis cs:1.47,0.100){classical prediction\\(5000 K)};
+\node[text=hlred,font=\footnotesize] at (axis cs:0.93,0.095){5000 K};
+\node[text=hlamb,font=\footnotesize] at (axis cs:0.74,0.047){4000 K};
+\node[text=hlblue,font=\footnotesize] at (axis cs:1.02,0.0175){3000 K};
 \end{axis}
 \end{tikzpicture}

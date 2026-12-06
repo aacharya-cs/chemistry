@@ -1,19 +1,54 @@
-% fig:hydro-addition-bromine-through: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=2.0em}
-\begin{tikzpicture}
-\node at (0,0) {\chemfig{C(-[:150]R)(-[:210]H)=[@{pb}]C(-[:30]H)-[:-30]R}};
-\node at (0,1.1) {\chemfig{@{b1}Br-[@{bb},,,,]@{b2}Br}};
-\draw[->,very thick,ink!50] (1.7,0.4)--(2.5,0.4);
-\begin{scope}[font=\small,every node/.style={inner sep=1pt}]
-\node (c1) at (3.8,0.2) {C}; \node (c2) at (4.8,0.2) {C}; \node (brp) at (4.3,1.0) {Br$^+$};
-\draw[thick] (c1)--(c2) (c1)--(brp) (c2)--(brp);
-\draw[thick] (c1)--++(-0.55,0.35) node[left]{R}; \draw[thick] (c1)--++(-0.55,-0.35) node[left]{H};
-\draw[thick] (c2)--++(0.55,0.35) node[right]{H}; \draw[thick] (c2)--++(0.55,-0.35) node[right]{R};
+% fig:hydro-addition-bromine-through: anti addition of Br2 to a trans alkene RCH=CHR through a
+% bromonium ion; cached by \tikzfig (pure TikZ, atoms as nodes).  The C=C is seen edge-on: its
+% two faces are up and down the page.  Solid wedge = towards the reader, hashed = away.
+% C1 (left): R wedge, H hashed; C2 (right): H wedge, R hashed (trans).  Br2 approaches the top
+% face; Br- opens the bridge from the bottom face; product: Br up on C2, Br down on C1 (anti).
+\begin{tikzpicture}[atom/.style={inner sep=1pt,font=\small},bond/.style={line width=0.75pt},
+  wedge/.style={fill=cInk},hash/.style={line width=2.6pt,dash pattern=on 0.55pt off 1.1pt,cInk}]
+% ---------------- panel 1: alkene + Br2
+\node[atom] (a1) at (0,0) {C}; \node[atom] (a2) at (0.9,0) {C};
+\draw[bond] ([yshift=1.6pt]a1.east)--([yshift=1.6pt]a2.west) ([yshift=-1.6pt]a1.east)--([yshift=-1.6pt]a2.west);
+\node[atom] (r1) at (-0.62,-0.36) {R}; \node[atom] (h1) at (-0.62,0.36) {H};
+\node[atom] (h2) at (1.52,-0.36) {H}; \node[atom] (r2) at (1.52,0.36) {R};
+\fill[wedge] ($(a1)!0.35!(r1)$) -- ($(r1)!5pt!90:(a1)$) -- ($(r1)!5pt!-90:(a1)$) -- cycle;
+\draw[hash] ($(a1)!0.35!(h1)$)--($(h1)!5pt!(a1)$);
+\fill[wedge] ($(a2)!0.35!(h2)$) -- ($(h2)!5pt!90:(a2)$) -- ($(h2)!5pt!-90:(a2)$) -- cycle;
+\draw[hash] ($(a2)!0.35!(r2)$)--($(r2)!5pt!(a2)$);
+\node[atom] (ba) at (0.45,1.0) {Br}; \node[atom] (bb) at (0.45,1.85) {Br};
+\draw[bond] (ba)--(bb);
+\draw[curly] (0.32,0.1) .. controls (0.12,0.45) and (0.2,0.78) .. (ba.west);
+\draw[curly] (0.47,1.42) .. controls (0.95,1.42) and (1.0,1.85) .. (bb.east);
+\draw[-bookhead,thick,cGrey] (2.0,0.3)--(2.8,0.3);
+% ---------------- panel 2: bromonium ion + Br-
+\begin{scope}[xshift=3.7cm]
+\node[atom] (b1) at (0,0) {C}; \node[atom] (b2) at (0.9,0) {C};
+\node[atom] (bp) at (0.45,0.85) {Br$^+$};
+\draw[bond] (b1)--(b2) (b1)--(bp) (b2)--(bp);
+\node[atom] (s1) at (-0.62,-0.36) {R}; \node[atom] (s2) at (-0.62,0.36) {H};
+\node[atom] (s3) at (1.52,-0.36) {H}; \node[atom] (s4) at (1.52,0.36) {R};
+\fill[wedge] ($(b1)!0.35!(s1)$) -- ($(s1)!5pt!90:(b1)$) -- ($(s1)!5pt!-90:(b1)$) -- cycle;
+\draw[hash] ($(b1)!0.35!(s2)$)--($(s2)!5pt!(b1)$);
+\fill[wedge] ($(b2)!0.35!(s3)$) -- ($(s3)!5pt!90:(b2)$) -- ($(s3)!5pt!-90:(b2)$) -- cycle;
+\draw[hash] ($(b2)!0.35!(s4)$)--($(s4)!5pt!(b2)$);
+\node[atom] (bm) at (-0.15,-1.25) {Br$^-$};
+\draw[curly] (bm.north) .. controls (-0.12,-0.75) and (-0.05,-0.45) .. (b1.south);
+\draw[curly] (0.2,0.45) .. controls (-0.1,0.6) and (-0.05,0.95) .. (bp.west);
+\node[font=\scriptsize,text=cGrey] at (0.45,1.35) {bromonium ion};
+\node[font=\scriptsize,text=cGrey,align=left,anchor=west] at (0.3,-1.25) {attacks the face\\opposite the bridge};
 \end{scope}
-\node[font=\scriptsize] at (4.3,-0.6){bromonium ion};
-\draw[curly] (5.3,-1.35) .. controls (5.15,-0.8) and (5.0,-0.4) .. (4.85,0.0);
-\node[font=\scriptsize] at (5.4,-1.55){\ce{Br-} attacks from below};
-\draw[->,very thick,ink!50] (6.1,0.4)--(6.9,0.4);
-\node at (8.6,0.25) {\chemfig{C(-[:150]R)(-[:210]H)(-[2]Br)-C(-[:30]H)(-[:-30]R)(-[6]Br)}};
-\node[font=\scriptsize] at (8.6,-1.1){\emph{anti} addition};
+\draw[-bookhead,thick,cGrey] (5.9,0.3)--(6.7,0.3);
+% ---------------- panel 3: anti product
+\begin{scope}[xshift=7.6cm]
+\node[atom] (p1) at (0,0) {C}; \node[atom] (p2) at (0.9,0) {C};
+\draw[bond] (p1)--(p2);
+\node[atom] (q1) at (0,-0.8) {Br}; \node[atom] (q2) at (0.9,0.8) {Br};
+\draw[bond] (p1)--(q1) (p2)--(q2);
+\node[atom] (t1) at (-0.62,0.3) {R}; \node[atom] (t2) at (-0.66,-0.28) {H};
+\node[atom] (t3) at (1.56,-0.28) {H}; \node[atom] (t4) at (1.52,0.3) {R};
+\fill[wedge] ($(p1)!0.35!(t1)$) -- ($(t1)!5pt!90:(p1)$) -- ($(t1)!5pt!-90:(p1)$) -- cycle;
+\draw[hash] ($(p1)!0.35!(t2)$)--($(t2)!5pt!(p1)$);
+\fill[wedge] ($(p2)!0.35!(t3)$) -- ($(t3)!5pt!90:(p2)$) -- ($(t3)!5pt!-90:(p2)$) -- cycle;
+\draw[hash] ($(p2)!0.35!(t4)$)--($(t4)!5pt!(p2)$);
+\node[font=\scriptsize,text=cGrey] at (0.45,-1.25) {\emph{anti} addition};
+\end{scope}
 \end{tikzpicture}

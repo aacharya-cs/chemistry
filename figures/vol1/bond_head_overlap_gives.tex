@@ -1,30 +1,43 @@
-% fig:bond-head-overlap-gives: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\begin{tikzpicture}[scale=1.0]
-  % --- sigma: head-on ---
-  \begin{scope}
-    \draw[dashed] (-1.8,0) -- (3.0,0);
-    \shade[ball color=blue!30] (0,0) circle (0.65);
-    \shade[ball color=blue!30] (1.2,0) circle (0.65);
-    \node at (0.6,-1.25) {\small head-on overlap};
-    \node at (0.6,-1.75) {$\boldsymbol{\sigma}$ \small bond};
-    \node[align=center] at (0.6,1.15) {\small density {\itshape on} the axis};
-  \end{scope}
-  % --- pi: sideways ---
-  \begin{scope}[xshift=6.0cm]
-    \draw[dashed] (-1.5,0) -- (2.7,0) node[right]{\scriptsize nodal plane};
-    % left atom p-orbital (two vertical lobes)
-    \shade[ball color=red!30] (0,0.62) ellipse (0.34 and 0.6);
-    \shade[ball color=red!30] (0,-0.62) ellipse (0.34 and 0.6);
-    % right atom p-orbital
-    \shade[ball color=red!30] (1.2,0.62) ellipse (0.34 and 0.6);
-    \shade[ball color=red!30] (1.2,-0.62) ellipse (0.34 and 0.6);
-    % overlap hint
-    \draw[red!60!black,dotted,thick] (0.2,0.95) .. controls (0.6,1.15) .. (1.0,0.95);
-    \draw[red!60!black,dotted,thick] (0.2,-0.95) .. controls (0.6,-1.15) .. (1.0,-0.95);
-    \node at (0.6,-1.95) {\small sideways overlap};
-    \node at (0.6,-2.45) {$\boldsymbol{\pi}$ \small bond};
-    \node[align=center] at (0.6,1.85) {\small density {\itshape above \& below}};
-  \end{scope}
+% fig:bond-head-overlap-gives: sigma (s-s, s-p, p-p head-on) and pi (p-p sideways) overlap; blue and orange are the two phases
+\begin{tikzpicture}[font=\scriptsize,
+  lobep/.pic={\path[fill=cPrim!35,draw=cPrim,fill opacity=0.7,thin line] (0,0) .. controls (0.1,0.45) and (0.95,0.45) .. (0.95,0) .. controls (0.95,-0.45) and (0.1,-0.45) .. (0,0);},
+  lobem/.pic={\path[fill=cAcc!35,draw=cAcc,fill opacity=0.7,thin line] (0,0) .. controls (0.1,0.45) and (0.95,0.45) .. (0.95,0) .. controls (0.95,-0.45) and (0.1,-0.45) .. (0,0);}]
+% (a) s-s
+\begin{scope}
+  \draw[guide] (-1.5,0)--(2.6,0);
+  \path[fill=cPrim!35,draw=cPrim,fill opacity=0.7,thin line] (0,0) circle (0.72) (1.1,0) circle (0.72);
+  \node[dot,cInk] at (0,0) {}; \node[dot,cInk] at (1.1,0) {};
+  \node at (0,0.4) {$+$}; \node at (1.1,0.4) {$+$};
+  \node[align=center] at (0.55,-1.25) {(a) $s$--$s$ overlap: $\sigma$ bond\\(as in H$_2$)};
+\end{scope}
+% (b) s-p
+\begin{scope}[xshift=7cm]
+  \draw[guide] (-1.5,0)--(3.4,0);
+  \path[fill=cPrim!35,draw=cPrim,fill opacity=0.7,thin line] (0,0) circle (0.72);
+  \pic at (1.5,0) [rotate=180] {lobep}; \pic at (1.5,0) {lobem};
+  \node[dot,cInk] at (0,0) {}; \node[dot,cInk] at (1.5,0) {};
+  \node at (0,0.4) {$+$}; \node at (0.95,0) {$+$}; \node at (2.05,0) {$-$};
+  \node[above] at (0,0.72) {H $1s$}; \node[above] at (1.5,0.45) {Cl $3p_z$};
+  \node[align=center] at (0.8,-1.25) {(b) $s$--$p$ overlap: $\sigma$ bond\\(as in H--Cl)};
+\end{scope}
+% (c) p-p head-on
+\begin{scope}[yshift=-3.3cm]
+  \draw[guide] (-1.7,0)--(3.2,0);
+  \pic at (0,0) [rotate=180] {lobem}; \pic at (0,0) {lobep};
+  \pic at (1.4,0) [rotate=180] {lobep}; \pic at (1.4,0) {lobem};
+  \node[dot,cInk] at (0,0) {}; \node[dot,cInk] at (1.4,0) {};
+  \node at (-0.55,0) {$-$}; \node at (0.3,0.12) {$+$}; \node at (1.1,0.12) {$+$}; \node at (1.95,0) {$-$};
+  \node[align=center] at (0.75,-1.25) {(c) $p$--$p$ head-on overlap: $\sigma$ bond\\(as in Cl--Cl)};
+\end{scope}
+% (d) p-p sideways
+\begin{scope}[xshift=7cm,yshift=-3.3cm]
+  \draw[guide] (-1.2,0)--(2.4,0) node[right,align=left,text=cInk] {internuclear\\axis: nodal\\plane of $\pi$};
+  \pic at (0,0) [rotate=90] {lobep}; \pic at (0,0) [rotate=-90] {lobem};
+  \pic at (0.62,0) [rotate=90] {lobep}; \pic at (0.62,0) [rotate=-90] {lobem};
+  \node[dot,cInk] at (0,0) {}; \node[dot,cInk] at (0.62,0) {};
+  \node at (0,0.5) {$+$}; \node at (0.62,0.5) {$+$}; \node at (0,-0.5) {$-$}; \node at (0.62,-0.5) {$-$};
+  \node[left] at (-0.3,0.75) {density above};
+  \node[left] at (-0.3,-0.75) {and below};
+  \node[align=center] at (0.31,-1.45) {(d) $p$--$p$ sideways overlap: $\pi$ bond};
+\end{scope}
 \end{tikzpicture}
-
-\label{fig:sigmapi}

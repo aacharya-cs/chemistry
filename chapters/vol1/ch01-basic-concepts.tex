@@ -1,1167 +1,1981 @@
 % Volume I, Chapter 1: Some Basic Concepts of Chemistry
-% Converted from the Physical Chemistry source by tools/convert/md2tex.py
+% Converted from the Physical Chemistry source by tools/convert/md2tex.py; reviewed and upgraded 2026-12-06
+% (review log: reviews/vol1-ch01.md)
 \partdivider{A}{Atoms, Moles and the Periodic Table}{Chemistry counts particles it cannot see. This part fixes the units of that counting, opens the atom to find the electrons that decide all of chemistry, and shows how their arrangement repeats across the periodic table.}{\chref{ch:basic} Some Basic Concepts of Chemistry\\[1.2mm]
 \chref{ch:atom} Structure of the Atom\\[1.2mm]
 \chref{ch:periodic} Classification of Elements and Periodicity}
 
 \ncertchapter{1}{Some Basic Concepts of Chemistry}\chlabel{ch:basic}
 
-\section{Foundations: Matter and Its Classification}\label{sec:basic-part-foundations-matter-classification}
+A spoonful of water holds more molecules than there are grains of sand on every beach on Earth, and no one
+has ever counted them. Yet a chemist can say, from a single weighing, exactly how many there are, how many
+hydrogen atoms they contain, and how much oxygen gas would be needed to make them from hydrogen. This chapter
+is about how that is possible. It assumes nothing beyond school science: that matter is made of particles,
+that some substances react with others, and that measurements carry units.
 
-Chemistry is the science of matter and the changes it undergoes. Before any reaction can be reasoned about,
-we need a shared language for \emph{what} matter is, \emph{how} we describe it, and \emph{how} we measure
-it. This chapter builds that foundation --- and it is the foundation on which every later chapter quietly
-rests.
+\begin{motivbox}{What this chapter does, and what it builds on}
+It starts from what can be seen and handled: the states of matter, and the sorting of matter into elements,
+compounds and mixtures. It then fixes the language of measurement (SI units, significant figures, unit
+conversion) that every later number in the book uses. With these tools it follows the historical argument
+that matter is made of atoms: the laws of chemical combination, found by careful weighing, and Dalton's
+atomic theory, which explains them. Atoms are far too small to weigh one at a time, so the chapter builds the
+scale of atomic masses and the \emph{mole}, the counting unit that turns a mass on a balance into a number of
+particles. Everything after that is the mole put to work: formulae from analysis, the amounts that react in
+a balanced equation, the concentration of a solution, and the equivalent concept used in titrations.
 
-\subsection{The three levels of chemistry}\label{sec:basic-three-levels-chemistry}
+Nothing earlier is assumed, so this chapter is the base of the whole book. The particles inside the atom,
+and the isotopes that make atomic masses non-integral, are the subject of \chref{ch:atom}. The distinction
+between intensive and extensive properties is sharpened in \chref{ch:thermo}; concentrations become the
+equilibrium constants of \chref{ch:equilibrium}; oxidation numbers and the n-factor are developed fully in
+\chref{ch:redox}; and the molar volume of a gas is derived from the gas laws in \chref{ch:gases}. In
+Volume~II the same mole arithmetic gives the formulae of organic compounds from combustion, Carius and
+Kjeldahl analysis (\chref{ch:purification}).
+\end{motivbox}
 
-Chemistry is understood on three levels at once, and confusion almost always comes from mixing them up:
+\section{Matter and Its Classification}\label{sec:basic-part-foundations-matter-classification}
+
+Before anything can be measured or counted, we need words for what is being measured. This part sets out
+the three levels at which chemistry is described, the three common states of matter, the sorting of matter
+by composition, and the difference between physical and chemical change.
+
+\subsection{Why chemistry, and the three levels at which it works}\label{sec:basic-three-levels-chemistry}
+
+\textbf{Chemistry} is the study of the composition, structure and properties of matter and of the changes it
+undergoes. Its reach is wide: fertilisers that feed most of the world's population, medicines such as
+paracetamol and the antibiotics, the purification of drinking water, batteries, cement, plastics and the
+silicon of every computer chip are all products of chemistry, and so are the problems (polluted air, the
+ozone hole, greenhouse gases) that chemistry is now asked to solve.
+
+Every chemical idea is understood at three levels at once, and most confusion comes from mixing them up.
 
 \begin{itemize}
 \tightlist
 \item
-  The \textbf{macroscopic} level --- what you can see, weigh, and pour: a fizzing tablet, a colour change, a
-  mass on a balance.
+  The \textbf{macroscopic} level: what you can see, weigh and pour, such as a fizzing tablet, a colour change
+  or a mass on a balance.
 \item
-  The \textbf{microscopic} (particulate) level --- the atoms, ions, and molecules whose behaviour
-  \emph{explains} the macroscopic observations.
+  The \textbf{microscopic} (particulate) level: the atoms, ions and molecules whose behaviour \emph{explains}
+  the macroscopic observations. These particles are about \(10^{-10}\ \mathrm{m}\) across, far below what any
+  light microscope can show.
 \item
-  The \textbf{symbolic} level --- the formulae and equations (\(\mathrm{H_2O}\),
+  The \textbf{symbolic} level: the formulae and equations (\(\mathrm{H_2O}\),
   \(\mathrm{2H_2 + O_2 \to 2H_2O}\)) that let us reason and calculate.
 \end{itemize}
 
-\begin{ideabox}{}
-
+\begin{ideabox}{Chemistry is translation between three levels}
 A chemist is constantly translating between these three levels. ``Water boils'' (macroscopic) means
-``molecules gain enough energy to escape the liquid'' (microscopic) and is written
+``molecules gain enough energy to escape from the liquid'' (microscopic) and is written
 \(\mathrm{H_2O(l) \to H_2O(g)}\) (symbolic). Fluency in chemistry \emph{is} fluency in moving between the
 three.
-
 \end{ideabox}
 
 \subsection{States of matter}\label{sec:basic-states-matter}
 
-Matter exists in three common physical states, distinguished by how tightly its particles are held:
+Why is water a liquid, oxygen a gas and salt a solid at room temperature? Every substance is made of
+particles that attract one another, and every particle is moving, so two influences compete. The
+\textbf{attractive forces} between particles try to hold them together; the \textbf{kinetic energy} of their
+motion, which rises with temperature, tries to scatter them. The state of a substance records which of the
+two is winning (Figure~\ref{fig:basic-three-states-matter}).
 
 \begin{itemize}
 \tightlist
 \item
-  \textbf{Solid} --- particles packed in fixed positions; definite shape and volume; nearly incompressible.
+  \textbf{Solid:} attractions dominate. Particles are packed closely in fixed positions about which they can
+  only vibrate, so a solid has a definite shape and a definite volume and is almost incompressible.
 \item
-  \textbf{Liquid} --- particles close but mobile; definite volume but takes the shape of its container.
+  \textbf{Liquid:} attractions and motion are comparable. Particles are still in contact (so a liquid has a
+  definite volume and barely compresses) but they can slide past one another (so it flows and takes the
+  shape of its container).
 \item
-  \textbf{Gas} --- particles far apart and fast-moving; neither fixed shape nor volume; highly compressible.
+  \textbf{Gas:} motion dominates. Particles are far apart, moving fast and in random directions, and meet
+  only in brief collisions. A gas has neither a definite shape nor a definite volume: it fills any container
+  and is easily compressed, because most of its volume is empty space.
 \end{itemize}
-
-The state is set by the balance between the kinetic energy of the particles (which scatters them) and the
-intermolecular forces (which hold them together) --- a theme that returns in \chref{ch:bonding}'s hydrogen
-bonding.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{basic_three_states_matter}
-\figcaption{fig:basic-three-states-matter}{The three states of matter at the particle level. What distinguishes them is not the particles themselves but how their kinetic energy compares with the attractions between them.}
+\figcaption{fig:basic-three-states-matter}{The three states of matter at the particle level. The particles are the same in each box; what changes is how their kinetic energy compares with the attractions between them. Notice that the particles of a liquid are almost as close together as in the solid, which is why liquids, like solids, barely compress.}
 \end{figure}
+
+Heating a solid gives its particles more kinetic energy until they break out of their fixed sites
+(melting); more heat lets them escape the liquid altogether (boiling). Cooling reverses each step. The three
+states are therefore interconvertible by changing the temperature (or the pressure, which pushes gas
+particles together):
+\[
+\text{solid} \;\underset{\text{cool}}{\overset{\text{heat}}{\rightleftharpoons}}\; \text{liquid}
+\;\underset{\text{cool}}{\overset{\text{heat}}{\rightleftharpoons}}\; \text{gas}.
+\]
+The forces that hold particles together are the subject of \chref{ch:bonding} (hydrogen bonding explains why
+water, with molecules lighter than those of oxygen, is a liquid), and the gaseous and liquid states are
+treated quantitatively in \chref{ch:gases}.
+
+\begin{misconception}
+The particles of a substance do not themselves change when it melts or boils. A molecule of steam is the
+same size and shape as a molecule of ice; the gas occupies well over a thousand times more volume because its
+molecules are farther \emph{apart}, not because they are bigger. Equally, a solid expands on heating because
+its particles vibrate more widely, not because each particle swells.
+\end{misconception}
+
+The three-state picture has limits. Some materials, such as glass and many plastics, are rigid like solids but
+lack the ordered arrangement of a true solid; and at very high temperatures (in a flame, a star or a
+fluorescent tube) atoms lose electrons to form a \emph{plasma} of ions and electrons, sometimes called a fourth
+state of matter.
 
 \subsection{Classifying matter by composition}\label{sec:basic-classifying-matter-composition}
 
-Matter is first split into pure substances and mixtures:
+The state tells us how particles are arranged; it says nothing about \emph{what} the particles are. For that,
+matter is sorted by composition (Figure~\ref{fig:basic-classification-matter-pure}).
 
 \begin{itemize}
 \tightlist
 \item
-  A \textbf{pure substance} has a fixed composition and cannot be separated by physical means. It is either
-  an \textbf{element} (one kind of atom, e.g.~\(\mathrm{Fe}\), \(\mathrm{O_2}\)) or a \textbf{compound}
-  (elements chemically combined in a fixed ratio, e.g.~\(\mathrm{H_2O}\)).
+  A \textbf{pure substance} has a fixed composition and fixed properties (one melting point, one boiling
+  point), and its constituents cannot be separated by physical means such as filtration or distillation.
+  \begin{itemize}
+  \tightlist
+  \item
+    An \textbf{element} contains only one kind of atom. Its particles may be single atoms (helium, sodium) or
+    molecules of identical atoms (\(\mathrm{H_2}\), \(\mathrm{O_2}\), \(\mathrm{P_4}\), \(\mathrm{S_8}\)).
+  \item
+    A \textbf{compound} contains atoms of two or more elements chemically combined in a fixed ratio
+    (\(\mathrm{H_2O}\), \(\mathrm{CO_2}\), \(\mathrm{NaCl}\)). A compound can be broken into its elements, but
+    only by a chemical change, such as passing an electric current through water.
+  \end{itemize}
 \item
-  A \textbf{mixture} contains two or more substances physically combined in any ratio, separable by physical
-  means. A \textbf{homogeneous} mixture (a solution) has uniform composition throughout (salt water, air); a
-  \textbf{heterogeneous} mixture does not (sand in water, oil and vinegar).
+  A \textbf{mixture} contains two or more substances that are not chemically combined. Its composition can
+  vary, each component keeps its own properties, and the components can be separated by physical means
+  (filtration, evaporation, distillation, chromatography, a magnet).
+  \begin{itemize}
+  \tightlist
+  \item
+    A \textbf{homogeneous} mixture has the same composition throughout, so no boundary between components can
+    be seen: salt water, air, brass (an alloy of copper and zinc). A homogeneous mixture is also called a
+    \textbf{solution}.
+  \item
+    A \textbf{heterogeneous} mixture is not uniform; its components can often be seen: sand in water, oil and
+    vinegar, a mixture of iron filings and sulphur.
+  \end{itemize}
 \end{itemize}
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{basic_classification_matter_pure}
-\figcaption{fig:basic-classification-matter-pure}{The classification of matter. Pure substances (elements and compounds) have a fixed composition; mixtures (homogeneous or heterogeneous) do not.}
+\figcaption{fig:basic-classification-matter-pure}{The classification of matter. Pure substances (elements and compounds) have a fixed composition; mixtures (homogeneous or heterogeneous) do not. The dashed arrows show the two kinds of separation: a mixture is separated into pure substances by physical methods, but a compound is broken into its elements only by a chemical change.}
 \end{figure}
 
+\begin{exbox}{Mixture or compound: iron and sulphur}\label{ex:basic-iron-sulphur}
+Iron filings and powdered sulphur are stirred together in any proportion. The mixture is grey-yellow, a
+magnet pulls the iron out, and carbon disulphide dissolves the sulphur away, leaving the iron. If the mixture
+is heated, it glows and forms a black solid, iron(II) sulphide, \(\mathrm{FeS}\). Now a magnet has no effect,
+carbon disulphide dissolves nothing, and analysis always finds iron and sulphur in the mass ratio
+\(55.85 : 32.06\), whatever proportions were mixed (the excess of either is left over). Before heating:
+variable composition, components keep their properties, physical separation works, so a \emph{mixture}. After
+heating: fixed composition, new properties, no physical separation, so a \emph{compound}.
+\end{exbox}
+
 \begin{misconception}
-
-A compound is \emph{not} a mixture of its elements. Water is not ``a mixture of hydrogen and oxygen'' ---
-the elements are chemically bonded in a fixed 2:1 ratio, with properties utterly unlike the gases that
-formed it. Mixtures keep their components' properties and ratios are arbitrary; compounds do not.
-
+A compound is \emph{not} a mixture of its elements. Water is not ``a mixture of hydrogen and oxygen'': the
+elements are chemically bonded in a fixed \(2:1\) ratio of atoms, and water's properties are utterly unlike
+those of the two gases that formed it. A mixture keeps its components' properties and can have any
+proportions; a compound does neither. Nor is ``homogeneous'' the same as ``pure'': air and brass look uniform
+but are mixtures, because their composition can vary.
 \end{misconception}
 
 \subsection{Properties and changes}\label{sec:basic-properties-changes}
 
-A \textbf{physical property} can be observed without changing the substance's identity (colour, density,
-melting point); a \textbf{chemical property} describes how it reacts (flammability, reactivity with acid).
-Correspondingly, a \textbf{physical change} alters form but not identity (melting, dissolving), while a
-\textbf{chemical change} produces new substances (burning, rusting).
+Substances are identified and compared by their properties, which fall into two kinds. A \textbf{physical
+property} can be observed or measured without changing the substance into something else: colour, odour,
+density, melting point, boiling point. A \textbf{chemical property} describes how the substance changes into
+other substances: whether it burns, how it reacts with an acid, whether it rusts. Correspondingly, a
+\textbf{physical change} alters the form of a substance but not its identity (melting, dissolving, cutting),
+while a \textbf{chemical change} produces new substances with new properties (burning, rusting, cooking). The
+signs of a chemical change are a new substance: a gas given off, a precipitate, a colour change, or heat or
+light released.
 
-Properties also divide by whether they depend on amount: \textbf{intensive} properties (temperature,
-density, concentration) do not, while \textbf{extensive} properties (mass, volume, total energy) do. The
-same intensive/extensive distinction reappears, sharpened, in Chapter 5.
+Properties also divide by whether they depend on how much matter there is. An \textbf{extensive} property is
+proportional to the amount: mass, volume, total energy. Put two identical samples together and an extensive
+property doubles. An \textbf{intensive} property does not depend on the amount: temperature, density,
+melting point, concentration. Put two identical cups of tea at \(60\,^\circ\mathrm{C}\) together and you have
+twice the mass but still \(60\,^\circ\mathrm{C}\). The ratio of two extensive properties is always intensive,
+because the amount cancels: density, mass divided by volume, is the same for a drop and a lake. The
+distinction returns, sharpened, in \chref{ch:thermo}.
 
 \section{Measurement, Units, and Uncertainty}\label{sec:basic-part-measurement-units-uncertainty}
 
+Chemistry became a science when chemists began to measure: the laws of the next part were all found with a
+balance. A measurement has three parts, a number, a unit and an uncertainty, and this part deals with each in
+turn.
+
 \subsection{SI units and metric prefixes}\label{sec:basic-si-units-metric}
 
-Every measurement is a number \emph{and} a unit. The seven SI base units include the \textbf{metre}
-(length), \textbf{kilogram} (mass), \textbf{second} (time), \textbf{kelvin} (temperature), \textbf{mole}
-(amount of substance), \textbf{ampere} (current), and \textbf{candela} (luminous intensity). Derived units
-(volume in \(\mathrm{m^3}\), density in \(\mathrm{kg\,m^{-3}}\)) are built from these. Metric
-\textbf{prefixes} scale units by powers of ten --- kilo (\(10^3\)), centi (\(10^{-2}\)), milli
-(\(10^{-3}\)), micro (\(10^{-6}\)), nano (\(10^{-9}\)) --- so \(1\ \mathrm{nm} = 10^{-9}\ \mathrm{m}\).
+``The mass is \(5\)'' means nothing until we know whether it is \(5\) grams or \(5\) tonnes. Every measurement
+is a number \emph{times} a unit, and scientists everywhere use the \textbf{International System of Units}
+(SI, from the French \emph{Syst\`eme International}). It has seven \textbf{base units}
+(Table~\ref{tab:basic-si-base}); every other unit is a \textbf{derived unit} built from them. Since 2019 each
+base unit is defined by fixing the exact value of a constant of nature (the speed of light for the metre, the
+Planck constant for the kilogram, the Avogadro constant for the mole), so the definitions no longer depend on
+any physical object.
 
-A volume relationship worth memorising: \(1\ \mathrm{L} = 1\ \mathrm{dm^3} = 1000\ \mathrm{cm^3}\), and
-\(1\ \mathrm{mL} = 1\ \mathrm{cm^3}\).
+\begin{tablebox}{The seven SI base units}
+\centering
+\begin{tabular}{@{}lll@{}}
+Physical quantity & SI unit & Symbol\\
+\hline
+length & metre & m\\
+mass & kilogram & kg\\
+time & second & s\\
+electric current & ampere & A\\
+thermodynamic temperature & kelvin & K\\
+amount of substance & mole & mol\\
+luminous intensity & candela & cd\\
+\end{tabular}
+\label{tab:basic-si-base}
+\end{tablebox}
+
+Derived units follow from the definition of the quantity: volume is a length cubed, so its SI unit is
+\(\mathrm{m^3}\); density is mass divided by volume, so its unit is \(\mathrm{kg\,m^{-3}}\). Two non-SI units
+are used so widely in chemistry that this book uses them too: the \textbf{litre},
+\(1\ \mathrm{L} = 1\ \mathrm{dm^3} = 10^{-3}\ \mathrm{m^3}\), and the \textbf{bar} for pressure,
+\(1\ \mathrm{bar} = 10^5\ \mathrm{Pa}\) (the older atmosphere is \(1\ \mathrm{atm} = 1.01325\ \mathrm{bar}\)).
+The relations worth memorising are
+\[
+1\ \mathrm{L} = 1\ \mathrm{dm^3} = 1000\ \mathrm{cm^3} = 1000\ \mathrm{mL}, \qquad 1\ \mathrm{mL} = 1\ \mathrm{cm^3}.
+\]
+\textbf{Mass} (the amount of matter, measured with a balance) is not the same as \textbf{weight} (the
+gravitational force on it, measured in newtons): an astronaut's mass is the same on the Moon, her weight about
+one sixth.
+
+Metric \textbf{prefixes} scale a unit by a power of ten: giga (G, \(10^9\)), mega (M, \(10^6\)), kilo (k,
+\(10^3\)), deci (d, \(10^{-1}\)), centi (c, \(10^{-2}\)), milli (m, \(10^{-3}\)), micro (\(\mu\),
+\(10^{-6}\)), nano (n, \(10^{-9}\)), pico (p, \(10^{-12}\)). So \(1\ \mathrm{nm} = 10^{-9}\ \mathrm{m}\) and
+\(1\ \mathrm{pm} = 10^{-12}\ \mathrm{m}\). Because each step is a power of ten, one system covers everything
+from an atom to a city (Figure~\ref{fig:basic-si-prefixes-logarithmic}).
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{basic_si_prefixes_logarithmic}
-\figcaption{fig:basic-si-prefixes-logarithmic}{SI prefixes on a logarithmic scale of length. Each prefix is a power of ten, so chemists can describe atoms (about $10^{-10}$\,m) and laboratory equipment in the same unit system.}
+\figcaption{fig:basic-si-prefixes-logarithmic}{SI prefixes on a logarithmic scale of length: each tick is a factor of ten, and each named prefix a factor of a thousand (centi, a factor of a hundred, is the exception chemists meet most). An atom (about $10^{-10}$\,m, that is 100\,pm) and a football field ($10^{2}$\,m) differ by twelve powers of ten, yet both are measured in the same unit.}
 \end{figure}
+
+\begin{misconception}
+A prefix applies to the unit \emph{before} it is squared or cubed. Since \(1\ \mathrm{cm} = 10^{-2}\ \mathrm{m}\),
+\(1\ \mathrm{cm^3} = (10^{-2}\ \mathrm{m})^3 = 10^{-6}\ \mathrm{m^3}\), not \(10^{-2}\ \mathrm{m^3}\). Forgetting
+to cube the factor is the commonest error in converting densities and concentrations.
+\end{misconception}
 
 \subsection{Scientific notation and dimensional analysis}\label{sec:basic-scientific-notation-dimensional}
 
-\textbf{Scientific notation} writes any number as \(a \times 10^n\) with \(1 \le a < 10\), taming both the
-very large (Avogadro's \(6.022\times10^{23}\)) and the very small. \textbf{Dimensional analysis} (the
-factor-label method) treats units as algebraic quantities that cancel, so a chain of conversion factors
-carries you from given to required units:
+Chemistry handles numbers from the mass of an electron, which written out in kilograms has thirty zeros after
+the decimal point before its first significant digit, to the number of molecules in a glass of water, about \(8\times10^{24}\). Writing all those zeros
+is slow and invites mistakes. \textbf{Scientific notation} writes any number as \(a\times10^{b}\), with
+\(1\le a<10\) and \(b\) an integer: the electron's mass is \(9.11\times10^{-31}\ \mathrm{kg}\). The rules of
+arithmetic follow from the laws of indices. To multiply, multiply the \(a\)'s and add the exponents:
+\((5.6\times10^5)(6.9\times10^8) = 38.64\times10^{13} = 3.864\times10^{14}\). To add or subtract, first write
+both numbers with the same exponent: \(6.65\times10^4 + 8.97\times10^3 = 6.65\times10^4 + 0.897\times10^4 =
+7.547\times10^4\). (How many of these digits to keep is settled in Section~\ref{sec:basic-accuracy-precision-significant}.)
 
-\begin{ideabox}{}
+To change units we use \textbf{dimensional analysis} (the factor-label method). A conversion factor is a
+fraction equal to one, such as \(\dfrac{1000\ \mathrm{g}}{1\ \mathrm{kg}}\); multiplying by it changes the units
+but not the quantity. Units are treated as algebraic symbols that cancel, so the factors are chosen to cancel
+the unit you have and leave the unit you want.
 
-Units are your error-checker. If a calculation is set up correctly, the unwanted units cancel and the
-desired unit survives. If the units don't come out right, the \emph{setup} is wrong --- no matter how clean
-the arithmetic. Always carry units through every step.
+\begin{exbox}{Converting a density}\label{ex:basic-density-conversion}
+The density of water at \(25\,^\circ\mathrm{C}\) is \(0.997\ \mathrm{g\,cm^{-3}}\). Express it in
+\(\mathrm{kg\,m^{-3}}\). We need to replace grams by kilograms and \(\mathrm{cm^3}\) by \(\mathrm{m^3}\), and
+\(1\ \mathrm{m^3} = (100\ \mathrm{cm})^3 = 10^6\ \mathrm{cm^3}\):
+\[
+0.997\ \frac{\mathrm{g}}{\mathrm{cm^3}} \times \frac{1\ \mathrm{kg}}{1000\ \mathrm{g}} \times
+\frac{10^6\ \mathrm{cm^3}}{1\ \mathrm{m^3}} = 997\ \mathrm{kg\,m^{-3}}.
+\]
+The grams and cubic centimetres cancel and \(\mathrm{kg\,m^{-3}}\) survives, so the setup is right. A useful
+check: \(1\ \mathrm{g\,cm^{-3}} = 1000\ \mathrm{kg\,m^{-3}}\) always.
+\end{exbox}
 
+\begin{ideabox}{Units are an error-checker}
+If a calculation is set up correctly, the unwanted units cancel and the desired unit survives. If the units
+do not come out right, the \emph{setup} is wrong, however clean the arithmetic. Carry units through every step.
 \end{ideabox}
 
 \subsection{Density and temperature}\label{sec:basic-density-temperature}
 
-\textbf{Density} is mass per unit volume, \(d = m/V\) --- an intensive property that identifies substances
-and converts between mass and volume. \textbf{Worked example:} a metal block of mass \(53.5\ \mathrm{g}\)
-and volume \(6.8\ \mathrm{cm^3}\) has \(d = 53.5/6.8 = 7.9\ \mathrm{g\,cm^{-3}}\) (iron).
+\textbf{Density} is mass per unit volume,
+\[
+d = \frac{m}{V},
+\]
+usually quoted in \(\mathrm{g\,cm^{-3}}\) (\(=\mathrm{g\,mL^{-1}}\)) for solids and liquids and
+\(\mathrm{g\,L^{-1}}\) for gases. Being a ratio of two extensive quantities, it is intensive, which makes it
+useful for identifying a substance and for converting between the mass and the volume of a sample.
 
-Temperature scales convert by fixed relations: \(K = {}^\circ\mathrm{C} + 273.15\) and
-\({}^\circ\mathrm{F} = \tfrac{9}{5}\,{}^\circ\mathrm{C} + 32\). The kelvin scale is \emph{absolute} (zero is
-the lowest possible temperature), which is why all gas-law and thermodynamic equations use it.
+\begin{exbox}{Identifying a metal by its density}\label{ex:basic-density-metal}
+A metal block of mass \(53.5\ \mathrm{g}\) displaces \(6.8\ \mathrm{cm^3}\) of water. Its density is
+\(d = 53.5\ \mathrm{g}/6.8\ \mathrm{cm^3} = 7.9\ \mathrm{g\,cm^{-3}}\) (two significant figures, set by the
+volume). This matches iron (\(7.87\ \mathrm{g\,cm^{-3}}\)) and rules out aluminium (\(2.70\)) and copper
+(\(8.96\)).
+\end{exbox}
+
+Temperature is measured on three scales. The Celsius scale (\(t\), in \(^\circ\mathrm{C}\)) puts the freezing
+and boiling points of water at \(0\) and \(100\); the Fahrenheit scale, at \(32\) and \(212\). The SI
+\textbf{kelvin} scale (\(T\), in K) has degrees of the same size as Celsius but starts at
+\textbf{absolute zero}, the lowest temperature possible, where particle motion is at its minimum. The
+conversions are
+\[
+\frac{T}{\mathrm{K}} = \frac{t}{^\circ\mathrm{C}} + 273.15, \qquad
+\frac{t_\mathrm{F}}{^\circ\mathrm{F}} = \frac{9}{5}\,\frac{t}{^\circ\mathrm{C}} + 32 .
+\]
+So \(25\,^\circ\mathrm{C}\) is \(298.15\ \mathrm{K}\), and body temperature, \(37\,^\circ\mathrm{C}\), is
+\(98.6\,^\circ\mathrm{F}\). Only on the kelvin scale is the temperature proportional to the average kinetic
+energy of the particles, which is why every gas-law and thermodynamic equation in this book uses \(T\) in
+kelvin. A kelvin temperature is never negative and is written without a degree sign (\(298\ \mathrm{K}\), not
+\(298\,^\circ\mathrm{K}\)); a temperature \emph{difference} of \(1\ \mathrm{K}\) is the same as one of
+\(1\,^\circ\mathrm{C}\).
 
 \subsection{Accuracy, precision, and significant figures}\label{sec:basic-accuracy-precision-significant}
 
-\textbf{Accuracy} is closeness to the true value; \textbf{precision} is closeness of repeated measurements
-to each other. They are independent --- a dart cluster can be tight (precise) but off-target (inaccurate).
-Every measured quantity carries uncertainty, captured by \textbf{significant figures}: all certain digits
-plus one estimated. Counting rules: non-zero digits always count; zeros between non-zeros count; leading
-zeros never count; trailing zeros count only with a decimal point. (Exact numbers --- counted objects,
-defined conversions --- have infinite significant figures.)
+No measurement is exact: every instrument has a smallest division, and every reading of it involves a
+judgement. Two different questions can be asked of a set of measurements, and they have different answers.
+\textbf{Accuracy} is how close a result is to the true value. \textbf{Precision} is how close repeated
+measurements are to each other. A balance that is wrongly zeroed gives readings that agree closely with one
+another (precise) but are all wrong by the same amount (inaccurate). The two are independent, as the four
+targets of Figure~\ref{fig:basic-accuracy-versus-precision} show.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{basic_accuracy_versus_precision}
-\figcaption{fig:basic-accuracy-versus-precision}{Accuracy versus precision. The two are independent: a tight cluster can sit off-target (precise but inaccurate), and a scattered one can average to the centre (accurate but imprecise).}
+\figcaption{fig:basic-accuracy-versus-precision}{Accuracy versus precision. A tight cluster can sit off-target (precise but inaccurate, the signature of a systematic error such as a badly zeroed balance), and a scattered one can average to the centre (accurate but imprecise, the signature of random error).}
 \end{figure}
 
-\begin{keybox}{}
+The precision of a single measurement is shown by the number of digits written. The convention is to record
+every digit that is certain plus \emph{one} estimated digit; these are the \textbf{significant figures}.
+Reading a scale marked in millimetres, you can be sure of the millimetre and estimate a tenth of one, so a
+length is written \(11.36\ \mathrm{cm}\) with four significant figures, the last uncertain by about one unit
+(Figure~\ref{fig:basic-significant-figures-scale}). Writing \(11.4\ \mathrm{cm}\) would throw information away;
+writing \(11.362\ \mathrm{cm}\) would claim a precision the scale cannot give.
 
-In addition and subtraction, the result keeps the fewest \emph{decimal places}; in multiplication and
-division, the fewest \emph{significant figures}. A calculated answer can never be more precise than the
-least precise measurement that fed it.
+\begin{figure}[htbp]
+\centering
+\tikzfig{basic_significant_figures_scale}
+\figcaption{fig:basic-significant-figures-scale}{Reading a scale. The edge lies between the 11.3 and 11.4\,cm marks, so the digits 1, 1 and 3 are certain; the fourth digit is estimated by eye. The reading 11.36\,cm has four significant figures, and its last digit is uncertain by about $\pm1$.}
+\end{figure}
 
+When a number is written down, its significant figures are counted by these rules.
+\begin{itemize}
+\tightlist
+\item All non-zero digits are significant: \(285\) has three.
+\item Zeros between non-zero digits are significant: \(2.05\) has three.
+\item Leading zeros are never significant; they only place the decimal point: \(0.0052\) has two.
+\item Trailing zeros are significant if there is a decimal point: \(2.050\) has four, \(0.200\) has three.
+  Without a decimal point they are ambiguous: \(500\) could have one, two or three. Scientific notation removes
+  the ambiguity: \(5.00\times10^2\) has three.
+\item Exact numbers have unlimited significant figures: counted objects (\(2\) atoms of H in water) and
+  defined conversions (\(1\ \mathrm{L} = 1000\ \mathrm{mL}\), the \(273.15\) in the kelvin conversion).
+\end{itemize}
+
+A calculated result can be no more precise than the data that went into it, which gives two rules.
+
+\begin{keybox}{Significant figures in calculations}
+In \textbf{multiplication and division}, the result has as many \emph{significant figures} as the datum
+with the fewest. In \textbf{addition and subtraction}, the result has as many \emph{decimal places} as the
+datum with the fewest. Round only at the end of a calculation, carrying one or two extra digits through the
+intermediate steps.
 \end{keybox}
+
+To \textbf{round}, look at the first digit to be dropped. If it is more than \(5\), increase the last kept digit
+by one; if less than \(5\), leave it. If it is exactly \(5\) (with nothing after it), NCERT's convention is to
+leave the last kept digit if it is even and increase it if it is odd, so that over many roundings as many go up
+as down: \(4.35 \to 4.4\) but \(4.45 \to 4.4\).
+
+\begin{exbox}{Significant figures in a calculation}\label{ex:basic-sig-figs}
+(a) \(12.11 + 18.0 + 1.012 = 31.122\). The datum \(18.0\) has only one decimal place, so the sum is
+\(31.1\). (b) \(2.5 \times 1.25 = 3.125\). The datum \(2.5\) has two significant figures, so the product is
+\(3.1\). (c) In the density example above, \(53.5/6.8 = 7.867\ldots\) is reported as \(7.9\ \mathrm{g\,cm^{-3}}\)
+because \(6.8\) has two significant figures. In (a) the rule is about decimal places, in (b) and (c) about
+significant figures: mixing the two rules up is the usual error.
+\end{exbox}
+
+\begin{misconception}
+A calculator's display is not the answer. Dividing \(53.5\) by \(6.8\) gives \(7.867647\ldots\), but the
+volume was known only to about \(\pm0.1\ \mathrm{cm^3}\) in \(6.8\), that is to about one part in seventy, so
+the density is known to about the same fraction, \(\pm0.1\ \mathrm{g\,cm^{-3}}\). Writing six decimal places
+reports a precision that was never measured.
+\end{misconception}
+
+Significant figures are a convenient shorthand, not a full treatment of error: they track uncertainty only
+roughly, and serious work states the uncertainty explicitly (\(7.9 \pm 0.1\ \mathrm{g\,cm^{-3}}\)). For this
+book, and for the examinations, the two rules above are enough.
 
 \section{The Laws of Chemical Combination}\label{sec:basic-part-laws-chemical-combination}
 
+With a balance and the habit of careful measurement, chemists of the late eighteenth and early nineteenth
+centuries discovered that substances combine according to simple numerical rules. These five laws were found
+before anyone knew that atoms exist; the next part shows how the atomic theory explains every one of them.
+
 \subsection{Conservation of mass and definite proportions}\label{sec:basic-conservation-mass-definite}
 
-Two foundational laws, born of careful weighing:
+\textbf{Law of conservation of mass} (Lavoisier, 1789): in a chemical reaction, matter is neither created nor
+destroyed, so the total mass of the products equals the total mass of the reactants. Lavoisier established it
+by heating metals such as tin in sealed vessels: the metal gained mass as it turned to a calx (an oxide), the
+air in the vessel lost exactly the same mass, and the sealed vessel as a whole did not change mass at all. The
+law is the reason chemical equations must be balanced.
 
-\begin{itemize}
-\tightlist
-\item
-  \textbf{Law of conservation of mass} (Lavoisier): matter is neither created nor destroyed in a chemical
-  reaction --- total mass of products equals total mass of reactants. This is why we balance equations.
-\item
-  \textbf{Law of definite (constant) proportions} (Proust): a given compound always contains the same
-  elements in the same fixed mass ratio, regardless of source or preparation. Water is always \(1:8\)
-  hydrogen to oxygen by mass.
-\end{itemize}
+\begin{misconception}
+Burning a log seems to destroy matter, since only a little ash is left, and rusting iron seems to create it,
+since the rust weighs more than the iron. In both cases a gas has been ignored. The log combines with oxygen
+from the air and its carbon and hydrogen leave as carbon dioxide and water vapour; the iron gains the mass of
+the oxygen it takes from the air. Weigh everything, gases included, in a closed system and the mass does not
+change.
+\end{misconception}
+
+\begin{remarkbox}{How exact is conservation of mass?}
+Einstein's relation \(E = mc^2\) says that a reaction which releases energy must lose a little mass. When
+\(18\ \mathrm{g}\) of water forms from hydrogen and oxygen, \(286\ \mathrm{kJ}\) of heat is released, so the
+mass lost is \(286\times10^{3}\ \mathrm{J}/(3.00\times10^{8}\ \mathrm{m\,s^{-1}})^2 \approx 3\times10^{-12}\
+\mathrm{kg}\), about two parts in ten billion of the mass that reacted. No balance can detect this, so for
+chemical reactions the law holds to all practical purposes. In nuclear reactions the energies are about a
+million times larger and the mass change is measurable.
+\end{remarkbox}
+
+\textbf{Law of definite (constant) proportions} (Proust, 1799): a given compound always contains the same
+elements combined in the same proportions by mass, whatever its source or method of preparation. Pure water
+from rain, from a river or from burning hydrogen always contains hydrogen and oxygen in the mass ratio
+\(2.016 : 16.00\), very nearly \(1:8\). Proust showed it for copper carbonate: natural and synthetic samples
+had identical compositions.
+
+\begin{exbox}{Testing the law of definite proportions}\label{ex:basic-definite-proportions}
+A sample of copper oxide made by heating copper in air contains \(1.098\ \mathrm{g}\) of copper in
+\(1.375\ \mathrm{g}\) of oxide. A second sample, made by dissolving copper in nitric acid and heating the
+nitrate, contains \(1.179\ \mathrm{g}\) of copper in \(1.476\ \mathrm{g}\) of oxide. Percentages of copper:
+\(1.098/1.375\times100 = 79.85\%\) and \(1.179/1.476\times100 = 79.88\%\). The two agree within the precision
+of the weighings, as the law requires; both are copper(II) oxide, \(\mathrm{CuO}\), which is \(79.9\%\)
+copper.
+\end{exbox}
+
+The law has limits. A few solids, called non-stoichiometric compounds, have slightly variable compositions
+because their crystals have missing atoms: iron(II) oxide is typically \(\mathrm{Fe_{0.95}O}\). And because
+elements are mixtures of isotopes (Section~\ref{sec:basic-atomic-mass-unit}), the mass ratio in a compound
+varies very slightly with the isotopic make-up of the sample.
 
 \subsection{Multiple proportions}\label{sec:basic-multiple-proportions}
 
-\textbf{Law of multiple proportions} (Dalton): when two elements form more than one compound, the masses of
-one element that combine with a fixed mass of the other are in a simple whole-number ratio. Carbon forms
-\(\mathrm{CO}\) and \(\mathrm{CO_2}\); for a fixed mass of carbon, the oxygen masses are in a \(1:2\) ratio.
-This whole-number regularity was a powerful early hint that matter is built from discrete atoms.
+Some pairs of elements form more than one compound. \textbf{Law of multiple proportions} (Dalton, 1803): when
+two elements form more than one compound, the masses of one element that combine with a fixed mass of the
+other are in a ratio of small whole numbers. Carbon forms carbon monoxide and carbon dioxide. In carbon
+monoxide, \(12\ \mathrm{g}\) of carbon is combined with \(16\ \mathrm{g}\) of oxygen; in carbon dioxide, the
+same \(12\ \mathrm{g}\) of carbon is combined with \(32\ \mathrm{g}\). The oxygen masses are in the ratio
+\(16:32 = 1:2\) (Figure~\ref{fig:basic-law-multiple-proportions}).
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{basic_law_multiple_proportions}
-\figcaption{fig:basic-law-multiple-proportions}{The law of multiple proportions for the oxides of carbon. For the same 12 g of carbon, $\mathrm{CO_2}$ carries exactly twice the oxygen of CO: the 1:2 ratio is a count of atoms in disguise.}
+\figcaption{fig:basic-law-multiple-proportions}{The law of multiple proportions for the oxides of carbon. The bars are drawn to scale: the carbon bar (12\,g) is the same in both compounds, and the oxygen bar of $\mathrm{CO_2}$ (32\,g) is exactly twice that of CO (16\,g). The 1:2 ratio is a count of oxygen atoms in disguise.}
 \end{figure}
+
+Why should the ratio be a whole number? If oxygen could combine in any amount, there would be no reason for
+it. But if oxygen arrives only in indivisible lumps of fixed mass, a compound can contain one lump per carbon
+or two, never one and a third. The whole-number ratio was the first strong hint that matter is made of atoms.
+Hydrogen and oxygen give a second example: in water \(2.016\ \mathrm{g}\) of hydrogen is combined with
+\(16.00\ \mathrm{g}\) of oxygen, and in hydrogen peroxide with \(32.00\ \mathrm{g}\), again \(1:2\).
 
 \subsection{Gay-Lussac's and Avogadro's laws}\label{sec:basic-gay-lussac-s}
 
-\begin{itemize}
-\tightlist
-\item
-  \textbf{Gay-Lussac's law of combining volumes:} gases react in volume ratios that are simple whole numbers
-  (at the same temperature and pressure). Two volumes of hydrogen react with one of oxygen.
-\item
-  \textbf{Avogadro's law:} equal volumes of all gases, at the same temperature and pressure, contain equal
-  numbers of molecules. This neatly explained Gay-Lussac's whole-number volumes and is the conceptual seed
-  of the mole.
-\end{itemize}
+The laws so far are about masses. For gases it is easier to measure volumes, and volumes turn out to show an
+even simpler pattern. \textbf{Gay-Lussac's law of combining volumes} (1808): when gases react, the volumes of
+the reacting gases and of any gaseous products, measured at the same temperature and pressure, are in a ratio
+of small whole numbers. Two volumes of hydrogen react with one volume of oxygen to give two volumes of steam;
+one volume of hydrogen reacts with one volume of chlorine to give two volumes of hydrogen chloride.
 
-The two laws fit together in a single picture. If every equal volume holds the same number of molecules,
-then whole-number \emph{volume} ratios are simply whole-number \emph{molecule} ratios seen from the outside
---- provided hydrogen and oxygen are diatomic, which was Avogadro's bold (and correct) assumption.
+The second example caused a famous puzzle. If equal volumes of gases held equal numbers of \emph{atoms}, one
+volume of hydrogen (\(N\) atoms) and one of chlorine (\(N\) atoms) could make at most \(N\) particles of
+hydrogen chloride, which should fill one volume, not two. To make two volumes, each hydrogen and each chlorine
+particle would have to be split in half, which Dalton's indivisible atoms forbade. Dalton concluded that
+Gay-Lussac's data must be wrong.
+
+\textbf{Avogadro's law} (1811) resolved the puzzle: equal volumes of all gases at the same temperature and
+pressure contain equal numbers of \emph{molecules}. Avogadro distinguished atoms from molecules and proposed
+that hydrogen, oxygen and chlorine exist as diatomic molecules, \(\mathrm{H_2}\), \(\mathrm{O_2}\) and
+\(\mathrm{Cl_2}\). Then one molecule of \(\mathrm{H_2}\) and one of \(\mathrm{Cl_2}\) give \emph{two} molecules
+of \(\mathrm{HCl}\), and the volumes \(1:1:2\) are simply the molecule counts. In the same way,
+\(\mathrm{2H_2 + O_2 \to 2H_2O}\) explains the volumes \(2:1:2\) (Figure~\ref{fig:basic-gay-lussac-s}).
+Whole-number \emph{volume} ratios are whole-number \emph{molecule} ratios seen from the outside.
 
 \begin{figure}[htbp]
 \centering
 \figinput{basic_gay_lussac_s}
-\figcaption{fig:basic-gay-lussac-s}{Gay-Lussac's combining volumes explained by Avogadro's hypothesis. Equal boxes hold equal numbers of molecules, so the volume ratio 2:1:2 is the molecule ratio of $\mathrm{2H_2 + O_2 \to 2H_2O}$.}
+\figcaption{fig:basic-gay-lussac-s}{Gay-Lussac's combining volumes explained by Avogadro's hypothesis. Every box, at the same temperature and pressure, holds the same number of molecules (four here). Four $\mathrm{H_2}$ in each of two boxes and four $\mathrm{O_2}$ in one give eight $\mathrm{H_2O}$, filling two boxes: the volume ratio 2:1:2 is the molecule ratio of $\mathrm{2H_2 + O_2 \to 2H_2O}$. Count the atoms: 16 H and 8 O on each side.}
 \end{figure}
+
+\begin{misconception}
+Mass is conserved in a reaction; volume is not. Two volumes of hydrogen and one of oxygen (three volumes) give
+only two volumes of steam, because three molecules become two. The number of \emph{atoms} is conserved, the
+number of \emph{molecules} need not be, and gas volume follows the number of molecules. Gay-Lussac's law also
+applies only to gases, measured at the same temperature and pressure: it says nothing about the volumes of
+liquids or solids.
+\end{misconception}
+
+Avogadro's idea was ignored for nearly fifty years, until Cannizzaro showed in 1860 that it gave a consistent
+set of atomic masses. It is the conceptual seed of the mole: if equal volumes hold equal numbers of molecules,
+then a fixed volume of gas is a way of counting molecules.
 
 \section{Dalton's Atomic Theory}\label{sec:basic-part-dalton-s-atomic}
 
+The laws of combination are regularities; a theory has to explain them. Dalton's atomic theory (1808) did so
+with a single picture, and it is the foundation of all of chemistry.
+
 \subsection{Postulates and modern modifications}\label{sec:basic-postulates-modern-modifications}
 
-Dalton (1808) unified the combination laws into the first atomic theory. Its postulates: matter is made of
-indivisible \textbf{atoms}; atoms of an element are identical in mass and properties; compounds form when
-atoms combine in fixed whole-number ratios; reactions rearrange atoms but neither create nor destroy them.
-Modern chemistry keeps the spirit but corrects two points: atoms \emph{are} divisible (into subatomic
-particles, \chref{ch:atom}), and atoms of an element can differ in mass (\textbf{isotopes}). The theory's
-enduring triumph is explaining conservation of mass and both proportion laws from a single picture.
+Dalton's postulates were these.
+\begin{enumerate}
+\tightlist
+\item Matter consists of indivisible particles called \textbf{atoms}.
+\item All atoms of a given element are identical, in mass and in other properties; atoms of different elements
+  differ in mass.
+\item Compounds form when atoms of different elements combine in a fixed ratio of small whole numbers.
+\item Chemical reactions rearrange atoms; atoms are neither created nor destroyed in a reaction.
+\end{enumerate}
+
+Each law of combination follows directly. If atoms are only rearranged (postulate 4), their total mass cannot
+change: \emph{conservation of mass}. If a compound always has the same whole-number ratio of atoms
+(postulate 3) and every atom of an element has the same mass (postulate 2), its mass composition is fixed:
+\emph{definite proportions}. If two elements form compounds with, say, one and two atoms of oxygen per carbon,
+the oxygen masses per fixed mass of carbon are as \(1:2\): \emph{multiple proportions}. Gay-Lussac's volumes
+needed one more idea, Avogadro's molecules, which Dalton rejected but which fits the theory perfectly once
+elements are allowed to exist as molecules.
+
+Modern chemistry keeps the spirit of the theory but corrects several details.
+\begin{itemize}
+\tightlist
+\item Atoms are divisible: they contain electrons, protons and neutrons (\chref{ch:atom}). In \emph{chemical}
+  reactions, though, atoms do behave as indivisible units, which is why the theory works.
+\item Atoms of one element can differ in mass: these are \textbf{isotopes} (\(^{35}\mathrm{Cl}\) and
+  \(^{37}\mathrm{Cl}\)). Conversely, atoms of different elements can have the same mass number
+  (\textbf{isobars}, such as \(^{40}\mathrm{Ar}\) and \(^{40}\mathrm{Ca}\)). What defines an element is the
+  number of protons, not the mass.
+\item Atoms can be changed into atoms of other elements, but only in nuclear reactions, not chemical ones.
+\item The ratio of atoms in a compound is not always a ratio of small whole numbers: large molecules such as
+  proteins contain thousands of atoms, and non-stoichiometric solids (\(\mathrm{Fe_{0.95}O}\)) have
+  non-integral ratios.
+\end{itemize}
+The theory's lasting triumph is to explain the laws of combination with one picture, and to make the next
+question unavoidable: if atoms of each element have a definite mass, how heavy are they?
 
 \section{Atomic and Molecular Masses}\label{sec:basic-part-atomic-molecular-masses}
 
+An atom of hydrogen has a mass of about \(1.67\times10^{-24}\ \mathrm{g}\), far below what any balance can
+weigh. Chemists therefore compare the masses of atoms with one another on a relative scale, and this part
+builds that scale.
+
 \subsection{Atomic mass unit and average atomic mass}\label{sec:basic-atomic-mass-unit}
 
-Atoms are far too light to weigh individually, so we use a relative scale. The \textbf{unified atomic mass
-unit} (u, or amu) is defined as exactly \(\tfrac{1}{12}\) the mass of a carbon-12 atom. Because most
-elements are mixtures of isotopes, the \textbf{average atomic mass} is the weighted mean over natural
-abundances. \textbf{Worked example} --- chlorine is \(75.77\%\) \(^{35}\mathrm{Cl}\) (\(34.97\ \mathrm{u}\))
-and \(24.23\%\) \(^{37}\mathrm{Cl}\) (\(36.97\ \mathrm{u}\)): \[
-\bar{A} = 0.7577(34.97) + 0.2423(36.97) = 35.45\ \mathrm{u}
-\] --- exactly the non-integer value on the periodic table.
+A relative scale needs a reference atom. Hydrogen, the lightest, was the first choice and oxygen the second;
+since 1961 the reference has been the commonest isotope of carbon, carbon-12. The \textbf{unified atomic mass
+unit} (symbol u; older books write amu) is defined as exactly one-twelfth of the mass of one carbon-12 atom:
+\[
+1\ \mathrm{u} = \tfrac{1}{12}\times(\text{mass of one } {}^{12}\mathrm{C} \text{ atom}) = 1.66054\times10^{-24}\ \mathrm{g}.
+\]
+On this scale a hydrogen-1 atom has mass \(1.0078\ \mathrm{u}\) and an oxygen-16 atom \(15.995\ \mathrm{u}\).
+The \textbf{relative atomic mass} \(A_\mathrm{r}\) is the same number without the unit: the mass of the atom
+divided by \(1\ \mathrm{u}\).
 
-The abundances come from a \textbf{mass spectrometer}, which sorts ions by mass and records how many of each
-arrive. For chlorine the spectrum is two peaks, and the average atomic mass is their balance point:
+Most elements are mixtures of isotopes, each with its own mass, so a sample of an element has an
+\textbf{average atomic mass}: the mean of the isotopic masses, each weighted by its fractional abundance,
+\[
+\bar{A} = \sum_i x_i A_i, \qquad \sum_i x_i = 1,
+\]
+where \(x_i\) is the fraction of atoms that are isotope \(i\) and \(A_i\) its mass. This average is the
+``atomic mass'' printed in the periodic table.
+
+\begin{exbox}{The average atomic mass of chlorine}\label{ex:basic-chlorine-average}
+Natural chlorine is \(75.77\%\) \(^{35}\mathrm{Cl}\) (\(34.97\ \mathrm{u}\)) and \(24.23\%\) \(^{37}\mathrm{Cl}\)
+(\(36.97\ \mathrm{u}\)). The fractions are \(0.7577\) and \(0.2423\), so
+\[
+\bar{A} = 0.7577(34.97\ \mathrm{u}) + 0.2423(36.97\ \mathrm{u}) = 26.50 + 8.96 = 35.45\ \mathrm{u},
+\]
+exactly the non-integral value in the periodic table. It lies much nearer \(35\) than \(37\) because three
+atoms in four are chlorine-35.
+\end{exbox}
+
+The abundances come from a \textbf{mass spectrometer}, which turns atoms into positive ions, sorts them by mass
+and records how many of each arrive. For chlorine the spectrum is two peaks, and the average atomic mass is
+their balance point (Figure~\ref{fig:basic-mass-spectrum-chlorine}).
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{basic_mass_spectrum_chlorine}
-\figcaption{fig:basic-mass-spectrum-chlorine}{The mass spectrum of chlorine. Three atoms in four are $^{35}$Cl, so the weighted average (red) sits much closer to 35 than to 37 --- and is not a whole number.}
+\figcaption{fig:basic-mass-spectrum-chlorine}{The mass spectrum of chlorine. The taller peak is $^{35}$Cl (75.77\%), the shorter $^{37}$Cl (24.23\%). The weighted average (red dashed line, 35.45\,u) is the balance point of the two bars: it sits much closer to 35 than to 37, and no single atom has this mass.}
 \end{figure}
+
+\begin{misconception}
+No chlorine atom has a mass of \(35.45\ \mathrm{u}\). Every chlorine atom has a mass of either about \(35\) or
+about \(37\ \mathrm{u}\); \(35.45\) is the average over a very large number of them, in the way that an average
+family can have \(2.3\) children although no family does.
+\end{misconception}
 
 \subsection{Molecular and formula mass}\label{sec:basic-molecular-formula-mass}
 
-\textbf{Molecular mass} is the sum of the atomic masses of all atoms in a molecule
-(\(\mathrm{H_2O}: 2(1.008) + 16.00 = 18.02\ \mathrm{u}\)). For ionic compounds, which have no discrete
-molecules, we use \textbf{formula mass} --- the sum over one formula unit
-(\(\mathrm{NaCl}: 22.99 + 35.45 = 58.44\ \mathrm{u}\)). The distinction matters because the entity being
-weighed is different, even though the arithmetic is the same.
+The \textbf{molecular mass} of a substance is the sum of the atomic masses of all the atoms in one molecule. For
+water, \(\mathrm{H_2O}\): \(2(1.008\ \mathrm{u}) + 16.00\ \mathrm{u} = 18.02\ \mathrm{u}\). For glucose,
+\(\mathrm{C_6H_{12}O_6}\): \(6(12.01) + 12(1.008) + 6(16.00) = 180.16\ \mathrm{u}\).
+
+Ionic compounds such as sodium chloride have no molecules: a crystal of \(\mathrm{NaCl}\) is a continuous
+three-dimensional array of \(\mathrm{Na^+}\) and \(\mathrm{Cl^-}\) ions in a \(1:1\) ratio, and the formula
+states only that ratio. For them we use the \textbf{formula mass}, the sum of the atomic masses in one
+\emph{formula unit}: for \(\mathrm{NaCl}\), \(22.99 + 35.45 = 58.44\ \mathrm{u}\). The arithmetic is the same;
+the name records that the entity summed over is a formula unit, not a molecule. (The masses of the electrons
+gained or lost in forming the ions are too small to matter.)
 
 \section{The Mole Concept}\label{sec:basic-part-mole-concept}
 
-Everything so far --- laws, atoms, masses --- converges on one practical question: how do you \emph{count}
-particles you cannot see? The answer, the mole, is the pivot of the entire chapter and arguably of
-quantitative chemistry itself.
+Everything so far (the laws, atoms, the scale of masses) converges on one practical question: how do you
+\emph{count} particles you cannot see? Reactions happen between particles, one molecule of oxygen with two of
+hydrogen, but we can only weigh and measure volumes. The answer is the mole, the pivot of this chapter and of
+all quantitative chemistry.
 
-\subsection{The mole and Avogadro's number}\label{sec:basic-mole-avogadro-s}
+\subsection{The mole and Avogadro's constant}\label{sec:basic-mole-avogadro-s}
 
-Atoms are counted in enormous numbers, so chemists bundle them into the \textbf{mole} --- the amount of
-substance containing as many entities as there are atoms in exactly \(12\ \mathrm{g}\) of carbon-12. That
-number is \textbf{Avogadro's constant}, \(N_A = 6.022\times10^{23}\ \mathrm{mol^{-1}}\).
+Shopkeepers count eggs in dozens and paper in reams of \(500\) sheets, because individual items are too small
+or too many to count one by one. Chemists count particles in \textbf{moles}. The mole is the SI unit of
+\textbf{amount of substance} (symbol \(n\)).
 
-\begin{ideabox}{}
+\begin{defbox}{The mole}
+One \textbf{mole} (symbol mol) contains exactly \(6.02214076\times10^{23}\) elementary entities. The entities
+must be specified: atoms, molecules, ions, electrons or formula units. The number of entities per mole is the
+\textbf{Avogadro constant}, \(N_A = 6.02214076\times10^{23}\ \mathrm{mol^{-1}}\); in calculations we use
+\(6.022\times10^{23}\ \mathrm{mol^{-1}}\).
+\end{defbox}
 
-The mole is chemistry's bridge between the microscopic and the macroscopic. We cannot count atoms one by
-one, but we \emph{can} weigh them --- and the mole is the conversion factor that turns a mass we can measure
-into a number of particles we can reason about. It is the single most important counting idea in the
-subject.
+Why this particular number? It was chosen so that one mole of carbon-12 atoms has a mass of \(12\ \mathrm{g}\).
+Until 2019 the mole was \emph{defined} as the amount of substance containing as many entities as there are
+atoms in exactly \(12\ \mathrm{g}\) of carbon-12, and many books still give that definition; the two agree to
+better than one part in a billion. The number is unimaginably large: \(6.022\times10^{23}\) grains of rice would
+cover the land area of the Earth to a depth of about a kilometre. That is why the mole is the right unit: one
+mole of a substance is a quantity you can hold in your hand.
 
+\begin{ideabox}{The mole connects the balance to the particles}
+The mole is chemistry's bridge between the microscopic and the macroscopic. We cannot count atoms one by one,
+but we \emph{can} weigh them, and the mole is the conversion factor that turns a mass we can measure into a
+number of particles we can reason about.
 \end{ideabox}
-
-\begin{beyondbox}{}
-
-The mole quietly runs the material economy. A pharmacist compounding a drug, an engineer sizing an airbag
-(sodium azide must release a precise number of moles of \(\mathrm{N_2}\) to inflate it in \(30\)
-milliseconds), a semiconductor plant doping silicon to a few atoms per million --- all are counting
-particles by weighing. Even a nutrition label is mole arithmetic in disguise. The reason chemistry became a
-quantitative, predictive science, rather than alchemy, is precisely that Avogadro's number lets us translate
-the invisible tally of atoms into grams on a balance.
-
-\end{beyondbox}
 
 \subsection{Molar mass and the master relationships}\label{sec:basic-molar-mass-master}
 
-The \textbf{molar mass} \(M\) is the mass of one mole of a substance, numerically equal to its
-atomic/molecular/formula mass but in \(\mathrm{g\,mol^{-1}}\). Three relationships do almost all the work of
-this chapter:
+The \textbf{molar mass} \(M\) of a substance is the mass of one mole of it, in \(\mathrm{g\,mol^{-1}}\). Its
+value is the key to the whole mole concept, and it has a remarkably simple form.
 
-\begin{keybox}{}
-
+\begin{derivbox}{Why the molar mass equals the atomic or molecular mass in grams}
+Let one entity (atom, molecule or formula unit) have mass \(A\ \mathrm{u}\). One mole contains \(N_A\) such
+entities, so its mass is
 \[
-n = \frac{m}{M}, \qquad N = n \times N_A, \qquad V_{\text{gas, STP}} = n \times 22.7\ \mathrm{L\,mol^{-1}}
+M = N_A \times A\ \mathrm{u} = A \times \left(6.022\times10^{23}\ \mathrm{mol^{-1}}\right)\left(1.6605\times10^{-24}\ \mathrm{g}\right)
+= A \times 1.000\ \mathrm{g\,mol^{-1}}.
 \]
+The product \(N_A \times 1\ \mathrm{u}\) is \(1\ \mathrm{g\,mol^{-1}}\) (exactly, under the pre-2019
+definition; to better than one part in a billion now), because \(N_A\) was chosen to make it so. Therefore the
+molar mass in \(\mathrm{g\,mol^{-1}}\) has the same number as the atomic, molecular or formula mass in u:
+water, \(18.02\ \mathrm{u}\), has \(M = 18.02\ \mathrm{g\,mol^{-1}}\); sodium chloride, \(58.44\ \mathrm{u}\),
+has \(M = 58.44\ \mathrm{g\,mol^{-1}}\).
+\end{derivbox}
 
+For gases there is a third route to the mole. By Avogadro's law, equal volumes of all gases at the same
+temperature and pressure contain the same number of molecules; so one mole of \emph{any} gas occupies the same
+volume, the \textbf{molar volume} \(V_\mathrm{m}\), at a given temperature and pressure. Its value comes from the
+ideal gas equation \(pV = nRT\), which \chref{ch:gases} develops from the gas laws and which we borrow here for
+one line. \textbf{Standard temperature and pressure} (STP) is \(273.15\ \mathrm{K}\) (\(0\,^\circ\mathrm{C}\))
+and \(1\ \mathrm{bar}\), and with \(R = 0.08314\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}}\),
+\[
+V_\mathrm{m} = \frac{RT}{p} = \frac{(0.08314\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}})(273.15\ \mathrm{K})}{1\ \mathrm{bar}}
+= 22.7\ \mathrm{L\,mol^{-1}}.
+\]
+Older books, and many past examination papers, define STP as \(273\ \mathrm{K}\) and \(1\ \mathrm{atm}\)
+(\(1.01325\ \mathrm{bar}\)), at which the molar volume is \(22.4\ \mathrm{L\,mol^{-1}}\); this book follows
+current NCERT and uses \(22.7\ \mathrm{L\,mol^{-1}}\) throughout, unless a problem states otherwise. At room
+temperature (\(298\ \mathrm{K}\)) and \(1\ \mathrm{bar}\) the molar volume is \(24.8\ \mathrm{L\,mol^{-1}}\).
+
+\begin{keybox}{The three routes to the mole}
+\[
+n = \frac{m}{M}, \qquad N = n\,N_A, \qquad n = \frac{V}{V_\mathrm{m}}\quad (V_\mathrm{m} = 22.7\ \mathrm{L\,mol^{-1}}\text{ for a gas at STP}),
+\]
+where \(n\) is the amount in moles, \(m\) the mass, \(M\) the molar mass, \(N\) the number of entities,
+\(N_A\) the Avogadro constant and \(V\) the volume of a gas.
 \end{keybox}
 
-where \(n\) is moles, \(m\) mass, \(N\) number of particles, and the molar gas volume at STP
-(\(0\,^\circ\mathrm{C}\), \(1\ \mathrm{bar}\)) is \(22.7\ \mathrm{L\,mol^{-1}}\). Every quantity in a
-chemical problem routes through moles.
-
-\begin{notepanel}
-
-\textbf{Which molar volume: 22.7 or 22.4 L?} Both appear in exam papers, and they are not in conflict ---
-they belong to two different reference pressures. IUPAC's present standard (STP: \(0\,^\circ\mathrm{C}\),
-\(1\ \mathrm{bar}\)) gives \(V_m = RT/P = 22.7\ \mathrm{L\,mol^{-1}}\); the older convention
-(\(0\,^\circ\mathrm{C}\), \(1\ \mathrm{atm}\), still common in JEE/NEET problems and in the ``volume
-strength'' of \(\mathrm{H_2O_2}\)) gives \(22.4\ \mathrm{L\,mol^{-1}}\). Use whichever value the problem
-states; if it says only ``STP'' with no value, \(22.4\ \mathrm{L}\) remains the exam default. This book
-quotes the value it uses in every problem.
-
-\end{notepanel}
+Every quantity in a chemical problem, a mass, a number of particles or a volume of gas, converts to moles and
+back by one of these three relations (Figure~\ref{fig:basic-mole-hub-chemical}). The gas route holds only for
+gases, and only approximately, since real gases deviate slightly from \(pV = nRT\) (\chref{ch:gases}); the
+other two are exact.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{basic_mole_hub_chemical}
-\figcaption{fig:basic-mole-hub-chemical}{The mole as the hub of chemical calculation. Mass, particle number, and gas volume each convert to and from moles --- every problem routes through them.}
+\figcaption{fig:basic-mole-hub-chemical}{The mole as the hub of chemical calculation. Each quantity converts into moles along one arrow and back along the other: divide a mass by $M$, a number of particles by $N_A$, or a gas volume at STP by 22.7\,L\,mol$^{-1}$, and multiply to go back. Conversions between two outer boxes always pass through the centre.}
 \end{figure}
 
-\subsection{Worked examples}\label{sec:basic-worked-examples}
+\subsection{Using the mole}\label{sec:basic-worked-examples}
 
-\textbf{Mass to moles:} how many moles in \(36\ \mathrm{g}\) of water?
-\(n = m/M = 36/18 = 2.0\ \mathrm{mol}\). \textbf{Moles to particles:} how many molecules is that?
-\(N = nN_A = 2.0 \times 6.022\times10^{23} = 1.20\times10^{24}\) molecules. \textbf{Atoms within a
-compound:} those \(2\ \mathrm{mol}\) of \(\mathrm{H_2O}\) contain \(4\ \mathrm{mol}\) of H atoms and
-\(2\ \mathrm{mol}\) of O atoms --- the molecular formula gives the per-mole atom counts.
+\begin{exbox}{Mass, moles, molecules and atoms}\label{ex:basic-water-moles}
+How many moles, molecules and hydrogen atoms are in \(36.0\ \mathrm{g}\) of water (\(M = 18.02\ \mathrm{g\,mol^{-1}}\))?
+\[
+n = \frac{m}{M} = \frac{36.0\ \mathrm{g}}{18.02\ \mathrm{g\,mol^{-1}}} = 2.00\ \mathrm{mol}, \qquad
+N = nN_A = 2.00\ \mathrm{mol}\times6.022\times10^{23}\ \mathrm{mol^{-1}} = 1.20\times10^{24}.
+\]
+Each molecule contains two H atoms and one O atom, so the sample contains \(4.00\ \mathrm{mol}\) of H atoms
+(\(2.41\times10^{24}\) atoms) and \(2.00\ \mathrm{mol}\) of O atoms. The formula gives the number of moles of
+each kind of atom per mole of compound.
+\end{exbox}
+
+\begin{exbox}{A gas: mass, volume and molecules}\label{ex:basic-co2-volume}
+What volume does \(4.40\ \mathrm{g}\) of carbon dioxide (\(M = 44.0\ \mathrm{g\,mol^{-1}}\)) occupy at STP, and
+how many molecules does it contain?
+\(n = 4.40/44.0 = 0.100\ \mathrm{mol}\); \(V = nV_\mathrm{m} = 0.100\times22.7 = 2.27\ \mathrm{L}\);
+\(N = 0.100\times6.022\times10^{23} = 6.02\times10^{22}\) molecules. The route was mass \(\to\) moles
+\(\to\) volume, and moles \(\to\) number, each step one arrow of Figure~\ref{fig:basic-mole-hub-chemical}.
+\end{exbox}
+
+\begin{misconception}
+``One mole of oxygen'' is ambiguous. One mole of oxygen \emph{molecules}, \(\mathrm{O_2}\), has a mass of
+\(32.00\ \mathrm{g}\) and contains two moles of oxygen \emph{atoms}; one mole of oxygen atoms has a mass of
+\(16.00\ \mathrm{g}\). Always name the entity. A second slip is to confuse molecular mass (\(18.02\ \mathrm{u}\),
+the mass of one molecule) with molar mass (\(18.02\ \mathrm{g\,mol^{-1}}\), the mass of a mole): the numbers
+are equal, the quantities differ by a factor of \(6.022\times10^{23}\).
+\end{misconception}
+
+\begin{connection}
+The mole quietly runs the material economy. A pharmacist preparing a drug, an engineer sizing an airbag (in
+older designs \(\mathrm{2NaN_3 \to 2Na + 3N_2}\): \(65\ \mathrm{g}\) of sodium azide gives about
+\(1.5\ \mathrm{mol}\) of nitrogen, some \(34\ \mathrm{L}\) at STP, released in about \(30\) milliseconds), and a
+semiconductor plant doping silicon to a few atoms per million are all counting particles by weighing. Chemistry
+became a quantitative, predictive science, rather than alchemy, because the mole lets us translate the
+invisible tally of atoms into grams on a balance.
+\end{connection}
 
 \section{Empirical and Molecular Formulae}\label{sec:basic-part-empirical-molecular-formulae}
 
+A formula is the most compact statement of what a substance is. For a new compound it is not known in advance:
+it has to be found by analysis, and analysis gives masses, which the mole turns into numbers of atoms. This
+part runs the mole concept backwards, from composition to formula.
+
 \subsection{Percentage composition}\label{sec:basic-percentage-composition}
 
-The \textbf{percentage composition} is the mass percentage of each element in a compound:
-\(\%\,\text{element} = \dfrac{\text{mass of element in one mole}}{\text{molar mass}}\times100\). For water,
-\(\%\mathrm{H} = (2.016/18.02)\times100 = 11.2\%\) and \(\%\mathrm{O} = 88.8\%\). Percentage composition is
-the experimental fingerprint that leads to a formula.
+The \textbf{percentage composition} of a compound gives the mass of each element in \(100\ \mathrm{g}\) of it:
+\[
+\text{mass per cent of an element} = \frac{\text{mass of that element in one mole of the compound}}{\text{molar mass of the compound}}\times100.
+\]
+For water, \(\%\mathrm{H} = (2.016/18.02)\times100 = 11.19\%\) and \(\%\mathrm{O} = (16.00/18.02)\times100 =
+88.81\%\); the percentages add to \(100\). For glucose, \(\%\mathrm{C} = 6(12.01)/180.16\times100 = 40.00\%\).
+Percentage composition is what an analyst actually measures, and it is the fingerprint that leads to a formula.
 
 \subsection{Empirical and molecular formulae}\label{sec:basic-empirical-molecular-formulae}
 
-The \textbf{empirical formula} is the simplest whole-number ratio of atoms; the \textbf{molecular formula}
-is the actual number of atoms per molecule (a whole-number multiple of the empirical). \textbf{Procedure:}
-convert each element's mass (or \%) to moles, divide by the smallest, and round to whole numbers.
-\textbf{Worked example} --- a compound is \(40.0\%\) C, \(6.7\%\) H, \(53.3\%\) O. Moles:
-\(\mathrm{C}\,3.33\), \(\mathrm{H}\,6.7\), \(\mathrm{O}\,3.33\); dividing by \(3.33\) gives \(1:2:1\),
-empirical formula \(\mathrm{CH_2O}\). If the molar mass is \(180\ \mathrm{g\,mol^{-1}}\), the multiple is
-\(180/30 = 6\), so the molecular formula is \(\mathrm{C_6H_{12}O_6}\) (glucose).
+Analysis tells us the \emph{ratio} of atoms in a compound, but not how many are in one molecule: a compound
+with twice as many atoms of each element per molecule has the same percentage composition. So two formulae are
+distinguished. The \textbf{empirical formula} gives the simplest whole-number ratio of the atoms; the
+\textbf{molecular formula} gives the actual number of each atom in one molecule, and is a whole-number multiple
+of the empirical formula. Glucose, \(\mathrm{C_6H_{12}O_6}\), and ethanoic acid, \(\mathrm{C_2H_4O_2}\), both
+have the empirical formula \(\mathrm{CH_2O}\).
+
+\begin{methodbox}{Finding a molecular formula from percentage composition}
+\begin{enumerate}
+\tightlist
+\item Take \(100\ \mathrm{g}\) of the compound, so that each percentage becomes a mass in grams.
+\item Divide each mass by the element's molar mass to get moles of atoms.
+\item Divide every mole number by the smallest one.
+\item If the results are not all close to whole numbers, multiply them all by the smallest integer that makes
+  them so (a value near \(1.5\) means multiply by \(2\); near \(1.33\) or \(1.67\), by \(3\); near \(1.25\), by
+  \(4\)). This gives the empirical formula.
+\item Find the molar mass \(M\) independently (from the vapour density or a mass spectrum). The molecular
+  formula is the empirical formula multiplied by \(k = M/M_\text{empirical}\).
+\end{enumerate}
+\end{methodbox}
+
+\begin{exbox}{From analysis to the formula of glucose}\label{ex:basic-glucose-formula}
+A compound is \(40.0\%\) C, \(6.7\%\) H and \(53.3\%\) O by mass, and its molar mass is
+\(180\ \mathrm{g\,mol^{-1}}\). In \(100\ \mathrm{g}\): C \(40.0/12.01 = 3.33\ \mathrm{mol}\), H
+\(6.7/1.008 = 6.65\ \mathrm{mol}\), O \(53.3/16.00 = 3.33\ \mathrm{mol}\). Dividing by \(3.33\) gives
+\(1:2.00:1\), so the empirical formula is \(\mathrm{CH_2O}\) (\(M_\text{empirical} = 30.0\ \mathrm{g\,mol^{-1}}\)).
+Then \(k = 180/30.0 = 6\), and the molecular formula is \(\mathrm{C_6H_{12}O_6}\), glucose
+(Figure~\ref{fig:basic-empirical-molecular-formula}).
+\end{exbox}
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{basic_empirical_molecular_formula}
-\figcaption{fig:basic-empirical-molecular-formula}{The empirical-to-molecular formula pathway, with the glucose numbers from the worked example written under each step. Only the last step needs the molar mass.}
+\figcaption{fig:basic-empirical-molecular-formula}{The pathway from percentage composition to molecular formula, with the glucose numbers of the worked example written under each step. Only the last step needs the molar mass, which analysis alone cannot give.}
 \end{figure}
+
+\needspace{6\baselineskip}
+\begin{exbox}{A ratio that is not a whole number}\label{ex:basic-iron-oxide-formula}
+An oxide of iron is \(69.9\%\) Fe and \(30.1\%\) O. In \(100\ \mathrm{g}\): Fe \(69.9/55.85 = 1.252\ \mathrm{mol}\),
+O \(30.1/16.00 = 1.881\ \mathrm{mol}\). Dividing by \(1.252\) gives \(1 : 1.50\). This is not to be rounded to
+\(1:2\): multiplying by \(2\) gives \(2:3\), so the empirical formula is \(\mathrm{Fe_2O_3}\).
+\end{exbox}
+
+\begin{misconception}
+Rounding too early, or rounding a ratio such as \(1.5\) or \(1.33\) to the nearest integer, gives a wrong
+formula. Only values within about \(0.1\) of a whole number may be rounded; anything else signals that all the
+ratios must be multiplied by a small integer. Keep three or four significant figures in the mole numbers until
+the last step.
+\end{misconception}
+
+Two limits of the method should be kept in mind. An empirical formula cannot tell isomers apart: ethanol and
+methoxymethane are both \(\mathrm{C_2H_6O}\), and only their structures differ (\chref{ch:isomerism}).
+And the molecular formula needs an independent molar mass. For a volatile compound it comes from the
+\textbf{vapour density}, the density of the vapour relative to hydrogen gas at the same temperature and
+pressure. By Avogadro's law equal volumes contain equal numbers of molecules, so the ratio of their masses is
+the ratio of the molecular masses: vapour density \(= M/M_{\mathrm{H_2}} = M/2.016\), so
+\(M \approx 2\times\text{vapour density}\).
 
 \section{Stoichiometry}\label{sec:basic-part-stoichiometry}
 
-A balanced equation is a recipe written in moles. Stoichiometry is the craft of reading that recipe
-quantitatively --- from a factory scheduling tonnes of ammonia to a pharmacist scaling a synthesis, it is
-the same three-step path every time.
+A balanced equation is a recipe written in moles. \textbf{Stoichiometry} (from the Greek \emph{stoicheion},
+element, and \emph{metron}, measure) is the craft of reading that recipe quantitatively. From a factory
+planning tonnes of ammonia to a pharmacist scaling a synthesis, it is the same path every time.
 
 \subsection{Balanced equations and the conversion pathway}\label{sec:basic-balanced-equations-conversion}
 
-A \textbf{balanced equation} expresses conservation of mass: the same number of each kind of atom on both
-sides. Its coefficients give the \textbf{mole ratios} in which substances react --- the heart of all
-quantitative chemistry. Every stoichiometry problem follows one pathway:
+A chemical equation is \textbf{balanced} when each kind of atom appears in the same number on both sides, and
+(for ions) the total charge is the same on both sides. This is conservation of mass written in symbols, since
+atoms are neither created nor destroyed. Simple equations are balanced by inspection: balance the element that
+appears in the fewest formulae first, and leave free elements (\(\mathrm{O_2}\), \(\mathrm{H_2}\)) to last,
+because changing their coefficients disturbs nothing else. Redox equations, which can be hard to balance by
+inspection, get systematic methods in Section~\ref{sec:basic-oxidation-number-balancing} and \chref{ch:redox}.
 
-\begin{ideabox}{}
+\begin{exbox}{Balancing the combustion of propane}\label{ex:basic-balance-propane}
+Skeleton: \(\mathrm{C_3H_8 + O_2 \to CO_2 + H_2O}\). Three C on the left need \(3\,\mathrm{CO_2}\); eight H need
+\(4\,\mathrm{H_2O}\). Now the right has \(3(2) + 4(1) = 10\) O atoms, so \(5\,\mathrm{O_2}\) are needed:
+\[
+\mathrm{C_3H_8(g) + 5O_2(g) \to 3CO_2(g) + 4H_2O(l)}.
+\]
+Check: C \(3=3\), H \(8=8\), O \(10=10\). The letters in brackets give the physical states: (s) solid,
+(l) liquid, (g) gas, (aq) dissolved in water.
+\end{exbox}
 
-mass (given) \(\to\) \textbf{moles} (given) \(\to\) \textbf{moles} (wanted, via the balanced-equation ratio)
-\(\to\) mass (wanted). Everything funnels through moles, and the only chemistry-specific step is the mole
-ratio from the coefficients. Master this single pathway and every stoichiometry question becomes the same
-question.
+The coefficients of a balanced equation can be read on three scales. At the particle level: one molecule of
+propane reacts with five of oxygen. At the mole level: one mole reacts with five moles. For gases at the same
+temperature and pressure, by Avogadro's law: one volume reacts with five volumes. They can never be read as
+masses: \(44\ \mathrm{g}\) of propane reacts with \(160\ \mathrm{g}\) of oxygen, not with five grams.
 
+\begin{ideabox}{One pathway for every stoichiometry problem}
+amount given (mass, volume or number) \(\to\) \textbf{moles} of the given substance \(\to\) \textbf{moles} of the
+wanted substance (by the ratio of coefficients) \(\to\) amount wanted. Everything funnels through moles, and the
+only step that needs the chemistry is the mole ratio from the balanced equation.
 \end{ideabox}
 
-\subsection{Mass-to-mass calculations}\label{sec:basic-mass-mass-calculations}
+\subsection{Mass and volume calculations}\label{sec:basic-mass-mass-calculations}
 
-\textbf{Worked example} --- what mass of \(\mathrm{CO_2}\) forms when \(16\ \mathrm{g}\) of
-\(\mathrm{CH_4}\) burns completely in \(\mathrm{CH_4 + 2O_2 \to CO_2 + 2H_2O}\)? Moles of
-\(\mathrm{CH_4} = 16/16 = 1\); the \(1:1\) ratio gives \(1\ \mathrm{mol}\) \(\mathrm{CO_2}\); mass
-\(= 1 \times 44 = 44\ \mathrm{g}\). Every such problem follows the same three moves shown in the mole-hub
-figure of Section~\ref{sec:basic-molar-mass-master}: convert the given mass to moles, use the coefficients
-of the balanced equation to change moles of one substance into moles of another, then convert back to mass.
+\begin{exbox}{Mass and volume from a balanced equation}\label{ex:basic-methane-combustion}
+Methane burns: \(\mathrm{CH_4(g) + 2O_2(g) \to CO_2(g) + 2H_2O(l)}\). What mass of carbon dioxide forms from
+\(16.0\ \mathrm{g}\) of methane, and what volume of oxygen at STP is used? Moles of methane:
+\(16.0/16.0 = 1.00\ \mathrm{mol}\). The coefficients give \(1\ \mathrm{mol}\) of \(\mathrm{CO_2}\) and
+\(2\ \mathrm{mol}\) of \(\mathrm{O_2}\) per mole of methane. Mass of \(\mathrm{CO_2}\):
+\(1.00\times44.0 = 44.0\ \mathrm{g}\). Volume of \(\mathrm{O_2}\): \(2.00\times22.7 = 45.4\ \mathrm{L}\). Each
+answer used the three moves of the pathway: to moles, across by the ratio, back from moles.
+\end{exbox}
+
+Because atoms are conserved, a shortcut is often available when a problem involves several steps. The moles of
+any one element are the same at the start and at the end of a reaction sequence, however many steps lie between,
+so they can be equated directly without balancing any equation: the \textbf{principle of atom conservation}.
+For example, every iron atom in \(4\ \mathrm{mol}\) of \(\mathrm{FeS_2}\) ends up in the iron extracted from it,
+so the yield is \(4\ \mathrm{mol}\) of Fe, whatever the intermediate steps. The method needs an element that
+appears in only one substance at each end.
 
 \subsection{Limiting reactant, yield, and purity}\label{sec:basic-limiting-reactant-yield}
 
-When reactants are not in the exact stoichiometric ratio, the \textbf{limiting reactant} runs out first and
-caps the product; the others are in excess. Identify it by computing the moles of product each reactant
-\emph{could} make and taking the smaller. The \textbf{theoretical yield} is the maximum predicted; the
-\textbf{percentage yield} is \(\dfrac{\text{actual}}{\text{theoretical}}\times100\), always \(\le 100\%\)
-because of side-reactions and losses. \textbf{Percentage purity} corrects for impure samples: only the pure
-fraction reacts as expected.
+In practice reactants are rarely mixed in exactly the ratio of the equation. One of them is then used up first
+and the reaction stops, however much of the others remains. That reactant is the \textbf{limiting reactant}
+(or limiting reagent); it alone fixes the amount of product, and the others are \textbf{in excess}. The
+situation is familiar: with \(10\) bread rolls and \(7\) burgers you can make only \(7\) burger-in-a-roll
+meals, and \(3\) rolls are left over.
 
-A molecular picture makes the idea concrete. Mix six molecules of \(\mathrm{H_2}\) with four of
-\(\mathrm{O_2}\) for \(\mathrm{2H_2 + O_2 \to 2H_2O}\): six \(\mathrm{H_2}\) need only three
-\(\mathrm{O_2}\), so hydrogen runs out first and one \(\mathrm{O_2}\) is left over. The \emph{larger} number
-of molecules (six) belongs to the limiting reagent here --- which is exactly why you must compare against
-the equation's ratio, never the raw amounts.
+A molecular picture makes the idea concrete. Mix six molecules of \(\mathrm{H_2}\) with four of \(\mathrm{O_2}\)
+for \(\mathrm{2H_2 + O_2 \to 2H_2O}\): six \(\mathrm{H_2}\) need only three \(\mathrm{O_2}\), so hydrogen runs
+out first, six water molecules form, and one \(\mathrm{O_2}\) is left over
+(Figure~\ref{fig:basic-limiting-reactant-molecular}). The \emph{larger} number of molecules (six) belongs to
+the limiting reactant here, which is exactly why you must compare against the equation's ratio, never the raw
+amounts.
 
 \begin{figure}[htbp]
 \centering
 \figinput{basic_limiting_reactant_molecular}
-\figcaption{fig:basic-limiting-reactant-molecular}{The limiting reactant at molecular scale. Hydrogen is used up after six water molecules form; the fourth $\mathrm{O_2}$ has no partner and remains as excess.}
+\figcaption{fig:basic-limiting-reactant-molecular}{The limiting reactant at molecular scale. Six $\mathrm{H_2}$ and four $\mathrm{O_2}$ give six $\mathrm{H_2O}$; hydrogen is used up, and the fourth $\mathrm{O_2}$ has no partner and remains as excess. Count the atoms: 12 H and 8 O before and after.}
 \end{figure}
+
+To identify the limiting reactant, convert every reactant to moles and divide each by its coefficient in the
+equation; the smallest quotient marks the limiting reactant. (Equivalently, work out how much product each
+reactant could make and take the smaller.)
+
+\begin{exbox}{The limiting reactant in ammonia synthesis}\label{ex:basic-ammonia-limiting}
+\(50.0\ \mathrm{kg}\) of \(\mathrm{N_2}\) and \(10.0\ \mathrm{kg}\) of \(\mathrm{H_2}\) are mixed to make ammonia,
+\(\mathrm{N_2 + 3H_2 \to 2NH_3}\). Which is limiting, and what mass of ammonia can form? Moles:
+\(\mathrm{N_2}\) \(50.0\times10^3/28.02 = 1784\ \mathrm{mol}\); \(\mathrm{H_2}\) \(10.0\times10^3/2.016 =
+4960\ \mathrm{mol}\). Quotients: \(\mathrm{N_2}\) \(1784/1 = 1784\); \(\mathrm{H_2}\) \(4960/3 = 1653\).
+Hydrogen has the smaller quotient and is limiting (the nitrogen would need \(3\times1784 = 5353\ \mathrm{mol}\)
+of hydrogen). Ammonia formed: \(\tfrac{2}{3}\times4960 = 3307\ \mathrm{mol}\), that is
+\(3307\times17.03\ \mathrm{g} = 56.3\ \mathrm{kg}\). Notice that the hydrogen was limiting although its mass
+was only a fifth of the nitrogen's.
+\end{exbox}
+
+\begin{misconception}
+The limiting reactant is not the one present in the smaller mass, nor even the one present in fewer moles. It
+is the one that is used up first, which depends on the coefficients: compare moles \emph{divided by
+coefficients}. In the ammonia example hydrogen has more moles than nitrogen and is still limiting.
+\end{misconception}
+
+The amount of product calculated from the limiting reactant is the \textbf{theoretical yield}. The amount
+actually obtained is usually less, because of side-reactions, reactions that do not go to completion
+(\chref{ch:equilibrium}) and losses in handling, and is compared with the theoretical yield as the
+\textbf{percentage yield}:
+\[
+\text{percentage yield} = \frac{\text{actual yield}}{\text{theoretical yield}}\times100.
+\]
+A percentage yield above \(100\%\) does not mean extra product: it means the product is impure or still wet.
+When a reactant is impure, only its pure fraction reacts, and the \textbf{percentage purity} is the mass of
+pure substance divided by the mass of the sample, times \(100\).
+
+\begin{exbox}{Yield and purity}\label{ex:basic-yield-purity}
+A \(10.0\ \mathrm{g}\) sample of limestone, \(80.0\%\) calcium carbonate by mass (the rest unreactive), is
+treated with excess hydrochloric acid: \(\mathrm{CaCO_3 + 2HCl \to CaCl_2 + H_2O + CO_2}\). Pure
+\(\mathrm{CaCO_3}\): \(8.00\ \mathrm{g}\), that is \(8.00/100.1 = 0.0799\ \mathrm{mol}\), which gives
+\(0.0799\ \mathrm{mol}\) of \(\mathrm{CO_2}\), or \(0.0799\times22.7 = 1.81\ \mathrm{L}\) at STP. If only
+\(1.63\ \mathrm{L}\) is collected, the percentage yield is \(1.63/1.81\times100 = 90\%\).
+\end{exbox}
 
 \section{Expressing Concentration}\label{sec:basic-part-expressing-concentration}
 
-\subsection{Percentage, ppm, and mole fraction}\label{sec:basic-percentage-ppm-mole}
+Most reactions in the laboratory, and all those in living things, happen in solution. To use a solution in
+stoichiometry we need to know how much solute is in a given amount of it: its \textbf{concentration}. Several
+measures are used, each suited to a purpose; all of them are ratios, so all are intensive. In a solution the
+\textbf{solute} is the component present in smaller amount and the \textbf{solvent} the one present in larger
+amount (usually water).
 
-Several amount-independent ways to state how much solute is present:
+\subsection{Mass percentage, ppm, and mole fraction}\label{sec:basic-percentage-ppm-mole}
 
 \begin{itemize}
 \tightlist
 \item
-  \textbf{Mass percentage:} \(\dfrac{\text{mass of solute}}{\text{mass of solution}}\times100\).
+  \textbf{Mass percentage} (\% w/w): mass of solute per \(100\ \mathrm{g}\) of solution,
+  \(\dfrac{\text{mass of solute}}{\text{mass of solution}}\times100\). A \(10\%\) w/w glucose solution has
+  \(10\ \mathrm{g}\) glucose in \(100\ \mathrm{g}\) of solution (that is, in \(90\ \mathrm{g}\) of water).
 \item
-  \textbf{Volume percentage:} the analogous ratio of volumes (used for liquid--liquid mixtures).
+  \textbf{Mass by volume percentage} (\% w/V): grams of solute per \(100\ \mathrm{mL}\) of solution, common in
+  medicine and pharmacy.
 \item
-  \textbf{Parts per million (ppm):} \(\dfrac{\text{mass of solute}}{\text{mass of solution}}\times10^6\) ---
-  for very dilute solutions (pollutants, trace ions).
+  \textbf{Volume percentage} (\% V/V): the analogous ratio of volumes, used for mixtures of liquids (\(35\%\)
+  V/V ethanol in a hand sanitiser).
 \item
-  \textbf{Mole fraction} \(x_i = \dfrac{n_i}{n_{\text{total}}}\): the fraction of total moles that is
-  component \(i\); all mole fractions sum to 1. It is the natural concentration measure for gas mixtures and
-  reappears in Chapter 6.
+  \textbf{Parts per million} (ppm): \(\dfrac{\text{mass of solute}}{\text{mass of solution}}\times10^6\), for
+  very dilute solutions such as pollutants and trace ions. For dilute aqueous solutions, whose density is
+  close to \(1\ \mathrm{g\,mL^{-1}}\), \(1\ \mathrm{ppm} = 1\ \mathrm{mg}\) of solute per litre.
+\item
+  \textbf{Mole fraction}: for component A of a mixture,
+  \(x_\mathrm{A} = \dfrac{n_\mathrm{A}}{n_\text{total}}\), the fraction of all the moles that are A. The mole
+  fractions of all the components add up to \(1\). It counts particles rather than grams, which makes it the
+  natural measure for gas mixtures (partial pressures, \chref{ch:gases}) and for the vapour pressure of
+  solutions.
 \end{itemize}
+
+\begin{exbox}{Three measures of one solution}\label{ex:basic-naoh-solution}
+\(20.0\ \mathrm{g}\) of sodium hydroxide (\(M = 40.0\ \mathrm{g\,mol^{-1}}\)) is dissolved in
+\(180\ \mathrm{g}\) of water (\(M = 18.02\ \mathrm{g\,mol^{-1}}\)). Mass percentage:
+\(20.0/(20.0+180)\times100 = 10.0\%\). Moles: NaOH \(0.500\), water \(180/18.02 = 9.99\). Mole fraction of NaOH:
+\(0.500/(0.500 + 9.99) = 0.0477\), and of water \(0.952\) (the two add to \(1\)). The same solution is
+\(10\%\) NaOH by mass but less than \(5\%\) by moles, because each NaOH unit is more than twice as heavy as
+a water molecule.
+\end{exbox}
 
 \subsection{Molarity, molality, and dilution}\label{sec:basic-molarity-molality-dilution}
 
-The two workhorse concentrations differ in a subtle but important way:
+For stoichiometry we want moles of solute, and the two measures that give them directly are the workhorses of
+the subject.
 
-\begin{keybox}{}
-
+\begin{keybox}{Molarity and molality}
 \[
-\text{Molarity } M = \frac{\text{moles of solute}}{\text{volume of solution (L)}}, \qquad \text{Molality } m = \frac{\text{moles of solute}}{\text{mass of solvent (kg)}}
+\text{molarity}\quad c = \frac{n_\text{solute}}{V_\text{solution}\ (\text{in L})}\ \ (\text{unit M} = \mathrm{mol\,L^{-1}}),
+\qquad
+\text{molality}\quad m = \frac{n_\text{solute}}{w_\text{solvent}\ (\text{in kg})}.
 \]
-
 \end{keybox}
 
-\begin{misconception}
+The unit of molality is \(\mathrm{mol\,kg^{-1}}\). Here \(c\) is used for molarity (the concentration of a species A is also written \([\mathrm{A}]\)), and the
+unit \(\mathrm{mol\,L^{-1}}\) is abbreviated M, read ``molar''. Molality is written \(m\), as NCERT does, so in
+any passage that also needs a mass the mass of solvent is written \(w\). Do not confuse the unit M (molar)
+with the molar mass \(M\), which is a quantity, printed in italic.
 
-Molarity and molality are not interchangeable. Molarity uses the volume of the \emph{whole solution} and
-changes with temperature (volume expands when heated); molality uses the mass of \emph{solvent only} and is
-temperature-independent. For careful work over a temperature range --- and for colligative properties ---
-molality is preferred precisely because mass does not change with temperature.
-
-\end{misconception}
-
-On \textbf{dilution}, moles of solute are conserved while volume grows, giving \(M_1V_1 = M_2V_2\).
-\textbf{Worked example} --- to make \(250\ \mathrm{mL}\) of \(0.10\ \mathrm{M}\) from \(1.0\ \mathrm{M}\)
-stock: \(V_1 = M_2V_2/M_1 = (0.10\times250)/1.0 = 25\ \mathrm{mL}\), diluted to \(250\ \mathrm{mL}\).
-
-The difference between the two concentrations is easiest to see in how each solution is \emph{made}:
+Molarity is the convenient measure in the laboratory: a measured volume of solution delivers a known number of
+moles, \(n = cV\). Its weakness is that volume changes with temperature, so a solution's molarity falls slightly
+when it is warmed. Molality, which uses the \emph{mass} of solvent, does not change with temperature, and it is
+preferred for the colligative properties of solutions. Figure~\ref{fig:basic-molarity-versus-molality} shows
+the difference in how each solution is made.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{basic_molarity_versus_molality}
-\figcaption{fig:basic-molarity-versus-molality}{Molarity versus molality. Molarity fixes the final volume of solution (which changes with temperature); molality fixes the mass of solvent (which does not).}
+\figcaption{fig:basic-molarity-versus-molality}{Making a 1\,M and a 1\,m solution. For 1\,M, one mole of solute is dissolved and the solution is topped up to the 1.000\,L mark of a volumetric flask, so the final volume of \emph{solution} is fixed (and changes with temperature). For 1\,m, one mole of solute is added to 1.000\,kg of \emph{solvent} weighed on a balance, so the mass of solvent is fixed (and does not change).}
 \end{figure}
+
+\begin{exbox}{Molarity and molality of a solution}\label{ex:basic-molarity-molality}
+(a) \(4.00\ \mathrm{g}\) of NaOH is dissolved in water and made up to \(250\ \mathrm{mL}\) of solution.
+\(n = 4.00/40.0 = 0.100\ \mathrm{mol}\), so \(c = 0.100\ \mathrm{mol}/0.250\ \mathrm{L} = 0.400\ \mathrm{M}\).
+(b) In the solution of Example~\ref{ex:basic-naoh-solution}, \(0.500\ \mathrm{mol}\) of NaOH is in
+\(w = 0.180\ \mathrm{kg}\) of water, so \(m = 0.500/0.180 = 2.78\ \mathrm{mol\,kg^{-1}}\). To find its molarity we
+would need its volume, that is its density: molarity and molality are linked only through the density of the
+solution.
+\end{exbox}
+
+\begin{misconception}
+Molarity and molality are not interchangeable. Molarity divides by the volume of the \emph{whole solution}
+(solute and solvent together); molality divides by the mass of the \emph{solvent alone}. ``\(1\ \mathrm{M}\)''
+does not mean one mole dissolved in one litre of water: the volume of solution is then not one litre. For
+dilute aqueous solutions the two values are nearly equal, but for concentrated ones they differ greatly.
+\end{misconception}
+
+\begin{derivbox}{Converting between molarity and molality, and from mass percentage}
+Take \(1\ \mathrm{L}\) (\(1000\ \mathrm{mL}\)) of a solution of molarity \(c\) and density \(d\) (in
+\(\mathrm{g\,mL^{-1}}\)), whose solute has molar mass \(M\). Its mass is \(1000d\) grams, of which the solute is
+\(cM\) grams (\(c\) moles). The solvent is the rest, \((1000d - cM)\) grams, or \((1000d - cM)/1000\) kg. So
+\[
+m = \frac{c}{(1000d - cM)/1000} = \frac{1000\,c}{1000d - cM}.
+\]
+For a dilute aqueous solution \(d\approx1\) and \(cM \ll 1000\), so \(m \approx c\).
+Similarly, if the solution is \(y\%\) solute by mass (\(y\) grams of solute in \(100\ \mathrm{g}\) of
+solution), \(1\ \mathrm{L}\) contains \(1000d\times y/100 = 10yd\) grams of solute, that is \(10yd/M\) moles, so
+\[
+c = \frac{10\,y\,d}{M}.
+\]
+\end{derivbox}
+
+Diluting a solution adds solvent but not solute, so the number of moles of solute is unchanged:
+\[
+c_1V_1 = c_2V_2 .
+\]
+When two solutions of the same solute are mixed, the moles add: \(c_\text{mix} = (c_1V_1 + c_2V_2)/(V_1 + V_2)\).
+This assumes the volumes are additive, which is very nearly true for dilute aqueous solutions but not in
+general: \(50\ \mathrm{mL}\) of ethanol and \(50\ \mathrm{mL}\) of water give only about \(97\ \mathrm{mL}\) of
+solution, because the two kinds of molecule pack together more closely than either alone.
+
+\begin{exbox}{Preparing a dilute solution}\label{ex:basic-dilution}
+How would you make \(250\ \mathrm{mL}\) of \(0.10\ \mathrm{M}\) hydrochloric acid from a \(1.0\ \mathrm{M}\)
+stock? \(V_1 = c_2V_2/c_1 = (0.10\ \mathrm{M}\times250\ \mathrm{mL})/1.0\ \mathrm{M} = 25\ \mathrm{mL}\). Measure
+\(25\ \mathrm{mL}\) of the stock into a \(250\ \mathrm{mL}\) volumetric flask and make up to the mark with water.
+(Not ``add \(225\ \mathrm{mL}\) of water'': volumes need not be exactly additive, and the flask fixes the final
+volume.)
+\end{exbox}
 
 \section{The Equivalent Concept and Redox Stoichiometry}\label{sec:basic-part-equivalent-concept-redox}
 
-Molarity counts \emph{molecules}; but many reactions are governed by how many electrons, protons, or charges
-each molecule can exchange. The \textbf{equivalent concept} captures that reacting capacity directly, and
-for acid--base and redox titrations it is often faster and less error-prone than the mole method. It is
-examined heavily in JEE and NEET, and is the one piece of foundational stoichiometry the earlier sections
-did not cover.
+Molarity counts \emph{molecules}; but in acid--base and redox reactions what matters is how many hydrogen ions,
+hydroxide ions or electrons each formula unit can exchange. The \textbf{equivalent concept} measures that
+reacting capacity directly, and for titrations it is often faster and less error-prone than the mole method.
+NCERT no longer uses it, but it is still examined in JEE and appears in older literature and laboratory
+manuals, so it is developed here from the mole.
 
 \subsection{The n-factor and equivalent mass}\label{sec:basic-n-factor-equivalent}
 
-The \textbf{n-factor} (valence factor) of a substance is the number of reactive units it exchanges per
-formula unit:
+The \textbf{n-factor} (valence factor) of a substance in a given reaction is the number of moles of reacting
+units (\(\mathrm{H^+}\), \(\mathrm{OH^-}\), positive charge or electrons) that one mole of it supplies or takes
+up in that reaction.
 
 \begin{itemize}
 \tightlist
 \item
-  For an \textbf{acid}, the number of ionisable \(\mathrm{H^+}\) (basicity): \(\mathrm{HCl}\) has \(n=1\),
-  \(\mathrm{H_2SO_4}\) \(n=2\), \(\mathrm{H_3PO_4}\) \(n=3\).
+  For an \textbf{acid}, the number of \(\mathrm{H^+}\) it gives per formula unit (its basicity):
+  \(\mathrm{HCl}\) \(1\), \(\mathrm{H_2SO_4}\) \(2\), \(\mathrm{H_3PO_4}\) \(3\) when fully neutralised. Only the
+  hydrogens attached to oxygen are acidic, so phosphonic acid, \(\mathrm{H_3PO_3}\), has basicity \(2\) and
+  ethanoic acid, \(\mathrm{CH_3COOH}\), basicity \(1\).
 \item
-  For a \textbf{base}, the number of ionisable \(\mathrm{OH^-}\) (acidity): \(\mathrm{NaOH}\) \(n=1\),
-  \(\mathrm{Ca(OH)_2}\) \(n=2\).
+  For a \textbf{base}, the number of \(\mathrm{OH^-}\) it gives (or \(\mathrm{H^+}\) it accepts) per formula
+  unit (its acidity): \(\mathrm{NaOH}\) \(1\), \(\mathrm{Ca(OH)_2}\) \(2\).
 \item
-  For a \textbf{salt}, the total positive (or negative) charge: \(\mathrm{Na_2CO_3}\) \(n=2\),
-  \(\mathrm{Al_2(SO_4)_3}\) \(n=6\).
+  For a \textbf{salt} reacting without electron transfer, the total positive (or negative) charge per formula
+  unit: \(\mathrm{Na_2CO_3}\) \(2\), \(\mathrm{Al_2(SO_4)_3}\) \(2\times3 = 6\).
 \item
-  For an \textbf{oxidising or reducing agent}, the number of \textbf{electrons} gained or lost per formula
-  unit.
+  For an \textbf{oxidising or reducing agent}, the number of electrons gained or lost per formula unit
+  (Section~\ref{sec:basic-oxidation-number-balancing}).
 \end{itemize}
 
-The \textbf{equivalent mass} is the molar mass divided by the n-factor, and the number of
-\textbf{gram-equivalents} is:
+The \textbf{equivalent mass} \(E\) is the mass of substance that supplies or takes up one mole of reacting units,
+and the number of \textbf{equivalents} (gram-equivalents) in a sample of mass \(m\) follows from it.
 
-\begin{keybox}{}
-
+\begin{keybox}{Equivalent mass and equivalents}
 \[
-\text{equivalent mass} = \frac{M}{n}, \qquad \text{gram-equivalents} = \frac{\text{mass}}{M/n} = n \times (\text{moles})
+E = \frac{M}{n\text{-factor}}, \qquad \text{equivalents} = \frac{m}{E} = n\text{-factor}\times(\text{moles}).
 \]
-
 \end{keybox}
 
+For example, the equivalent mass of sulphuric acid is \(98.08/2 = 49.04\ \mathrm{g}\), of calcium hydroxide
+\(74.10/2 = 37.05\ \mathrm{g}\) and of aluminium sulphate \(342.1/6 = 57.0\ \mathrm{g}\). One equivalent of
+\emph{every} acid gives one mole of \(\mathrm{H^+}\), and one equivalent of every base takes up one mole of
+\(\mathrm{H^+}\).
+
 \begin{misconception}
-
-The n-factor is not a fixed property of a compound --- it depends on the \textbf{reaction}. Potassium
-permanganate has \(n=5\) in acidic medium (\(\mathrm{Mn^{+7}\to Mn^{+2}}\)), \(n=3\) in neutral/faintly
-basic (\(\mathrm{Mn^{+7}\to Mn^{+4}}\)), and \(n=1\) in strongly basic medium
-(\(\mathrm{Mn^{+7}\to Mn^{+6}}\)). Always read the half-reaction before assigning \(n\).
-
+The n-factor is a property of a substance \emph{in a reaction}, not of the substance alone. Phosphoric acid
+has n-factor \(3\) when fully neutralised to \(\mathrm{Na_3PO_4}\) but \(1\) when it forms
+\(\mathrm{NaH_2PO_4}\); sodium carbonate has \(2\) when titrated to carbonic acid but \(1\) when it stops at
+\(\mathrm{NaHCO_3}\). Potassium permanganate has \(5\) in acidic solution
+(\(\mathrm{Mn^{+7}\to Mn^{+2}}\)), \(3\) in neutral or faintly basic solution (\(\mathrm{Mn^{+7}\to Mn^{+4}}\)) and
+\(1\) in strongly basic solution (\(\mathrm{Mn^{+7}\to Mn^{+6}}\)). Always read the reaction before assigning an
+n-factor.
 \end{misconception}
 
 \subsection{Normality and the law of equivalence}\label{sec:basic-normality-law-equivalence}
 
-\textbf{Normality} is equivalents of solute per litre of solution, and it is related to molarity through the
-n-factor:
+Why go to the trouble of equivalents? Because, unlike moles, they always react one to one.
 
-\begin{keybox}{}
+\begin{derivbox}{Why equivalents react one to one}
+In an acid--base reaction each \(\mathrm{H^+}\) given by the acid is taken up by one \(\mathrm{OH^-}\) (or one
+\(\mathrm{H^+}\)-accepting site) of the base. One equivalent of acid gives one mole of \(\mathrm{H^+}\) and one
+equivalent of base takes up one mole, so at neutralisation the equivalents of acid and base are equal. In a redox
+reaction every electron lost by the reducing agent is gained by the oxidising agent; one equivalent of either
+is one mole of electrons, so again the equivalents are equal. For example, in
+\(\mathrm{H_2SO_4 + 2NaOH \to Na_2SO_4 + 2H_2O}\) the moles react \(1:2\), but the equivalents are
+\(1\times2 = 2\) for the acid and \(2\times1 = 2\) for the base: equal. The coefficients of the balanced
+equation are already built into the n-factors.
+\end{derivbox}
 
+The \textbf{normality} of a solution is the number of equivalents of solute per litre of solution.
+
+\begin{keybox}{Normality and the law of equivalence}
 \[
-N = \frac{\text{gram-equivalents}}{\text{volume (L)}} = n \times M
+N = \frac{\text{equivalents of solute}}{V_\text{solution}\ (\text{in L})} = n\text{-factor}\times c,
+\qquad\qquad N_1V_1 = N_2V_2 .
 \]
-
 \end{keybox}
 
-A caution on symbols, since three letters are being reused: in this equation \(N\) is the
-\textbf{normality}, \(M\) the \textbf{molarity} (not molar mass), and \(n\) the \textbf{n-factor} of
-Section~\ref{sec:basic-n-factor-equivalent} (not moles). The context always disambiguates --- normality
-formulas pair \(N\) with a volume \(V\), while mole formulas pair \(n\) with \(N_A\) or \(M\) as molar mass.
+Here \(N\) is the normality (unit N, ``normal''), \(c\) the molarity and the n-factor that of the solute in the
+reaction concerned. The letter \(N\) also stands for a number of particles in the mole relations; in this
+section it means normality only. Since \(N\times V\) is the number of equivalents delivered by a volume \(V\)
+of solution, the \textbf{law of equivalence} (equivalents of the two reactants are equal) becomes
+\(N_1V_1 = N_2V_2\) at the end point of a titration. With \(V\) in mL, \(N\times V\) gives milliequivalents
+(meq).
 
-The payoff is the \textbf{law of equivalence}: in any reaction, equivalents of each reactant and product are
-equal. For a titration this gives the master relation
-
-\begin{keybox}{}
-
-\[
-N_1 V_1 = N_2 V_2
-\]
-
-\end{keybox}
-
-\begin{ideabox}{}
-
-The law of equivalence is what makes normality worth the trouble: because equivalents react \(1:1\) \emph{by
-definition}, you never need the balanced equation to relate two reacting solutions. \(N_1V_1 = N_2V_2\)
-works for acid--base and redox titrations alike --- the reaction's stoichiometry is already baked into each
-n-factor.
-
+\begin{ideabox}{The law of equivalence needs no balanced equation}
+Because equivalents react one to one \emph{by definition}, you never need the balanced equation to relate two
+reacting solutions: \(N_1V_1 = N_2V_2\) works for acid--base and redox titrations alike. All the stoichiometry
+is in the n-factors.
 \end{ideabox}
 
-\textbf{Worked example.} What volume of \(0.1\ \mathrm{N}\) \(\mathrm{NaOH}\) neutralises
-\(20\ \mathrm{mL}\) of \(0.15\ \mathrm{N}\) \(\mathrm{H_2SO_4}\)? By \(N_1V_1 = N_2V_2\):
-\(V = (0.15\times20)/0.1 = 30\ \mathrm{mL}\) --- note we never balanced the equation.
+\begin{exbox}{A neutralisation by equivalents and by moles}\label{ex:basic-neutralisation}
+What volume of \(0.10\ \mathrm{N}\) NaOH neutralises \(20\ \mathrm{mL}\) of \(0.15\ \mathrm{N}\)
+\(\mathrm{H_2SO_4}\)? By equivalents: \(V = N_1V_1/N_2 = (0.15\times20)/0.10 = 30\ \mathrm{mL}\), with no
+equation needed. By moles, as a check: \(0.15\ \mathrm{N}\) \(\mathrm{H_2SO_4}\) is \(0.075\ \mathrm{M}\), so
+\(20\ \mathrm{mL}\) holds \(1.5\ \mathrm{mmol}\), which needs \(3.0\ \mathrm{mmol}\) of NaOH (ratio \(1:2\)),
+that is \(3.0/0.10 = 30\ \mathrm{mL}\) of \(0.10\ \mathrm{M}\) NaOH. The two methods must agree; the
+equivalent method simply folds the \(1:2\) ratio into the n-factors.
+\end{exbox}
+
+\begin{misconception}
+\(c_1V_1 = c_2V_2\) with molarities is the \emph{dilution} formula; it holds for a titration only when the two
+reactants react one mole to one mole. For \(\mathrm{H_2SO_4}\) and NaOH it would give the wrong answer by a
+factor of two. In a titration equate equivalents (\(N_1V_1 = N_2V_2\)), or equate moles with the ratio from
+the equation.
+\end{misconception}
 
 \subsection{Oxidation number and balancing redox reactions}\label{sec:basic-oxidation-number-balancing}
 
-Redox reactions get a full chapter of their own (\chref{ch:redox}). Here we need only enough of the
-machinery to assign n-factors to oxidising and reducing agents, so this section is a compact preview; every
-idea in it is developed and justified properly there.
+Redox reactions get a chapter of their own (\chref{ch:redox}). Here we need only enough of the machinery to
+assign n-factors to oxidising and reducing agents, so this section is a compact preview; every idea in it is
+developed and justified there.
 
-The \textbf{oxidation number} (ON) is the charge an atom would carry if all bonds were fully ionic. The
-working rules: free elements are \(0\); monatomic ions equal their charge; \(\mathrm{O}\) is usually \(-2\)
-(\(-1\) in peroxides); \(\mathrm{H}\) is \(+1\) (\(-1\) in metal hydrides); and the ON sum equals the
-species charge. \textbf{Oxidation} is a rise in ON (loss of electrons); \textbf{reduction} is a fall (gain).
+\textbf{Oxidation} is the loss of electrons and \textbf{reduction} the gain; they always occur together,
+because the electrons lost by one species are gained by another. To follow electrons even in covalent
+compounds, each atom is given an \textbf{oxidation number} (ON): the charge it would carry if every bond were
+fully ionic, with the bonding electrons given to the more electronegative atom. The working rules: a free
+element is \(0\); a monatomic ion equals its charge; O is usually \(-2\) (\(-1\) in peroxides such as
+\(\mathrm{H_2O_2}\)); H is \(+1\) (\(-1\) in metal hydrides such as NaH); and the oxidation numbers in a species
+add up to its charge. A rise in oxidation number is oxidation; a fall is reduction. For example, in
+\(\mathrm{MnO_4^-}\), \(x + 4(-2) = -1\) gives Mn \(+7\).
 
-To \textbf{balance in acidic medium} by the ion-electron (half-reaction) method: split into oxidation and
-reduction half-reactions; balance atoms other than O and H; balance O with \(\mathrm{H_2O}\); balance H with
-\(\mathrm{H^+}\); balance charge with electrons; scale so electrons cancel; add. In \textbf{basic medium},
-add \(\mathrm{OH^-}\) to both sides to neutralise the \(\mathrm{H^+}\).
+To balance a redox equation in acidic solution by the ion-electron (half-reaction) method: split it into an
+oxidation and a reduction half-reaction; balance the atoms other than O and H; balance O by adding
+\(\mathrm{H_2O}\); balance H by adding \(\mathrm{H^+}\); balance charge by adding electrons; multiply the halves
+so that the electrons cancel; add. In basic solution, finally add \(\mathrm{OH^-}\) to both sides to turn every
+\(\mathrm{H^+}\) into water.
 
-\textbf{Worked example --- permanganate oxidising oxalate (acidic).} \[
-\mathrm{2MnO_4^- + 5C_2O_4^{2-} + 16H^+ \to 2Mn^{2+} + 10CO_2 + 8H_2O}
-\] Each \(\mathrm{MnO_4^-}\) gains \(5e^-\) (\(n=5\)); each \(\mathrm{C_2O_4^{2-}}\) loses \(2e^-\)
-(\(n=2\)); electrons balance at \(2\times5 = 5\times2 = 10\).
+\begin{exbox}{Permanganate oxidising oxalate in acid}\label{ex:basic-permanganate-oxalate}
+The two half-reactions, each balanced for atoms and then for charge with electrons, are
+\begin{align*}
+\text{reduction:}\quad & \mathrm{MnO_4^- + 8H^+ + 5e^- \to Mn^{2+} + 4H_2O} && (\text{Mn: } +7 \to +2),\\
+\text{oxidation:}\quad & \mathrm{C_2O_4^{2-} \to 2CO_2 + 2e^-} && (\text{each C: } +3 \to +4,\ \text{two C per ion}).
+\end{align*}
+Multiply the first by \(2\) and the second by \(5\), so that \(10\) electrons cancel, and add:
+\[
+\mathrm{2MnO_4^- + 5C_2O_4^{2-} + 16H^+ \to 2Mn^{2+} + 10CO_2 + 8H_2O}.
+\]
+Check: O \(8+20 = 20+8\); charge \(-2-10+16 = +4 = 2(+2)\). The n-factors can be read straight off the
+half-reactions: \(5\) for \(\mathrm{MnO_4^-}\), \(2\) for \(\mathrm{C_2O_4^{2-}}\); and the electrons balance at
+\(2\times5 = 5\times2 = 10\).
+\end{exbox}
 
 \subsection{Titrations, back-titration, and percentage strength}\label{sec:basic-titrations-back-titration}
 
-In a direct \textbf{titration}, equivalents of titrant equal equivalents of analyte at the end point. A
-\textbf{back-titration} is used when the analyte is insoluble or reacts slowly: add a known \emph{excess} of
-reagent, then titrate the leftover. Then
-
-\begin{keybox}{}
-
-\[
-\text{equivalents reacted} = \text{equivalents added} - \text{equivalents left over}.
-\]
-
-\end{keybox}
-
-\textbf{Worked example --- purity by back-titration.} A \(1.25\ \mathrm{g}\) sample of impure
-\(\mathrm{CaCO_3}\) is dissolved in \(30\ \mathrm{mL}\) of \(1\ \mathrm{N}\) \(\mathrm{HCl}\) (\(30\) meq).
-The excess acid needs \(10\ \mathrm{mL}\) of \(1\ \mathrm{N}\) \(\mathrm{NaOH}\) (\(10\) meq) to neutralise.
-So the \(\mathrm{CaCO_3}\) consumed \(30-10 = 20\) meq \(= 0.02\) eq; with equivalent mass \(100/2 = 50\),
-that is \(0.02\times50 = 1.0\ \mathrm{g}\) of pure \(\mathrm{CaCO_3}\) in the \(1.25\ \mathrm{g}\) sample,
-i.e.~\(1.0/1.25 = 80\%\) purity. \textbf{Percentage strength} of a solution is grams of solute per
-\(100\ \mathrm{mL}\); ``\(20\) volume \(\mathrm{H_2O_2}\)'' means \(1\ \mathrm{mL}\) releases
-\(20\ \mathrm{mL}\) of \(\mathrm{O_2}\) at STP.
-
-The conversion factors used for volume strength come straight from the decomposition
-\(\mathrm{2H_2O_2 \to 2H_2O + O_2}\). One litre of ``\(x\) volume'' peroxide releases \(x\ \mathrm{L}\) of
-\(\mathrm{O_2}\), that is \(x/22.4\ \mathrm{mol}\) of \(\mathrm{O_2}\) (1 atm convention), which came from
-twice as many moles of \(\mathrm{H_2O_2}\). Since each \(\mathrm{H_2O_2}\) transfers two electrons
-(\(n=2\)), \[
-\text{molarity} = \frac{2x}{22.4} = \frac{x}{11.2}, \qquad \text{normality} = 2\times\frac{x}{11.2} = \frac{x}{5.6}.
-\] So ``\(20\) volume'' peroxide is \(1.79\ \mathrm{M}\) or \(3.57\ \mathrm{N}\).
+In a \textbf{titration} a solution of known concentration (the \emph{titrant}) is run from a burette into a
+measured volume of the solution being analysed (the \emph{analyte}) until the reaction is just complete. The
+\textbf{end point} is shown by an indicator changing colour (Figure~\ref{fig:basic-titration-titrant-known}).
+At the end point the equivalents of titrant equal the equivalents of analyte.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{basic_titration_titrant_known}
-\figcaption{fig:basic-titration-titrant-known}{A titration. Titrant of known normality is run in until the indicator changes colour; at that end point the law of equivalence fixes the unknown concentration.}
+\figcaption{fig:basic-titration-titrant-known}{A titration. Titrant of known normality is run from the burette into a known volume of analyte until the indicator changes colour. The volume delivered is the difference between the burette readings, taken at the bottom of the meniscus, before and after; at the end point the law of equivalence fixes the unknown concentration.}
 \end{figure}
 
+Some analytes cannot be titrated directly: an insoluble solid such as chalk, or a substance that reacts too
+slowly to give a sharp end point. In a \textbf{back-titration} a known \emph{excess} of a reagent is added, the
+analyte is allowed to react completely, and the reagent left over is titrated
+(Figure~\ref{fig:basic-back-titration}). Then
+
+\begin{keybox}{Back-titration}
+\[
+\text{equivalents of analyte} = \text{equivalents of reagent added} - \text{equivalents of reagent left over}.
+\]
+\end{keybox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{basic_back_titration}
+\figcaption{fig:basic-back-titration}{The bookkeeping of a back-titration, with the numbers of the chalk example. The full bar is the 30\,meq of acid added. The part that reacted with the sample (20\,meq) is found by titrating what is left over (10\,meq) and subtracting.}
+\end{figure}
+
+\begin{exbox}{Purity of chalk by back-titration}\label{ex:basic-back-titration}
+A \(1.25\ \mathrm{g}\) sample of impure calcium carbonate is dissolved in \(30.0\ \mathrm{mL}\) of
+\(1.00\ \mathrm{N}\) hydrochloric acid (\(30.0\ \mathrm{meq}\)). The excess acid needs \(10.0\ \mathrm{mL}\) of
+\(1.00\ \mathrm{N}\) NaOH (\(10.0\ \mathrm{meq}\)). So the carbonate used \(30.0 - 10.0 = 20.0\ \mathrm{meq}
+= 0.0200\) equivalents. In \(\mathrm{CaCO_3 + 2HCl \to CaCl_2 + H_2O + CO_2}\) the n-factor of
+\(\mathrm{CaCO_3}\) is \(2\), so \(E = 100/2 = 50\ \mathrm{g}\) and the mass of pure carbonate is
+\(0.0200\times50 = 1.00\ \mathrm{g}\). Purity: \(1.00/1.25\times100 = 80.0\%\).
+\end{exbox}
+
+Two special ways of stating concentration come from commercial practice. The \textbf{percentage strength} of a
+solution is its mass by volume percentage, grams of solute per \(100\ \mathrm{mL}\). Hydrogen peroxide is sold
+by \textbf{volume strength}: ``\(20\) volume'' \(\mathrm{H_2O_2}\) is a solution of which \(1\ \mathrm{mL}\)
+releases \(20\ \mathrm{mL}\) of oxygen, measured at STP, when it decomposes, \(\mathrm{2H_2O_2 \to 2H_2O + O_2}\).
+
+\begin{derivbox}{Molarity and normality from the volume strength}
+One litre of ``\(x\) volume'' \(\mathrm{H_2O_2}\) releases \(x\) litres of \(\mathrm{O_2}\) at STP, that is
+\(x/22.7\) moles of \(\mathrm{O_2}\). By the equation, two moles of \(\mathrm{H_2O_2}\) give one mole of
+\(\mathrm{O_2}\), so the litre contained \(2x/22.7\) moles of \(\mathrm{H_2O_2}\). In redox titrations
+\(\mathrm{H_2O_2}\) gains or loses two electrons per molecule (n-factor \(2\)). Hence
+\[
+c = \frac{2x}{22.7} = \frac{x}{11.35}\ \mathrm{M}, \qquad N = 2c = \frac{x}{5.675}\ \mathrm{N},
+\qquad \text{strength} = 34.0\,c\ \ \mathrm{g\,L^{-1}}.
+\]
+Books that use \(22.4\ \mathrm{L\,mol^{-1}}\) write \(x/11.2\) and \(x/5.6\); the difference is about \(1\%\).
+\end{derivbox}
+
+So ``\(20\) volume'' peroxide is \(20/11.35 = 1.76\ \mathrm{M}\) and \(3.52\ \mathrm{N}\), with a strength of
+\(1.76\times34.0 = 59.9\ \mathrm{g\,L^{-1}}\), that is about \(6\%\) w/V.
+
 \section{Summary}\label{sec:basic-summary}
-% TODO(upgrade): write the summary
+
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Matter:} chemistry works at three levels, macroscopic, microscopic and symbolic. The state of a
+substance (solid, liquid, gas) is set by the contest between the attractions of its particles and their
+kinetic energy. Pure substances (elements and compounds) have fixed composition; mixtures (homogeneous or
+heterogeneous) do not and can be separated physically. Extensive properties scale with the amount, intensive
+ones do not.
+\item \textbf{Measurement:} every measurement is a number times a unit, in the seven SI base units and their
+prefixes; \(1\ \mathrm{L} = 1\ \mathrm{dm^3} = 1000\ \mathrm{cm^3}\), \(T/\mathrm{K} = t/^\circ\mathrm{C} +
+273.15\). Accuracy is closeness to the true value, precision closeness of repeats. Significant figures record
+the certain digits plus one estimated: multiply and divide to the fewest significant figures, add and subtract
+to the fewest decimal places. Dimensional analysis lets the units check the setup.
+\item \textbf{Laws of combination and atoms:} conservation of mass, definite proportions, multiple proportions,
+Gay-Lussac's combining volumes and Avogadro's law (equal volumes of gases at the same \(T\) and \(p\) contain
+equal numbers of molecules) are all explained by Dalton's atoms, once elements are allowed to form molecules.
+Modern corrections: subatomic particles, isotopes, nuclear change, non-stoichiometric solids.
+\item \textbf{Atomic masses:} \(1\ \mathrm{u}\) is one-twelfth of the mass of a carbon-12 atom
+(\(1.66054\times10^{-24}\ \mathrm{g}\)). The atomic mass in the periodic table is the abundance-weighted average
+of the isotopic masses, \(\bar A = \sum x_iA_i\). Molecular mass sums over a molecule, formula mass over a
+formula unit.
+\item \textbf{The mole:} one mole contains exactly \(N_A = 6.02214076\times10^{23}\) specified entities. The
+molar mass in \(\mathrm{g\,mol^{-1}}\) equals the atomic, molecular or formula mass in u. \(n = m/M\),
+\(N = nN_A\), and for a gas at STP (\(273.15\ \mathrm{K}\), \(1\ \mathrm{bar}\)) \(n = V/22.7\ \mathrm{L\,mol^{-1}}\)
+(older books: \(22.4\ \mathrm{L}\) at \(1\ \mathrm{atm}\)).
+\item \textbf{Formulae:} percentage composition gives moles of each element in \(100\ \mathrm{g}\); divide by the
+smallest, clear fractions, and the result is the empirical formula. The molecular formula is a whole-number
+multiple of it, fixed by an independent molar mass (\(M \approx 2\times\) vapour density).
+\item \textbf{Stoichiometry:} a balanced equation gives mole (and, for gases, volume) ratios, never mass ratios.
+Every problem runs: to moles, across by the coefficients, back from moles. The limiting reactant has the
+smallest ratio of moles to coefficient and fixes the theoretical yield; percentage yield and purity compare
+actual with ideal. Atoms of each element are conserved through any sequence of steps.
+\item \textbf{Concentration:} mass percentage, ppm and mole fraction \(x_\mathrm{A} = n_\mathrm{A}/n_\text{total}\);
+molarity \(c\) (mol per litre of solution, unit M, varies with temperature) and molality \(m\) (mol per kg of
+solvent, does not); \(m = 1000c/(1000d - cM)\); on dilution \(c_1V_1 = c_2V_2\).
+\item \textbf{Equivalents:} the n-factor is the number of \(\mathrm{H^+}\), \(\mathrm{OH^-}\), charges or electrons
+exchanged per formula unit \emph{in the given reaction}; \(E = M/n\text{-factor}\), normality \(N = n\text{-factor}
+\times c\), and because equivalents react one to one, \(N_1V_1 = N_2V_2\) at an end point. In a back-titration the
+analyte's equivalents are those added minus those left over; ``\(x\) volume'' \(\mathrm{H_2O_2}\) is
+\(x/11.35\ \mathrm{M}\).
+\end{itemize}
+
+\smallskip\noindent\textbf{What to carry forward.} The mole is used on every page that follows. The atoms that
+Dalton took as indivisible are opened in \chref{ch:atom}, where isotopes explain why atomic masses are not whole
+numbers, and the electrons found there decide the periodic trends of \chref{ch:periodic} and the bonds of
+\chref{ch:bonding}. Molar quantities become the molar enthalpies of \chref{ch:thermo}; concentrations in
+\(\mathrm{mol\,L^{-1}}\) become the equilibrium constants and pH of \chref{ch:equilibrium}; the electron count
+behind the n-factor is justified with oxidation numbers in \chref{ch:redox}; and the molar volume of a gas,
+used here on trust, is derived from the gas laws in \chref{ch:gases}. In Volume~II the empirical-formula method
+and the Carius, Kjeldahl and combustion estimations reappear in the analysis of organic compounds
+(\chref{ch:purification}).
 
 \section{Problem Types}\label{sec:basic-problem-types}
 
-\subsection*{Measurement, Units, and Uncertainty}
+\subsection*{Measurement and Significant Figures}
 
-\begin{archetype}{Atomic mass from specific heat, and significant figures}\label{arch:basic-1}
+\begin{archetype}{Significant figures in a calculation}\label{arch:basic-1}
+\tell Data with different numbers of digits are combined, and the answer is asked ``to the correct number of
+significant figures'' (or the options differ only in the number of digits).
+\method Count the significant figures of each datum (leading zeros never count; trailing zeros count only with a
+decimal point; exact numbers are unlimited). For a product or quotient keep the fewest significant figures; for a
+sum or difference keep the fewest decimal places. Carry extra digits through the working and round once, at the
+end; a dropped digit of exactly \(5\) leaves an even last digit unchanged and raises an odd one.
+\trap Applying the significant-figure rule to a sum (or the decimal-place rule to a product), or counting the
+leading zeros of \(0.00450\) as significant.
 
-\method Dulong and Petit's law gives an \emph{approximate} atomic mass for a solid metal:
-\(\text{atomic mass}\times\text{specific heat} \approx 6.4\ \mathrm{cal\,mol^{-1}\,K^{-1}}\). Refine it with
-the equivalent mass: valency \(\approx\) (approx. atomic mass)/(equivalent mass), then exact atomic mass
-\(=\) valency \(\times\) equivalent mass. In reporting results, keep the significant figures of the
-least-precise datum.
+\prob{NEET}\label{prob:basic-1-1} Report \(4.5\times2.11\) to the correct number of significant figures.
+\sol \(4.5\times2.11 = 9.495\); the factor \(4.5\) has two significant figures, so the product is \(9.5\).
 
-\prob{JEE}\label{prob:basic-1-1} Approximate atomic mass of a metal whose specific heat is
-\(0.16\ \mathrm{cal\,g^{-1}\,K^{-1}}\)? \sol \(6.4/0.16 = 40\).
+\prob{NEET}\label{prob:basic-1-2} Report \(5.0\times3.141\) to the correct number of significant figures:
+(a) \(15.705\) (b) \(15.7\) (c) \(16\) (d) \(15.71\).
+\sol (c). The product is \(15.705\), and \(5.0\) has two significant figures, so the answer is \(16\).
 
-\prob{JEE Main}\label{prob:basic-1-2} A metal (equivalent mass \(9\)) has specific heat
-\(0.25\ \mathrm{cal\,g^{-1}\,K^{-1}}\). Exact atomic mass and valency? \sol Approx. mass
-\(= 6.4/0.25 = 25.6\); valency \(= 25.6/9 \approx 3\); exact atomic mass \(= 9\times3 = 27\) (aluminium).
+\prob{JEE Main}\label{prob:basic-1-3} A liquid of mass \(21.7\ \mathrm{g}\) has volume \(25.0\ \mathrm{mL}\).
+Report its density in \(\mathrm{kg\,m^{-3}}\) to the correct number of significant figures.
+\sol \(d = 21.7/25.0 = 0.868\ \mathrm{g\,mL^{-1}}\) (three significant figures, from both data). Since
+\(1\ \mathrm{g\,mL^{-1}} = 1000\ \mathrm{kg\,m^{-3}}\) exactly, \(d = 868\ \mathrm{kg\,m^{-3}}\).
+\end{archetype}
 
-\prob{NEET}\label{prob:basic-1-3} Report \(4.5\times2.11\) to the correct number of significant figures.
-\sol \(9.495\), but the first factor has two significant figures, so \(9.5\).
+\subsection*{Laws of Chemical Combination}
 
+\begin{archetype}{Testing the laws of combination}\label{arch:basic-2}
+\tell Masses before and after a reaction, or the compositions of two samples or of two compounds of the same
+elements, and the question asks which law the data illustrate, or a missing mass.
+\method For conservation of mass, total mass in equals total mass out (count any gas given off). For definite
+proportions, compute the mass fraction of one element in each sample: they agree. For multiple proportions, fix
+the mass of one element (say \(1\ \mathrm{g}\)), compute the mass of the other combined with it in each compound,
+and show these masses are in a small whole-number ratio.
+\trap In multiple proportions, comparing the percentages directly instead of the masses combined with a
+\emph{fixed} mass of the other element.
+
+\prob{NEET}\label{prob:basic-2-1} When \(4.2\ \mathrm{g}\) of sodium hydrogencarbonate is added to
+\(10.0\ \mathrm{g}\) of dilute ethanoic acid in an open flask, the residue weighs \(12.0\ \mathrm{g}\). What mass
+of carbon dioxide escaped?
+\sol By conservation of mass, \(4.2 + 10.0 - 12.0 = 2.2\ \mathrm{g}\) of \(\mathrm{CO_2}\).
+
+\prob{NEET}\label{prob:basic-2-2} Two oxides of a metal contain \(27.6\%\) and \(30.0\%\) oxygen by mass. Show
+that the data obey the law of multiple proportions.
+\sol Oxygen per \(1\ \mathrm{g}\) of metal: \(27.6/72.4 = 0.381\ \mathrm{g}\) and \(30.0/70.0 = 0.429\ \mathrm{g}\).
+Their ratio, \(0.381:0.429 = 0.889 = 8:9\), is a ratio of small whole numbers (the oxides are
+\(\mathrm{M_3O_4}\) and \(\mathrm{M_2O_3}\) type, such as those of iron), as the law requires.
+
+\prob{JEE Main}\label{prob:basic-2-3} Copper oxide made by heating copper contains \(1.098\ \mathrm{g}\) of
+copper in \(1.375\ \mathrm{g}\) of oxide; another sample, made from copper nitrate, contains \(1.179\ \mathrm{g}\)
+of copper in \(1.476\ \mathrm{g}\). Which law do the data illustrate?
+\sol Mass per cent of copper: \(79.85\%\) and \(79.88\%\), the same within experimental error. The two samples
+have the same composition whatever their method of preparation: the law of definite proportions.
 \end{archetype}
 
 \subsection*{Atomic and Molecular Masses}
 
-\begin{archetype}{Average atomic mass and isotopic abundance}\label{arch:basic-2}
+\begin{archetype}{Average atomic mass and isotopic abundance}\label{arch:basic-3}
+\tell The isotopes of an element and either their abundances (find the average atomic mass) or the average
+atomic mass (find the abundances).
+\method The average is the abundance-weighted mean, \(\bar A = \sum x_iA_i\). For two isotopes with the average
+known, write \(\bar A = A_1x + A_2(1-x)\) and solve the single linear equation for \(x\).
+\trap Using percentages as if they were fractions (forgetting to divide by \(100\)), or taking the simple mean of
+the two masses.
 
-\method The average atomic mass is the abundance-weighted mean of the isotope masses. Given the average and
-two isotope masses, solve the single linear equation \(\bar M = m_1x + m_2(1-x)\) for the fraction \(x\).
+\prob{NEET}\label{prob:basic-3-1} Neon is \(90\%\ ^{20}\mathrm{Ne}\) and \(10\%\ ^{22}\mathrm{Ne}\) (ignore
+\(^{21}\mathrm{Ne}\)). Its average atomic mass?
+\sol \(0.90(20) + 0.10(22) = 20.2\ \mathrm{u}\).
 
-\prob{NEET}\label{prob:basic-2-1} Boron (\(\bar M = 10.8\)) occurs as \(^{10}\mathrm{B}\) and
-\(^{11}\mathrm{B}\). Percentage of \(^{10}\mathrm{B}\)? \sol
-\(10.8 = 10x + 11(1-x) = 11-x\Rightarrow x = 0.2\), i.e.~\(20\%\ ^{10}\mathrm{B}\).
+\prob{NEET}\label{prob:basic-3-2} Boron (\(\bar A = 10.8\)) occurs as \(^{10}\mathrm{B}\) and \(^{11}\mathrm{B}\).
+What percentage is \(^{10}\mathrm{B}\)?
+\sol \(10.8 = 10x + 11(1-x) = 11 - x\), so \(x = 0.2\): \(20\%\ ^{10}\mathrm{B}\).
 
-\prob{JEE Main}\label{prob:basic-2-2} Copper (\(\bar M = 63.5\)) is a mix of \(^{63}\mathrm{Cu}\) and
-\(^{65}\mathrm{Cu}\). Their percentages? \sol \(63.5 = 63x + 65(1-x)\Rightarrow x = 0.75\):
-\(75\%\ ^{63}\mathrm{Cu}\), \(25\%\ ^{65}\mathrm{Cu}\).
-
-\prob{JEE}\label{prob:basic-2-3} Neon is \(90\%\ ^{20}\mathrm{Ne}\) and \(10\%\ ^{22}\mathrm{Ne}\) (ignoring
-\(^{21}\mathrm{Ne}\)). Average atomic mass? \sol \(0.9(20)+0.1(22) = 20.2\).
-
+\prob{JEE Main}\label{prob:basic-3-3} Copper (\(\bar A = 63.5\)) is a mixture of \(^{63}\mathrm{Cu}\) and
+\(^{65}\mathrm{Cu}\). Find their percentages.
+\sol \(63.5 = 63x + 65(1-x) = 65 - 2x\), so \(x = 0.75\): \(75\%\ ^{63}\mathrm{Cu}\) and \(25\%\ ^{65}\mathrm{Cu}\).
 \end{archetype}
 
-\begin{archetype}{Molar mass from gas density}\label{arch:basic-3}
+\begin{archetype}{Atomic mass from specific heat (Dulong and Petit)}\label{arch:basic-4}
+\tell The specific heat of a solid metal (in \(\mathrm{cal\,g^{-1}\,K^{-1}}\)) and perhaps its equivalent mass;
+find its approximate or exact atomic mass and its valency.
+\method Dulong and Petit's law (empirical, stated without proof: kinetic theory gives a molar heat capacity of
+about \(3R \approx 25\ \mathrm{J\,mol^{-1}\,K^{-1}}\), roughly \(6\ \mathrm{cal\,mol^{-1}\,K^{-1}}\), for many
+solid metals near room temperature) is used in the traditional form
+\(\text{atomic mass}\times\text{specific heat} \approx 6.4\). This gives only an approximate atomic mass. Refine
+it with the accurately measured equivalent mass: valency \(=\) approximate atomic mass\(/\)equivalent mass,
+rounded to a whole number; then exact atomic mass \(=\) valency \(\times\) equivalent mass.
+\trap Reporting the approximate value as the answer when the equivalent mass is given, or rounding the valency
+only after multiplying.
 
-\method Vapour density (relative to \(\mathrm{H_2}\)) gives \(M = 2\times\text{VD}\); relative density to
-another gas multiplies by that gas's molar mass. From \(P, V, T\), use \(M = \dfrac{mRT}{PV}\) with
-\(R = 0.0831\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}}\).
+\prob{JEE Main}\label{prob:basic-4-1} Approximate atomic mass of a metal whose specific heat is
+\(0.16\ \mathrm{cal\,g^{-1}\,K^{-1}}\)?
+\sol \(6.4/0.16 = 40\) (calcium, \(40.08\), fits).
 
-\prob{NEET}\label{prob:basic-3-1} A gas has vapour density \(32\) (w.r.t. \(\mathrm{H_2}\)). Molar mass?
-\sol \(M = 2\times32 = 64\) (e.g.~\(\mathrm{SO_2}\)).
+\prob{JEE Main}\label{prob:basic-4-2} A metal of equivalent mass \(9.0\) has specific heat
+\(0.25\ \mathrm{cal\,g^{-1}\,K^{-1}}\). Find its exact atomic mass and valency.
+\sol Approximate atomic mass \(= 6.4/0.25 = 25.6\); valency \(= 25.6/9.0 = 2.8 \approx 3\); exact atomic mass
+\(= 3\times9.0 = 27\) (aluminium).
+\end{archetype}
 
-\prob{JEE}\label{prob:basic-3-2} A gas is \(1.375\) times as dense as \(\mathrm{O_2}\) at the same \(T,P\).
-Molar mass? \sol \(M = 1.375\times32 = 44\).
+\begin{archetype}{Molar mass from gas density}\label{arch:basic-5}
+\tell A vapour density, a density relative to another gas, or a mass of gas in a measured volume at stated
+\(p\) and \(T\).
+\method By Avogadro's law, the densities of two gases at the same \(T\) and \(p\) are in the ratio of their molar
+masses. Relative to hydrogen, \(M = 2\times\text{vapour density}\); relative to another gas, multiply by that
+gas's molar mass. From \(p\), \(V\), \(T\) use \(n = pV/RT\) with \(R = 0.0831\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}}\)
+(or \(0.0821\ \mathrm{L\,atm\,K^{-1}\,mol^{-1}}\) if \(p\) is in atm), then \(M = m/n\).
+\trap Forgetting the factor of \(2\) (hydrogen is \(\mathrm{H_2}\)), or using \(V\) in mL with \(R\) in litres.
 
-\prob{JEE Main}\label{prob:basic-3-3} \(0.30\ \mathrm{g}\) of a gas fills \(249.4\ \mathrm{mL}\) at
-\(1\ \mathrm{bar}\) and \(300\ \mathrm{K}\). Molar mass? \sol
-\(n = \dfrac{PV}{RT} = \dfrac{(1)(0.2494)}{(0.0831)(300)} = 0.010\); \(M = 0.30/0.010 = 30\).
+\prob{NEET}\label{prob:basic-5-1} A gas has vapour density \(32\). Its molar mass?
+\sol \(M = 2\times32 = 64\ \mathrm{g\,mol^{-1}}\) (sulphur dioxide, for example).
 
+\prob{NEET}\label{prob:basic-5-2} A gas is \(1.375\) times as dense as oxygen at the same \(T\) and \(p\). Its molar
+mass?
+\sol \(M = 1.375\times32 = 44\ \mathrm{g\,mol^{-1}}\).
+
+\prob{JEE Main}\label{prob:basic-5-3} \(0.30\ \mathrm{g}\) of a gas fills \(249.4\ \mathrm{mL}\) at
+\(1.00\ \mathrm{bar}\) and \(300\ \mathrm{K}\). Its molar mass?
+\sol \(n = \dfrac{pV}{RT} = \dfrac{(1.00)(0.2494)}{(0.0831)(300)} = 0.0100\ \mathrm{mol}\);
+\(M = 0.30/0.0100 = 30\ \mathrm{g\,mol^{-1}}\).
 \end{archetype}
 
 \subsection*{The Mole Concept}
 
-\begin{archetype}{Counting: mass, moles, and particles}\label{arch:basic-4}
+\begin{archetype}{Counting atoms and molecules from mass or volume}\label{arch:basic-6}
+\tell A mass (or a gas volume at STP) and a question about the number of atoms or molecules, or a comparison of
+samples.
+\method Route everything through moles: \(n = m/M\) or \(n = V/22.7\ \mathrm{L\,mol^{-1}}\) at STP, then
+\(N = nN_A\). To go from molecules to atoms, multiply by the number of that atom in the formula.
+\trap Counting molecules when atoms are asked (\(\mathrm{O_3}\) has three atoms per molecule), or using
+\(22.7\ \mathrm{L}\) for a liquid or solid.
 
-\method Route everything through moles: \(n = m/M\), then \(N = nN_A\). The one thing to watch is
-\emph{molecules versus atoms} --- multiply by the atomicity to go from moles of a substance to moles of a
-particular atom.
+\prob{NEET}\label{prob:basic-6-1} How many oxygen atoms are in \(16\ \mathrm{g}\) of ozone, \(\mathrm{O_3}\)?
+\sol \(n(\mathrm{O_3}) = 16/48 = \tfrac13\ \mathrm{mol}\); O atoms \(= \tfrac13\times3\times N_A = N_A =
+6.022\times10^{23}\). (The same as in \(16\ \mathrm{g}\) of \(\mathrm{O_2}\): both are \(16\ \mathrm{g}\) of O atoms.)
 
-\prob{NEET}\label{prob:basic-4-1} How many oxygen atoms are in \(16\ \mathrm{g}\) of ozone,
-\(\mathrm{O_3}\)? \sol \(n(\mathrm{O_3}) = 16/48 = \tfrac13\ \mathrm{mol}\); atoms of O
-\(= \tfrac13\times3\times N_A = N_A = 6.022\times10^{23}\). The atomicity is the whole trick.
+\prob{NEET}\label{prob:basic-6-2} Number of atoms in \(4.6\ \mathrm{g}\) of sodium (\(M = 23\))?
+\sol \(n = 4.6/23 = 0.20\ \mathrm{mol}\); atoms \(= 0.20\times6.022\times10^{23} = 1.2\times10^{23}\).
 
-\prob{JEE Main}\label{prob:basic-4-2} Which contains the most atoms: \(1\ \mathrm{g}\) of \(\mathrm{H_2}\),
-\(1\ \mathrm{g}\) of \(\mathrm{O_2}\), or \(1\ \mathrm{g}\) of \(\mathrm{Na}\)? \sol Moles:
-\(\mathrm{H_2}\,0.5\), \(\mathrm{O_2}\,0.031\), \(\mathrm{Na}\,0.043\). Atoms:
-\(\mathrm{H_2}\to 2(0.5)N_A = N_A\); \(\mathrm{O_2}\to 0.062N_A\); \(\mathrm{Na}\to 0.043N_A\). Hydrogen
-wins by a wide margin --- lightest atoms, and diatomic.
+\prob{NEET}\label{prob:basic-6-3} What volume at STP is occupied by \(3.011\times10^{23}\) molecules of oxygen?
+\sol \(n = 3.011\times10^{23}/6.022\times10^{23} = 0.500\ \mathrm{mol}\); \(V = 0.500\times22.7 = 11.4\ \mathrm{L}\)
+(\(11.35\ \mathrm{L}\)).
 
-\prob{JEE Main}\label{prob:basic-4-3} The number of electrons in \(4.4\ \mathrm{g}\) of \(\mathrm{CO_2}\)?
-\sol \(n = 4.4/44 = 0.1\ \mathrm{mol}\); each \(\mathrm{CO_2}\) has \(6+2(8)=22\) electrons; total
-\(= 0.1\times22\times N_A = 2.2\,N_A = 1.32\times10^{24}\).
-
+\prob{JEE Main}\label{prob:basic-6-4} Which contains the most atoms: \(1\ \mathrm{g}\) of \(\mathrm{H_2}\),
+\(1\ \mathrm{g}\) of \(\mathrm{O_2}\) or \(1\ \mathrm{g}\) of Na?
+\sol Moles of molecules or atoms: \(\mathrm{H_2}\) \(0.50\), \(\mathrm{O_2}\) \(0.031\), Na \(0.043\). Atoms:
+\(\mathrm{H_2}\) \(2(0.50)N_A = 1.0N_A\); \(\mathrm{O_2}\) \(0.062N_A\); Na \(0.043N_A\). Hydrogen, by a wide margin:
+the lightest atoms, and two per molecule.
 \end{archetype}
 
-\begin{archetype}{Counting particles and ions}\label{arch:basic-5}
+\begin{archetype}{Counting ions and electrons}\label{arch:basic-7}
+\tell The number of ions in a salt, or of electrons (or protons, neutrons) in a given mass of a substance.
+\method Find moles of the formula unit, then multiply by the number of the particle asked about per formula unit:
+ions from the formula (\(\mathrm{Al_2(SO_4)_3}\) gives \(2 + 3 = 5\)), electrons from the sum of atomic numbers
+(minus the charge for a cation, plus it for an anion), then by \(N_A\).
+\trap Counting the atoms of a polyatomic ion as separate ions, or forgetting to multiply the electrons per atom by
+the number of atoms.
 
-\method Convert mass or volume to moles, then multiply by \(N_A\) and by the number of the specified
-particle per formula unit (atoms, ions, or electrons).
+\prob{NEET}\label{prob:basic-7-1} Number of electrons in \(1.8\ \mathrm{g}\) of water?
+\sol \(n = 1.8/18 = 0.10\ \mathrm{mol}\); each \(\mathrm{H_2O}\) has \(1+1+8 = 10\) electrons; total
+\(= 0.10\times10\times N_A = 1.0N_A = 6.0\times10^{23}\).
 
-\prob{NEET}\label{prob:basic-5-1} Number of atoms in \(4.6\ \mathrm{g}\) of sodium (\(M=23\))? \sol
-\(n = 0.2\ \mathrm{mol}\); atoms \(= 0.2\times6.022\times10^{23} = 1.2\times10^{23}\).
+\prob{JEE Main}\label{prob:basic-7-2} Number of electrons in \(4.4\ \mathrm{g}\) of \(\mathrm{CO_2}\)?
+\sol \(n = 4.4/44 = 0.10\ \mathrm{mol}\); each \(\mathrm{CO_2}\) has \(6 + 2(8) = 22\) electrons; total
+\(= 0.10\times22\times N_A = 2.2N_A = 1.32\times10^{24}\).
 
-\prob{JEE Main}\label{prob:basic-5-2} Total number of ions in \(1\ \mathrm{mol}\) of
-\(\mathrm{Al_2(SO_4)_3}\)? \sol \(2\ \mathrm{Al^{3+}} + 3\ \mathrm{SO_4^{2-}} = 5\) ions per formula
-\(\Rightarrow 5N_A = 3.01\times10^{24}\).
-
-\prob{JEE}\label{prob:basic-5-3} Number of electrons in \(1.8\ \mathrm{g}\) of water? \sol
-\(n = 0.1\ \mathrm{mol}\); each \(\mathrm{H_2O}\) has \(10\) electrons; total
-\(= 0.1\times10\times N_A = N_A = 6.02\times10^{23}\).
-
+\prob{JEE Main}\label{prob:basic-7-3} Total number of ions in \(1\ \mathrm{mol}\) of \(\mathrm{Al_2(SO_4)_3}\)
+(assume complete dissociation)?
+\sol \(2\,\mathrm{Al^{3+}} + 3\,\mathrm{SO_4^{2-}} = 5\) ions per formula unit, so \(5N_A = 3.01\times10^{24}\).
 \end{archetype}
 
-\begin{archetype}{Comparing particle counts across samples}\label{arch:basic-6}
+\begin{archetype}{Comparing particle counts across samples}\label{arch:basic-8}
+\tell Two or more samples (equal masses, a mass ratio, or a mixture) and the question asks for the ratio of their
+numbers of molecules or atoms, or which has the most.
+\method Convert every sample to moles of the entity asked about (atoms, molecules, ions), then compare. Equal
+masses of different substances contain different numbers of molecules; equal moles contain equal numbers of
+molecules but not necessarily of atoms.
+\trap Comparing masses instead of moles, or molecules instead of atoms.
 
-\method Convert every sample to moles of the entity asked about (atoms, molecules, ions), then compare.
-Equal masses of different substances hold different numbers; equal moles hold equal molecules but different
-atoms.
+\prob{NEET}\label{prob:basic-8-1} The mass ratio of \(\mathrm{O_2}\) to \(\mathrm{N_2}\) in a mixture is \(1:4\).
+What is the ratio of their numbers of molecules?
+\sol \(\dfrac{n_{\mathrm{O_2}}}{n_{\mathrm{N_2}}} = \dfrac{1/32}{4/28} = \dfrac{28}{128} = \dfrac{7}{32}\).
 
-\prob{NEET}\label{prob:basic-6-1} Mass ratio of \(\mathrm{O_2}\) to \(\mathrm{N_2}\) in a mixture is
-\(1:4\). Ratio of their molecule numbers? \sol
-\(\dfrac{n_{\mathrm{O_2}}}{n_{\mathrm{N_2}}} = \dfrac{1/32}{4/28} = \dfrac{28}{128} = \dfrac{7}{32}\).
-
-\prob{JEE Main}\label{prob:basic-6-2} Which holds the most oxygen atoms: \(16\ \mathrm{g}\) of
-\(\mathrm{O}\) atoms, \(28\ \mathrm{g}\) of \(\mathrm{CO}\), or \(32\ \mathrm{g}\) of \(\mathrm{O_2}\)? \sol
-Moles of O atoms: \(16/16 = 1\); in CO, \(1\); in \(\mathrm{O_2}\), \(2(32/32) = 2\). The \(\mathrm{O_2}\)
-sample wins.
+\prob{JEE Main}\label{prob:basic-8-2} Which holds the most oxygen atoms: \(16\ \mathrm{g}\) of O atoms,
+\(28\ \mathrm{g}\) of CO or \(32\ \mathrm{g}\) of \(\mathrm{O_2}\)?
+\sol Moles of O atoms: \(16/16 = 1\); in CO, \(28/28 = 1\); in \(\mathrm{O_2}\), \(2(32/32) = 2\). The
+\(\mathrm{O_2}\) sample.
+\end{archetype}
 
 \begin{connection}
-
-Notice how few \emph{ideas} generated all of these: conservation (mass, atoms, equivalents), the mole as a
-converter, and Avogadro's volume--mole link. Every mole-concept problem in JEE or NEET is one of these
-methods wearing a costume. When a new problem appears, name its archetype first --- the algebra then writes
-itself.
-
+Notice how few \emph{ideas} generated all of these problems: conservation (of mass, of atoms, of equivalents),
+the mole as a converter, and Avogadro's link between volume and number. Every mole-concept problem in JEE or
+NEET is one of these methods in a new costume. When a new problem appears, name its type first; the algebra
+then writes itself.
 \end{connection}
-
-\end{archetype}
 
 \subsection*{Empirical and Molecular Formulae}
 
-\begin{archetype}{Empirical and molecular formulas}\label{arch:basic-7}
+\begin{archetype}{Empirical and molecular formulae}\label{arch:basic-9}
+\tell A percentage composition, or the masses of \(\mathrm{CO_2}\) and \(\mathrm{H_2O}\) from burning a known mass
+of compound, or the mass of a precipitate carrying the element; find a formula or a percentage.
+\method Convert each element's mass (or percentage, taking \(100\ \mathrm{g}\)) to moles, divide by the smallest
+and clear fractions: that is the empirical formula. The molecular formula is \(k\) times it, with
+\(k = M/M_\text{empirical}\). In combustion analysis all the C ends up in \(\mathrm{CO_2}\) and all the H in
+\(\mathrm{H_2O}\): \(m_\mathrm{C} = \tfrac{12}{44}\,m_{\mathrm{CO_2}}\), \(m_\mathrm{H} = \tfrac{2}{18}\,m_{\mathrm{H_2O}}\),
+and any oxygen is found by difference.
+\trap Rounding a ratio such as \(1.5\) to \(2\) instead of doubling; or forgetting that oxygen is never measured
+directly in combustion analysis.
 
-\method Convert each element's mass (or \%) to moles, divide by the smallest, clear to whole numbers ---
-that is the \emph{empirical} formula. The \emph{molecular} formula is \(k\) times it, where
-\(k = M_{\text{molar}}/M_{\text{empirical}}\). In \textbf{combustion analysis}, all C ends up in
-\(\mathrm{CO_2}\) and all H in \(\mathrm{H_2O}\): \(m_{\mathrm C} = \tfrac{12}{44}m_{\mathrm{CO_2}}\),
-\(m_{\mathrm H} = \tfrac{2}{18}m_{\mathrm{H_2O}}\), and any oxygen is found \emph{by difference}.
+\prob{NEET}\label{prob:basic-9-1} An oxide of iron is \(69.9\%\) Fe by mass. Its empirical formula?
+\sol In \(100\ \mathrm{g}\): Fe \(69.9/55.85 = 1.25\ \mathrm{mol}\), O \(30.1/16.00 = 1.88\ \mathrm{mol}\); ratio
+\(1:1.50 = 2:3\), so \(\mathrm{Fe_2O_3}\).
 
-\prob{JEE Main}\label{prob:basic-7-1} \(0.60\ \mathrm{g}\) of a compound of C, H, O on complete combustion
-gives \(0.88\ \mathrm{g}\) \(\mathrm{CO_2}\) and \(0.36\ \mathrm{g}\) \(\mathrm{H_2O}\). Empirical formula?
-\sol \(m_{\mathrm C} = \tfrac{12}{44}(0.88) = 0.24\ \mathrm g \to 0.02\ \mathrm{mol}\);
-\(m_{\mathrm H} = \tfrac{2}{18}(0.36) = 0.04\ \mathrm g \to 0.04\ \mathrm{mol}\);
-\(m_{\mathrm O} = 0.60-0.24-0.04 = 0.32\ \mathrm g \to 0.02\ \mathrm{mol}\). Ratio
-\(1:2:1 \Rightarrow \mathbf{CH_2O}\).
+\prob{JEE Main}\label{prob:basic-9-2} \(0.60\ \mathrm{g}\) of a compound of C, H and O gives, on complete
+combustion, \(0.88\ \mathrm{g}\) of \(\mathrm{CO_2}\) and \(0.36\ \mathrm{g}\) of \(\mathrm{H_2O}\). Its empirical
+formula?
+\sol \(m_\mathrm{C} = \tfrac{12}{44}(0.88) = 0.24\ \mathrm{g} \to 0.020\ \mathrm{mol}\);
+\(m_\mathrm{H} = \tfrac{2}{18}(0.36) = 0.040\ \mathrm{g} \to 0.040\ \mathrm{mol}\);
+\(m_\mathrm{O} = 0.60 - 0.24 - 0.04 = 0.32\ \mathrm{g} \to 0.020\ \mathrm{mol}\). Ratio \(1:2:1\), so
+\(\mathrm{CH_2O}\).
 
-\prob{JEE Main}\label{prob:basic-7-2} \(1.00\ \mathrm{g}\) of a phosphorus compound gives
-\(1.79\ \mathrm{g}\) of magnesium pyrophosphate, \(\mathrm{Mg_2P_2O_7}\) (\(M = 222.6\)). Percentage of P
-(nearest integer)? \sol Each \(\mathrm{Mg_2P_2O_7}\) carries \(2\) P, so
-\(n_{\mathrm P} = 2\times\tfrac{1.79}{222.6} = 0.01608\ \mathrm{mol}\);
-\(m_{\mathrm P} = 0.01608\times31 = 0.499\ \mathrm g\); \(\%\mathrm P = 49.9 \approx \mathbf{50}\).
-(Gravimetric ``estimation'' problems always work backwards from the weighed precipitate to the target atom.)
-
-\prob{NEET}\label{prob:basic-7-3} Two oxides of a metal contain \(27.6\%\) and \(30.0\%\) oxygen. Show the
-data obey the law of multiple proportions. \sol Per \(1\ \mathrm g\) metal, oxygen masses are
-\(\tfrac{27.6}{72.4}=0.381\) and \(\tfrac{30.0}{70.0}=0.429\); their ratio \(0.381:0.429 = 8:9\) --- small
-whole numbers, as the law requires.
-
+\prob{JEE Main}\label{prob:basic-9-3} \(1.00\ \mathrm{g}\) of a phosphorus compound gives \(1.79\ \mathrm{g}\)
+of magnesium pyrophosphate, \(\mathrm{Mg_2P_2O_7}\) (\(M = 222.6\)). Percentage of P, to the nearest integer?
+\sol Each \(\mathrm{Mg_2P_2O_7}\) carries two P, so \(n_\mathrm{P} = 2\times1.79/222.6 = 0.01608\ \mathrm{mol}\);
+\(m_\mathrm{P} = 0.01608\times31 = 0.499\ \mathrm{g}\); \(\%\mathrm{P} = 49.9 \approx 50\).
 \end{archetype}
 
-\begin{archetype}{Minimum molar mass from a trace component}\label{arch:basic-8}
+\begin{archetype}{Minimum molar mass from a trace component}\label{arch:basic-10}
+\tell A large molecule (a protein, a dye) contains a small percentage of one element; find its minimum molar
+mass, or its molar mass given the number of those atoms per molecule.
+\method A molecule contains at least one atom of the element, so if the element's mass fraction is \(f\),
+\(M_\text{min} = (\text{atomic mass})/f\). With \(k\) atoms per molecule, \(M = k\,M_\text{min}\).
+\trap Using the percentage instead of the fraction (dividing by \(0.25\) for \(0.25\%\)).
 
-\method If a molecule contains at least one atom of an element present at mass fraction \(f\), then one mole
-of the molecule contains at least the atomic mass of that element, so \(M_{\min} = (\text{atomic mass})/f\).
-The true molar mass is a whole-number multiple of this.
+\prob{NEET}\label{prob:basic-10-1} A compound is \(4.8\%\) sulphur by mass and has two S atoms per molecule. Its
+molar mass (\(\mathrm{S} = 32\))?
+\sol \(M = 2\times32/0.048 = 1333\ \mathrm{g\,mol^{-1}}\) (\(M_\text{min} = 667\), doubled).
 
-\prob{JEE Main}\label{prob:basic-8-1} A metalloprotein contains \(0.25\%\) iron by mass. Minimum molar mass
-(\(\mathrm{Fe} = 56\))? \sol \(M_{\min} = 56/0.0025 = 22400\ \mathrm{g\,mol^{-1}}\).
-
-\prob{NEET}\label{prob:basic-8-2} A compound is \(4.8\%\) sulphur. If it has exactly two S atoms per
-molecule, its molar mass (\(\mathrm{S} = 32\))? \sol \(M_{\min} = 32/0.048 = 667\); with two sulphurs,
-\(M = 2\times667 = 1334\ \mathrm{g\,mol^{-1}}\).
-
+\prob{JEE Main}\label{prob:basic-10-2} A metalloprotein contains \(0.25\%\) iron by mass. Its minimum molar mass
+(\(\mathrm{Fe} = 56\))?
+\sol \(M_\text{min} = 56/0.0025 = 22\,400\ \mathrm{g\,mol^{-1}}\).
 \end{archetype}
 
-\begin{archetype}{Halogen estimation by silver-halide precipitation}\label{arch:basic-9}
+\begin{archetype}{Gravimetric estimation of elements}\label{arch:basic-11}
+\tell The mass of an organic compound and of the weighable product into which one element was converted:
+\(\mathrm{CO_2}\) and \(\mathrm{H_2O}\) (C and H), \(\mathrm{BaSO_4}\) (S, Carius), \(\mathrm{AgX}\) (halogen,
+Carius); find the percentage of the element.
+\method Work backwards: moles of product \(\to\) moles of the target atom (from the product's formula) \(\to\)
+mass of that element \(\to\) percentage of the sample's mass. The laboratory methods themselves are described
+in \chref{ch:purification}.
+\trap Using the molar mass of the product as if it were the element's, or forgetting the number of target atoms
+per formula unit.
 
-\method Carius estimation converts all the halogen in an organic sample to \(\mathrm{AgX}\). Moles of
-halogen \(=\) moles of \(\mathrm{AgX}\); convert to mass of halogen and divide by the sample mass for the
-percentage.
+\prob{NEET}\label{prob:basic-11-1} \(0.30\ \mathrm{g}\) of a compound on combustion gives \(0.60\ \mathrm{g}\) of
+\(\mathrm{CO_2}\) and \(0.18\ \mathrm{g}\) of \(\mathrm{H_2O}\). Percentages of C and H?
+\sol \(m_\mathrm{C} = \tfrac{12}{44}(0.60) = 0.164\ \mathrm{g} \to 54.5\%\);
+\(m_\mathrm{H} = \tfrac{2}{18}(0.18) = 0.020\ \mathrm{g} \to 6.67\%\).
 
-\prob{JEE Main}\label{prob:basic-9-1} \(0.376\ \mathrm{g}\) of an organic bromide gives
-\(0.188\ \mathrm{g}\) of \(\mathrm{AgBr}\) (\(M = 188\)). Percentage of bromine (\(\mathrm{Br} = 80\))? \sol
-mass Br \(= 0.188\times80/188 = 0.08\ \mathrm{g}\); \(\%\mathrm{Br} = 0.08/0.376\times100 = 21.3\%\).
+\prob{JEE Main}\label{prob:basic-11-2} \(0.50\ \mathrm{g}\) of a compound gives \(1.165\ \mathrm{g}\) of
+\(\mathrm{BaSO_4}\) (\(M = 233\)). Percentage of sulphur?
+\sol \(n = 1.165/233 = 0.0050\ \mathrm{mol}\) of S; mass \(0.0050\times32 = 0.16\ \mathrm{g}\);
+\(\%\mathrm{S} = 0.16/0.50\times100 = 32\%\).
 
-\prob{JEE}\label{prob:basic-9-2} \(0.2\ \mathrm{g}\) of an organic chloride gives \(0.1435\ \mathrm{g}\)
-\(\mathrm{AgCl}\) (\(M = 143.5\)). Percentage chlorine (\(\mathrm{Cl} = 35.5\))? \sol mass Cl
-\(= 0.1435\times35.5/143.5 = 0.0355\ \mathrm{g}\); \(\%\mathrm{Cl} = 17.75\%\).
+\prob{JEE Main}\label{prob:basic-11-3} \(0.376\ \mathrm{g}\) of an organic bromide gives \(0.188\ \mathrm{g}\) of
+AgBr (\(M = 188\)). Percentage of bromine (\(\mathrm{Br} = 80\))?
+\sol Mass of Br \(= 0.188\times80/188 = 0.080\ \mathrm{g}\); \(\%\mathrm{Br} = 0.080/0.376\times100 = 21.3\%\).
 
+\prob{JEE Main}\label{prob:basic-11-4} \(0.20\ \mathrm{g}\) of an organochlorine compound gives
+\(0.287\ \mathrm{g}\) of AgCl (\(M = 143.5\)). Percentage of chlorine (\(\mathrm{Cl} = 35.5\))?
+\sol \(n = 0.287/143.5 = 0.0020\ \mathrm{mol}\); mass of Cl \(= 0.0020\times35.5 = 0.071\ \mathrm{g}\);
+\(\%\mathrm{Cl} = 35.5\%\).
 \end{archetype}
 
 \subsection*{Stoichiometry}
 
-\begin{archetype}{Stoichiometry: limiting reagent, yield, and purity}\label{arch:basic-10}
+\begin{archetype}{Limiting reactant, yield and purity}\label{arch:basic-12}
+\tell Amounts of two or more reactants are given (find the product and the excess), or an actual yield, or an
+impure sample and a mass change.
+\method For the limiting reactant, divide each reactant's moles by its coefficient; the smallest quotient is
+limiting and fixes every product amount. Percentage yield \(=\) actual\(/\)theoretical \(\times100\). For purity,
+find the moles of the pure substance that reacted, often from a gas evolved or a mass lost, and divide its mass
+by the sample's.
+\trap Comparing raw masses or raw moles instead of moles divided by coefficients.
 
-\method To find the \textbf{limiting reagent}, divide each reactant's moles by its stoichiometric
-coefficient; the smallest quotient is limiting and sets every product amount. \textbf{Percentage yield}
-\(= \dfrac{\text{actual}}{\text{theoretical}}\times100\); \textbf{percentage purity} is best found by mass
-conservation --- the \emph{mass lost or gained} pins down the reacting species.
+\prob{NEET}\label{prob:basic-12-1} \(3\ \mathrm{mol}\) of Al and \(4\ \mathrm{mol}\) of \(\mathrm{O_2}\) react:
+\(\mathrm{4Al + 3O_2 \to 2Al_2O_3}\). Moles of \(\mathrm{Al_2O_3}\) formed?
+\sol Quotients: Al \(3/4 = 0.75\); \(\mathrm{O_2}\) \(4/3 = 1.33\). Al is limiting;
+\(\mathrm{Al_2O_3} = \tfrac{2}{4}\times3 = 1.5\ \mathrm{mol}\), and \(4 - \tfrac34\times3 = 1.75\ \mathrm{mol}\) of
+\(\mathrm{O_2}\) is left over.
 
-\prob{JEE Main}\label{prob:basic-10-1} \(3\ \mathrm{mol}\) \(\mathrm{Al}\) and \(4\ \mathrm{mol}\)
-\(\mathrm{O_2}\) react as \(4\mathrm{Al}+3\mathrm{O_2}\to 2\mathrm{Al_2O_3}\). Moles of
-\(\mathrm{Al_2O_3}\)? \sol Quotients: \(\mathrm{Al}\ 3/4 = 0.75\); \(\mathrm{O_2}\ 4/3 = 1.33\).
-\(\mathrm{Al}\) is limiting; \(\mathrm{Al_2O_3} = \tfrac{2}{4}\times3 = 1.5\ \mathrm{mol}\) (and
-\(\mathrm{O_2}\) is in excess).
-
-\prob{JEE Advanced}\label{prob:basic-10-2} A \(10.0\ \mathrm{g}\) limestone sample, strongly heated, leaves
-a \(6.0\ \mathrm{g}\) residue (\(\mathrm{CaCO_3\to CaO + CO_2}\); impurities inert). Percentage of
-\(\mathrm{CaCO_3}\)? \sol Mass lost \(=\) \(\mathrm{CO_2}\)
-\(= 4.0\ \mathrm g \to 4.0/44 = 0.0909\ \mathrm{mol}\); this equals moles of \(\mathrm{CaCO_3}\) decomposed
-\(\to 0.0909\times100 = 9.09\ \mathrm g\); purity \(= 9.09/10.0 = \mathbf{90.9\%}\).
-
-\prob{JEE}\label{prob:basic-10-3} In \(\mathrm{FeS_2 \to Fe_2O_3 \to Fe}\), how many moles of
-\(\mathrm{Fe}\) come from \(4\ \mathrm{mol}\) \(\mathrm{FeS_2}\)? \sol Track the Fe atom: every Fe is
-conserved, so \(4\ \mathrm{mol}\) \(\mathrm{FeS_2}\) gives \(4\ \mathrm{mol}\) \(\mathrm{Fe}\) --- a preview
-of the next method.
-
+\prob{JEE Main}\label{prob:basic-12-2} A \(10.0\ \mathrm{g}\) sample of limestone, strongly heated, leaves
+\(6.0\ \mathrm{g}\) of residue (\(\mathrm{CaCO_3 \to CaO + CO_2}\); impurities unchanged). Percentage of
+\(\mathrm{CaCO_3}\)?
+\sol Mass lost \(=\) mass of \(\mathrm{CO_2} = 4.0\ \mathrm{g} = 4.0/44 = 0.0909\ \mathrm{mol}\), equal to the moles
+of \(\mathrm{CaCO_3}\) decomposed: \(0.0909\times100 = 9.09\ \mathrm{g}\). Purity \(= 9.09/10.0 = 90.9\%\).
 \end{archetype}
 
-\begin{archetype}{The Principle of Atom Conservation (POAC)}\label{arch:basic-11}
+\begin{archetype}{The principle of atom conservation (POAC)}\label{arch:basic-13}
+\tell A sequence of reactions, or a decomposition whose full equation is not given, and the question links a
+starting material to a final product.
+\method Atoms are neither created nor destroyed, so the moles of any chosen element are the same at both ends of
+the sequence. Pick an element that appears in the given substance and in the wanted one (and in no other
+substance at that end), and equate its moles: (atoms per formula)\(\times\)(moles) at each end.
+\trap Choosing an element that also ends up in a second product, so that its moles are split.
 
-\method Atoms are neither created nor destroyed, so the \textbf{moles of any chosen element are conserved}
-across an entire (even multi-step) sequence --- no balanced equation required. Pick the atom that appears in
-your ``given'' and your ``wanted,'' and equate its moles at the two ends.
+\prob{NEET}\label{prob:basic-13-1} In the extraction \(\mathrm{FeS_2 \to Fe_2O_3 \to Fe}\), how many moles of Fe
+come from \(4\ \mathrm{mol}\) of \(\mathrm{FeS_2}\)?
+\sol POAC on Fe: one Fe per \(\mathrm{FeS_2}\), all ending as the metal, so \(4\ \mathrm{mol}\) of Fe.
 
-\prob{JEE Main}\label{prob:basic-11-1} How many moles of \(\mathrm{O_2}\) are released by decomposing
-\(2\ \mathrm{mol}\) of \(\mathrm{KClO_3}\)? \sol POAC on O: O appears only in \(\mathrm{KClO_3}\) and
-\(\mathrm{O_2}\) (\(\mathrm{KCl}\) has none). Moles of O \(= 3\times2 = 6\); these form
-\(6/2 = \mathbf{3\ mol}\) \(\mathrm{O_2}\).
+\prob{JEE Main}\label{prob:basic-13-2} How many moles of \(\mathrm{O_2}\) are released when \(2\ \mathrm{mol}\) of
+\(\mathrm{KClO_3}\) decompose completely to KCl and \(\mathrm{O_2}\)?
+\sol POAC on O (KCl has none): moles of O atoms \(= 3\times2 = 6\), forming \(6/2 = 3\ \mathrm{mol}\) of
+\(\mathrm{O_2}\).
 
-\prob{JEE Advanced}\label{prob:basic-11-2} \(x\) g of \(\mathrm{Ca(HCO_3)_2}\) is heated to give
-\(\mathrm{CaO}\), \(\mathrm{H_2O}\) and \(\mathrm{CO_2}\). For \(0.5\ \mathrm{mol}\) starting salt, moles of
-\(\mathrm{CO_2}\)? \sol POAC on C: each \(\mathrm{Ca(HCO_3)_2}\) holds \(2\) C, all ending in
-\(\mathrm{CO_2}\); \(n_{\mathrm{CO_2}} = 2\times0.5 = \mathbf{1\ mol}\). No balancing needed.
-
+\prob{JEE Main}\label{prob:basic-13-3} \(0.50\ \mathrm{mol}\) of calcium hydrogencarbonate, \(\mathrm{Ca(HCO_3)_2}\),
+is heated strongly to give CaO, \(\mathrm{H_2O}\) and \(\mathrm{CO_2}\). Moles of \(\mathrm{CO_2}\)?
+\sol POAC on C: each formula unit holds two C, all ending in \(\mathrm{CO_2}\), so
+\(n_{\mathrm{CO_2}} = 2\times0.50 = 1.0\ \mathrm{mol}\). No balancing is needed.
 \end{archetype}
 
-\begin{archetype}{Gas stoichiometry and eudiometry}\label{arch:basic-12}
+\begin{archetype}{Gas stoichiometry and eudiometry}\label{arch:basic-14}
+\tell Volumes of reacting gases, a contraction or expansion on reaction, or the volumes of oxygen used and
+\(\mathrm{CO_2}\) formed in burning a gaseous hydrocarbon.
+\method At the same \(T\) and \(p\) volume is proportional to moles (Avogadro), so the coefficients are volume
+ratios and you may reason in volumes directly; at STP convert with \(22.7\ \mathrm{L\,mol^{-1}}\). For a
+hydrocarbon, \(\mathrm{C_xH_y + (x + \tfrac{y}{4})O_2 \to x\,CO_2 + \tfrac{y}{2}H_2O}\); in eudiometry, track the
+change in total gas volume (water condenses on cooling, \(\mathrm{CO_2}\) is absorbed by KOH).
+\trap Counting liquid water as a gas volume after cooling, or forgetting that the gas that reacts is also removed
+from the total.
 
-\method At the same temperature and pressure, \textbf{volume is proportional to moles} (Avogadro), so for
-gases you may reason in volumes directly. In eudiometry, track the \emph{contraction} --- the change in
-total gas volume on reaction or on cooling (which condenses water). Combustion of \(\mathrm{C_xH_y}\):
-\(\mathrm{C_xH_y} + (x+\tfrac{y}{4})\mathrm{O_2} \to x\,\mathrm{CO_2} + \tfrac{y}{2}\mathrm{H_2O}\).
+\prob{NEET}\label{prob:basic-14-1} What volume of oxygen at STP is needed to burn \(8.0\ \mathrm{g}\) of methane
+completely?
+\sol \(n(\mathrm{CH_4}) = 8.0/16 = 0.50\ \mathrm{mol}\); \(\mathrm{CH_4 + 2O_2 \to CO_2 + 2H_2O}\) needs
+\(1.0\ \mathrm{mol}\) of \(\mathrm{O_2}\), that is \(22.7\ \mathrm{L}\).
 
-\prob{JEE Main}\label{prob:basic-12-1} \(0.5\ \mathrm{L}\) of \(\mathrm{CO_2}\) passed over red-hot coke
-(\(\mathrm{CO_2 + C \to 2CO}\)) expands to a total \(0.7\ \mathrm{L}\). Final composition? \sol Let
-\(x\ \mathrm L\) \(\mathrm{CO_2}\) react: it consumes \(x\) and makes \(2x\), so total
-\(= (0.5-x)+2x = 0.5+x = 0.7 \Rightarrow x = 0.2\). Hence \(\mathrm{CO_2}\) left \(= 0.3\ \mathrm L\)
-(\(300\ \mathrm{mL}\)) and \(\mathrm{CO}\) formed \(= 0.4\ \mathrm L\) (\(400\ \mathrm{mL}\)).
+\prob{JEE Main}\label{prob:basic-14-2} \(0.5\ \mathrm{L}\) of \(\mathrm{CO_2}\) passed over red-hot coke
+(\(\mathrm{CO_2 + C \to 2CO}\)) expands to a total of \(0.7\ \mathrm{L}\) at the same \(T\) and \(p\). Find the
+final composition.
+\sol If \(x\ \mathrm{L}\) of \(\mathrm{CO_2}\) reacts, it is replaced by \(2x\ \mathrm{L}\) of CO, so
+\((0.5 - x) + 2x = 0.5 + x = 0.7\), \(x = 0.2\). Final gas: \(0.3\ \mathrm{L}\) \(\mathrm{CO_2}\) and
+\(0.4\ \mathrm{L}\) CO.
 
-\prob{JEE}\label{prob:basic-12-2} \(10\ \mathrm{mL}\) of a gaseous hydrocarbon needs \(50\ \mathrm{mL}\)
-\(\mathrm{O_2}\) for complete combustion and yields \(30\ \mathrm{mL}\) \(\mathrm{CO_2}\) (all at the same
-T, P). Identify it. \sol Volumes are mole ratios: \(x = \mathrm{CO_2}/\text{HC} = 30/10 = 3\).
-\(\mathrm{O_2}/\text{HC} = 50/10 = 5 = x + y/4 = 3 + y/4 \Rightarrow y = 8\). The hydrocarbon is
-\(\mathrm{C_3H_8}\) (propane).
-
+\prob{JEE Main}\label{prob:basic-14-3} \(10\ \mathrm{mL}\) of a gaseous hydrocarbon needs \(50\ \mathrm{mL}\) of
+\(\mathrm{O_2}\) for complete combustion and gives \(30\ \mathrm{mL}\) of \(\mathrm{CO_2}\), all at the same
+\(T\) and \(p\). Identify it.
+\sol Volume ratios are mole ratios: \(x = 30/10 = 3\); \(x + y/4 = 50/10 = 5\), so \(y = 8\). The hydrocarbon
+is \(\mathrm{C_3H_8}\), propane.
 \end{archetype}
 
-\begin{archetype}{Successive reactions and overall yield}\label{arch:basic-13}
+\begin{archetype}{Successive reactions and overall yield}\label{arch:basic-15}
+\tell A product is made in several steps, each with its own percentage yield.
+\method The overall yield is the product of the fractional step yields. Follow the moles step by step
+(each step's product is the next step's reactant), or to find the starting amount needed for a target, divide
+by the overall fractional yield.
+\trap Adding or averaging the step yields instead of multiplying them.
 
-\method In a chain of steps, the overall yield is the \emph{product} of the fractional step yields; to
-obtain a target amount, divide by that product to find the reactant needed.
+\prob{NEET}\label{prob:basic-15-1} A three-step synthesis has step yields of \(90\%\), \(80\%\) and \(50\%\).
+Overall yield?
+\sol \(0.90\times0.80\times0.50 = 0.36 = 36\%\).
 
-\prob{JEE}\label{prob:basic-13-1} A three-step synthesis has step yields \(90\%,\ 80\%,\ 50\%\). Overall
-yield? \sol \(0.90\times0.80\times0.50 = 0.36 = 36\%\).
+\prob{NEET}\label{prob:basic-15-2} How many moles of A are needed to make \(1\ \mathrm{mol}\) of D if the overall
+\(\mathrm{A \to D}\) yield (one D per A) is \(25\%\)?
+\sol \(1/0.25 = 4\ \mathrm{mol}\).
 
-\prob{JEE Main}\label{prob:basic-13-2} Mass of \(\mathrm{Ca(OH)_2}\) from \(100\ \mathrm{g}\)
-\(\mathrm{CaCO_3}\) via \(\mathrm{CaCO_3\to CaO\to Ca(OH)_2}\) at \(80\%\) then \(90\%\) yield? \sol
-\(1\ \mathrm{mol}\ \mathrm{CaCO_3}\to0.8\ \mathrm{mol}\ \mathrm{CaO}\to0.72\ \mathrm{mol}\ \mathrm{Ca(OH)_2}\times74 = 53.3\ \mathrm g\).
-
-\prob{JEE}\label{prob:basic-13-3} How many moles of A are needed to make \(1\ \mathrm{mol}\) of D if the
-overall \(\mathrm{A\to D}\) yield is \(25\%\)? \sol \(1/0.25 = 4\ \mathrm{mol}\).
-
+\prob{JEE Main}\label{prob:basic-15-3} What mass of \(\mathrm{Ca(OH)_2}\) is obtained from \(100\ \mathrm{g}\) of
+\(\mathrm{CaCO_3}\) by \(\mathrm{CaCO_3 \to CaO \to Ca(OH)_2}\) with step yields of \(80\%\) and \(90\%\)?
+\sol \(1.00\ \mathrm{mol}\) \(\mathrm{CaCO_3} \to 0.80\ \mathrm{mol}\) CaO \(\to 0.72\ \mathrm{mol}\)
+\(\mathrm{Ca(OH)_2}\), that is \(0.72\times74 = 53.3\ \mathrm{g}\).
 \end{archetype}
 
-\begin{archetype}{Metal plus acid: equivalents and gas volume}\label{arch:basic-14}
+\begin{archetype}{Metal and acid: equivalents and hydrogen volume}\label{arch:basic-16}
+\tell A metal reacts with an acid; the mass of metal and the volume (or moles) of hydrogen are linked, and one of
+them, the equivalent mass or the atomic mass is asked.
+\method Equivalents of metal \(=\) equivalents of hydrogen. One mole of \(\mathrm{H_2}\) is two equivalents (the
+equivalent mass of hydrogen is \(1.008\ \mathrm{g}\)), and one mole of \(\mathrm{H_2}\) occupies
+\(22.7\ \mathrm{L}\) at STP, so one equivalent of hydrogen is \(11.35\ \mathrm{L}\) at STP. With the valency
+known, atomic mass \(=\) valency \(\times\) equivalent mass.
+\trap Treating one mole of \(\mathrm{H_2}\) as one equivalent, or using \(22.4\ \mathrm{L}\) when the problem's STP
+is \(1\ \mathrm{bar}\).
 
-\method A metal displacing hydrogen reacts equivalent-for-equivalent: (equivalents of metal) \(=\)
-(equivalents of \(\mathrm{H_2}\)). With \(\mathrm{H_2}\)'s equivalent mass \(1\) (\(2\ \mathrm g\) \(=2\)
-equivalents), the gas volume or the metal's equivalent mass follows.
+\prob{NEET}\label{prob:basic-16-1} Moles of \(\mathrm{H_2}\) formed when \(0.24\ \mathrm{g}\) of Mg (equivalent
+mass \(12\)) reacts with excess acid?
+\sol Equivalents of Mg \(= 0.24/12 = 0.020 =\) equivalents of \(\mathrm{H_2}\); moles of \(\mathrm{H_2}\)
+\(= 0.020/2 = 0.010\).
 
-\prob{NEET}\label{prob:basic-14-1} Moles of \(\mathrm{H_2}\) when \(0.24\ \mathrm{g}\) of Mg (equivalent
-mass \(12\)) reacts with excess acid? \sol Equivalents of Mg \(= 0.24/12 = 0.02 =\) equivalents of
-\(\mathrm{H_2}\); moles \(\mathrm{H_2} = 0.02/2 = 0.01\).
+\prob{JEE Main}\label{prob:basic-16-2} \(0.65\ \mathrm{g}\) of a metal liberates \(227\ \mathrm{mL}\) of
+\(\mathrm{H_2}\) at STP (\(22.7\ \mathrm{L\,mol^{-1}}\)) from excess acid. Its equivalent mass?
+\sol \(n(\mathrm{H_2}) = 0.227/22.7 = 0.0100\ \mathrm{mol} = 0.0200\) equivalents; equivalent mass
+\(= 0.65/0.0200 = 32.5\) (zinc, which is divalent: \(2\times32.5 = 65\)).
 
-\prob{JEE}\label{prob:basic-14-2} \(0.65\ \mathrm{g}\) of a metal liberates \(0.56\ \mathrm{L}\) of
-\(\mathrm{H_2}\) at STP (\(22.4\ \mathrm{L\,mol^{-1}}\)). Equivalent mass? \sol
-\(n_{\mathrm{H_2}} = 0.56/22.4 = 0.025\); equivalents \(= 0.05\); equivalent mass \(= 0.65/0.05 = 13\).
-
-\prob{JEE Main}\label{prob:basic-14-3} A divalent metal M (\(\mathrm{M+2HCl\to MCl_2+H_2}\));
-\(0.60\ \mathrm{g}\) gives \(0.005\ \mathrm{mol}\) \(\mathrm{H_2}\). Atomic mass? \sol
-\(n_{\mathrm M} = n_{\mathrm{H_2}} = 0.005\); atomic mass \(= 0.60/0.005 = 120\).
-
+\prob{JEE Main}\label{prob:basic-16-3} A divalent metal M reacts as \(\mathrm{M + 2HCl \to MCl_2 + H_2}\);
+\(0.60\ \mathrm{g}\) of it gives \(0.0050\ \mathrm{mol}\) of \(\mathrm{H_2}\). Its atomic mass?
+\sol \(n(\mathrm{M}) = n(\mathrm{H_2}) = 0.0050\ \mathrm{mol}\); atomic mass \(= 0.60/0.0050 = 120\).
 \end{archetype}
 
 \subsection*{Expressing Concentration}
 
-\begin{archetype}{Concentration terms and their interconversion}\label{arch:basic-15}
+\begin{archetype}{Mass percentage, mole fraction and molarity}\label{arch:basic-17}
+\tell A concentration in one unit (mass percentage, mole fraction, molality) and the question asks for another,
+usually with a density given.
+\method Choose a convenient basis: \(100\ \mathrm{g}\) of solution for a mass percentage, \(1\ \mathrm{mol}\) in
+total for a mole fraction, \(1\ \mathrm{kg}\) of solvent for a molality, \(1\ \mathrm{L}\) of solution for a
+molarity. Work out the moles and masses of solute and solvent in that basis, then form the required ratio. From
+a mass percentage \(y\) and density \(d\) (\(\mathrm{g\,mL^{-1}}\)), \(c = 10yd/M\).
+\trap Dividing by the mass of solution where the definition needs the mass of solvent, or the reverse.
 
-\method Keep the definitions distinct --- molarity per \emph{litre of solution}, molality per \emph{kg of
-solvent}, mole fraction per \emph{total moles}. The bridge is \textbf{density}: from molarity to molality,
-take \(1\ \mathrm L\) of solution, find its mass (\(1000\times d\)), subtract the solute mass to get solvent
-mass, and re-divide. From \textbf{mass \% and density} to molarity:
-\(M = \dfrac{10\,(\%\text{ w/w})\,d}{M_{\text{molar}}}\).
+\prob{NEET}\label{prob:basic-17-1} The mole fraction of ethanol in an aqueous solution is \(0.25\). Its molality?
+\sol In \(1\ \mathrm{mol}\) of solution: ethanol \(0.25\ \mathrm{mol}\), water \(0.75\ \mathrm{mol} =
+13.5\ \mathrm{g} = 0.0135\ \mathrm{kg}\); \(m = 0.25/0.0135 = 18.5\ \mathrm{mol\,kg^{-1}}\).
 
-\prob{JEE Main}\label{prob:basic-15-1} A \(3\ \mathrm{M}\) \(\mathrm{NaCl}\) solution has density
-\(1.252\ \mathrm{g\,mL^{-1}}\) (\(M_{\mathrm{NaCl}} = 58.5\)). Molality? \sol In \(1\ \mathrm L\): mass
-\(= 1252\ \mathrm g\); \(\mathrm{NaCl} = 3\times58.5 = 175.5\ \mathrm g\); water
-\(= 1076.5\ \mathrm g = 1.0765\ \mathrm{kg}\); \(m = 3/1.0765 = \mathbf{2.79\ mol\,kg^{-1}}\).
+\prob{JEE Main}\label{prob:basic-17-2} Concentrated nitric acid is \(63\%\) \(\mathrm{HNO_3}\) by mass with density
+\(1.4\ \mathrm{g\,mL^{-1}}\) (\(M = 63\)). Its molarity?
+\sol \(c = 10(63)(1.4)/63 = 14\ \mathrm{M}\).
 
-\prob{JEE}\label{prob:basic-15-2} Concentrated \(\mathrm{HNO_3}\) is \(63\%\) by mass with density
-\(1.4\ \mathrm{g\,mL^{-1}}\) (\(M = 63\)). Molarity? \sol \(M = \dfrac{10(63)(1.4)}{63} = \mathbf{14\ M}\).
-
-\prob{NEET}\label{prob:basic-15-3} The mole fraction of ethanol in an aqueous solution is \(0.25\). Its
-molality? \sol Per \(1\ \mathrm{mol}\) total: ethanol \(0.25\ \mathrm{mol}\), water
-\(0.75\ \mathrm{mol} = 13.5\ \mathrm g = 0.0135\ \mathrm{kg}\);
-\(m = 0.25/0.0135 = \mathbf{18.5\ mol\,kg^{-1}}\).
-
+\prob{JEE Main}\label{prob:basic-17-3} Mass percentage of NaOH (\(M = 40\)) in a \(2.0\ \mathrm{mol\,kg^{-1}}\)
+aqueous solution?
+\sol \(1\ \mathrm{kg}\) of water holds \(2.0\ \mathrm{mol} = 80\ \mathrm{g}\) of NaOH, so
+\(80/(1000 + 80)\times100 = 7.4\%\).
 \end{archetype}
 
-\begin{archetype}{Hardness of water}\label{arch:basic-16}
+\begin{archetype}{Molarity to molality through density}\label{arch:basic-18}
+\tell A molarity and a density are given and the molality is asked, or the reverse.
+\method Take \(1\ \mathrm{L}\) of solution: its mass is \(1000d\) g, of which \(cM\) g is solute, so the solvent is
+\((1000d - cM)\) g and \(m = 1000c/(1000d - cM)\). For the reverse, take \(1\ \mathrm{kg}\) of solvent, add the
+solute mass, and divide the total mass by the density to get the volume.
+\trap Taking the mass of the solution, \(1000d\), as the mass of solvent.
 
-\method Hardness is expressed as an equivalent mass of \(\mathrm{CaCO_3}\) (\(M=100\)) per \(10^6\) parts of
-water (ppm \(=\) mg per litre). Convert the hardness-causing salt to moles, then to grams of
+\prob{NEET}\label{prob:basic-18-1} Why are the molarity and molality of a \emph{dilute} aqueous solution nearly
+equal?
+\sol The solute is a tiny part of the mass and \(d \approx 1\ \mathrm{g\,mL^{-1}}\), so one litre of solution
+contains very nearly \(1\ \mathrm{kg}\) of water: \(1000d - cM \approx 1000\) and \(m \approx c\).
+
+\prob{JEE Main}\label{prob:basic-18-2} Molality of a \(1.00\ \mathrm{M}\) solution of a solute of molar mass
+\(40\ \mathrm{g\,mol^{-1}}\) whose density is \(1.04\ \mathrm{g\,mL^{-1}}\)?
+\sol \(m = 1000(1.00)/(1040 - 40) = 1.00\ \mathrm{mol\,kg^{-1}}\).
+
+\prob{JEE Main}\label{prob:basic-18-3} A \(1.00\ \mathrm{M}\) \(\mathrm{H_2SO_4}\) solution (\(M = 98\)) has density
+\(1.06\ \mathrm{g\,mL^{-1}}\). Its molality?
+\sol \(m = 1000/(1060 - 98) = 1.04\ \mathrm{mol\,kg^{-1}}\).
+
+\prob{JEE Main}\label{prob:basic-18-4} A \(3.00\ \mathrm{M}\) NaCl solution has density \(1.252\ \mathrm{g\,mL^{-1}}\)
+(\(M = 58.5\)). Its molality?
+\sol In \(1\ \mathrm{L}\): mass \(1252\ \mathrm{g}\), NaCl \(3.00\times58.5 = 175.5\ \mathrm{g}\), water
+\(1076.5\ \mathrm{g}\); \(m = 3.00/1.0765 = 2.79\ \mathrm{mol\,kg^{-1}}\).
+\end{archetype}
+
+\begin{archetype}{Dilution and mixing}\label{arch:basic-19}
+\tell A solution is diluted with water, or two solutions of the same solute are mixed; find a volume or the final
+concentration.
+\method Moles of solute are conserved: on dilution \(c_1V_1 = c_2V_2\); on mixing,
+\(c_\text{mix} = (c_1V_1 + c_2V_2)/(V_1 + V_2)\), assuming the volumes add (a good approximation for dilute
+aqueous solutions).
+\trap Giving \(V_2\) as the volume of water to add (it is the final volume; the water added is \(V_2 - V_1\)), or
+averaging the two concentrations without weighting by volume.
+
+\prob{NEET}\label{prob:basic-19-1} What volume of water must be added to \(200\ \mathrm{mL}\) of
+\(0.50\ \mathrm{M}\) NaOH to make it \(0.20\ \mathrm{M}\)?
+\sol \(V_2 = 0.50\times200/0.20 = 500\ \mathrm{mL}\); water to add \(= 500 - 200 = 300\ \mathrm{mL}\).
+
+\prob{JEE Main}\label{prob:basic-19-2} \(100\ \mathrm{mL}\) of \(0.30\ \mathrm{M}\) HCl is mixed with
+\(200\ \mathrm{mL}\) of \(0.60\ \mathrm{M}\) HCl. Molarity of the mixture?
+\sol Moles: \(0.030 + 0.120 = 0.150\) in \(0.300\ \mathrm{L}\), so \(0.50\ \mathrm{M}\) (not the simple average,
+\(0.45\ \mathrm{M}\)).
+\end{archetype}
+
+\begin{archetype}{Hardness of water}\label{arch:basic-20}
+\tell The amount of a calcium or magnesium salt in water, and the hardness in ppm (or the reverse).
+\method Hardness is expressed as the mass of \(\mathrm{CaCO_3}\) (\(M = 100\)) that would contain the same number of
+moles of \(\mathrm{Ca^{2+}}\) or \(\mathrm{Mg^{2+}}\), per \(10^6\) parts of water by mass. For dilute solutions
+\(1\ \mathrm{ppm} = 1\ \mathrm{mg\,L^{-1}}\). Convert the salt to moles of \(\mathrm{M^{2+}}\), then to grams of
 \(\mathrm{CaCO_3}\).
+\trap Quoting the mass of the actual salt (\(\mathrm{MgSO_4}\), say) instead of its \(\mathrm{CaCO_3}\) equivalent.
 
-\prob{NEET}\label{prob:basic-16-1} Hardness (ppm) of water that is \(10^{-3}\ \mathrm{M}\) in
-\(\mathrm{CaSO_4}\)? \sol
-\(10^{-3}\ \mathrm{mol\,L^{-1}}\times100\ \mathrm{g\,mol^{-1}} = 0.1\ \mathrm{g\,L^{-1}} = 100\ \mathrm{mg\,L^{-1}} = 100\ \mathrm{ppm}\).
+\prob{NEET}\label{prob:basic-20-1} Hardness, in ppm, of water that is \(1.0\times10^{-3}\ \mathrm{M}\) in
+\(\mathrm{CaSO_4}\)?
+\sol \(1.0\times10^{-3}\ \mathrm{mol\,L^{-1}}\times100\ \mathrm{g\,mol^{-1}} = 0.10\ \mathrm{g\,L^{-1}} =
+100\ \mathrm{mg\,L^{-1}} = 100\ \mathrm{ppm}\).
 
-\prob{JEE}\label{prob:basic-16-2} \(10^{6}\ \mathrm{g}\) of water contains \(20\ \mathrm{g}\) of
-\(\mathrm{MgSO_4}\) (\(M=120\)). Hardness in ppm? \sol \(n = 20/120 = 0.167\ \mathrm{mol}\); as
-\(\mathrm{CaCO_3}\): \(0.167\times100 = 16.7\ \mathrm{g}\) per
-\(10^6\ \mathrm g\Rightarrow 16.7\ \mathrm{ppm}\).
+\prob{NEET}\label{prob:basic-20-2} Water of hardness \(200\ \mathrm{ppm}\) (as \(\mathrm{CaCO_3}\)) has what molarity
+of \(\mathrm{Ca^{2+}}\)?
+\sol \(200\ \mathrm{ppm} = 0.200\ \mathrm{g\,L^{-1}}\) of \(\mathrm{CaCO_3}\) \(= 0.200/100 = 2.0\times10^{-3}\ \mathrm{M}\).
 
-\prob{NEET}\label{prob:basic-16-3} A water sample of hardness \(200\ \mathrm{ppm}\) (as \(\mathrm{CaCO_3}\))
-is what molarity in \(\mathrm{Ca^{2+}}\)? \sol
-\(200\ \mathrm{ppm} = 0.2\ \mathrm{g\,L^{-1}} = 0.2/100 = 2\times10^{-3}\ \mathrm{mol\,L^{-1}}\).
-
+\prob{JEE Main}\label{prob:basic-20-3} \(10^6\ \mathrm{g}\) of water contains \(20\ \mathrm{g}\) of
+\(\mathrm{MgSO_4}\) (\(M = 120\)). Its hardness in ppm?
+\sol \(n = 20/120 = 0.167\ \mathrm{mol}\) of \(\mathrm{Mg^{2+}}\), equivalent to \(0.167\times100 = 16.7\ \mathrm{g}\)
+of \(\mathrm{CaCO_3}\) per \(10^6\ \mathrm{g}\): \(16.7\ \mathrm{ppm}\).
 \end{archetype}
 
-\begin{archetype}{Molarity, molality, and density interconversion}\label{arch:basic-17}
+\subsection*{The Equivalent Concept}
 
-\method Molarity is per litre of \emph{solution}, molality per kilogram of \emph{solvent} --- density
-bridges them. Deriving it once beats memorising: take \(1\ \mathrm{L}\) of solution (mass \(1000d\) g,
-containing \(M\) mol \(=\) \(M\,M_w\) g of solute), so the solvent mass is \((1000d - M M_w)\) g and \[
-m = \frac{1000\,M}{1000d - M\,M_w}.
-\]
+\begin{archetype}{Equivalent masses}\label{arch:basic-21}
+\tell ``Equivalent mass (weight) of \ldots'' or ``number of gram-equivalents in \ldots'', with or without the
+reaction stated.
+\method \(E = M/n\text{-factor}\), where the n-factor is the \(\mathrm{H^+}\), \(\mathrm{OH^-}\), charge or electrons
+exchanged per formula unit in the reaction concerned; equivalents \(= m/E\). For a redox agent, n-factor \(=\)
+(change in oxidation number per atom) \(\times\) (number of such atoms per formula unit).
+\trap Quoting a memorised value (\(31.6\) for \(\mathrm{KMnO_4}\)) when the medium is neutral or basic, or forgetting
+that \(\mathrm{Cr_2O_7^{2-}}\) has two chromium atoms.
 
-\prob{JEE Main}\label{prob:basic-17-1} Molality of a \(1\ \mathrm{M}\) solution of a solute (\(M_w = 40\))
-of density \(1.04\ \mathrm{g\,mL^{-1}}\)? \sol \(m = 1000(1)/(1040 - 40) = 1.00\ \mathrm{mol\,kg^{-1}}\).
+\prob{NEET}\label{prob:basic-21-1} Number of gram-equivalents in \(0.63\ \mathrm{g}\) of oxalic acid,
+\(\mathrm{H_2C_2O_4}\) (\(M = 90\), n-factor \(2\))?
+\sol \(E = 90/2 = 45\); equivalents \(= 0.63/45 = 0.014\).
 
-\prob{JEE}\label{prob:basic-17-2} A \(1\ \mathrm{M}\) \(\mathrm{H_2SO_4}\) solution (\(M_w = 98\)) has
-density \(1.06\ \mathrm{g\,mL^{-1}}\). Its molality? \sol
-\(m = 1000/(1060 - 98) = 1.04\ \mathrm{mol\,kg^{-1}}\).
+\prob{JEE Main}\label{prob:basic-21-2} Equivalent mass of \(\mathrm{K_2Cr_2O_7}\) (\(M = 294\)) as an oxidant in
+acid?
+\sol Each Cr falls from \(+6\) to \(+3\), and there are two Cr, so n-factor \(= 6\) and \(E = 294/6 = 49\).
 
-\prob{NEET}\label{prob:basic-17-3} For a \emph{dilute} aqueous solution, why are molarity and molality
-nearly equal? \sol The solvent is almost all the mass and \(d \approx 1\), so \(1000d - MM_w \approx 1000\),
-giving \(m \approx M\).
-
+\prob{JEE Main}\label{prob:basic-21-3} Equivalent mass of \(\mathrm{KMnO_4}\) (\(M = 158\)) in acidic, neutral and
+strongly basic media?
+\sol Acidic, n-factor \(5\): \(31.6\); neutral, \(3\): \(52.7\); strongly basic, \(1\): \(158\).
 \end{archetype}
 
-\subsection*{The Equivalent Concept and Redox Stoichiometry}
+\begin{archetype}{Titration by equivalents: direct, back and Kjeldahl}\label{arch:basic-22}
+\tell Volumes and concentrations at an end point (direct titration); a known excess of reagent with the excess
+titrated (back-titration); or ammonia from an organic compound absorbed in acid (Kjeldahl).
+\method Equivalents react one to one, so \(N_1V_1 = N_2V_2\), and in milli-units meq \(= N\times V(\mathrm{mL})\).
+In a back-titration, the analyte's equivalents \(=\) equivalents added \(-\) equivalents back-titrated. In
+Kjeldahl's method, the meq of acid used by the ammonia equal the mmol of nitrogen (\(\mathrm{NH_3}\) takes one
+\(\mathrm{H^+}\)).
+\trap Equating moles (\(c_1V_1 = c_2V_2\)) when the n-factors differ.
 
-\begin{archetype}{The equivalent method: titrations, Kjeldahl, back-titration}\label{arch:basic-18}
+\prob{JEE Main}\label{prob:basic-22-1} \(20\ \mathrm{mL}\) of \(0.10\ \mathrm{M}\) \(\mathrm{KMnO_4}\) exactly
+oxidises the \(\mathrm{Fe^{2+}}\) in an acidified solution. Moles of \(\mathrm{Fe^{2+}}\)?
+\sol In acid \(\mathrm{MnO_4^-}\) has n-factor \(5\) and \(\mathrm{Fe^{2+} \to Fe^{3+}}\) has \(1\). Equivalents:
+\(5\times(0.10\times0.020) = 1\times n(\mathrm{Fe^{2+}})\), so \(n(\mathrm{Fe^{2+}}) = 0.010\ \mathrm{mol}\).
 
-\method Equivalents react one-to-one, so \(N_1V_1 = N_2V_2\) and, in milli-units,
-\(\text{meq} = N\times V(\mathrm{mL})\). This bypasses the balanced equation entirely --- invaluable for
-redox and for indirect determinations. In a \textbf{back-titration}, the analyte's equivalents equal
-(equivalents added) minus (equivalents back-titrated). In \textbf{Kjeldahl's method}, the meq of acid that
-absorbed the ammonia equals the meq of nitrogen, and each such meq is \(\tfrac{1}{1000}\ \mathrm{mol}\) of
-N.
+\prob{JEE Main}\label{prob:basic-22-2} The ammonia from \(0.50\ \mathrm{g}\) of an organic compound is absorbed in
+\(50\ \mathrm{mL}\) of \(0.50\ \mathrm{N}\) \(\mathrm{H_2SO_4}\); the excess acid needs \(20\ \mathrm{mL}\) of
+\(0.50\ \mathrm{N}\) NaOH. Percentage of N?
+\sol Acid taken \(25\ \mathrm{meq}\); left over \(10\ \mathrm{meq}\); used by \(\mathrm{NH_3}\) \(15\ \mathrm{meq}\),
+that is \(15\ \mathrm{mmol}\) of N. Mass of N \(= 0.015\times14 = 0.21\ \mathrm{g}\);
+\(\%\mathrm{N} = 0.21/0.50\times100 = 42\%\).
 
-\prob{JEE Advanced}\label{prob:basic-18-1} In weakly basic solution, \(\mathrm{KMnO_4}\) oxidises
-\(\mathrm{KI}\). How many moles of \(\mathrm{I_2}\) are released per \(4\ \mathrm{mol}\)
-\(\mathrm{KMnO_4}\)? \sol In weakly basic medium \(\mathrm{MnO_4^-\to MnO_2}\) (\(n=3\));
-\(\mathrm{I^-\to \tfrac12 I_2}\) (\(n=1\)). Electrons gained \(= 4\times3 = 12\ \mathrm{mol}\); electrons
-lost \(= 12\ \mathrm{mol}\) from \(12\ \mathrm{mol}\) \(\mathrm{I^-} \to 6\ \mathrm{mol}\) \(\mathrm{I_2}\).
-Answer: \(\mathbf{6}\).
-
-\prob{JEE}\label{prob:basic-18-2} The ammonia from \(0.50\ \mathrm{g}\) of an organic compound is absorbed
-in \(50\ \mathrm{mL}\) of \(0.5\ \mathrm{N}\) \(\mathrm{H_2SO_4}\); the excess acid needs
-\(20\ \mathrm{mL}\) of \(0.5\ \mathrm{N}\) \(\mathrm{NaOH}\). Percentage of N? \sol meq acid \(= 25\); meq
-back-titrated \(= 10\); meq N \(= 15 \to 0.015\ \mathrm{mol}\);
-\(m_{\mathrm N} = 0.015\times14 = 0.21\ \mathrm g\); \(\%\mathrm N = 0.21/0.50\times100 = \mathbf{42\%}\).
-
-\prob{JEE Main}\label{prob:basic-18-3} \(20\ \mathrm{mL}\) of \(0.1\ \mathrm{M}\) \(\mathrm{KMnO_4}\)
-exactly titrates acidified \(\mathrm{FeSO_4}\). Moles of \(\mathrm{Fe^{2+}}\)? \sol Equivalents equate:
-\(5(0.1\times0.02) = 1\times n_{\mathrm{Fe}} \Rightarrow n_{\mathrm{Fe}} = \mathbf{0.01\ mol}\) (here
-\(\mathrm{MnO_4^-}\) has \(n=5\) in acid).
-
+\prob{JEE Advanced}\label{prob:basic-22-3} In acidic solution \(\mathrm{KMnO_4}\) oxidises iodide to iodine; in
+neutral or faintly alkaline solution it oxidises iodide to iodate, \(\mathrm{IO_3^-}\), and is itself reduced to
+\(\mathrm{MnO_2}\). How many moles of (a) \(\mathrm{I_2}\) in acid, (b) \(\mathrm{IO_3^-}\) in faintly alkaline
+solution are formed per \(4\ \mathrm{mol}\) of \(\mathrm{KMnO_4}\)?
+\sol (a) \(\mathrm{MnO_4^- \to Mn^{2+}}\), n-factor \(5\): \(20\ \mathrm{mol}\) of electrons; \(\mathrm{2I^- \to I_2}\)
+takes \(2\) electrons per \(\mathrm{I_2}\), so \(10\ \mathrm{mol}\) of \(\mathrm{I_2}\). (b)
+\(\mathrm{MnO_4^- \to MnO_2}\), n-factor \(3\): \(12\ \mathrm{mol}\) of electrons; \(\mathrm{I^- \to IO_3^-}\) raises
+iodine from \(-1\) to \(+5\), \(6\) electrons each, so \(12/6 = 2\ \mathrm{mol}\) of \(\mathrm{IO_3^-}\). The same
+oxidant gives products in the ratio \(10:2\) because both n-factors change with the medium.
 \end{archetype}
 
-\begin{archetype}{Oleum --- the examiner's favourite trap}\label{arch:basic-19}
+\begin{archetype}{Oleum}\label{arch:basic-23}
+\tell An oleum (fuming sulphuric acid, \(\mathrm{H_2SO_4}\) containing free \(\mathrm{SO_3}\)) labelled
+``\(x\%\)'', with \(x > 100\); find the free \(\mathrm{SO_3}\), or the label from the composition.
+\method ``\(x\%\) oleum'' means that \(100\ \mathrm{g}\) of it gives \(x\ \mathrm{g}\) of \(\mathrm{H_2SO_4}\) when
+just enough water is added. The extra \((x - 100)\ \mathrm{g}\) is water taken up by the free \(\mathrm{SO_3}\):
+\(\mathrm{SO_3 + H_2O \to H_2SO_4}\), so \(80\ \mathrm{g}\) of \(\mathrm{SO_3}\) takes up \(18\ \mathrm{g}\) of water.
+\trap Reading ``\(109\%\)'' as \(9\%\) free \(\mathrm{SO_3}\): the \(9\ \mathrm{g}\) is the water, not the
+\(\mathrm{SO_3}\).
 
-\method ``\(x\%\) oleum'' means \(100\ \mathrm g\) of the oleum, on adding water, yields \(x\ \mathrm g\) of
-\(\mathrm{H_2SO_4}\) (so \(x>100\)). The extra mass is the water that adds across the free
-\(\mathrm{SO_3}\): \(\mathrm{SO_3 + H_2O \to H_2SO_4}\), i.e.~\(80\ \mathrm g\) \(\mathrm{SO_3}\) takes up
-\(18\ \mathrm g\) water.
+\prob{JEE Main}\label{prob:basic-23-1} Percentage of free \(\mathrm{SO_3}\) in \(109\%\) oleum?
+\sol \(100\ \mathrm{g}\) of oleum takes up \(9\ \mathrm{g}\) of water, which reacts with
+\(\tfrac{80}{18}\times9 = 40\ \mathrm{g}\) of \(\mathrm{SO_3}\). Free \(\mathrm{SO_3} = 40\%\) (the other
+\(60\ \mathrm{g}\) is \(\mathrm{H_2SO_4}\)).
 
-\prob{JEE Main}\label{prob:basic-19-1} Percentage of free \(\mathrm{SO_3}\) in a sample of \(109\%\) oleum?
-\sol \(100\ \mathrm g\) oleum \(\to 109\ \mathrm g\) \(\mathrm{H_2SO_4}\); the gain of \(9\ \mathrm g\) is
-water added, so \(\mathrm{SO_3} = \tfrac{80}{18}\times9 = 40\ \mathrm g\). Free
-\(\mathrm{SO_3} = \mathbf{40\%}\) (the rest, \(60\ \mathrm g\), being \(\mathrm{H_2SO_4}\)).
-
+\prob{JEE Main}\label{prob:basic-23-2} An oleum contains \(20\%\) free \(\mathrm{SO_3}\) by mass. How is it labelled?
+\sol \(20\ \mathrm{g}\) of \(\mathrm{SO_3}\) takes up \(20\times18/80 = 4.5\ \mathrm{g}\) of water, so
+\(100\ \mathrm{g}\) gives \(104.5\ \mathrm{g}\) of \(\mathrm{H_2SO_4}\): \(104.5\%\) oleum.
 \end{archetype}
 
-\begin{archetype}{Water of crystallisation (hydrates)}\label{arch:basic-20}
+\begin{archetype}{Water of crystallisation}\label{arch:basic-24}
+\tell A hydrate, \(\mathrm{salt\cdot}x\mathrm{H_2O}\), with a mass lost on heating, a mass of anhydrous salt, or a
+percentage of water.
+\method Find the moles of anhydrous salt and of water separately; \(x = n_\text{water}/n_\text{salt}\). From a
+percentage of water, solve \(\dfrac{18x}{M_\text{salt} + 18x} = \dfrac{\%\,\text{water}}{100}\).
+\trap Using the molar mass of the hydrate where that of the anhydrous salt is needed.
 
-\method In \(\mathrm{salt}\cdot x\mathrm{H_2O}\), find moles of anhydrous salt and moles of water
-separately, then \(x = \dfrac{n_{\text{water}}}{n_{\text{salt}}}\). From a percentage-water figure, solve
-\(\dfrac{18x}{M_{\text{salt}}+18x} = \%\text{water}\).
+\prob{NEET}\label{prob:basic-24-1} Percentage of water in \(\mathrm{CuSO_4\cdot5H_2O}\) (\(M = 250\))?
+\sol \(5\times18/250\times100 = 36\%\).
 
-\prob{JEE Main}\label{prob:basic-20-1} \(2.86\ \mathrm{g}\) of \(\mathrm{Na_2CO_3}\cdot x\mathrm{H_2O}\)
-contains \(1.06\ \mathrm{g}\) of \(\mathrm{Na_2CO_3}\). Find \(x\). \sol
-\(n_{\mathrm{Na_2CO_3}} = 1.06/106 = 0.01\); water \(= 1.80\ \mathrm g = 0.10\ \mathrm{mol}\);
-\(x = 0.10/0.01 = 10\).
+\prob{NEET}\label{prob:basic-24-2} A sample of \(\mathrm{MgSO_4\cdot}x\mathrm{H_2O}\) (\(M(\mathrm{MgSO_4}) = 120\))
+is \(51.2\%\) water by mass. Find \(x\).
+\sol \(18x = 0.512(120 + 18x)\), so \(8.784x = 61.44\) and \(x = 6.99 \approx 7\).
 
-\prob{NEET}\label{prob:basic-20-2} A sample of \(\mathrm{MgSO_4}\cdot x\mathrm{H_2O}\) is \(51.2\%\) water
-by mass. Find \(x\). \sol \(\dfrac{18x}{120+18x} = 0.512\Rightarrow 8.784x = 61.44\Rightarrow x \approx 7\).
-
-\prob{NEET}\label{prob:basic-20-3} Percentage of water in \(\mathrm{CuSO_4}\cdot5\mathrm{H_2O}\)? \sol
-\(\dfrac{90}{250}\times100 = 36\%\).
-
+\prob{JEE Main}\label{prob:basic-24-3} \(2.86\ \mathrm{g}\) of \(\mathrm{Na_2CO_3\cdot}x\mathrm{H_2O}\) contains
+\(1.06\ \mathrm{g}\) of \(\mathrm{Na_2CO_3}\) (\(M = 106\)). Find \(x\).
+\sol \(n(\mathrm{Na_2CO_3}) = 1.06/106 = 0.0100\ \mathrm{mol}\); water \(= 1.80\ \mathrm{g} = 0.100\ \mathrm{mol}\);
+\(x = 10\).
 \end{archetype}
 
-\begin{archetype}{Gravimetric estimation}\label{arch:basic-21}
+\begin{archetype}{Volume strength of hydrogen peroxide}\label{arch:basic-25}
+\tell Hydrogen peroxide described as ``\(x\) volume''; find its molarity, normality, strength in
+\(\mathrm{g\,L^{-1}}\) or the oxygen it releases.
+\method ``\(x\) volume'' means \(1\ \mathrm{mL}\) releases \(x\ \mathrm{mL}\) of \(\mathrm{O_2}\) at STP by
+\(\mathrm{2H_2O_2 \to 2H_2O + O_2}\). With \(V_\mathrm{m} = 22.7\ \mathrm{L\,mol^{-1}}\): molarity \(= x/11.35\),
+normality (redox n-factor \(2\)) \(= x/5.675\), strength \(= 34.0\times\) molarity \(\mathrm{g\,L^{-1}}\).
+\trap Using \(11.2\) and \(5.6\) (the \(22.4\ \mathrm{L}\) convention) when the problem's STP is \(1\ \mathrm{bar}\),
+or mixing the two in one problem.
 
-\method Estimation converts the target element quantitatively into a weighable precipitate (S as
-\(\mathrm{BaSO_4}\), a halogen as \(\mathrm{AgX}\), C as \(\mathrm{CO_2}\), H as \(\mathrm{H_2O}\)). Work
-backwards: moles of precipitate \(\to\) moles of target atom \(\to\) mass \(\to\) percentage.
+\prob{NEET}\label{prob:basic-25-1} Volume of \(\mathrm{O_2}\) at STP from \(100\ \mathrm{mL}\) of ``\(10\) volume''
+\(\mathrm{H_2O_2}\)?
+\sol \(100\times10 = 1000\ \mathrm{mL} = 1.0\ \mathrm{L}\), by the definition of volume strength.
 
-\prob{JEE}\label{prob:basic-21-1} \(0.50\ \mathrm{g}\) of a compound gives \(1.165\ \mathrm{g}\) of
-\(\mathrm{BaSO_4}\) (\(M=233\)). Percentage of sulphur? \sol \(n_{\mathrm{BaSO_4}} = 1.165/233 = 0.005\); S
-\(= 0.005\times32 = 0.16\ \mathrm g\); \(\%\mathrm S = 0.16/0.50\times100 = 32\%\).
+\prob{JEE Main}\label{prob:basic-25-2} Molarity and normality of ``\(22.7\) volume'' \(\mathrm{H_2O_2}\)?
+\sol \(c = 22.7/11.35 = 2.00\ \mathrm{M}\); \(N = 22.7/5.675 = 4.00\ \mathrm{N}\).
 
-\prob{JEE Main}\label{prob:basic-21-2} \(0.20\ \mathrm{g}\) of an organochlorine compound gives
-\(0.287\ \mathrm{g}\) \(\mathrm{AgCl}\) (\(M=143.5\)). Percentage of chlorine? \sol
-\(n = 0.287/143.5 = 0.002\); Cl \(= 0.002\times35.5 = 0.071\ \mathrm g\); \(\%\mathrm{Cl} = 35.5\%\).
-
-\prob{NEET}\label{prob:basic-21-3} \(0.30\ \mathrm{g}\) of a compound on combustion gives
-\(0.60\ \mathrm{g}\) \(\mathrm{CO_2}\) and \(0.18\ \mathrm{g}\) \(\mathrm{H_2O}\). \(\%\mathrm C\) and
-\(\%\mathrm H\)? \sol \(\mathrm C = \tfrac{12}{44}(0.60) = 0.164\to 54.5\%\);
-\(\mathrm H = \tfrac{2}{18}(0.18) = 0.02\to 6.67\%\).
-
-\end{archetype}
-
-\begin{archetype}{Volume strength of hydrogen peroxide}\label{arch:basic-22}
-
-\method ``\(x\) volume'' \(\mathrm{H_2O_2}\) releases \(x\ \mathrm{mL}\) of \(\mathrm{O_2}\) per mL of
-solution at STP. Normality \(= x/5.6\), molarity \(= x/11.2\), and strength
-\((\mathrm{g\,L^{-1}}) = \text{molarity}\times34\).
-
-\prob{JEE Main}\label{prob:basic-22-1} Normality and molarity of ``\(11.2\) volume'' \(\mathrm{H_2O_2}\)?
-\sol \(N = 11.2/5.6 = 2\ \mathrm{N}\); \(M = 11.2/11.2 = 1\ \mathrm{M}\).
-
-\prob{JEE}\label{prob:basic-22-2} Percentage strength (w/V) of ``\(20\) volume'' \(\mathrm{H_2O_2}\)? \sol
-\(M = 20/11.2 = 1.79\); strength \(= 1.79\times34 = 60.7\ \mathrm{g\,L^{-1}} = 6.07\%\).
-
-\prob{NEET}\label{prob:basic-22-3} Volume of \(\mathrm{O_2}\) (STP) from \(100\ \mathrm{mL}\) of ``\(10\)
-volume'' \(\mathrm{H_2O_2}\)? \sol \(100\times10 = 1000\ \mathrm{mL} = 1\ \mathrm{L}\).
-
-\end{archetype}
-
-\begin{archetype}{Equivalent masses in redox}\label{arch:basic-23}
-
-\method Equivalent mass \(= M/n\), where \(n\) is the electrons exchanged per formula unit --- and \(n\)
-depends on the \emph{reaction}, not the formula. Read the half-reaction first.
-
-\prob{JEE}\label{prob:basic-23-1} Equivalent mass of \(\mathrm{KMnO_4}\) (\(M=158\)) in acidic, neutral and
-strongly basic media? \sol Acidic \(n=5\to31.6\); neutral \(n=3\to52.7\); basic \(n=1\to158\).
-
-\prob{JEE Main}\label{prob:basic-23-2} Equivalent mass of \(\mathrm{K_2Cr_2O_7}\) (\(M=294\)) as an oxidant
-in acid? \sol \(\mathrm{Cr^{+6}\to Cr^{+3}}\), two Cr, \(n=6\Rightarrow 294/6 = 49\).
-
-\prob{NEET}\label{prob:basic-23-3} Number of gram-equivalents in \(0.63\ \mathrm{g}\) of oxalic acid
-\(\mathrm{H_2C_2O_4}\) (\(M=90\), \(n=2\))? \sol Equivalent mass \(= 45\); equivalents
-\(= 0.63/45 = 0.014\).
-
+\prob{JEE Main}\label{prob:basic-25-3} Percentage strength (w/V) of ``\(20\) volume'' \(\mathrm{H_2O_2}\)?
+\sol \(c = 20/11.35 = 1.76\ \mathrm{M}\); strength \(= 1.76\times34.0 = 59.9\ \mathrm{g\,L^{-1}}\), that is
+\(5.99\% \approx 6.0\%\) w/V.
 \end{archetype}
 
 \section{Practice Problems}\label{sec:basic-practice}
 
 \begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\item
-  Classify: (a) air, (b) brass, (c) distilled water, (d) sand in water.
-\item
-  How many significant figures in \(0.00450\)?
-\item
-  Average atomic mass of an element: \(60\%\) of mass \(10\) and \(40\%\) of mass \(11\).
-\item
-  Moles in \(8.0\ \mathrm{g}\) of \(\mathrm{O_2}\)?
-\item
-  Empirical formula of a compound \(80\%\) C, \(20\%\) H.
-\item
-  For \(\mathrm{N_2 + 3H_2 \to 2NH_3}\), how many moles of \(\mathrm{NH_3}\) from \(2\ \mathrm{mol}\)
-  \(\mathrm{N_2}\) (excess \(\mathrm{H_2}\))?
-\item
-  Limiting reactant: \(2\ \mathrm{mol}\) \(\mathrm{H_2}\) and \(2\ \mathrm{mol}\) \(\mathrm{O_2}\) in
-  \(2H_2 + O_2 \to 2H_2O\).
-\item
-  Molarity of \(0.5\ \mathrm{mol}\) solute in \(250\ \mathrm{mL}\)?
-\item
-  Percentage yield if actual \(= 18\ \mathrm{g}\), theoretical \(= 24\ \mathrm{g}\).
-\item
-  Why is molality temperature-independent but molarity not?
+\item Classify each as an element, a compound, a homogeneous mixture or a heterogeneous mixture: (a) air,
+  (b) brass, (c) distilled water, (d) sand in water, (e) graphite.
+\item How many significant figures are there in (a) \(0.00450\), (b) \(2.0300\), (c) \(6.022\times10^{23}\)?
+\item Express a density of \(2.5\ \mathrm{g\,cm^{-3}}\) in \(\mathrm{kg\,m^{-3}}\).
+\item An element is \(60\%\) of an isotope of mass \(10.0\ \mathrm{u}\) and \(40\%\) of one of mass
+  \(11.0\ \mathrm{u}\). Its average atomic mass?
+\item How many moles and how many molecules are there in \(8.0\ \mathrm{g}\) of \(\mathrm{O_2}\)?
+\item What volume does \(7.0\ \mathrm{g}\) of nitrogen gas occupy at STP?
+\item A hydrocarbon is \(80\%\) C and \(20\%\) H by mass, and its molar mass is \(30\ \mathrm{g\,mol^{-1}}\). Find its
+  empirical and molecular formulae.
+\item For \(\mathrm{N_2 + 3H_2 \to 2NH_3}\), how many moles of \(\mathrm{NH_3}\) form from \(2\ \mathrm{mol}\) of
+  \(\mathrm{N_2}\) with excess \(\mathrm{H_2}\)?
+\item \(2\ \mathrm{mol}\) of \(\mathrm{H_2}\) and \(2\ \mathrm{mol}\) of \(\mathrm{O_2}\) react to form water,
+  \(\mathrm{2H_2 + O_2 \to 2H_2O}\). Which is the limiting reactant, what mass of water forms, and how much of the
+  other reactant is left?
+\item Molarity of a solution containing \(0.50\ \mathrm{mol}\) of solute in \(250\ \mathrm{mL}\) of solution?
+\item The theoretical yield of a reaction is \(24\ \mathrm{g}\) and \(18\ \mathrm{g}\) is obtained. Percentage
+  yield?
+\item Why is molality independent of temperature while molarity is not?
+\item \(46\ \mathrm{g}\) of ethanol (\(M = 46\)) is dissolved in \(180\ \mathrm{g}\) of water. Find the mole
+  fraction of ethanol and the molality of the solution.
+\item What is the normality of \(0.10\ \mathrm{M}\) \(\mathrm{H_2SO_4}\), and what volume of \(0.10\ \mathrm{M}\)
+  NaOH neutralises \(25\ \mathrm{mL}\) of it?
+\item What is the equivalent mass of \(\mathrm{H_3PO_4}\) (\(M = 98\)) in the reaction
+  \[\mathrm{H_3PO_4 + NaOH \to NaH_2PO_4 + H_2O}\,?\]
+\item What is the molarity of ``\(15\) volume'' hydrogen peroxide (STP \(= 1\ \mathrm{bar}\))?
 \end{enumerate}
 
 \subsection*{Answers}
 
 \begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\item
-  \begin{enumerate}
-  \def\labelenumii{(\alph{enumii})}
-  \tightlist
-  \item
-    homogeneous mixture; (b) homogeneous mixture (alloy); (c) pure compound; (d) heterogeneous mixture.
-  \end{enumerate}
-\item
-  Three --- leading zeros don't count, the trailing zero (after a decimal) does.
-\item
-  \(0.60(10) + 0.40(11) = 10.4\ \mathrm{u}\).
-\item
-  \(n = 8.0/32 = 0.25\ \mathrm{mol}\) (\(=1.5\times10^{23}\) molecules).
-\item
-  Moles \(\mathrm{C}\,6.67\), \(\mathrm{H}\,20\); ratio \(1:3\), so \(\mathrm{CH_3}\).
-\item
-  The \(1:2\) ratio gives \(4\ \mathrm{mol}\) \(\mathrm{NH_3}\).
-\item
-  \(\mathrm{H_2}\) needs \(\mathrm{O_2}\) in \(2:1\), so \(2\ \mathrm{mol}\) \(\mathrm{H_2}\) needs only
-  \(1\ \mathrm{mol}\) \(\mathrm{O_2}\); \(\mathrm{H_2}\) is limiting and \(\mathrm{O_2}\) is in excess.
-\item
-  \(M = 0.5/0.250 = 2.0\ \mathrm{M}\).
-\item
-  \((18/24)\times100 = 75\%\).
-\item
-  Molality is defined by the \emph{mass} of solvent, which does not change with temperature; molarity uses
-  solution \emph{volume}, which expands on heating, lowering the value.
+\item (a) homogeneous mixture; (b) homogeneous mixture (an alloy); (c) compound; (d) heterogeneous mixture;
+  (e) element (a form of carbon).
+\item (a) three (leading zeros do not count, the trailing zero after the decimal point does); (b) five;
+  (c) four.
+\item \(2.5\times1000 = 2.5\times10^3\ \mathrm{kg\,m^{-3}}\).
+\item \(0.60(10.0) + 0.40(11.0) = 10.4\ \mathrm{u}\).
+\item \(n = 8.0/32 = 0.25\ \mathrm{mol}\); \(0.25\times6.022\times10^{23} = 1.5\times10^{23}\) molecules.
+\item \(n = 7.0/28 = 0.25\ \mathrm{mol}\); \(V = 0.25\times22.7 = 5.7\ \mathrm{L}\).
+\item Moles in \(100\ \mathrm{g}\): C \(80/12 = 6.67\), H \(20/1.0 = 20\); ratio \(1:3\), empirical formula
+  \(\mathrm{CH_3}\) (\(M = 15\)); \(k = 30/15 = 2\), molecular formula \(\mathrm{C_2H_6}\) (ethane).
+\item \(1:2\) ratio, so \(4\ \mathrm{mol}\) of \(\mathrm{NH_3}\).
+\item Quotients: \(\mathrm{H_2}\) \(2/2 = 1\), \(\mathrm{O_2}\) \(2/1 = 2\), so \(\mathrm{H_2}\) is limiting.
+  Water: \(2\ \mathrm{mol} = 36\ \mathrm{g}\); \(\mathrm{O_2}\) used \(1\ \mathrm{mol}\), left \(1\ \mathrm{mol}\)
+  (\(32\ \mathrm{g}\)).
+\item \(c = 0.50/0.250 = 2.0\ \mathrm{M}\).
+\item \((18/24)\times100 = 75\%\).
+\item Molality is defined by the \emph{mass} of solvent, which does not change with temperature; molarity uses
+  the \emph{volume} of solution, which expands on heating, so the molarity falls.
+\item Ethanol \(1.0\ \mathrm{mol}\), water \(180/18 = 10\ \mathrm{mol}\): \(x = 1.0/11 = 0.091\);
+  \(m = 1.0/0.180 = 5.6\ \mathrm{mol\,kg^{-1}}\).
+\item \(N = 2\times0.10 = 0.20\ \mathrm{N}\); \(V = 0.20\times25/0.10 = 50\ \mathrm{mL}\).
+\item Only one \(\mathrm{H^+}\) is replaced, so the n-factor is \(1\) and \(E = 98\) (not \(98/3\)).
+\item \(c = 15/11.35 = 1.32\ \mathrm{M}\).
 \end{enumerate}

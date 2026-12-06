@@ -1,13 +1,20 @@
-% fig:basic-classification-matter-pure: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[>=Stealth]
- \node[bx,fill=ink!12] (m) at (0,4) {\textbf{Matter}};
- \node[bx,fill=hlblue!12] (pure) at (-3,2.5) {Pure\\substances};
- \node[bx,fill=hlblue!12] (mix) at (3,2.5) {Mixtures};
- \node[bx,fill=hlgreen!14] (el) at (-4.6,0.7) {Elements\\{\footnotesize Fe, $\mathrm{O_2}$}};
- \node[bx,fill=hlgreen!14] (co) at (-1.6,0.7) {Compounds\\{\footnotesize $\mathrm{H_2O}$}};
- \node[bx,fill=hlamb!16] (ho) at (1.4,0.7) {Homogeneous\\{\footnotesize air, brass}};
- \node[bx,fill=hlamb!16] (he) at (4.6,0.7) {Heterogeneous\\{\footnotesize sand+water}};
+% fig:basic-classification-matter-pure: classification of matter; cached by \tikzfig
+% Reviewed 2026-12-06: boxes given equal heights and aligned rows; dashed arrows added for the two
+% kinds of separation (physical for mixtures, chemical for compounds) described in the text.
+\begin{tikzpicture}[>=Stealth,
+  cb/.style={bx,text width=26mm,minimum height=12mm},
+  sep/.style={->,dashed,hlgrey,thick},
+  lab/.style={font=\scriptsize,text=hlgrey,align=center}]
+ \node[bx,fill=ink!12,text width=24mm,minimum height=9mm] (m) at (0,4.1) {\textbf{Matter}};
+ \node[cb,fill=hlblue!12,text width=30mm] (pure) at (-3.1,2.4) {Pure substances\\{\scriptsize fixed composition}};
+ \node[cb,fill=hlblue!12,text width=30mm] (mix) at (3.1,2.4) {Mixtures\\{\scriptsize variable composition}};
+ \node[cb,fill=hlgreen!14] (el) at (-4.65,0.3) {Elements\\{\scriptsize Fe, He, $\mathrm{O_2}$}};
+ \node[cb,fill=hlgreen!14] (co) at (-1.55,0.3) {Compounds\\{\scriptsize $\mathrm{H_2O}$, NaCl}};
+ \node[cb,fill=hlamb!16] (ho) at (1.55,0.3) {Homogeneous\\{\scriptsize air, brass}};
+ \node[cb,fill=hlamb!16] (he) at (4.65,0.3) {Heterogeneous\\{\scriptsize sand in water}};
  \draw[->] (m)--(pure); \draw[->] (m)--(mix);
  \draw[->] (pure)--(el); \draw[->] (pure)--(co);
  \draw[->] (mix)--(ho); \draw[->] (mix)--(he);
+ \draw[sep] (mix.west)--(pure.east) node[midway,above,lab]{physical methods\\(filtration, distillation)};
+ \draw[sep] (co.south) to[bend left=35] node[midway,below,lab]{chemical change only\\(electrolysis of water)} (el.south);
 \end{tikzpicture}

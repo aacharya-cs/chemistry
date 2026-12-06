@@ -1,7 +1,10 @@
-% fig:amine-hinsberg-test-distinguishes: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:amine-hinsberg-test-distinguishes: the Hinsberg test for 1, 2 and 3 degree amines; cached by \tikzfig
 \begin{tikzpicture}[font=\footnotesize]
-\tikzset{h/.style={draw=#1,fill=#1bg,rounded corners=2pt,text width=42mm,align=center,minimum height=22mm}}
-\node[h=hlgreen] at (0,0) {\textbf{1$^\circ$ amine} \ce{RNH2}\\[3pt]$\to$ \ce{C6H5SO2NHR}\\(N--H made acidic by the \ce{SO2} group)\\[3pt]\textbf{dissolves in aqueous KOH}};
-\node[h=hlamb] at (4.9,0) {\textbf{2$^\circ$ amine} \ce{R2NH}\\[3pt]$\to$ \ce{C6H5SO2NR2}\\(no N--H left)\\[3pt]\textbf{insoluble in KOH}};
-\node[h=hlred] at (9.8,0) {\textbf{3$^\circ$ amine} \ce{R3N}\\[3pt]no N--H:\\no sulphonamide\\[3pt]\textbf{no reaction}};
+\node[draw=cInk,fill=cMoon,rounded corners=2pt,align=center,inner sep=4pt] (top) at (4.9,2.3)
+  {amine + \ce{C6H5SO2Cl} (Hinsberg's reagent), shaken with excess aqueous KOH};
+\foreach \x/\c/\t [count=\i] in {0/hlgreen/{\textbf{1$^\circ$ amine}, \ce{RNH2}\\[3pt]\ce{C6H5SO2NHR} forms;\\its N--H is acidic (next to \ce{SO2})\\[3pt]\ce{C6H5SO2N^{-}R\ K+}\\\textbf{clear solution}\\[2pt]acidify: sulphonamide\\precipitates},
+                      4.9/hlamb/{\textbf{2$^\circ$ amine}, \ce{R2NH}\\[3pt]\ce{C6H5SO2NR2} forms;\\no N--H left on nitrogen\\[3pt]cannot dissolve in KOH\\\textbf{insoluble solid}\\[2pt]insoluble in acid too\\ },
+                      9.8/hlred/{\textbf{3$^\circ$ amine}, \ce{R3N}\\[3pt]no N--H to replace:\\no sulphonamide\\[3pt]amine left unchanged\\\textbf{insoluble layer}\\[2pt]dissolves in dilute HCl\\ }}{
+  \node[draw=\c,fill=\c bg,rounded corners=2pt,text width=42mm,align=center,anchor=north,inner sep=4pt,minimum height=33mm] (b\i) at (\x,1.2) {\t};
+  \draw[->,thick,cInk] (top.south -| \x,0) -- (b\i.north);}
 \end{tikzpicture}

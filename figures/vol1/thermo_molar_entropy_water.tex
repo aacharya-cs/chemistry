@@ -1,14 +1,14 @@
-% fig:thermo-molar-entropy-water: converted from the source book; cached by \tikzfig
+% fig:thermo-molar-entropy-water: molar entropy of water against temperature; cached by \tikzfig
 \begin{tikzpicture}
-\begin{axis}[width=9.5cm,height=5.6cm,xlabel={temperature / K},ylabel={$S$ / J K$^{-1}$ mol$^{-1}$},xmin=0,xmax=460,ymin=0,ymax=220,xtick={0,100,200,273,373,450},ytick={0,50,100,150,200}]
-\addplot[hlblue,very thick,domain=0:273,samples=40]{41*(x/273)^0.8};
-\addplot[hlteal,very thick,domain=273:373,samples=20]{63+75.3*ln(x/273)};
-\addplot[hlred,very thick,domain=373:450,samples=20]{195.5+33.6*ln(x/373)};
-\addplot[ink,dashed] coordinates {(273,41)(273,63)}; \addplot[ink,dashed] coordinates {(373,86.5)(373,195.5)};
-\node[text=hlblue,font=\scriptsize] at (axis cs:150,40){solid};
-\node[text=hlteal,font=\scriptsize] at (axis cs:322,95){liquid};
-\node[text=hlred,font=\scriptsize] at (axis cs:418,185){gas};
-\node[font=\scriptsize,anchor=west] at (axis cs:278,52){$\Delta S_{\text{fus}}=22$};
-\node[font=\scriptsize,anchor=east] at (axis cs:368,140){$\Delta S_{\text{vap}}=109$};
+\begin{axis}[width=9.5cm,height=5.8cm,xlabel={temperature $T$ / K},ylabel={$S_\mathrm{m}$ / J K$^{-1}$ mol$^{-1}$},xmin=0,xmax=460,ymin=0,ymax=220,xtick={0,100,200,273,373,450},ytick={0,50,100,150,200},tick label style={font=\small},label style={font=\small}]
+\addplot[cPrim,very thick,domain=0:273,samples=40]{41*(x/273)^0.8};
+\addplot[cTeal,very thick,domain=273:373,samples=20]{63+75.3*ln(x/273)};
+\addplot[cCrim,very thick,domain=373:450,samples=20]{195.5+33.6*ln(x/373)};
+\addplot[cInk,dashed] coordinates {(273,41)(273,63)}; \addplot[cInk,dashed] coordinates {(373,86.5)(373,195.5)};
+\node[text=cPrim,font=\small] at (axis cs:150,42){solid (ice)};
+\node[text=cTeal,font=\small] at (axis cs:318,95){liquid};
+\node[text=cCrim,font=\small] at (axis cs:418,182){gas};
+\node[font=\small,anchor=west] at (axis cs:279,48){$\Delta_\mathrm{fus}S=22$};
+\node[font=\small,anchor=east] at (axis cs:367,140){$\Delta_\mathrm{vap}S=109$};
 \end{axis}
 \end{tikzpicture}

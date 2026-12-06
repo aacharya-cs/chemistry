@@ -1,160 +1,385 @@
 % Volume II, Chapter 5: Hydrocarbons
-% Converted from the Organic Chemistry source by tools/convert/md2tex.py
+% Converted from the Organic Chemistry source by tools/convert/md2tex.py; reviewed and upgraded 2026-12-06
 \partdivider{B}{Hydrocarbons and Halogen Compounds}{The carbon skeletons themselves, and the carbon--halogen bond whose substitution and elimination reactions are the template for the rest of the subject.}{\chref{ch:hydrocarbons} Hydrocarbons\\[1.2mm]
 \chref{ch:halo} Haloalkanes and Haloarenes}
 
 \ncertchapter{5}{Hydrocarbons}\chlabel{ch:hydrocarbons}
 
-Hydrocarbons --- compounds of carbon and hydrogen only --- are the fuels of the modern world and the raw
-materials of almost everything else. Natural gas is mostly methane; petrol, diesel and kerosene are mixtures
-of alkanes; ethene is the starting point for polythene, ethanol, antifreeze and PVC; benzene and its
-relatives lead to nylon, polystyrene, dyes and drugs. This chapter treats the four families in turn ---
-alkanes, alkenes, alkynes and aromatic hydrocarbons --- and in each case the chemistry is \emph{explained}
-by the ideas of Chapter 3. Alkanes, with only strong nonpolar σ bonds, react only through radicals. Alkenes
-and alkynes offer exposed π electrons, so they are attacked by electrophiles and undergo addition. Benzene's
-π electrons are just as exposed, but its aromatic stabilisation makes it refuse addition and choose
-substitution instead. Learning \emph{why} each family reacts as it does turns a long list of reactions into
-a few patterns.
+Hydrocarbons, compounds of carbon and hydrogen only, are the fuels of the modern world and the raw materials
+of almost everything else. Natural gas is mostly methane; petrol, diesel and kerosene are mixtures of alkanes;
+ethene is the starting point for polythene, ethanol, antifreeze and PVC; benzene and its relatives lead to
+nylon, polystyrene, dyes and drugs. This chapter treats the four families in turn (alkanes, alkenes, alkynes
+and aromatic hydrocarbons), and in each case the chemistry is \emph{explained} by the ideas of
+\chref{ch:electronic}. Alkanes, with only strong, nearly nonpolar σ bonds, react only through radicals.
+Alkenes and alkynes offer exposed π electrons, so they are attacked by electrophiles and undergo addition.
+Benzene's π electrons are just as exposed, but its aromatic stabilisation makes it refuse addition and choose
+substitution instead. Learning \emph{why} each family reacts as it does turns a long list of reactions into a
+few patterns.
+
+\begin{motivbox}{What this chapter does, and what it builds on}
+The chapter rests on three earlier pieces of work. From \chref{ch:orgfound} it takes the hybridisation of
+carbon (sp\(^3\), sp\(^2\), sp), the difference between σ and π bonds, and the names of alkanes, alkenes,
+alkynes and benzene derivatives; from \chref{ch:isomerism} it takes conformations and \emph{cis}--\emph{trans}
+isomerism. Most of all it uses \chref{ch:electronic}: homolysis and heterolysis, curly and fish-hook arrows,
+the stability orders of carbocations and free radicals, hyperconjugation, resonance, aromaticity and Hückel's
+rule, the acidity of C--H bonds, and energy profiles with the Hammond postulate. Behind those lie Volume~I:
+bond enthalpies and reaction enthalpies (\chref{ch:thermo}), and orbitals, hybridisation and resonance
+(\chref{ch:bonding}), which together let us \emph{calculate} why a step is fast or slow. The chapter has four
+parts, one per family. Alkanes come first, because their one important reaction, free-radical halogenation,
+shows how bond enthalpies and radical stability decide both whether a reaction goes and which product it
+gives. Alkenes come next, with electrophilic addition and Markovnikov's rule explained by carbocation
+stability, and the peroxide effect as the radical exception. Alkynes add acidity and a second π bond. Benzene
+closes the chapter with electrophilic substitution and the directing effects of substituents, all read from
+one intermediate, the arenium ion. Later chapters lean on every part: \chref{ch:halo} makes haloalkanes from
+alkanes and alkenes and studies the elimination that makes alkenes; \chref{ch:alcohols} hydrates alkenes and
+substitutes phenol; \chref{ch:carbonyl} makes carbonyl compounds by ozonolysis and alkyne hydration;
+\chref{ch:amines} returns to directing effects on aniline; and \chref{ch:polymers} polymerises alkenes.
+\end{motivbox}
 
 \section{Alkanes}\label{sec:hydro-part-alkanes}
 
+We begin with the simplest hydrocarbons, which contain nothing but C--C and C--H single bonds. Their lack of
+reactivity is itself the first thing to explain, and the one reaction they do undergo readily introduces the
+radical chain mechanism used again for the peroxide effect and for polymerisation.
+
 \subsection{Structure, sources and preparation}\label{sec:hydro-structure-sources-preparation}
 
-Alkanes (\(\mathrm{C_nH_{2n+2}}\)) contain only sp\(^3\) carbons and single bonds. Their C--C and C--H bonds
-are strong (about 348 and 413 \(\mathrm{kJ\,mol^{-1}}\)) and almost nonpolar, so alkanes are unreactive
-towards acids, bases, oxidising agents and most ionic reagents --- the old name \emph{paraffins} means
-``little affinity''. Their main sources are natural gas and petroleum. In the laboratory, alkanes are made
-by five general routes, each of which changes the carbon count in a predictable way:
+Alkanes have the general formula \(\mathrm{C_nH_{2n+2}}\). Every carbon is sp\(^3\) hybridised, with its four
+bonds pointing to the corners of a tetrahedron (bond angles close to 109.5°), and every bond is a σ bond
+(\chref{ch:orgfound}, Section~\ref{sec:found-hybridisation-carbon-shapes}). The C--C bond is 154 pm long.
+Because a σ bond is cylindrically symmetric, the two ends of each C--C bond rotate freely; the staggered and
+eclipsed \textbf{conformations} of ethane differ by only about \(12.5\ \mathrm{kJ\,mol^{-1}}\), so at room
+temperature they interconvert constantly (\chref{ch:isomerism}, Section~\ref{sec:isomer-rotation-about-single}).
+
+Why are alkanes so unreactive? Two reasons work together. First, their bonds are strong: about 348
+\(\mathrm{kJ\,mol^{-1}}\) for C--C and about 413 \(\mathrm{kJ\,mol^{-1}}\) for C--H (\chref{ch:bonding},
+Section~\ref{sec:bond-bond-enthalpy}). Second, they are almost nonpolar, because carbon and hydrogen have
+similar electronegativities, and an alkane has no lone pairs and no π electrons. Most reagents are either
+electrophiles, looking for electrons to accept, or nucleophiles, looking for an electron-poor atom to attack
+(\chref{ch:electronic}, Section~\ref{sec:elec-nucleophiles-electrophiles}); an alkane offers neither. So alkanes
+are unaffected by acids, bases, and most oxidising and reducing agents at room temperature, and the old name
+\emph{paraffins} (``little affinity'') is apt. Only very reactive species that need no polar partner, free
+radicals and oxygen at high temperature, attack them.
+
+Alkanes come mainly from natural gas (chiefly methane) and petroleum, a mixture separated by fractional
+distillation. In the laboratory they are made by the routes of the box below. When planning a synthesis, the
+useful question is what each route does to the \emph{number of carbon atoms}: some keep it, some double it, and
+one removes a carbon.
 
 \begin{reactionbox}{Preparations of alkanes}
-
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
   \textbf{Hydrogenation of alkenes and alkynes} (same number of C):
   \(\mathrm{CH_2{=}CH_2 + H_2 \xrightarrow{Ni,\ 523\text{--}573\ K} CH_3CH_3}\). Platinum or palladium work
-  at room temperature; finely divided nickel at higher temperature (the Sabatier--Senderens reaction).
+  at room temperature; finely divided nickel needs the higher temperature (the Sabatier--Senderens
+  reaction). Methane cannot be made this way: it has no unsaturated parent.
 \item
-  \textbf{Reduction of haloalkanes} (same number of C):
-  \(\mathrm{CH_3CH_2Cl + H_2 \xrightarrow{Zn,\ H^+} CH_3CH_3 + HCl}\).
+  \textbf{Reduction of haloalkanes} (same number of C) with zinc and dilute hydrochloric acid:
+  \(\mathrm{CH_3CH_2Cl + H_2 \xrightarrow{Zn,\ H^+} CH_3CH_3 + HCl}\); bromomethane gives methane.
+  (Fluoroalkanes are not reduced: the C--F bond is too strong.)
 \item
-  \textbf{Wurtz reaction} (doubles the carbon chain):
-  \(\mathrm{2RX + 2Na \xrightarrow{dry\ ether} R{-}R + 2NaX}\),
-  e.g.~\(\mathrm{2CH_3Br + 2Na \to CH_3CH_3 + 2NaBr}\).
+  \textbf{Wurtz reaction} (joins two R groups, so doubles the carbon chain):
+  \(\mathrm{2RX + 2Na \xrightarrow{dry\ ether} R{-}R + 2NaX}\), for example
+  \(\mathrm{2CH_3Br + 2Na \to CH_3CH_3 + 2NaBr}\).
 \item
   \textbf{Decarboxylation} (one carbon fewer): heating a sodium carboxylate with soda lime (NaOH + CaO),
-  \(\mathrm{RCOONa + NaOH \xrightarrow{CaO,\ \Delta} R{-}H + Na_2CO_3}\), e.g.~sodium ethanoate gives
-  methane.
+  \(\mathrm{RCOONa + NaOH} \xrightarrow{\mathrm{CaO},\ \Delta} \mathrm{R{-}H + Na_2CO_3}\); sodium ethanoate
+  gives methane.
 \item
-  \textbf{Kolbe's electrolysis} (joins two R groups): electrolysis of aqueous sodium or potassium
-  carboxylate gives R--R at the anode, \(\mathrm{2RCOO^- \to R{-}R + 2CO_2 + 2e^-}\); \(\mathrm{H_2}\) is
-  released at the cathode.
+  \textbf{Kolbe's electrolysis} (joins two R groups): electrolysis of an aqueous solution of a sodium or
+  potassium carboxylate gives R--R at the anode, \(\mathrm{2RCOO^- \to R{-}R + 2CO_2 + 2e^-}\), while
+  hydrogen is released at the cathode, \(\mathrm{2H_2O + 2e^- \to H_2 + 2OH^-}\).
+\item
+  \textbf{Hydrolysis of aluminium carbide} (methane only):
+  \(\mathrm{Al_4C_3 + 12H_2O \to 3CH_4 + 4Al(OH)_3}\).
 \end{enumerate}
-
 \end{reactionbox}
 
+\textbf{How the carbon-joining reactions work.} The carbon count of each route follows from its mechanism,
+stated here in outline. In the \textbf{Wurtz reaction} sodium gives up its outer electron to the haloalkane,
+which loses halide; a second electron turns the alkyl group into a very basic, nucleophilic carbanion,
+\(\mathrm{R^-Na^+}\), which then displaces halide from a second molecule of RX:
+\[
+\mathrm{R{-}X + 2Na \to R^-Na^+ + NaX}, \qquad \mathrm{R^- + R{-}X \to R{-}R + X^-}
+\]
+In \textbf{Kolbe's electrolysis} the anode removes one electron from each carboxylate ion. The carboxyl
+radical so formed loses carbon dioxide at once, and two of the alkyl radicals combine:
+\[
+\mathrm{RCOO^- \xrightarrow{-e^-} RCOO^{\bullet}} \to \mathrm{R^{\bullet} + CO_2}, \qquad
+\mathrm{2R^{\bullet} \to R{-}R}
+\]
+In \textbf{decarboxylation} the strongly heated carboxylate breaks its C--COO bond, carbon dioxide leaves as
+carbonate, and the alkyl group picks up a hydrogen from the hydroxide. Since only the carboxyl carbon leaves,
+the product has one carbon fewer.
+
+\begin{exbox}{Carbon-count bookkeeping: four routes to butane}\label{ex:hydro-butane-routes}
+Choose a starting material that gives butane, \(\mathrm{C_4H_{10}}\), by (a) the Wurtz reaction, (b)
+Kolbe's electrolysis, (c) decarboxylation, (d) hydrogenation.
+
+\emph{Method.} Wurtz and Kolbe join two identical groups, so each group must have half the carbons;
+decarboxylation removes one carbon, so the salt must have one more; hydrogenation keeps the count.
+
+(a) Two ethyl groups: bromoethane, \(\mathrm{2C_2H_5Br + 2Na \to C_4H_{10} + 2NaBr}\). (b) The R group of
+\(\mathrm{RCOO^-}\) must be ethyl: sodium propanoate, \(\mathrm{2C_2H_5COO^- \to C_4H_{10} + 2CO_2 + 2e^-}\).
+(c) The salt needs five carbons: sodium pentanoate, \(\mathrm{C_4H_9COONa + NaOH \to C_4H_{10} + Na_2CO_3}\).
+(d) Any \(\mathrm{C_4}\) unsaturated hydrocarbon with an unbranched chain: but-1-ene, but-2-ene,
+buta-1,3-diene or but-1-yne, with enough \(\mathrm{H_2}\). Note that (a) and (b) give \emph{symmetrical}
+alkanes only; propane could not be made cleanly by either.
+\end{exbox}
+
 \begin{misconception}
-
-The Wurtz reaction with \emph{two different} haloalkanes gives a mixture: \(\mathrm{CH_3Br}\) and
-\(\mathrm{C_2H_5Br}\) with sodium give ethane, propane \emph{and} butane, which are hard to separate. That
-is why the reaction is used only to make symmetrical alkanes (R--R). Neither the Wurtz reaction nor Kolbe's
-electrolysis can make methane, because both join two carbon groups.
-
+``The Wurtz reaction can make any alkane.'' With \emph{two different} haloalkanes it gives a mixture:
+\(\mathrm{CH_3Br}\) and \(\mathrm{C_2H_5Br}\) with sodium give ethane, propane \emph{and} butane, because each
+carbanion attacks whichever haloalkane it meets; the three alkanes have close boiling points and are hard to
+separate. The reaction is therefore used only for symmetrical alkanes (R--R), and it works poorly with
+tertiary halides, which lose HX (elimination) instead. Neither the Wurtz reaction nor Kolbe's electrolysis can
+make methane, because both join two carbon groups.
 \end{misconception}
 
 \subsection{Physical properties}\label{sec:hydro-physical-properties}
 
-Alkanes are nonpolar, so their molecules attract one another only by London dispersion forces, which grow
-with molecular size and surface area. The first four (\(\mathrm{C_1}\)--\(\mathrm{C_4}\)) are gases at room
-temperature, \(\mathrm{C_5}\)--\(\mathrm{C_{17}}\) are liquids, and longer chains are waxy solids. Branching
-lowers the boiling point (\chref{ch:isomerism}, Section~\ref{sec:isomer-five-kinds-structural}). Alkanes are
-insoluble in water --- ``like dissolves like'' --- and less dense than it, which is why oil floats on water.
+Alkanes are nonpolar, so their molecules attract one another only by London dispersion forces
+(\chref{ch:bonding}), which grow with the number of electrons and with the area over which two molecules can
+touch. Boiling points therefore rise steadily along the homologous series, by roughly 20--30 K per
+\(\mathrm{CH_2}\) (\chref{ch:orgfound}, Figure~\ref{fig:found-boiling-points-straight}): the first four
+(\(\mathrm{C_1}\)--\(\mathrm{C_4}\)) are gases at room temperature, \(\mathrm{C_5}\)--\(\mathrm{C_{17}}\) are
+liquids, and longer chains are waxy solids. Among isomers, branching makes a molecule more compact and nearly
+spherical, reducing the contact area, so the boiling point falls: pentane boils at 309 K and its most branched
+isomer, 2,2-dimethylpropane, at 283 K (\chref{ch:isomerism}, Section~\ref{sec:isomer-five-kinds-structural}).
+Alkanes do not dissolve in water: to make room for them, water would have to break hydrogen bonds and get back
+only weak dispersion attractions in return. They dissolve in nonpolar solvents (``like dissolves like''), and
+they are less dense than water (about 0.6--0.8 g cm\(^{-3}\)), which is why oil floats.
 
 \subsection{Free-radical halogenation}\label{sec:hydro-free-radical-halogenation}
 
-The most important reaction of alkanes is substitution by chlorine or bromine in the presence of ultraviolet
-light or heat:
-
+Since alkanes have no electron-rich or electron-poor site, the reagent that attacks them must be reactive in
+itself. A halogen atom, with seven valence electrons and one unpaired, is such a species. In ultraviolet light
+or at high temperature (573--773 K), chlorine and bromine substitute the hydrogens of an alkane one by one:
 \[
-\mathrm{CH_4 + Cl_2 \xrightarrow{h\nu} CH_3Cl + HCl}, \qquad \mathrm{CH_3Cl \xrightarrow{Cl_2,\ h\nu} CH_2Cl_2 \to CHCl_3 \to CCl_4}
+\mathrm{CH_4 + Cl_2} \xrightarrow{h\nu} \mathrm{CH_3Cl + HCl}, \qquad
+\mathrm{CH_3Cl} \xrightarrow{\mathrm{Cl_2},\ h\nu} \mathrm{CH_2Cl_2} \to \mathrm{CHCl_3} \to \mathrm{CCl_4}
 \]
-
-The reaction does not happen in the dark at room temperature, and once started by a brief flash of light, it
-continues long after the light is switched off, with thousands of molecules of product formed for each
-photon absorbed. These are the signatures of a \textbf{chain reaction} carried by free radicals.
+(\(h\nu\) stands for light.) The reaction does not happen in the dark at room temperature; once started by a
+brief flash of light it continues long after the light is switched off, with thousands of molecules of
+product formed for each photon absorbed; and traces of oxygen, which react with radicals, stop it. These are
+the signatures of a \textbf{chain reaction} carried by free radicals.
 
 \begin{mechbox}{Free-radical chlorination of methane}
+\begin{center}
+\setchemfig{atom sep=2.0em}
+\chemfig{@{c1}Cl-[@{h1}]@{c2}Cl}
+\chemmove{\draw[fishhook](h1)..controls +(120:7mm) and +(70:5mm)..(c1.north); \draw[fishhook](h1)..controls +(60:7mm) and +(110:5mm)..(c2.north);}
+\ $\xrightarrow{\ h\nu\ }$\ \chemfig{Cl^{\bullet}}\ \ \chemfig{Cl^{\bullet}}
+\qquad\qquad
+\chemfig{@{cl}Cl^{\bullet}}\hspace{1.2em}\chemfig{@{h}H-[@{hc}]C(-[2]H)(-[6]H)-H}
+\chemmove{\draw[fishhook](cl.north)..controls +(70:6mm) and +(110:6mm)..([xshift=-3pt]h.north);
+  \draw[fishhook](hc)..controls +(120:7mm) and +(60:6mm)..([xshift=3pt]h.north);
+  \draw[fishhook](hc)..controls +(-60:5mm) and +(-120:5mm)..(hc.-10);}
+\ $\longrightarrow$\ \chemfig{H-Cl}\ \ \chemfig{{}^{\bullet}CH_3}
+\end{center}
 
-\textbf{Initiation.} Light supplies the energy to break the weakest bond present, Cl--Cl (243
-\(\mathrm{kJ\,mol^{-1}}\)), homolytically: \[
-\mathrm{Cl{-}Cl \xrightarrow{h\nu} 2\,Cl^{\bullet}}
-\] \textbf{Propagation.} Each step consumes one radical and creates another, so the chain sustains itself:
+\textbf{Initiation.} Light supplies the energy to break the weakest bond present, Cl--Cl (242
+\(\mathrm{kJ\,mol^{-1}}\), against 439 for \(\mathrm{CH_3{-}H}\)), \emph{homolytically}: each chlorine keeps
+one electron of the bonding pair, shown by two fish-hook arrows (left).
 \[
-\mathrm{Cl^{\bullet} + H{-}CH_3 \to H{-}Cl + {}^{\bullet}CH_3} \qquad\qquad \mathrm{{}^{\bullet}CH_3 + Cl{-}Cl \to CH_3{-}Cl + Cl^{\bullet}}
-\] \textbf{Termination.} Two radicals meet and combine, ending the chain: \[
-\mathrm{Cl^{\bullet} + Cl^{\bullet} \to Cl_2}, \qquad \mathrm{{}^{\bullet}CH_3 + Cl^{\bullet} \to CH_3Cl}, \qquad \mathrm{{}^{\bullet}CH_3 + {}^{\bullet}CH_3 \to CH_3CH_3}
-\] The traces of ethane found in the product are the fingerprint of the methyl--methyl termination step, and
-strong evidence for the mechanism.
-
+\mathrm{Cl{-}Cl} \xrightarrow{h\nu} \mathrm{2\,Cl^{\bullet}}
+\]
+\textbf{Propagation.} Each step consumes one radical and creates another, so the chain sustains itself. In
+step 1 (right) the chlorine atom pulls a hydrogen away with one electron of the C--H bond; the other electron
+stays on carbon as a methyl radical. In step 2 the methyl radical takes a chlorine atom from \(\mathrm{Cl_2}\),
+regenerating \(\mathrm{Cl^{\bullet}}\):
+\[
+\text{step 1: }\mathrm{Cl^{\bullet} + H{-}CH_3 \to H{-}Cl + {}^{\bullet}CH_3} \qquad
+\text{step 2: }\mathrm{{}^{\bullet}CH_3 + Cl{-}Cl \to CH_3{-}Cl + Cl^{\bullet}}
+\]
+\textbf{Termination.} Two radicals meet and combine, ending the chain:
+\[
+\mathrm{Cl^{\bullet} + Cl^{\bullet} \to Cl_2}, \qquad \mathrm{{}^{\bullet}CH_3 + Cl^{\bullet} \to CH_3Cl},
+\qquad \mathrm{{}^{\bullet}CH_3 + {}^{\bullet}CH_3 \to CH_3CH_3}
+\]
+Radicals are rare in the mixture, so they meet each other seldom; that is why each chain runs for thousands of
+cycles. The traces of ethane found in the product are the fingerprint of the methyl--methyl termination step,
+and strong evidence for the mechanism.
 \end{mechbox}
+
+Figure~\ref{fig:hydro-propagation-steps-form} shows why the two propagation steps form a chain. Added together
+they give exactly the overall equation, \(\mathrm{CH_4 + Cl_2 \to CH_3Cl + HCl}\); the chlorine atom is used in
+step 1 and given back in step 2, like a catalyst.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{hydro_propagation_steps_form}
-\figcaption{fig:hydro-propagation-steps-form}{The propagation steps form a cycle. Each turn of the cycle consumes one \ce{CH4} and one \ce{Cl2}, produces one HCl and one \ce{CH3Cl}, and regenerates the radical that started it. One initiation event can drive thousands of turns before termination stops the chain.}
+\figcaption{fig:hydro-propagation-steps-form}{The propagation steps form a cycle. Each turn consumes one \ce{CH4} and one \ce{Cl2}, produces one HCl and one \ce{CH3Cl}, and regenerates the chlorine atom that started it. One initiation event can drive thousands of turns before two radicals happen to meet and terminate the chain.}
 \end{figure}
 
-\textbf{Which hydrogen is replaced?} In propane, a chlorine radical can remove a primary hydrogen (from a
-\(\mathrm{CH_3}\)) or a secondary one (from the \(\mathrm{CH_2}\)). Removing a secondary hydrogen is easier,
-because it gives the more stable secondary radical
-(\chref{ch:electronic}, Section~\ref{sec:elec-carbanions-free-radicals}). The product ratio reflects both
-the \emph{number} of each kind of hydrogen and their \emph{reactivity}:
+\textbf{Why fluorine explodes and iodine does nothing.} Whether a chain can run depends on whether both
+propagation steps are fast, and a step that is strongly endothermic cannot be fast. Each step's enthalpy change
+can be estimated from bond enthalpies, as in \chref{ch:thermo} (Section~\ref{sec:thermo-bond-enthalpies-reaction}):
+energy is needed for the bond broken and released by the bond formed.
 
-\begin{center}\small
-\begin{tabular}{@{}ll@{}}\toprule
-Halogen & Relative reactivity per H: 1° : 2° : 3° \\
+\begin{derivbox}{Enthalpy of each propagation step from bond enthalpies}
+For step 1, \(\mathrm{X^{\bullet} + H{-}CH_3 \to H{-}X + {}^{\bullet}CH_3}\), the C--H bond of methane (439
+\(\mathrm{kJ\,mol^{-1}}\)) is broken and an H--X bond is formed:
+\(\Delta H_1 = 439 - D(\mathrm{H{-}X})\). For step 2,
+\(\mathrm{{}^{\bullet}CH_3 + X{-}X \to CH_3{-}X + X^{\bullet}}\), the X--X bond is broken and a C--X bond is
+formed: \(\Delta H_2 = D(\mathrm{X{-}X}) - D(\mathrm{C{-}X})\). Their sum is the enthalpy of the overall
+reaction. With the bond enthalpies of Table~\ref{tab:hydro-halogenation-energetics}:
+\[
+\text{chlorine: } \Delta H_1 = 439 - 431 = +8, \qquad \Delta H_2 = 242 - 351 = -109, \qquad
+\Delta H = -101\ \mathrm{kJ\,mol^{-1}}
+\]
+and similarly for the other halogens.
+\end{derivbox}
+
+\begin{tablebox}{Energetics of the halogenation of methane}
+\centering
+\begin{tabular}{@{}lcccccc@{}}\toprule
+X & \(D(\mathrm{H{-}X})\) & \(D(\mathrm{X{-}X})\) & \(D(\mathrm{CH_3{-}X})\) & \(\Delta H_1\) & \(\Delta H_2\) & \(\Delta H\) overall \\
 \midrule
-chlorine (25 °C) & 1 : 3.8 : 5.0 \\
-bromine (127 °C) & 1 : 82 : 1600 \\
+F & 565 & 158 & 452 & \(-126\) & \(-294\) & \(-420\) \\
+Cl & 431 & 242 & 351 & \(+8\) & \(-109\) & \(-101\) \\
+Br & 366 & 193 & 293 & \(+73\) & \(-100\) & \(-27\) \\
+I & 299 & 151 & 234 & \(+140\) & \(-83\) & \(+57\) \\
 \bottomrule
-\end{tabular}
-\end{center}
+\end{tabular}\label{tab:hydro-halogenation-energetics}
 
-\begin{exbox}{}
+\smallskip\raggedright All values in \(\mathrm{kJ\,mol^{-1}}\); \(D(\mathrm{CH_3{-}H}) = 439\). Bond enthalpies
+are rounded literature values (C--X as in \chref{ch:halo}); the step enthalpies are estimates.
+\end{tablebox}
 
-\textbf{Predict the products of monochlorination of propane.} Primary H: 6, each with relative reactivity 1,
-gives \(6 \times 1 = 6\). Secondary H: 2, each 3.8, gives \(2 \times 3.8 = 7.6\). Fraction of
-2-chloropropane \(= 7.6/13.6 = 56\%\); 1-chloropropane 44\%. (Experiment: 55 : 45.)
+The table explains the whole halogen series. For fluorine both steps release a great deal of heat, faster than
+it can escape: the reaction is explosive, and the C--C bonds are broken too. For chlorine step 1 is nearly
+thermoneutral and step 2 strongly exothermic, so the chain runs briskly. For bromine step 1 is uphill by
+\(73\ \mathrm{kJ\,mol^{-1}}\), so the chain is slow and needs heat or strong light. For iodine step 1 is uphill
+by \(140\ \mathrm{kJ\,mol^{-1}}\) and the overall reaction is endothermic: iodination of an alkane does not
+happen on its own, and the reverse reaction (HI reducing \(\mathrm{CH_3I}\) back to methane) is favoured. It
+can be forced only by removing HI as it forms, with an oxidising agent such as \(\mathrm{HIO_3}\) or
+\(\mathrm{HNO_3}\). The order of reactivity is therefore \(\mathrm{F_2 > Cl_2 > Br_2 > I_2}\).
 
-\textbf{And monobromination?} Primary: \(6 \times 1 = 6\); secondary: \(2 \times 82 = 164\). 2-Bromopropane:
-\(164/170 = 96.5\%\). Bromine is far more selective.
+\textbf{Which hydrogen is replaced?} In propane, a chlorine atom can remove a primary hydrogen (one of the six
+on the two \(\mathrm{CH_3}\) groups) or a secondary one (one of the two on the \(\mathrm{CH_2}\)). Removing a
+secondary hydrogen is easier, because it gives the more stable secondary radical: the secondary C--H bond
+(about 413 \(\mathrm{kJ\,mol^{-1}}\)) is weaker than the primary (about 423), and the tertiary weaker still
+(about 400) (\chref{ch:electronic}, Section~\ref{sec:elec-carbanions-free-radicals}). The radical, like a
+carbocation, is electron-deficient, and alkyl groups stabilise it by hyperconjugation. The product ratio
+therefore depends on two things: the \emph{number} of each kind of hydrogen (a statistical factor) and the
+\emph{reactivity} of each (Table~\ref{tab:hydro-relative-reactivity}).
 
+\begin{tablebox}{Relative reactivity of C--H bonds towards halogen atoms}
+\centering
+\begin{tabular}{@{}lc@{}}\toprule
+Halogen (temperature) & Relative reactivity per H, 1° : 2° : 3° \\
+\midrule
+chlorine (298 K) & 1 : 3.8 : 5.0 \\
+bromine (400 K) & 1 : 82 : 1600 \\
+\bottomrule
+\end{tabular}\label{tab:hydro-relative-reactivity}
+
+\smallskip\raggedright Measured from product ratios in the gas phase; the numbers change somewhat with
+temperature (selectivity falls as the temperature rises).
+\end{tablebox}
+
+\begin{methodbox}{Predicting the product ratio in radical halogenation}
+(1) Find the sets of equivalent hydrogens; each set gives one structurally distinct product. (2) For each set,
+multiply the number of hydrogens by the relative reactivity of that kind of hydrogen. (3) The percentage of each
+product is its product (2) divided by the total of all the products (2), times 100.
+\end{methodbox}
+
+\begin{exbox}{Monochlorination and monobromination of propane}\label{ex:hydro-propane-halogenation}
+Predict the percentage of 1-halopropane and 2-halopropane from (a) chlorination at 298 K, (b) bromination at
+400 K.
+
+(a) Primary H: \(6 \times 1 = 6\). Secondary H: \(2 \times 3.8 = 7.6\). Total 13.6. 2-Chloropropane
+\(= 7.6/13.6 = 56\%\); 1-chloropropane \(= 6/13.6 = 44\%\). (Experiment: 55 : 45.) The more numerous primary
+hydrogens nearly cancel the greater reactivity of the secondary ones.
+
+(b) Primary: \(6 \times 1 = 6\); secondary: \(2 \times 82 = 164\). Total 170. 2-Bromopropane
+\(= 164/170 = 96.5\%\); 1-bromopropane 3.5\%. Bromine is far more selective: here reactivity overwhelms
+numbers.
+\ans{(a) 56\% : 44\%; (b) 96.5\% : 3.5\%}
 \end{exbox}
 
-\begin{ideabox}{}
+\textbf{Why bromine is so much more selective.} A ratio of reactivities is a ratio of rate constants, and a
+rate constant depends on the activation energy \(E_a\) of the step. We use here, without proof (it belongs to
+chemical kinetics, treated in a later volume), the Arrhenius equation \(k = A\,e^{-E_a/RT}\). For two kinds of
+hydrogen attacked by the same atom the factor \(A\) is about the same, so
+\[
+\frac{k_{2^\circ}}{k_{1^\circ}} = e^{(E_{a,1^\circ} - E_{a,2^\circ})/RT}, \qquad\text{so}\qquad
+E_{a,1^\circ} - E_{a,2^\circ} = RT\ln\frac{k_{2^\circ}}{k_{1^\circ}}
+\]
+For chlorine at 298 K, \(RT\ln 3.8 = 8.314 \times 298 \times 1.335\ \mathrm{J\,mol^{-1}} = 3.3\
+\mathrm{kJ\,mol^{-1}}\). For bromine at 400 K, \(RT\ln 82 = 8.314 \times 400 \times 4.41\ \mathrm{J\,mol^{-1}}
+= 14.7\ \mathrm{kJ\,mol^{-1}}\). The radicals themselves differ by about 10 \(\mathrm{kJ\,mol^{-1}}\) (the
+difference between the 1° and 2° C--H bond enthalpies) in both cases. So the chlorine atom ``feels'' only a third
+of the stability difference between the two radicals, and the bromine atom feels all of it (in fact a little
+more, since other factors add to it). Tertiary against primary hydrogen shows the same pattern:
+the bond enthalpies differ by about 23 \(\mathrm{kJ\,mol^{-1}}\), and the barriers by
+\(RT\ln 5.0 = 4.0\ \mathrm{kJ\,mol^{-1}}\) for chlorine (a sixth of it) but \(RT\ln 1600 = 24.5\
+\mathrm{kJ\,mol^{-1}}\) for bromine (all of it).
 
-Chlorination is fast and unselective; bromination is slow and highly selective. The reason lies in the first
-propagation step. For chlorine, H-abstraction is exothermic and the transition state is early, resembling
-the reactants, so the difference in radical stability barely matters. For bromine it is endothermic and the
-transition state is late, resembling the radical, so the full difference between 1°, 2° and 3° radicals
-shows up in the rate (the Hammond postulate of \chref{ch:electronic}). Fluorination is explosively fast, and
-iodination does not occur at all (it is endothermic overall and reversible).
-
+\begin{ideabox}{Reactivity against selectivity: the Hammond postulate}
+The reason lies in the first propagation step. From the bond enthalpies, abstraction of a secondary hydrogen
+from propane is exothermic for chlorine (\(413 - 431 = -18\ \mathrm{kJ\,mol^{-1}}\)) but endothermic for bromine
+(\(413 - 366 = +47\ \mathrm{kJ\,mol^{-1}}\)). By the Hammond postulate (\chref{ch:electronic},
+Section~\ref{sec:elec-energy-profiles-one}), a transition state resembles the species nearest to it in energy.
+For chlorine the transition state comes early and resembles the reactants: the C--H bond is hardly stretched, the
+radical has barely begun to form, and its stability barely matters. For bromine the transition state comes late
+and resembles the products: the radical is almost fully formed, so the whole difference between 1°, 2° and 3°
+radicals shows up in the barrier (Figure~\ref{fig:hydro-halogenation-profiles}). The more reactive reagent is
+the less selective one.
 \end{ideabox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{hydro_halogenation_profiles}
+\figcaption{fig:hydro-halogenation-profiles}{Hydrogen abstraction from propane: primary (grey) and secondary (teal) hydrogen. (a) With a chlorine atom the step is exothermic and the transition states come early, close to the reactants in energy and structure; they differ by only about 3 kJ mol$^{-1}$, although the products differ by 10. (b) With a bromine atom the step is endothermic and the transition states come late, resembling the radicals; they differ by about 15 kJ mol$^{-1}$, so bromination strongly prefers the secondary hydrogen. Energies schematic, gaps to the scale of the text's estimates.}
+\end{figure}
+
+\begin{misconception}
+``Chlorination of propane gives mainly 2-chloropropane, because the secondary radical is more stable, so it
+gives almost only that product.'' Two errors. The statistical factor matters as much as the reactivity: propane
+has three times as many primary hydrogens, and chlorination gives 44\% of the primary product. And chlorine's
+reactivity ratio (3.8) is small because its transition state is early; only bromination is selective enough to
+give one product almost exclusively. The reverse error is to count hydrogens alone and predict 75\%
+1-chloropropane.
+\end{misconception}
+
+The model has limits. The ratios assume monosubstitution; in practice the product also reacts, so an excess of
+alkane is used to limit polyhalogenation. Free-radical halogenation is useful for synthesis only when all the
+hydrogens are equivalent (methane, ethane, cyclohexane, 2,2-dimethylpropane) or when bromination's selectivity
+picks out a single tertiary hydrogen.
 
 \subsection{Combustion, oxidation and other reactions}\label{sec:hydro-combustion-oxidation-other}
 
-Alkanes burn in excess air to carbon dioxide and water, releasing large amounts of energy --- the reason
-they are fuels:
-
+Alkanes burn in excess air to carbon dioxide and water, releasing large amounts of energy, which is why they
+are fuels:
 \[
-\mathrm{C_nH_{2n+2} + \tfrac{3n+1}{2}O_2 \to nCO_2 + (n+1)H_2O}, \qquad \Delta_c H(\mathrm{CH_4}) = -890\ \mathrm{kJ\,mol^{-1}}
+\mathrm{C_nH_{2n+2} + \tfrac{3n+1}{2}\,O_2 \to n\,CO_2 + (n+1)\,H_2O}, \qquad
+\Delta_\mathrm{c}H^\circ(\mathrm{CH_4}) = -890\ \mathrm{kJ\,mol^{-1}}
 \]
+The energy comes from forming the very strong C=O and O--H bonds of the products. Combustion is itself a
+radical chain reaction, which is why a flame or spark is needed to start it. In limited air, incomplete
+combustion produces poisonous carbon monoxide and soot (carbon black, used in inks, printer toner and tyres).
 
-In limited air, incomplete combustion produces poisonous carbon monoxide and soot (carbon black, used in
-inks and tyres). \textbf{Controlled oxidation} with catalysts gives useful products: methane with oxygen
-over Cu at 523 K and 100 atm gives methanol; over \(\mathrm{Mo_2O_3}\), methanal.
+\begin{exbox}{Which fuel gives more energy per gram?}\label{ex:hydro-fuel-energy}
+\(\Delta_\mathrm{c}H^\circ\) is \(-890\ \mathrm{kJ\,mol^{-1}}\) for methane and \(-5471\ \mathrm{kJ\,mol^{-1}}\)
+for octane, \(\mathrm{C_8H_{18}}\). Compare the energy released per gram, and the oxygen needed per mole.
+
+Molar masses: \(\mathrm{CH_4}\) 16.04, \(\mathrm{C_8H_{18}}\) 114.23 \(\mathrm{g\,mol^{-1}}\). Methane:
+\(890/16.04 = 55.5\ \mathrm{kJ\,g^{-1}}\). Octane: \(5471/114.23 = 47.9\ \mathrm{kJ\,g^{-1}}\). Per gram, methane
+releases about 16\% more, because a larger fraction of its mass is hydrogen, and forming O--H bonds releases a
+great deal of energy for very little mass. Oxygen needed: \((3n+1)/2 = 2\) mol for methane and
+\(12.5\) mol for octane.
+\ans{55.5 against 47.9 \(\mathrm{kJ\,g^{-1}}\)}
+\end{exbox}
+
+\textbf{Controlled oxidation} with catalysts gives useful products instead of \(\mathrm{CO_2}\): methane with
+oxygen over copper at 523 K and 100 atm gives methanol; over \(\mathrm{Mo_2O_3}\) it gives methanal. Alkanes with
+a tertiary hydrogen are oxidised by \(\mathrm{KMnO_4}\) to tertiary alcohols:
+\(\mathrm{(CH_3)_3CH \xrightarrow{KMnO_4} (CH_3)_3COH}\). With steam over nickel at about 1273 K, methane gives
+synthesis gas, \(\mathrm{CH_4 + H_2O \to CO + 3H_2}\), the industrial source of hydrogen.
 
 Three industrial reactions of alkanes reshape their skeletons:
 
@@ -162,94 +387,163 @@ Three industrial reactions of alkanes reshape their skeletons:
 \tightlist
 \item
   \textbf{Isomerisation}: straight-chain alkanes are converted to branched isomers by heating with anhydrous
-  \(\mathrm{AlCl_3}\) and HCl. Branched alkanes burn more smoothly in engines (higher octane number).
+  \(\mathrm{AlCl_3}\) and HCl (the reaction goes through carbocations, which rearrange to more stable,
+  branched ones). Branched alkanes burn more smoothly in engines (higher octane number).
 \item
   \textbf{Aromatisation}: alkanes with six or more carbons are converted into aromatic hydrocarbons over
   \(\mathrm{Cr_2O_3}\), \(\mathrm{V_2O_5}\) or \(\mathrm{Mo_2O_3}\) supported on alumina at 773 K and 10--20
-  atm; hexane gives benzene, heptane gives toluene.
+  atm; hexane gives benzene and heptane gives toluene (methylbenzene), with loss of hydrogen.
 \item
   \textbf{Pyrolysis (cracking)}: heating long-chain alkanes at high temperature, often with catalysts,
-  breaks them into smaller alkanes and alkenes. Refineries crack heavy fractions to make more petrol and to
-  produce ethene and propene for the plastics industry.
+  breaks C--C bonds homolytically into smaller alkanes and alkenes. Refineries crack heavy fractions to make
+  more petrol and to produce ethene and propene for the plastics industry.
 \end{itemize}
 
 \begin{connection}
-
-The octane number of petrol measures its resistance to ``knocking'', the premature explosion of fuel in a
-hot cylinder. Heptane, which knocks badly, is defined as 0; 2,2,4-trimethylpentane (iso-octane), which burns
-smoothly, as 100. Branched alkanes form more stable tertiary radicals during combustion, so their radical
-chains propagate more steadily. Isomerisation, aromatisation and cracking are all ways of raising the octane
-number of crude petrol.
-
+The octane number of petrol measures its resistance to ``knocking'', the premature self-ignition of fuel in a
+hot, compressed cylinder. Heptane, which knocks badly, is defined as 0; 2,2,4-trimethylpentane
+(``iso-octane''), which burns smoothly, as 100. Branched alkanes and aromatic hydrocarbons resist self-ignition;
+the detailed reason lies in the radical chain chemistry of combustion and is beyond this book. Isomerisation,
+aromatisation and cracking are all ways of raising the octane number of crude petrol.
 \end{connection}
+
+Alkanes, then, react only when a radical or a flame forces them to. Put a π bond into the chain and everything
+changes: the molecule now carries a cloud of loosely held electrons that polar reagents can attack at room
+temperature.
 
 \section{Alkenes}\label{sec:hydro-part-alkenes}
 
-\subsection{Structure and preparation}\label{sec:hydro-structure-preparation}
+\subsection{Structure, isomerism and physical properties}\label{sec:hydro-alkene-structure}
 
-Alkenes (\(\mathrm{C_nH_{2n}}\)) contain a C=C double bond: one σ bond and one π bond, with the two sp\(^2\)
-carbons and the four atoms attached to them all in one plane
-(\chref{ch:orgfound}, Section~\ref{sec:found-bonds-bonds}). The π electrons, held above and below that plane
-and less tightly than σ electrons, are the reactive centre: they make alkenes \emph{nucleophiles}, attacked
-by electrophiles. Restricted rotation gives \emph{cis--trans} isomerism
-(\chref{ch:isomerism}, Section~\ref{sec:isomer-when-rotation-forbidden}).
+Alkenes (\(\mathrm{C_nH_{2n}}\)) contain a C=C double bond: one σ bond and one π bond. The two carbons are
+sp\(^2\) hybridised, and they and the four atoms attached to them lie in one plane with bond angles close to
+120°; the C=C bond (134 pm) is shorter than C--C (154 pm) (\chref{ch:orgfound},
+Section~\ref{sec:found-bonds-bonds}). The π bond is formed by sideways overlap of the two unhybridised \(p\)
+orbitals, above and below that plane. Sideways overlap is poorer than end-on overlap, so the π bond is the
+weaker of the two: the C=C bond enthalpy (about 614 \(\mathrm{kJ\,mol^{-1}}\)) is less than twice that of C--C
+(348), which puts the π bond at roughly \(614 - 348 = 266\ \mathrm{kJ\,mol^{-1}}\).
+
+These two facts, a weak bond whose electrons sit exposed above and below the molecule, make the π bond the
+reactive centre. Its electrons are held less tightly than σ electrons and are easy for an electron-poor
+reagent to reach, so an alkene behaves as a \emph{nucleophile} and is attacked by \emph{electrophiles}. The π
+bond also prevents rotation about the C=C axis (rotation would twist the two \(p\) orbitals apart and break it),
+which is the origin of \emph{cis}--\emph{trans} isomerism (\chref{ch:isomerism},
+Section~\ref{sec:isomer-when-rotation-forbidden}).
+
+Physically, alkenes resemble the alkanes of similar size: nonpolar or weakly polar, insoluble in water, with
+boiling points rising with chain length; ethene, propene and the butenes are gases. \emph{Cis} and
+\emph{trans} isomers differ slightly. In \emph{cis}-but-2-ene the two small C--CH\(_3\) bond dipoles add to give
+a small dipole moment, while in \emph{trans}-but-2-ene they cancel; the \emph{cis} isomer boils a little higher
+(277 K against 274 K). The more symmetrical \emph{trans} isomer packs better in a crystal and melts higher
+(167 K against 134 K).
+
+\subsection{Preparation of alkenes}\label{sec:hydro-structure-preparation}
+
+Alkenes are made either by adding hydrogen to an alkyne (stopping at the right point) or by removing two atoms or
+groups from adjacent carbons of a saturated compound, an \textbf{elimination}. The box collects the four
+standard routes.
 
 \begin{reactionbox}{Preparations of alkenes}
-
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
   \textbf{Partial hydrogenation of alkynes.} With Lindlar's catalyst (palladium on \(\mathrm{CaCO_3}\),
-  partially poisoned with lead acetate or quinoline) the reaction stops at the alkene and gives the
-  \textbf{\emph{cis}} isomer; with sodium in liquid ammonia it gives the \textbf{\emph{trans}} isomer.
+  partially poisoned with lead ethanoate and quinoline; NCERT describes it as palladised charcoal deactivated
+  with sulphur compounds or quinoline) the reaction stops at the alkene and gives the \textbf{\emph{cis}}
+  isomer; with sodium in liquid ammonia it gives the \textbf{\emph{trans}} isomer.
 \item
   \textbf{Dehydrohalogenation of haloalkanes} with alcoholic KOH:
-  \(\mathrm{CH_3CH_2Br + KOH(alc) \xrightarrow{\Delta} CH_2{=}CH_2 + KBr + H_2O}\). (Aqueous KOH would give
-  the alcohol instead, by substitution: Chapter 6.)
+  \(\mathrm{CH_3CH_2Br + KOH(alc)} \xrightarrow{\Delta} \mathrm{CH_2{=}CH_2 + KBr + H_2O}\). The halogen leaves
+  from one carbon (the α-carbon) and a hydrogen from the next (a β-carbon), so this is a β-elimination.
+  (Aqueous KOH gives the alcohol instead, by substitution: \chref{ch:halo}.)
 \item
   \textbf{Dehydration of alcohols} with concentrated \(\mathrm{H_2SO_4}\) or \(\mathrm{H_3PO_4}\):
-  \(\mathrm{CH_3CH_2OH \xrightarrow{conc.\ H_2SO_4,\ 443\ K} CH_2{=}CH_2 + H_2O}\). Ease: 3° \textgreater{}
-  2° \textgreater{} 1°.
+  \(\mathrm{CH_3CH_2OH \xrightarrow{conc.\ H_2SO_4,\ 443\ K} CH_2{=}CH_2 + H_2O}\). Ease of dehydration:
+  3° \textgreater{} 2° \textgreater{} 1° alcohol.
 \item
   \textbf{Dehalogenation of vicinal dihalides} with zinc dust:
   \(\mathrm{BrCH_2CH_2Br + Zn \to CH_2{=}CH_2 + ZnBr_2}\).
 \end{enumerate}
-
 \end{reactionbox}
+
+\textbf{Why the two reductions of an alkyne give opposite isomers.} On the surface of a metal catalyst, hydrogen
+molecules split into hydrogen atoms held on the metal, and the alkyne lies flat on the surface. Both hydrogen
+atoms are therefore delivered from below, to the \emph{same} face of the triple bond (\emph{syn} addition), and
+the two remaining groups are pushed together on the other side: the \emph{cis} alkene. An unpoisoned catalyst
+would carry on and reduce the alkene to the alkane; the poisons in Lindlar's catalyst weaken it just enough that
+the alkene, which binds to the metal less strongly than the alkyne, leaves the surface before it is reduced.
+Sodium in liquid ammonia works quite differently. A sodium atom gives an electron to the alkyne, ammonia supplies a
+proton, a second electron gives a carbanion on the other carbon, and a second proton completes the reduction. The
+intermediate carbanion can adopt either geometry before it is protonated, and it takes the one with the two alkyl
+groups as far apart as possible, so the product is the \emph{trans} alkene
+(Figure~\ref{fig:hydro-stereoselective-reduction-alkynes}).
 
 \begin{figure}[htbp]
 \centering
 \figinput{hydro_stereoselective_reduction_alkynes}
-\figcaption{fig:hydro-stereoselective-reduction-alkynes}{Stereoselective reduction of alkynes. On the Lindlar catalyst surface both hydrogen atoms are delivered to the same face of the triple bond (syn addition), giving the \emph{cis} alkene. Sodium in liquid ammonia adds electrons and protons one at a time, through an intermediate that prefers the less crowded \emph{trans} geometry.}
+\figcaption{fig:hydro-stereoselective-reduction-alkynes}{Stereoselective reduction of but-2-yne. On the Lindlar catalyst both hydrogen atoms come from the metal surface to the same face of the triple bond (\emph{syn} addition), giving \emph{cis}-but-2-ene. Sodium in liquid ammonia adds an electron, a proton, an electron and a proton in turn; the carbanion intermediate takes the less crowded arrangement, giving \emph{trans}-but-2-ene. The two methyl groups are on the same side in the first product and on opposite sides in the second.}
 \end{figure}
 
-\textbf{Which alkene forms in an elimination?} When a haloalkane or alcohol can lose a hydrogen from either
-of two neighbouring carbons, two alkenes are possible. The major product is usually the \textbf{more
-substituted alkene} --- the one with more alkyl groups on the double-bond carbons --- because it is more
-stable (\chref{ch:electronic}, Section~\ref{sec:elec-hyperconjugation}). This is \textbf{Saytzeff's
-(Zaitsev's) rule}:
+\textbf{Which alkene forms in an elimination?} When a haloalkane or alcohol can lose a hydrogen from either of
+two neighbouring carbons, two alkenes are possible. 2-Bromobutane can lose a hydrogen from C1 (giving
+but-1-ene) or from C3 (giving but-2-ene). The major product is usually the \textbf{more substituted alkene}, the
+one with more alkyl groups on the double-bond carbons. This is \textbf{Saytzeff's (Zaitsev's) rule}
+(Figure~\ref{fig:hydro-saytzeff-elimination-2}). The reason is stability. Each C--H bond on a carbon next to the
+double bond (an α-hydrogen, counted from the C=C) can donate a little electron density into the π system by
+hyperconjugation (\chref{ch:electronic}, Section~\ref{sec:elec-hyperconjugation}); but-2-ene has six such
+hydrogens and but-1-ene two. The evidence is the heat released on hydrogenation: about 127
+\(\mathrm{kJ\,mol^{-1}}\) for but-1-ene but only 120 for \emph{cis}- and 116 for \emph{trans}-but-2-ene, which
+therefore start lower in energy. In the elimination step the transition state already has partial double-bond
+character, so the more stable alkene also forms faster.
 
 \begin{figure}[htbp]
 \centering
 \figinput{hydro_saytzeff_elimination_2}
-\figcaption{fig:hydro-saytzeff-elimination-2}{Saytzeff elimination of 2-bromobutane. The disubstituted but-2-ene (6 α-hydrogens) is favoured over the monosubstituted but-1-ene (2 α-hydrogens).}
+\figcaption{fig:hydro-saytzeff-elimination-2}{Saytzeff elimination of 2-bromobutane with alcoholic KOH. Removing a hydrogen from C3 gives the disubstituted but-2-ene (six α-hydrogens, the more stable alkene, 81\%); removing one from C1 gives the monosubstituted but-1-ene (two α-hydrogens, 19\%). Most of the but-2-ene is the \emph{trans} isomer.}
 \end{figure}
 
-Dehydration of alcohols goes through a carbocation (protonation of --OH, loss of water), so it obeys
-Saytzeff's rule \emph{and} is subject to rearrangement
-(\chref{ch:electronic}, Section~\ref{sec:elec-carbocations}): 3,3-dimethylbutan-2-ol gives mainly
-2,3-dimethylbut-2-ene after a methyl shift.
+Saytzeff's rule has a limit: a very bulky base, such as potassium \emph{tert}-butoxide, cannot reach the
+inner hydrogen easily and removes a more exposed terminal one, giving mainly the less substituted (Hofmann)
+alkene (\chref{ch:halo}).
+
+\textbf{Dehydration goes through a carbocation.} Acid-catalysed dehydration of a secondary or tertiary alcohol
+takes three steps: the --OH oxygen is protonated, turning a poor leaving group (\(\mathrm{OH^-}\)) into a good
+one (water); water leaves, giving a carbocation; and a neighbouring C--H bond gives up its proton, its electron
+pair forming the π bond:
+\[
+\mathrm{R_2CH{-}CR'_2{-}OH \xrightarrow{+H^+} R_2CH{-}CR'_2{-}OH_2^+ \xrightarrow{-H_2O} R_2CH{-}C^+R'_2
+\xrightarrow{-H^+} R_2C{=}CR'_2}
+\]
+This explains the order 3° \textgreater{} 2° \textgreater{} 1° (it follows carbocation stability) and the
+products: the cation loses the proton that gives the more substituted alkene (Saytzeff), and it may first
+rearrange to a more stable cation (\chref{ch:electronic}, Section~\ref{sec:elec-carbocations}).
+
+\begin{exbox}{Dehydration with a rearrangement}\label{ex:hydro-dehydration-shift}
+Predict the major alkene from 3,3-dimethylbutan-2-ol, \(\mathrm{(CH_3)_3C{-}CH(OH){-}CH_3}\), and concentrated
+\(\mathrm{H_2SO_4}\).
+
+\emph{Reasoning.} Protonation and loss of water give a \emph{secondary} cation at C2,
+\(\mathrm{(CH_3)_3C{-}\overset{+}{C}H{-}CH_3}\). Next to it, C3 carries three methyl groups. If one methyl
+moves to C2 with its bonding pair (a 1,2-methyl shift), the charge moves to C3, which now bears two methyls and
+C2: a \emph{tertiary} cation, \(\mathrm{(CH_3)_2\overset{+}{C}{-}CH(CH_3)_2}\). This cation can lose a proton
+from C2 (giving \(\mathrm{(CH_3)_2C{=}C(CH_3)_2}\), with four alkyl groups on the double bond) or from a methyl
+group (giving \(\mathrm{CH_2{=}C(CH_3){-}CH(CH_3)_2}\), with two). By Saytzeff's rule the major product is
+\textbf{2,3-dimethylbut-2-ene}. Without the shift, the expected product, 3,3-dimethylbut-1-ene, is only a
+minor one.
+\ans{2,3-dimethylbut-2-ene}
+\end{exbox}
 
 \subsection{Electrophilic addition: the master pattern}\label{sec:hydro-electrophilic-addition-master}
 
-The characteristic reaction of alkenes is \textbf{addition}: the π bond breaks and two new σ bonds form, one
-to each carbon. Because two σ bonds are stronger than one σ plus one π, addition is almost always
-exothermic. The mechanism with polar reagents (HX, \(\mathrm{X_2}\), \(\mathrm{H_2O/H^+}\)) is
-\textbf{electrophilic addition}, in two steps:
+The characteristic reaction of alkenes is \textbf{addition}: the π bond breaks and two new σ bonds form, one to
+each carbon. Bond enthalpies show why it is favourable. Adding HBr to ethene breaks the π bond (about 266
+\(\mathrm{kJ\,mol^{-1}}\)) and H--Br (366), and forms C--H (413) and C--Br (293):
+\(\Delta H \approx (266 + 366) - (413 + 293) = -74\ \mathrm{kJ\,mol^{-1}}\). Two σ bonds are stronger than the
+π bond and the bond they replace, so addition is almost always exothermic. With polar reagents (HX,
+\(\mathrm{X_2}\), \(\mathrm{H_2O/H^+}\)) the mechanism is \textbf{electrophilic addition}, in two steps:
 
 \begin{mechbox}{Electrophilic addition of HBr to propene}
-
 \begin{center}
 \setchemfig{atom sep=2.0em}
 \chemfig{H_3C-CH=[@{pi}]CH_2}\hspace{1.4em}\chemfig{@{h}H-[@{hb}]@{br}Br}
@@ -261,161 +555,297 @@ exothermic. The mechanism with polar reagents (HX, \(\mathrm{X_2}\), \(\mathrm{H
 \chemfig{H_3C-CH(-[6]Br)-CH_3}
 \end{center}
 
-\textbf{Step 1 (slow).} The π electrons attack the hydrogen of HBr (the electrophile); the H--Br bond breaks
-with Br taking both electrons. The hydrogen attaches to one carbon of the former double bond and the other
-carbon becomes a carbocation. \textbf{Step 2 (fast).} Bromide, a nucleophile, uses a lone pair to bond to
-the carbocation.
-
+\textbf{Step 1 (slow).} The π electrons attack the hydrogen of HBr (the electrophile); as the new C--H bond
+forms, the H--Br bond breaks with bromine taking both electrons. The hydrogen attaches to C1 of the former
+double bond, and C2, which has lost its share of the π pair, becomes a carbocation. \textbf{Step 2 (fast).}
+Bromide, a nucleophile, uses a lone pair to bond to the carbocation.
 \end{mechbox}
 
-With an unsymmetrical alkene such as propene, \(\mathrm{H^+}\) could add to either carbon. Adding it to C1
-(the \(\mathrm{CH_2}\) end) gives a \emph{secondary} carbocation at C2; adding it to C2 would give a
-\emph{primary} carbocation at C1. The secondary cation is far more stable, forms faster, and leads to
-2-bromopropane. The general statement is \textbf{Markovnikov's rule} (1869): \emph{in the addition of HX to
-an unsymmetrical alkene, the hydrogen adds to the carbon that already has more hydrogens.} Its modern
-meaning is simpler and more powerful:
+\textbf{Markovnikov's rule.} With an unsymmetrical alkene such as propene, \(\mathrm{H^+}\) could add to either
+carbon. Adding it to C1 (the \(\mathrm{CH_2}\) end) gives a \emph{secondary} carbocation at C2; adding it to C2
+would give a \emph{primary} carbocation at C1. The secondary cation, stabilised by two alkyl groups
+(hyperconjugation and +I), is far more stable. By the Hammond postulate the transition state of this endothermic
+step resembles the cation, so the path to the secondary cation has the lower barrier and is the one actually
+followed (Figure~\ref{fig:hydro-markovnikov-profile}); the product is 2-bromopropane. The empirical statement of
+this is \textbf{Markovnikov's rule} (1869): \emph{in the addition of HX to an unsymmetrical alkene, the hydrogen
+adds to the carbon that already has more hydrogens.} Its modern meaning is simpler and more powerful.
 
-\begin{keybox}{}
-
-Electrophilic addition proceeds through the more stable carbocation. Markovnikov's rule is just a
-consequence: putting \(\mathrm{H^+}\) on the carbon with more hydrogens leaves the positive charge on the
-more substituted carbon.
-
+\begin{keybox}{Markovnikov's rule, explained}
+Electrophilic addition proceeds through the more stable carbocation. Markovnikov's rule is a consequence:
+putting \(\mathrm{H^+}\) on the carbon with more hydrogens leaves the positive charge on the more substituted
+carbon, where alkyl groups stabilise it.
 \end{keybox}
 
-The same carbocation reasoning predicts rearrangements: 3-methylbut-1-ene with HBr gives mainly
-2-bromo-2-methylbutane, after a 1,2-hydride shift converts the first-formed secondary cation into a tertiary
-one.
+\begin{figure}[htbp]
+\centering
+\tikzfig{hydro_markovnikov_profile}
+\figcaption{fig:hydro-markovnikov-profile}{Energy profiles for the two possible protonations of propene. Protonation at C1 (teal) leads to the secondary cation through a much lower transition state than protonation at C2 (grey, dashed), which would give the primary cation; the reaction therefore goes almost entirely through the secondary cation, and bromide's attack on it (the second, small barrier) gives 2-bromopropane. Energies schematic.}
+\end{figure}
 
-\textbf{The peroxide (Kharasch) effect.} In 1933 Morris Kharasch found that HBr adds to propene the
-``wrong'' way --- giving 1-bromopropane --- when the alkene contains traces of peroxides. Peroxides start a
-free-radical chain, and the regiochemistry is now set by radical stability instead of cation stability:
+The reactivity of the hydrogen halides follows the same reasoning: the slow step breaks the H--X bond, so the
+weaker the bond (the stronger the acid), the faster the addition: \(\mathrm{HI > HBr > HCl > HF}\).
 
-\begin{mechbox}{Anti-Markovnikov addition of HBr (peroxide effect)}
+\begin{exbox}{Markovnikov addition with a hydride shift}\label{ex:hydro-markovnikov-shift}
+Predict the major product of HBr with 3-methylbut-1-ene, \(\mathrm{CH_2{=}CH{-}CH(CH_3)_2}\).
 
-\textbf{Initiation.} \(\mathrm{RO{-}OR \xrightarrow{\Delta} 2RO^{\bullet}}\);
-\(\mathrm{RO^{\bullet} + HBr \to ROH + Br^{\bullet}}\).
-
-\textbf{Propagation.} The bromine \emph{radical} adds first, to the end carbon, giving the more stable
-secondary radical: \(\mathrm{Br^{\bullet} + CH_2{=}CHCH_3 \to BrCH_2{-}{}^{\bullet}CHCH_3}\). The radical
-then takes H from HBr, regenerating \(\mathrm{Br^{\bullet}}\):
-\(\mathrm{BrCH_2{-}{}^{\bullet}CHCH_3 + HBr \to BrCH_2CH_2CH_3 + Br^{\bullet}}\).
-
-Because Br (not H) adds first, and it goes to the carbon that leaves the more stable radical, bromine ends
-up on the \emph{less} substituted carbon.
-
-\end{mechbox}
+\emph{Reasoning.} \(\mathrm{H^+}\) adds to C1 (Markovnikov), giving the secondary cation
+\(\mathrm{CH_3{-}\overset{+}{C}H{-}CH(CH_3)_2}\). The neighbouring C3 carries one hydrogen; if it moves to C2
+with its bonding pair (a 1,2-hydride shift, \chref{ch:electronic}, Figure~\ref{fig:elec-1-2-hydride}), the
+charge moves to C3, which bears two methyls and C2: a tertiary cation,
+\(\mathrm{CH_3CH_2{-}\overset{+}{C}(CH_3)_2}\). Bromide captures mainly this more stable cation. The major
+product is \textbf{2-bromo-2-methylbutane}, \(\mathrm{CH_3CH_2CBr(CH_3)_2}\); the unrearranged
+2-bromo-3-methylbutane is the minor product.
+\ans{2-bromo-2-methylbutane}
+\end{exbox}
 
 \begin{misconception}
+``Markovnikov's rule says H goes to the carbon with more H, so that is what always happens.'' The rule in that
+form is only a shortcut, and it fails whenever the shortcut and the cation disagree. In
+\(\mathrm{CF_3CH{=}CH_2}\), putting H on the \(\mathrm{CH_2}\) end would place the cation next to the strongly
+electron-withdrawing \(\mathrm{CF_3}\) group (−I), which destabilises it badly; the cation forms on the end
+carbon instead, and HBr gives \(\mathrm{CF_3CH_2CH_2Br}\). The shortcut also misses rearrangements (Example~\ref{ex:hydro-markovnikov-shift})
+and does not apply at all when the mechanism is not ionic, as in the peroxide effect below. Reason from the
+carbocation, not from the count of hydrogens.
+\end{misconception}
 
-The peroxide effect works \emph{only} with HBr. With HCl, the H--Cl bond (431 \(\mathrm{kJ\,mol^{-1}}\)) is
-too strong for the second propagation step to be fast enough. With HI, the iodine atom adds to the alkene
-too slowly and iodine atoms combine to \(\mathrm{I_2}\) instead. HCl and HI always add by Markovnikov's
-rule, peroxides or not.
+\textbf{The peroxide (Kharasch) effect.} In 1933 Morris Kharasch found that HBr adds to propene the ``wrong''
+way, giving 1-bromopropane, when the alkene contains traces of peroxides (compounds with an O--O bond, such as
+benzoyl peroxide). A peroxide has a weak O--O bond that breaks on gentle heating, and the radicals it gives start
+a free-radical chain. The regiochemistry is now set by radical stability instead of cation stability, and
+because the species that adds first is a bromine atom instead of a proton, the result is reversed.
 
+\begin{mechbox}{Anti-Markovnikov addition of HBr (peroxide effect)}
+\begin{center}
+\setchemfig{atom sep=2.0em}
+\chemfig{@{br}Br^{\bullet}}\hspace{1.6em}\chemfig{@{c1}CH_2=[@{pi}]@{c2}CH-CH_3}
+\chemmove{\draw[fishhook](br.north)..controls +(70:6mm) and +(110:6mm)..([xshift=-6pt]c1.north);
+  \draw[fishhook](pi)..controls +(110:7mm) and +(70:6mm)..([xshift=-3pt]c1.north);
+  \draw[fishhook](pi)..controls +(-60:6mm) and +(-110:6mm)..(c2.south);}
+\quad$\longrightarrow$\quad
+\chemfig{Br-CH_2-\charge{90=\.}{C}H-CH_3}
+\quad$\xrightarrow{\ \mathrm{H{-}Br}\ }$\quad
+\chemfig{Br-CH_2-CH_2-CH_3}\ \ $+\ \mathrm{Br^{\bullet}}$
+\end{center}
+
+\textbf{Initiation.} \(\mathrm{RO{-}OR} \xrightarrow{\Delta} \mathrm{2RO^{\bullet}}\), then
+\(\mathrm{RO^{\bullet} + H{-}Br \to RO{-}H + Br^{\bullet}}\).
+
+\textbf{Propagation.} The bromine \emph{atom} adds first, to the end carbon. One electron of the π bond pairs
+with bromine's odd electron to make the C--Br bond, and the other stays on C2 (three fish-hooks): the result is
+the more stable \emph{secondary} radical,
+\(\mathrm{Br^{\bullet} + CH_2{=}CHCH_3 \to BrCH_2{-}\overset{\bullet}{C}HCH_3}\). Had bromine added to C2,
+the radical would have been primary. The radical then takes a hydrogen atom from HBr, regenerating
+\(\mathrm{Br^{\bullet}}\) to continue the chain:
+\(\mathrm{BrCH_2{-}\overset{\bullet}{C}HCH_3 + HBr \to BrCH_2CH_2CH_3 + Br^{\bullet}}\).
+
+Because Br (not H) adds first, and it goes to the carbon that leaves the more stable radical, bromine ends up on
+the \emph{less} substituted carbon. Both rules, ionic and radical, obey one principle: the reaction goes through
+the more stable intermediate.
+\end{mechbox}
+
+Why only HBr? A radical chain runs only if both propagation steps are exothermic (or nearly so), as we saw for
+halogenation. The same bond-enthalpy estimate settles the question for the three hydrogen halides.
+
+\begin{derivbox}{Why the peroxide effect works only for HBr}
+Step (i), \(\mathrm{X^{\bullet}}\) adds to the alkene: the π bond (266) is broken and a C--X bond is formed,
+\(\Delta H_\mathrm{i} = 266 - D(\mathrm{C{-}X})\). Step (ii), the carbon radical takes H from HX: the H--X bond
+is broken and a C--H bond (413) is formed, \(\Delta H_\mathrm{ii} = D(\mathrm{H{-}X}) - 413\). All in
+\(\mathrm{kJ\,mol^{-1}}\):
+\[
+\begin{array}{lccc}
+ & D(\mathrm{C{-}X}),\ D(\mathrm{H{-}X}) & \Delta H_\mathrm{i} & \Delta H_\mathrm{ii}\\[2pt]
+\mathrm{HCl} & 351,\ 431 & -85 & +18\\
+\mathrm{HBr} & 293,\ 366 & -27 & -47\\
+\mathrm{HI} & 234,\ 299 & +32 & -114
+\end{array}
+\]
+Only for HBr are both steps exothermic. With HCl the strong H--Cl bond makes step (ii) uphill, so the chain is
+too slow to compete with ionic addition. With HI the weak C--I bond makes step (i) uphill; iodine atoms combine
+to \(\mathrm{I_2}\) instead of adding.
+\end{derivbox}
+
+\begin{misconception}
+``Peroxides reverse the addition of any HX.'' The peroxide effect works \emph{only} with HBr, for the reasons in
+the box above. HCl and HI add by Markovnikov's rule whether peroxides are present or not; propene with HCl and
+benzoyl peroxide still gives 2-chloropropane.
 \end{misconception}
 
 \subsection{Other addition reactions}\label{sec:hydro-other-addition-reactions}
 
-\textbf{Halogens.} Bromine adds rapidly to alkenes at room temperature, as in
-\(\mathrm{CH_2{=}CH_2 + Br_2}\) \(\mathrm{{}\to BrCH_2CH_2Br}\). The reddish-brown colour of bromine water
-or bromine in \(\mathrm{CCl_4}\) disappears instantly, which is the standard test for unsaturation. The
-mechanism passes through a cyclic \textbf{bromonium ion}: the approaching \(\mathrm{Br_2}\) is polarised by
-the π cloud, one bromine bonds to \emph{both} carbons at once, and bromide then opens the three-membered
-ring from the opposite face. Addition is therefore \textbf{\emph{anti}} --- the two bromines end up on
-opposite sides --- and \emph{cis}-but-2-ene gives the racemic dibromide while \emph{trans}-but-2-ene gives
-the \emph{meso} one.
+The same π electrons react with many other reagents. Each addition below is worth knowing for its product, but
+also for what it shows about the mechanism.
+
+\textbf{Halogens.} Bromine adds rapidly to alkenes at room temperature:
+\(\mathrm{CH_2{=}CH_2 + Br_2 \to BrCH_2CH_2Br}\). The reddish-brown colour of bromine water or of bromine in
+\(\mathrm{CCl_4}\) disappears at once, which is the standard test for unsaturation. Bromine is not polar, but as
+it approaches the π cloud its electrons are pushed to the far end: the near bromine becomes δ+ and is attacked by
+the π electrons, while the far one leaves as bromide. The near bromine uses one of its lone pairs to bond to
+\emph{both} carbons at once, forming a three-membered ring, the \textbf{bromonium ion}, instead of an open
+carbocation. The bridging bromine blocks one face of the molecule, so bromide must open the ring from the
+opposite face. Addition is therefore \textbf{\emph{anti}}: the two bromine atoms end up on opposite faces of the
+original double bond (Figure~\ref{fig:hydro-addition-bromine-through}). That is why \emph{trans}-but-2-ene gives
+the \emph{meso} 2,3-dibromobutane, while \emph{cis}-but-2-ene gives the racemic mixture of its two enantiomers
+(\chref{ch:isomerism}, Section~\ref{sec:isomer-more-than-one}). Chlorine reacts the same way.
 
 \begin{figure}[htbp]
 \centering
-\figinput{hydro_addition_bromine_through}
-\figcaption{fig:hydro-addition-bromine-through}{Addition of bromine through a bromonium ion. The bridging bromine blocks one face of the molecule, so bromide must attack from the other face: the two bromine atoms end up \emph{anti} to each other.}
+\tikzfig{hydro_addition_bromine_through}
+\figcaption{fig:hydro-addition-bromine-through}{Addition of bromine to a \emph{trans} alkene RCH=CHR, seen edge-on (wedges point towards the reader, hashed bonds away). The π bond attacks one bromine while the Br--Br bond breaks; the bromonium ion bridges the top face. Bromide's lone pair attacks a carbon from the bottom face as the C--Br$^+$ bond breaks, so the two bromine atoms end up on opposite faces: \emph{anti} addition.}
 \end{figure}
 
-\textbf{Water (acid-catalysed hydration).} Alkenes add water in the presence of dilute acid, by the same
-carbocation mechanism as HX, following Markovnikov's rule:
-\[\mathrm{CH_3CH{=}CH_2 + H_2O \xrightarrow{H^+} CH_3CH(OH)CH_3}\] Ethanol is made industrially by this
-route from ethene.
+\textbf{Water (acid-catalysed hydration).} In the presence of dilute sulphuric acid, alkenes add water by the
+same carbocation mechanism as HX, so the addition follows Markovnikov's rule:
+\[
+\mathrm{CH_3CH{=}CH_2 + H_2O \xrightarrow{H^+} CH_3CH(OH)CH_3}
+\]
+The steps are: the π bond takes \(\mathrm{H^+}\) from \(\mathrm{H_3O^+}\) (giving the secondary cation); a water
+molecule uses a lone pair to bond to the cation (giving a protonated alcohol); and that ion passes its extra
+proton to another water molecule, regenerating the acid catalyst. Ethanol is made industrially from ethene this
+way (over phosphoric acid at high temperature and pressure). Rearrangements can occur here too.
 
-\textbf{Hydrogen.} \(\mathrm{H_2}\) adds over Ni, Pd or Pt (syn addition on the metal surface).
-Hydrogenation of vegetable oils to make margarine and \emph{vanaspati} ghee converts liquid unsaturated fats
-into solid saturated ones.
+\textbf{Hydrogen.} \(\mathrm{H_2}\) adds over Ni, Pd or Pt, both hydrogen atoms coming from the metal surface to
+the same face (\emph{syn} addition). Hydrogenation of vegetable oils to make margarine and \emph{vanaspati}
+ghee converts liquid unsaturated fats into solid saturated ones.
 
-\textbf{Oxidation.} Cold, dilute, alkaline potassium permanganate (\textbf{Baeyer's reagent}) converts an
-alkene to a 1,2-diol (syn addition), and its purple colour fades as brown \(\mathrm{MnO_2}\) precipitates
---- a second test for unsaturation. Hot, acidic permanganate cleaves the double bond completely: a
-\(\mathrm{{=}CH_2}\) end becomes \(\mathrm{CO_2 + H_2O}\), an \(\mathrm{RCH{=}}\) end becomes a carboxylic
-acid RCOOH, and an \(\mathrm{R_2C{=}}\) end becomes a ketone.
+\textbf{Oxidation.} Cold, dilute, alkaline potassium permanganate (\textbf{Baeyer's reagent}) adds two --OH groups
+to the same face, giving a 1,2-diol (\emph{syn} addition): ethene gives ethane-1,2-diol. The purple colour fades
+and brown \(\mathrm{MnO_2}\) precipitates, a second test for unsaturation. Hot, acidic permanganate (or
+dichromate) goes further and cleaves the double bond completely, and each end is oxidised as far as it can go: a
+\(\mathrm{{=}CH_2}\) end becomes \(\mathrm{CO_2 + H_2O}\), an \(\mathrm{RCH{=}}\) end becomes a carboxylic acid
+RCOOH, and an \(\mathrm{R_2C{=}}\) end becomes a ketone, which resists further oxidation because it has no H on
+the carbonyl carbon.
 
-\textbf{Ozonolysis.} Ozone adds across C=C to form an ozonide, which is decomposed with zinc and water to
-give two carbonyl compounds, one from each end of the double bond. The double bond is simply cut, and an
-oxygen is attached to each carbon:
+\textbf{Ozonolysis.} Ozone adds across C=C to form an unstable ozonide, which is decomposed with zinc dust and
+water to give two carbonyl compounds, one from each end of the double bond. In effect the double bond is cut and
+an oxygen is attached by a double bond to each carbon (Figure~\ref{fig:hydro-ozonolysis-cuts-c}). The zinc
+removes the hydrogen peroxide also formed, which would otherwise oxidise the aldehydes to acids. So a
+\(\mathrm{{=}CH_2}\) end gives methanal, an \(\mathrm{RCH{=}}\) end an aldehyde, and an \(\mathrm{R_2C{=}}\) end a
+ketone.
 
 \begin{figure}[htbp]
 \centering
 \figinput{hydro_ozonolysis_cuts_c}
-\figcaption{fig:hydro-ozonolysis-cuts-c}{Ozonolysis cuts a C=C bond into two C=O groups. Working backwards — joining the two carbonyl carbons with a double bond after removing the oxygens — reconstructs the alkene. This made ozonolysis the classical method for locating double bonds in unknown compounds.}
+\figcaption{fig:hydro-ozonolysis-cuts-c}{Ozonolysis cuts the C=C bond (crimson) into two C=O groups: 2-methylbut-2-ene gives propanone from its \ce{(CH3)2C=} end and ethanal from its \ce{=CHCH3} end. Working backwards (removing the two oxygens and joining the carbonyl carbons by a double bond) reconstructs the alkene, which made ozonolysis the classical method of locating double bonds.}
 \end{figure}
 
-\textbf{Polymerisation.} Under high pressure with a trace of oxygen or peroxide (a radical initiator), or
-with Ziegler--Natta catalysts, thousands of ethene molecules add to one another to form polythene,
-\(\mathrm{n\,CH_2{=}CH_2 \to {-}(CH_2{-}CH_2)_n{-}}\). Propene gives polypropene; chloroethene gives PVC
-(\chref{ch:polymers}).
+\begin{exbox}{Working backwards from ozonolysis products}\label{ex:hydro-ozonolysis-back}
+An alkene \(\mathrm{C_6H_{12}}\) gives propanone and propanal on ozonolysis. Identify it, and give the products
+it would give with hot acidic \(\mathrm{KMnO_4}\).
+
+\emph{Method.} Write the two carbonyl compounds with their C=O groups facing each other, delete the two oxygens
+and join the carbons with a double bond; check the formula.
+
+\(\mathrm{(CH_3)_2C{=}O}\) and \(\mathrm{O{=}CHCH_2CH_3}\) join to \(\mathrm{(CH_3)_2C{=}CHCH_2CH_3}\),
+\textbf{2-methylpent-2-ene}: six carbons and twelve hydrogens, as required. With hot acidic permanganate the
+\(\mathrm{(CH_3)_2C{=}}\) end again gives propanone, but the \(\mathrm{{=}CHCH_2CH_3}\) end is oxidised past the
+aldehyde to \textbf{propanoic acid}.
+\ans{2-methylpent-2-ene}
+\end{exbox}
+
+\begin{misconception}
+``Ozonolysis and hot permanganate give the same products.'' They agree only for ketone ends. Ozonolysis with
+zinc stops at the aldehyde (\(\mathrm{RCH{=}} \to\) RCHO; \(\mathrm{{=}CH_2} \to\) HCHO), while hot acidic
+permanganate oxidises further (\(\mathrm{RCH{=}} \to\) RCOOH; \(\mathrm{{=}CH_2} \to \mathrm{CO_2}\)). Reading a
+structure-determination problem, check which reagent was used before joining the fragments.
+\end{misconception}
+
+\textbf{Polymerisation.} Under high pressure with a trace of oxygen or a peroxide (a radical initiator), or with
+Ziegler--Natta catalysts, thousands of ethene molecules add to one another to form polythene,
+\(\mathrm{n\,CH_2{=}CH_2 \to {-}(CH_2{-}CH_2)_n{-}}\). The radical version is a chain reaction of the kind met
+above: the initiator radical adds to the π bond, the new carbon radical adds to the next ethene, and so on.
+Propene gives polypropene and chloroethene gives PVC (\chref{ch:polymers}).
+
+A triple bond offers two π bonds instead of one, so the next family adds reagents twice; it also turns out to
+have a property no alkene or alkane has, an acidic hydrogen.
 
 \section{Alkynes}\label{sec:hydro-part-alkynes}
 
 \subsection{Structure, preparation and acidity}\label{sec:hydro-structure-preparation-acidity}
 
-Alkynes (\(\mathrm{C_nH_{2n-2}}\)) contain a C\(\equiv\)C triple bond: one σ bond and two π bonds at right
-angles, around two linear sp carbons (\chref{ch:orgfound}, Section~\ref{sec:found-bonds-bonds}). Ethyne
-(acetylene), the simplest, burns in oxygen with a flame of about 3300 °C and is used for welding and cutting
-steel.
+Alkynes (\(\mathrm{C_nH_{2n-2}}\)) contain a C\(\equiv\)C triple bond: one σ bond and two π bonds at right angles
+to each other, around two sp-hybridised carbons. Each sp carbon has two hybrid orbitals pointing in opposite
+directions, so the C--C\(\equiv\)C--C unit is linear (180°), and the two π bonds merge into a cylinder of
+electron density around the axis (\chref{ch:orgfound}, Section~\ref{sec:found-bonds-bonds}). The triple bond is
+the shortest carbon--carbon bond, 120 pm. Ethyne (acetylene), the simplest alkyne, burns in oxygen with a flame
+of about 3300 °C and is used for welding and cutting steel. Physical properties follow the alkanes and alkenes:
+the first three alkynes are gases, and all are insoluble in water.
 
 \begin{reactionbox}{Preparations of alkynes}
-
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
   \textbf{From calcium carbide} (industrial ethyne): \(\mathrm{CaC_2 + 2H_2O \to HC{\equiv}CH + Ca(OH)_2}\).
-  Calcium carbide itself is made by heating quicklime with coke at about 2300 K.
+  Calcium carbide is made by heating quicklime with coke in an electric furnace at about 2300 K,
+  \(\mathrm{CaO + 3C \to CaC_2 + CO}\).
 \item
-  \textbf{From vicinal dihalides} by double dehydrohalogenation: alcoholic KOH removes the first HX to give
-  a vinyl halide; the second, harder elimination needs sodamide: \[
+  \textbf{From vicinal dihalides} by double dehydrohalogenation: alcoholic KOH removes the first HX to give a
+  vinyl halide; the second elimination, from the stronger vinylic C--X bond, needs the much stronger base
+  sodamide: \[
   \mathrm{BrCH_2CH_2Br \xrightarrow{KOH(alc)} CH_2{=}CHBr \xrightarrow{NaNH_2} HC{\equiv}CH}
   \]
 \end{enumerate}
-
 \end{reactionbox}
 
-\textbf{Acidity of terminal alkynes.} The hydrogen on a triple-bonded carbon is weakly acidic
-(p\(K_a \approx 25\)), because the lone pair of the acetylide ion left behind occupies an sp orbital with
-50\% \(s\)-character (\chref{ch:electronic}, Section~\ref{sec:elec-makes-acid-strong}). Ethyne is not acidic
-enough to react with aqueous NaOH, but it reacts with sodium metal or sodamide to form sodium acetylide, and
-with ammoniacal silver nitrate or ammoniacal copper(I) chloride to form insoluble metal acetylides:
+\textbf{Acidity of terminal alkynes.} The hydrogen on a triple-bonded carbon is weakly acidic. The p\(K_a\) of
+ethyne is about 25, against about 44 for ethene and 50 for ethane (\chref{ch:electronic},
+Section~\ref{sec:elec-makes-acid-strong}). The difference lies in the orbital that holds the lone pair of the
+anion left behind. In the ethynide (acetylide) ion it is an sp orbital, with 50\% \(s\)-character; in the anions
+of ethene and ethane it is sp\(^2\) (33\%) and sp\(^3\) (25\%). An \(s\) orbital is held closer to the nucleus
+than a \(p\) orbital, so the more \(s\)-character, the closer and more tightly the lone pair is held, and the more
+stable (less basic) the anion. A more stable conjugate base means a stronger acid.
 
+An acid--base reaction goes in the direction that forms the weaker acid (\chref{ch:equilibrium},
+Section~\ref{sec:eqm-conjugate-acid-base}). Ethyne is not acidic enough to react with aqueous NaOH, but it reacts
+with sodium metal or sodamide to form sodium ethynide, and with ammoniacal silver nitrate or ammoniacal
+copper(I) chloride to form insoluble metal acetylides:
 \[
 \mathrm{HC{\equiv}CH + Na \to HC{\equiv}C^-Na^+ + \tfrac12 H_2}
-\] \[
-\mathrm{HC{\equiv}CH + 2[Ag(NH_3)_2]^+ \to AgC{\equiv}CAg\!\downarrow\ (white)}
-\] \[
-\mathrm{HC{\equiv}CH + 2[Cu(NH_3)_2]^+ \to CuC{\equiv}CCu\!\downarrow\ (red\text{-}brown)}
+\]
+\[
+\mathrm{HC{\equiv}CH + 2[Ag(NH_3)_2]^+ \to AgC{\equiv}CAg\!\downarrow\ (white) + 2NH_4^+ + 2NH_3}
+\]
+\[
+\mathrm{HC{\equiv}CH + 2[Cu(NH_3)_2]^+ \to CuC{\equiv}CCu\!\downarrow\ (red\text{-}brown) + 2NH_4^+ + 2NH_3}
 \]
 
-\begin{ideabox}{}
+\begin{exbox}{Which bases can deprotonate ethyne?}\label{ex:hydro-ethyne-acidity}
+Estimate the equilibrium constant for \(\mathrm{HC{\equiv}CH + B^- \rightleftharpoons HC{\equiv}C^- + HB}\) when
+\(\mathrm{B^-}\) is (a) \(\mathrm{NH_2^-}\) (p\(K_a\) of \(\mathrm{NH_3}\) about 38), (b) \(\mathrm{OH^-}\)
+(p\(K_a\) of water 15.7).
 
+\emph{Reasoning.} The equilibrium constant is the ratio of the acid dissociation constants of the acid on the
+left and the acid on the right: \(K = K_a(\mathrm{HC{\equiv}CH})/K_a(\mathrm{HB}) =
+10^{\,\mathrm{p}K_a(\mathrm{HB}) - \mathrm{p}K_a(\mathrm{HC{\equiv}CH})}\).
+
+(a) \(K = 10^{38-25} = 10^{13}\): complete conversion; sodamide makes sodium ethynide. (b)
+\(K = 10^{15.7-25} = 10^{-9.3} = 5\times10^{-10}\): essentially no reaction. Run backwards, the same number says
+that ethynide added to water is protonated at once.
+\ans{(a) \(10^{13}\); (b) \(5\times10^{-10}\)}
+\end{exbox}
+
+\begin{ideabox}{Only terminal alkynes are acidic}
 Only \emph{terminal} alkynes (\(\mathrm{R{-}C{\equiv}C{-}H}\)) have an acidic hydrogen. Precipitation with
-Tollens' reagent (ammoniacal silver nitrate) or ammoniacal cuprous chloride therefore distinguishes
-but-1-yne from but-2-yne, and alkynes from alkenes. Alkene and alkane C--H bonds are not acidic enough to
-react.
-
+ammoniacal silver nitrate (Tollens' reagent) or ammoniacal copper(I) chloride therefore distinguishes but-1-yne
+from but-2-yne, and terminal alkynes from alkenes, whose C--H bonds are far too weakly acidic to react. The
+ethynide ion is also a good nucleophile: with a primary haloalkane it forms a new C--C bond,
+\(\mathrm{HC{\equiv}C^-Na^+ + CH_3Br \to HC{\equiv}CCH_3 + NaBr}\), a way of lengthening a carbon chain.
 \end{ideabox}
+
+\begin{misconception}
+``Alkynes are acids.'' Only the H on a triple-bonded carbon is (weakly) acidic, and only towards very strong
+bases or particular metal ions; but-2-yne has no such hydrogen and gives no precipitate. And ``acidic'' here
+means p\(K_a\) 25: ethyne does not turn litmus red or react with NaOH, since water (p\(K_a\) 15.7) is a far
+stronger acid.
+\end{misconception}
 
 \subsection{Addition reactions of alkynes}\label{sec:hydro-addition-reactions-alkynes}
 
-The two π bonds of an alkyne allow addition to occur twice. Electrophilic additions are slower than for
-alkenes, because the intermediate vinyl cation (positive charge on an sp carbon) is less stable than an
-alkyl cation, but the same rules apply.
+The two π bonds of an alkyne allow addition to occur twice. Electrophilic additions are slower than for alkenes,
+even though there are more π electrons: protonating a triple bond gives a \emph{vinyl} cation, whose positive
+carbon is sp hybridised and holds its remaining electrons tightly (the same \(s\)-character argument as above,
+now working against the cation), and which is much less stable than an alkyl cation (\chref{ch:electronic},
+Section~\ref{sec:elec-carbocations}). The same regiochemical rule applies: the more stable cation wins.
 
 \begin{itemize}
 \tightlist
@@ -425,151 +855,306 @@ alkyl cation, but the same rules apply.
   (Section~\ref{sec:hydro-structure-preparation}).
 \item
   \textbf{Halogens}:
-  \(\mathrm{HC{\equiv}CH \xrightarrow{Br_2} CHBr{=}CHBr \xrightarrow{Br_2} CHBr_2CHBr_2}\). Alkynes
-  decolourise bromine water, like alkenes.
+  \(\mathrm{HC{\equiv}CH \xrightarrow{Br_2} CHBr{=}CHBr \xrightarrow{Br_2} CHBr_2CHBr_2}\). Alkynes decolourise
+  bromine water, like alkenes (so this test does not tell them apart; the silver test does, for terminal
+  alkynes).
 \item
-  \textbf{Hydrogen halides}: addition follows Markovnikov's rule both times, so both halogens end up on the
-  same carbon, giving a \textbf{geminal dihalide}:
+  \textbf{Hydrogen halides}: addition follows Markovnikov's rule both times, so both halogens end up on the same
+  carbon, giving a \textbf{geminal dihalide}:
   \[\mathrm{CH_3C{\equiv}CH \xrightarrow{HBr} CH_3CBr{=}CH_2 \xrightarrow{HBr} CH_3CBr_2CH_3}\]
+  In the second step, the proton goes to the \(\mathrm{CH_2}\) end because that puts the cation on the carbon
+  that already carries bromine, where a bromine lone pair can share the charge (+R), as well as the methyl group.
 \item
-  \textbf{Water}: alkynes add water only with a mercury(II) catalyst, in dilute sulphuric acid at 333 K. The
-  first product, an enol, tautomerises at once to the carbonyl compound
-  (\chref{ch:isomerism}, Section~\ref{sec:isomer-five-kinds-structural}):
+  \textbf{Water}: alkynes add water only with a mercury(II) catalyst, in dilute sulphuric acid at 333 K. Water
+  adds by Markovnikov's rule; the first product is an \textbf{enol} (an --OH on a C=C carbon), which tautomerises
+  at once to the carbonyl compound, because the C=O bond is much stronger than C=C
+  (\chref{ch:isomerism}, Section~\ref{sec:isomer-five-kinds-structural}; Figure~\ref{fig:hydro-hydration-propyne-water}).
+  Ethyne gives ethanal; every other alkyne gives a ketone, a methyl ketone \(\mathrm{RCOCH_3}\) from a terminal
+  alkyne \(\mathrm{RC{\equiv}CH}\).
+\item
+  \textbf{Polymerisation}: passing ethyne through a red-hot iron tube at 873 K trimerises it to benzene,
+  \(\mathrm{3HC{\equiv}CH \to C_6H_6}\), the cyclic polymerisation that links aliphatic and aromatic chemistry.
 \end{itemize}
 
 \begin{figure}[htbp]
 \centering
 \figinput{hydro_hydration_propyne_water}
-\figcaption{fig:hydro-hydration-propyne-water}{Hydration of propyne. Water adds by Markovnikov's rule, placing OH on the inner carbon; the enol rearranges to the ketone. Ethyne is the only alkyne that gives an aldehyde (ethanal); all others give ketones.}
+\figcaption{fig:hydro-hydration-propyne-water}{Hydration of propyne. Water adds by Markovnikov's rule, placing OH on the inner carbon; the enol tautomerises (an H moves from O to C, and the C=C becomes C=O) to propanone. Ethyne is the only alkyne that gives an aldehyde (ethanal), because only there is the OH-bearing carbon a CH.}
 \end{figure}
 
-\begin{itemize}
-\tightlist
-\item
-  \textbf{Polymerisation}: passing ethyne through a red-hot iron tube at 873 K trimerises it to benzene,
-  \(\mathrm{3HC{\equiv}CH \to C_6H_6}\) --- the cyclic polymerisation that links aliphatic and aromatic
-  chemistry.
-\end{itemize}
+\begin{exbox}{Hydration of a terminal and an internal alkyne}\label{ex:hydro-alkyne-hydration}
+Predict the hydration products of (a) but-1-yne, (b) pent-2-yne.
+
+(a) \(\mathrm{CH_3CH_2C{\equiv}CH}\): OH goes to C2 (Markovnikov; the cation on C2 is secondary-like, on C1
+primary), giving the enol \(\mathrm{CH_3CH_2C(OH){=}CH_2}\), which tautomerises to \textbf{butanone},
+\(\mathrm{CH_3CH_2COCH_3}\). (b) \(\mathrm{CH_3C{\equiv}CCH_2CH_3}\): both carbons of the triple bond carry one
+alkyl group, so neither cation is clearly favoured, and OH goes to either: a mixture of \textbf{pentan-2-one} and
+\textbf{pentan-3-one}. Only symmetrical internal alkynes (such as but-2-yne, giving butanone) give a single
+ketone.
+\ans{(a) butanone; (b) pentan-2-one + pentan-3-one}
+\end{exbox}
+
+Alkenes and alkynes add reagents because adding costs only a π bond. In the next family the same addition would
+cost much more, and the chemistry changes accordingly.
 
 \section{Aromatic Hydrocarbons}\label{sec:hydro-part-aromatic-hydrocarbons}
 
 \subsection{The structure of benzene}\label{sec:hydro-structure-benzene}
 
 Benzene, \(\mathrm{C_6H_6}\), was isolated by Michael Faraday in 1825 from the oily residue of London's gas
-lamps. Its formula (DoU 4) suggests a highly unsaturated compound, yet it does not decolourise bromine water
-or cold permanganate, and it reacts with bromine only in the presence of a catalyst --- by
-\emph{substitution}, giving a single monobromobenzene. In 1865 August Kekulé proposed a six-membered ring of
-carbons with alternating single and double bonds, and suggested that the double bonds shift rapidly between
-two positions. Modern experiments settle the matter: all six C--C bonds are identical, 139 pm long (between
-single, 154 pm, and double, 134 pm), and the molecule is a perfectly flat regular hexagon with 120° angles.
+lamps. Its formula (degree of unsaturation 4; \chref{ch:orgfound}, Section~\ref{sec:found-counting-rings-bonds})
+suggests a highly unsaturated compound, yet it does not decolourise bromine water or cold permanganate, and it
+reacts with bromine only in the presence of a catalyst, and then by \emph{substitution}, giving a single
+monobromobenzene. In 1865 August Kekulé proposed a six-membered ring of carbons with alternating single and
+double bonds. That structure explains why all six hydrogens are equivalent (one monobromobenzene), but taken
+literally it predicts two different 1,2-dibromobenzenes, one with the bromines across a double bond and one
+across a single bond, whereas only one exists. Kekulé suggested that the double bonds shift rapidly between two
+positions. Modern measurements settle the matter: all six C--C bonds are identical, 139 pm long (between C--C,
+154 pm, and C=C, 134 pm), and the molecule is a flat regular hexagon with 120° angles.
 
-The explanation is the delocalisation of Chapter 3. Each carbon is sp\(^2\); its unhybridised \(p\) orbital
-overlaps equally with both neighbours, forming a continuous ring of π electron density above and below the
-plane of the ring. The six π electrons --- a Hückel number --- are shared by all six carbons, and the ring
-has a resonance energy of about 150 \(\mathrm{kJ\,mol^{-1}}\). This is why benzene is drawn with a circle
-inside the hexagon, or as either Kekulé structure with the understanding that the truth lies between them.
+The explanation is the delocalisation of \chref{ch:electronic} (Section~\ref{sec:elec-when-one-drawing}). Each
+carbon is sp\(^2\), using its three hybrid orbitals for σ bonds to two carbons and one hydrogen; its unhybridised
+\(p\) orbital, perpendicular to the ring, overlaps equally with both neighbours. The result is a continuous ring
+of π electron density above and below the plane (Figure~\ref{fig:hydro-system-benzene-sideways}). The six π
+electrons are shared by all six carbons; the two Kekulé structures are resonance contributors, not two molecules,
+and the real molecule lies between them, with every C--C bond of order 1.5. Benzene is more stable than a
+hypothetical cyclohexatriene with three localised double bonds by about 150 \(\mathrm{kJ\,mol^{-1}}\): its
+enthalpy of hydrogenation is 208 \(\mathrm{kJ\,mol^{-1}}\) instead of the \(3\times120 = 360\) expected from
+cyclohexene (\chref{ch:electronic}, Figure~\ref{fig:elec-enthalpies-hydrogenation-kj}). This
+\textbf{resonance energy} is why benzene is drawn either as a Kekulé structure (the book's practice, needed for
+curly arrows) or as a hexagon with an inscribed circle.
 
 \begin{figure}[htbp]
 \centering
-\figinput{hydro_system_benzene_sideways}
-\figcaption{fig:hydro-system-benzene-sideways}{The π system of benzene. Sideways overlap of six $p$ orbitals creates two rings of electron density, one above and one below the plane of the carbon atoms. No single double bond exists: every C--C bond has a bond order of 1.5.}
+\tikzfig{hydro_system_benzene_sideways}
+\figcaption{fig:hydro-system-benzene-sideways}{The π system of benzene, with the ring seen in perspective. Each sp$^2$ carbon has a $p$ orbital perpendicular to the ring (left); sideways overlap of all six creates two rings of π electron density, one above and one below the plane of the carbon atoms (centre). No single double bond exists: every C--C bond has a bond order of 1.5, which the symbol on the right expresses.}
 \end{figure}
 
-\textbf{Preparation of benzene.} Industrially, benzene comes from petroleum (aromatisation and reforming)
-and from coal tar. In the laboratory: by heating sodium benzoate with soda lime (decarboxylation), by
-heating phenol with zinc dust (\(\mathrm{C_6H_5OH + Zn \to C_6H_6 + ZnO}\)), or by cyclic polymerisation of
-ethyne.
+\subsection{Aromaticity and Hückel's rule}\label{sec:hydro-aromaticity-huckel}
+
+Is benzene's stability simply a property of rings with alternating double bonds? No. Cyclobutadiene, with two
+alternating double bonds in a square, is extremely unstable, and cyclooctatetraene, with four, behaves like an
+ordinary alkene and adds bromine readily. What matters is the \emph{number} of π electrons in the ring, as
+\chref{ch:electronic} (Section~\ref{sec:elec-aromaticity-special-stability}) explained.
+
+\begin{defbox}{Aromatic compound (Hückel's rule)}
+A compound is \textbf{aromatic} if its ring (1) is cyclic, (2) is planar, (3) is fully conjugated, so that every
+ring atom has a \(p\) orbital and the \(p\) orbitals form an unbroken loop, and (4) holds \(4n+2\) π electrons
+(2, 6, 10, \ldots, with \(n = 0, 1, 2, \ldots\)). A planar, fully conjugated ring with \(4n\) π electrons is
+\textbf{antiaromatic} and unusually unstable; a ring that fails (1)--(3) is \textbf{non-aromatic}.
+\end{defbox}
+
+The \(4n+2\) rule comes from molecular-orbital theory: in a planar ring the π orbitals come as one lowest level
+followed by pairs of equal energy, and only \(4n+2\) electrons fill them to a closed shell, with every bonding
+orbital full. It is stated here without proof, because the orbital energies need the mathematics of quantum
+mechanics. Benzene has six π electrons (\(n = 1\)) and satisfies all four conditions.
+
+\begin{exbox}{Applying Hückel's rule}\label{ex:hydro-huckel}
+Classify as aromatic, antiaromatic or non-aromatic: (a) cyclopentadiene, \(\mathrm{C_5H_6}\); (b) the
+cyclopentadienyl anion, \(\mathrm{C_5H_5^-}\); (c) the cycloheptatrienyl (tropylium) cation,
+\(\mathrm{C_7H_7^+}\); (d) cyclooctatetraene, \(\mathrm{C_8H_8}\); (e) naphthalene, \(\mathrm{C_{10}H_8}\).
+
+\emph{Method.} Check for a complete loop of \(p\) orbitals first; then count: 2 for each ring double bond, 2 for
+a carbanion carbon (its lone pair sits in the \(p\) orbital), 0 for a carbocation carbon (empty \(p\)).
+
+(a) One ring carbon is sp\(^3\) (\(\mathrm{CH_2}\)) and has no \(p\) orbital: the loop is broken:
+\textbf{non-aromatic}. (b) Removing \(\mathrm{H^+}\) from that \(\mathrm{CH_2}\) leaves a lone pair in a \(p\)
+orbital: \(2+2+2 = 6\) π electrons, planar and fully conjugated: \textbf{aromatic}. This is why cyclopentadiene
+is unusually acidic (p\(K_a\) about 16). (c) Three double bonds and an empty \(p\) orbital: 6 π electrons:
+\textbf{aromatic}. (d) 8 π electrons would be antiaromatic if the ring were flat, so the ring buckles into a tub
+shape, breaking the conjugation: \textbf{non-aromatic}, and it reacts like an alkene. (e) Two fused rings, ten
+carbons each with a \(p\) orbital, 10 π electrons (\(n = 2\)), planar: \textbf{aromatic}.
+\ans{(a) non; (b) aromatic; (c) aromatic; (d) non; (e) aromatic}
+\end{exbox}
+
+\begin{misconception}
+``Any ring of alternating single and double bonds is aromatic.'' Cyclooctatetraene has exactly that, and it is
+not aromatic: with 8 π electrons it avoids antiaromaticity by not being planar. The count of π electrons, and
+whether the molecule can be flat, decide aromaticity; the pattern of bonds in a drawing does not.
+\end{misconception}
+
+\textbf{Preparation and properties of benzene.} Industrially, benzene comes from petroleum (aromatisation and
+catalytic reforming) and from coal tar. In the laboratory it is made by heating sodium benzoate with soda lime
+(decarboxylation), by heating phenol with zinc dust (\(\mathrm{C_6H_5OH + Zn \to C_6H_6 + ZnO}\)), or by the
+cyclic polymerisation of ethyne. It is a colourless, nonpolar liquid (boiling point 353 K), insoluble in water,
+and burns with a sooty flame, typical of compounds with a high C : H ratio.
 
 \subsection{Electrophilic aromatic substitution}\label{sec:hydro-electrophilic-aromatic-substitution}
 
-Benzene's π cloud makes it a nucleophile, like an alkene; but adding an electrophile across one ``double
-bond'' would destroy the aromatic sextet, sacrificing 150 \(\mathrm{kJ\,mol^{-1}}\) of resonance energy.
-Benzene therefore follows a different path. The electrophile adds, temporarily breaking the aromaticity, and
-then a proton is \emph{lost} from the same carbon, restoring it. The net result is \textbf{substitution}: E
+Benzene's π cloud makes it a nucleophile, like an alkene; but adding an electrophile and a nucleophile across one
+``double bond'' would destroy the aromatic ring and sacrifice about 150 \(\mathrm{kJ\,mol^{-1}}\) of resonance
+energy. Benzene therefore follows a different path. The electrophile adds, temporarily breaking the aromaticity,
+and then a proton is \emph{lost} from the same carbon, restoring it. The net result is \textbf{substitution}: E
 replaces H, and the aromatic ring survives.
 
 \begin{mechbox}{Electrophilic aromatic substitution}
-
 \begin{center}
 \setchemfig{atom sep=1.55em}
-\chemfig{[:-120]*6(=-=-=-)}\ \ $\xrightarrow{\ \ \mathrm{E^+}\ \ }$\ \
-$\left[\ \chemfig{[:-120]*6((-[:60]H)(-[:120]E)-\charge{150=$\scriptstyle+$}{}-=-=-)}\ \leftrightarrow\ \chemfig{[:-120]*6((-[:60]H)(-[:120]E)-=-\charge{-90=$\scriptstyle+$}{}-=-)}\ \leftrightarrow\ \chemfig{[:-120]*6((-[:60]H)(-[:120]E)-=-=-\charge{30=$\scriptstyle+$}{}-)}\ \right]$
-\ \ $\xrightarrow{\ -\mathrm{H^+}\ }$\ \ \chemfig{[:-120]*6((-[:90]E)=-=-=-)}
-\end{center}\vspace{4pt}
+\chemfig{[:-120]*6(=[@{pi}]-=-=-)}\hspace{0.3em}\raisebox{1.6em}{\chemfig{@{e}E^{+}}}
+\chemmove{\draw[curly](pi)..controls +(150:7mm) and +(180:5mm)..(e.west);}
+\ \ $\xrightarrow{\ \text{slow}\ }$\ \
+$\left[\ \chemfig{[:-120]*6((-[:60]H)(-[:120]E)-\charge{150:2pt=$\scriptstyle+$}{}-=-=-)}\ \raisebox{0.4em}{$\leftrightarrow$}\ \chemfig{[:-120]*6((-[:60]H)(-[:120]E)-=-\charge{-90:2pt=$\scriptstyle+$}{}-=-)}\ \raisebox{0.4em}{$\leftrightarrow$}\ \chemfig{[:-120]*6((-[:60]H)(-[:120]E)-=-=-\charge{30:2pt=$\scriptstyle+$}{}-)}\ \right]$
+\end{center}
+\begin{center}
+\setchemfig{atom sep=1.55em}
+\chemfig{[:-120]*6((-[@{ch}:60]@{h}H)(-[:120]E)-[@{cc}]\charge{150:2pt=$\scriptstyle+$}{}-=-=-)}\hspace{1.4em}\raisebox{2.2em}{\chemfig{@{b}{:}B^{-}}}
+\chemmove{\draw[curly](b.west)..controls +(180:5mm) and +(60:5mm)..(h.north east);
+  \draw[curly](ch)..controls +(-20:6mm) and +(20:6mm)..(cc);}
+\ \ $\xrightarrow{\ \text{fast}\ }$\ \
+\chemfig{[:-120]*6((-[:90]E)=-=-=-)}\ \ $+\ \mathrm{H{-}B}$
+\end{center}
 
-\textbf{Step 1 (slow).} The π electrons attack the electrophile, forming a σ bond to one ring carbon. That
-carbon becomes sp\(^3\), and the positive charge is delocalised over the other five carbons --- specifically
-onto the carbons \emph{ortho} and \emph{para} to the new bond. This intermediate is the \textbf{arenium ion}
-(σ-complex, Wheland intermediate). \textbf{Step 2 (fast).} A base removes \(\mathrm{H^+}\) from the sp\(^3\)
-carbon, and its bonding pair rejoins the ring, restoring the aromatic sextet.
-
+\textbf{Step 1 (slow).} A pair of π electrons attacks the electrophile, forming a σ bond to one ring carbon.
+That carbon becomes sp\(^3\), carrying both H and E, and is no longer part of the π system; the positive charge
+is shared by the other ring carbons, but only three of them carry it in the resonance structures: the two
+\emph{ortho} to the new bond and the one \emph{para} to it. This intermediate is the \textbf{arenium ion}
+(σ-complex, Wheland intermediate). It is a delocalised carbocation, but not aromatic: its loop of \(p\) orbitals
+is broken at the sp\(^3\) carbon. \textbf{Step 2 (fast).} A base (\(\mathrm{B^-}\), such as
+\(\mathrm{HSO_4^-}\) or \(\mathrm{AlCl_4^-}\)) removes \(\mathrm{H^+}\) from the sp\(^3\) carbon, and the C--H
+bonding pair moves back into the ring, restoring the aromatic sextet.
 \end{mechbox}
 
-Every electrophilic substitution of benzene follows this mechanism; the reactions differ only in how the
-electrophile is generated:
+Figure~\ref{fig:hydro-eas-profile} shows why the arenium ion chooses to lose a proton instead of adding a
+nucleophile as an alkene's carbocation would. Step 1 has the high barrier, because it gives up the aromatic
+stabilisation; it is the slow step. From the arenium ion, loss of \(\mathrm{H^+}\) gives back an aromatic ring
+and a product far lower in energy, while capture of a nucleophile would give a non-aromatic addition product.
 
-\begin{center}\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.163\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.339\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.289\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.188\linewidth-2\tabcolsep\relax}@{}}\toprule
+\begin{figure}[htbp]
+\centering
+\tikzfig{hydro_eas_profile}
+\figcaption{fig:hydro-eas-profile}{Energy profile of electrophilic aromatic substitution. Forming the arenium ion costs the aromatic stabilisation, so step 1 has the highest barrier and is rate-determining. From the arenium ion, losing $\mathrm{H^+}$ (solid) restores the aromatic ring and leads downhill to the substitution product; capturing a nucleophile (dashed) would give an addition product that is not aromatic and lies much higher. Energies schematic.}
+\end{figure}
+
+Every electrophilic substitution of benzene follows this mechanism; the reactions differ only in how the
+electrophile is generated (Table~\ref{tab:hydro-eas-electrophiles}). In each case a strong acid or a Lewis acid is
+needed, because benzene is a much weaker nucleophile than an alkene and needs a powerful electrophile.
+
+\begin{tablebox}{Electrophilic substitution reactions of benzene}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}@{}}\toprule
 Reaction & Reagents & Electrophile & Product \\
 \midrule
 nitration & conc. \(\mathrm{HNO_3}\) + conc. \(\mathrm{H_2SO_4}\), 323--333 K & \(\mathrm{NO_2^+}\) (nitronium ion) & nitrobenzene \\
-halogenation & \(\mathrm{Cl_2}\) or \(\mathrm{Br_2}\) with \(\mathrm{FeCl_3}\), \(\mathrm{FeBr_3}\) or anhydrous \(\mathrm{AlCl_3}\), dark & \(\mathrm{Cl^+}\), \(\mathrm{Br^+}\) (polarised \(\mathrm{X_2}\)) & chloro-, bromobenzene \\
+halogenation & \(\mathrm{Cl_2}\) or \(\mathrm{Br_2}\) with \(\mathrm{FeCl_3}\), \(\mathrm{FeBr_3}\) or anhydrous \(\mathrm{AlCl_3}\), in the dark & \(\mathrm{Cl^+}\), \(\mathrm{Br^+}\) (as the polarised \(\mathrm{X_2}\)--Lewis acid complex) & chlorobenzene, bromobenzene \\
 sulphonation & fuming \(\mathrm{H_2SO_4}\) (oleum) & \(\mathrm{SO_3}\) & benzenesulphonic acid \\
 Friedel--Crafts alkylation & RCl + anhydrous \(\mathrm{AlCl_3}\) & \(\mathrm{R^+}\) & alkylbenzene \\
-Friedel--Crafts acylation & RCOCl + anhydrous \(\mathrm{AlCl_3}\) & \(\mathrm{RC{\equiv}O^+}\) (acylium ion) & aryl ketone \\
+Friedel--Crafts acylation & RCOCl (or \(\mathrm{(RCO)_2O}\)) + anhydrous \(\mathrm{AlCl_3}\) & \(\mathrm{RC{\equiv}O^+}\) (acylium ion) & aryl ketone \\
 \bottomrule
-\end{tabular}
-\end{center}
+\end{tabular}\label{tab:hydro-eas-electrophiles}
+\end{tablebox}
 
-In nitration, sulphuric acid, the stronger acid, protonates nitric acid, which then loses water:
-\(\mathrm{HNO_3 + 2H_2SO_4 \to NO_2^+ + H_3O^+ + 2HSO_4^-}\). In halogenation, the Lewis acid accepts a lone
-pair from one halogen atom, polarising the X--X bond so much that the other atom becomes effectively
-\(\mathrm{X^+}\). Sulphonation is reversible: heating benzenesulphonic acid with dilute acid removes the
-\(\mathrm{SO_3H}\) group again.
+\textbf{How each electrophile is made.} In \textbf{nitration}, sulphuric acid, the stronger acid, protonates nitric
+acid, and the protonated acid loses water to give the nitronium ion:
+\[
+\mathrm{HNO_3 + 2H_2SO_4 \rightleftharpoons NO_2^+ + H_3O^+ + 2HSO_4^-}
+\]
+In \textbf{halogenation}, the Lewis acid accepts a lone pair from one halogen atom,
+\(\mathrm{Br{-}Br + FeBr_3 \to Br^{\delta+}{\cdots}Br{-}FeBr_3^{\delta-}}\), polarising the Br--Br bond so much
+that the outer bromine behaves as \(\mathrm{Br^+}\); the dark prevents the radical addition described below. In
+\textbf{sulphonation}, \(\mathrm{SO_3}\) is electrophilic at sulphur, which carries three electronegative oxygens.
+Sulphonation is reversible: heating benzenesulphonic acid with dilute acid or steam removes the
+\(\mathrm{SO_3H}\) group again. In \textbf{Friedel--Crafts} reactions \(\mathrm{AlCl_3}\) pulls chloride from RCl
+or RCOCl: \(\mathrm{RCl + AlCl_3 \to R^+ + AlCl_4^-}\) and \(\mathrm{RCOCl + AlCl_3 \to RCO^+ + AlCl_4^-}\).
+The acylium ion is stabilised by resonance, \(\mathrm{R{-}C^+{=}O \leftrightarrow R{-}C{\equiv}O^+}\), in which
+the oxygen lone pair completes carbon's octet.
+
+\begin{exbox}{Planning a Friedel--Crafts synthesis}\label{ex:hydro-fc-propylbenzene}
+How can propylbenzene, \(\mathrm{C_6H_5CH_2CH_2CH_3}\), be made from benzene? Why not directly from
+1-chloropropane and \(\mathrm{AlCl_3}\)?
+
+\emph{Reasoning.} With 1-chloropropane, the primary carbocation (or the polarised \(\mathrm{RCl{-}AlCl_3}\)
+complex) rearranges by a 1,2-hydride shift to the more stable secondary cation \(\mathrm{(CH_3)_2CH^+}\), so the
+main product is isopropylbenzene. The acylium ion does not rearrange, so acylate first with propanoyl chloride,
+\(\mathrm{C_6H_6 + CH_3CH_2COCl \xrightarrow{AlCl_3} C_6H_5COCH_2CH_3 + HCl}\), and then reduce the C=O to
+\(\mathrm{CH_2}\) (Clemmensen reduction, Zn--Hg and concentrated HCl, \chref{ch:carbonyl}), giving
+propylbenzene. The ketone is also deactivated, so the acylation stops after one substitution.
+\ans{acylation with \(\mathrm{CH_3CH_2COCl/AlCl_3}\), then Clemmensen reduction}
+\end{exbox}
 
 \begin{misconception}
-
-Friedel--Crafts alkylation has three traps. (1) The carbocation may \textbf{rearrange}: benzene with
-1-chloropropane and \(\mathrm{AlCl_3}\) gives mainly isopropylbenzene (cumene), not propylbenzene. (2) The
-alkyl product is \emph{more} reactive than benzene (alkyl groups activate the ring), so
-\textbf{polyalkylation} occurs. (3) It fails completely on rings carrying strongly deactivating groups
-(--NO\(_2\), --COR) and on aniline, whose --NH\(_2\) reacts with \(\mathrm{AlCl_3}\). Friedel--Crafts
-\emph{acylation} avoids the first two problems: the acylium ion is resonance-stabilised and does not
-rearrange, and the ketone product is deactivated, so the reaction stops after one substitution. Reducing the
-ketone (Clemmensen, \chref{ch:carbonyl}) then gives the straight-chain alkylbenzene.
-
+``Friedel--Crafts alkylation puts any alkyl group on any ring.'' It has three traps. (1) The carbocation may
+\textbf{rearrange}: under the usual conditions benzene with 1-chloropropane gives mainly isopropylbenzene
+(cumene), not propylbenzene. (2) The product is \emph{more} reactive than benzene (alkyl groups activate the
+ring), so \textbf{polyalkylation} occurs unless benzene is in large excess. (3) It fails on rings carrying a
+deactivating \emph{meta}-directing group (--NO\(_2\), --CN, --COR, --COOH) and on aniline, whose basic --NH\(_2\)
+group bonds to \(\mathrm{AlCl_3}\) and turns into a strongly deactivating group. Friedel--Crafts
+\emph{acylation} avoids the first two problems (Example~\ref{ex:hydro-fc-propylbenzene}), but shares the third.
 \end{misconception}
 
-\textbf{Addition and oxidation.} Under forcing conditions benzene does add: with \(\mathrm{H_2}\) over Ni at
-about 500 K it gives cyclohexane, and with chlorine in bright sunlight (no catalyst, a radical reaction) it
-gives hexachlorocyclohexane, \(\mathrm{C_6H_6Cl_6}\), whose γ-isomer is the insecticide lindane (gammexane).
-Benzene burns with a sooty flame, typical of compounds with a high C : H ratio. The ring resists oxidation,
-but an alkyl side chain is oxidised by hot alkaline \(\mathrm{KMnO_4}\) all the way to --COOH, whatever its
-length, provided the carbon attached to the ring carries at least one hydrogen: toluene and ethylbenzene
-both give benzoic acid.
+\textbf{Addition and oxidation.} Under forcing conditions benzene does add. With \(\mathrm{H_2}\) over nickel at
+about 500 K it gives cyclohexane; and with chlorine in bright sunlight, with no Lewis acid (a radical reaction),
+it gives hexachlorocyclohexane, \(\mathrm{C_6H_6Cl_6}\), whose γ-isomer is the insecticide lindane (gammexane).
+The ring resists oxidation, but an alkyl side chain is oxidised by hot alkaline \(\mathrm{KMnO_4}\) (followed by
+acid) or by acidified dichromate all the way to --COOH, whatever its length, provided the carbon attached to the
+ring (the \emph{benzylic} carbon) carries at least one hydrogen: toluene and ethylbenzene both give benzoic acid.
+The benzylic C--H bond is weak because the radical or cation formed there is stabilised by the ring
+(\chref{ch:electronic}, Section~\ref{sec:elec-carbocations}); a \emph{tert}-butyl group, with no benzylic
+hydrogen, is not oxidised.
 
 \subsection{Directive influence of substituents}\label{sec:hydro-directive-influence-substituents}
 
-When benzene already carries a substituent, a second electrophile can attack \emph{ortho}, \emph{meta} or
-\emph{para} to it, and the substituent decides both \textbf{how fast} the reaction goes (activating or
-deactivating) and \textbf{where} the new group goes (\emph{ortho/para} or \emph{meta}). The explanation lies
-entirely in the arenium ion of Section~\ref{sec:hydro-electrophilic-aromatic-substitution}: its positive
-charge sits on the carbons \emph{ortho} and \emph{para} to the site of attack.
+When benzene already carries a substituent G, a second electrophile can attack \emph{ortho}, \emph{meta} or
+\emph{para} to it. Experiment shows that G decides two separate things: \textbf{how fast} the ring reacts compared
+with benzene (G is \emph{activating} or \emph{deactivating}) and \textbf{where} the new group goes (G is an
+\emph{ortho/para} director or a \emph{meta} director). Both answers come from the slow step, the formation of the
+arenium ion (Section~\ref{sec:hydro-electrophilic-aromatic-substitution}): by the Hammond postulate, anything
+that stabilises the arenium ion lowers the barrier.
 
-When E attacks \emph{ortho} or \emph{para} to an existing group G, one of the three arenium structures
-places the positive charge on the carbon \emph{bearing G}. If G can donate electrons (by +R or +I), that
-structure is especially stable --- and when G has a lone pair (--OH, --NH\(_2\)), a fourth structure appears
-in which G itself carries the charge and every atom has an octet. When E attacks \emph{meta}, the charge
-never reaches the carbon bearing G. So:
+\begin{itemize}
+\tightlist
+\item \textbf{Rate} depends on whether G donates electrons to the ring (stabilising every arenium ion: faster
+than benzene) or withdraws them (destabilising every arenium ion: slower).
+\item \textbf{Position} depends on which of the three possible arenium ions G stabilises most, or destabilises
+least.
+\end{itemize}
+
+The key fact is where the positive charge sits. In the arenium ion it is on the carbons \emph{ortho} and
+\emph{para} to the carbon attacked. If E attacks \emph{ortho} or \emph{para} to G, one of the three resonance
+structures therefore places the charge on the carbon \emph{bearing} G; if E attacks \emph{meta}, none does.
+Everything follows from what G does to a positive charge next to it.
+
+\textbf{(1) Groups with a lone pair on the attached atom (--OH, --OR, --NH\(_2\), --NHCOR).} After
+\emph{ortho} or \emph{para} attack, the lone pair can be shared with the adjacent positive carbon, giving a
+fourth resonance structure in which G carries the charge and every atom has an octet
+(Figure~\ref{fig:hydro-oh-directs-ortho}). That structure is especially stable, so the \emph{ortho} and
+\emph{para} arenium ions are far more stable than the \emph{meta} one, and far more stable than benzene's own:
+these groups are \emph{ortho/para} directing and strongly activating (+R outweighs their −I). The same +R effect
+makes the ring electron-rich even before attack (\chref{ch:electronic}, Section~\ref{sec:elec-mesomeric-resonance-effect}).
 
 \begin{figure}[htbp]
 \centering
 \figinput{hydro_oh_directs_ortho}
-\figcaption{fig:hydro-oh-directs-ortho}{Why --OH directs \emph{ortho/para}. Only \emph{ortho} or \emph{para} attack allows the oxygen lone pair to share the positive charge of the arenium ion. For a $-R$ group such as --NO$_2$ the logic reverses: \emph{ortho/para} attack would put positive charge next to the electron-poor nitrogen, so \emph{meta} attack, which avoids this, is the least bad.}
+\figcaption{fig:hydro-oh-directs-ortho}{Why --OH directs \emph{ortho/para}. Top: \emph{para} attack gives four resonance structures; in the second the charge is on the carbon bearing OH, and in the fourth the oxygen lone pair has formed a C=O$^+$ bond and every atom has an octet. Bottom: \emph{meta} attack gives only three, and the charge never reaches the carbon bearing OH. \emph{Ortho} attack (not drawn) gives four structures, like \emph{para}. In every structure the attacked carbon is sp$^3$ (H and E) and has no double bond.}
 \end{figure}
 
-\begin{center}\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.199\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.469\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.170\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.142\linewidth-2\tabcolsep\relax}@{}}\toprule
+\textbf{(2) Alkyl groups (--CH\(_3\), --R).} They have no lone pair, but they donate electrons by +I and
+hyperconjugation. After \emph{ortho} or \emph{para} attack, one structure has the charge on the carbon bearing
+the alkyl group, a tertiary-like carbocation; \emph{meta} attack gives only secondary-like ones. Alkyl groups are
+therefore weakly activating and \emph{ortho/para} directing.
+
+\textbf{(3) Groups whose attached atom carries a positive or δ+ charge (--NO\(_2\), --CN, --CHO, --COR, --COOH,
+--SO\(_3\)H, --NR\(_3^+\), --CF\(_3\)).} These withdraw electrons (−I, and for most also −R), so every arenium ion
+is less stable than benzene's: they are deactivating. After \emph{ortho} or \emph{para} attack one structure puts
+the positive charge right next to the positive (or δ+) atom of G, which is very unfavourable; \emph{meta} attack
+avoids this (Figure~\ref{fig:hydro-nitro-directs-meta}). They are \emph{meta} directors, not because \emph{meta}
+attack is helped but because it is hindered least.
+
+\begin{figure}[htbp]
+\centering
+\figinput{hydro_nitro_directs_meta}
+\figcaption{fig:hydro-nitro-directs-meta}{Why --NO$_2$ directs \emph{meta}. In the nitro group nitrogen carries a formal positive charge. \emph{Para} attack (top) gives one structure with the ring's positive charge on the carbon joined to N$^+$: two positive charges side by side, very unstable. \emph{Meta} attack (bottom) never places the charge there. All three arenium ions are less stable than benzene's (the ring is deactivated), but the \emph{meta} one is the least bad.}
+\end{figure}
+
+\textbf{(4) Halogens (--F, --Cl, --Br, --I): the exception.} A halogen has lone pairs, so like --OH it can share
+the charge after \emph{ortho} or \emph{para} attack (+R), and it directs \emph{ortho/para}. But it is very
+electronegative, and its −I effect, which withdraws electron density from every position, outweighs its weak
++R: a chlorine 3\(p\) lone pair overlaps poorly with carbon's 2\(p\) orbital. Halobenzenes therefore react more
+slowly than benzene. Rate and position are decided by different effects here, which is why the halogens are the
+only common deactivating \emph{ortho/para} directors.
+
+\begin{tablebox}{Directing and activating effects of substituents}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.41\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}@{}}\toprule
 Class & Groups & Effect on rate & Directs to \\
 \midrule
 strongly activating & \(\mathrm{{-}NH_2}\), \(\mathrm{{-}NHR}\), \(\mathrm{{-}NR_2}\), \(\mathrm{{-}OH}\), \(\mathrm{{-}O^-}\) & much faster & \emph{ortho, para} \\
@@ -579,156 +1164,253 @@ weakly deactivating & \(\mathrm{{-}F}\), \(\mathrm{{-}Cl}\), \(\mathrm{{-}Br}\),
 moderately deactivating & \(\mathrm{{-}CHO}\), \(\mathrm{{-}COR}\), \(\mathrm{{-}COOH}\), \(\mathrm{{-}COOR}\), \(\mathrm{{-}CN}\), \(\mathrm{{-}SO_3H}\) & slower & \emph{meta} \\
 strongly deactivating & \(\mathrm{{-}NO_2}\), \(\mathrm{{-}NR_3^+}\), \(\mathrm{{-}CF_3}\) & much slower & \emph{meta} \\
 \bottomrule
-\end{tabular}
-\end{center}
+\end{tabular}\label{tab:hydro-directing-effects}
+\end{tablebox}
 
-\begin{keybox}{}
-
-All activating groups are \emph{ortho/para} directors. All \emph{meta} directors are deactivating. The
-halogens are the one exception class: deactivating (−I wins on rate) but \emph{ortho/para} directing (+R
-decides position).
-
+\begin{keybox}{Activation and direction}
+All activating groups are \emph{ortho/para} directors. All \emph{meta} directors are deactivating. The halogens
+are the one exception class: deactivating (−I wins on rate) but \emph{ortho/para} directing (+R decides
+position).
 \end{keybox}
 
-Steric hindrance usually makes \emph{para} substitution the major product, especially with bulky groups:
-nitration of toluene gives about 58\% \emph{ortho}, 4\% \emph{meta}, 38\% \emph{para}, but nitration of
-\emph{tert}-butylbenzene gives mostly \emph{para}. Strongly activated rings react without a catalyst: phenol
-with bromine water gives 2,4,6-tribromophenol at once, and aniline gives 2,4,6-tribromoaniline as a white
-precipitate.
+\textbf{Ortho against para.} There are two \emph{ortho} positions and one \emph{para}, so without other effects
+an \emph{ortho/para} director would give twice as much \emph{ortho} product. Steric hindrance between G and the
+incoming electrophile lowers the \emph{ortho} share, more so the bulkier G is. Nitration of toluene gives about
+58\% \emph{ortho}, 4\% \emph{meta} and 38\% \emph{para}, still mainly \emph{ortho}; nitration of
+\emph{tert}-butylbenzene gives about 80\% \emph{para}. In examination answers the \emph{para} isomer is often
+given as ``the major product'', because it is the one isolated most easily (it is the more symmetrical, higher
+melting isomer), but the numbers depend on the groups.
+
+Strongly activated rings react without a catalyst: phenol with bromine water gives 2,4,6-tribromophenol at once,
+and aniline gives 2,4,6-tribromoaniline as a white precipitate (\chref{ch:alcohols}, \chref{ch:amines}).
+
+\begin{exbox}{Predicting the product of a second substitution}\label{ex:hydro-second-substitution}
+Give the main product(s) of (a) nitration of chlorobenzene, (b) bromination of benzoic acid with
+\(\mathrm{Br_2/FeBr_3}\), (c) nitration of 4-methylphenol (\emph{p}-cresol).
+
+(a) --Cl directs \emph{ortho/para} (+R) although it deactivates (−I): 1-chloro-2-nitrobenzene and (mainly)
+1-chloro-4-nitrobenzene, more slowly than benzene would react. (b) --COOH is a deactivating \emph{meta}
+director: 3-bromobenzoic acid. (c) Both groups are \emph{ortho/para} directors; their \emph{para} positions are
+occupied by each other. --OH, the stronger activator, decides: \(\mathrm{NO_2}\) enters \emph{ortho} to OH,
+giving 4-methyl-2-nitrophenol.
+\ans{(a) 2- and 4-chloronitrobenzene; (b) 3-bromobenzoic acid; (c) 4-methyl-2-nitrophenol}
+\end{exbox}
+
+\begin{misconception}
+``Halogens are deactivating, so they must be \emph{meta} directors'' (or ``they direct \emph{ortho/para}, so they
+must activate''). Rate and position are separate questions with separate answers: rate depends on whether G
+makes \emph{all} the arenium ions more or less stable than benzene's, position on which of them it favours. For
+halogens −I dominates the first and +R the second.
+\end{misconception}
 
 \begin{connection}
-
 In a multi-step synthesis on a benzene ring, the \emph{order} of the steps decides the product. To make
 \emph{m}-bromonitrobenzene, nitrate first (--NO\(_2\) directs \emph{meta}) and then brominate. To make
-\emph{p}-bromonitrobenzene, brominate first (--Br directs \emph{ortho/para}) and then nitrate, separating
-the \emph{para} product. The same starting material and the same two reagents give different products in
-different orders --- a favourite JEE Advanced pattern, and the daily logic of drug synthesis.
-
+\emph{p}-bromonitrobenzene, brominate first (--Br directs \emph{ortho/para}) and then nitrate, separating the
+\emph{para} product. The same starting material and the same two reagents give different products in different
+orders: a favourite JEE Advanced pattern, and the daily logic of drug synthesis.
 \end{connection}
 
-\begin{beyondbox}{}
-
-Benzene and its polycyclic relatives are hazards as well as resources. Benzene is a known human carcinogen
-(long exposure causes leukaemia), which is why it has largely been replaced by toluene as a solvent.
-Polycyclic aromatic hydrocarbons with four or more fused rings, such as benzo{[}\emph{a}{]}pyrene, form when
-coal, tobacco or meat burn incompletely; in the body they are oxidised to epoxides that bind to DNA.
-Benzo{[}\emph{a}{]}pyrene in chimney soot was identified in the 1930s as the cause of the scrotal cancer
-that Percivall Pott had noticed in London chimney sweeps in 1775 --- the first cancer ever linked to an
-environmental chemical.
-
-\end{beyondbox}
+\begin{remarkbox}{Carcinogenic aromatic hydrocarbons}
+Benzene and its polycyclic relatives are hazards as well as resources. Benzene is a known human carcinogen (long
+exposure causes leukaemia), which is why toluene has largely replaced it as a solvent. Polycyclic aromatic
+hydrocarbons with four or more fused rings, such as benzo{[}\emph{a}{]}pyrene (five rings), form when coal,
+tobacco or meat burn incompletely; in the body they are oxidised to epoxides that bind to DNA.
+Benzo{[}\emph{a}{]}pyrene in chimney soot was identified in the 1930s as a cause of the scrotal cancer that
+Percivall Pott had noticed in London chimney sweeps in 1775, one of the first cancers ever linked to an
+environmental cause.
+\end{remarkbox}
 
 \section{Summary}\label{sec:hydro-summary}
-% TODO(upgrade): write the summary
+
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Alkanes:} sp\(^3\), strong nearly nonpolar σ bonds, no lone pairs or π electrons, hence inert to
+polar reagents. Preparation by hydrogenation and RX reduction (same carbon count), Wurtz and Kolbe (R--R,
+symmetrical only, never methane), decarboxylation with soda lime (one carbon fewer), and \(\mathrm{Al_4C_3}\)
+hydrolysis (methane). Boiling points rise with chain length and fall with branching (dispersion forces).
+\item \textbf{Free-radical halogenation:} a chain of initiation (homolysis of \(\mathrm{X_2}\)), two
+propagation steps and termination (ethane as evidence). Bond enthalpies explain the halogen order
+\(\mathrm{F_2 > Cl_2 > Br_2 > I_2}\) (iodination is endothermic). Product ratio = number of H \(\times\)
+reactivity (1 : 3.8 : 5 for Cl; 1 : 82 : 1600 for Br). Bromination is selective because its endothermic
+abstraction has a late, radical-like transition state (Hammond); the barrier differences are about 3 and 15
+\(\mathrm{kJ\,mol^{-1}}\) for 2° against 1° hydrogen.
+\item \textbf{Combustion and other alkane reactions:} \(\mathrm{C_nH_{2n+2} + \tfrac{3n+1}{2}O_2}\),
+\(\Delta_\mathrm{c}H^\circ(\mathrm{CH_4}) = -890\ \mathrm{kJ\,mol^{-1}}\); controlled oxidation, steam reforming,
+isomerisation, aromatisation and cracking.
+\item \textbf{Alkenes, preparation:} Lindlar (\emph{syn}, \emph{cis}) against Na/liquid \(\mathrm{NH_3}\)
+(\emph{trans}); dehydrohalogenation (alcoholic KOH) and acid dehydration (through a carbocation, 3° \textgreater{}
+2° \textgreater{} 1°, with rearrangements) give the more substituted alkene (Saytzeff), stabilised by
+hyperconjugation.
+\item \textbf{Electrophilic addition:} π electrons attack \(\mathrm{E^+}\), then a nucleophile captures the
+carbocation. Markovnikov's rule is the statement that the more stable carbocation forms; check for 1,2-shifts and
+for electron-withdrawing groups (\(\mathrm{CF_3CH{=}CH_2}\)). HI \textgreater{} HBr \textgreater{} HCl.
+\item \textbf{Peroxide effect:} HBr only; Br adds first to give the more stable radical, so Br ends on the less
+substituted carbon. HCl fails because H abstraction from HCl is endothermic, HI because I adding to C=C is.
+\item \textbf{Other additions and oxidations:} \(\mathrm{Br_2}\) through a bromonium ion, \emph{anti} (test for
+unsaturation); acid-catalysed hydration (Markovnikov); \(\mathrm{H_2}\) (\emph{syn}); Baeyer's reagent (\emph{syn}
+diol, test); hot acidic \(\mathrm{KMnO_4}\) (\(\mathrm{{=}CH_2 \to CO_2}\), \(\mathrm{{=}CHR \to RCOOH}\),
+\(\mathrm{{=}CR_2 \to R_2CO}\)); ozonolysis/Zn (\(\mathrm{{=}CH_2 \to HCHO}\), \(\mathrm{{=}CHR \to RCHO}\)),
+used backwards to locate double bonds; radical polymerisation.
+\item \textbf{Alkynes:} linear sp carbons; terminal C--H p\(K_a\) 25 (50\% \(s\)-character), deprotonated by
+\(\mathrm{NaNH_2}\) and Na but not NaOH; white Ag and red-brown Cu acetylides distinguish terminal alkynes.
+Additions go twice: HX to \emph{gem} dihalides; \(\mathrm{Hg^{2+}/H^+}\) hydration via the enol to ethanal (from
+ethyne) or ketones; trimerisation to benzene.
+\item \textbf{Benzene and aromaticity:} six equal 139 pm bonds, a delocalised π sextet, resonance energy about
+150 \(\mathrm{kJ\,mol^{-1}}\). Hückel: cyclic, planar, fully conjugated, \(4n+2\) π electrons.
+\item \textbf{Electrophilic aromatic substitution:} slow formation of the arenium ion (charge \emph{ortho} and
+\emph{para} to the attacked sp\(^3\) carbon), then fast loss of \(\mathrm{H^+}\), which restores aromaticity.
+Electrophiles: \(\mathrm{NO_2^+}\), \(\mathrm{X_2/FeX_3}\), \(\mathrm{SO_3}\), \(\mathrm{R^+}\), \(\mathrm{RCO^+}\).
+Friedel--Crafts alkylation rearranges and polyalkylates and fails on deactivated rings and aniline; acylation then
+Clemmensen avoids the first two. Side chains with a benzylic H oxidise to --COOH.
+\item \textbf{Directing effects:} read from the arenium ion. Lone-pair donors and alkyl groups activate and
+direct \emph{ortho/para}; electron-withdrawing groups deactivate and direct \emph{meta}; halogens deactivate (−I)
+but direct \emph{ortho/para} (+R). The order of steps decides the isomer made.
+\end{itemize}
+
+\smallskip\noindent\textbf{What to carry forward.} The hydrocarbons are the skeletons on which the rest of the
+volume hangs its functional groups. \chref{ch:halo} makes haloalkanes by the radical halogenation and the HX and
+\(\mathrm{X_2}\) additions of this chapter, and returns to elimination, the reverse of addition, with its
+Saytzeff and Hofmann products. \chref{ch:alcohols} makes alcohols by hydrating alkenes (and, by hydroboration,
+with the opposite regiochemistry), and uses the directing effects of this chapter on phenol. \chref{ch:carbonyl}
+makes aldehydes and ketones by ozonolysis, alkyne hydration and Friedel--Crafts acylation, and
+\chref{ch:acids} makes benzoic acids by side-chain oxidation. \chref{ch:amines} meets the most strongly activated
+ring of all, aniline, and \chref{ch:polymers} the radical polymerisation of alkenes. Throughout, the same two
+questions decide the outcome: which intermediate is the most stable, and is the step that forms it uphill or
+downhill.
 
 \section{Problem Types}\label{sec:hydro-problem-types}
 
 \subsection*{Alkanes}
 
 \begin{archetype}{Preparing alkanes: carbon-count bookkeeping}\label{arch:hydro-1}
-
-\method Hydrogenation and RX reduction keep the carbon count; Wurtz and Kolbe join two groups (R--R);
-decarboxylation removes one carbon (RCOONa → RH). Mixed Wurtz or mixed Kolbe gives three products. Methane:
-only by decarboxylation of ethanoate, reduction, or hydrolysis of \(\mathrm{Al_4C_3}\).
+\tell The question names a target alkane and asks which haloalkane, carboxylate salt or unsaturated compound
+gives it by a named method, or asks which alkanes a given method gives.
+\method Hydrogenation and RX reduction keep the carbon count; Wurtz and Kolbe join two groups (R--R), so each
+group has half the carbons; decarboxylation removes one carbon (RCOONa \(\to\) RH). A mixture of two different
+RX (or two carboxylates) gives three products, R--R, R--R\('\) and R\('\)--R\('\). Methane only by decarboxylation of
+ethanoate, reduction of \(\mathrm{CH_3X}\), or hydrolysis of \(\mathrm{Al_4C_3}\).
+\trap Forgetting that decarboxylation \emph{loses} a carbon (sodium propanoate gives ethane, not propane), and
+proposing Wurtz or Kolbe for an unsymmetrical alkane or for methane.
 
 \prob{NEET}\label{prob:hydro-1-1} Which cannot be prepared by the Wurtz reaction: (a) ethane (b) butane (c)
-methane (d) hexane? \sol (c).
+methane (d) hexane? \sol (c): the Wurtz reaction joins two alkyl groups, so its product has at least two carbons.
 
 \prob{NEET}\label{prob:hydro-1-2} Sodium propanoate heated with soda lime gives (a) propane (b) ethane (c)
-methane (d) butane. \sol (b): one carbon is lost as carbonate.
+methane (d) butane. \sol (b): the carboxyl carbon is lost as carbonate,
+\(\mathrm{C_2H_5COONa + NaOH \to C_2H_6 + Na_2CO_3}\).
 
 \prob{JEE Main}\label{prob:hydro-1-3} Kolbe electrolysis of a mixture of sodium ethanoate and sodium
-propanoate gives which alkanes? \sol \(\mathrm{CH_3}{-}\mathrm{CH_3}\) (ethane),
-\(\mathrm{CH_3}{-}\mathrm{C_2H_5}\) (propane) and \(\mathrm{C_2H_5}{-}\mathrm{C_2H_5}\) (butane).
+propanoate gives which alkanes? \sol The methyl and ethyl radicals combine in all three ways:
+\(\mathrm{CH_3}{-}\mathrm{CH_3}\) (ethane), \(\mathrm{CH_3}{-}\mathrm{C_2H_5}\) (propane) and
+\(\mathrm{C_2H_5}{-}\mathrm{C_2H_5}\) (butane).
 
 \prob{JEE Main}\label{prob:hydro-1-4} Which alkyl halide, by the Wurtz reaction, gives 2,3-dimethylbutane as
-the only alkane? \sol 2-Bromopropane: \(\mathrm{2(CH_3)_2CHBr + 2Na \to (CH_3)_2CH{-}CH(CH_3)_2}\).
-
+the only alkane? \sol Split the product at its central C--C bond into two identical halves: two isopropyl groups.
+2-Bromopropane: \(\mathrm{2(CH_3)_2CHBr + 2Na \to (CH_3)_2CH{-}CH(CH_3)_2 + 2NaBr}\).
 \end{archetype}
 
 \begin{archetype}{Product distribution in free-radical halogenation}\label{arch:hydro-2}
-
-\method For each distinct set of equivalent hydrogens: (number of H) \(\times\) (relative reactivity).
-Chlorination 1 : 3.8 : 5; bromination 1 : 82 : 1600. Percentage of each product \(=\) its share of the
-total. Count \emph{structurally distinct} monohalogenated products first.
+\tell The question names an alkane and a halogen and asks how many monohalogenated products form, or their
+percentages, or asks for a relative reactivity from a measured ratio.
+\method Use the method box of Section~\ref{sec:hydro-free-radical-halogenation}: for each distinct set of
+equivalent hydrogens, (number of H) \(\times\) (relative reactivity), with chlorination 1 : 3.8 : 5 and
+bromination 1 : 82 : 1600 for 1° : 2° : 3°. Percentage of each product \(=\) its share of the total. Count
+\emph{structurally distinct} sets first (use symmetry).
+\trap Forgetting the statistical factor (using reactivity alone), or using the chlorination numbers for a
+bromination; and counting two equivalent methyl groups as two different products.
 
 \prob{NEET}\label{prob:hydro-2-1} How many monochlorinated products does 2-methylbutane give (ignoring
-stereoisomers)? \sol Four distinct sets of hydrogens: C1 (on the C2 branch side), C2 (3°), C3 (2°), C4:
-\textbf{4} products.
+stereoisomers)? \sol Four distinct sets of hydrogens: the two equivalent methyls on C2 (C1 and the branch), the
+tertiary C2--H, the secondary C3--H\(_2\), and the C4 methyl: \textbf{4} products.
 
-\prob{JEE Main}\label{prob:hydro-2-2} Find the percentage of \emph{tert}-butyl chloride from
-monochlorination of 2-methylpropane at 25 °C. \sol Primary: \(9 \times 1 = 9\). Tertiary:
-\(1 \times 5 = 5\). \(5/14 = 36\%\) \emph{tert}-butyl chloride; 64\% isobutyl chloride.
+\prob{JEE Main}\label{prob:hydro-2-2} Find the percentage of 2-chloro-2-methylpropane (\emph{tert}-butyl
+chloride) from monochlorination of 2-methylpropane at 298 K. \sol Primary: \(9 \times 1 = 9\). Tertiary:
+\(1 \times 5 = 5\). \(5/14 = 36\%\) \emph{tert}-butyl chloride; 64\% 1-chloro-2-methylpropane.
 
-\prob{JEE Main}\label{prob:hydro-2-3} Repeat for bromination. \sol Primary \(9 \times 1 = 9\), tertiary
-\(1 \times 1600 = 1600\); \emph{tert}-butyl bromide \(1600/1609 = 99.4\%\).
+\prob{JEE Main}\label{prob:hydro-2-3} Repeat for bromination at 400 K. \sol Primary \(9 \times 1 = 9\),
+tertiary \(1 \times 1600 = 1600\); 2-bromo-2-methylpropane \(1600/1609 = 99.4\%\).
 
-\prob{JEE Advanced}\label{prob:hydro-2-4} Monochlorination of butane gives 1-chlorobutane and 2-chlorobutane
-in a 28 : 72 ratio. Deduce the relative reactivity of secondary to primary hydrogens. \sol Let reactivities
-be 1 (primary) and \(r\) (secondary). \(6 \times 1 : 4r = 28 : 72\) gives
-\(r = (72 \times 6)/(28 \times 4) = 3.9\).
+\prob{JEE Main}\label{prob:hydro-2-4} Monochlorination of butane gives 1-chlorobutane and 2-chlorobutane in a
+28 : 72 ratio. Deduce the relative reactivity of secondary to primary hydrogens. \sol Let the reactivities be 1
+(primary) and \(r\) (secondary). Butane has 6 primary and 4 secondary hydrogens: \(6 \times 1 : 4r = 28 : 72\),
+so \(r = (72 \times 6)/(28 \times 4) = 3.9\).
 
+\prob{JEE Advanced}\label{prob:hydro-2-5} Give the percentage of each monochlorination product of
+2-methylbutane at 298 K, and say which would dominate on bromination at 400 K. \sol Sets: 6 primary H on the two
+C2 methyls (\(6\times1 = 6\)), 1 tertiary H (\(1\times5 = 5\)), 2 secondary H on C3 (\(2\times3.8 = 7.6\)), 3
+primary H on C4 (\(3\times1 = 3\)); total 21.6. 1-Chloro-2-methylbutane 27.8\%, 2-chloro-2-methylbutane 23.1\%,
+2-chloro-3-methylbutane 35.2\%, 1-chloro-3-methylbutane 13.9\%. On bromination the tertiary term becomes
+\(1\times1600\) against \(6 + 164 + 3\): 2-bromo-2-methylbutane, about 90\%.
 \end{archetype}
 
 \begin{archetype}{Combustion stoichiometry and fuel calculations}\label{arch:hydro-3}
-
-\method \(\mathrm{C_nH_{2n+2} + \frac{3n+1}{2}O_2 \to nCO_2 + (n+1)H_2O}\). Volumes of gases (same \(T\),
-\(p\)) are in mole ratio. Contraction on cooling (water condensed) and further contraction on KOH absorption
-(\(\mathrm{CO_2}\)) identify the alkane.
+\tell The question gives volumes of a gaseous hydrocarbon and of oxygen, or of the gases after explosion,
+cooling and absorption, and asks for the formula or the volume of oxygen.
+\method For \(\mathrm{C_xH_y + (x + \tfrac{y}{4})O_2 \to x\,CO_2 + \tfrac{y}{2}H_2O}\), gas volumes at the
+same \(T\) and \(p\) are in mole ratio. Contraction on cooling removes the water (a liquid); the further
+contraction with KOH is the \(\mathrm{CO_2}\), giving \(x\); the oxygen used gives \(x + y/4\). For an alkane,
+\(\mathrm{O_2}\) per molecule is \((3n+1)/2\).
+\trap Counting the water as a gas after cooling, or forgetting the unused oxygen that remains in the final
+volume.
 
 \prob{NEET}\label{prob:hydro-3-1} Volume of oxygen needed to burn 2 L of propane completely (same
-conditions)? \sol \(\mathrm{C_3H_8 + 5O_2 \to 3CO_2 + 4H_2O}\): 10 L.
+conditions)? \sol \(\mathrm{C_3H_8 + 5O_2 \to 3CO_2 + 4H_2O}\): \(2 \times 5 = 10\) L.
 
 \prob{JEE Main}\label{prob:hydro-3-2} 10 mL of a gaseous alkane needs 65 mL of \(\mathrm{O_2}\) for complete
-combustion. Identify it. \sol \((3n+1)/2 = 6.5\), \(n = 4\): butane.
+combustion. Identify it. \sol \((3n+1)/2 = 6.5\), so \(n = 4\): butane, \(\mathrm{C_4H_{10}}\).
 
 \prob{JEE Advanced}\label{prob:hydro-3-3} 20 mL of a gaseous hydrocarbon was exploded with 120 mL of
 \(\mathrm{O_2}\). After cooling, the volume was 90 mL, and after treatment with KOH it was 30 mL. Find the
-formula. \sol \(\mathrm{CO_2} = 90 - 30 = 60\) mL, so 3 C per molecule. Unused \(\mathrm{O_2}\) = 30 mL, so
-90 mL \(\mathrm{O_2}\) was used. For \(\mathrm{C_3H_y}\): \(\mathrm{O_2}\) per molecule
-\(= 3 + y/4 = 90/20 = 4.5\), so \(y = 6\): \(\mathrm{C_3H_6}\) (propene or cyclopropane).
-
+formula. \sol \(\mathrm{CO_2} = 90 - 30 = 60\) mL, so \(x = 60/20 = 3\). The remaining 30 mL is unused
+\(\mathrm{O_2}\), so 90 mL was used: \(x + y/4 = 90/20 = 4.5\), \(y = 6\). \(\mathrm{C_3H_6}\) (propene or
+cyclopropane). Check: \(60 + 30 = 90\) mL after cooling.
 \end{archetype}
 
 \subsection*{Alkenes}
 
 \begin{archetype}{Markovnikov, anti-Markovnikov and rearranged products}\label{arch:hydro-4}
+\tell The question gives an alkene and HX (or water and acid), sometimes with a peroxide, and asks for the major
+product.
+\method Polar HX or \(\mathrm{H_2O/H^+}\): \(\mathrm{H^+}\) adds to give the more stable carbocation; check for a
+1,2-hydride or methyl shift to a more stable cation, and for electron-withdrawing groups next to the cation;
+then the nucleophile adds. HBr with peroxide: Br adds first to give the more stable radical (anti-Markovnikov).
+HCl and HI never show the peroxide effect.
+\trap Applying the peroxide effect to HCl or HI, and missing a rearrangement when the first cation sits next to
+a tertiary or quaternary carbon.
 
-\method Polar HX or \(\mathrm{H_2O/H^+}\): \(\mathrm{H^+}\) adds to give the more stable carbocation; check
-for 1,2-shifts. HBr with peroxide: Br adds to give the more stable radical (anti-Markovnikov). HCl and HI
-never show the peroxide effect.
+\prob{NEET}\label{prob:hydro-4-1} Propene + HBr gives mainly (a) 1-bromopropane (b) 2-bromopropane (c)
+1,2-dibromopropane (d) propane. \sol (b): protonation at C1 gives the secondary cation.
 
-\prob{NEET}\label{prob:hydro-4-1} Propene + HBr gives (a) 1-bromopropane (b) 2-bromopropane (c)
-1,2-dibromopropane (d) propane. \sol (b).
+\prob{NEET}\label{prob:hydro-4-2} Propene + HBr in the presence of benzoyl peroxide gives (a) 1-bromopropane
+(b) 2-bromopropane (c) 1,2-dibromopropane (d) 2-bromopropan-1-ol. \sol (a): Br adds to C1 to give the
+secondary radical (anti-Markovnikov).
 
-\prob{NEET}\label{prob:hydro-4-2} Propene + HBr in the presence of benzoyl peroxide gives? \sol
-1-Bromopropane (anti-Markovnikov).
-
-\prob{JEE Main}\label{prob:hydro-4-3} Product of HCl with 3,3-dimethylbut-1-ene? \sol \(\mathrm{H^+}\) adds
-to C1, giving a secondary cation at C2 next to a quaternary carbon. A 1,2-methyl shift gives the tertiary
-cation at C3. Major product: 2-chloro-2,3-dimethylbutane.
+\prob{JEE Main}\label{prob:hydro-4-3} Give the major product of HCl with 3,3-dimethylbut-1-ene. \sol
+\(\mathrm{H^+}\) adds to C1, giving a secondary cation at C2 next to a quaternary carbon. A 1,2-methyl shift
+gives the tertiary cation at C3. Major product: 2-chloro-2,3-dimethylbutane.
 
 \prob{JEE Main}\label{prob:hydro-4-4} Which reagent converts 2-methylpropene into 1-bromo-2-methylpropane
-rather than 2-bromo-2-methylpropane? \sol HBr in the presence of a peroxide: the Br radical adds to the
+rather than 2-bromo-2-methylpropane? \sol HBr in the presence of a peroxide: the Br atom adds to the
 \(\mathrm{CH_2}\) end, leaving the tertiary radical.
 
 \prob{JEE Advanced}\label{prob:hydro-4-5} Explain why HBr adds to \(\mathrm{CF_3CH{=}CH_2}\) to give
 \(\mathrm{CF_3CH_2CH_2Br}\), apparently against Markovnikov's rule, even without peroxide. \sol Protonating
-C1 would place the cation on C2, next to the strongly electron-withdrawing \(\mathrm{CF_3}\) group (−I),
-which destabilises it severely. Protonating C2 instead puts the cation on C1, further from
-\(\mathrm{CF_3}\). The rule ``most stable carbocation'' still holds; only the naive ``H to the carbon with
-more H'' fails.
-
+C1 would place the cation on C2, next to the strongly electron-withdrawing \(\mathrm{CF_3}\) group (−I), which
+destabilises it severely. Protonating C2 instead puts the cation on C1, further from \(\mathrm{CF_3}\). The rule
+``most stable carbocation'' still holds; only the shortcut ``H to the carbon with more H'' fails.
 \end{archetype}
 
 \begin{archetype}{Ozonolysis and structure determination}\label{arch:hydro-5}
-
-\method Forward: cut each C=C, put =O on both carbons. Backward: pair the carbonyl compounds, delete the
-oxygens, join the carbonyl carbons with a double bond. Count carbons to check. Each C=C gives two carbonyl
-ends; a dialdehyde or diketone signals a ring or diene.
+\tell The question gives an alkene and asks for its ozonolysis products, or gives the products (and perhaps a
+molecular formula) and asks for the alkene.
+\method Forward: cut each C=C and put =O on both carbons. Backward: pair the carbonyl compounds, delete the
+oxygens, join the carbonyl carbons with a double bond. Check the carbon count and the degree of unsaturation. A
+dicarbonyl compound from a single molecule signals a ring (one C=C) or a diene.
+\trap Joining the wrong atoms (an alkyl carbon instead of the carbonyl carbon), and reading methanal as a
+fragment with one carbon too many.
 
 \prob{NEET}\label{prob:hydro-5-1} Ozonolysis of but-2-ene gives (a) ethanal only (b) propanal + methanal (c)
-propanone (d) ethanal + methanal. \sol (a): two molecules of ethanal.
+propanone (d) ethanal + methanal. \sol (a): the molecule is symmetrical, so both ends give ethanal.
 
 \prob{JEE Main}\label{prob:hydro-5-2} An alkene \(\mathrm{C_5H_{10}}\) gives propanone and ethanal on
 ozonolysis. Identify it. \sol Join \(\mathrm{(CH_3)_2C{=}}\) and \(\mathrm{{=}CHCH_3}\): 2-methylbut-2-ene.
@@ -738,165 +1420,186 @@ ozonolysis. Identify it. \sol Join \(\mathrm{(CH_3)_2C{=}}\) and \(\mathrm{{=}CH
 
 \prob{JEE Advanced}\label{prob:hydro-5-4} A hydrocarbon \(\mathrm{C_6H_{10}}\) absorbs one mole of
 \(\mathrm{H_2}\) and gives a single product on ozonolysis, \(\mathrm{OHC(CH_2)_4CHO}\). Identify it. \sol
-DoU 2, one π bond, so one ring. A single dialdehyde with six carbons means the double bond was in a
-six-membered ring: cyclohexene.
-
+Degree of unsaturation 2; one \(\mathrm{H_2}\) means one π bond, so one ring. A single six-carbon dialdehyde
+means the double bond was inside a six-membered ring: cyclohexene.
 \end{archetype}
 
 \begin{archetype}{Elimination: Saytzeff, dehydration and rearrangement}\label{arch:hydro-6}
+\tell The question gives a haloalkane with alcoholic KOH, or an alcohol with concentrated acid, and asks for the
+major alkene or for an order of ease of dehydration.
+\method List the β-hydrogens; the major alkene is the most substituted (most α-hydrogens on the product) and
+\emph{trans} where possible. Dehydration of alcohols goes through carbocations: ease 3° \textgreater{} 2°
+\textgreater{} 1°, and check for 1,2-shifts before applying Saytzeff.
+\trap Choosing the terminal alkene because ``the end hydrogen is easier to reach'' (true only for bulky bases),
+and missing the methyl shift in neopentyl-type alcohols.
 
-\method List β-hydrogens; the major alkene is the most substituted (most α-H) and \emph{trans} where
-possible. Dehydration of alcohols goes through carbocations: rank 3° \textgreater{} 2° \textgreater{} 1° for
-ease and check for shifts before applying Saytzeff.
-
-\prob{NEET}\label{prob:hydro-6-1} Major product of 2-bromobutane with alcoholic KOH? \sol But-2-ene (mainly
-\emph{trans}).
+\prob{NEET}\label{prob:hydro-6-1} The major product of 2-bromobutane with alcoholic KOH is (a) but-1-ene (b)
+but-2-ene (c) butan-2-ol (d) butane. \sol (b), mainly \emph{trans}: the more substituted alkene (Saytzeff).
 
 \prob{JEE Main}\label{prob:hydro-6-2} Arrange in order of ease of acid-catalysed dehydration:
-\(\mathrm{(CH_3)_3COH}\), \(\mathrm{CH_3CH_2OH}\), \(\mathrm{(CH_3)_2CHOH}\). \sol Tertiary \textgreater{}
-secondary \textgreater{} primary, following carbocation stability.
+\(\mathrm{(CH_3)_3COH}\), \(\mathrm{CH_3CH_2OH}\), \(\mathrm{(CH_3)_2CHOH}\). \sol
+\(\mathrm{(CH_3)_3COH > (CH_3)_2CHOH > CH_3CH_2OH}\) (tertiary \textgreater{} secondary \textgreater{} primary),
+following the stability of the carbocation formed.
 
-\prob{JEE Advanced}\label{prob:hydro-6-3} Major alkene from 2-methylbutan-2-ol with conc.
-\(\mathrm{H_2SO_4}\)? \sol The tertiary cation \(\mathrm{(CH_3)_2C^+CH_2CH_3}\) can lose H from a methyl
-(giving 2-methylbut-1-ene) or from \(\mathrm{CH_2}\) (giving 2-methylbut-2-ene, trisubstituted). Saytzeff:
-2-methylbut-2-ene.
-
+\prob{JEE Advanced}\label{prob:hydro-6-3} Give the major alkene from 2-methylbutan-2-ol with concentrated
+\(\mathrm{H_2SO_4}\), and explain. \sol The tertiary cation \(\mathrm{(CH_3)_2\overset{+}{C}CH_2CH_3}\) can lose
+H from a methyl (giving 2-methylbut-1-ene, disubstituted) or from the \(\mathrm{CH_2}\) (giving 2-methylbut-2-ene,
+trisubstituted). Saytzeff: 2-methylbut-2-ene.
 \end{archetype}
 
 \begin{archetype}{Oxidation of alkenes}\label{arch:hydro-7}
-
-\method Cold dilute alkaline \(\mathrm{KMnO_4}\): 1,2-diol (syn). Hot acidic \(\mathrm{KMnO_4}\):
+\tell The question names an alkene and an oxidising agent (Baeyer's reagent, hot acidic \(\mathrm{KMnO_4}\), or
+ozone/Zn) and asks for the products, or works backwards from them.
+\method Cold dilute alkaline \(\mathrm{KMnO_4}\): 1,2-diol (\emph{syn}). Hot acidic \(\mathrm{KMnO_4}\):
 \(\mathrm{{=}CH_2 \to CO_2}\); \(\mathrm{{=}CHR \to RCOOH}\); \(\mathrm{{=}CR_2 \to R_2CO}\). Ozonolysis
-(Zn/\(\mathrm{H_2O}\)): \(\mathrm{{=}CH_2 \to HCHO}\); \(\mathrm{{=}CHR \to RCHO}\);
-\(\mathrm{{=}CR_2 \to R_2CO}\).
+(Zn/\(\mathrm{H_2O}\)): \(\mathrm{{=}CH_2 \to HCHO}\); \(\mathrm{{=}CHR \to RCHO}\); \(\mathrm{{=}CR_2 \to
+R_2CO}\).
+\trap Giving aldehydes for hot permanganate or acids for ozonolysis with zinc.
 
-\prob{NEET}\label{prob:hydro-7-1} Propene with cold dilute alkaline \(\mathrm{KMnO_4}\) gives? \sol
-Propane-1,2-diol.
+\prob{NEET}\label{prob:hydro-7-1} Propene with cold dilute alkaline \(\mathrm{KMnO_4}\) gives (a) propane-1,2-diol
+(b) propanoic acid (c) ethanoic acid + \(\mathrm{CO_2}\) (d) propanal. \sol (a): Baeyer's reagent adds two OH groups.
 
-\prob{JEE Main}\label{prob:hydro-7-2} 2-Methylbut-2-ene with hot acidic \(\mathrm{KMnO_4}\) gives? \sol
+\prob{JEE Main}\label{prob:hydro-7-2} What does 2-methylbut-2-ene give with hot acidic \(\mathrm{KMnO_4}\)? \sol
 Propanone (from the \(\mathrm{(CH_3)_2C{=}}\) end) and ethanoic acid (from the \(\mathrm{{=}CHCH_3}\) end).
 
 \prob{JEE Main}\label{prob:hydro-7-3} An alkene gives \(\mathrm{CO_2}\) and butanoic acid with hot acidic
-\(\mathrm{KMnO_4}\). Identify it. \sol \(\mathrm{CH_2{=}CH{-}CH_2CH_2CH_3}\), pent-1-ene.
-
+\(\mathrm{KMnO_4}\). Identify it. \sol \(\mathrm{CO_2}\) comes from a \(\mathrm{{=}CH_2}\) end, and butanoic
+acid \(\mathrm{CH_3CH_2CH_2COOH}\) from a \(\mathrm{{=}CH{-}CH_2CH_2CH_3}\) end:
+\(\mathrm{CH_2{=}CH{-}CH_2CH_2CH_3}\), pent-1-ene.
 \end{archetype}
 
 \subsection*{Alkynes}
 
 \begin{archetype}{Acidity and tests for terminal alkynes}\label{arch:hydro-8}
-
-\method Only \(\mathrm{{\equiv}C{-}H}\) is acidic enough (p\(K_a\) 25) to react with Na,
-\(\mathrm{NaNH_2}\), ammoniacal \(\mathrm{AgNO_3}\) (white ppt) or ammoniacal \(\mathrm{Cu_2Cl_2}\)
-(red-brown ppt). Internal alkynes, alkenes and alkanes do not. Acid strength:
-\(\mathrm{H_2O > HC{\equiv}CH > NH_3}\), so acetylide is destroyed by water but made by \(\mathrm{NH_2^-}\).
+\tell The question asks which compound gives a precipitate with ammoniacal \(\mathrm{AgNO_3}\) or
+\(\mathrm{Cu_2Cl_2}\), which base can deprotonate an alkyne, or how to tell two isomeric alkynes apart.
+\method Only \(\mathrm{{\equiv}C{-}H}\) is acidic enough (p\(K_a\) 25) to react with Na, \(\mathrm{NaNH_2}\),
+ammoniacal \(\mathrm{AgNO_3}\) (white precipitate) or ammoniacal \(\mathrm{Cu_2Cl_2}\) (red-brown precipitate).
+Internal alkynes, alkenes and alkanes do not. A base deprotonates an acid when its conjugate acid is weaker:
+\(\mathrm{H_2O}\) (15.7) \textgreater{} \(\mathrm{HC{\equiv}CH}\) (25) \textgreater{} \(\mathrm{NH_3}\) (38) in
+acidity, so ethynide is destroyed by water but made by \(\mathrm{NH_2^-}\).
+\trap Thinking all alkynes react (but-2-yne does not), or that NaOH is a strong enough base.
 
 \prob{NEET}\label{prob:hydro-8-1} Which gives a white precipitate with ammoniacal \(\mathrm{AgNO_3}\): (a)
-ethene (b) but-2-yne (c) propyne (d) ethane? \sol (c).
+ethene (b) but-2-yne (c) propyne (d) ethane? \sol (c): it is the only terminal alkyne.
 
-\prob{JEE Main}\label{prob:hydro-8-2} Why can sodium acetylide be made with \(\mathrm{NaNH_2}\) but not with
+\prob{JEE Main}\label{prob:hydro-8-2} Why can sodium ethynide be made with \(\mathrm{NaNH_2}\) but not with
 NaOH? \sol \(\mathrm{NH_3}\) (p\(K_a\) 38) is a weaker acid than ethyne (25), so \(\mathrm{NH_2^-}\) is a
-strong enough base to remove ethyne's proton. Water (15.7) is a stronger acid than ethyne, so
-\(\mathrm{OH^-}\) is too weak a base, and acetylide added to water is protonated back to ethyne.
+strong enough base to remove ethyne's proton (\(K = 10^{13}\)). Water (15.7) is a stronger acid than ethyne, so
+\(\mathrm{OH^-}\) is too weak a base (\(K = 5\times10^{-10}\)), and ethynide added to water is protonated back to
+ethyne.
 
 \prob{JEE Main}\label{prob:hydro-8-3} How can but-1-yne and but-2-yne be distinguished? \sol But-1-yne
-(terminal) gives a white precipitate with ammoniacal silver nitrate; but-2-yne does not.
-
+(terminal) gives a white precipitate with ammoniacal silver nitrate; but-2-yne does not. (Bromine water cannot
+distinguish them: both decolourise it.)
 \end{archetype}
 
 \begin{archetype}{Addition to alkynes: hydration and HX}\label{arch:hydro-9}
-
-\method HX twice by Markovnikov → geminal dihalide. Water with \(\mathrm{Hg^{2+}/H^+}\) → enol → carbonyl:
-ethyne → ethanal; terminal \(\mathrm{RC{\equiv}CH}\) → methyl ketone \(\mathrm{RCOCH_3}\); internal
-unsymmetrical alkyne → mixture of two ketones.
+\tell The question gives an alkyne with HX (one or two equivalents) or with water and \(\mathrm{Hg^{2+}}\), and
+asks for the product, or asks which alkyne gives a given ketone.
+\method HX twice by Markovnikov \(\to\) \emph{gem} dihalide. Water with \(\mathrm{Hg^{2+}/H^+}\) \(\to\) enol
+\(\to\) carbonyl: ethyne \(\to\) ethanal; terminal \(\mathrm{RC{\equiv}CH}\) \(\to\) methyl ketone
+\(\mathrm{RCOCH_3}\); unsymmetrical internal alkyne \(\to\) mixture of two ketones; symmetrical internal alkyne
+\(\to\) one ketone.
+\trap Writing the enol as the final product, or an aldehyde from a terminal alkyne other than ethyne.
 
 \prob{NEET}\label{prob:hydro-9-1} Ethyne + water (\(\mathrm{HgSO_4}\), \(\mathrm{H_2SO_4}\)) gives (a)
-ethanol (b) ethanal (c) ethanoic acid (d) propanone. \sol (b).
+ethanol (b) ethanal (c) ethanoic acid (d) propanone. \sol (b): the enol \(\mathrm{CH_2{=}CHOH}\) tautomerises to
+ethanal.
 
 \prob{JEE Main}\label{prob:hydro-9-2} Product of propyne with excess HBr? \sol 2,2-Dibromopropane,
-\(\mathrm{CH_3CBr_2CH_3}\).
+\(\mathrm{CH_3CBr_2CH_3}\): both additions are Markovnikov, and the second cation is stabilised by the bromine
+already on C2.
 
 \prob{JEE Main}\label{prob:hydro-9-3} Which two alkynes give butanone as the only product of hydration? \sol
-But-1-yne, by Markovnikov addition (\(\mathrm{CH_3CH_2C{\equiv}CH}\) → \(\mathrm{CH_3CH_2COCH_3}\)), and
-but-2-yne, which is symmetrical, so OH on either carbon gives the same ketone.
+But-1-yne, by Markovnikov addition (\(\mathrm{CH_3CH_2C{\equiv}CH \to CH_3CH_2COCH_3}\)), and but-2-yne, which
+is symmetrical, so OH on either carbon gives the same ketone.
 
-\prob{JEE Advanced}\label{prob:hydro-9-4} Pent-2-yne on hydration gives a mixture. Name the products. \sol
-OH can add to either C2 or C3: pentan-2-one and pentan-3-one.
-
+\prob{JEE Advanced}\label{prob:hydro-9-4} Pent-2-yne on hydration gives a mixture. Name the products, and
+explain why. \sol The two triple-bond carbons each carry one alkyl group (methyl and ethyl), so the two possible
+vinyl cations are of similar stability and OH adds to either C2 or C3: pentan-2-one and pentan-3-one.
 \end{archetype}
 
 \subsection*{Aromatic Hydrocarbons}
 
 \begin{archetype}{Predicting the electrophilic substitution product}\label{arch:hydro-10}
-
-\method Identify the electrophile from the reagents. Classify each existing group (activating \emph{o/p},
-halogen \emph{o/p}, deactivating \emph{m}). With two groups, the more strongly activating one decides; avoid
-the crowded position between two groups. Remember FC fails on deactivated rings and aniline; FC alkylation
-rearranges.
+\tell The question gives a substituted benzene and a reagent and asks for the main product, the electrophile, or
+the order of steps in a synthesis.
+\method Identify the electrophile from the reagents (Table~\ref{tab:hydro-eas-electrophiles}). Classify each
+existing group (activating \emph{o/p}, halogen \emph{o/p}, deactivating \emph{m}). With two groups, the more
+strongly activating one decides; avoid the crowded position between two groups. In a synthesis, introduce the
+group whose directing effect you need first. Remember that Friedel--Crafts fails on deactivated rings and aniline,
+and that alkylation rearranges.
+\trap Letting a deactivating group override an activating one, and forgetting that the order of the steps
+decides \emph{meta} against \emph{para}.
 
 \prob{NEET}\label{prob:hydro-10-1} The electrophile in nitration of benzene is (a) \(\mathrm{NO_2^-}\) (b)
-\(\mathrm{NO_2^+}\) (c) \(\mathrm{NO^+}\) (d) \(\mathrm{NO_3^-}\). \sol (b).
+\(\mathrm{NO_2^+}\) (c) \(\mathrm{NO^+}\) (d) \(\mathrm{NO_3^-}\). \sol (b): the nitronium ion, formed by
+protonation of \(\mathrm{HNO_3}\) and loss of water.
 
 \prob{NEET}\label{prob:hydro-10-2} Bromination of nitrobenzene (\(\mathrm{Br_2/FeBr_3}\)) gives mainly (a)
 \emph{o}-bromonitrobenzene (b) \emph{m}-bromonitrobenzene (c) \emph{p}-bromonitrobenzene (d) no reaction.
-\sol (b).
+\sol (b): --NO\(_2\) is a deactivating \emph{meta} director (slow, but it does react).
 
-\prob{JEE Main}\label{prob:hydro-10-3} Benzene + 1-chloropropane + anhydrous \(\mathrm{AlCl_3}\) gives
-mainly? \sol Isopropylbenzene (cumene): the primary carbocation rearranges by a hydride shift to the
-secondary one.
+\prob{JEE Main}\label{prob:hydro-10-3} What does benzene give with 1-chloropropane and anhydrous
+\(\mathrm{AlCl_3}\)? \sol Mainly isopropylbenzene (cumene): the primary carbocation rearranges by a hydride shift
+to the secondary one before it attacks the ring.
 
-\prob{JEE Main}\label{prob:hydro-10-4} Major product of nitration of \emph{p}-methylanisole
-(\(\mathrm{CH_3O{-}C_6H_4{-}CH_3}\), \emph{para})? \sol --OCH\(_3\) is the stronger activator; its
-\emph{para} position is blocked, so \(\mathrm{NO_2}\) enters \emph{ortho} to OCH\(_3\):
-4-methyl-2-nitroanisole.
+\prob{JEE Main}\label{prob:hydro-10-4} Give the major product of nitration of 4-methylanisole
+(\(\mathrm{CH_3O{-}C_6H_4{-}CH_3}\), \emph{para}). \sol --OCH\(_3\) is the stronger activator; its \emph{para}
+position is blocked, so \(\mathrm{NO_2}\) enters \emph{ortho} to OCH\(_3\): 4-methyl-2-nitroanisole
+(1-methoxy-4-methyl-2-nitrobenzene).
 
 \prob{JEE Advanced}\label{prob:hydro-10-5} Starting from benzene, give the order of reactions to make (a)
 \emph{m}-chloronitrobenzene (b) \emph{p}-chloronitrobenzene. \sol (a) Nitrate, then chlorinate
 (\(\mathrm{Cl_2/FeCl_3}\)): --NO\(_2\) directs \emph{meta}. (b) Chlorinate, then nitrate: --Cl directs
 \emph{ortho/para}; separate the major \emph{para} isomer.
-
 \end{archetype}
 
 \begin{archetype}{Relative reactivity towards electrophilic substitution}\label{arch:hydro-11}
-
-\method Activators (+R \textgreater{} +I) speed the reaction; deactivators (−R, −I) slow it. Order of common
-rings: phenoxide \textgreater{} aniline ≈ phenol \textgreater{} anisole \textgreater{} toluene
-\textgreater{} benzene \textgreater{} chlorobenzene \textgreater{} benzoic acid ≈ benzaldehyde
-\textgreater{} nitrobenzene.
+\tell The question lists substituted benzenes and asks which reacts fastest, or for an order of reactivity.
+\method Rank by how well the substituent stabilises the arenium ion: lone-pair donors (+R) \textgreater{} alkyl
+(+I, hyperconjugation) \textgreater{} H \textgreater{} halogens (−I \textgreater{} +R) \textgreater{}
+carbonyl, cyano, sulphonic groups \textgreater{} nitro, \(\mathrm{{-}NR_3^+}\). Common rings: phenoxide
+\textgreater{} aniline \textgreater{} phenol \textgreater{} anisole \textgreater{} toluene \textgreater{} benzene
+\textgreater{} chlorobenzene \textgreater{} benzoic acid ≈ benzaldehyde \textgreater{} nitrobenzene.
+\trap Placing chlorobenzene above benzene because chlorine directs \emph{ortho/para}.
 
 \prob{NEET}\label{prob:hydro-11-1} Most reactive towards nitration: (a) benzene (b) toluene (c) nitrobenzene
-(d) chlorobenzene? \sol (b).
+(d) chlorobenzene? \sol (b): the methyl group activates (+I, hyperconjugation).
 
 \prob{JEE Main}\label{prob:hydro-11-2} Arrange in decreasing reactivity towards electrophilic substitution:
-chlorobenzene, phenol, benzene, nitrobenzene. \sol Phenol \textgreater{} benzene \textgreater{}
-chlorobenzene \textgreater{} nitrobenzene.
+chlorobenzene, phenol, benzene, nitrobenzene. \sol Phenol \textgreater{} benzene \textgreater{} chlorobenzene
+\textgreater{} nitrobenzene.
 
 \prob{JEE Main}\label{prob:hydro-11-3} Why does phenol react with bromine water without a catalyst, while
-benzene needs \(\mathrm{FeBr_3}\)? \sol The --OH lone pair (+R) makes the ring so electron-rich, and
-stabilises the arenium ion so strongly, that even weakly polarised \(\mathrm{Br_2}\) reacts --- three times,
-at both \emph{ortho} and the \emph{para} position, giving 2,4,6-tribromophenol.
-
+benzene needs \(\mathrm{FeBr_3}\)? \sol The --OH lone pair (+R) makes the ring so electron-rich, and stabilises
+the arenium ion so strongly, that even weakly polarised \(\mathrm{Br_2}\) reacts, three times, at both
+\emph{ortho} positions and the \emph{para} position, giving 2,4,6-tribromophenol.
 \end{archetype}
 
 \begin{archetype}{Side-chain reactions and identification of aromatic hydrocarbons}\label{arch:hydro-12}
+\tell The question gives an aromatic hydrocarbon (often only its formula) and the products of side-chain
+oxidation or halogenation, and asks for the structure.
+\method Hot alkaline or acidic \(\mathrm{KMnO_4}\) oxidises any alkyl side chain with a benzylic H to --COOH
+(one --COOH per side chain, whatever its length); a \emph{tert}-butyl group (no benzylic H) resists. The number
+and positions of --COOH groups locate the side chains; the remaining carbons and the side-chain halogenation
+products fix their structure.
+\trap Assuming a longer side chain gives a longer acid (ethylbenzene gives benzoic acid, not phenylethanoic acid).
 
-\method Hot alkaline/acidic \(\mathrm{KMnO_4}\) oxidises any alkyl side chain with a benzylic H to --COOH
-(one --COOH per side chain); a \emph{tert}-butyl group (no benzylic H) resists. Use the number and positions
-of --COOH groups in the product to locate the side chains.
-
-\prob{NEET}\label{prob:hydro-12-1} Toluene with hot alkaline \(\mathrm{KMnO_4}\) followed by acid gives?
-\sol Benzoic acid.
+\prob{NEET}\label{prob:hydro-12-1} Toluene with hot alkaline \(\mathrm{KMnO_4}\) followed by acid gives (a)
+benzaldehyde (b) benzoic acid (c) phenol (d) benzyl alcohol. \sol (b).
 
 \prob{JEE Main}\label{prob:hydro-12-2} An aromatic hydrocarbon \(\mathrm{C_8H_{10}}\) gives
-benzene-1,4-dicarboxylic acid (terephthalic acid) on oxidation. Identify it. \sol Two side chains
-\emph{para} to each other: \emph{p}-xylene (1,4-dimethylbenzene).
+benzene-1,4-dicarboxylic acid (terephthalic acid) on oxidation. Identify it. \sol Two side chains \emph{para} to
+each other, using the two carbons beyond the ring: \emph{p}-xylene (1,4-dimethylbenzene).
 
 \prob{JEE Advanced}\label{prob:hydro-12-3} A hydrocarbon \(\mathrm{C_9H_{12}}\) gives benzoic acid on
 vigorous oxidation, and on radical monochlorination it gives only two structurally different products
 substituted in the side chain. Identify it. \sol Benzoic acid means one side chain, of three carbons:
 propylbenzene or isopropylbenzene. Propylbenzene has three distinct sets of side-chain hydrogens (three
-products); isopropylbenzene, \(\mathrm{C_6H_5CH(CH_3)_2}\), has two (the benzylic C--H and the six
-equivalent methyl H). The compound is \textbf{isopropylbenzene (cumene)}.
-
+products); isopropylbenzene, \(\mathrm{C_6H_5CH(CH_3)_2}\), has two (the benzylic C--H and the six equivalent
+methyl H). The compound is \textbf{isopropylbenzene (cumene)}.
 \end{archetype}
 
 \section{Practice Problems}\label{sec:hydro-practice}
@@ -921,6 +1624,27 @@ equivalent methyl H). The compound is \textbf{isopropylbenzene (cumene)}.
 \item
   What is the major product of Friedel--Crafts acylation of benzene with ethanoyl chloride, and why does the
   reaction stop after one substitution?
+\item
+  Write the products of Kolbe electrolysis of aqueous sodium ethanoate at each electrode.
+\item
+  Use bond enthalpies (\(\mathrm{CH_3{-}H}\) 439, H--Br 366, Br--Br 193, \(\mathrm{CH_3{-}Br}\) 293
+  \(\mathrm{kJ\,mol^{-1}}\)) to find \(\Delta H\) for each propagation step of the bromination of methane, and
+  for the overall reaction.
+\item
+  What percentage of 2-bromobutane is expected from monobromination of butane at 400 K?
+\item
+  Give the products of addition of bromine to (a) \emph{cis}-but-2-ene, (b) \emph{trans}-but-2-ene, and say
+  which is optically inactive.
+\item
+  Which of the following are aromatic: cyclobutadiene, the cyclopropenyl cation \(\mathrm{C_3H_3^+}\), pyridine,
+  cyclohexa-1,3-diene?
+\item
+  Give a three-step synthesis of 4-nitrobenzoic acid from benzene.
+\item
+  Explain why chlorobenzene is nitrated more slowly than benzene but gives mainly 1-chloro-4-nitrobenzene.
+\item
+  A hydrocarbon \(\mathrm{C_5H_8}\) gives a white precipitate with ammoniacal \(\mathrm{AgNO_3}\) and, with
+  \(\mathrm{HgSO_4/H_2SO_4}\), gives 3-methylbutan-2-one. Identify it.
 \end{enumerate}
 
 \subsection*{Answers}
@@ -934,23 +1658,44 @@ equivalent methyl H). The compound is \textbf{isopropylbenzene (cumene)}.
   \(\mathrm{(CH_3)_3C{-}CH_2{-}CH_3}\) has three distinct sets of H (the \emph{tert}-butyl methyls, the
   \(\mathrm{CH_2}\), the end \(\mathrm{CH_3}\)): 3 products.
 \item
-  \begin{enumerate}
-  \def\labelenumii{(\alph{enumii})}
-  \tightlist
-  \item
-    2-Bromo-2-methylpropane (tertiary carbocation). (b) 1-Bromo-2-methylpropane (tertiary radical).
-  \end{enumerate}
+  (a) 2-Bromo-2-methylpropane (through the tertiary carbocation). (b) 1-Bromo-2-methylpropane (Br adds to
+  \(\mathrm{CH_2}\), giving the tertiary radical).
 \item
   Hex-3-ene, \(\mathrm{CH_3CH_2CH{=}CHCH_2CH_3}\).
 \item
-  Sodium propynide, then nucleophilic substitution on \(\mathrm{CH_3Br}\): but-2-yne,
-  \(\mathrm{CH_3C{\equiv}CCH_3}\).
+  Sodium propynide, \(\mathrm{CH_3C{\equiv}C^-Na^+}\), which displaces bromide from \(\mathrm{CH_3Br}\):
+  but-2-yne, \(\mathrm{CH_3C{\equiv}CCH_3}\).
 \item
   Addition would destroy the aromatic sextet and its 150 \(\mathrm{kJ\,mol^{-1}}\) resonance energy;
-  substitution regenerates it.
+  substitution, by loss of \(\mathrm{H^+}\) from the arenium ion, regenerates it.
 \item
   Nitrobenzene \textless{} benzene \textless{} toluene \textless{} phenol.
 \item
-  Acetophenone, \(\mathrm{C_6H_5COCH_3}\). The acyl group is electron-withdrawing (−R), deactivating the
-  ring towards further attack.
+  Acetophenone (1-phenylethanone), \(\mathrm{C_6H_5COCH_3}\). The acyl group is electron-withdrawing (−R),
+  deactivating the ring towards further attack.
+\item
+  Anode: ethane and carbon dioxide, \(\mathrm{2CH_3COO^- \to C_2H_6 + 2CO_2 + 2e^-}\). Cathode: hydrogen,
+  \(\mathrm{2H_2O + 2e^- \to H_2 + 2OH^-}\) (the solution becomes alkaline, NaOH).
+\item
+  Step 1: \(439 - 366 = +73\); step 2: \(193 - 293 = -100\); overall \(-27\ \mathrm{kJ\,mol^{-1}}\).
+\item
+  Primary \(6\times1 = 6\), secondary \(4\times82 = 328\); \(328/334 = 98\%\).
+\item
+  2,3-Dibromobutane in both cases, by \emph{anti} addition: (a) the racemic mixture of (2\emph{R},3\emph{R}) and
+  (2\emph{S},3\emph{S}); (b) the \emph{meso} isomer, which is optically inactive (the racemate is also inactive,
+  but it can be resolved into active enantiomers).
+\item
+  The cyclopropenyl cation (2 π electrons, \(n = 0\)) and pyridine (6 π electrons) are aromatic. Cyclobutadiene
+  (4 π electrons) is antiaromatic; cyclohexa-1,3-diene has two sp\(^3\) ring carbons and is non-aromatic.
+\item
+  Friedel--Crafts methylation (\(\mathrm{CH_3Cl/AlCl_3}\)) to toluene; nitration (--CH\(_3\) directs
+  \emph{ortho/para}; separate 4-nitrotoluene); oxidation of the side chain with hot \(\mathrm{KMnO_4}\) to
+  4-nitrobenzoic acid. (Oxidising first would give a \emph{meta}-directing --COOH.)
+\item
+  The −I effect of chlorine withdraws electron density and destabilises every arenium ion (slower than
+  benzene); its lone pair (+R) stabilises only the \emph{ortho} and \emph{para} arenium ions, and the
+  \emph{para} position is less hindered.
+\item
+  3-Methylbut-1-yne, \(\mathrm{(CH_3)_2CH{-}C{\equiv}CH}\): terminal (silver test), and Markovnikov hydration
+  gives \(\mathrm{(CH_3)_2CH{-}CO{-}CH_3}\).
 \end{enumerate}

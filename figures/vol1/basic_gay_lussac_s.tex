@@ -1,13 +1,15 @@
-% fig:basic-gay-lussac-s: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:basic-gay-lussac-s: combining volumes explained by Avogadro's hypothesis; drawn inline by \figinput (\def with parameters)
+% Reviewed 2026-12-06: boxes enlarged and molecules spaced so that neighbouring molecules no longer touch
+% (O2 pairs had merged into rows of four atoms); four molecules per box throughout.
 \begin{tikzpicture}[font=\footnotesize]
 \def\Hm#1#2{\shade[ball color=hlblue!60] (#1-0.11,#2) circle(0.12); \shade[ball color=hlblue!60] (#1+0.11,#2) circle(0.12);}
-\def\Om#1#2{\shade[ball color=hlred!75] (#1-0.14,#2) circle(0.15); \shade[ball color=hlred!75] (#1+0.14,#2) circle(0.15);}
+\def\Om#1#2{\shade[ball color=hlred!75] (#1-0.12,#2) circle(0.135); \shade[ball color=hlred!75] (#1+0.12,#2) circle(0.135);}
 \def\Wm#1#2{\shade[ball color=hlred!75] (#1,#2) circle(0.15); \shade[ball color=hlblue!60] (#1-0.2,#2+0.13) circle(0.1); \shade[ball color=hlblue!60] (#1+0.2,#2+0.13) circle(0.1);}
-\foreach \x in {0,1.6}{\draw[ink,thick] (\x,0) rectangle ++(1.4,1.4); \begin{scope}[shift={(\x,0)}]\foreach \a/\b in {0.4/0.4,1.0/0.4,0.4/1.0,1.0/1.0}{\Hm{\a}{\b}}\end{scope}}
-\node at (3.35,0.7){\large $+$};
-\draw[ink,thick] (3.8,0) rectangle ++(1.4,1.4); \begin{scope}[shift={(3.8,0)}]\foreach \a/\b in {0.4/0.4,1.0/0.4,0.4/1.0,1.0/1.0}{\Om{\a}{\b}}\end{scope}
-\draw[->,very thick,ink] (5.5,0.7)--(6.4,0.7);
-\foreach \x in {6.7,8.3}{\draw[ink,thick] (\x,0) rectangle ++(1.4,1.4); \begin{scope}[shift={(\x,0)}]\foreach \a/\b in {0.4/0.35,1.0/0.35,0.4/0.95,1.0/0.95}{\Wm{\a}{\b}}\end{scope}}
-\node[below] at (1.5,-0.05){2 volumes H$_2$}; \node[below] at (4.5,-0.05){1 volume O$_2$}; \node[below] at (8.2,-0.05){2 volumes H$_2$O (g)};
-\node[font=\scriptsize,text=hlgrey] at (4.85,-0.75){each box: same $T$, $P$ and therefore the same number of molecules (Avogadro)};
+\foreach \x in {0,1.8}{\draw[ink,thick] (\x,0) rectangle ++(1.6,1.6); \begin{scope}[shift={(\x,0)}]\foreach \a/\b in {0.45/0.45,1.15/0.45,0.45/1.15,1.15/1.15}{\Hm{\a}{\b}}\end{scope}}
+\node at (3.75,0.8){\large $+$};
+\draw[ink,thick] (4.1,0) rectangle ++(1.6,1.6); \begin{scope}[shift={(4.1,0)}]\foreach \a/\b in {0.45/0.45,1.15/0.45,0.45/1.15,1.15/1.15}{\Om{\a}{\b}}\end{scope}
+\draw[->,very thick,ink] (6.0,0.8)--(6.9,0.8);
+\foreach \x in {7.2,9.0}{\draw[ink,thick] (\x,0) rectangle ++(1.6,1.6); \begin{scope}[shift={(\x,0)}]\foreach \a/\b in {0.45/0.4,1.15/0.4,0.45/1.1,1.15/1.1}{\Wm{\a}{\b}}\end{scope}}
+\node[below] at (1.7,-0.05){2 volumes H$_2$}; \node[below] at (4.9,-0.05){1 volume O$_2$}; \node[below] at (8.8,-0.05){2 volumes H$_2$O(g)};
+\node[font=\scriptsize,text=hlgrey] at (5.3,-0.75){each box: same $T$ and $p$, and therefore the same number of molecules (Avogadro)};
 \end{tikzpicture}

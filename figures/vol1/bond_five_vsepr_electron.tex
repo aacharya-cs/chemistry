@@ -1,49 +1,41 @@
-% fig:bond-five-vsepr-electron: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\begin{tikzpicture}[scale=0.9,every node/.style={font=\scriptsize}]
-  \def\R{0.85}
-  % Linear
-  \begin{scope}
-    \fill (0,0) circle (2pt);
-    \draw (0,0)--(-\R,0); \draw (0,0)--(\R,0);
-    \fill (-\R,0) circle (1.5pt); \fill (\R,0) circle (1.5pt);
-    \node at (0,-1.4) {Linear};
-  \end{scope}
-  % Trigonal planar
-  \begin{scope}[xshift=2.6cm]
-    \fill (0,0) circle (2pt);
-    \foreach \a in {90,210,330}{\draw (0,0)--(\a:\R); \fill (\a:\R) circle (1.5pt);}
-    \node at (0,-1.4) {Trigonal planar};
-  \end{scope}
-  % Tetrahedral
-  \begin{scope}[xshift=5.6cm]
-    \fill (0,0) circle (2pt);
-    \draw (0,0)--(150:\R); \fill (150:\R) circle (1.5pt);
-    \draw (0,0)--(30:\R);  \fill (30:\R) circle (1.5pt);
-    \draw[line width=2.4pt] (0,0)--(0,-\R); \fill (0,-\R) circle (1.5pt); % wedge approx
-    \draw[dashed] (0,0)--(-50:\R*0.9); \fill (-50:\R*0.9) circle (1.5pt);
-    \node at (0,-1.4) {Tetrahedral};
-  \end{scope}
-  % Trigonal bipyramidal
-  \begin{scope}[xshift=8.6cm]
-    \fill (0,0) circle (2pt);
-    \draw (0,0)--(0,\R); \fill (0,\R) circle (1.5pt);     % axial up
-    \draw (0,0)--(0,-\R); \fill (0,-\R) circle (1.5pt);   % axial down
-    \draw (0,0)--(20:\R); \fill (20:\R) circle (1.5pt);   % eq right
-    \draw[line width=2.2pt] (0,0)--(200:\R); \fill (200:\R) circle (1.5pt); % eq wedge
-    \draw[dashed] (0,0)--(160:\R); \fill (160:\R) circle (1.5pt);            % eq dash
-    \node at (0,-1.4) {Trigonal bipyramidal};
-  \end{scope}
-  % Octahedral
-  \begin{scope}[xshift=11.8cm]
-    \fill (0,0) circle (2pt);
-    \draw (0,0)--(0,\R); \fill (0,\R) circle (1.5pt);
-    \draw (0,0)--(0,-\R); \fill (0,-\R) circle (1.5pt);
-    \draw (0,0)--(-\R,0); \fill (-\R,0) circle (1.5pt);
-    \draw (0,0)--(\R,0); \fill (\R,0) circle (1.5pt);
-    \draw[line width=2.2pt] (0,0)--(35:\R*0.8); \fill (35:\R*0.8) circle (1.5pt);
-    \draw[dashed] (0,0)--(215:\R*0.8); \fill (215:\R*0.8) circle (1.5pt);
-    \node at (0,-1.4) {Octahedral};
-  \end{scope}
+% fig:bond-five-vsepr-electron: the five electron-domain geometries with ideal angles (wedge = towards viewer, dashed = away); \figinput (macros with parameters)
+\begin{tikzpicture}[font=\scriptsize]
+\def\wedgebond#1#2{\fill[cInk] (#1) -- ($(#2)!2.4pt!90:(#1)$) -- ($(#2)!2.4pt!-90:(#1)$) -- cycle;}
+\def\hashbond#1#2{\draw[cInk,line width=0.9pt,dash pattern=on 1.6pt off 1.4pt] (#1) -- (#2);}
+\def\plainbond#1#2{\draw[cInk,line width=0.9pt] (#1) -- (#2);}
+\def\term#1{\fill[cPrim!30,draw=cPrim,line width=0.4pt] (#1) circle(3.2pt);}
+\def\cent{\node[circle,fill=cGrey!80,inner sep=0pt,minimum size=12pt] at (0,0) {A};}
+\def\names#1#2{\node[font=\footnotesize] at (0,-1.55){#1}; \node[text=cCrim] at (0,-1.95){#2};}
+% linear
+\begin{scope}
+\coordinate (X) at (0,0);\coordinate (a) at (-0.95,0);\coordinate (b) at (0.95,0);
+\plainbond{X}{a}\plainbond{X}{b}\term{a}\term{b}\cent\names{Linear (2)}{$180^\circ$}
+\end{scope}
+% trigonal planar
+\begin{scope}[xshift=3.1cm]
+\coordinate (X) at (0,0);\coordinate (a) at (90:0.95);\coordinate (b) at (210:0.95);\coordinate (c) at (330:0.95);
+\plainbond{X}{a}\plainbond{X}{b}\plainbond{X}{c}\term{a}\term{b}\term{c}\cent\names{Trigonal planar (3)}{$120^\circ$}
+\end{scope}
+% tetrahedral
+\begin{scope}[xshift=6.2cm]
+\coordinate (X) at (0,0);\coordinate (a) at (0,1.0);\coordinate (b) at (-0.95,-0.4);\coordinate (c) at (0.4,-0.8);\coordinate (d) at (0.92,-0.18);
+\plainbond{X}{a}\plainbond{X}{b}\wedgebond{X}{c}\hashbond{X}{d}\term{a}\term{b}\term{c}\term{d}\cent\names{Tetrahedral (4)}{$109.5^\circ$}
+\end{scope}
+% trigonal bipyramidal
+\begin{scope}[xshift=9.4cm]
+\coordinate (X) at (0,0);\coordinate (a) at (0,1.05);\coordinate (b) at (0,-1.05);
+\coordinate (c) at (-0.95,-0.12);\coordinate (d) at (0.5,-0.42);\coordinate (e) at (0.62,0.3);
+\plainbond{X}{a}\plainbond{X}{b}\plainbond{X}{c}\wedgebond{X}{d}\hashbond{X}{e}
+\term{a}\term{b}\term{c}\term{d}\term{e}\cent
+\node[text=cSteel,anchor=west] at (0.1,1.05){axial};
+\node[text=cSteel,anchor=west] at (0.75,-0.42){equatorial};
+\names{Trigonal bipyramidal (5)}{$90^\circ$ and $120^\circ$}
+\end{scope}
+% octahedral
+\begin{scope}[xshift=13.0cm]
+\coordinate (X) at (0,0);\coordinate (a) at (0,1.05);\coordinate (b) at (0,-1.05);\coordinate (c) at (-0.95,0);\coordinate (d) at (0.95,0);
+\coordinate (e) at (-0.45,-0.5);\coordinate (f) at (0.45,0.5);
+\hashbond{X}{f}\plainbond{X}{a}\plainbond{X}{b}\plainbond{X}{c}\plainbond{X}{d}\wedgebond{X}{e}
+\term{a}\term{b}\term{c}\term{d}\term{e}\term{f}\cent\names{Octahedral (6)}{$90^\circ$}
+\end{scope}
 \end{tikzpicture}
-
-\label{fig:vsepr}

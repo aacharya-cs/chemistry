@@ -1,14 +1,16 @@
-% fig:atom-first-three-bohr: converted from the source book; cached by \tikzfig
+% fig:atom-first-three-bohr: the first three Bohr orbits of hydrogen to scale (radius 0.2 n^2 cm, so
+% 1 : 4 : 9) with their radii and energies; cached by \tikzfig
 \begin{tikzpicture}[font=\footnotesize]
-\fill[hlred] (0,0) circle(0.06);
-\foreach \n/\c in {1/hlblue,2/hlteal,3/hlvio}{\draw[\c,thick] (0,0) circle({0.18*\n*\n});}
-\node[text=hlblue,font=\scriptsize] at (0,-0.36){$n{=}1$};
-\node[text=hlteal,font=\scriptsize] at (0,-0.9){$n{=}2$};
-\node[text=hlvio,font=\scriptsize] at (0,-1.8){$n{=}3$};
-\begin{scope}[xshift=4.2cm,yshift=-1.4cm]
-\draw[ink] (0,0)--(4.6,0); \draw[ink] (0,0)--(0,3.2);
-\node[font=\scriptsize,align=left,anchor=west] at (0.1,3.0){$n$ \quad $r_n$ (pm) \quad $E_n$ (eV)};
-\foreach \n/\r/\e/\y in {1/52.9/{$-13.6$}/2.4,2/212/{$-3.40$}/1.7,3/476/{$-1.51$}/1.0}{\node[font=\scriptsize,anchor=west] at (0.1,\y){$\n$ \qquad \r \qquad\ \e};}
-\node[font=\scriptsize,text=hlgrey,anchor=west] at (0.1,0.35){$r\propto n^2$, \ $E\propto -1/n^2$};
-\end{scope}
+\fill[hlred] (0,0) circle(0.05);
+\foreach \n/\c in {1/hlblue,2/hlteal,3/hlvio}{\draw[\c,thick] (0,0) circle({0.2*\n*\n});}
+\node[text=hlblue] at (0,-0.5){$n{=}1$};
+\node[text=hlteal] at (0,-1.3){$n{=}2$};
+\node[text=hlvio] at (0,-2.1){$n{=}3$};
+\node[anchor=west] at (2.6,0){\begin{tabular}{@{}ccc@{}}
+$n$ & $r_n$ (pm) & $E_n$ (eV)\\ \hline
+\textcolor{hlblue}{1} & 52.9 & $-13.6$\\
+\textcolor{hlteal}{2} & 212 & $-3.40$\\
+\textcolor{hlvio}{3} & 476 & $-1.51$\\ \hline
+\multicolumn{3}{@{}l@{}}{$r_n\propto n^2$, \ $E_n\propto -1/n^2$}
+\end{tabular}};
 \end{tikzpicture}

@@ -1,7 +1,33 @@
-% fig:acid-resonance-carboxylic-acid: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=2.0em}
-\chemfig{R-C(=[1]O)-[7]\charge{0=\:,270=\:}{O}H} $\ \longleftrightarrow\ $ \chemfig{R-C(-[1]O^{-})=[7]\chemabove{O}{+}H}
+% fig:acid-resonance-carboxylic-acid: resonance in a carboxylic acid (top) and in its carboxylate
+% ion (bottom), with curly arrows, the resonance hybrid of the ion and the measured C-O bond
+% lengths; drawn inline by \figinput (chemfig, remember-picture arrows).
+% Redrawn 2026-12-06 (review vol2-ch09): the lone pair that collided with the H is gone (only the
+% moving lone pairs are drawn), curly arrows, the hybrid and the bond lengths were added, and the
+% labels sit in a tabular so they no longer wrap.
+{\setchemfig{atom sep=2.6em}%
+\begin{tabular}{@{}c@{}}
+% ---- the acid ---------------------------------------------------------------
+\chemfig{R-C(=[@{pi1}:60]@{o1}O)-[@{s1}:-60]@{oh1}\charge{180=\:}{O}-[:0]H}%
+\chemmove{\draw[curly](oh1.190)..controls +(150:6mm) and +(200:5mm)..(s1);
+          \draw[curly](pi1)..controls +(160:5mm) and +(170:4mm)..(o1.west);}%
+\quad\raisebox{-0.2em}{$\longleftrightarrow$}\quad
+\chemfig{R-C(-[:60]O^{-})=[:-60]\charge{60:1.5pt=$\scriptstyle+$}{O}-[:0]H}
 \qquad\qquad
-\chemfig{R-C(=[1]O)-[7]O^{-}} $\ \longleftrightarrow\ $ \chemfig{R-C(-[1]O^{-})=[7]O}
-\par\smallskip
-\small acid: unequal structures, minor delocalisation \hspace{1.6cm} carboxylate: equivalent structures, full delocalisation
+\chemfig{R-C(=[:60]O)-[:-60]O-[:0]H}\ 
+\raisebox{0.4em}{\scriptsize\color{captiongrey}\begin{tabular}{@{}l@{}}C=O 121 pm\\C--OH 134 pm\end{tabular}}\\[1pt]
+{\footnotesize acid: the second structure separates charge, so it contributes little; the bonds stay unequal}\\[10pt]
+% ---- the carboxylate ion -----------------------------------------------------
+\chemfig{R-C(=[@{pi2}:60]@{o2}O)-[@{s2}:-60]@{om2}\charge{180=\:}{O}^{-}}%
+\chemmove{\draw[curly](om2.190)..controls +(150:6mm) and +(200:5mm)..(s2);
+          \draw[curly](pi2)..controls +(160:5mm) and +(170:4mm)..(o2.west);}%
+\quad\raisebox{-0.2em}{$\longleftrightarrow$}\quad
+\chemfig{R-C(-[:60]O^{-})=[:-60]O}
+\qquad\qquad
+\chemfig{R-@{c3}C(-[:60]@{o3}\charge{20:1pt=$\scriptstyle\delta-$}{O})-[:-60]@{o4}\charge{-20:1pt=$\scriptstyle\delta-$}{O}}%
+\chemmove{\draw[-,line width=0.75pt,dash pattern=on 2pt off 1.5pt]
+            ($(c3)!0.30!(o3)+(-30:2.6pt)$)--($(c3)!0.70!(o3)+(-30:2.6pt)$);
+          \draw[-,line width=0.75pt,dash pattern=on 2pt off 1.5pt]
+            ($(c3)!0.30!(o4)+(30:2.6pt)$)--($(c3)!0.70!(o4)+(30:2.6pt)$);}%
+\ \raisebox{0.4em}{\scriptsize\color{captiongrey}\begin{tabular}{@{}l@{}}hybrid: each O carries\\half the charge;\\both C--O 127 pm\end{tabular}}\\[1pt]
+{\footnotesize carboxylate: two identical structures; the hybrid lies halfway and the two C--O bonds are equal}
+\end{tabular}}

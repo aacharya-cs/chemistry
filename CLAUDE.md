@@ -169,6 +169,12 @@ A box title is never empty. Don't nest boxes. Never put a `figure` float inside 
     system), `\Delta U = q + w`; heat capacities `C_p`, `C_V`, specific heat `c`.
   - Equilibrium: `K_c`, `K_p`, `K_w`, `K_a`, `K_b`, `K_\mathrm{sp}`, `Q`; degree of dissociation
     `\alpha`; p\(K_a\) in prose; pH upright.
+  - Periodicity: ionisation enthalpy `\Delta_\mathrm{i}H` (successive `\Delta_\mathrm{i}H_1, \Delta_\mathrm{i}H_2`;
+    "IE" only as a shorthand in words), electron-gain enthalpy `\Delta_\mathrm{eg}H`, electron affinity
+    `A_\mathrm{e}`, Pauling electronegativity `\chi` (NCERT one-decimal values).
+  - Normality `N` only in titration passages, defined locally; elsewhere `N` is a number of particles.
+  - Charges drawn on structures may use `\ominus`/`\oplus` symbols where a plain sign is too small;
+    `^\circ` remains the standard-state mark.
   - Electrochemistry (introduced in Vol I ch07): `E^\circ`, `E_\mathrm{cell}`, Faraday `F`, `\Delta G^\circ = -nFE^\circ`.
   - Atom: frequency `\nu`, wavelength `\lambda`, wavenumber `\bar\nu`, Planck `h`, speed of light `c`
     (beware: also concentration; never both in one passage), principal quantum number `n`, `l`, `m_l`,

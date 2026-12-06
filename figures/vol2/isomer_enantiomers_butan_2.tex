@@ -1,9 +1,10 @@
-% fig:isomer-enantiomers-butan-2: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=2.3em}
+% fig:isomer-enantiomers-butan-2: the two enantiomers of butan-2-ol, wedge-dash drawings with CIP priorities; drawn inline by \figinput (chemfig)
+% left: OH (1) and C2H5 (2) in the plane, CH3 (3) on a wedge, H (4) on a hash: 1->2->3 clockwise with H away = R
+\setchemfig{atom sep=2.4em}
 \begin{tikzpicture}
-\node at (0,0) {\chemfig{C(-[:90]OH)(<[:210]CH_3)(<:[:330]H)(-[:0]C_2H_5)}};
-\draw[dashed,hlgrey,thick] (2.3,-1.4)--(2.3,1.4) node[above,font=\scriptsize]{mirror};
-\node at (4.6,0) {\chemfig{C(-[:90]OH)(<[:330]CH_3)(<:[:210]H)(-[:180]C_2H_5)}};
-\node[font=\small] at (0,-1.7){(\emph{R})-butan-2-ol};
-\node[font=\small] at (4.6,-1.7){(\emph{S})-butan-2-ol};
+\node at (0,0) {\chemfig{C(-[:90]OH)(-[:-30]C_2H_5)(<[:200]CH_3)(<:[:250]H)}};
+\draw[dashed,cGrey,thick] (2.9,-1.5)--(2.9,1.5) node[above,font=\small]{mirror};
+\node at (5.8,0) {\chemfig{C(-[:90]OH)(-[:210]C_2H_5)(<[:340]CH_3)(<:[:290]H)}};
+\node[font=\small,align=center] at (0,-1.95){(\emph{R})-butan-2-ol\\[-1pt]\footnotesize OH $\to$ C$_2$H$_5$ $\to$ CH$_3$ clockwise,\\[-2pt]\footnotesize H pointing away};
+\node[font=\small,align=center] at (5.8,-1.95){(\emph{S})-butan-2-ol\\[-1pt]\footnotesize OH $\to$ C$_2$H$_5$ $\to$ CH$_3$ anticlockwise,\\[-2pt]\footnotesize H pointing away};
 \end{tikzpicture}

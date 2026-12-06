@@ -1,11 +1,12 @@
-% fig:alc-cumene-process-makes: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:alc-cumene-process-makes: cumene -> cumene hydroperoxide -> phenol + propanone;
+% drawn inline by \figinput (chemfig). Each structure is named directly beneath it.
 \setchemfig{atom sep=1.6em}
 \schemestart
-\chemfig{[:-120]*6((-[:90]CH(-[:30]CH_3)-[:150]CH_3)=-=-=-)}
-\arrow{->[\scriptsize \ce{O2} (air)][\scriptsize 370 K]}
-\chemfig{[:-120]*6((-[:90]C(-[:30]CH_3)(-[:150]CH_3)-[:90]O-[:30]OH)=-=-=-)}
-\arrow{->[\scriptsize \ce{H3O+}]}
-\chemfig{[:-120]*6((-[:90]OH)=-=-=-)}\+\chemfig{H_3C-C(=[2]O)-CH_3}
+\chemname{\chemfig{[:-120]*6((-[:90]CH(-[:30]CH_3)-[:150]CH_3)=-=-=-)}}{cumene}
+\arrow{->[\scriptsize \ce{O2} (air)][\scriptsize 370 K]}[,1.3]
+\chemname{\chemfig{[:-120]*6((-[:90]C(-[:30]CH_3)(-[:150]CH_3)-[:90]O-[:30]OH)=-=-=-)}}{cumene hydroperoxide}
+\arrow{->[\scriptsize \ce{H3O+}][\scriptsize (dilute)]}[,1.3]
+\chemname{\chemfig{[:-120]*6((-[:90]OH)=-=-=-)}}{phenol}
+\+
+\chemname{\chemfig{H_3C-C(=[2]O)-CH_3}}{propanone}
 \schemestop
-\par\smallskip
-\small cumene \hspace{2.6cm} cumene hydroperoxide \hspace{2.5cm} phenol \hspace{1.0cm} propanone

@@ -1,8 +1,23 @@
-% fig:elec-resonance-stabilisation-allyl: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=1.9em}
-\begin{tabular}{c}
-\chemfig{H_2C=CH-CH_2^{+}} $\ \leftrightarrow\ $ \chemfig{H_2C^{+}-CH=CH_2}\\[2pt]
-\small allyl cation: charge shared by C1 and C3\\[10pt]
-\chemfig{[:-120]*6((-[:90]CH_2^{+})=-=-=-)} $\leftrightarrow$ \chemfig{[:-120]*6((=[:90]CH_2)-\charge{150=$\scriptstyle+$}{}-=-=-)} $\leftrightarrow$ \chemfig{[:-120]*6((=[:90]CH_2)-=-\charge{-90=$\scriptstyle+$}{}-=-)} $\leftrightarrow$ \chemfig{[:-120]*6((=[:90]CH_2)-=-=-\charge{30=$\scriptstyle+$}{}-)}\\[12pt]
-\small benzyl cation: charge shared by \ce{CH2} and the \emph{ortho} and \emph{para} carbons
+% fig:elec-resonance-stabilisation-allyl: resonance in the allyl and benzyl cations, with the curly arrows that
+% generate each structure from the one before; drawn inline by \figinput (chemfig)
+% Every arrow starts at a pi bond and ends on the C-C single bond next to the empty p orbital.
+% Benzyl ring [:-120]*6(...): C1 top (bears CH2), C2 upper left, C3 lower left, C4 bottom, C5 lower right, C6 upper right.
+\setchemfig{atom sep=2.0em}
+\begin{tabular}{@{}c@{}}
+\chemfig{H_2C=[@{d1}]CH-[@{s1}]CH_2^{+}}
+\chemmove{\draw[curly](d1)..controls +(90:6mm) and +(90:6mm)..(s1);}
+$\ \leftrightarrow\ $ \chemfig{H_2C^{+}-CH=CH_2}\\[2pt]
+\small allyl cation: the positive charge is shared by C1 and C3\\[14pt]
+\setchemfig{atom sep=1.9em}%
+\chemfig{[:-120]*6((-[@{bc}:90]CH_2^{+})=[@{p12}]-=-=-)}
+\chemmove{\draw[curly](p12)..controls +(150:5mm) and +(180:4mm)..(bc);}
+\ \raisebox{0.3em}{$\leftrightarrow$}\
+\chemfig{[:-120]*6((=[:90]CH_2)-\charge{150:3pt=$\scriptstyle\oplus$}{}-[@{q23}]=[@{q34}]-=-)}
+\chemmove{\draw[curly](q34)..controls +(220:5mm) and +(220:5mm)..(q23);}
+\ \raisebox{0.3em}{$\leftrightarrow$}\
+\chemfig{[:-120]*6((=[:90]CH_2)-=-\charge{-90:3pt=$\scriptstyle\oplus$}{}-[@{r45}]=[@{r56}]-)}
+\chemmove{\draw[curly](r56)..controls +(-20:5mm) and +(-20:5mm)..(r45);}
+\ \raisebox{0.3em}{$\leftrightarrow$}\
+\chemfig{[:-120]*6((=[:90]CH_2)-=-=-\charge{30:3pt=$\scriptstyle\oplus$}{}-)}\\[12pt]
+\small benzyl cation: the charge is shared by the CH$_2$ carbon and the two \emph{ortho} and the \emph{para} carbons
 \end{tabular}

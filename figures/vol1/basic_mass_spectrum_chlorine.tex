@@ -1,8 +1,12 @@
-% fig:basic-mass-spectrum-chlorine: converted from the source book; cached by \tikzfig
+% fig:basic-mass-spectrum-chlorine: mass spectrum of chlorine; cached by \tikzfig
+% Reviewed 2026-12-06: isotope labels added to the peaks (the caption names 35Cl); abundances made
+% consistent with the text (75.77 and 24.23 per cent); average label moved clear of the dashed line.
 \begin{tikzpicture}
-\begin{axis}[width=8cm,height=5cm,ybar,bar width=10pt,xlabel={isotopic mass / u},ylabel={abundance / \%},xmin=33.5,xmax=38.5,ymin=0,ymax=95,xtick={34,35,36,37,38},nodes near coords,every node near coord/.append style={font=\scriptsize}]
-\addplot[fill=hlgreen!60,draw=hlgreen] coordinates {(34.97,75.8)(36.97,24.2)};
-\draw[hlred,very thick,dashed] (axis cs:35.45,0)--(axis cs:35.45,88);
-\node[text=hlred,font=\scriptsize,anchor=west] at (axis cs:35.5,86){average $\bar A = 35.45$ u};
+\begin{axis}[width=8cm,height=5.2cm,ybar,bar width=10pt,xlabel={isotopic mass / u},ylabel={abundance / \%},xmin=33.5,xmax=38.5,ymin=0,ymax=100,xtick={34,35,36,37,38},ytick={0,20,40,60,80},nodes near coords,every node near coord/.append style={font=\scriptsize},point meta=explicit symbolic]
+\addplot[fill=hlgreen!60,draw=hlgreen] coordinates {(34.97,75.77)[75.77] (36.97,24.23)[24.23]};
+\draw[hlred,very thick,dashed] (axis cs:35.45,0)--(axis cs:35.45,90);
+\node[text=hlred,font=\scriptsize,anchor=west] at (axis cs:35.55,92){average $\bar A = 35.45$ u};
+\node[font=\scriptsize,anchor=east] at (axis cs:34.8,60){$^{35}$Cl};
+\node[font=\scriptsize,anchor=west] at (axis cs:37.15,14){$^{37}$Cl};
 \end{axis}
 \end{tikzpicture}

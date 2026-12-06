@@ -1,24 +1,36 @@
-% fig:hydro-system-benzene-sideways: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:hydro-system-benzene-sideways: the pi system of benzene in perspective; cached by \tikzfig.
+% Left: six p orbitals perpendicular to the ring plane (one per sp2 carbon; upper lobes blue,
+% lower lobes red = the two phases).  Middle: the two delocalised rings of pi density.
+% Right: the hexagon-and-circle symbol.  The ring is drawn tilted (y scaled by 0.38).
 \begin{tikzpicture}[font=\footnotesize]
+\def\lobe{(0,0) .. controls (0.17,0.16) and (0.15,0.55) .. (0,0.58) .. controls (-0.15,0.55) and (-0.17,0.16) .. (0,0)}
 \begin{scope}
-\foreach \i in {0,...,5}{\coordinate (p\i) at (60*\i+30:1.0);}
-\foreach \i in {0,...,5}{\begin{scope}[shift={(p\i)}]
-\fill[hlblue!30] (0,0) .. controls (0.16,0.18) and (0.14,0.5) .. (0,0.52) .. controls (-0.14,0.5) and (-0.16,0.18) .. (0,0);
-\fill[hlred!25] (0,0) .. controls (0.16,-0.18) and (0.14,-0.5) .. (0,-0.52) .. controls (-0.14,-0.5) and (-0.16,-0.18) .. (0,0);\end{scope}}
-\draw[thick] (p0)--(p1)--(p2)--(p3)--(p4)--(p5)--cycle;
-\foreach \i in {0,...,5}{\fill (p\i) circle(1.4pt);}
-\node[align=center] at (0,-1.85){six parallel $p$ orbitals,\\one on each sp$^2$ carbon};
+\foreach \a in {30,90,150,210,270,330}{\coordinate (v\a) at ({1.15*cos(\a)},{0.42*sin(\a)});}
+% back lobes first (vertices at 30, 90, 150 are behind)
+\foreach \a in {30,90,150}{
+  \fill[cPrim!35,draw=cPrim!70,hair line,shift={(v\a)}] \lobe;
+  \fill[cCrim!25,draw=cCrim!60,hair line,shift={(v\a)},yscale=-1] \lobe;}
+\draw[outline] (v30)--(v90)--(v150)--(v210)--(v270)--(v330)--cycle;
+\foreach \a in {210,270,330}{
+  \fill[cPrim!35,draw=cPrim!70,hair line,shift={(v\a)}] \lobe;
+  \fill[cCrim!25,draw=cCrim!60,hair line,shift={(v\a)},yscale=-1] \lobe;}
+\foreach \a in {30,90,150,210,270,330}{\fill[cInk] (v\a) circle(1.3pt);}
+\node[align=center] at (0,-1.45){six parallel $p$ orbitals,\\one on each sp$^2$ carbon};
 \end{scope}
-\draw[->,very thick,ink!50] (1.8,0)--(2.6,0);
-\begin{scope}[xshift=4.3cm]
-\draw[fill=hlblue!18,draw=none] (0,0.45) ellipse (1.25 and 0.3);
-\draw[fill=hlred!14,draw=none] (0,-0.45) ellipse (1.25 and 0.3);
-\draw[thick] (-1.0,0)--(-0.5,0.18)--(0.5,0.18)--(1.0,0)--(0.5,-0.18)--(-0.5,-0.18)--cycle;
-\node[align=center] at (0,-1.85){delocalised π cloud above\\and below the ring};
+\draw[-bookhead,thick,cGrey] (1.65,0)--(2.45,0);
+\begin{scope}[xshift=4.1cm]
+\fill[cPrim!22] (0,0.42) ellipse (1.25 and 0.36);
+\fill[white] (0,0.42) ellipse (0.62 and 0.16);
+\draw[outline] ({1.15*cos(30)},{0.42*sin(30)})--({1.15*cos(90)},{0.42*sin(90)})--({1.15*cos(150)},{0.42*sin(150)})--({1.15*cos(210)},{0.42*sin(210)})--({1.15*cos(270)},{0.42*sin(270)})--({1.15*cos(330)},{0.42*sin(330)})--cycle;
+\fill[cCrim!18] (0,-0.42) ellipse (1.25 and 0.36);
+\fill[white] (0,-0.42) ellipse (0.62 and 0.16);
+\draw[outline] ({1.15*cos(210)},{0.42*sin(210)})--({1.15*cos(270)},{0.42*sin(270)})--({1.15*cos(330)},{0.42*sin(330)});
+\node[align=center] at (0,-1.45){two rings of π density,\\above and below the plane};
 \end{scope}
-\draw[->,very thick,ink!50] (6.0,0)--(6.8,0);
-\begin{scope}[xshift=8.3cm]
-\node at (0,0) {\setchemfig{atom sep=1.7em}\chemfig{**6(------)}};
-\node[align=center] at (0,-1.85){drawn as a hexagon\\with an inscribed circle};
+\draw[-bookhead,thick,cGrey] (5.75,0)--(6.55,0);
+\begin{scope}[xshift=7.7cm]
+\draw[outline] (90:0.62)--(150:0.62)--(210:0.62)--(270:0.62)--(330:0.62)--(30:0.62)--cycle;
+\draw[outline] (0,0) circle (0.4);
+\node[align=center] at (0,-1.45){symbol: hexagon\\with a circle};
 \end{scope}
 \end{tikzpicture}

@@ -1,13 +1,17 @@
-% fig:basic-mole-hub-chemical: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[>=Stealth]
- \node[bx,fill=hlblue!16,minimum width=26mm] (mol) at (0,0) {\textbf{amount in}\\\textbf{MOLES} ($n$)};
- \node[bx,fill=ink!10] (mass) at (-4.2,0) {Mass\\(g)};
- \node[bx,fill=ink!10] (part) at (4.2,0) {Number of\\particles};
- \node[bx,fill=ink!10] (vol) at (0,2.8) {Gas volume\\/ L (STP)};
- \draw[<->,thick] (mass)--(mol) node[midway,above,font=\footnotesize]{$\div M$};
- \node[font=\footnotesize] at (-2.1,-0.32){$\times M$};
- \draw[<->,thick] (mol)--(part) node[midway,above,font=\footnotesize]{$\times N_A$};
- \node[font=\footnotesize] at (2.1,-0.32){$\div N_A$};
- \draw[<->,thick] (mol)--(vol) node[midway,right,font=\footnotesize]{$\times 22.7$};
- \node[font=\footnotesize,gray] at (0,-1.4){every problem routes through moles};
+% fig:basic-mole-hub-chemical: the mole as the hub of calculation; cached by \tikzfig
+% Reviewed 2026-12-06: each two-way arrow split into two one-way arrows, each with its own operation
+% (the labels were ambiguous as to direction); the missing reverse operation for gas volume added;
+% units shown.
+\begin{tikzpicture}[>=Stealth,lab/.style={font=\footnotesize,fill=white,inner sep=1pt}]
+ \node[bx,fill=hlblue!16,minimum width=28mm,minimum height=12mm] (mol) at (0,0) {\textbf{amount}\\\textbf{in moles,} $n$};
+ \node[bx,fill=ink!10,minimum width=24mm,minimum height=12mm] (mass) at (-5,0) {mass, $m$\\(g)};
+ \node[bx,fill=ink!10,minimum width=24mm,minimum height=12mm] (part) at (5,0) {number of\\particles, $N$};
+ \node[bx,fill=ink!10,minimum width=28mm,minimum height=12mm] (vol) at (0,3.2) {gas volume, $V$\\(L, at STP)};
+ \draw[->,thick] ([yshift=2.5mm]mass.east)--([yshift=2.5mm]mol.west) node[midway,above,lab]{$\div\,M$};
+ \draw[->,thick] ([yshift=-2.5mm]mol.west)--([yshift=-2.5mm]mass.east) node[midway,below,lab]{$\times\,M$};
+ \draw[->,thick] ([yshift=2.5mm]part.west)--([yshift=2.5mm]mol.east) node[midway,above,lab]{$\div\,N_A$};
+ \draw[->,thick] ([yshift=-2.5mm]mol.east)--([yshift=-2.5mm]part.west) node[midway,below,lab]{$\times\,N_A$};
+ \draw[->,thick] ([xshift=-4mm]vol.south)--([xshift=-4mm]mol.north) node[midway,left,lab,align=right]{$\div\,22.7$\\[-1pt]{\scriptsize L\,mol$^{-1}$}};
+ \draw[->,thick] ([xshift=4mm]mol.north)--([xshift=4mm]vol.south) node[midway,right,lab,align=left]{$\times\,22.7$\\[-1pt]{\scriptsize L\,mol$^{-1}$}};
+ \node[font=\footnotesize,text=hlgrey] at (0,-1.3){every conversion between two outer boxes passes through moles};
 \end{tikzpicture}

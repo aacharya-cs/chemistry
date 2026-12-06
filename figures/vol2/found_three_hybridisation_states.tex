@@ -1,26 +1,34 @@
-% fig:found-three-hybridisation-states: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:found-three-hybridisation-states: hybrid orbitals of sp3, sp2 and sp carbon; redrawn 2026-12-06 (sp2 plane in perspective with the p orbital perpendicular to it; sp with two perpendicular p orbitals; angles marked)
 \begin{tikzpicture}[font=\footnotesize]
-\def\lobe#1#2{\begin{scope}[rotate=#1]\fill[#2,opacity=0.55] (0,0) .. controls (0.25,0.32) and (1.0,0.34) .. (1.15,0) .. controls (1.0,-0.34) and (0.25,-0.32) .. (0,0);\fill[#2!40!white,opacity=0.7] (0,0) .. controls (-0.08,0.1) and (-0.28,0.1) .. (-0.3,0) .. controls (-0.28,-0.1) and (-0.08,-0.1) .. (0,0);\end{scope}}
-\def\plobe#1#2{\begin{scope}[rotate=#1]\fill[#2,opacity=0.35] (0,0) .. controls (0.35,0.38) and (0.7,0.32) .. (0.75,0) .. controls (0.7,-0.32) and (0.35,-0.38) .. (0,0);\fill[#2,opacity=0.18] (0,0) .. controls (-0.35,0.38) and (-0.7,0.32) .. (-0.75,0) .. controls (-0.7,-0.32) and (-0.35,-0.38) .. (0,0);\end{scope}}
-% sp3
+% hybrid lobe: big front lobe along +x, small back lobe
+\def\lobe#1#2{\begin{scope}[rotate=#1]\fill[#2,opacity=0.6] (0,0) .. controls (0.25,0.3) and (0.95,0.32) .. (1.1,0) .. controls (0.95,-0.32) and (0.25,-0.3) .. (0,0);\fill[#2!45!white,opacity=0.8] (0,0) .. controls (-0.07,0.09) and (-0.25,0.09) .. (-0.27,0) .. controls (-0.25,-0.09) and (-0.07,-0.09) .. (0,0);\end{scope}}
+% p orbital: two equal lobes along +x and -x
+\def\plobe#1#2{\begin{scope}[rotate=#1]\fill[#2,opacity=0.45] (0,0) .. controls (0.32,0.34) and (0.72,0.3) .. (0.78,0) .. controls (0.72,-0.3) and (0.32,-0.34) .. (0,0);\fill[#2,opacity=0.45] (0,0) .. controls (-0.32,0.34) and (-0.72,0.3) .. (-0.78,0) .. controls (-0.72,-0.3) and (-0.32,-0.34) .. (0,0);\end{scope}}
+% ---- sp3: one lobe up, three down (one towards the viewer, darker)
 \begin{scope}
-\lobe{90}{hlblue}\lobe{-30}{hlblue}\lobe{210}{hlblue}\lobe{-75}{hlblue!70!black}
+\lobe{90}{hlblue}\lobe{200}{hlblue}\lobe{340}{hlblue}\lobe{255}{hlblue!70!black}
 \fill[ink] (0,0) circle(1.6pt);
-\node[align=center] at (0,-1.75){\textbf{sp$^3$}: 4 groups\\tetrahedral, 109.5$^\circ$\\e.g.\ \ce{CH4}};
+\draw[ink!70] (90:0.55) arc (90:200:0.55); \node[ink,font=\scriptsize] at (150:1.12){109.5$^\circ$};
+\node[align=center] at (0,-1.75){\textbf{sp$^3$}: 4 groups\\tetrahedral, 109.5$^\circ$\\as in \ce{CH4}};
 \end{scope}
-% sp2
-\begin{scope}[xshift=4.2cm]
-\lobe{90}{hlteal}\lobe{-30}{hlteal}\lobe{210}{hlteal}
-\plobe{-62}{hlred}
-\node[text=hlred,font=\scriptsize] at (1.05,-0.95){$p$};
+% ---- sp2: three hybrids in a plane seen in perspective; p orbital perpendicular (vertical)
+\begin{scope}[xshift=4.3cm]
+\draw[ink!35,fill=ink!4] (-1.35,-0.38)--(0.85,-0.38)--(1.35,0.38)--(-0.85,0.38)--cycle;
+\begin{scope}[yscale=0.42]\lobe{0}{hlteal}\lobe{120}{hlteal}\lobe{240}{hlteal}\end{scope}
+\plobe{90}{hlred}
 \fill[ink] (0,0) circle(1.6pt);
+\node[text=hlred,font=\scriptsize,anchor=west] at (0.18,0.85){$p$};
+\node[ink,font=\scriptsize] at (-1.25,0.62){120$^\circ$ in plane};
 \node[align=center] at (0,-1.75){\textbf{sp$^2$}: 3 groups\\trigonal planar, 120$^\circ$\\one $p$ left: one π bond};
 \end{scope}
-% sp
-\begin{scope}[xshift=8.4cm]
+% ---- sp: two hybrids on a line; two p orbitals at right angles
+\begin{scope}[xshift=8.6cm]
 \lobe{0}{hlgreen}\lobe{180}{hlgreen}
-\plobe{90}{hlred}\plobe{30}{hlamb}
+\plobe{90}{hlred}
+\begin{scope}[rotate=35,yscale=0.8]\plobe{0}{hlamb}\end{scope}
 \fill[ink] (0,0) circle(1.6pt);
+\node[text=hlred,font=\scriptsize,anchor=west] at (0.18,0.85){$p_y$};
+\node[text=hlamb!80!black,font=\scriptsize,anchor=west] at (0.62,0.62){$p_z$};
 \node[align=center] at (0,-1.75){\textbf{sp}: 2 groups\\linear, 180$^\circ$\\two $p$ left: two π bonds};
 \end{scope}
 \end{tikzpicture}

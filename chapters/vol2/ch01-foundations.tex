@@ -1,5 +1,5 @@
 % Volume II, Chapter 1: Foundations: Carbon, Structure and Names
-% Converted from the Organic Chemistry source by tools/convert/md2tex.py
+% Converted from the Organic Chemistry source by tools/convert/md2tex.py; reviewed and upgraded 2026-12-06 (log: reviews/vol2-ch01.md)
 \partdivider{A}{Structure, Electrons and Analysis}{The language of organic structure and names, the shapes molecules take in three dimensions, the handful of electronic ideas that decide where every reaction happens, and the laboratory methods that establish what a compound is.}{\chref{ch:orgfound} Foundations: Carbon, Structure and Names\\[1.2mm]
 \chref{ch:isomerism} Isomerism and Stereochemistry\\[1.2mm]
 \chref{ch:electronic} Electronic Effects, Reactive Intermediates and Acidity\\[1.2mm]
@@ -10,274 +10,414 @@
 More than a hundred million distinct compounds have been catalogued by chemists, and the overwhelming
 majority of them contain carbon. The drugs in a pharmacy, the fibres in your clothes, the fuel in a bus, the
 DNA in every one of your cells and the plastic case of the phone in your pocket are all organic compounds. A
-single element accounts for most of chemistry's variety, and the first task of this book is to explain
-\emph{why}. The answer lies in a handful of properties of the carbon atom --- its four valence electrons,
-its middling electronegativity, its small size --- and in the way its orbitals combine. Once those are
-understood, the rest of the chapter builds the language organic chemists use to draw, classify and name the
-molecules carbon makes.
+single element accounts for most of chemistry's variety, and the first task of this volume is to explain
+\emph{why}. The answer lies in a handful of properties of the carbon atom (its four valence electrons, its
+middling electronegativity, its small size) and in the way its orbitals combine. Once those are understood,
+the rest of the chapter builds the language organic chemists use to draw, classify and name the molecules
+carbon makes.
+
+\begin{motivbox}{What this chapter does, and what it builds on}
+The chapter has three parts. The first asks why carbon, alone among the elements, builds millions of
+stable compounds, and answers from properties you met in Volume~I: carbon's place in the periodic table and
+its electronegativity (\chref{ch:periodic}), bond enthalpies and bond lengths, and the valence-bond picture
+of hybridisation, σ bonds and π bonds (\chref{ch:bonding}). Hybridisation is recapped here only as far as
+organic chemistry needs it: how to assign sp\(^3\), sp\(^2\) or sp to any atom, and what that tells you
+about shape, bond length and electronegativity. The second part is the visual language of the subject:
+Lewis, condensed, bond-line and wedge--dash drawings; the classification of compounds by skeleton and by
+functional group; homologous series; degrees of carbon; and the degree of unsaturation, which turns a
+molecular formula into a count of rings and π bonds. The third part is IUPAC nomenclature, built up rule by
+rule from alkanes to compounds with several functional groups, rings and benzene derivatives. Every later
+chapter depends on this one. Isomerism (\chref{ch:isomerism}) is the study of molecules that share a formula
+but differ in structure; electronic effects (\chref{ch:electronic}) explain how the σ and π bonds of this
+chapter push electrons around; and from \chref{ch:hydrocarbons} onwards every compound is introduced by its
+IUPAC name and its functional group.
+\end{motivbox}
 
 \section{Why Carbon?}\label{sec:found-part-carbon}
 
-\subsection{What "organic" means: from vital force to Wöhler}\label{sec:found-organic-means-vital}
+Before learning to draw and name organic molecules, we need to know why there are so many of them. This part
+explains carbon's special position from the atom upwards: what ``organic'' came to mean, the four properties
+that let carbon build chains and rings, and the orbital picture (hybridisation, σ and π bonds) that fixes the
+shape of every carbon compound.
+
+\subsection{What ``organic'' means: from vital force to Wöhler}\label{sec:found-organic-means-vital}
 
 Early chemists divided substances into two kingdoms. \emph{Inorganic} compounds came from rocks, minerals
-and the air; \emph{organic} compounds came from living things --- sugar from cane, urea from urine, oils
-from seeds. The division was more than a filing system. Many chemists believed in a \textbf{vital force}: a
+and the air; \emph{organic} compounds came from living things: sugar from cane, urea from urine, oils from
+seeds. The division was more than a filing system. Many chemists believed in a \textbf{vital force}: a
 property of living tissue, absent from the laboratory flask, that alone could assemble organic molecules.
 
-In 1828 the German chemist Friedrich Wöhler heated ammonium cyanate, a salt made entirely from mineral
-sources, and obtained crystals of urea --- a compound until then known only from animal urine:
-
+In 1828 the German chemist Friedrich Wöhler heated ammonium cyanate, a salt that can be made entirely from
+mineral sources, and obtained crystals of urea, a compound until then known only from animal urine:
 \[
-\ce{NH4CNO ->[\Delta] NH2CONH2}
+\mathrm{NH_4OCN} \xrightarrow{\ \text{heat}\ } \mathrm{NH_2CONH_2}
 \]
+Both compounds have the molecular formula \(\mathrm{CH_4N_2O}\); heating merely rearranges the atoms (an early
+example of the isomerism of \chref{ch:isomerism}). Wöhler's result did not kill vitalism overnight, but
+within a generation Kolbe had made acetic acid (1845) and Berthelot had made methane (1856) from their
+elements, and the idea of a special life-force behind organic molecules was abandoned.
 
-The two compounds have the same formula; heating merely rearranges the atoms. Wöhler's result did not kill
-vitalism overnight, but within a generation Kolbe had made acetic acid (1845) and Berthelot had made methane
-(1856) from their elements, and the idea of a special life-force behind organic molecules was abandoned.
-
-\begin{ideabox}{}
-
+\begin{ideabox}{What organic chemistry is}
 Organic chemistry today means the chemistry of carbon compounds, especially those containing
-carbon--hydrogen bonds. It obeys exactly the same laws as the rest of chemistry; what makes it a separate
-subject is only the enormous number and variety of compounds that carbon forms.
-
+carbon--hydrogen bonds. It obeys exactly the same laws as the rest of chemistry (the energy, bonding and
+equilibrium of Volume~I); what makes it a separate subject is only the enormous number and variety of
+compounds that carbon forms.
 \end{ideabox}
 
-A few carbon compounds --- carbon monoxide, carbon dioxide, carbonates, cyanides and carbides --- are
-conventionally treated as inorganic, because their chemistry resembles that of minerals rather than that of
-the hydrocarbons and their relatives.
+A few carbon compounds (carbon monoxide, carbon dioxide, carbonates, hydrogencarbonates, cyanides and
+carbides) are conventionally treated as inorganic, because their chemistry resembles that of minerals and
+salts rather than that of the hydrocarbons and their relatives. The boundary is a convention, not a law.
 
 \subsection{Carbon's four talents}\label{sec:found-carbon-s-four}
 
 Why should one element dominate? Four properties of carbon, working together, explain it.
 
-\textbf{Tetravalence.} Carbon (\(1s^2\,2s^2\,2p^2\)) has four valence electrons. Gaining or losing four
-electrons to form \(\mathrm{C^{4-}}\) or \(\mathrm{C^{4+}}\) would cost far too much energy, so carbon
-instead \emph{shares} its electrons, forming four covalent bonds. Four bonds, pointing in different
-directions, give carbon the ability to be a branch point in three dimensions.
+\textbf{Tetravalence.} Carbon (\(1s^2\,2s^2\,2p^2\)) has four valence electrons, so it needs four more to
+reach the octet of neon (\chref{ch:bonding}). Making the ions \(\mathrm{C^{4+}}\) or \(\mathrm{C^{4-}}\) is
+out of the question: the first four ionisation enthalpies of carbon add up to about
+\(14\,300\ \mathrm{kJ\,mol^{-1}}\), far more than any lattice could repay, and forcing four extra electrons
+onto a small atom is just as unfavourable. Carbon therefore \emph{shares} its electrons, forming four
+covalent bonds. Four bonds, pointing in different directions, let carbon be a branch point in three
+dimensions.
+
+\textbf{Middling electronegativity.} On the Pauling scale carbon (2.5) sits halfway between the metals and
+fluorine (4.0), and close to hydrogen (2.1) (\chref{ch:periodic}). Its bonds to hydrogen are therefore almost
+nonpolar, and its bonds to oxygen (3.5), nitrogen (3.0) and the halogens are polar but still covalent.
+This is why the hydrocarbon framework of a molecule is chemically quiet while the groups containing O, N
+or halogen are where reactions happen, the idea behind the functional groups of
+Section~\ref{sec:found-functional-groups-homologous}.
 
 \textbf{Catenation.} Carbon atoms bond to one another strongly enough to form long chains, branched chains
-and rings --- in principle without limit. This self-linking ability is called \textbf{catenation}. The
-reason is bond strength. A C--C single bond is strong (about \(348\ \mathrm{kJ\,mol^{-1}}\)), and it is also
-comparable in strength to the bonds carbon forms with hydrogen and oxygen, so long carbon chains are not
-much less stable than their alternatives:
+and rings, in principle without limit. This self-linking ability is called \textbf{catenation}. The reason
+is bond strength. Figure~\ref{fig:found-average-single-bond} compares the average single-bond enthalpies
+between like atoms. The C--C bond (about \(348\ \mathrm{kJ\,mol^{-1}}\)) is the strongest of them, and it is
+also comparable with the bonds carbon makes to hydrogen (C--H, about \(413\)) and oxygen (C--O, about
+\(358\ \mathrm{kJ\,mol^{-1}}\)), so a long carbon chain is not much less stable than the alternatives it could
+turn into.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{found_average_single_bond}
-\figcaption{fig:found-average-single-bond}{Average single-bond enthalpies between like atoms. Only carbon combines a strong self-bond with a small atom that leaves no repelling lone pairs on adjacent atoms; nitrogen and oxygen chains are weakened by lone-pair repulsion, and silicon chains by the long, poorly overlapping Si--Si bond.}
+\figcaption{fig:found-average-single-bond}{Average single-bond enthalpies between like atoms (\(\mathrm{kJ\,mol^{-1}}\)). Only carbon combines a strong self-bond with a small atom that carries no lone pairs once it has formed four bonds; N--N and O--O bonds are weakened by repulsion between lone pairs on the two small adjacent atoms, and Si--Si by the long, poorly overlapping bond between two large atoms.}
 \end{figure}
 
-Silicon, carbon's neighbour in group 14, also forms four bonds, but its chains are short-lived. The Si--Si
-bond is weaker and longer, and the Si--O bond (about \(452\ \mathrm{kJ\,mol^{-1}}\)) is so much stronger
-that silicon chains are rapidly converted to silica and silicates in air and water. That is why the Earth's
-crust is built from Si--O networks while living things are built from carbon chains.
+Why are the others weaker? Nitrogen and oxygen are as small as carbon, but in a chain each N carries one
+lone pair and each O two; on neighbouring atoms only about 145 pm apart these lone pairs repel each other
+and weaken the bond (O--O \(146\), N--N \(163\ \mathrm{kJ\,mol^{-1}}\)). Silicon, carbon's neighbour in group
+14, also forms four bonds, but it is a larger atom: the Si--Si bond is about 235 pm long against 154 pm for
+C--C, the overlap of its \(3s\) and \(3p\) orbitals is poorer, and the bond is weaker (\(226\)). Worse, the
+Si--O bond (about \(452\ \mathrm{kJ\,mol^{-1}}\)) is so much stronger that silicon chains are rapidly
+converted to silica and silicates in air and water. That is why the Earth's crust is built from Si--O
+networks while living things are built from carbon chains. (Sulphur, with an S--S bond of \(266\), does
+catenate to a limited extent, as in the \(\mathrm{S_8}\) rings of rhombic sulphur.)
 
 \textbf{Multiple bonding.} Carbon is small enough that its \(2p\) orbitals can overlap sideways with those
-of a neighbour, forming π bonds. It therefore makes double and triple bonds with itself and with N and O
-(\(\mathrm{C{=}C}\), \(\mathrm{C{\equiv}C}\), \(\mathrm{C{=}O}\), \(\mathrm{C{\equiv}N}\)), multiplying the
-number of possible structures.
+of a neighbour, forming π bonds (Section~\ref{sec:found-bonds-bonds}). It therefore makes double and triple
+bonds with itself and with N and O (\(\mathrm{C{=}C}\), \(\mathrm{C{\equiv}C}\), \(\mathrm{C{=}O}\),
+\(\mathrm{C{\equiv}N}\)), multiplying the number of possible structures. Silicon's larger \(3p\) orbitals,
+held farther apart by the longer bond, overlap sideways only weakly, so stable Si=Si double bonds are rare
+laboratory curiosities.
 
 \textbf{Isomerism.} Because the same set of atoms can be joined in many different orders and arrangements, a
 single molecular formula usually corresponds to many compounds. \(\mathrm{C_4H_{10}}\) has two isomers,
-\(\mathrm{C_{10}H_{22}}\) has 75 and \(\mathrm{C_{20}H_{42}}\) has more than 366,000. \chref{ch:isomerism}
-is devoted to this idea.
+\(\mathrm{C_{10}H_{22}}\) has 75 and \(\mathrm{C_{20}H_{42}}\) has 366\,319. Each extra carbon can be attached
+in many new places, so the number grows roughly geometrically with chain length. \chref{ch:isomerism} is
+devoted to this idea.
 
 \begin{connection}
-
 Life needs molecules that are stable enough to last but reactive enough to be built and broken by enzymes at
 body temperature. The C--C and C--H bonds sit in exactly this window: strong enough that a protein survives
 for days, weak enough that a cell can take it apart when needed. A silicon-based biochemistry, a favourite
 of science fiction, would struggle with both requirements at once.
-
 \end{connection}
 
 \subsection{Hybridisation: how carbon shapes its bonds}\label{sec:found-hybridisation-carbon-shapes}
 
-The ground-state configuration of carbon, \(2s^2\,2p_x^1\,2p_y^1\), has only two unpaired electrons, which
-seems to suggest that carbon should form two bonds. Yet methane is \(\mathrm{CH_4}\), its four C--H bonds
-are identical, and they point to the corners of a regular tetrahedron at \(109.5^\circ\). Valence-bond
-theory resolves this in two steps (see \chref{ch:bonding}, for the full treatment).
+Knowing that carbon forms four bonds is not enough: organic chemistry needs to know which \emph{directions}
+those bonds point in, because shape decides how molecules pack, which isomers exist and where a reagent can
+attack. The ground-state configuration of carbon, \(2s^2\,2p_x^1\,2p_y^1\), has only two unpaired electrons,
+which seems to suggest that carbon should form two bonds at \(90^\circ\) (the angle between two \(p\)
+orbitals). Yet methane is \(\mathrm{CH_4}\), its four C--H bonds are identical, and they point to the
+corners of a regular tetrahedron at \(109.5^\circ\). Valence-bond theory resolves this in two steps; the full
+treatment is in \chref{ch:bonding}, and Figure~\ref{fig:found-hybridisation-orbital-bookkeeping} summarises
+it.
 
 First, one \(2s\) electron is promoted to the empty \(2p_z\) orbital, giving four unpaired electrons.
-Promotion costs energy, but it is repaid many times over by forming four bonds instead of two. Second, the
-four orbitals do not bond as one \(s\) and three \(p\) orbitals --- that would give one bond different from
-the other three. Instead they \textbf{mix} (hybridise) into four equivalent orbitals. The number of hybrid
-orbitals always equals the number of atomic orbitals mixed.
+Promotion costs energy, but it is repaid many times over by forming four bonds instead of two (each C--H bond
+releases about \(413\ \mathrm{kJ\,mol^{-1}}\)). Second, the four orbitals do not bond as one \(s\) and three
+\(p\) orbitals; that would give one bond different from the other three, which is not what is observed.
+Instead they \textbf{mix} (hybridise) into four equivalent orbitals. The number of hybrid orbitals always
+equals the number of atomic orbitals mixed.
 
 \begin{figure}[htbp]
 \centering
 \figinput{found_hybridisation_orbital_bookkeeping}
-\figcaption{fig:found-hybridisation-orbital-bookkeeping}{Hybridisation as orbital bookkeeping. Promotion creates four unpaired electrons; mixing the $2s$ and three $2p$ orbitals creates four identical sp$^3$ hybrids, which point to the corners of a tetrahedron.}
+\figcaption{fig:found-hybridisation-orbital-bookkeeping}{Hybridisation as orbital bookkeeping. Promotion creates four unpaired electrons; mixing the $2s$ and three $2p$ orbitals creates four identical sp$^3$ hybrids, each one part $s$ to three parts $p$, which point to the corners of a tetrahedron.}
 \end{figure}
 
 Carbon can mix its \(2s\) orbital with three, two or one of its \(2p\) orbitals. The rule that decides which
-is simple: \textbf{count the groups around the carbon} (atoms bonded to it plus lone pairs). Four groups
-need four hybrids (sp\(^3\)); three groups need three (sp\(^2\)), leaving one unhybridised \(p\) orbital for
-a π bond; two groups need two (sp), leaving two \(p\) orbitals for two π bonds. VSEPR then fixes the
-geometry: the hybrids point as far apart as possible.
+is simple: \textbf{count the groups around the atom}, that is, the atoms bonded to it plus its lone pairs.
+This is the steric number of \chref{ch:bonding}: a double or triple bond counts as \emph{one} group, because
+it points in one direction. Four groups need four hybrids (sp\(^3\)); three groups need three (sp\(^2\)),
+leaving one unhybridised \(p\) orbital for a π bond; two groups need two (sp), leaving two \(p\) orbitals for
+two π bonds. VSEPR then fixes the geometry: the hybrids, each holding a pair of electrons, repel one another
+and point as far apart as possible (Figure~\ref{fig:found-three-hybridisation-states}). The shapes this gives
+the three simplest hydrocarbons are drawn in Figure~\ref{fig:found-shapes-methane-ethene-ethyne}.
 
 \begin{figure}[htbp]
 \centering
 \figinput{found_three_hybridisation_states}
-\figcaption{fig:found-three-hybridisation-states}{The three hybridisation states of carbon. Hybrid orbitals (solid colours) form σ bonds; the unhybridised $p$ orbitals left over (red and amber) form π bonds.}
+\figcaption{fig:found-three-hybridisation-states}{The three hybridisation states of carbon. Hybrid orbitals (blue, teal, green) form σ bonds. In sp$^2$ carbon the three hybrids lie in one plane (drawn in perspective) and the leftover $p$ orbital (red) stands perpendicular to it; in sp carbon the two hybrids lie on a line and the two leftover $p$ orbitals (red and amber) are at right angles to the line and to each other. The leftover $p$ orbitals form π bonds.}
 \end{figure}
 
-The \(s\)-character of a hybrid matters more than its name. An \(s\) orbital is held closer to the nucleus
-than a \(p\) orbital, so the more \(s\)-character a hybrid has, the shorter and stronger the bonds it makes,
-and the more tightly it holds electrons. Carbon therefore becomes effectively \emph{more electronegative} as
-it goes from sp\(^3\) to sp\(^2\) to sp:
+\begin{figure}[htbp]
+\centering
+\figinput{found_shapes_methane_ethene_ethyne}
+\figcaption{fig:found-shapes-methane-ethene-ethyne}{The shapes that follow from the three hybridisations. Methane (sp$^3$) is tetrahedral: two bonds lie in the page, the solid wedge points towards you and the hashed wedge away. Ethene (sp$^2$) is flat, with angles close to 120$^\circ$. Ethyne (sp) is a straight line.}
+\end{figure}
 
+\begin{derivbox}{Percentage \texorpdfstring{$s$}{s}-character of a hybrid}
+An sp\(^n\) hybrid is made from one \(s\) orbital and \(n\) \(p\) orbitals, shared equally among \(n+1\)
+hybrids. Each hybrid therefore contains \(\tfrac{1}{n+1}\) of the \(s\) orbital:
+\[
+\text{sp}^3:\ \tfrac14 = 25\%, \qquad \text{sp}^2:\ \tfrac13 \approx 33\%, \qquad \text{sp}:\ \tfrac12 = 50\%\ s\text{-character}.
+\]
+The rest is \(p\)-character (75\%, 67\%, 50\%).
+\end{derivbox}
+
+The \(s\)-character of a hybrid matters more than its name. An electron in a \(2s\) orbital penetrates closer
+to the nucleus than one in a \(2p\) orbital (\chref{ch:atom}), so it is held more tightly. The more
+\(s\)-character a hybrid has, the closer to the nucleus its electrons sit, the shorter the bonds it makes,
+and the more tightly it holds a shared pair. Carbon therefore becomes effectively \emph{more electronegative}
+as it goes from sp\(^3\) to sp\(^2\) to sp. Table~\ref{tab:found-hybrid-summary} collects the consequences.
+
+\begin{tablebox}{Carbon in its three hybridisation states}
 \begin{center}\small
 \begin{tabular}{@{}llll@{}}\toprule
  & sp\(^3\) & sp\(^2\) & sp \\
 \midrule
 groups around C & 4 & 3 & 2 \\
 \(s\)-character & 25\% & 33\% & 50\% \\
-bond angle & \(109.5^\circ\) & \(120^\circ\) & \(180^\circ\) \\
-typical C--C bond length & 154 pm (ethane) & 134 pm (C=C, ethene) & 120 pm (C\(\equiv\)C, ethyne) \\
+geometry, bond angle & tetrahedral, \(109.5^\circ\) & trigonal planar, \(120^\circ\) & linear, \(180^\circ\) \\
+unhybridised \(p\) orbitals & 0 & 1 & 2 \\
+typical C--C bond length & 154 pm (C--C, ethane) & 134 pm (C=C, ethene) & 120 pm (C\(\equiv\)C, ethyne) \\
 C--H bond length & 109 pm & 108 pm & 106 pm \\
 relative electronegativity of C & lowest & middle & highest \\
 \bottomrule
 \end{tabular}
 \end{center}
+\label{tab:found-hybrid-summary}
+\end{tablebox}
 
-\begin{ideabox}{}
-
+\begin{ideabox}{\texorpdfstring{$s$}{s}-character decides bond length and electronegativity}
 More \(s\)-character means electrons held closer to the carbon nucleus. That single fact explains why sp
-C--H bonds are shorter, why sp carbons are more electronegative, and --- in \chref{ch:electronic} --- why
-ethyne (p\(K_a \approx 25\)) is about \(10^{25}\) times more acidic than ethane (p\(K_a \approx 50\)).
-
+C--H bonds are shorter, why sp carbons are more electronegative, and (in \chref{ch:electronic}) why ethyne
+(p\(K_a \approx 25\)) is about \(10^{25}\) times more acidic than ethane (p\(K_a \approx 50\)).
 \end{ideabox}
 
 The same counting rule works for nitrogen and oxygen, where lone pairs count as groups. The nitrogen of an
 amine (three bonds + one lone pair) is sp\(^3\); the oxygen of an alcohol (two bonds + two lone pairs) is
-sp\(^3\); the carbon and oxygen of a carbonyl group \(\mathrm{C{=}O}\) are both sp\(^2\).
+sp\(^3\); the carbon of a carbonyl group \(\mathrm{C{=}O}\) is sp\(^2\) (three groups), and so, by the same
+count (one double bond + two lone pairs), is its oxygen. The model has limits worth knowing. Lone pairs repel
+more strongly than bonding pairs, so the angles in water (\(104.5^\circ\)) and ammonia (\(107^\circ\)) are
+smaller than \(109.5^\circ\) (\chref{ch:bonding}); and a lone pair next to a π bond (as in an amide,
+Problem~\ref{prob:found-1-4}) usually sits in a \(p\) orbital, making the atom sp\(^2\) whatever the simple
+count says. Hybridisation is a description that matches observed shapes, not a process the atom goes
+through.
+
+\needspace{8\baselineskip}
+\begin{exbox}{Assigning hybridisation atom by atom}\label{ex:found-hybrid-assign}
+\textbf{State the hybridisation of every carbon, nitrogen and oxygen atom in propenenitrile,
+\(\mathrm{CH_2{=}CH{-}C{\equiv}N}\), and in ethanal, \(\mathrm{CH_3{-}CHO}\).}
+
+\emph{Method.} Draw each atom with all its bonds and lone pairs; count groups (a multiple bond is one
+group).
+
+Propenenitrile: C1 (\(\mathrm{CH_2{=}}\)) has two H and one double bond: three groups, sp\(^2\). C2
+(\(\mathrm{{=}CH{-}}\)) has H, the double bond and the single bond to C3: three groups, sp\(^2\). C3 has the
+single bond to C2 and the triple bond to N: two groups, sp. N has the triple bond and one lone pair: two
+groups, sp. So the molecule has a flat \(\mathrm{CH_2{=}CH}\) part joined to a linear \(\mathrm{C{\equiv}N}\)
+rod.
+
+Ethanal: the \(\mathrm{CH_3}\) carbon has four single bonds, sp\(^3\). The carbonyl carbon has the C, the H
+and the double bond to O: three groups, sp\(^2\). The oxygen has the double bond and two lone pairs: three
+groups, sp\(^2\).
+\end{exbox}
 
 \begin{misconception}
-
 ``A carbon with a double bond is sp\(^2\)'' is a shortcut, not the rule. Count \emph{groups}, not bonds. The
-central carbon of allene, \(\mathrm{H_2C{=}C{=}CH_2}\), has two double bonds but only \emph{two} groups
-attached, so it is sp. And the carbon of a carbocation \(\mathrm{CH_3^+}\) has no double bond at all, yet
-with three groups and an empty orbital it is sp\(^2\).
-
+central carbon of allene (propadiene), \(\mathrm{H_2C{=}C{=}CH_2}\), has two double bonds but only
+\emph{two} groups attached, so it is sp. And the carbon of the methyl cation \(\mathrm{CH_3^+}\) has no
+double bond at all, yet with three groups and an empty \(p\) orbital it is sp\(^2\).
 \end{misconception}
 
 \subsection{σ bonds and π bonds}\label{sec:found-bonds-bonds}
 
-Two kinds of covalent bond appear in every organic molecule, and they behave so differently that it pays to
-keep them distinct from the start.
+Hybridisation tells us which orbitals carbon has available; the next question is how those orbitals overlap
+with a neighbour's. Two kinds of covalent bond result, and they behave so differently that it pays to keep
+them distinct from the start (\chref{ch:bonding} introduced both).
 
 A \textbf{σ (sigma) bond} forms by head-on overlap of two orbitals along the line joining the nuclei. Its
 electron density is concentrated \emph{between} the nuclei, cylindrically symmetric about the bond axis.
 Because rotating one end of the bond does not change the overlap, groups joined by a σ bond can rotate
-freely.
+freely (the conformations of \chref{ch:isomerism}).
 
 A \textbf{π (pi) bond} forms by sideways overlap of two parallel \(p\) orbitals. Its electron density lies
 in two lobes \emph{above and below} the bond axis, with a node in the plane of the nuclei. Rotating one end
 would twist the \(p\) orbitals out of alignment and break the overlap, so a π bond \textbf{locks} the
-geometry --- the origin of \emph{cis--trans} isomerism in Chapter 2.
+geometry: this is the origin of \emph{cis}--\emph{trans} isomerism in \chref{ch:isomerism}.
+Figure~\ref{fig:found-bonds-ethene-cloud} shows both kinds of bond in ethene and ethyne.
 
 \begin{figure}[htbp]
 \centering
 \figinput{found_bonds_ethene_cloud}
-\figcaption{fig:found-bonds-ethene-cloud}{σ and π bonds. In ethene the π cloud lies above and below the molecular plane; in ethyne a second π bond at right angles wraps the C--C axis in a cylinder of electron density.}
+\figcaption{fig:found-bonds-ethene-cloud}{σ and π bonds. In ethene the C--C σ bond is formed by head-on overlap of two sp$^2$ hybrids, and the π cloud from the two parallel $p$ orbitals lies above and below the molecular plane. In ethyne a second π bond at right angles to the first wraps the C--C axis in a cylinder of electron density.}
 \end{figure}
 
 Every single bond is one σ bond. A double bond is one σ and one π; a triple bond is one σ and two π. Because
 sideways overlap is less effective than head-on overlap, a π bond is weaker than a σ bond: the C=C double
-bond (\(\approx 614\ \mathrm{kJ\,mol^{-1}}\)) is less than twice the C--C single bond (\(348\)). The π
-electrons are also farther from the nuclei and more exposed. Both facts make π bonds the reactive site of
-alkenes and alkynes, which is why the typical reaction of an alkene is \emph{addition} across the double
-bond (\chref{ch:hydrocarbons}).
+bond (\(\approx 614\ \mathrm{kJ\,mol^{-1}}\)) is less than twice the C--C single bond (\(2 \times 348 =
+696\)), so the π part is worth only about \(614 - 348 = 266\ \mathrm{kJ\,mol^{-1}}\). The π electrons are
+also farther from the nuclei and more exposed. Both facts make π bonds the reactive site of alkenes and
+alkynes, which is why the typical reaction of an alkene is \emph{addition} across the double bond
+(\chref{ch:hydrocarbons}): one weak π bond is exchanged for two strong σ bonds.
 
-\begin{exbox}{}
-
+\begin{exbox}{Counting σ and π bonds}\label{ex:found-sigma-pi}
 \textbf{Count the σ and π bonds in but-1-en-3-yne, \(\mathrm{CH_2{=}CH{-}C{\equiv}CH}\), and state the
-hybridisation of each carbon.} Write out every bond. The C--H bonds: 2 on C1, 1 on C2, 1 on C4, total 4 σ.
-Carbon--carbon: C1=C2 is 1σ + 1π; C2--C3 is 1σ; C3\(\equiv\)C4 is 1σ + 2π. Total: \(4 + 3 = 7\) σ bonds and
-\(3\) π bonds. C1 and C2 each have three groups (sp\(^2\)); C3 and C4 each have two groups (sp).
+hybridisation of each carbon.}
 
+Write out every bond. The C--H bonds: 2 on C1, 1 on C2, 1 on C4, total 4 σ. Carbon--carbon: C1=C2 is
+1σ + 1π; C2--C3 is 1σ; C3\(\equiv\)C4 is 1σ + 2π. Total: \(4 + 3 = 7\) σ bonds and \(1 + 2 = 3\) π bonds.
+C1 and C2 each have three groups (sp\(^2\)); C3 and C4 each have two groups (sp). A useful check: in any
+molecule without rings, the number of σ bonds is one less than the number of atoms (\(8 - 1 = 7\) here),
+because σ bonds are what hold a tree of atoms together.
 \end{exbox}
 
+\begin{misconception}
+``A double bond is twice as strong as a single bond, so alkenes should be less reactive than alkanes.'' The
+opposite is true. The second bond of a double bond is a π bond, weaker than the σ bond (about 266 against
+\(348\ \mathrm{kJ\,mol^{-1}}\) for C=C) and exposed above and below the molecule, so alkenes react readily by
+addition while alkanes, with only strong σ bonds, are inert to most reagents.
+\end{misconception}
+
+With the shapes and bonds of carbon in hand, we can turn to how chemists put whole molecules on paper.
+
 \section{Drawing and Classifying Molecules}\label{sec:found-part-drawing-classifying-molecules}
+
+A chemist needs to communicate a structure quickly and unambiguously, and to sort millions of compounds
+into families whose members behave alike. This part builds both tools: the four ways of drawing a molecule,
+the classification by skeleton and by functional group, the language of homologous series and of
+primary, secondary and tertiary carbons, and the degree of unsaturation, which reads rings and π bonds
+straight from a formula.
 
 \subsection{Four ways to draw a molecule}\label{sec:found-four-ways-draw}
 
 A molecular formula such as \(\mathrm{C_4H_{10}O}\) tells us which atoms are present but almost nothing
-about the compound: seven different compounds share that formula. Chemists therefore draw \emph{structures},
-and they use four levels of detail depending on what they need to show.
+about the compound: seven different compounds (four alcohols and three ethers) share that formula. Chemists
+therefore draw \emph{structures}, and they use four levels of detail depending on what they need to show
+(Figure~\ref{fig:found-butan-1-ol}).
 
-\textbf{Complete (expanded) structural formula.} Every atom and every bond is drawn. This is unambiguous but
-slow, and for large molecules unreadable.
+\textbf{Complete (expanded) structural formula.} Every atom and every bond is drawn, each shared pair as a
+dash. This is the Lewis structure of \chref{ch:bonding} with bonding pairs written as lines; lone pairs are
+shown as dots when they matter, as on the oxygen in Figure~\ref{fig:found-butan-1-ol}(a). It is unambiguous
+but slow, and for large molecules unreadable.
 
-\textbf{Condensed formula.} Bonds to hydrogen are omitted and groups are written in sequence, as in
-\(\mathrm{CH_3CH_2CH_2CH_2OH}\) or, more compactly, \(\mathrm{CH_3(CH_2)_3OH}\). Branches go in brackets, as
-in \(\mathrm{(CH_3)_2CHCH_2OH}\).
+\textbf{Condensed formula.} Bonds are omitted and each carbon is written with the atoms attached to it, in
+sequence, as in \(\mathrm{CH_3CH_2CH_2CH_2OH}\) or, more compactly, \(\mathrm{CH_3(CH_2)_3OH}\). Branches go in
+brackets after the carbon that carries them, as in \(\mathrm{(CH_3)_2CHCH_2OH}\) (2-methylpropan-1-ol).
 
 \textbf{Bond-line (skeletal) formula.} The working language of organic chemistry. Carbon atoms are not
-written at all: every corner and every line end is a carbon. Hydrogens on carbon are not written either;
+written at all: every corner and every line end is a carbon, and chains are drawn as zigzags because the
+real angles at sp\(^3\) carbon are close to \(109.5^\circ\). Hydrogens on carbon are not written either;
 each carbon is assumed to carry enough hydrogens to make four bonds. Heteroatoms (O, N, Cl, \ldots) and the
 hydrogens on them \emph{are} written.
 
 \textbf{Three-dimensional (wedge--dash) formula.} A plain line lies in the plane of the page, a solid wedge
 points towards the viewer and a hashed wedge points away. This is needed whenever the spatial arrangement
-matters, as it does for the stereoisomers of Chapter 2.
+matters, as it does for the stereoisomers of \chref{ch:isomerism}. At an sp\(^3\) carbon the usual drawing
+puts two bonds in the page and one wedge and one hash below them, which reproduces the tetrahedron of
+Figure~\ref{fig:found-shapes-methane-ethene-ethyne}.
 
 \begin{figure}[htbp]
 \centering
 \figinput{found_butan_1_ol}
-\figcaption{fig:found-butan-1-ol}{Butan-1-ol drawn four ways (the wedge--dash drawing shows only the end methyl group in 3D, with R standing for the rest of the chain). In the bond-line drawing every vertex and line end is a carbon, and each carbon carries as many hydrogens as it needs to make four bonds.}
+\figcaption{fig:found-butan-1-ol}{Butan-1-ol drawn four ways. (a) Every atom and bond, with the two lone pairs on oxygen. (b) Condensed. (c) Bond-line: every vertex and line end is a carbon, and each carbon carries as many hydrogens as it needs to make four bonds (four carbons, then OH). (d) Wedge--dash at C1 only: the chain and the OH lie in the page, one H points towards you and one away.}
 \end{figure}
 
-\begin{exbox}{}
-
+\needspace{10\baselineskip}
+\begin{exbox}{Reading a bond-line formula}\label{ex:found-read-skeletal}
 \textbf{Find the molecular formula of the compound with this skeletal formula:}
-\[\chemfig{[:30]-[:-30](=[:-90]O)-[:30]-[:-30]-[:30]-[:-30]}\] Number the vertices from the left: there are
-6 carbons (two line ends, four corners), one of which bears a double-bonded O. Hydrogens: C1 has 3 (one bond
-drawn), C2 has 0 (two C bonds + C=O), C3 has 2, C4 has 2, C5 has 2, C6 has 3. Total \(3+0+2+2+2+3=12\). The
-compound is hexan-2-one, \(\mathrm{C_6H_{12}O}\).
+\[\chemfig{[:30]-[:-30](=[:-90]O)-[:30]-[:-30]-[:30]-[:-30]}\]
+Number the carbons from the left. The first line end is C1; the vertex carrying the double-bonded O is C2;
+then come three more vertices and the final line end: 6 carbons in all. Hydrogens, from \(4 - {}\)(bonds
+drawn): C1 has 3 (one bond drawn); C2 has 0 (two C--C bonds + C=O, which counts two); C3, C4 and C5 have 2
+each; C6 has 3. Total \(3+0+2+2+2+3=12\). The compound is hexan-2-one, \(\mathrm{C_6H_{12}O}\). Check with the
+degree of unsaturation of Section~\ref{sec:found-counting-rings-bonds}: \((12+2-12)/2 = 1\), the C=O.
+\end{exbox}
 
+\begin{exbox}{From condensed formula to bond-line}\label{ex:found-condensed-to-skeletal}
+\textbf{Draw the bond-line formula of \(\mathrm{(CH_3)_2CHCH_2CH_2Cl}\).}
+
+Find the main chain in the condensed formula: \(\mathrm{CH_3{-}CH(CH_3){-}CH_2{-}CH_2{-}Cl}\), four carbons
+with a methyl branch on the second. Draw a zigzag of four carbons, add a line for the branch at the second
+vertex, and write Cl at the end:
+\[\chemfig{-[:30](-[:90])-[:-30]-[:30]-[:-30]Cl}\]
+Count back as a check: five line ends and vertices (five carbons), 11 hydrogens by the \(4-{}\)bonds rule,
+one Cl: \(\mathrm{C_5H_{11}Cl}\), the same as the condensed formula. (Its name, 1-chloro-3-methylbutane,
+follows from Section~\ref{sec:found-part-iupac-nomenclature}.)
 \end{exbox}
 
 \begin{misconception}
-
 Forgetting the ``invisible'' hydrogens is the commonest error in reading skeletal formulae. A useful habit:
-at each carbon, count the bonds drawn and subtract from four. A carbon at the end of a line has three
-hydrogens; a carbon at a bend with two lines has two; a carbon with three lines has one; a carbon with four
-lines has none.
-
+at each carbon, count the bonds drawn (a double bond counts two) and subtract from four. A carbon at the end
+of a line has three hydrogens; a carbon at a bend with two single lines has two; a carbon with three lines
+has one; a carbon with four lines has none. Hydrogens on O and N are never invisible: they must be written.
 \end{misconception}
 
 \subsection{Classifying organic compounds}\label{sec:found-classifying-organic-compounds}
 
 With millions of compounds to manage, chemists sort them first by the shape of their carbon skeleton and
-then by the reactive groups they carry. The skeleton classification is a simple tree:
+then by the reactive groups they carry. The skeleton classification is a simple tree
+(Figure~\ref{fig:found-classification-organic-compounds}), the one NCERT uses.
+
+\textbf{Acyclic} (open-chain) compounds have no ring; they are also called \textbf{aliphatic}, from the Greek
+for fat, because the fatty acids were among the first examples. \textbf{Cyclic} compounds contain at least
+one ring. If every ring atom is carbon the compound is \textbf{homocyclic} (carbocyclic); if the ring also
+contains another atom (most often N, O or S) it is \textbf{heterocyclic}. Each kind divides again.
+\textbf{Alicyclic} compounds (aliphatic cyclic) such as cyclohexane behave chemically like open-chain
+compounds; their ring is just a chain whose ends have joined. \textbf{Aromatic} compounds contain a special,
+unusually stable ring system with a closed loop of π electrons, whose origin is explained in
+\chref{ch:electronic}. Benzene and the compounds built from benzene rings are \emph{benzenoid} aromatics;
+a few aromatic compounds without a benzene ring, such as tropolone, are \emph{non-benzenoid}. Heterocycles
+can likewise be alicyclic (tetrahydrofuran, a common solvent) or aromatic (pyridine, furan, thiophene,
+pyrrole); Figure~\ref{fig:found-common-ring-systems} draws the common ones.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{found_classification_organic_compounds}
-\figcaption{fig:found-classification-organic-compounds}{Classification of organic compounds by skeleton. \emph{Alicyclic} compounds (aliphatic cyclic) behave like open-chain compounds; \emph{aromatic} compounds contain a special, unusually stable ring system whose origin is explained in Chapter 3.}
+\figcaption{fig:found-classification-organic-compounds}{Classification of organic compounds by skeleton. \emph{Alicyclic} rings (carbocyclic or heterocyclic) behave like open-chain compounds; \emph{aromatic} rings contain a closed loop of π electrons that makes them unusually stable (\chref{ch:electronic}).}
 \end{figure}
 
 \begin{figure}[htbp]
 \centering
 \figinput{found_common_ring_systems}
-\figcaption{fig:found-common-ring-systems}{Common ring systems. The heterocycles pyridine, furan, thiophene and pyrrole appear throughout biochemistry and medicine: the bases of DNA, vitamin B$_6$ and the haem of blood are built from them.}
+\figcaption{fig:found-common-ring-systems}{Common ring systems, drawn in bond-line form (aromatic rings as Kekulé structures). Each ring vertex without a letter is a CH or CH$_2$; pyrrole's nitrogen carries an H. Pyridine is the parent of vitamin B$_6$; four pyrrole rings make up the haem of blood; the bases of DNA are built on pyrimidine and purine rings, close relatives of pyridine.}
 \end{figure}
 
 \subsection{Functional groups and homologous series}\label{sec:found-functional-groups-homologous}
 
 The second, more powerful classification is by \textbf{functional group}: an atom or group of atoms,
 attached to the carbon skeleton, that determines the characteristic chemical reactions of the compound. The
-C--C and C--H bonds of a hydrocarbon skeleton are strong and nonpolar, and they are largely spectators. The
-reactions happen at the polar bonds and π bonds of the functional group. This is why ethanol, butan-1-ol and
-octan-1-ol, despite their different skeletons, all react with sodium to release hydrogen: they share the
---OH group.
+C--C and C--H bonds of a hydrocarbon skeleton are strong and nearly nonpolar (carbon and hydrogen differ by
+only 0.4 in electronegativity), so they are largely spectators. The reactions happen at the polar bonds and
+π bonds of the functional group. This is why ethanol, butan-1-ol and octan-1-ol, despite their different
+skeletons, all react with sodium to release hydrogen: they share the --OH group, and the O--H bond is the
+one that reacts. Learning organic chemistry is therefore mostly learning the chemistry of perhaps a dozen
+functional groups (Table~\ref{tab:found-functional-groups}), not of millions of compounds.
 
+\begin{tablebox}{The main functional groups}
 \begin{center}\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.196\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.196\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.196\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.196\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.196\linewidth-2\tabcolsep\relax}@{}}\toprule
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.14\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}@{}}\toprule
 Class & Functional group & General formula & Example (IUPAC name) & Suffix / prefix \\
 \midrule
 alkane & none (C--C, C--H) & \(\mathrm{C_nH_{2n+2}}\) & \(\mathrm{CH_3CH_3}\) ethane & -ane \\
@@ -289,6 +429,7 @@ ether & --O-- & \(\mathrm{R{-}O{-}R'}\) & \(\mathrm{CH_3OCH_3}\) methoxymethane 
 aldehyde & --CHO & \(\mathrm{RCHO}\) & \(\mathrm{CH_3CHO}\) ethanal & -al / formyl- (oxo-) \\
 ketone & \(\mathrm{{>}C{=}O}\) & \(\mathrm{RCOR'}\) & \(\mathrm{CH_3COCH_3}\) propanone & -one / oxo- \\
 carboxylic acid & --COOH & \(\mathrm{RCOOH}\) & \(\mathrm{CH_3COOH}\) ethanoic acid & -oic acid / carboxy- \\
+sulphonic acid & --SO\(_3\)H & \(\mathrm{RSO_3H}\) & \(\mathrm{C_6H_5SO_3H}\) benzenesulphonic acid & -sulphonic acid / sulpho- \\
 ester & \(\mathrm{{-}COOR'}\) & \(\mathrm{RCOOR'}\) & \(\mathrm{CH_3COOCH_3}\) methyl ethanoate & alkyl \ldots-oate \\
 acid chloride & --COCl & \(\mathrm{RCOCl}\) & \(\mathrm{CH_3COCl}\) ethanoyl chloride & -oyl chloride \\
 amide & --CONH\(_2\) & \(\mathrm{RCONH_2}\) & \(\mathrm{CH_3CONH_2}\) ethanamide & -amide / carbamoyl- \\
@@ -298,39 +439,73 @@ nitro compound & --NO\(_2\) & \(\mathrm{RNO_2}\) & \(\mathrm{CH_3NO_2}\) nitrome
 \bottomrule
 \end{tabular}
 \end{center}
+\label{tab:found-functional-groups}
+\end{tablebox}
+
+\begin{exbox}{Spotting functional groups}\label{ex:found-spot-groups}
+\textbf{Name the functional groups in lactic acid, \(\mathrm{CH_3CH(OH)COOH}\), and in vanillin, a benzene
+ring carrying --CHO, --OCH\(_3\) and --OH.}
+
+\emph{Method.} Look at every heteroatom and multiple bond, and decide what it is attached to. In lactic
+acid, the carbon at the right end carries both C=O and OH: that is a carboxylic acid, --COOH. The middle
+carbon carries an OH and no C=O: an alcohol (secondary, as Section~\ref{sec:found-degrees-carbon-hydrogen}
+will show). Vanillin has a C=O with an H on the carbon (an aldehyde), an O between the ring and a methyl
+group with no C=O (an ether), and an OH on the ring itself (a phenol, which behaves differently from an
+alcohol, \chref{ch:alcohols}). One molecule can carry several groups, which is why naming needs a rule for
+choosing the principal one (Section~\ref{sec:found-naming-compounds-functional}).
+\end{exbox}
 
 A series of compounds with the same functional group, in which successive members differ by one
-\(\mathrm{CH_2}\) unit, is a \textbf{homologous series}. Members of a series share a general formula, can be
-made by similar methods and have similar chemical properties; their physical properties change steadily with
-chain length. Each extra \(\mathrm{CH_2}\) adds 14 u to the molar mass and more surface area for London
-dispersion forces, so boiling points rise smoothly along the series:
+\(\mathrm{CH_2}\) unit, is a \textbf{homologous series}; its members are \emph{homologues}. Members of a
+series share a general formula, can be made by similar methods and have similar chemical properties, because
+they share the functional group. Their physical properties change steadily with chain length. Each extra
+\(\mathrm{CH_2}\) adds 14 u to the molecular mass and more surface area for the dispersion (London) forces
+between molecules (\chref{ch:bonding}), so more energy is needed to separate the molecules and boiling points
+rise smoothly along the series, as Figure~\ref{fig:found-boiling-points-straight} shows.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{found_boiling_points_straight}
-\figcaption{fig:found-boiling-points-straight}{Boiling points of the straight-chain alkanes and alcohols. Each $\mathrm{CH_2}$ raises the boiling point by roughly 20--30 $^\circ$C; the alcohols boil far higher than alkanes of the same chain length because their molecules hydrogen-bond to each other. The first four alkanes are gases at room temperature, which is why LPG is propane and butane.}
+\figcaption{fig:found-boiling-points-straight}{Boiling points of the straight-chain alkanes and alkan-1-ols. Each CH$_2$ raises the boiling point by roughly 20--30 $^\circ$C once the chain has five or more carbons (more for the first few alkanes, whose relative change in size is largest). The alcohols boil far higher than alkanes of the same chain length because their molecules hydrogen-bond to each other; the gap narrows as the hydrocarbon part grows. The first four alkanes are gases at room temperature, which is why LPG is propane and butane.}
 \end{figure}
 
+\begin{exbox}{Using a general formula}\label{ex:found-homologous}
+\textbf{Write the molecular formula and molar mass of the fifth member of the alkanoic acid series that
+starts with methanoic acid, HCOOH.}
+
+The general formula of a saturated monocarboxylic acid is \(\mathrm{C_nH_{2n+1}COOH}\), that is,
+\(\mathrm{C_{n+1}H_{2n+2}O_2}\), starting at \(n = 0\) (HCOOH). The fifth member has \(n = 4\):
+\(\mathrm{C_4H_9COOH = C_5H_{10}O_2}\), pentanoic acid. Molar mass \(= 5(12) + 10(1) + 2(16) =
+102\ \mathrm{g\,mol^{-1}}\), which is methanoic acid's 46 plus \(4 \times 14\).
+\end{exbox}
+
+\begin{misconception}
+``Members of a homologous series have identical chemical properties.'' They have \emph{similar} properties,
+and the first member is often the odd one out. Methanoic acid, HCOOH, has an H instead of an alkyl group on
+its C=O and so also behaves like an aldehyde (it reduces Tollens' reagent, \chref{ch:acids}); methanal,
+HCHO, has two H atoms on its C=O and undergoes reactions other aldehydes do not. Physical properties are
+never identical: they change steadily along the series.
+\end{misconception}
+
 \begin{connection}
-
-Crude oil is a mixture of hundreds of alkanes, and a refinery separates them by exactly the trend in this
-figure. In a fractionating column, \(\mathrm{C_1}\)--\(\mathrm{C_4}\) leave at the top as refinery gas and
-LPG, \(\mathrm{C_5}\)--\(\mathrm{C_{10}}\) condense as petrol, \(\mathrm{C_{10}}\)--\(\mathrm{C_{16}}\) as
-kerosene and jet fuel, \(\mathrm{C_{14}}\)--\(\mathrm{C_{20}}\) as diesel, and the heaviest molecules remain
-at the bottom as lubricating oil, wax and bitumen for roads.
-
+Crude oil is a mixture of hundreds of alkanes, and a refinery separates them by exactly the trend of
+Figure~\ref{fig:found-boiling-points-straight}. In a fractionating column, \(\mathrm{C_1}\)--\(\mathrm{C_4}\)
+leave at the top as refinery gas and LPG, \(\mathrm{C_5}\)--\(\mathrm{C_{10}}\) condense as petrol,
+\(\mathrm{C_{10}}\)--\(\mathrm{C_{16}}\) as kerosene and jet fuel, \(\mathrm{C_{14}}\)--\(\mathrm{C_{20}}\) as
+diesel, and the heaviest molecules remain at the bottom as lubricating oil, wax and bitumen for roads.
 \end{connection}
 
 \subsection{Degrees of carbon and hydrogen}\label{sec:found-degrees-carbon-hydrogen}
 
-Many reactions in later chapters depend on \emph{how substituted} a carbon is. A carbon atom is classified
-by the number of other carbons bonded to it:
+Many reactions in later chapters depend on \emph{how substituted} a carbon is: the stability of carbocations
+and radicals (\chref{ch:electronic}), the choice between substitution mechanisms (\chref{ch:halo}) and the
+oxidation of alcohols (\chref{ch:alcohols}) all turn on it. A carbon atom is classified by the number of
+other carbons bonded to it:
 
 \begin{itemize}
 \tightlist
 \item
-  \textbf{primary (1°)}: bonded to one other carbon (or none, as in methane, by convention treated with the
-  primary class);
+  \textbf{primary (1°)}: bonded to one other carbon;
 \item
   \textbf{secondary (2°)}: bonded to two carbons;
 \item
@@ -339,55 +514,93 @@ by the number of other carbons bonded to it:
   \textbf{quaternary (4°)}: bonded to four carbons.
 \end{itemize}
 
+A carbon bonded to no other carbon, as in methane or the \(\mathrm{CH_3}\) of \(\mathrm{CH_3Cl}\), is called
+\emph{methyl} and listed on its own (\chref{ch:halo} compares methyl, 1°, 2° and 3° halides); it behaves like
+an extreme primary carbon.
+
 Hydrogens take the label of the carbon they are attached to: the hydrogens on a 2° carbon are 2° hydrogens.
-A quaternary carbon has no hydrogens. The same labels extend to functional groups: an alcohol is primary,
-secondary or tertiary according to the carbon carrying the --OH, and an amine according to the number of
-carbons on \emph{nitrogen} (a distinction \chref{ch:amines} makes carefully).
+A quaternary carbon has no hydrogens. The same labels extend to functional groups: an alcohol or a haloalkane
+is primary, secondary or tertiary according to the carbon carrying the --OH or --X. An amine is different: it
+is classified by the number of carbons on \emph{nitrogen} (a distinction \chref{ch:amines} makes carefully).
+Figure~\ref{fig:found-degrees-carbon-2} labels every carbon of a standard example.
 
 \begin{figure}[htbp]
 \centering
-\figinput{found_degrees_carbon_2}
-\figcaption{fig:found-degrees-carbon-2}{Degrees of carbon in 2,2,4-trimethylpentane (``iso-octane'', the 100 point on the octane scale). It has 15 primary, 2 secondary and 1 tertiary hydrogen.}
+\tikzfig{found_degrees_carbon_2}
+\figcaption{fig:found-degrees-carbon-2}{Degrees of carbon in 2,2,4-trimethylpentane (``iso-octane'', the 100 point on the octane scale), \(\mathrm{C_8H_{18}}\). Its five CH$_3$ carbons are primary (15 primary H), C3 is secondary (2 H), C4 tertiary (1 H) and C2 quaternary: \(15 + 2 + 1 = 18\) hydrogens.}
 \end{figure}
+
+\begin{misconception}
+``A branched molecule has a tertiary alcohol group.'' The label belongs to the carbon carrying the group, not
+to the molecule. In 2-methylpropan-1-ol, \(\mathrm{(CH_3)_2CHCH_2OH}\), the molecule is branched, but the
+\(\mathrm{CH_2OH}\) carbon is bonded to only one other carbon, so the alcohol is primary. Count the carbons on
+the carbon that carries the group.
+\end{misconception}
 
 \subsection{Counting rings and π bonds: the degree of unsaturation}\label{sec:found-counting-rings-bonds}
 
-A saturated, open-chain hydrocarbon with \(n\) carbons has the formula \(\mathrm{C_nH_{2n+2}}\). Every ring
-and every π bond removes two hydrogens from this maximum: closing a ring joins two chain ends that each lose
-an H; making a C=C from C--C removes one H from each carbon. So the ``missing hydrogens'', counted in pairs,
-tell us how many rings plus π bonds a molecule has. This number is the \textbf{degree of unsaturation}
-(DoU), also called the double-bond equivalent:
+A molecular formula alone cannot tell you a structure, but it can tell you how many rings and π bonds the
+structure must contain, which narrows the possibilities enormously. The idea is to compare the formula with
+the most hydrogen-rich formula possible for that many carbons.
 
-\begin{keybox}{}
+\begin{derivbox}{The degree of unsaturation from valency}
+A saturated, open-chain hydrocarbon with \(C\) carbons has \(2C + 2\) hydrogens: each carbon has four
+bonding positions, \(C - 1\) C--C bonds use two positions each, and the rest, \(4C - 2(C-1) = 2C + 2\), hold
+hydrogens. Every ring and every π bond removes two hydrogens from this maximum. Closing a ring joins two
+chain ends, and each end gives up one H to make the new C--C bond; turning a C--C single bond into C=C takes
+one H from each carbon. So the number of ``missing'' hydrogens, divided by two, counts rings plus π bonds.
 
+Other atoms are folded in by their valency. A halogen is monovalent, so it takes a hydrogen's place: count
+it as an H. Oxygen and sulphur are divalent: inserting --O-- into a C--C or C--H bond does not change the
+number of hydrogens, so they are ignored. Nitrogen is trivalent: inserting --NH-- into a chain adds one
+bonding position and therefore one extra hydrogen to the maximum, so each N adds one. Collecting the terms:
 \[
-\text{DoU} = \frac{2C + 2 + N - H - X}{2} \qquad (\text{rings} + \pi\ \text{bonds})
+\text{maximum H} = 2C + 2 + N, \qquad \text{DoU} = \frac{(2C + 2 + N) - (H + X)}{2}.
 \]
+\end{derivbox}
 
+This number is the \textbf{degree of unsaturation} (DoU), also called the double-bond equivalent:
+
+\begin{keybox}{Degree of unsaturation}
+\[
+\text{DoU} = \frac{2C + 2 + N - H - X}{2} \qquad (= \text{rings} + \pi\ \text{bonds})
+\]
+Here \(C\), \(H\), \(N\) and \(X\) are the numbers of carbon, hydrogen, nitrogen and halogen atoms in the
+molecular formula; O and S are ignored. A double bond counts 1, a triple bond 2, a ring 1.
 \end{keybox}
 
-Here \(C\), \(H\), \(N\) and \(X\) are the numbers of carbon, hydrogen, nitrogen and halogen atoms. The
-corrections follow from valency. A halogen is monovalent, so it counts like a hydrogen. Oxygen and sulphur
-are divalent: inserting --O-- into a chain does not change the hydrogen count, so they are simply ignored.
-Nitrogen is trivalent: each N brings one extra bonding position, so it adds one to the hydrogen maximum.
-
-\begin{exbox}{}
-
+\begin{exbox}{Degree of unsaturation for three formulae}\label{ex:found-dou}
 \textbf{Benzene, \(\mathrm{C_6H_6}\).} \(\text{DoU} = (12 + 2 - 6)/2 = 4\): one ring and three π bonds.
-\textbf{Pyridine, \(\mathrm{C_5H_5N}\).} \((10 + 2 + 1 - 5)/2 = 4\). \textbf{Chloroethene,
-\(\mathrm{C_2H_3Cl}\).} \((4 + 2 - 3 - 1)/2 = 1\): one double bond.
-
+\textbf{Pyridine, \(\mathrm{C_5H_5N}\).} \((10 + 2 + 1 - 5)/2 = 4\), again one ring and three π bonds, as in
+Figure~\ref{fig:found-common-ring-systems}. \textbf{Chloroethene, \(\mathrm{C_2H_3Cl}\).} \((4 + 2 - 3 -
+1)/2 = 1\): one double bond. The formula alone cannot say whether a DoU of 1 is a ring or a π bond:
+\(\mathrm{C_3H_6}\) (DoU 1) is both propene and cyclopropane. Chemical tests decide, for example
+hydrogenation, which adds one \(\mathrm{H_2}\) per π bond but leaves ordinary rings (above three or four
+members) intact.
 \end{exbox}
 
-\begin{ideabox}{}
+\begin{misconception}
+Two errors recur. First, counting oxygen: ethanol, \(\mathrm{C_2H_6O}\), has DoU \((4 + 2 - 6)/2 = 0\);
+subtracting the oxygen as if it were a halogen would give a meaningless negative value. Second, counting a triple bond as one: \(\mathrm{HC{\equiv}CH}\)
+has DoU 2, because a triple bond contains two π bonds. The formula also assumes a neutral molecule; for an
+ion, add or remove the charge's electrons first, or simply draw the structure.
+\end{misconception}
 
-A DoU of 4 or more in a compound with six or more carbons is the classic fingerprint of a benzene ring. In
-structure-elucidation problems the DoU is always the first number to calculate: it limits the possible
-structures before any chemical clue is used.
-
+\begin{ideabox}{The DoU comes first}
+In structure-elucidation problems the DoU is always the first number to calculate: it limits the possible
+structures before any chemical clue is used. A DoU of 4 or more in a compound with six or more carbons
+strongly suggests a benzene ring (one ring + three π bonds), and is the first thing to test.
 \end{ideabox}
 
+Drawing and classifying tell us what a molecule is. To talk about it, and to look it up, we need a name that
+belongs to that structure and no other.
+
 \section{IUPAC Nomenclature}\label{sec:found-part-iupac-nomenclature}
+
+Names are the last tool this chapter builds. A name must do two jobs: from a structure, any chemist must
+arrive at the same name; from a name, any chemist must draw the same structure. This part shows how the
+IUPAC system achieves both, starting with alkanes and adding functional groups, multiple bonds, rings and
+benzene derivatives one step at a time.
 
 \subsection{Why systematic names?}\label{sec:found-systematic-names}
 
@@ -396,10 +609,16 @@ urea from urine; vanillin from vanilla. Such \textbf{common} or \textbf{trivial}
 widely used, but they say nothing about structure, and with millions of compounds no one could memorise them
 all. In 1892 chemists meeting in Geneva began a \emph{systematic} scheme, now maintained by the
 International Union of Pure and Applied Chemistry (IUPAC). Its aim is that every compound has a name from
-which any chemist, anywhere, can draw exactly one structure --- and that every structure can be named by
+which any chemist, anywhere, can draw exactly one structure, and that every structure can be named by
 following rules rather than by memory.
 
-An IUPAC name is assembled from up to four kinds of part:
+An IUPAC name is assembled from up to four kinds of part, as Figure~\ref{fig:found-anatomy-iupac-name}
+shows for 4-methylpent-3-en-2-one. The \textbf{word root} gives the number of carbons in the principal
+chain; the \textbf{primary suffix} says whether the chain is saturated or contains C=C or C\(\equiv\)C; the
+\textbf{secondary suffix} names the principal functional group; and \textbf{prefixes} name every other
+substituent. (NCERT also calls \emph{cyclo-}, which marks a ring, a \emph{primary prefix}, and the substituent
+prefixes \emph{secondary prefixes}.) Each suffix and prefix carries a number, its \textbf{locant}, giving its
+position on the chain.
 
 \begin{figure}[htbp]
 \centering
@@ -408,117 +627,158 @@ An IUPAC name is assembled from up to four kinds of part:
 \end{figure}
 
 The word roots for chains of one to ten carbons are \textbf{meth, eth, prop, but, pent, hex, hept, oct, non,
-dec}; the first four are historical, the rest come from Greek numbers. The primary suffix is \textbf{-ane}
-for all single bonds, \textbf{-ene} for a C=C and \textbf{-yne} for a C\(\equiv\)C.
+dec}; the first four are historical (from methanol, ether, propionic acid and butyric acid), the rest come
+from Greek (and, for non-, Latin) numbers. Eleven and twelve carbons are \emph{undec} and \emph{dodec}, twenty
+\emph{icos}. The primary suffix is \textbf{-ane} for all single bonds, \textbf{-ene} for a C=C and
+\textbf{-yne} for a C\(\equiv\)C.
 
 \subsection{Naming alkanes}\label{sec:found-naming-alkanes}
 
 The rules for alkanes are the skeleton on which all other names are hung, so it is worth learning them in
-order.
+order. Each rule exists to make the name unique: without rule 1 the same molecule could be named on several
+different chains, and without rule 2 it could be numbered from either end.
 
+\begin{methodbox}{Naming an alkane}
 \begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
   \textbf{Find the principal chain}: the longest continuous chain of carbons, which need not be drawn in a
   straight line. If two chains are equally long, choose the one with more substituents.
 \item
-  \textbf{Number the chain} from the end that gives the substituents the \textbf{lowest set of locants}.
-  Compare locant sets term by term: \(\{2,3,5\}\) is lower than \(\{2,4,4\}\) because at the first point of
-  difference, 3 \textless{} 4.
+  \textbf{Number the chain} from the end that gives the substituents the \textbf{lowest set of locants},
+  counting all substituents together whatever their kind. Compare locant sets term by term: \(\{2,3,5\}\) is
+  lower than \(\{2,4,4\}\) because at the first point of difference, \(3 < 4\). (The sum of the locants does
+  not matter.)
 \item
   \textbf{Name the substituents}: an alkane minus one hydrogen is an \textbf{alkyl} group (methyl
-  \(\mathrm{CH_3{-}}\), ethyl \(\mathrm{C_2H_5{-}}\), propyl \(\mathrm{CH_3CH_2CH_2{-}}\), \ldots).
+  \(\mathrm{CH_3{-}}\), ethyl \(\mathrm{CH_3CH_2{-}}\), propyl \(\mathrm{CH_3CH_2CH_2{-}}\), \ldots).
 \item
   \textbf{Assemble the name}: substituents in \textbf{alphabetical order}, each with its locant; identical
   substituents are grouped with \emph{di-}, \emph{tri-}, \emph{tetra-}, which are ignored in alphabetising.
-  Numbers are separated from numbers by commas and from letters by hyphens.
+  Numbers are separated from numbers by commas and from letters by hyphens, and the last prefix is joined
+  to the parent name without a space.
 \item
   \textbf{If the lowest-locant rule ties}, give the lower number to the substituent that comes first
   alphabetically.
 \end{enumerate}
+\end{methodbox}
 
 \begin{figure}[htbp]
 \centering
-\figinput{found_4_ethyl_2}
-\figcaption{fig:found-4-ethyl-2}{4-Ethyl-2-methylhexane. The six-carbon principal chain (blue) is numbered from the left, giving locants $\{2,4\}$; numbering from the right would give $\{3,5\}$. Ethyl is listed before methyl because \emph{e} precedes \emph{m}.}
+\tikzfig{found_4_ethyl_2}
+\figcaption{fig:found-4-ethyl-2}{4-Ethyl-2-methylhexane. The six-carbon principal chain (blue) numbered both ways: from the left the substituents (orange) are at $\{2,4\}$, from the right at $\{3,5\}$, so the left-to-right numbering is used. Ethyl is listed before methyl because \emph{e} precedes \emph{m}.}
 \end{figure}
 
-Some branched alkyl groups have common names that IUPAC still accepts, and they appear constantly in exam
-questions:
+Figure~\ref{fig:found-4-ethyl-2} applies the rules to one molecule. Note that the ethyl group at C4 could also
+be counted as part of a six-carbon chain; both six-carbon chains carry two substituents, give the same
+locants and the same name, so the choice does not matter.
 
+\begin{exbox}{The first point of difference}\label{ex:found-alkane-name}
+\textbf{Name \(\mathrm{CH_3CH_2C(CH_3)_2CH_2CH(CH_3)CH_2CH_3}\).}
+
+\emph{Principal chain.} Writing the carbons out, \(\mathrm{CH_3{-}CH_2{-}C(CH_3)_2{-}CH_2{-}CH(CH_3){-}CH_2{-}CH_3}\)
+has seven carbons in the main line; no path through a methyl branch is longer. \emph{Numbering.} From the left
+the three methyl groups sit at \(\{3,3,5\}\); from the right at \(\{3,5,5\}\). The first terms tie (3 and 3);
+at the second term \(3 < 5\), so number from the left. \emph{Assembly.} Three methyls: trimethyl.
+\textbf{3,3,5-Trimethylheptane}, \(\mathrm{C_{10}H_{22}}\).
+\end{exbox}
+
+Some branched alkyl groups have common names that IUPAC still accepts, and they appear constantly in
+examination questions (Table~\ref{tab:found-alkyl-groups}).
+
+\begin{tablebox}{Branched alkyl groups}
 \begin{center}\small
 \begin{tabular}{@{}lll@{}}\toprule
-Group & Structure & Systematic name \\
+Common name & Structure & Systematic name \\
 \midrule
 isopropyl & \(\mathrm{(CH_3)_2CH{-}}\) & propan-2-yl (1-methylethyl) \\
 isobutyl & \(\mathrm{(CH_3)_2CHCH_2{-}}\) & 2-methylpropyl \\
 \emph{sec}-butyl & \(\mathrm{CH_3CH_2CH(CH_3){-}}\) & butan-2-yl (1-methylpropyl) \\
-\emph{tert}-butyl & \(\mathrm{(CH_3)_3C{-}}\) & 1,1-dimethylethyl \\
+\emph{tert}-butyl & \(\mathrm{(CH_3)_3C{-}}\) & 2-methylpropan-2-yl (1,1-dimethylethyl) \\
 neopentyl & \(\mathrm{(CH_3)_3CCH_2{-}}\) & 2,2-dimethylpropyl \\
 \bottomrule
 \end{tabular}
 \end{center}
+\label{tab:found-alkyl-groups}
+\end{tablebox}
 
-In alphabetising, \emph{iso} and \emph{neo} count as part of the name (isopropyl goes under \emph{i}), but
-the italicised \emph{sec-} and \emph{tert-} do not (\emph{tert}-butyl goes under \emph{b}). A complex
-substituent written in brackets is alphabetised by its first letter, even if that is a multiplying prefix:
-(1,1-dimethylethyl) goes under \emph{d}.
+In a systematic substituent name the carbon that joins the main chain is C1 of the substituent; that is
+why isopropyl is 1-methylethyl. In alphabetising, \emph{iso} and \emph{neo} count as part of the name
+(isopropyl goes under \emph{i}), but the italicised \emph{sec-} and \emph{tert-} do not (\emph{tert}-butyl
+goes under \emph{b}). A complex substituent written in brackets is alphabetised by its first letter, even if
+that is a multiplying prefix: (1,1-dimethylethyl) goes under \emph{d}. For example, a nonane chain carrying
+an isopropyl group on C5 is 5-(propan-2-yl)nonane, also written 5-(1-methylethyl)nonane or
+5-isopropylnonane.
 
 \begin{misconception}
-
 Students often name the chain as drawn. In \(\mathrm{CH_3CH_2CH(CH_2CH_3)CH_3}\) the horizontal chain has
-four carbons, which suggests ``2-ethylbutane''. But the longest chain turns down into the ethyl group and
-has five carbons: the compound is \textbf{3-methylpentane}. A name containing ``2-ethyl'' or ``1-methyl'' on
-a chain is a warning sign that the longest chain has been missed.
-
+four carbons, which suggests ``2-ethylbutane''. But the longest chain turns into the ethyl group and has five
+carbons: the compound is \textbf{3-methylpentane}. A name containing ``2-ethyl'' or ``1-methyl'' on an alkane
+chain is a warning sign that the longest chain has been missed, because such a group could always have
+been made part of the chain.
 \end{misconception}
 
 \subsection{Naming compounds with functional groups}\label{sec:found-naming-compounds-functional}
 
 When a compound contains a functional group, the name is built around it. If there is only one group, it
 becomes the suffix; if there are several, one is chosen as the \textbf{principal group} and the others
-become prefixes. The choice follows a fixed order of seniority, which reflects (roughly) the oxidation level
-of carbon: groups with more bonds from carbon to oxygen rank higher.
+become prefixes. The choice follows a fixed order of seniority
+(Figure~\ref{fig:found-seniority-order-functional}). The order is a convention that must be learned, but it
+is not arbitrary: it follows, roughly, the \emph{oxidation level} of the carbon in the group, measured by
+how many of its bonds go to the more electronegative atoms O and N. The carbon of an acid, an ester, an acid
+chloride, an amide or a nitrile has three bonds to heteroatoms; the carbon of an aldehyde or ketone has
+two; the carbon carrying an alcohol or amine group has one. Within each level the order (acid before ester
+before acid halide before amide; aldehyde before ketone; alcohol before amine) is simply agreed.
 
 \begin{figure}[htbp]
 \centering
 \figinput{found_seniority_order_functional}
-\figcaption{fig:found-seniority-order-functional}{The seniority order of functional groups used in the CBSE and JEE syllabus. The highest-ranking group present becomes the suffix; every other group is cited as a prefix.}
+\figcaption{fig:found-seniority-order-functional}{The seniority order of functional groups used by NCERT, CBSE and JEE. The highest-ranking group present becomes the suffix; every other group is cited as a prefix. Halo, nitro and alkoxy groups are never suffixes.}
 \end{figure}
 
-Each group has a suffix form (used when it is principal) and a prefix form (used otherwise):
+Each group has a suffix form (used when it is principal) and a prefix form (used otherwise), as
+Table~\ref{tab:found-suffix-prefix} lists.
 
+\begin{tablebox}{Suffix and prefix forms of the principal groups}
 \begin{center}\small
 \begin{tabular}{@{}lll@{}}\toprule
 Group & Suffix & Prefix \\
 \midrule
---COOH & -oic acid & carboxy- \\
---COOR & alkyl \ldots-oate & alkoxycarbonyl- \\
---COCl & -oyl chloride & chlorocarbonyl- \\
---CONH\(_2\) & -amide & carbamoyl- \\
---CN & -nitrile & cyano- \\
---CHO & -al & formyl- (or oxo-) \\
+--COOH & -oic acid (-carboxylic acid) & carboxy- \\
+--SO\(_3\)H & -sulphonic acid & sulpho- \\
+--COOR & alkyl \ldots-oate (alkyl \ldots-carboxylate) & alkoxycarbonyl- \\
+--COCl & -oyl chloride (-carbonyl chloride) & chlorocarbonyl- \\
+--CONH\(_2\) & -amide (-carboxamide) & carbamoyl- \\
+--CN & -nitrile (-carbonitrile) & cyano- \\
+--CHO & -al (-carbaldehyde) & formyl- (or oxo-) \\
 \(\mathrm{{>}C{=}O}\) & -one & oxo- \\
 --OH & -ol & hydroxy- \\
 --NH\(_2\) & -amine & amino- \\
 \bottomrule
 \end{tabular}
 \end{center}
+\label{tab:found-suffix-prefix}
+\end{tablebox}
 
 When the carbon of --COOH, --CHO, --CN, --CONH\(_2\) or --COCl is part of the principal chain, it is counted
 in the word root and is always carbon 1, so its locant is usually omitted: \(\mathrm{CH_3CH_2CH_2CHO}\) is
-butanal, not butan-1-al.~As a prefix, however, ``cyano-'' and ``formyl-'' include their carbon, which is
-then \emph{not} counted in the chain.
+butanal, not butan-1-al. The bracketed suffixes in Table~\ref{tab:found-suffix-prefix} are used when that
+carbon \emph{cannot} be part of the chain, as when the group is attached to a ring
+(Section~\ref{sec:found-rings-benzene-derivatives}); then the group's carbon is not counted in the root. As
+prefixes, ``carboxy-'', ``cyano-'' and ``formyl-'' include their carbon, which is then \emph{not} counted in
+the chain. A --CHO carbon that \emph{is} in the chain but is not the principal group is named \emph{oxo-}
+instead (Problem~\ref{prob:found-9-5}).
 
 The rules extend those for alkanes:
 
+\begin{methodbox}{Naming a compound with functional groups (NCERT convention)}
 \begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  The \textbf{principal chain} must contain the principal group and, as far as possible, the multiple bonds;
-  among such chains, take the longest.
+  Choose the \textbf{principal group} from the seniority order.
+\item
+  The \textbf{principal chain} must contain the principal group (or its carbon) and, as far as possible,
+  the multiple bonds; among such chains, take the longest.
 \item
   \textbf{Number} so that the principal group gets the lowest locant; then the multiple bonds; then the
   prefixes.
@@ -528,9 +788,9 @@ The rules extend those for alkanes:
   vowel (propan\textbf{ol}, butan\textbf{one}) but kept before a consonant (propane-1,2-\textbf{d}iol,
   ethane\textbf{d}ioic acid).
 \end{enumerate}
+\end{methodbox}
 
-\begin{exbox}{}
-
+\begin{exbox}{One principal group, others as prefixes}\label{ex:found-fg-names}
 \textbf{Name \(\mathrm{CH_3{-}CO{-}CH_2{-}CH_2{-}OH}\).} The ketone outranks the alcohol, so the suffix is
 \emph{-one} and --OH becomes \emph{hydroxy-}. The chain has four carbons. Numbering from the left gives the
 ketone locant 2; from the right, 3. So number from the left: the OH is on C4. Name:
@@ -541,91 +801,135 @@ carbon becomes part of the \emph{cyano-} prefix, so the chain is \(\mathrm{C1}\)
 \(\mathrm{C3}\): \textbf{3-cyanopropanoic acid}.
 
 \textbf{Name \(\mathrm{CH_3{-}CH(NH_2){-}COOH}\).} Acid principal, three-carbon chain, amino on C2:
-\textbf{2-aminopropanoic acid} --- the amino acid alanine.
+\textbf{2-aminopropanoic acid}, the amino acid alanine.
 
+\textbf{Name \(\mathrm{CH_3{-}CH(Cl){-}CH_2{-}CO{-}CH_3}\).} Ketone principal; five-carbon chain. From the
+right the C=O is at C2, from the left at C4, so number from the right; Cl is then on C4:
+\textbf{4-chloropentan-2-one}.
 \end{exbox}
 
-\begin{beyondbox}{}
+\begin{misconception}
+``Number to give the substituents the lowest locants.'' Once a principal group is present, \emph{it} decides
+the numbering first. \(\mathrm{(CH_3)_2CHCH_2CH_2OH}\) is \textbf{3-methylbutan-1-ol}, not
+``2-methylbutan-4-ol'': the OH must have the lowest possible locant, even though that pushes the methyl to C3.
+\end{misconception}
 
+\textbf{Ethers, esters and amines.} Three classes are named in a slightly different way. An ether R--O--R$'$
+is named as an \emph{alkoxyalkane}: the larger alkyl group is the parent alkane and the smaller, with its
+oxygen, becomes the alkoxy prefix (\(\mathrm{CH_3OCH_2CH_3}\) is methoxyethane). An ester
+\(\mathrm{RCOOR'}\) is named like a salt: the alkyl group on oxygen first, as a separate word, then the acid
+part with \emph{-oate} (\(\mathrm{CH_3COOCH_2CH_3}\) is ethyl ethanoate). A primary amine is an
+\emph{alkanamine} (\(\mathrm{CH_3CH_2NH_2}\) is ethanamine); in secondary and tertiary amines the largest
+alkyl group gives the parent and the others are prefixed with \emph{N-} to show they sit on nitrogen
+(\(\mathrm{CH_3NHCH_2CH_3}\) is \emph{N}-methylethanamine), as \chref{ch:amines} explains.
+
+\begin{beyondbox}{The 2013 IUPAC chain rule}
 The 2013 IUPAC recommendations changed the chain-selection rule: the principal chain is now simply the
 \emph{longest} chain containing the principal group, even if a shorter chain would include more double
 bonds. CBSE, NCERT and the national examinations still follow the older convention used in this book
 (include as many multiple bonds as possible, then take the longest). For almost every compound in the
-syllabus the two rules give the same name.
-
+syllabus the two rules give the same name; Problem~\ref{prob:found-12-4} shows one where they differ.
 \end{beyondbox}
 
 \subsection{Alkenes, alkynes and their locants}\label{sec:found-alkenes-alkynes-locants}
 
-For unsaturated hydrocarbons, the multiple bond is placed in the chain and given the lowest possible locant;
-its position is written just before the primary suffix: \(\mathrm{CH_3CH{=}CHCH_3}\) is but-2-ene,
-\(\mathrm{CH_2{=}CHCH_2CH_3}\) but-1-ene. Two double bonds give a \emph{-diene} (with an ``a'' added to the
-root for euphony: buta-1,3-diene).
+For unsaturated hydrocarbons, the multiple bond is placed in the chain and given the lowest possible locant,
+the number of its first carbon; its position is written just before the primary suffix:
+\(\mathrm{CH_3CH{=}CHCH_3}\) is but-2-ene, \(\mathrm{CH_2{=}CHCH_2CH_3}\) but-1-ene. Two double bonds give a
+\emph{-diene} (with an ``a'' added to the root for euphony: buta-1,3-diene), three a \emph{-triene}.
 
-When both a double and a triple bond are present, the name ends in \emph{-enyne}, with ``en'' written first.
-The numbering rule has a subtlety that examiners love:
+When both a double and a triple bond are present, the name ends in \emph{-enyne}, with ``en'' written first
+(alphabetical, and with the final ``e'' of -ene dropped before the vowel). The numbering rule has a
+subtlety that examiners love:
 
-\begin{keybox}{}
-
+\begin{keybox}{Numbering double and triple bonds together}
 Give the lowest locants to the multiple bonds \emph{as a set}, regardless of whether they are double or
 triple. Only if the two directions give the same set does the double bond get the lower number.
-
 \end{keybox}
 
 So \(\mathrm{CH_3{-}CH{=}CH{-}C{\equiv}CH}\) is numbered from the right, giving the set \(\{1,3\}\) rather
 than \(\{2,4\}\): \textbf{pent-3-en-1-yne}. But in \(\mathrm{HC{\equiv}C{-}CH_2{-}CH{=}CH_2}\) both
 directions give \(\{1,4\}\), so the double bond wins: \textbf{pent-1-en-4-yne}.
 
-\begin{exbox}{}
-
+\begin{exbox}{A principal group and a double bond}\label{ex:found-alkenol}
 \textbf{Name \(\mathrm{CH_2{=}CH{-}CH_2{-}OH}\).} Alcohol principal (suffix \emph{-ol}), with a double bond
 in the chain. Number from the OH end: OH on C1, double bond between C2 and C3. Name: \textbf{prop-2-en-1-ol}
-(allyl alcohol). Note how both locants appear: the primary-suffix locant before \emph{-en-}, the
-secondary-suffix locant before \emph{-ol}.
+(allyl alcohol). Both locants appear: the primary-suffix locant before \emph{-en-}, the secondary-suffix
+locant before \emph{-ol}.
 
+\textbf{Name \(\mathrm{CH_2{=}CH{-}CH(OH){-}CH_2{-}COOH}\).} Acid principal: C1 is the COOH carbon. The chain
+runs C1, C2 (\(\mathrm{CH_2}\)), C3 (CHOH), C4=C5. Prefix: 3-hydroxy; primary suffix: pent-4-ene; secondary
+suffix: -oic acid. Name: \textbf{3-hydroxypent-4-enoic acid}.
 \end{exbox}
+
+\begin{misconception}
+``The triple bond is more important, so it gets the lower number.'' It does not. The bonds are numbered
+together as a set; only a genuine tie is broken in favour of the double bond. And in the name, -en always
+comes before -yne whatever the locants (pent-3-en-1-yne, never ``pent-1-yn-3-ene'').
+\end{misconception}
 
 \subsection{Rings and benzene derivatives}\label{sec:found-rings-benzene-derivatives}
 
 A saturated ring takes the prefix \textbf{cyclo-}: cyclopropane, cyclohexane. Substituents are numbered
 around the ring to give the lowest set of locants; a single substituent needs no locant (methylcyclohexane).
 If the ring carries a functional group expressed as a suffix, that carbon is C1: cyclohexanol,
-2-methylcyclohexan-1-ol. When --CHO or --COOH is attached to a ring, its carbon cannot be part of the ring,
-so special suffixes are used: cyclohexane\textbf{carbaldehyde}, cyclohexane\textbf{carboxylic acid}.
+2-methylcyclohexan-1-ol. A double bond in a ring is given C1 and C2, numbered through it so that
+substituents get the lowest locants: 3-methylcyclohex-1-ene. When --CHO or --COOH is attached to a ring, its
+carbon cannot be part of the ring, so the special suffixes of Table~\ref{tab:found-suffix-prefix} are used:
+cyclohexane\textbf{carbaldehyde}, cyclohexane\textbf{carboxylic acid}. When a ring and a chain are joined
+and neither carries a principal group, the older rule still used in many textbooks takes the one with more
+carbons as the parent (propylcyclohexane, but 1-cyclopropylbutane); current IUPAC rules always prefer the
+ring (cyclopropylbutane becomes butylcyclopropane).
 
-Benzene derivatives keep many common names, which IUPAC accepts and which you are expected to know:
+Benzene derivatives keep many common names, which IUPAC accepts and which you are expected to know
+(Figure~\ref{fig:found-monosubstituted-benzenes-accepted}). The group \(\mathrm{C_6H_5{-}}\) is called
+\emph{phenyl} (often written Ph), and \(\mathrm{C_6H_5CH_2{-}}\) is \emph{benzyl}.
 
 \begin{figure}[htbp]
 \centering
 \figinput{found_monosubstituted_benzenes_accepted}
-\figcaption{fig:found-monosubstituted-benzenes-accepted}{Monosubstituted benzenes with their accepted common names and (in brackets) systematic names where these differ in form. The group \ce{C6H5-} is called \emph{phenyl}, and \ce{C6H5CH2-} is \emph{benzyl}.}
+\figcaption{fig:found-monosubstituted-benzenes-accepted}{Monosubstituted benzenes with their accepted common names and, in brackets, the systematic names given by NCERT. Each ring is a Kekulé structure with six ring carbons and five ring hydrogens, which are not drawn.}
 \end{figure}
 
 For two substituents, the positions are given either as numbers or by the prefixes \textbf{ortho- (o-,
-1,2)}, \textbf{meta- (m-, 1,3)} and \textbf{para- (p-, 1,4)}. If one substituent gives the compound a
-special name (phenol, aniline, benzoic acid, \ldots), its carbon is C1 and the name is built on it:
-2-nitrophenol, 3-chlorobenzoic acid, 4-methylaniline. Otherwise, substituents are numbered to give the
-lowest set, with ties broken alphabetically.
+1,2)}, \textbf{meta- (m-, 1,3)} and \textbf{para- (p-, 1,4)} (Figure~\ref{fig:found-positional-prefixes-benzene}).
+If one substituent gives the compound a special name (phenol, aniline, benzoic acid, \ldots), its carbon is
+C1 and the name is built on it: 2-nitrophenol, 3-chlorobenzoic acid, 4-methylaniline. Otherwise,
+substituents are numbered to give the lowest set, with ties broken alphabetically.
 
 \begin{figure}[htbp]
 \centering
 \figinput{found_positional_prefixes_benzene}
-\figcaption{fig:found-positional-prefixes-benzene}{Positional prefixes on the benzene ring. With three or more substituents, only numbers are used.}
+\figcaption{fig:found-positional-prefixes-benzene}{Positional prefixes on the benzene ring: \emph{ortho} (adjacent carbons), \emph{meta} (one carbon between) and \emph{para} (opposite). With three or more substituents only numbers are used, and alphabetical order breaks a tie in the locant set.}
 \end{figure}
 
-\begin{beyondbox}{}
+\begin{exbox}{Naming substituted benzenes}\label{ex:found-benzene-names}
+\textbf{(a)} A benzene ring carries --OH, and --Cl and --NO\(_2\) at the positions \emph{ortho} and
+\emph{para} to it. Phenol is the parent, so the OH carbon is C1. Going round the ring towards the Cl gives
+\(\{1,2,4\}\) for OH, Cl, NO\(_2\); the other direction gives \(\{1,4,6\}\). So: \textbf{2-chloro-4-nitrophenol}.
 
+\textbf{(b)} A benzene ring carries --Cl at one carbon and two --NO\(_2\) groups at the positions \emph{ortho}
+and \emph{para} to it. No group gives a special parent name, so all three are prefixes on benzene. The
+candidate sets are found by putting each group at C1 in turn: Cl at C1 gives \(\{1,2,4\}\) (or
+\(\{1,4,6\}\)); the \emph{ortho} NO\(_2\) at C1 gives at best \(\{1,2,5\}\); the \emph{para} NO\(_2\) at C1
+gives at best \(\{1,3,4\}\). The lowest is \(\{1,2,4\}\): \textbf{1-chloro-2,4-dinitrobenzene}. Alphabetical
+order is needed only for a genuine tie in the locant set, as in
+Figure~\ref{fig:found-positional-prefixes-benzene}, where every direction gives \(\{1,3,5\}\).
+\end{exbox}
+
+\begin{beyondbox}{Bridged and spiro rings}
 Bridged and spiro ring systems have their own naming schemes. \emph{Bicyclo{[}2.2.1{]}heptane} (norbornane)
 has seven carbons in two rings sharing two bridgehead atoms; the bracketed numbers count the carbons in each
-of the three bridges between the bridgeheads, largest first. \emph{Spiro{[}4.5{]}decane} has two rings
-meeting at a single carbon, with 4 and 5 carbons in the rings besides the spiro atom. Camphor, used in
-vapour rubs, is a bicyclo{[}2.2.1{]}heptan-2-one.
-
+of the three bridges between the bridgeheads, largest first (\(2 + 2 + 1 + 2\) bridgeheads \(= 7\)).
+\emph{Spiro{[}4.5{]}decane} has two rings meeting at a single carbon, with 4 and 5 carbons in the rings
+besides the spiro atom (\(4 + 5 + 1 = 10\)). Camphor, used in vapour rubs, is
+1,7,7-trimethylbicyclo{[}2.2.1{]}heptan-2-one.
 \end{beyondbox}
 
 \subsection{Putting it together: a naming algorithm}\label{sec:found-putting-together-naming}
 
-Every name in the syllabus, however complex, comes out of the same five decisions taken in the same order:
+Every name in the syllabus, however complex, comes out of the same five decisions taken in the same order
+(Figure~\ref{fig:found-naming-algorithm-last}). The worked example below runs the whole algorithm once.
 
 \begin{figure}[htbp]
 \centering
@@ -633,6 +937,22 @@ Every name in the syllabus, however complex, comes out of the same five decision
 \figcaption{fig:found-naming-algorithm-last}{The naming algorithm. The last step, drawing the structure back from the name, catches most mistakes.}
 \end{figure}
 
+\begin{exbox}{The algorithm from start to finish}\label{ex:found-algorithm}
+\textbf{Name \(\mathrm{HOCH_2{-}CH(CH_3){-}CH{=}CH{-}CHO}\).}
+
+\emph{1. Principal group.} An aldehyde and an alcohol: the aldehyde is senior, so the suffix is \emph{-al}
+and OH becomes \emph{hydroxy-}. \emph{2. Chain.} The chain containing the CHO carbon and the C=C is
+\(\mathrm{OHC{-}CH{=}CH{-}CH(CH_3){-}CH_2OH}\): five carbons (pent). \emph{3. Numbering.} The CHO carbon is
+C1; then C2=C3, C4 carries the methyl, C5 carries the OH. \emph{4. Prefixes.} 5-hydroxy and 4-methyl, in
+alphabetical order (\emph{h} before \emph{m}). \emph{5. Assemble.} \textbf{5-Hydroxy-4-methylpent-2-enal}.
+\emph{Check.} Draw it back: a five-carbon chain, CHO at C1, double bond C2=C3, methyl on C4, OH on C5.
+Formula \(\mathrm{C_6H_{10}O_2}\), DoU \((12 + 2 - 10)/2 = 2\): one C=C and one C=O, as drawn.
+\end{exbox}
+
+Common names survive alongside IUPAC names for the compounds met most often;
+Table~\ref{tab:found-common-names} lists those used in this book.
+
+\begin{tablebox}{Common and IUPAC names of familiar compounds}
 \begin{center}\small
 \begin{tabular}{@{}lll@{}}\toprule
 Common name & Structure & IUPAC name \\
@@ -640,7 +960,7 @@ Common name & Structure & IUPAC name \\
 formaldehyde & \(\mathrm{HCHO}\) & methanal \\
 acetaldehyde & \(\mathrm{CH_3CHO}\) & ethanal \\
 acetone & \(\mathrm{CH_3COCH_3}\) & propanone \\
-methyl ethyl ketone & \(\mathrm{CH_3COCH_2CH_3}\) & butan-2-one \\
+methyl ethyl ketone & \(\mathrm{CH_3COCH_2CH_3}\) & butan-2-one (butanone) \\
 formic acid & \(\mathrm{HCOOH}\) & methanoic acid \\
 acetic acid & \(\mathrm{CH_3COOH}\) & ethanoic acid \\
 isopropyl alcohol & \(\mathrm{(CH_3)_2CHOH}\) & propan-2-ol \\
@@ -654,9 +974,56 @@ acetylene & \(\mathrm{HC{\equiv}CH}\) & ethyne \\
 \bottomrule
 \end{tabular}
 \end{center}
+\label{tab:found-common-names}
+\end{tablebox}
+
+The language is now complete: shapes from hybridisation, structures on paper, families by functional group,
+and a unique name for every structure. The summary below collects it, and every later chapter will use it
+without comment.
 
 \section{Summary}\label{sec:found-summary}
-% TODO(upgrade): write the summary
+
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Why carbon:} four valence electrons shared in four covalent bonds (ions \(\mathrm{C^{4\pm}}\) cost
+far too much); middling electronegativity (2.5), so C--H bonds are nearly nonpolar; strong C--C bonds
+(\(348\ \mathrm{kJ\,mol^{-1}}\)) with no lone-pair repulsion, hence catenation; small size, hence π bonds to C,
+N and O; and many isomers per formula.
+\item \textbf{Hybridisation:} count groups (bonded atoms + lone pairs; a multiple bond is one group): 4 →
+sp\(^3\), tetrahedral, \(109.5^\circ\); 3 → sp\(^2\), trigonal planar, \(120^\circ\), one \(p\) orbital
+left; 2 → sp, linear, \(180^\circ\), two \(p\) orbitals left. \(s\)-character 25, 33, 50\%: more
+\(s\)-character gives shorter bonds and a more electronegative carbon.
+\item \textbf{σ and π bonds:} σ by head-on overlap, free rotation; π by sideways overlap of parallel \(p\)
+orbitals, weaker (about \(266\ \mathrm{kJ\,mol^{-1}}\) for C=C), exposed, and blocks rotation. Single = σ;
+double = σ + π; triple = σ + 2π. Acyclic molecules have (atoms \(-\) 1) σ bonds.
+\item \textbf{Drawing molecules:} complete (Lewis) formula, condensed formula, bond-line formula (every
+vertex and line end a carbon, H on carbon implied by \(4 - {}\)bonds drawn) and wedge--dash formula (wedge
+towards you, hash away).
+\item \textbf{Classification:} acyclic (aliphatic) or cyclic; cyclic rings homocyclic or heterocyclic, each
+alicyclic or aromatic. Functional groups decide chemistry; a homologous series differs by
+\(\mathrm{CH_2}\) (14 u), shares a general formula and chemistry, and shows a steady trend in physical
+properties.
+\item \textbf{Degrees and unsaturation:} 1°, 2°, 3°, 4° carbons by the number of carbons attached (amines by
+the carbons on N); \(\text{DoU} = (2C + 2 + N - H - X)/2\) counts rings + π bonds; O and S are ignored.
+\item \textbf{Naming:} longest chain (containing the principal group and, by the NCERT rule, the most multiple
+bonds); lowest locants first to the principal group, then to the multiple bonds as a set (double bond lower
+only in a tie), then to prefixes, compared at the first point of difference; prefixes in alphabetical order
+(ignore di-, tri-, \emph{sec}-, \emph{tert}-; count iso, neo); seniority acid \(>\) sulphonic acid \(>\) ester
+\(>\) acid halide \(>\) amide \(>\) nitrile \(>\) aldehyde \(>\) ketone \(>\) alcohol \(>\) amine; halo, nitro,
+alkoxy always prefixes.
+\item \textbf{Rings and benzene:} cyclo-, the suffix-bearing carbon is C1; -carbaldehyde and -carboxylic acid
+when the carbon is outside the ring; benzene derivatives keep common parents (phenol, aniline, toluene,
+benzoic acid), \emph{o-}/\emph{m-}/\emph{p-} for two substituents only.
+\end{itemize}
+
+\smallskip\noindent\textbf{What to carry forward.} Every later chapter speaks the language built here.
+\chref{ch:isomerism} starts from the observation that one molecular formula can be drawn in several ways and
+uses the wedge--dash drawings, σ-bond rotation and π-bond rigidity of this chapter to explain conformations,
+\emph{cis}--\emph{trans} isomers and chirality. \chref{ch:electronic} builds on electronegativity,
+hybridisation and π bonds to explain the inductive and resonance effects, the stability of 1°, 2° and 3°
+carbocations and the acidity of ethyne. \chref{ch:purification} turns the degree of unsaturation and the
+molecular formula into tools for finding a structure. From \chref{ch:hydrocarbons} onwards each chapter is
+organised by functional group and opens with the IUPAC names of its compounds, so the naming rules of this
+chapter are used on almost every page of the volume.
 
 \section{Problem Types}\label{sec:found-problem-types}
 
@@ -664,45 +1031,60 @@ acetylene & \(\mathrm{HC{\equiv}CH}\) & ethyne \\
 
 \begin{archetype}{Hybridisation of an atom in a molecule}\label{arch:found-1}
 
-\method Count the groups (bonded atoms plus lone pairs) around the atom: 4 → sp\(^3\), 3 → sp\(^2\), 2 → sp.
-Double and triple bonds count as \emph{one} group each. For N and O, include lone pairs; for a carbocation
-or radical carbon with three groups, the answer is sp\(^2\).
+\tell The question names a molecule (often as a condensed formula) and asks for the hybridisation of one or
+all of its atoms, or which compound contains a given set of hybridisations.
+
+\method Draw the atom with all its bonds and lone pairs. Count the groups (bonded atoms plus lone pairs)
+around the atom: 4 → sp\(^3\), 3 → sp\(^2\), 2 → sp. Double and triple bonds count as \emph{one} group each.
+For N and O, include lone pairs; for a carbocation or radical carbon with three groups, the answer is
+sp\(^2\). If a lone pair is next to a π bond, it is usually delocalised and the atom becomes sp\(^2\).
+
+\trap Counting bonds instead of groups (the central carbon of \(\mathrm{C{=}C{=}C}\) is sp, not sp\(^2\)), and
+forgetting the lone pair on N or O.
 
 \prob{NEET}\label{prob:found-1-1} The hybridisation of the carbon atoms in
-\(\mathrm{CH_3{-}CH{=}CH{-}C{\equiv}N}\), from left to right, is? \sol \(\mathrm{CH_3}\): 4 groups,
-sp\(^3\). Each CH of the double bond: 3 groups, sp\(^2\). The nitrile carbon: 2 groups (C and N), sp.
-Answer: sp\(^3\), sp\(^2\), sp\(^2\), sp.
+\(\mathrm{CH_3{-}CH{=}CH{-}C{\equiv}N}\), from left to right, is: (a) sp\(^3\), sp\(^2\), sp\(^2\), sp
+(b) sp\(^3\), sp\(^2\), sp, sp (c) sp\(^3\), sp\(^2\), sp\(^2\), sp\(^2\) (d) sp\(^2\), sp\(^2\), sp\(^2\), sp.
+\sol (a). \(\mathrm{CH_3}\): 4 groups, sp\(^3\). Each CH of the double bond: 3 groups, sp\(^2\). The nitrile
+carbon: 2 groups (C and N), sp.
 
-\prob{JEE Main}\label{prob:found-1-2} In acetonitrile, \(\mathrm{CH_3CN}\), what is the hybridisation of
-nitrogen? \sol N has the triple bond (one group) and one lone pair: two groups, sp.
+\prob{JEE Main}\label{prob:found-1-2} In acetonitrile (ethanenitrile), \(\mathrm{CH_3CN}\), what is the
+hybridisation of nitrogen? \sol N has the triple bond (one group) and one lone pair: two groups, sp.
 
 \prob{JEE Main}\label{prob:found-1-3} Which compound contains carbon atoms in all three hybridisation
 states: (a) \(\mathrm{CH_2{=}CH{-}CH{=}CH_2}\) (b) \(\mathrm{CH_3{-}CH{=}C{=}CH_2}\) (c)
-\(\mathrm{HC{\equiv}C{-}C{\equiv}CH}\) (d) \(\mathrm{CH_3{-}CH_2{-}CH_3}\)? \sol In (b) the
+\(\mathrm{HC{\equiv}C{-}C{\equiv}CH}\) (d) \(\mathrm{CH_3{-}CH_2{-}CH_3}\)? \sol (b). The
 \(\mathrm{CH_3}\) is sp\(^3\), the \(\mathrm{CH}\) and \(\mathrm{CH_2}\) at the ends of the cumulated diene
-are sp\(^2\), and the central \(\mathrm{C}\) of \(\mathrm{C{=}C{=}C}\) is sp. Answer (b).
+are sp\(^2\), and the central \(\mathrm{C}\) of \(\mathrm{C{=}C{=}C}\) is sp. (a) is all sp\(^2\), (c) all sp,
+(d) all sp\(^3\).
 
 \prob{JEE Advanced}\label{prob:found-1-4} State the hybridisation of the carbon and nitrogen atoms in the
 amide group of \(\mathrm{CH_3CONH_2}\), and explain why the C--N bond is shorter than a normal C--N single
 bond. \sol The carbonyl carbon is sp\(^2\) (three groups). Counting groups alone would make N sp\(^3\), but
 its lone pair is delocalised into the C=O (resonance, \chref{ch:electronic}), so N adopts sp\(^2\) to keep
 the lone pair in a \(p\) orbital parallel to the π system. The C--N bond gains partial double-bond
-character, which shortens it.
+character, which shortens it, and the amide group is planar.
 
 \end{archetype}
 
 \begin{archetype}{Counting σ and π bonds}\label{arch:found-2}
 
-\method Every bond contains exactly one σ bond. Each double bond adds one π, each triple bond adds two.
-Count C--H bonds separately using the formula; for rings, draw the structure first. Benzene
-\(\mathrm{C_6H_6}\) has 12 σ and 3 π bonds.
+\tell The question gives a formula or a name and asks for the number of σ bonds, π bonds, or both.
 
-\prob{NEET}\label{prob:found-2-1} Number of σ and π bonds in \(\mathrm{CH_2{=}C{=}CH_2}\)? \sol C--H: 4 σ.
-C=C: 2 double bonds = 2σ + 2π. Total 6 σ, 2 π.
+\method Every bond contains exactly one σ bond. Each double bond adds one π, each triple bond adds two.
+Count C--H bonds separately using the formula; for rings, draw the structure first. Check: an acyclic
+molecule has (atoms \(- 1\)) σ bonds, and each ring adds one more. Benzene \(\mathrm{C_6H_6}\) has 12 σ and
+3 π bonds.
+
+\trap Forgetting the C--H bonds (which are all σ), or counting a triple bond as three π bonds.
+
+\prob{NEET}\label{prob:found-2-1} The numbers of σ and π bonds in allene, \(\mathrm{CH_2{=}C{=}CH_2}\), are:
+(a) 6, 2 (b) 4, 2 (c) 6, 4 (d) 8, 2. \sol (a). C--H: 4 σ. Two C=C double bonds: 2σ + 2π. Total 6 σ, 2 π
+(check: 7 atoms, acyclic, \(7 - 1 = 6\) σ).
 
 \prob{JEE Main}\label{prob:found-2-2} Number of σ bonds in naphthalene, \(\mathrm{C_{10}H_8}\)? \sol C--H:
 8. C--C: naphthalene has 11 carbon--carbon bonds (two fused rings share one bond: \(6 + 6 - 1\)). Total
-\(8 + 11 = 19\) σ bonds; 5 π bonds.
+\(8 + 11 = 19\) σ bonds; 5 π bonds. Check: 18 atoms and 2 rings give \(18 - 1 + 2 = 19\).
 
 \prob{JEE Main}\label{prob:found-2-3} In tetracyanoethene, \(\mathrm{(NC)_2C{=}C(CN)_2}\), find the numbers
 of σ and π bonds. \sol C=C: 1σ + 1π. Four C--CN single bonds: 4σ. Four C\(\equiv\)N: 4σ + 8π. Total 9 σ and
@@ -711,36 +1093,46 @@ of σ and π bonds. \sol C=C: 1σ + 1π. Four C--CN single bonds: 4σ. Four C\(\
 \prob{JEE Advanced}\label{prob:found-2-4} A hydrocarbon \(\mathrm{C_5H_6}\) is open-chain with no rings and
 contains one triple bond. How many π bonds does it have, and how many σ bonds? \sol Degree of unsaturation
 (Section~\ref{sec:found-counting-rings-bonds}) \(= (2\cdot5 + 2 - 6)/2 = 3\), and with no rings all three
-are π bonds: one triple bond (2π) plus one double bond (1π),
-e.g.~\(\mathrm{CH_2{=}CH{-}CH_2{-}C{\equiv}CH}\). σ bonds \(=\) atoms \(- 1\) for an acyclic molecule
+are π bonds: one triple bond (2π) plus one double bond (1π), for example
+\(\mathrm{CH_2{=}CH{-}CH_2{-}C{\equiv}CH}\). σ bonds \(=\) atoms \(- 1\) for an acyclic molecule
 \(= 11 - 1 = 10\).
 
 \end{archetype}
 
 \begin{archetype}{\texorpdfstring{Bond length, bond strength and $s$-character}{Bond length, bond strength and s-character}}\label{arch:found-3}
 
-\method Higher \(s\)-character means shorter, stronger bonds and a more electronegative carbon. Bond order
-beats hybridisation: C\(\equiv\)C \textless{} C=C \textless{} C--C in length. For C--H bonds, order by the
-hybridisation of carbon: sp \textless{} sp\(^2\) \textless{} sp\(^3\) in length.
+\tell The question asks you to order bond lengths, bond strengths, the electronegativity of carbon or the
+acidity of a C--H bond across sp\(^3\), sp\(^2\) and sp carbons.
 
-\prob{NEET}\label{prob:found-3-1} Arrange in increasing order of C--C bond length: ethane, ethene, ethyne,
-benzene. \sol Ethyne (120 pm) \textless{} ethene (134 pm) \textless{} benzene (139 pm, bond order 1.5)
-\textless{} ethane (154 pm).
+\method Higher \(s\)-character means shorter, stronger bonds and a more electronegative carbon. Bond order
+beats hybridisation: C\(\equiv\)C \textless{} C=C \textless{} C--C in length. For C--H bonds, and for single
+bonds between carbons of different hybridisation, order by \(s\)-character: sp \textless{} sp\(^2\)
+\textless{} sp\(^3\) in length.
+
+\trap Confusing ``more electronegative carbon'' with ``more electron-rich bond''; the sp carbon holds its
+electrons tightest, which is exactly why its C--H proton is the most acidic.
+
+\prob{NEET}\label{prob:found-3-1} The increasing order of C--C bond length in ethane, ethene, ethyne and
+benzene is: (a) ethyne \textless{} ethene \textless{} benzene \textless{} ethane (b) ethene \textless{}
+ethyne \textless{} benzene \textless{} ethane (c) ethyne \textless{} benzene \textless{} ethene \textless{}
+ethane (d) ethane \textless{} benzene \textless{} ethene \textless{} ethyne. \sol (a). Ethyne (120 pm)
+\textless{} ethene (134 pm) \textless{} benzene (139 pm, bond order 1.5) \textless{} ethane (154 pm).
 
 \prob{JEE Main}\label{prob:found-3-2} Which C--H bond is shortest: in \(\mathrm{CH_4}\), \(\mathrm{C_2H_4}\)
-or \(\mathrm{C_2H_2}\)? \sol In \(\mathrm{C_2H_2}\), where the carbon is sp (50\% \(s\)-character).
+or \(\mathrm{C_2H_2}\)? \sol In \(\mathrm{C_2H_2}\) (106 pm), where the carbon is sp (50\% \(s\)-character).
 
-\prob{JEE Main}\label{prob:found-3-3} In propyne, \(\mathrm{CH_3{-}C{\equiv}CH}\), the C2--C3 single bond
-(146 pm) is shorter than the C--C bond of ethane (154 pm). Explain. \sol It joins an sp\(^3\) carbon to an
-sp carbon. The sp hybrid has 50\% \(s\)-character, so its σ bond is shorter than one between two sp\(^3\)
+\prob{JEE Main}\label{prob:found-3-3} In propyne, \(\mathrm{HC{\equiv}C{-}CH_3}\), the C2--C3 single bond
+(146 pm) is shorter than the C--C bond of ethane (154 pm). Explain. \sol It joins an sp carbon to an sp\(^3\)
+carbon. The sp hybrid has 50\% \(s\)-character, so its σ bond is shorter than one between two sp\(^3\)
 hybrids (25\% each).
 
 \prob{JEE Advanced}\label{prob:found-3-4} Arrange the following in decreasing electronegativity of the
 carbon atom marked: \(\mathrm{H_3\underline{C}{-}CH_3}\), \(\mathrm{H_2\underline{C}{=}CH_2}\),
 \(\mathrm{H\underline{C}{\equiv}CH}\), and predict the order of acidity of the attached hydrogen. \sol
 Electronegativity: sp \textgreater{} sp\(^2\) \textgreater{} sp\(^3\). The more electronegative carbon
-better stabilises the carbanion left after losing \(\mathrm{H^+}\), so acidity follows the same order:
-ethyne \textgreater{} ethene \textgreater{} ethane.
+better stabilises the carbanion left after losing \(\mathrm{H^+}\) (its lone pair sits in an orbital with
+more \(s\)-character, closer to the nucleus), so acidity follows the same order: ethyne (p\(K_a\) 25)
+\textgreater{} ethene (44) \textgreater{} ethane (about 50).
 
 \end{archetype}
 
@@ -748,30 +1140,45 @@ ethyne \textgreater{} ethene \textgreater{} ethane.
 
 \begin{archetype}{Reading bond-line formulae}\label{arch:found-4}
 
+\tell A skeletal (bond-line) structure is drawn or described, and the question asks for the molecular
+formula, the number of hydrogens, or the condensed formula.
+
 \method Every vertex and line end is a carbon. Hydrogens on carbon \(= 4 -\) (number of bonds drawn,
 counting a double bond as two). Count heteroatoms and the hydrogens drawn on them. Cross-check with the DoU.
 
-\prob{NEET}\label{prob:found-4-1} Molecular formula of the compound whose bond-line structure is a
-five-membered ring with one double bond (cyclopentene)? \sol 5 carbons; the two sp\(^2\) carbons carry 1 H
-each, the three sp\(^3\) carbons 2 H each: \(\mathrm{C_5H_8}\). Check: DoU \(=(10+2-8)/2=2\) (one ring, one
-π).
+\trap Missing the carbon at a line end, or forgetting that a vertex bearing a double bond has fewer
+hydrogens.
+
+\prob{NEET}\label{prob:found-4-1} The molecular formula of cyclopentene, whose bond-line structure is a
+five-membered ring with one double bond, is: (a) \(\mathrm{C_5H_{10}}\) (b) \(\mathrm{C_5H_8}\) (c)
+\(\mathrm{C_5H_6}\) (d) \(\mathrm{C_5H_{12}}\). \sol (b). 5 carbons; the two sp\(^2\) carbons carry 1 H each,
+the three sp\(^3\) carbons 2 H each: \(\mathrm{C_5H_8}\). Check: DoU \(=(10+2-8)/2=2\) (one ring, one π).
 
 \prob{JEE Main}\label{prob:found-4-2} How many hydrogen atoms are in the molecule below?
-\[\chemfig{-[:30]-[:-30](-[:-90])-[:30]-[:-30]OH}\] \sol Carbons: 5. C1 has 3 H, C2 has 2, C3 (branch point,
-three C bonds) has 1, the branch methyl has 3, C4 (bonded to C3 and O) has 2. Total C--H \(= 11\), plus the
-O--H: 12 H. The compound is 2-methylbutan-1-ol, \(\mathrm{C_5H_{12}O}\).
+\[\chemfig{-[:30]-[:-30](-[:-90])-[:30]-[:-30]OH}\] \sol Carbons: 5. Counting from the left: C1 has 3 H, C2
+has 2, C3 (branch point, three C bonds) has 1, the branch methyl has 3, C4 (bonded to C3 and O) has 2. Total
+C--H \(= 11\), plus the O--H: 12 H. The compound is 2-methylbutan-1-ol (numbered from the OH end),
+\(\mathrm{C_5H_{12}O}\).
 
-\prob{JEE Main}\label{prob:found-4-3} Write the condensed formula of the skeletal structure of
-3-methylbut-1-ene, a chain of four carbons with a terminal double bond and a methyl branch on C3. \sol
-\(\mathrm{CH_2{=}CH{-}CH(CH_3){-}CH_3}\), i.e.~\(\mathrm{C_5H_{10}}\).
+\prob{JEE Main}\label{prob:found-4-3} Write the condensed formula and the molecular formula of the compound
+below, and name it. \[\chemfig{[:30]=[:-30]-[:30](-[:90])-[:-30]}\] \sol Five carbons: a terminal C=C
+(C1=C2), then C3 carrying a methyl branch, then C4. Condensed formula \(\mathrm{CH_2{=}CH{-}CH(CH_3){-}CH_3}\),
+that is, \(\mathrm{C_5H_{10}}\) (DoU 1); name \textbf{3-methylbut-1-ene}.
 
 \end{archetype}
 
 \begin{archetype}{Identifying functional groups}\label{arch:found-5}
 
-\method Scan the structure for heteroatoms and multiple bonds. A C=O with H on the carbon is an aldehyde;
-with two carbons, a ketone; with OH, a carboxylic acid; with OR, an ester; with N, an amide. An O between
-two carbons with no C=O is an ether. An OH on a benzene ring is a phenol, not an alcohol.
+\tell A structure (often a drug or natural product) is given and the question asks which functional groups
+are present, or which class a compound belongs to.
+
+\method Scan the structure for heteroatoms and multiple bonds, and look at what each is attached to. A C=O
+with H on the carbon is an aldehyde; with two carbons, a ketone; with OH, a carboxylic acid; with OR, an
+ester; with N, an amide. An O between two carbons with no C=O is an ether. An OH on a benzene ring is a
+phenol, not an alcohol.
+
+\trap Calling an ester ``a ketone and an ether'' or an acid ``a ketone and an alcohol'': the C=O and the atom
+on it form one group.
 
 \prob{NEET}\label{prob:found-5-1} Name the functional groups in aspirin, \(\mathrm{C_6H_4(OCOCH_3)(COOH)}\)
 (a benzene ring bearing --COOH and --OCOCH\(_3\) on adjacent carbons). \sol Carboxylic acid (--COOH) and
@@ -780,7 +1187,7 @@ ester (--O--CO--CH\(_3\), an ethanoate ester of a phenol), on an aromatic ring.
 \prob{NEET}\label{prob:found-5-2} The functional group common to all members of a homologous series is
 responsible for (a) their identical physical properties (b) their similar chemical properties (c) their
 identical molar masses (d) none of these. \sol (b). Physical properties change gradually with chain length;
-molar masses differ by 14 u.
+molar masses differ by 14 u per \(\mathrm{CH_2}\).
 
 \prob{JEE Main}\label{prob:found-5-3} Which functional groups are present in paracetamol,
 \(\mathrm{HO{-}C_6H_4{-}NHCOCH_3}\) (\emph{para})? \sol A phenolic --OH and a secondary amide (--NH--CO--),
@@ -790,42 +1197,55 @@ on a benzene ring.
 
 \begin{archetype}{Degrees of carbon and hydrogen}\label{arch:found-6}
 
+\tell The question asks for the numbers of 1°, 2°, 3°, 4° carbons or hydrogens, or asks you to classify an
+alcohol or haloalkane.
+
 \method For each carbon, count the carbons bonded to it (1 → 1°, 2 → 2°, 3 → 3°, 4 → 4°). Hydrogens inherit
-the label. For alcohols and haloalkanes, classify the carbon bearing the group.
+the label. For alcohols and haloalkanes, classify the carbon bearing the group. Check: the hydrogens of all
+classes add up to the H count of the formula.
+
+\trap Classifying the molecule by its branching instead of classifying the carbon that carries the group.
 
 \prob{NEET}\label{prob:found-6-1} In \(\mathrm{(CH_3)_2CH{-}CH_2{-}C(CH_3)_3}\), count the 1°, 2°, 3° and 4°
 carbons. \sol Five \(\mathrm{CH_3}\) (1°), one \(\mathrm{CH_2}\) (2°), one \(\mathrm{CH}\) (3°), one
-quaternary C (4°). This is 2,2,4-trimethylpentane.
+quaternary C (4°). This is 2,2,4-trimethylpentane (Figure~\ref{fig:found-degrees-carbon-2}).
 
 \prob{JEE Main}\label{prob:found-6-2} The number of secondary hydrogens in 2,2-dimethylbutane is? \sol
 \(\mathrm{(CH_3)_3C{-}CH_2{-}CH_3}\): only C3 is secondary, carrying 2 H. Answer: 2.
 
 \prob{JEE Main}\label{prob:found-6-3} Classify the alcohols: (i) \(\mathrm{(CH_3)_3COH}\) (ii)
 \(\mathrm{CH_3CH(OH)CH_2CH_3}\) (iii) \(\mathrm{(CH_3)_2CHCH_2OH}\). \sol (i) tertiary, (ii) secondary,
-(iii) primary --- the --OH carbon in (iii) is bonded to only one carbon, even though the molecule is
+(iii) primary: the --OH carbon in (iii) is bonded to only one carbon, even though the molecule is
 branched.
 
 \end{archetype}
 
 \begin{archetype}{Degree of unsaturation}\label{arch:found-7}
 
-\method DoU \(= (2C + 2 + N - H - X)/2\). Ignore O and S. DoU \(=\) rings \(+\) π bonds (a triple bond
-counts 2). Use it to decide between rings and multiple bonds and to spot aromatic rings (DoU \(\ge 4\)).
+\tell A molecular formula is given and the question asks how many rings and π bonds the compound has, or
+whether a proposed structure fits the formula.
 
-\prob{NEET}\label{prob:found-7-1} DoU of \(\mathrm{C_4H_6}\)? \sol \((8+2-6)/2=2\). Possible: one triple
-bond, two double bonds, or one ring + one double bond.
+\method DoU \(= (2C + 2 + N - H - X)/2\). Ignore O and S. DoU \(=\) rings \(+\) π bonds (a triple bond
+counts 2). Use it to decide between rings and multiple bonds (hydrogenation removes π bonds only) and to spot
+aromatic rings (DoU \(\ge 4\)).
+
+\trap Subtracting oxygen, adding rather than subtracting halogens, or counting a triple bond as 1.
+
+\prob{NEET}\label{prob:found-7-1} The degree of unsaturation of \(\mathrm{C_4H_6}\) is: (a) 1 (b) 2 (c) 3
+(d) 4. \sol (b). \((8+2-6)/2=2\). Possible structures: one triple bond, two double bonds, or one ring + one
+double bond.
 
 \prob{JEE Main}\label{prob:found-7-2} DoU of nicotine, \(\mathrm{C_{10}H_{14}N_2}\)? \sol
 \((20+2+2-14)/2 = 5\) (a pyridine ring: 1 ring + 3 π; plus a saturated five-membered ring: 1).
 
 \prob{JEE Main}\label{prob:found-7-3} A compound \(\mathrm{C_7H_8O}\) contains a benzene ring. How many
 other rings or π bonds can it have? \sol DoU \(=(14+2-8)/2=4\), all used by the benzene ring. So none: it is
-a cresol, benzyl alcohol or anisole.
+a cresol (methylphenol), benzyl alcohol (phenylmethanol) or anisole (methoxybenzene).
 
 \prob{JEE Advanced}\label{prob:found-7-4} A hydrocarbon \(\mathrm{C_6H_{10}}\) takes up one mole of
 \(\mathrm{H_2}\) on catalytic hydrogenation. How many rings does it contain? \sol DoU \(= (12+2-10)/2 = 2\).
 Hydrogenation saturates one π bond (one mole of \(\mathrm{H_2}\) per π bond), so there is one π bond and
-therefore one ring: e.g.~cyclohexene.
+therefore one ring: for example, cyclohexene.
 
 \end{archetype}
 
@@ -833,8 +1253,14 @@ therefore one ring: e.g.~cyclohexene.
 
 \begin{archetype}{Naming alkanes and branched chains}\label{arch:found-8}
 
+\tell A condensed or skeletal formula of an alkane is given, or an incorrect name, and the question asks for
+the correct IUPAC name.
+
 \method Longest chain (more substituents if tied) → lowest locant set (first point of difference) →
-alphabetical order (ignore di-, tri-, sec-, tert-; count iso, neo) → ties broken alphabetically.
+alphabetical order (ignore di-, tri-, \emph{sec}-, \emph{tert}-; count iso, neo) → ties broken
+alphabetically.
+
+\trap Taking the chain as written horizontally, and alphabetising ``dimethyl'' under \emph{d}.
 
 \prob{NEET}\label{prob:found-8-1} IUPAC name of \(\mathrm{(CH_3)_2CHCH_2CH(CH_3)CH_2CH_3}\)? \sol Six-carbon
 chain; numbering from the left gives \(\{2,4\}\), from the right \(\{3,5\}\). \textbf{2,4-Dimethylhexane.}
@@ -860,11 +1286,18 @@ The longest chain runs through the ethyl group: \(\mathrm{CH_3CH_2CH(CH_3)CH_2CH
 
 \begin{archetype}{The principal group and the seniority order}\label{arch:found-9}
 
+\tell A compound with two or more functional groups is given and the question asks for its IUPAC name, or
+which group is named as the suffix.
+
 \method Identify all groups; the most senior becomes the suffix (acid \textgreater{} sulphonic acid
 \textgreater{} ester \textgreater{} acid halide \textgreater{} amide \textgreater{} nitrile \textgreater{}
-aldehyde \textgreater{} ketone \textgreater{} alcohol \textgreater{} amine \textgreater{} alkene
-\textgreater{} alkyne). Halo, nitro and alkoxy are always prefixes. Carbon-containing suffix groups (--COOH,
---CHO, --CN) are C1.
+aldehyde \textgreater{} ketone \textgreater{} alcohol \textgreater{} amine); all others are prefixes. C=C and
+C\(\equiv\)C are never principal groups but are numbered next. Halo, nitro and alkoxy are always prefixes.
+Carbon-containing suffix groups (--COOH, --CHO, --CN) are C1; a --CHO carbon inside the chain that is not
+principal is \emph{oxo}.
+
+\trap Giving the lowest locant to a substituent instead of the principal group, or counting the carbon of a
+cyano or formyl prefix in the chain.
 
 \prob{NEET}\label{prob:found-9-1} IUPAC name of \(\mathrm{CH_3CH(OH)CH_2CHO}\)? \sol Aldehyde outranks
 alcohol; CHO is C1, OH on C3: \textbf{3-hydroxybutanal.}
@@ -879,15 +1312,23 @@ amine: \textbf{2-aminoethan-1-ol} (2-aminoethanol).
 group on oxygen is named first, then the acid part with \emph{-oate}: \textbf{methyl propanoate.}
 
 \prob{JEE Advanced}\label{prob:found-9-5} IUPAC name of \(\mathrm{OHC{-}CH_2{-}CH(CN){-}CH_2{-}COOH}\)? \sol
-Acid principal (C1); chain \(\mathrm{C1}\) (COOH), C2, C3 (bearing CN), C4, C5 (CHO, counted in the chain as
-an aldehyde carbon, so it is named \emph{oxo} on C5). Name: \textbf{3-cyano-5-oxopentanoic acid.}
+Acid principal (C1). The longest chain containing it runs C1 (COOH), C2, C3 (bearing CN), C4, C5 (the CHO
+carbon, five carbons in all; the route through the CN carbon has only four). The CHO carbon is in the chain
+but is not principal, so it is named \emph{oxo} on C5, and CN is \emph{cyano} on C3. Name:
+\textbf{3-cyano-5-oxopentanoic acid.}
 
 \end{archetype}
 
 \begin{archetype}{Locants for alkenes and alkynes}\label{arch:found-10}
 
+\tell The structure contains C=C, C\(\equiv\)C or both (with or without a principal group) and the question
+asks for the name or for the correct locants.
+
 \method Lowest locants to the multiple bonds \emph{as a set}; only if tied does the double bond get the
 lower number. Write \emph{-en-} before \emph{-yne}. With a principal group, it gets the lowest locant first.
+
+\trap Giving the triple bond the lower number by default, or giving the multiple bond priority over a
+principal group.
 
 \prob{NEET}\label{prob:found-10-1} IUPAC name of \(\mathrm{CH_2{=}CH{-}C{\equiv}CH}\)? \sol Both directions
 give \(\{1,3\}\); double bond lower: \textbf{but-1-en-3-yne.}
@@ -905,9 +1346,14 @@ the double bond the lowest locant: \(\mathrm{CH_2{=}C(CH_3)CH_2CH_3}\) is \textb
 
 \begin{archetype}{Rings and benzene derivatives}\label{arch:found-11}
 
+\tell A cyclic or aromatic compound is given by a description, a common name or a formula, and the question
+asks for its IUPAC name.
+
 \method For rings, the carbon carrying the principal group is C1; then lowest locants. For benzene, use the
 parent name (phenol, aniline, benzoic acid, \ldots) with its group at C1; otherwise lowest locants, ties
-alphabetical. o/m/p only for two substituents.
+alphabetical. Use \emph{o}/\emph{m}/\emph{p} only for two substituents.
+
+\trap Numbering a substituted phenol or aniline so that a substituent rather than the parent group gets C1.
 
 \prob{NEET}\label{prob:found-11-1} IUPAC name of \emph{o}-cresol (a methyl group \emph{ortho} to --OH on
 benzene)? \sol \textbf{2-Methylphenol.}
@@ -915,8 +1361,9 @@ benzene)? \sol \textbf{2-Methylphenol.}
 \prob{JEE Main}\label{prob:found-11-2} IUPAC name of picric acid (three nitro groups at 2, 4 and 6 relative
 to --OH)? \sol \textbf{2,4,6-Trinitrophenol.}
 
-\prob{JEE Main}\label{prob:found-11-3} IUPAC name of \(\mathrm{C_6H_5COCH_3}\)? \sol
-\textbf{1-Phenylethan-1-one} (acetophenone).
+\prob{JEE Main}\label{prob:found-11-3} IUPAC name of \(\mathrm{C_6H_5COCH_3}\)? \sol A ketone whose
+principal chain is the two-carbon \(\mathrm{CO{-}CH_3}\) unit, with a phenyl group on the carbonyl carbon:
+\textbf{1-phenylethan-1-one} (acetophenone).
 
 \prob{JEE Main}\label{prob:found-11-4} IUPAC name of a cyclohexane ring bearing --OH and a methyl group on
 adjacent carbons? \sol OH carbon is C1: \textbf{2-methylcyclohexan-1-ol.}
@@ -925,13 +1372,18 @@ adjacent carbons? \sol OH carbon is C1: \textbf{2-methylcyclohexan-1-ol.}
 
 \begin{archetype}{Structure from name, and spotting incorrect names}\label{arch:found-12}
 
+\tell A name is given (to draw, or to judge), or several candidate names are offered for one structure.
+
 \method Draw the parent chain, number it, attach groups, fill in hydrogens. Then re-name your drawing using
 the algorithm. A name is wrong if it misses the longest chain, uses higher locants than necessary, breaks
 alphabetical order, or puts a senior group in a prefix.
 
+\trap Accepting a name because it can be drawn: ``4-methylpentane'' describes a real molecule but is not
+its name.
+
 \prob{NEET}\label{prob:found-12-1} Which name is correct for \(\mathrm{CH_3CH(CH_3)CH_2CH_2CH_3}\): (a)
-4-methylpentane (b) 2-methylpentane (c) isohexane only (d) 1,1-dimethylbutane? \sol (b). (a) uses the higher
-locant and (d) misses the longest chain.
+4-methylpentane (b) 2-methylpentane (c) 2-propylpropane (d) 1,1-dimethylbutane? \sol (b). (a) uses the
+higher locant; (c) and (d) miss the five-carbon chain.
 
 \prob{JEE Main}\label{prob:found-12-2} Draw 4-ethyl-3-methylhept-2-ene and give its molecular formula. \sol
 \(\mathrm{CH_3{-}CH{=}C(CH_3){-}CH(C_2H_5){-}CH_2CH_2CH_3}\). Carbons: \(7 + 1 + 2 = 10\); DoU 1, so
@@ -949,8 +1401,8 @@ correct under the convention used in CBSE and JEE, and which under the 2013 IUPA
 convention the principal chain must contain the double bond, and among such chains the longest is chosen.
 Chains through C=C: via the propyl group, 5 carbons; via the ethyl group, 4 carbons. So (a)
 \textbf{2-ethylpent-1-ene} is correct and (c) chose the shorter chain. The 2013 rules take the longest chain
-\emph{regardless of the double bond} --- six carbons, from the ethyl end to the propyl end --- and express
-the \(\mathrm{{=}CH_2}\) as a prefix, giving (b) 3-methylidenehexane. In the examination, write (a).
+\emph{regardless of the double bond} (six carbons, from the ethyl end to the propyl end) and express the
+\(\mathrm{{=}CH_2}\) as a prefix, giving (b) 3-methylidenehexane. In the examination, write (a).
 
 \end{archetype}
 
@@ -964,10 +1416,16 @@ the \(\mathrm{{=}CH_2}\) as a prefix, giving (b) 3-methylidenehexane. In the exa
 \item
   How many σ and π bonds are there in benzonitrile, \(\mathrm{C_6H_5CN}\)?
 \item
+  Classify each compound as acyclic, alicyclic, aromatic (benzenoid) or heterocyclic (and say whether the
+  heterocycle is aromatic): cyclopentane, toluene, pyridine, tetrahydrofuran, butane.
+\item
+  Give the molecular formula of 2,2-dimethylpropane and classify each of its carbons and hydrogens.
+\item
   Calculate the degree of unsaturation of \(\mathrm{C_8H_8}\) and suggest one structure containing a benzene
   ring.
 \item
-  Give the molecular formula of 2,2-dimethylpropane and classify each of its carbons.
+  Draw the bond-line formula of \(\mathrm{(CH_3)_3CCH_2OH}\), give its IUPAC name and say whether it is a
+  primary, secondary or tertiary alcohol.
 \item
   Write the IUPAC name of \(\mathrm{CH_3CH_2CH(Br)CH(CH_3)_2}\).
 \item
@@ -975,8 +1433,12 @@ the \(\mathrm{{=}CH_2}\) as a prefix, giving (b) 3-methylidenehexane. In the exa
 \item
   Write the IUPAC name of \(\mathrm{CH_3CH_2OCH_2CH_2CH_3}\).
 \item
-  Write the IUPAC name of 4-hydroxybenzoic acid's methyl ester, \(\mathrm{HO{-}C_6H_4{-}COOCH_3}\)
-  (\emph{para}).
+  Write the IUPAC name of \(\mathrm{CH_3CH{=}CHCH_2CHO}\).
+\item
+  Write the IUPAC name of \(\mathrm{HO{-}C_6H_4{-}COOCH_3}\), in which the two groups are \emph{para}.
+\item
+  On catalytic hydrogenation, one mole of a hydrocarbon \(\mathrm{C_5H_8}\) takes up two moles of
+  \(\mathrm{H_2}\) and gives 2-methylbutane. Suggest two possible structures and name them.
 \end{enumerate}
 
 \subsection*{Answers}
@@ -991,21 +1453,39 @@ the \(\mathrm{{=}CH_2}\) as a prefix, giving (b) 3-methylidenehexane. In the exa
   C--H: 5; ring C--C: 6; C--CN: 1; C\(\equiv\)N: 1σ + 2π. Total σ \(= 5+6+1+1 = 13\); π \(= 3\) (ring)
   \(+ 2 = 5\).
 \item
-  DoU \(=(16+2-8)/2=5\): a benzene ring (4) plus one C=C, e.g.~styrene, \(\mathrm{C_6H_5CH{=}CH_2}\).
+  Cyclopentane: alicyclic (homocyclic). Toluene: aromatic, benzenoid. Pyridine: heterocyclic, aromatic.
+  Tetrahydrofuran: heterocyclic, alicyclic. Butane: acyclic (aliphatic).
 \item
   \(\mathrm{C(CH_3)_4}\), \(\mathrm{C_5H_{12}}\): four primary carbons and one quaternary carbon. All 12
   hydrogens are primary.
 \item
-  Five-carbon chain: \(\mathrm{CH_3{-}CH(CH_3){-}CH(Br){-}CH_2{-}CH_3}\). Numbering from the right gives
-  \(\{2,3\}\) (methyl 2, bromo 3); from the left, \(\{3,4\}\). The lower set wins:
+  DoU \(=(16+2-8)/2=5\): a benzene ring (4) plus one C=C, for example styrene (ethenylbenzene),
+  \(\mathrm{C_6H_5CH{=}CH_2}\).
+\item
+  \[\chemfig{-[:30](-[:90])(-[:-90])-[:-30]-[:30]OH}\]
+  The longest chain containing the OH carbon has three
+  carbons, with two methyls on C2: \textbf{2,2-dimethylpropan-1-ol}. The OH carbon is bonded to only one
+  carbon, so it is a \textbf{primary} alcohol, even though its neighbour is quaternary.
+\item
+  Five-carbon chain: \(\mathrm{CH_3{-}CH(CH_3){-}CH(Br){-}CH_2{-}CH_3}\). Numbering from the methyl end gives
+  \(\{2,3\}\) (methyl 2, bromo 3); from the other end, \(\{3,4\}\). The lower set wins:
   \textbf{3-bromo-2-methylpentane}. (The alphabetical tie-break is needed only when both directions give the
   same set.)
 \item
-  Alcohol principal: number from the OH end so OH is C2 and the triple bond C3\(\equiv\)C4:
+  Alcohol principal: number from the end nearer the OH, so OH is on C2 and the triple bond is C3\(\equiv\)C4:
   \textbf{but-3-yn-2-ol}.
 \item
   The larger alkyl group is the parent alkane; the smaller becomes alkoxy: \textbf{1-ethoxypropane}.
 \item
+  Aldehyde principal, CHO carbon is C1; the chain is C1 (CHO), C2 (\(\mathrm{CH_2}\)), C3=C4, C5:
+  \textbf{pent-3-enal}.
+\item
   Ester principal: the acid part is 4-hydroxybenzoate and the alkyl on oxygen is methyl: \textbf{methyl
   4-hydroxybenzoate} (the preservative methylparaben).
+\item
+  DoU \(=(10+2-8)/2=2\), and two moles of \(\mathrm{H_2}\) remove two π bonds, so there is no ring. The
+  skeleton must be that of 2-methylbutane, \(\mathrm{(CH_3)_2CHCH_2CH_3}\). Two possibilities are
+  \textbf{2-methylbuta-1,3-diene} (isoprene), \(\mathrm{CH_2{=}C(CH_3){-}CH{=}CH_2}\), and
+  \textbf{3-methylbut-1-yne}, \(\mathrm{(CH_3)_2CH{-}C{\equiv}CH}\). A third is 3-methylbuta-1,2-diene,
+  \(\mathrm{(CH_3)_2C{=}C{=}CH_2}\).
 \end{enumerate}

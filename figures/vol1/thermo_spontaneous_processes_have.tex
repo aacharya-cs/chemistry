@@ -1,21 +1,30 @@
-% fig:thermo-spontaneous-processes-have: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\footnotesize]
+% fig:thermo-spontaneous-processes-have: three spontaneous processes and their (never seen) reverses; cached by \tikzfig
+\begin{tikzpicture}[font=\small,>=bookhead]
+% heat flow
 \begin{scope}
-\fill[hlred!55] (0,0) rectangle (1.1,1.1); \fill[hlblue!45] (1.1,0) rectangle (2.2,1.1);
+\fill[cCrim!45] (0,0) rectangle (1.1,1.1); \fill[cPrim!35] (1.1,0) rectangle (2.2,1.1);
+\draw[outline] (0,0) rectangle (2.2,1.1); \draw[outline] (1.1,0)--(1.1,1.1);
 \node at (0.55,0.55){hot}; \node at (1.65,0.55){cold};
-\draw[->,very thick,hlamb] (0.4,1.35)--(1.8,1.35) node[midway,above,font=\scriptsize]{heat};
-\node[align=center] at (1.1,-0.5){heat flows\\hot $\to$ cold};
+\draw[->,cAcc,line width=1.1pt] (0.4,1.35)--(1.8,1.35) node[midway,above]{heat};
+\node[align=center] at (1.1,-0.55){heat flows\\hot $\to$ cold};
 \end{scope}
-\begin{scope}[xshift=3.6cm]
-\draw[ink,thick] (0,0) rectangle (2.4,1.1); \draw[ink,dashed] (1.2,0)--(1.2,1.1);
-\foreach \p in {(0.3,0.3),(0.7,0.8),(0.9,0.35),(0.4,0.7)}{\fill[hlblue] \p circle(0.07);}
-\foreach \p in {(1.5,0.3),(2.1,0.8),(1.9,0.4),(1.6,0.8)}{\fill[hlred] \p circle(0.07);}
-\node[align=center] at (1.2,-0.5){gases mix\\(never unmix)};
+% mixing: before -> after
+\begin{scope}[xshift=3.2cm]
+\draw[outline] (0,0) rectangle (1.5,1.1); \draw[outline] (0.75,0)--(0.75,1.1);
+\foreach \p in {(0.2,0.25),(0.5,0.8),(0.55,0.35),(0.25,0.7)}{\fill[cPrim] \p circle(0.065);}
+\foreach \p in {(0.95,0.3),(1.3,0.8),(1.25,0.4),(1.0,0.8)}{\fill[cCrim] \p circle(0.065);}
+\draw[->,line width=1.1pt,cInk] (1.65,0.55)--(2.15,0.55);
+\draw[outline] (2.3,0) rectangle (3.8,1.1); \draw[guide] (3.05,0)--(3.05,1.1);
+\foreach \p in {(2.45,0.3),(3.3,0.8),(2.9,0.35),(3.6,0.65)}{\fill[cPrim] \p circle(0.065);}
+\foreach \p in {(2.6,0.8),(3.2,0.25),(3.6,0.25),(2.8,0.65)}{\fill[cCrim] \p circle(0.065);}
+\node[align=center] at (1.9,-0.55){partition removed: gases mix\\(and never unmix)};
 \end{scope}
-\begin{scope}[xshift=7.4cm]
-\draw[ink,thick] (0,1.1) .. controls (0.8,1.1) and (1.0,0.05) .. (2.4,0.05);
-\shade[ball color=hlamb!70] (0.25,1.22) circle(0.12); \draw[->,hlamb,thick] (0.45,1.2)--(1.3,0.6);
-\node[align=center] at (1.2,-0.5){a ball rolls\\downhill};
+% ball rolls down and comes to rest (its energy ends as heat)
+\begin{scope}[xshift=8.0cm]
+\draw[outline] (0,1.1) .. controls (0.8,1.1) and (1.0,0.05) .. (2.4,0.05);
+\pic at (0.22,1.23) {particle};
+\draw[->,cInk,thin line] (0.45,1.2)--(1.3,0.62);
+\node[align=center] at (1.2,-0.55){a ball rolls downhill\\and stops};
 \end{scope}
-\node[text=hlgrey,font=\scriptsize,align=center] at (5.6,-1.35){each reverse process would conserve energy perfectly well --- yet it never happens on its own};
+\node[align=center,font=\footnotesize] at (5.6,-1.45){each reverse process would conserve energy perfectly well, yet none happens on its own};
 \end{tikzpicture}

@@ -1,9 +1,10 @@
-% fig:atom-orbital-energies-hydrogen: converted from the source book; cached by \tikzfig
+% fig:atom-orbital-energies-hydrogen: schematic (not to scale) orbital energies; hydrogen: depends on n only;
+% many-electron atom (as met by the electron being added at K and Ca): s < p < d within a shell, 4s below 3d; cached by \tikzfig
 \begin{tikzpicture}[font=\footnotesize,y=0.9cm]
-\draw[->,ink] (-0.4,0)--(-0.4,6.2) node[above]{energy};
-\node at (1.4,6.5){\textbf{hydrogen}}; \node at (6.4,6.5){\textbf{many-electron atom}};
-\foreach \y/\lab in {0/1s,3/{2s\ 2p},4.6/{3s\ 3p\ 3d},5.5/{4s\ 4p\ 4d\ 4f}}{\draw[hlblue,thick] (0.4,\y)--(2.4,\y); \node[right,font=\scriptsize] at (2.45,\y){\lab};}
-\foreach \y/\lab/\x/\c in {0/1s/4.6/hlblue,2.3/2s/4.6/hlblue,2.9/2p/5.6/hlgreen,3.8/3s/4.6/hlblue,4.3/3p/5.6/hlgreen,4.9/4s/4.6/hlblue,5.25/3d/6.6/hlamb,5.65/4p/5.6/hlgreen}{\draw[\c,thick] (\x,\y)--(\x+0.8,\y); \node[right,font=\scriptsize] at (\x+0.82,\y){\lab};}
-\draw[hlred,densely dotted,thick] (5.4,4.9)--(6.6,5.25);
-\node[text=hlred,font=\scriptsize,align=left,anchor=west] at (7.85,4.95){$3d$ lies\\above $4s$};
+\draw[->,cInk] (-0.4,0)--(-0.4,6.2) node[above]{energy};
+\node at (1.4,6.6){\textbf{hydrogen}}; \node at (6.0,6.6){\textbf{many-electron atom}};
+\foreach \y/\lab in {0/{1s},3/{2s\ 2p},4.6/{3s\ 3p\ 3d},5.5/{4s\ 4p\ 4d\ 4f}}{\draw[cPrim,thick] (0.4,\y)--(2.4,\y); \node[right] at (2.45,\y){$\lab$};}
+\foreach \y/\lab/\x/\c in {0/1s/4.4/cPrim,2.3/2s/4.4/cPrim,2.9/2p/5.4/cFor,3.8/3s/4.4/cPrim,4.3/3p/5.4/cFor,4.9/4s/4.4/cPrim,5.25/3d/6.4/cAcc,5.7/4p/5.4/cFor}{\draw[\c,thick] (\x,\y)--(\x+0.8,\y); \node[right] at (\x+0.82,\y){$\lab$};}
+\node[text=cCrim,align=left,anchor=west] at (7.75,5.0){$3d$ lies just\\above $4s$};
+\node[text=cSteel,align=left,anchor=west] at (7.75,3.0){$s$ below $p$\\below $d$ in\\each shell};
 \end{tikzpicture}

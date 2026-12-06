@@ -1,11 +1,30 @@
-% fig:gas-maxwell-boltzmann-distribution: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[x=1.6cm,y=1.05cm,>=Stealth,font=\footnotesize]
- \draw[->,ink](0,0)--(4.3,0) node[right]{molecular speed $u$};
- \draw[->,ink](0,0)--(0,3.15) node[above,align=center]{fraction of\\molecules};
- \draw[hlblue,thick,samples=170,domain=0.02:4] plot(\x,{7.07*exp(-\x*\x)*\x*\x});
- \draw[hlred,thick,samples=170,domain=0.02:4] plot(\x,{1.85*exp(-0.4*\x*\x)*\x*\x});
- \draw[ink,dashed](1,0)--(1,2.6);
- \node[hlblue,font=\scriptsize] at (1.15,2.85){$T_1$};
- \node[hlred,font=\scriptsize] at (2.55,1.55){$T_2 > T_1$};
- \node[ink,below,font=\scriptsize] at (1,-0.04){$u_{\text{mp}}(T_1)$};
+% fig:gas-maxwell-boltzmann-distribution: redrawn in the review pass from f(u) = 4 pi (M/2 pi R T)^{3/2} u^2 exp(-M u^2/2RT), equal areas, three speeds marked; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[name=a,width=6.9cm,height=5.4cm,xmin=0,xmax=2000,ymin=0,ymax=2.6,
+  xlabel={speed $u$ / m\,s$^{-1}$},ylabel={$f(u)$ / $10^{-3}$\,s\,m$^{-1}$},
+  xtick={0,500,1000,1500,2000},ytick={0,1,2},clip=false,
+  title={\footnotesize (a) $\mathrm{N_2}$ at two temperatures},
+  scaled x ticks=false,xticklabel style={/pgf/number format/1000 sep={}}]
+\addplot[hlblue,thick,domain=0:2000,samples=160]{1000*4*pi*(0.0280134/(2*pi*8.314*300))^1.5*x^2*exp(-0.0280134*x^2/(2*8.314*300))};
+\addplot[hlred,thick,domain=0:2000,samples=160]{1000*4*pi*(0.0280134/(2*pi*8.314*1000))^1.5*x^2*exp(-0.0280134*x^2/(2*8.314*1000))};
+\draw[ink,densely dashed] (axis cs:422,0)--(axis cs:422,1.967);
+\draw[ink,densely dashed] (axis cs:476,0)--(axis cs:476,1.906);
+\draw[ink,densely dashed] (axis cs:517,0)--(axis cs:517,1.790);
+\node[font=\scriptsize,anchor=south] (m) at (axis cs:200,2.25){$u_\mathrm{mp}$};
+\node[font=\scriptsize,anchor=south] (v) at (axis cs:520,2.25){$u_\mathrm{avg}$};
+\node[font=\scriptsize,anchor=south] (r) at (axis cs:840,2.25){$u_\mathrm{rms}$};
+\draw[ink!60] (m.south)--(axis cs:422,1.99); \draw[ink!60] (v.south)--(axis cs:476,1.93); \draw[ink!60] (r.south)--(axis cs:517,1.81);
+\node[font=\scriptsize,text=hlblue,anchor=west] at (axis cs:640,1.25){300 K};
+\node[font=\scriptsize,text=hlred,anchor=west] at (axis cs:1150,0.85){1000 K};
+\end{axis}
+\begin{axis}[at={(a.east)},anchor=west,xshift=1.3cm,width=6.9cm,height=5.4cm,xmin=0,xmax=3000,ymin=0,ymax=2.6,
+  xlabel={speed $u$ / m\,s$^{-1}$},ylabel={$f(u)$ / $10^{-3}$\,s\,m$^{-1}$},
+  xtick={0,1000,2000,3000},ytick={0,1,2},clip=false,
+  title={\footnotesize (b) two gases at 300 K},
+  scaled x ticks=false,xticklabel style={/pgf/number format/1000 sep={}}]
+\addplot[hlteal,thick,domain=0:3000,samples=160]{1000*4*pi*(0.032/(2*pi*8.314*300))^1.5*x^2*exp(-0.032*x^2/(2*8.314*300))};
+\addplot[hlamb,thick,domain=0:3000,samples=160]{1000*4*pi*(0.0040026/(2*pi*8.314*300))^1.5*x^2*exp(-0.0040026*x^2/(2*8.314*300))};
+\node[font=\scriptsize,text=hlteal,anchor=west] at (axis cs:560,2.0){$\mathrm{O_2}$, $M=32$};
+\node[font=\scriptsize,text=hlamb,anchor=south] at (axis cs:1400,0.80){$\mathrm{He}$, $M=4$};
+\end{axis}
 \end{tikzpicture}

@@ -1,50 +1,45 @@
-% fig:bond-molecular-orbital-diagram: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\begin{tikzpicture}[scale=1.0,>=Stealth]
-  \def\orb#1#2#3{\draw[thick] (#1-0.3,#2)--(#1+0.3,#2); \node[below,font=\scriptsize] at (#1,#2-0.05){#3};}
-  % atomic columns
-  \def\AL{-3.6} \def\AR{3.6} \def\M{0}
-  % left atomic
-  \orb{\AL}{0.4}{$2s$}
-  \draw[thick] (\AL-0.3,2.9)--(\AL+0.3,2.9);
-  \draw[thick] (\AL-0.3,3.05)--(\AL+0.3,3.05);
-  \draw[thick] (\AL-0.3,3.2)--(\AL+0.3,3.2);
-  \node[left,font=\scriptsize] at (\AL-0.35,3.05){$2p$};
-  % right atomic
-  \draw[thick] (\AR-0.3,0.4)--(\AR+0.3,0.4); \node[below,font=\scriptsize] at (\AR,0.35){$2s$};
-  \draw[thick] (\AR-0.3,2.9)--(\AR+0.3,2.9);
-  \draw[thick] (\AR-0.3,3.05)--(\AR+0.3,3.05);
-  \draw[thick] (\AR-0.3,3.2)--(\AR+0.3,3.2);
-  \node[right,font=\scriptsize] at (\AR+0.35,3.05){$2p$};
-  \node[font=\small] at (\AL,5.05){O atom};
-  \node[font=\small] at (\AR,5.05){O atom};
-  \node[font=\small] at (\M,5.05){O$_2$ molecule};
-  % molecular orbitals (O2 ordering)
-  % sigma2s 0 ; sigma*2s 1.0 ; sigma2pz 2.4 ; pi2p 3.2 (pair) ; pi*2p 4.4 (pair) ; sigma*2pz 5.4
-  \orb{\M}{0.0}{$\sigma_{2s}$}
-  \orb{\M}{1.0}{$\sigma^{*}_{2s}$}
-  \orb{\M}{2.4}{$\sigma_{2p_z}$}
-  \draw[thick] (\M-0.75,3.2)--(\M-0.15,3.2);
-  \draw[thick] (\M+0.15,3.2)--(\M+0.75,3.2);
-  \node[below,font=\scriptsize] at (\M,3.05){$\pi_{2p}$};
-  \draw[thick] (\M-0.75,4.4)--(\M-0.15,4.4);
-  \draw[thick] (\M+0.15,4.4)--(\M+0.75,4.4);
-  \node[font=\scriptsize] at (\M,4.02){$\pi^{*}_{2p}$};
-  \orb{\M}{5.9}{$\sigma^{*}_{2p_z}$}
-  % electrons (up/down arrows) as small nodes
-  \def\eud#1#2{\node at (#1,#2){\scriptsize$\uparrow\!\downarrow$};}
-  \def\eu#1#2{\node at (#1,#2){\scriptsize$\uparrow$};}
-  \eud{\M}{0.18}    % sigma2s
-  \eud{\M}{1.18}    % sigma*2s
-  \eud{\M}{2.58}    % sigma2pz
-  \eud{\M-0.45}{3.38} \eud{\M+0.45}{3.38}   % pi pair filled
-  \eu{\M-0.45}{4.62}  \eu{\M+0.45}{4.62}    % pi* one each -> unpaired
-  % guide lines atomic 2p to pi/sigma
-  \draw[dashed,gray] (\AL+0.3,3.05)--(\M-0.78,3.2);
-  \draw[dashed,gray] (\AR-0.3,3.05)--(\M+0.78,3.2);
-  \draw[dashed,gray] (\AL+0.3,0.4)--(\M-0.32,0.0);
-  \draw[dashed,gray] (\AR-0.3,0.4)--(\M+0.32,0.0);
-  \node[font=\scriptsize,align=center,red!70!black] at (\M+2.5,4.62){two unpaired\\ $\Rightarrow$ paramagnetic};
-  \draw[->,red!70!black] (\M+1.5,4.62)--(\M+0.65,4.62);
+% fig:bond-molecular-orbital-diagram: valence MO diagram of O2 (O2 ordering), atomic 2s2 2p4 on each side, 12 valence electrons, two unpaired in pi*
+\begin{tikzpicture}[font=\footnotesize,y=0.62cm]
+\def\lv#1#2{\draw[line width=1.1pt,cInk] (#1,#2)--(#1+0.6,#2);}
+\def\pr#1#2{\draw[-smallhead,cPrim,line width=0.8pt] (#1+0.18,#2-0.36)--(#1+0.18,#2+0.36); \draw[-smallhead,cCrim,line width=0.8pt] (#1+0.42,#2+0.36)--(#1+0.42,#2-0.36);}
+\def\up#1#2{\draw[-smallhead,cPrim,line width=0.8pt] (#1+0.3,#2-0.36)--(#1+0.3,#2+0.36);}
+\draw[-bookhead,thin line,cInk] (-6.3,-0.6)--(-6.3,8.6) node[above] {energy};
+\node[font=\small] at (-4.0,9.4) {O atom};
+\node[font=\small] at (0,9.4) {O$_2$ molecule};
+\node[font=\small] at (4.0,9.4) {O atom};
+% ---- left O atom: 2s2 2p4
+\lv{-4.3}{1.0} \pr{-4.3}{1.0} \node[left,font=\small] at (-4.4,1.0) {$2s$};
+\lv{-5.0}{5.0} \pr{-5.0}{5.0} \lv{-4.3}{5.0} \up{-4.3}{5.0} \lv{-3.6}{5.0} \up{-3.6}{5.0}
+\node[left,font=\small] at (-5.1,5.0) {$2p$};
+% ---- right O atom
+\lv{3.7}{1.0} \pr{3.7}{1.0} \node[right,font=\small] at (4.4,1.0) {$2s$};
+\lv{3.0}{5.0} \pr{3.0}{5.0} \lv{3.7}{5.0} \up{3.7}{5.0} \lv{4.4}{5.0} \up{4.4}{5.0}
+\node[right,font=\small] at (5.1,5.0) {$2p$};
+% ---- molecular orbitals
+\lv{-0.3}{0} \pr{-0.3}{0}
+\lv{-0.3}{2.0} \pr{-0.3}{2.0}
+\lv{-0.3}{3.5} \pr{-0.3}{3.5}
+\lv{-0.7}{4.6} \pr{-0.7}{4.6} \lv{0.1}{4.6} \pr{0.1}{4.6} 
+\lv{-0.7}{6.4} \up{-0.7}{6.4} \lv{0.1}{6.4} \up{0.1}{6.4}
+\lv{-0.3}{7.9}
+% ---- correlation lines
+\begin{scope}[guide]
+\draw (-3.7,1.0)--(-0.3,0); \draw (-3.7,1.0)--(-0.3,2.0);
+\draw (3.7,1.0)--(0.3,0); \draw (3.7,1.0)--(0.3,2.0);
+\draw (-3.0,5.0)--(-0.3,3.5); \draw (-3.0,5.0)--(-0.7,4.6); \draw (-3.0,5.0)--(-0.7,6.4); \draw (-3.0,5.0)--(-0.3,7.9);
+\draw (3.0,5.0)--(0.3,3.5); \draw (3.0,5.0)--(0.7,4.6); \draw (3.0,5.0)--(0.7,6.4); \draw (3.0,5.0)--(0.3,7.9);
+\end{scope}
+% ---- MO labels (on a white ground over the correlation lines)
+\begin{scope}[every node/.style={font=\small,fill=white,inner sep=1pt}]
+\node[right] at (0.4,0) {$\sigma 2s$};
+\node[right] at (0.4,2.0) {$\sigma^* 2s$};
+\node[right] at (0.4,3.5) {$\sigma 2p_z$};
+\node[right] at (0.75,4.6) {$\pi 2p_x=\pi 2p_y$};
+\node[right] at (0.75,6.4) {$\pi^* 2p_x=\pi^* 2p_y$};
+\node[right] at (0.4,7.9) {$\sigma^* 2p_z$};
+\end{scope}
+% ---- callouts
+\draw[-smallhead,cCrim,thin line] (-2.2,7.3)--(-0.85,6.6);
+\node[text=cCrim,align=center,font=\small] at (-3.2,7.7) {two unpaired electrons:\\paramagnetic};
+\node[align=center,font=\small] at (0,-1.4) {bonding $N_b=8$, antibonding $N_a=4$; bond order $=(8-4)/2=2$};
 \end{tikzpicture}
-
-\label{fig:mo-o2}

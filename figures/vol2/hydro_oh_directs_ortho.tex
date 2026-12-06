@@ -1,9 +1,25 @@
-% fig:hydro-oh-directs-ortho: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=1.5em}
-\begin{tabular}{c|c}
-\textbf{\emph{para} attack on phenol} & \textbf{\emph{meta} attack on phenol}\\[3pt]
-\chemfig{[:-120]*6((-[:90]OH)=-\charge{-150=$\scriptstyle+$}{}-(-[:-60]H)(-[:-120]E)-=-)}\ $\leftrightarrow$\ \dots\ $\leftrightarrow$\ \chemfig{[:-120]*6((=[:90]\chemabove{O}{+}H)-=-(-[:-60]H)(-[:-120]E)-=-)}
-&
-\chemfig{[:-120]*6((-[:90]OH)-\charge{150=$\scriptstyle+$}{}-(-[:-180]E)(-[:-120]H)-=-=)}\ \ (+ at C2, C4, C6: never on C--OH)\\[3pt]
-\scriptsize extra structure: O$^+$ with a full octet everywhere $\Rightarrow$ fast & \scriptsize no such structure $\Rightarrow$ slow
-\end{tabular}
+% fig:hydro-oh-directs-ortho: arenium ions for para and meta attack of E+ on phenol; drawn
+% inline by \figinput (chemfig).  Ring [:-120]*6(...): C1 top (bears OH), C2 upper left,
+% C3 lower left, C4 bottom, C5 lower right, C6 upper right.  Para attack: sp3 carbon C4
+% (H and E drawn on it, no double bond to it); + on C3, C1, C5, then on O.  Meta attack: sp3
+% carbon C3; + on C2, C4, C6, never on C1.
+{\setchemfig{atom sep=1.45em}%
+\renewcommand{\arraystretch}{1.1}%
+\begin{tabular}{@{}l@{}}
+\small\emph{para} attack: four structures, one with the charge on the carbon bearing OH, one with it on oxygen\\[2pt]
+\chemfig{[:-120]*6((-[:90]OH)=-\charge{-150:2pt=$\scriptstyle+$}{}-(-[:-60]H)(-[:-120]E)-=-)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6(\charge{0:3pt=\textcolor{cCrim}{$\scriptstyle+$}}{}(-[:90]OH)-=-(-[:-60]H)(-[:-120]E)-=-)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((-[:90]OH)-=-(-[:-60]H)(-[:-120]E)-\charge{-30:2pt=$\scriptstyle+$}{}-=)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((=[:90]\charge{0:2pt=\textcolor{cCrim}{$\scriptstyle+$}}{O}-[:30]H)-=-(-[:-60]H)(-[:-120]E)-=-)}\\[1pt]
+\hspace*{5.6em}{\scriptsize\textcolor{cCrim}{tertiary-like, next to O}}\hspace{6.6em}{\scriptsize\textcolor{cCrim}{every atom has an octet: most stable}}\\[8pt]
+\small\emph{meta} attack: three structures, none with the charge on the carbon bearing OH\\[2pt]
+\chemfig{[:-120]*6((-[:90]OH)-\charge{150:2pt=$\scriptstyle+$}{}-(-[:180]E)(-[:240]H)-=-=)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((-[:90]OH)=-(-[:180]E)(-[:240]H)-\charge{-90:2pt=$\scriptstyle+$}{}-=-)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((-[:90]OH)=-(-[:180]E)(-[:240]H)-=-\charge{30:2pt=$\scriptstyle+$}{}-)}%
+\quad\raisebox{-1.3em}{\parbox{11em}{\scriptsize the oxygen lone pair cannot reach the charge: no extra structure}}
+\end{tabular}}

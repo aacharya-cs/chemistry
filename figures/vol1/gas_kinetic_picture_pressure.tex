@@ -1,9 +1,31 @@
-% fig:gas-kinetic-picture-pressure: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\footnotesize]
-\draw[ink,very thick] (0,0) rectangle (5,3.2); \fill[pattern=north east lines,pattern color=ink!40] (5,0) rectangle (5.25,3.2);
-\foreach \p/\a/\l in {(0.8,0.7)/35/0.5,(1.7,2.4)/-30/0.6,(2.6,1.2)/160/0.45,(1.2,1.7)/250/0.4,(3.2,2.6)/200/0.5,(3.8,0.6)/70/0.55,(2.1,0.5)/10/0.4,(0.6,2.7)/300/0.45}{\shade[ball color=hlblue!65] \p circle(0.14); \draw[->,hlblue] \p -- ++(\a:\l);}
-\shade[ball color=hlred!75] (4.55,1.6) circle(0.16);
-\draw[->,hlred,very thick] (3.6,1.85)--(4.4,1.85) node[midway,above,font=\scriptsize]{$+mu$};
-\draw[->,hlred,very thick] (4.4,1.35)--(3.6,1.35) node[midway,below,font=\scriptsize]{$-mu$};
-\node[align=left,anchor=west] at (5.6,1.6){momentum change\\per collision $=2mu$\\[3pt] pressure $=$ impulse\\per second per area};
+% fig:gas-kinetic-picture-pressure: redrawn in the review pass as the geometry of the pressure derivation (cube of edge l, x-component, one elastic hit); cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+% (a) the cube
+\fill[hlblue!12] (3,0)--(4.2,0.8)--(4.2,3.8)--(3,3)--cycle;
+\draw[ink,thick] (0,0) rectangle (3,3);
+\draw[ink,thick] (3,0)--(4.2,0.8)--(4.2,3.8)--(3,3);
+\draw[ink,thick] (0,3)--(1.2,3.8)--(4.2,3.8);
+\draw[ink,dashed] (0,0)--(1.2,0.8)--(4.2,0.8); \draw[ink,dashed] (1.2,0.8)--(1.2,3.8);
+\node[text=hlblue,font=\scriptsize,align=center] at (3.6,2.25){shaded\\wall,\\area $l^2$};
+% molecule and velocity
+\shade[ball color=hlred!75] (1.1,1.5) circle(0.13);
+\draw[->,hlred,very thick] (1.1,1.5)--(2.3,2.3) node[above left,font=\scriptsize,text=hlred]{$u$};
+\draw[->,hlred,thick,dashed] (1.1,1.5)--(2.3,1.5) node[below,font=\scriptsize,text=hlred]{$u_x$};
+% x axis
+\draw[->,ink] (-0.5,-0.4)--(0.3,-0.4) node[right,font=\scriptsize]{$x$};
+% edge length
+\draw[<->,ink!70] (0,-0.25)--(3,-0.25) node[midway,below,font=\scriptsize]{edge $l$};
+\node[font=\scriptsize] at (1.5,4.25){(a) one molecule in a cube};
+% (b) one hit, seen from above
+\begin{scope}[xshift=6.3cm]
+\fill[pattern=north east lines,pattern color=ink!40] (3,0.2) rectangle (3.25,3.4);
+\draw[ink,very thick] (3,0.2)--(3,3.4);
+\shade[ball color=hlred!75] (2.75,1.8) circle(0.13);
+\draw[->,hlred,very thick] (0.9,2.6)--(2.55,1.9);
+\draw[->,hlred,very thick] (2.55,1.7)--(0.9,1.0);
+\node[font=\scriptsize,anchor=east,text=hlred] at (0.9,2.6){before: momentum $+mu_x$};
+\node[font=\scriptsize,anchor=east,text=hlred] at (0.9,1.0){after: momentum $-mu_x$};
+\node[font=\scriptsize,align=center] at (1.6,-0.15){wall receives $2mu_x$ per hit;\\next hit after a round trip $2l$,\\a time $2l/u_x$};
+\node[font=\scriptsize] at (1.6,4.25){(b) one elastic hit, from above};
+\end{scope}
 \end{tikzpicture}

@@ -1,5 +1,19 @@
-% fig:found-degrees-carbon-2: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\setchemfig{atom sep=2.3em}
-\chemfig{\color{hlblue}{CH_3}-[,,,,hlblue]\color{hlred}{C}(-[2,,,,hlred]\color{hlblue}{CH_3})(-[6,,,,hlred]\color{hlblue}{CH_3})-\color{hlgreen}{CH_2}-\color{hlamb}{CH}(-[6]\color{hlblue}{CH_3})-\color{hlblue}{CH_3}}
-\\[3pt]
-\small\textcolor{hlblue}{1$^\circ$ (five CH$_3$ groups)}\quad \textcolor{hlgreen}{2$^\circ$ (the CH$_2$)}\quad \textcolor{hlamb}{3$^\circ$ (the CH)}\quad \textcolor{hlred}{4$^\circ$ (no H)}
+% fig:found-degrees-carbon-2: degrees of carbon in 2,2,4-trimethylpentane; redrawn 2026-12-06 as a TikZ drawing (the chemfig version had bonds shrunk to hyphens between the wide CH2/CH labels)
+\begin{tikzpicture}[font=\normalsize,x=1cm,y=1cm]
+\tikzset{atm/.style={inner sep=1.5pt}, bd/.style={thick,ink}}
+\node[atm,text=hlblue]  (a) at (0,0) {CH$_3$};
+\node[atm,text=hlred]   (b) at (1.4,0) {C};
+\node[atm,text=hlblue]  (bu) at (1.4,1.05) {CH$_3$};
+\node[atm,text=hlblue]  (bd) at (1.4,-1.05) {CH$_3$};
+\node[atm,text=hlgreen] (c) at (2.8,0) {CH$_2$};
+\node[atm,text=hlamb]   (d) at (4.2,0) {CH};
+\node[atm,text=hlblue]  (dd) at (4.2,-1.05) {CH$_3$};
+\node[atm,text=hlblue]  (e) at (5.6,0) {CH$_3$};
+\draw[bd] (a)--(b) (b)--(bu) (b)--(bd) (b)--(c) (c)--(d) (d)--(dd) (d)--(e);
+\node[font=\scriptsize,text=ink!70] at (0,-0.42) {C1};
+\node[font=\scriptsize,text=ink!70,anchor=west] at (1.55,-0.32) {C2};
+\node[font=\scriptsize,text=ink!70] at (2.8,-0.42) {C3};
+\node[font=\scriptsize,text=ink!70,anchor=west] at (4.35,-0.4) {C4};
+\node[font=\scriptsize,text=ink!70] at (5.6,-0.42) {C5};
+\node[font=\small,align=left,anchor=north west] at (-0.6,-1.6) {\textcolor{hlblue}{1$^\circ$: the five CH$_3$ carbons (15 H)}\quad \textcolor{hlgreen}{2$^\circ$: C3 (2 H)}\quad \textcolor{hlamb}{3$^\circ$: C4 (1 H)}\quad \textcolor{hlred}{4$^\circ$: C2 (no H)}};
+\end{tikzpicture}

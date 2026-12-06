@@ -1,16 +1,28 @@
-% fig:thermo-pressure-volume-work: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[>=Stealth,scale=1.05]
-  \fill[hlblue!10] (1,0) -- plot[domain=1:4,samples=100] (\x,{4/\x}) -- (4,0) -- cycle;
-  \fill[hlamb!18] (1,0) rectangle (4,1);
-  \draw[->,thick] (0,0) -- (5.3,0) node[right]{$V$};
-  \draw[->,thick] (0,0) -- (0,4.7) node[above]{$P$};
-  \draw[hlblue,very thick,domain=1:4,samples=100] plot (\x,{4/\x});
-  \draw[hlamb,thick] (1,1) -- (4,1);
-  \draw[dashed,gray] (1,0) -- (1,4);
-  \draw[dashed,gray] (4,0) -- (4,1);
-  \fill (1,4) circle (1.8pt) node[above right,font=\small]{$(V_1,P_1)$};
-  \fill (4,1) circle (1.8pt) node[above right,font=\small]{$(V_2,P_2)$};
-  \node[hlblue,font=\small] at (3.05,2.35) {reversible (max work)};
-  \node[hlamb,font=\small] at (2.45,0.5) {irreversible};
-  \node[font=\small] at (1,-0.32){$V_1$}; \node[font=\small] at (4,-0.32){$V_2$};
+% fig:thermo-pressure-volume-work: reversible versus one-step irreversible isothermal expansion, to scale; cached by \tikzfig
+% 1.00 mol ideal gas, 298 K, 10.0 L -> 20.0 L;  p = 24.78/V  (bar, L)
+\begin{tikzpicture}[x=0.3cm,y=1.45cm,font=\small,>=bookhead]
+% work areas (plum = work)
+\fill[cPlum!13] (10,0) -- plot[domain=10:20,samples=80] (\x,{24.78/\x}) -- (20,0) -- cycle;
+\fill[cPlum!35] (10,0) rectangle (20,1.239);
+% axes
+\draw[->,outline] (0,0)--(25,0) node[right]{$V$ / L};
+\draw[->,outline] (0,0)--(0,3.3) node[above]{$p$ / bar};
+\foreach \v in {10,20}{\draw[outline] (\v,0)--(\v,-0.07) node[below]{\v};}
+\node[below] at (0,-0.07){0};
+\draw[outline] (0,1.239)--(-0.5,1.239) node[left]{1.24};
+\draw[outline] (0,2.478)--(-0.5,2.478) node[left]{2.48};
+\draw[guide] (0,2.478)--(10,2.478); \draw[guide] (0,1.239)--(10,1.239);
+\draw[guide] (10,1.239)--(10,2.478);
+% the isotherm (reversible path) and the constant external pressure (irreversible)
+\draw[curve,cPrim,mid arrow=0.3,domain=8.6:23,samples=80] plot (\x,{24.78/\x});
+\draw[curve,cAcc] (10,1.239)--(20,1.239);
+\node[dot] at (10,2.478){}; \node[dot] at (20,1.239){};
+\node[anchor=north east] at (9.7,2.42){$(V_1,p_1)$};
+\node[anchor=south west] at (20.2,1.25){$(V_2,p_2)$};
+\node[cPrim,anchor=west] at (17,2.32){isotherm, $pV=nRT$};
+\node[cPrim,anchor=west] at (17,2.02){(reversible path)};
+\node[cAcc] at (15,1.03){$p_\mathrm{ext}=p_2$ (one step)};
+\node[align=center] at (15,0.45){$|w_\mathrm{irr}|=p_2(V_2-V_1)$\\$=1.24$ kJ (dark)};
+\draw[leader] (12,1.6)--(12.6,2.85);
+\node[anchor=south west,align=left] at (11.6,2.85){$|w_\mathrm{rev}|=nRT\ln(V_2/V_1)=1.72$ kJ (dark + light)};
 \end{tikzpicture}

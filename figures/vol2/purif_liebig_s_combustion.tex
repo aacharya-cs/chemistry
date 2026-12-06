@@ -1,16 +1,30 @@
-% fig:purif-liebig-s-combustion: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[font=\scriptsize,thick]
-\draw[->,hlblue] (-1.2,0)--(-0.1,0) node[midway,above]{dry \ce{O2}};
-\draw[fill=hlambbg] (0,-0.35) rectangle (4.2,0.35);
-\fill[hlvio!30] (0.5,-0.25) rectangle (1.1,0.25); \node at (0.8,-0.6){sample};
-\fill[ink!35] (1.6,-0.25) rectangle (3.9,0.25); \node at (2.75,-0.6){CuO (hot)};
-\foreach \x in {0.3,0.9,1.5,2.1,2.7,3.3,3.9}{\draw[hlred,decorate,decoration={snake,amplitude=1.2pt,segment length=4pt}] (\x,-0.9)--(\x,-1.3);}
-\node at (2.1,-1.5){furnace};
-\draw (4.2,0)--(4.8,0);
-\draw[fill=hltealbg] (4.8,0) -- (4.8,-1.1) arc (180:360:0.3) -- (5.4,0);
-\node[align=center] at (5.1,0.5){\ce{CaCl2}\\(absorbs \ce{H2O})};
-\draw (5.4,0)--(6.9,0);
-\draw[fill=hlgreenbg] (6.9,0) -- (6.9,-1.1) arc (180:360:0.3) -- (7.5,0);
-\node[align=center] at (7.2,0.5){KOH\\(absorbs \ce{CO2})};
-\draw[->] (7.5,0)--(8.3,0);
+% fig:purif-liebig-s-combustion: Liebig's combustion train (revised 2026-12-06); cached by \tikzfig
+\begin{tikzpicture}[font=\small,line width=0.7pt]
+% oxygen supply
+\draw[->,hlblue,line width=0.9pt] (-1.6,0)--(-0.05,0) node[midway,above]{dry \ce{O2}};
+% combustion tube
+\draw[fill=hlambbg] (0,-0.35) rectangle (4.6,0.35);
+\draw[fill=ink!15] (0.45,-0.28)--(0.45,-0.12)--(1.25,-0.12)--(1.25,-0.28)--cycle;
+\fill[hlvio!45] (0.5,-0.12) rectangle (1.2,0.02);
+\fill[ink!35] (1.7,-0.3) rectangle (4.35,0.3);
+\foreach \x in {1.9,2.3,...,4.2}{\foreach \y in {-0.15,0.1}{\fill[ink!60] (\x,\y) circle (0.04);}}
+\draw[leader] (0.85,0.0)--(0.6,0.75) node[anchor=south] {sample in a boat};
+\draw[leader] (3.0,0.3)--(3.2,0.75) node[anchor=south] {hot \ce{CuO}};
+\node[anchor=north east] at (-0.1,-0.25) {combustion tube};
+% furnace
+\foreach \x in {0.3,0.9,...,4.5}{\draw[hlred,decorate,decoration={snake,amplitude=1.2pt,segment length=4pt}] (\x,-0.85)--(\x,-0.5);}
+\draw[cGrey,line width=0.5pt,fill=hlredbg] (-0.1,-1.2) rectangle (4.7,-0.92);
+\node[anchor=north] at (2.3,-1.25) {furnace};
+% connecting tube
+\draw (4.6,0)--(5.3,0);
+% U-tube 1: calcium chloride
+\draw[fill=hltealbg] (5.3,0) -- (5.3,-1.1) arc (180:360:0.35) -- (6.0,0);
+\node[align=center,anchor=north] at (5.65,-1.55) {anhydrous\\\ce{CaCl2}:\\absorbs \ce{H2O}};
+% connecting tube
+\draw (6.0,0)--(7.1,0);
+% U-tube 2: potassium hydroxide
+\draw[fill=hlgreenbg] (7.1,0) -- (7.1,-1.1) arc (180:360:0.35) -- (7.8,0);
+\node[align=center,anchor=north] at (7.45,-1.55) {conc.\ KOH:\\absorbs \ce{CO2}};
+\draw[->] (7.8,0)--(8.6,0) node[anchor=west]{to air};
+\node[anchor=south,align=center] at (6.55,0.1) {both U-tubes weighed\\before and after};
 \end{tikzpicture}

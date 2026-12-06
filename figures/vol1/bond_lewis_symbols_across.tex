@@ -1,17 +1,19 @@
-% fig:bond-lewis-symbols-across: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:bond-lewis-symbols-across: Lewis symbols of period 2, with valence-electron count and usual number of bonds; cached by \tikzfig
 \begin{tikzpicture}[font=\large]
-\def\d#1#2{\fill[hlred] #1++(#2) circle(1.6pt);}
-\foreach \e/\x in {Li/0,Be/1.5,B/3,C/4.5,N/6,O/7.5,F/9,Ne/10.5}{\node (\e) at (\x,0){\textbf{\e}};}
-% positions: top (0,0.32) right (0.42,0) bottom (0,-0.32) left (-0.42,0); pair offsets +-0.08
-\foreach \x/\n in {0/1,1.5/2,3/3,4.5/4,6/5,7.5/6,9/7,10.5/8}{
+\foreach \e/\x in {Li/0,Be/1.6,B/3.2,C/4.8,N/6.4,O/8.0,F/9.6,Ne/11.2}{\node at (\x,0){\textbf{\e}};}
+% one dot per side (top, right, bottom, left) before any pairing
+\foreach \x/\n/\w/\bnd in {0/1/0.22/1,1.6/2/0.36/2,3.2/3/0.22/3,4.8/4/0.22/4,6.4/5/0.22/3,8.0/6/0.22/2,9.6/7/0.22/1,11.2/8/0.36/0}{
  \pgfmathtruncatemacro{\t}{\n>=5 ? 2 : (\n>=1 ? 1 : 0)}
  \pgfmathtruncatemacro{\r}{\n>=6 ? 2 : (\n>=2 ? 1 : 0)}
  \pgfmathtruncatemacro{\b}{\n>=7 ? 2 : (\n>=3 ? 1 : 0)}
  \pgfmathtruncatemacro{\l}{\n>=8 ? 2 : (\n>=4 ? 1 : 0)}
- \ifnum\t=1 \fill[hlred] (\x,0.33) circle(1.6pt);\fi \ifnum\t=2 \fill[hlred] (\x-0.08,0.33) circle(1.6pt); \fill[hlred] (\x+0.08,0.33) circle(1.6pt);\fi
- \ifnum\r=1 \fill[hlred] (\x+0.38,0) circle(1.6pt);\fi \ifnum\r=2 \fill[hlred] (\x+0.38,0.08) circle(1.6pt); \fill[hlred] (\x+0.38,-0.08) circle(1.6pt);\fi
- \ifnum\b=1 \fill[hlred] (\x,-0.33) circle(1.6pt);\fi \ifnum\b=2 \fill[hlred] (\x-0.08,-0.33) circle(1.6pt); \fill[hlred] (\x+0.08,-0.33) circle(1.6pt);\fi
- \ifnum\l=1 \fill[hlred] (\x-0.38,0) circle(1.6pt);\fi \ifnum\l=2 \fill[hlred] (\x-0.38,0.08) circle(1.6pt); \fill[hlred] (\x-0.38,-0.08) circle(1.6pt);\fi
- \node[font=\scriptsize,text=hlgrey] at (\x,-0.75){\n};}
-\node[font=\scriptsize,text=hlgrey,anchor=east] at (-0.6,-0.75){valence e$^-$:};
+ \pgfmathsetmacro{\xr}{\x+\w+0.17}\pgfmathsetmacro{\xl}{\x-\w-0.17}
+ \ifnum\t=1 \fill[cCrim] (\x,0.36) circle(1.6pt);\fi \ifnum\t=2 \fill[cCrim] (\x-0.08,0.36) circle(1.6pt); \fill[cCrim] (\x+0.08,0.36) circle(1.6pt);\fi
+ \ifnum\r=1 \fill[cCrim] (\xr,0) circle(1.6pt);\fi \ifnum\r=2 \fill[cCrim] (\xr,0.08) circle(1.6pt); \fill[cCrim] (\xr,-0.08) circle(1.6pt);\fi
+ \ifnum\b=1 \fill[cCrim] (\x,-0.36) circle(1.6pt);\fi \ifnum\b=2 \fill[cCrim] (\x-0.08,-0.36) circle(1.6pt); \fill[cCrim] (\x+0.08,-0.36) circle(1.6pt);\fi
+ \ifnum\l=1 \fill[cCrim] (\xl,0) circle(1.6pt);\fi \ifnum\l=2 \fill[cCrim] (\xl,0.08) circle(1.6pt); \fill[cCrim] (\xl,-0.08) circle(1.6pt);\fi
+ \node[font=\footnotesize,text=cSteel] at (\x,-0.85){\n};
+ \node[font=\footnotesize,text=cSteel] at (\x,-1.3){\bnd};}
+\node[font=\footnotesize,text=cSteel,anchor=east] at (-0.6,-0.85){valence electrons};
+\node[font=\footnotesize,text=cSteel,anchor=east] at (-0.6,-1.3){usual bonds};
 \end{tikzpicture}

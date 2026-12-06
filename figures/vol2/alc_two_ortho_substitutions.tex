@@ -1,14 +1,16 @@
-% fig:alc-two-ortho-substitutions: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+% fig:alc-two-ortho-substitutions: Kolbe (phenoxide + CO2 -> salicylic acid) and Reimer-Tiemann
+% (phenol + CHCl3/NaOH -> salicylaldehyde); drawn inline by \figinput (chemfig).
+% Ring [:-120]*6(...): C1 top bears O; the new group sits on C6 (upper right), ortho to it.
 \setchemfig{atom sep=1.6em}
 \begin{tabular}{c}
 \schemestart
-\chemfig{[:-120]*6((-[:90]O^{-})=-=-=-)}
-\arrow{->[\scriptsize (i) \ce{CO2}, 400 K, 4--7 atm][\scriptsize (ii) \ce{H3O+}]}[,2.4]
-\chemfig{[:-120]*6((-[:90]OH)-=-=-(-[:30]COOH)=)}\ \ \small salicylic acid (Kolbe)
-\schemestop\\[10pt]
+\chemname{\chemfig{[:-120]*6((-[:90]O^{-}Na^{+})=-=-=-)}}{sodium phenoxide}
+\arrow{->[\scriptsize (i) \ce{CO2}, 400 K, 4--7 atm][\scriptsize (ii) \ce{H3O+}]}[,2.6]
+\chemname{\chemfig{[:-120]*6((-[:90]OH)-=-=-(-[:30]COOH)=)}}{salicylic acid (Kolbe)}
+\schemestop\\[6pt]
 \schemestart
-\chemfig{[:-120]*6((-[:90]OH)=-=-=-)}
-\arrow{->[\scriptsize (i) \ce{CHCl3}, NaOH, 340 K][\scriptsize (ii) \ce{H3O+}]}[,2.4]
-\chemfig{[:-120]*6((-[:90]OH)-=-=-(-[:30]CHO)=)}\ \ \small salicylaldehyde (Reimer--Tiemann)
+\chemname{\chemfig{[:-120]*6((-[:90]OH)=-=-=-)}}{phenol}
+\arrow{->[\scriptsize (i) \ce{CHCl3}, NaOH(aq), 340 K][\scriptsize (ii) \ce{H3O+}]}[,2.6]
+\chemname{\chemfig{[:-120]*6((-[:90]OH)-=-=-(-[:30]CHO)=)}}{salicylaldehyde (Reimer--Tiemann)}
 \schemestop
 \end{tabular}

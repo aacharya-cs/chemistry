@@ -1,26 +1,52 @@
-% fig:purif-simple-distillation-thermometer: converted from the source book; cached by \tikzfig
-\begin{tikzpicture}[thick,font=\scriptsize]
-% heater
-\draw[fill=hlred!20] (-0.9,-1.55) rectangle (0.9,-1.3); \node at (0,-1.75){heat};
-% flask
-\draw[fill=hlblue!8] (0,-0.25) circle (0.95);
-\fill[hlblue!25] (-0.86,-0.55) arc (200:340:0.92) -- cycle;
-\draw (-0.18,0.68)--(-0.18,1.5) (0.18,0.68)--(0.18,1.5);
-% thermometer
-\draw[ink!70,line width=0.6pt] (0,2.6)--(0,1.25); \fill[hlred] (0,1.2) circle(0.06); \node[anchor=west] at (0.08,2.5){thermometer};
-% side arm and condenser
-\draw (0.18,1.35)--(1.0,1.05);
-\begin{scope}[rotate around={-22:(1.0,1.05)}]
-\draw[fill=hltealbg] (1.0,0.85) rectangle (4.6,1.25);
-\draw (0.9,1.05)--(4.9,1.05);
-\draw[->,hlblue] (4.2,0.6)--(4.2,0.85); \draw[->,hlblue] (1.45,1.25)--(1.45,1.55);
-\node[text=hlblue,anchor=north] at (4.2,0.6){water in};
-\node[text=hlblue,anchor=south] at (1.45,1.55){water out};
-\node at (2.8,1.42){condenser};
+% fig:purif-simple-distillation-thermometer: simple distillation apparatus (redrawn 2026-12-06); cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,line width=0.7pt]
+% ---- heat source
+\draw[fill=hlred!20] (-0.9,-1.45) rectangle (0.9,-1.2);
+\foreach \x in {-0.5,0,0.5}{\draw[hlred,thin,decorate,decoration={snake,amplitude=0.8pt,segment length=3pt}] (\x,-1.42)--(\x,-1.12);}
+% ---- round-bottom flask with liquid and boiling chips
+\fill[hlblue!25] (-0.94,-0.35) arc (200:340:1.0) -- cycle;
+\draw (-0.2,0.98) arc (101.5:438.5:1.0);
+\draw (-0.2,0.98)--(-0.2,1.6) (0.2,0.98)--(0.2,1.6);
+\foreach \p in {(-0.3,-0.75),(0.1,-0.85),(0.35,-0.65),(-0.05,-0.6)}{\fill[ink!70] \p circle (0.045);}
+% ---- still head
+\draw (-0.2,1.6)--(-0.2,3.0) (0.2,1.6)--(0.2,2.41) (0.2,2.57)--(0.2,3.0);
+\draw[fill=ink!30] (-0.25,3.0) rectangle (0.25,3.18);
+% ---- thermometer, bulb just below the side arm
+\draw[ink!80,line width=1.1pt] (0,4.1)--(0,2.4);
+\fill[hlred] (0,2.33) circle (0.075);
+% ---- side arm, Liebig condenser and adapter (axis tilted 20 degrees down)
+\begin{scope}[shift={(1.0,2.2)},rotate=-20]
+  \draw (-0.82,0.08)--(5.2,0.08) (-0.80,-0.08)--(5.2,-0.08);
+  \draw[fill=hltealbg] (0.4,-0.3) rectangle (4.3,0.3);
+  \draw (-0.82,0.08)--(5.2,0.08) (-0.80,-0.08)--(5.2,-0.08);
+  \draw (3.85,-0.3)--(3.85,-0.6) (4.0,-0.3)--(4.0,-0.6);
+  \draw (0.7,0.3)--(0.7,0.6) (0.85,0.3)--(0.85,0.6);
+  \coordinate (win) at (3.92,-0.6);
+  \coordinate (wout) at (0.78,0.6);
+  \coordinate (cond) at (2.4,0.3);
+  \coordinate (tipU) at (5.2,0.08);
+  \coordinate (tipL) at (5.2,-0.08);
 \end{scope}
-% receiver
-\draw[fill=hlblue!8] (4.85,-0.75) -- (4.7,-1.45) -- (5.6,-1.45) -- (5.45,-0.75) -- (5.4,-0.2) -- (4.9,-0.2) -- cycle;
-\fill[hlblue!30] (4.75,-1.42) rectangle (5.55,-1.15);
-\node[anchor=west] at (5.65,-1.0){distillate};
-\node[anchor=east] at (-1.05,0){mixture};
+% adapter: bends the vapour path down into the receiver
+\draw (tipU) .. controls +(0.25,-0.1) .. (6.04,0.1) -- (6.04,-0.45);
+\draw (tipL) .. controls +(0.1,-0.05) .. (5.88,0.1) -- (5.88,-0.45);
+% water flow
+\draw[->,hlblue,line width=0.9pt] ($(win)+(0,-0.55)$)--(win);
+\node[text=hlblue,anchor=north east] at ($(win)+(0.35,-0.55)$) {water in (lower end)};
+\draw[->,hlblue,line width=0.9pt] (wout)--++(0,0.5) node[anchor=south,text=hlblue] {water out (upper end)};
+% ---- receiver (conical flask) with distillate
+\draw[fill=hlblue!6] (5.84,-0.3)--(5.84,-0.7)--(5.3,-1.45)--(6.6,-1.45)--(6.08,-0.7)--(6.08,-0.3);
+\fill[hlblue!30] (5.43,-1.27)--(6.47,-1.27)--(6.6,-1.45)--(5.3,-1.45)--cycle;
+% ---- labels
+\node[anchor=west] at (0.1,4.0) {thermometer};
+\draw[leader] (-0.1,2.33)--(-1.0,2.33) node[anchor=east,align=right] {bulb level with\\the side arm};
+\draw[leader] (-0.2,2.8)--(-1.0,2.95) node[anchor=east] {still head};
+\draw[leader] (-0.75,0.4)--(-1.3,0.6) node[anchor=east] {round-bottom flask};
+\draw[leader] (-0.6,-0.5)--(-1.3,-0.3) node[anchor=east] {mixture};
+\draw[leader] (-0.3,-0.75)--(-1.3,-0.9) node[anchor=east] {boiling chips};
+\node[anchor=north] at (0,-1.5) {heat};
+\draw[leader] (cond)--++(0.6,0.75) node[anchor=south west,align=left] {Liebig condenser\\(cold-water jacket)};
+\draw[leader] (6.04,-0.1)--(6.6,0.1) node[anchor=west] {adapter};
+\draw[leader] (6.4,-1.0)--(7.0,-0.85) node[anchor=west] {receiver};
+\draw[leader] (6.3,-1.36)--(7.0,-1.4) node[anchor=west] {distillate};
 \end{tikzpicture}

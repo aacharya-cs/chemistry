@@ -1,11 +1,18 @@
-% fig:isomer-applying-cip-rules: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
-\begin{tikzpicture}[font=\footnotesize]
-\tikzset{grp/.style={draw=#1,fill=#1bg,rounded corners=2pt,minimum width=17mm,minimum height=7mm,align=center}}
-\node[grp=hlred] (a) at (0,0) {--CH$_2$OH\\\scriptsize(O,H,H)};
-\node[grp=hlamb] (b) at (2.4,0) {--CHO\\\scriptsize(O,O,H)};
-\node[grp=hlgreen] (c) at (4.8,0) {--COOH\\\scriptsize(O,O,O)};
-\node[grp=hlblue] (d) at (7.2,0) {--CH(CH$_3$)$_2$\\\scriptsize(C,C,H)};
-\node[grp=hlvio] (e) at (9.6,0) {--CH=CH$_2$\\\scriptsize(C,C,H)};
-\node[align=center,font=\scriptsize] at (4.8,-1.25){priority: \ --COOH $>$ --CHO $>$ --CH$_2$OH $>$ --C(CH$_3$)$_3$ (C,C,C)\\ $>$ --CH=CH$_2$ $>$ --CH(CH$_3$)$_2$ (both C,C,H) $>$ --CH$_2$CH$_3$ (C,H,H)};
-\node[align=center,font=\scriptsize,text=hlgrey,text width=11cm] at (4.8,-2.05){(vinyl beats isopropyl at the next sphere: its =CH$_2$ carbon carries (C,H,H), counting the duplicate, versus (H,H,H) for each CH$_3$ of isopropyl)};
+% fig:isomer-applying-cip-rules: seven carbon groups ranked by the CIP rules; drawn inline by \figinput (style with #1)
+\begin{tikzpicture}[font=\small]
+\tikzset{grp/.style={draw=#1,fill=#1bg,rounded corners=2pt,minimum width=22mm,minimum height=10mm,align=center,inner sep=2pt}}
+\node[grp=hlgreen] (a) at (0,0) {--COOH\\\footnotesize(O,O,O)};
+\node[grp=hlamb]   (b) at (3.2,0) {--CHO\\\footnotesize(O,O,H)};
+\node[grp=hlred]   (c) at (6.4,0) {--CH$_2$OH\\\footnotesize(O,H,H)};
+\node[grp=hlteal]  (d) at (9.6,0) {--C(CH$_3$)$_3$\\\footnotesize(C,C,C)};
+\node[grp=hlvio]   (e) at (1.6,-1.7) {--CH=CH$_2$\\\footnotesize(C,C,H)};
+\node[grp=hlblue]  (f) at (4.8,-1.7) {--CH(CH$_3$)$_2$\\\footnotesize(C,C,H)};
+\node[grp=hlgrey]  (g) at (8.0,-1.7) {--CH$_2$CH$_3$\\\footnotesize(C,H,H)};
+\foreach \u/\v in {a/b,b/c,c/d,e/f,f/g}{\node at ($(\u.east)!0.5!(\v.west)$) {$>$};}
+\node at ($(e.west)+(-0.35,0)$) {$>$};
+\node[align=left,font=\footnotesize,text=cSteel,text width=11.6cm,anchor=north] at (4.8,-2.75)
+  {First sphere: the three atoms on the attached carbon, listed in decreasing order and compared at the first
+   difference (one O beats three C, so --CH$_2$OH outranks --C(CH$_3$)$_3$). Vinyl and isopropyl tie at (C,C,H),
+   so go one sphere further, highest branch first: the =CH$_2$ carbon of vinyl carries (C,H,H), counting the
+   duplicate C, while each CH$_3$ of isopropyl carries only (H,H,H). Vinyl wins.};
 \end{tikzpicture}

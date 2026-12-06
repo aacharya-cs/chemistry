@@ -1,11 +1,15 @@
-% fig:gas-charles-s-law: converted from the source book; cached by \tikzfig
+% fig:gas-charles-s-law: redrawn in the review pass (lines labelled by pressure, annotation clear of the lines); cached by \tikzfig
 \begin{tikzpicture}
-\begin{axis}[width=10cm,height=5.2cm,xlabel={$t$ / $^\circ$C},ylabel={$V$},xmin=-300,xmax=200,ymin=0,ymax=4.6,ytick=\empty,xtick={-273,-200,-100,0,100,200}]
-\foreach \s/\c in {0.008/hlblue,0.011/hlteal,0.014/hlred}{
- \edef\temp{\noexpand\addplot[\c,very thick,domain=-40:200]{\s*(x+273.15)};}\temp
+\begin{axis}[width=10cm,height=5.4cm,xlabel={temperature $t$ / $^\circ$C},ylabel={volume $V$},xmin=-300,xmax=200,ymin=0,ymax=4.6,ytick=\empty,xtick={-273,-200,-100,0,100,200},clip=false]
+\foreach \s/\c in {0.008/hlblue,0.011/hlteal,0.0145/hlred}{
+ \edef\temp{\noexpand\addplot[\c,very thick,domain=-40:{min(200,4.4/\s-273.15)}]{\s*(x+273.15)};}\temp
  \edef\temp{\noexpand\addplot[\c,dashed,domain=-273.15:-40]{\s*(x+273.15)};}\temp }
 \addplot[only marks,mark=*,mark size=2pt,ink] coordinates{(-273.15,0)};
-\node[font=\scriptsize,align=left,anchor=west] (abs) at (axis cs:-262,2.2){all lines meet at\\$-273.15\,^\circ$C $= 0$ K}; \draw[->,ink] (abs.south west)--(axis cs:-271,0.08);
-\node[font=\scriptsize,align=center] at (axis cs:130,0.6){solid: measured\\dashed: extrapolated};
+\node[text=hlred,font=\scriptsize,anchor=south] at (axis cs:30.3,4.4){$p_1$};
+\node[text=hlteal,font=\scriptsize,anchor=west] at (axis cs:122,4.4){$p_2$};
+\node[text=hlblue,font=\scriptsize,anchor=west] at (axis cs:202,3.79){$p_3$};
+\node[font=\scriptsize,align=left,anchor=west] (abs) at (axis cs:-268,3.6){all lines meet at\\$-273.15\,^\circ$C $= 0$ K};
+\draw[->,ink] ([xshift=4pt]abs.south west)--(axis cs:-271,0.12);
+\node[font=\scriptsize,align=left,anchor=west] at (axis cs:60,1.0){solid: measured\\dashed: extrapolated\\same amount of gas,\\$p_1<p_2<p_3$};
 \end{axis}
 \end{tikzpicture}

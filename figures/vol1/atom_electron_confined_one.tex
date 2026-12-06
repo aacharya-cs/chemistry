@@ -1,10 +1,14 @@
-% fig:atom-electron-confined-one: converted from the source book; cached by \tikzfig
+% fig:atom-electron-confined-one: standing waves in a one-dimensional box; n half-waves, n-1 interior
+% nodes, energies E_1, 4E_1, 9E_1; cached by \tikzfig
 \begin{tikzpicture}[x=1.15cm,y=0.8cm,>=Stealth,font=\footnotesize]
- \foreach \n/\yo/\c in {1/0/hlblue,2/2.3/hlred,3/4.6/hlgreen}{
+ \foreach \n/\yo/\c/\e/\k in {1/0/hlblue/{E_1}/{0},2/2.3/hlred/{4E_1}/{1},3/4.6/hlgreen/{9E_1}/{2}}{
    \draw[ink!45] (0,\yo)--(3.1416,\yo);
    \draw[ink,thick] (0,\yo-0.65)--(0,\yo+0.85); \draw[ink,thick] (3.1416,\yo-0.65)--(3.1416,\yo+0.85);
    \draw[\c,thick,samples=80,domain=0:3.1416] plot(\x,{\yo+0.7*sin(\n*\x r)});
-   \node[\c,left,font=\scriptsize] at (-0.15,\yo){\(n=\n\)};
+   \node[\c,left] at (-0.15,\yo){\(n=\n\)};
+   \node[\c,right,align=left] at (3.3,\yo){\(E=\e\)\\[-1pt]\(\k\) interior node\ifnum\n=2\else s\fi};
  }
- \node[ink,font=\scriptsize] at (1.5708,-1.15){box width \(L\): only whole numbers of half-waves fit, so \(E_n\propto n^2\)};
+ \foreach \x in {1.5708}{\fill[hlred] (\x,2.3) circle(1.3pt);}
+ \foreach \x in {1.0472,2.0944}{\fill[hlgreen] (\x,4.6) circle(1.3pt);}
+ \node[ink] at (1.5708,-1.15){box width \(L\): only whole numbers of half-waves fit, so \(E_n\propto n^2\)};
 \end{tikzpicture}

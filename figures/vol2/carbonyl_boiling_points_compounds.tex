@@ -1,8 +1,14 @@
-% fig:carbonyl-boiling-points-compounds: converted from the source book; cached by \tikzfig
+% fig:carbonyl-boiling-points-compounds: boiling points of five compounds of molar mass 58-60 g/mol
+% (NCERT data: 273, 281, 322, 329, 370 K).  Cached by \tikzfig.
 \begin{tikzpicture}
-\begin{axis}[ybar,width=11cm,height=5.2cm,bar width=20pt,ymin=-10,ymax=110,xtick={1,2,3,4,5},xmin=0.4,xmax=5.6,
- xticklabels={butane (58),methoxyethane (60),propanal (58),propanone (58),propan-1-ol (60)},x tick label style={font=\scriptsize},
- ylabel={boiling point / $^\circ$C},nodes near coords,nodes near coords style={font=\scriptsize}]
-\addplot[fill=hlamb!70,draw=hlamb] coordinates {(1,-0.5) (2,7.4) (3,48.8) (4,56.1) (5,97.2)};
+\begin{axis}[ybar,width=11.5cm,height=5.6cm,bar width=22pt,ymin=-15,ymax=115,xtick={1,2,3,4,5},xmin=0.4,xmax=5.6,
+ xticklabels={butane\\(58),methoxyethane\\(60),propanal\\(58),propanone\\(58),propan-1-ol\\(60)},
+ x tick label style={font=\scriptsize,align=center,text width=19mm},typeset ticklabels with strut,
+ ylabel={boiling point / $^\circ$C},
+ extra y ticks={0},extra y tick style={grid=major,grid style={hair line,cGrey}},
+ nodes near coords,nodes near coords style={font=\scriptsize},
+ point meta=explicit symbolic]
+\addplot[fill=hlamb!70,draw=hlamb] coordinates {(1,-0.5)[$-0.5$] (2,7.4)[7.4] (3,48.8)[48.8] (4,56.1)[56.1] (5,97.2)[97.2]};
 \end{axis}
+\node[font=\scriptsize,text=cSteel,align=left,anchor=north west] at (0.2,4.25) {molar mass / g\,mol$^{-1}$ in brackets};
 \end{tikzpicture}
