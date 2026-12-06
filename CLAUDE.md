@@ -149,13 +149,34 @@ A box title is never empty. Don't nest boxes. Never put a `figure` float inside 
   given with the systematic one (acetone (propanone), phenol, aniline, toluene). Italic prefixes
   *o-, m-, p-, cis, trans, tert-, sec-, n-, meso, E, Z, R, S*; D and L upright. Saytzeff,
   Markovnikov, Hofmann. Electronic effects +I, −I, +R, −R.
-- **Notation, Volume I**: amount `n` (mol), molar mass `M`, molarity `M` the unit only (write
-  "molarity \(c\)" when a symbol is needed), molality `m` (the unit mol kg\(^{-1}\)); pressure `p`,
-  volume `V`, temperature `T` (kelvin); `R`, `N_A`, `k_B`; internal energy `U` (NCERT writes `U`;
-  say once that some books use `E`), enthalpy `H`, entropy `S`, Gibbs energy `G`, with `\Delta_r H^\circ`
-  style subscripts; heat `q`, work `w` with the IUPAC sign convention (work done **on** the system is
-  positive), stated once in Chapter 5. Equilibrium constants `K_c`, `K_p`, `K_w`, `K_a`, `K_b`,
-  `K_{sp}`; reaction quotient `Q`. Frequency `\nu`, wavelength `\lambda`, Planck's `h`.
+- **Notation (book-wide; one symbol, one meaning).** Follow NCERT/IUPAC:
+  - amount `n` (mol); molar mass `M` (g mol\(^{-1}\)); number of particles `N`; Avogadro `N_A`;
+    mass `m`; molarity written as concentration `c` or `[\mathrm{A}]` with unit `M` = mol L\(^{-1}\);
+    molality `m` (mol kg\(^{-1}\), as NCERT; in a passage that also needs a mass, write the mass `w`,
+    as NCERT does); mole fraction `x_\mathrm{A}`; mass percentage `w`.
+  - **pressure lower-case `p`** (`pV=nRT`, `p_\mathrm{ext}`, partial pressure `p_\mathrm{A}`, total
+    `p_\mathrm{total}`), volume `V`, temperature `T` in kelvin (Celsius `t`), gas constant
+    `R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}} = 0.0831\ \mathrm{L\,bar\,mol^{-1}\,K^{-1}}` (also
+    `0.0821 L atm` where a problem is in atm), Boltzmann `k_\mathrm{B}`.
+  - **STP is 273.15 K and 1 bar; molar volume of an ideal gas at STP is 22.7 L mol\(^{-1}\)** (owner's
+    decision, 2026-12-06, following current NCERT). Recompute every answer that used 22.4. Say once (in
+    Vol I ch01 and ch08) that older books use 22.4 L at 1 atm, 273 K. Volume strength of
+    \(\mathrm{H_2O_2}\) also uses 22.7.
+  - Thermodynamics: internal energy `U` (some books write `E`: say so once), enthalpy `H`, entropy `S`,
+    Gibbs energy `G`; standard state `^\circ` (written `^\circ`, not `^\ominus`); subscripts
+    `\Delta_\mathrm{r}H^\circ`, `\Delta_\mathrm{f}H^\circ`, `\Delta_\mathrm{c}H^\circ`,
+    `\Delta_\mathrm{vap}H`; heat `q`, work `w`, IUPAC sign convention (positive when **received** by the
+    system), `\Delta U = q + w`; heat capacities `C_p`, `C_V`, specific heat `c`.
+  - Equilibrium: `K_c`, `K_p`, `K_w`, `K_a`, `K_b`, `K_\mathrm{sp}`, `Q`; degree of dissociation
+    `\alpha`; p\(K_a\) in prose; pH upright.
+  - Electrochemistry (introduced in Vol I ch07): `E^\circ`, `E_\mathrm{cell}`, Faraday `F`, `\Delta G^\circ = -nFE^\circ`.
+  - Atom: frequency `\nu`, wavelength `\lambda`, wavenumber `\bar\nu`, Planck `h`, speed of light `c`
+    (beware: also concentration; never both in one passage), principal quantum number `n`, `l`, `m_l`,
+    `m_s`, Rydberg `R_\mathrm{H}` (never bare `R`, the gas constant), effective nuclear charge
+    `Z_\mathrm{eff}`, screening constant `\sigma`.
+  - Organic: R, R', Ar, X (halogen), Nu (nucleophile), E\(^+\) (electrophile), LG; +I, −I, +R, −R;
+    δ+ written `\delta+` in math **outside** `\mathrm` (Greek inside `\mathrm` prints as a ligature).
+  - Every symbol is defined at or before first use **in each chapter** where it reappears.
 - **Cross-volume links.** Where Organic rests on Physical (hybridisation, resonance, inductive
   effect, equilibrium constants, p\(K_a\), enthalpy) say so with `\chref`; where Physical has an
   organic application, point forward. Keep the two volumes' data (p\(K_a\) values, bond enthalpies,
@@ -189,49 +210,74 @@ A box title is never empty. Don't nest boxes. Never put a `figure` float inside 
   braced `{(CH_3)_3C}`; ring `*6(...)` starts at the top vertex going counter-clockwise; aromatic rings
   as Kekulé structures; `\ce{}` breaks on apostrophes; no `\ce` in pgfplots symbolic coordinates.
 
-## Upgrade pass (one chapter at a time)
+## Review and upgrade pass (one chapter at a time)
 
-The converted chapters are faithful to the sources but not yet in the house style. A chapter is
-upgraded when `tools/qualitygate.py` prints PASS for it and a reader would pass it against
-`tools/quality-rubric.md`. In order:
+The converted chapters are faithful to the sources but not yet good enough. The owner, reviewing the
+book, found explanations that were not comprehensive and thorough in many places, and figures with
+missing components, wrong labels and overlapping parts. Each chapter therefore gets a **careful
+review** followed by fixes. A chapter is done when `tools/qualitygate.py` prints PASS, every finding
+in its review log is resolved, and a reader would pass it against `tools/quality-rubric.md`.
 
-1. **Read** the whole chapter source (and, for context, the neighbouring chapters' openings). Keep
-   every piece of content: nothing is deleted unless it is wrong or duplicated, and then say so in the
-   commit message. Use `python3 tools/census.py` before and after.
-2. **Opening.** Keep the narrative hook. After it add `\begin{motivbox}{What this chapter does, and
-   what it builds on} ... \end{motivbox}`: what the chapter covers, why in this order, which earlier
-   chapters it uses (`\chref`, including the other volume), what comes next.
-3. **Prose.** Remove every em dash. British spelling. Turn inline "**Worked example:** ..."
-   paragraphs into `exbox`es (use `exbox`, not `\wex`: the gate counts `exbox`). Give every box a real title. Where a source `keyeq` became a bare
-   `keybox`, title it with the law's name. Convert major data tables into `tablebox`es with a label,
-   and cite them (`Table~\ref{tab:...}`). Make sure each section says why it comes next.
-4. **Correctness.** Check every statement and every number (recompute in Python). Fix errors; follow
-   NCERT for exam-facing statements where conventions differ.
-5. **Teaching quality.** Every major concept has its need, definition, intuition, a worked use, its
-   misconception, and its limits. Add worked examples (`exbox`) where a result is used but never
-   shown in use; add `misconception` boxes for the standard traps. Derive what a Class 11–12 student
-   can follow (`derivbox`); otherwise say "stated without proof, because ...".
-6. **Figures.** Render every figure (`tools/show.py`) and fix what is wrong (chemistry, overlaps,
-   clipping, text below 6.5pt). Cite every figure in the text. Rename a figure and its label if the
-   automatic name is meaningless (`halo_s_2_s` -> `halo_sn2_sn1_compare`; rename the file too).
-7. **Summary.** `\section{Summary}` with an `\begin{itemize}[itemsep=2pt]` of at least six bold-led items (the results and
-   rules to carry forward), then a `\smallskip\noindent\textbf{What to carry forward.}` paragraph
-   linking forward with `\chref` (see `../physics/chapters/vol5/ch01-shm.tex`).
-8. **Problem Types.** Every `archetype` gets a `\tell` (how to recognise the pattern) and a `\trap`
-   (where marks are lost) around its existing `\method`. Levels exactly NEET / JEE Main / JEE
-   Advanced in order; every solution final and recomputed. Add a problem where a type has only one.
-9. **Practice Problems.** At least 10, graded from routine to demanding and covering the chapter,
-   answers in `\subsection*{Answers}` (same count, same order). Add problems where the source has
-   fewer; every answer recomputed.
+**The review log.** Write `reviews/volN-chNN.md` (create the folder if needed): a table of findings,
+one row each: `| # | where (section / box / figure) | problem | fix | status |`, grouped
+**Correctness**, **Explanation and foundations**, **Figures**, **Notation**, **Coherence**,
+**Problems**. Status is `fixed` or `owner` (needs the owner's decision; say what you recommend). This
+log is the proposal the owner reads; keep entries specific ("Fig. ionisation-trend: Ne point missing,
+N/O dip labelled on wrong element" not "fixed figure").
+
+In order:
+
+1. **Read** the whole chapter and the openings and summaries of the chapters it depends on. Keep every
+   piece of content: nothing is deleted unless it is wrong or duplicated (log it). `python3
+   tools/census.py` before and after.
+2. **Explanations from the foundations.** For every concept, check that a student who has read only
+   the earlier chapters could follow it. Each concept needs, in order: why we need it (the question or
+   observation it answers); the definition; the physical picture or intuition (from electrostatics,
+   orbitals, energy and entropy, sterics, as appropriate); a derivation where a Class 11-12 student can
+   follow one (`derivbox`), otherwise "stated without proof, because ..."; a worked use (`exbox`);
+   its standard misconception (`misconception`); and its limits (where the model fails). Fill every
+   gap: terse paragraphs that state a result without the reasoning must be expanded; a term used before
+   it is defined must be defined or linked back with `\chref`/`\ref`. Rules learned as lists
+   (exceptions, orders, trends) must be explained, not just listed.
+3. **Coherence.** The opening hook, then the `motivbox` "What this chapter does, and what it builds on"
+   (links back, including the other volume, and forward). Every section opens by saying why it comes
+   next; every section ends leading into the next. No repetition between sections; no contradiction
+   with other chapters (grep the book for the same data: p\(K_a\), bond lengths and enthalpies,
+   electronegativities, radii). Remove em dashes; British spelling; every box titled (the light-rule
+   `misconception`, `connection`, `notepanel` take no title); "**Worked example:**" paragraphs become
+   `exbox`es; major data tables become labelled, cited `tablebox`es.
+4. **Notation.** Apply the book-wide notation above to every symbol in prose, boxes, figures and
+   problems (pressure `p`, STP 22.7 L, `R_\mathrm{H}` vs `R`, and so on). `tools/stylecheck.py` flags some
+   of it (capital P for pressure, Greek inside `\mathrm`).
+5. **Correctness.** Check every statement and recompute every number in Python (standard library).
+   NCERT for exam-facing statements where conventions differ; mention the alternative only if it helps.
+6. **Figures: audit every one.** Render at 150 dpi (`python3 tools/show.py PDF "caption words" --dpi
+   150`) and Read the PNG. For each figure, list what the caption and the surrounding text say it
+   shows, and check every item is drawn, labelled correctly, and legible: missing atoms, bonds, lone
+   pairs, charges, arrows, axes, axis labels, units, tick values, legend entries; labels on the wrong
+   curve or element; labels or arrows overlapping each other or the drawing; text clipped at the edge;
+   text below 6.5pt; chemistry or data that is wrong (curve shapes, trends, energy orderings, orbital
+   phases, VSEPR geometries, carbon and H counts, arrow start and end points). Fix by editing the
+   figure file, or redraw from scratch if it is muddled. Re-render and look again after every fix. Add a
+   figure wherever the text describes something a picture would make clear (shapes, orbital overlap,
+   energy profiles, apparatus, data trends) and none exists. Cite every figure in the text.
+7. **Summary** (`\begin{itemize}[itemsep=2pt]`, at least six bold-led items, then the "What to carry
+   forward" paragraph with `\chref` links).
+8. **Problem types.** `\tell`, `\method`, `\trap` for each; levels exactly NEET / JEE Main / JEE
+   Advanced in order (decide honestly for a bare "JEE"; renumber `prob:` labels and fix references);
+   every solution final and recomputed; at least two problems per type.
+9. **Practice problems.** At least 10, graded, covering the chapter, answers same count and order.
 10. **Build and look.** `tools/chapter.sh volN/chNN-slug`: 0 errors, no overfull box over 1pt, no
-    missing glyph. Render and look at every page you changed. Then `python3 tools/qualitygate.py
-    chapters/volN/chNN-slug.tex` must print PASS.
-11. **Commit** with a message saying what changed and why (one chapter per commit is fine).
+    missing glyph; look at every page; `python3 tools/qualitygate.py chapters/volN/chNN-slug.tex` PASS.
 
-Never declare a chapter finished while its build has errors or the gate fails.
+Never declare a chapter finished while its build has errors, the gate fails, or a log entry is open
+(other than `owner`).
 
 ## Status
 
-See the git log. Upgraded chapters (2026-12-06): Vol I ch07 (pilot).
-Open questions for the owner: molar volume 22.4 L (1 atm, used in ch01 and ch07) or NCERT's 22.7 L (1 bar)?
-May $\Delta G^\circ=-nFE^\circ$ be stated without proof in ch07 before the electrochemistry volume exists?
+See the git log and `reviews/`. Pilot upgrades (2026-12-06, under the earlier, lighter brief): Vol I
+ch07, Vol II ch06; both get the full review pass too. Owner's decisions (2026-12-06): STP molar volume
+22.7 L; Vol I ch07 gives a basic introduction to electrode potentials and \(\Delta G^\circ=-nFE^\circ\)
+(before the Class 12 electrochemistry volume). Policy for NCERT-versus-measured data (e.g. C-Cl in
+chlorobenzene 169 pm in NCERT): use the NCERT value in exam-facing text and give the measured value in
+a note.
