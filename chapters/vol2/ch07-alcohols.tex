@@ -1,0 +1,669 @@
+% Volume II, Chapter 7: Alcohols, Phenols and Ethers
+% Converted from the Organic Chemistry source by tools/convert/md2tex.py
+\partdivider{C}{Oxygen and Nitrogen Functional Groups}{Alcohols, phenols, ethers, carbonyl compounds, acids and amines: the functional groups of almost every drug, dye and fragrance, read through the same few ideas.}{\chref{ch:alcohols} Alcohols, Phenols and Ethers\\[1.2mm]
+\chref{ch:carbonyl} Aldehydes and Ketones\\[1.2mm]
+\chref{ch:acids} Carboxylic Acids and Their Derivatives\\[1.2mm]
+\chref{ch:amines} Amines and Diazonium Salts}
+
+\ncertchapter{7}{Alcohols, Phenols and Ethers}\chlabel{ch:alcohols}
+
+Put an --OH group on a carbon chain and the molecule acquires a new personality. It can hydrogen-bond, so it
+boils higher and mixes with water; it can lose a proton, gain one, or be oxidised. Ethanol is the alcohol of
+beverages, of hand sanitiser and of the biofuel blended into petrol; glycerol keeps cosmetics moist; menthol
+cools the tongue; cholesterol stiffens cell membranes. Put the --OH on a benzene ring instead and the
+result, phenol, is a million times more acidic and reacts with electrophiles almost explosively --- the
+basis of aspirin, Bakelite and antiseptics. Replace the hydrogen of --OH by a carbon group and you have an
+ether, the anaesthetic of the nineteenth century and a favourite solvent of the twentieth. This chapter
+treats the three families together because they share one atom, oxygen, and the same few electronic ideas
+explain all three.
+
+\section{Alcohols}\label{sec:alc-part-alcohols}
+
+\subsection{Structure and classification}\label{sec:alc-structure-classification}
+
+In an alcohol, the oxygen is sp\(^3\) hybridised, with two bonds and two lone pairs; the C--O--H angle is
+about 108.9°, slightly less than tetrahedral because the lone pairs repel more strongly than bonding pairs.
+Alcohols are classified as \textbf{monohydric}, \textbf{dihydric} (diols, such as ethane-1,2-diol, the
+antifreeze) or \textbf{trihydric} (glycerol) according to the number of --OH groups, and as
+\textbf{primary}, \textbf{secondary} or \textbf{tertiary} according to the carbon bearing the --OH
+(\chref{ch:orgfound}). Allylic and benzylic alcohols have the --OH on an sp\(^3\) carbon next to a C=C or a
+ring.
+
+\subsection{Preparation of alcohols}\label{sec:alc-preparation-alcohols}
+
+\begin{reactionbox}{Preparations of alcohols}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Acid-catalysed hydration of alkenes} (Markovnikov, via carbocation, rearrangements possible):
+  \(\mathrm{CH_3CH{=}CH_2 + H_2O \xrightarrow{H^+} CH_3CH(OH)CH_3}\).
+\item
+  \textbf{Hydroboration--oxidation of alkenes} (anti-Markovnikov, no rearrangement): diborane adds across
+  C=C with boron going to the less substituted carbon; alkaline hydrogen peroxide then replaces boron by
+  --OH: \[
+  \mathrm{3CH_3CH{=}CH_2 \xrightarrow{(BH_3)_2} (CH_3CH_2CH_2)_3B \xrightarrow{H_2O_2,\ OH^-} 3CH_3CH_2CH_2OH}
+  \]
+\item
+  \textbf{Reduction of carbonyl compounds}: aldehydes give 1° alcohols and ketones give 2° alcohols, with
+  \(\mathrm{H_2/Pd}\), \(\mathrm{NaBH_4}\) or \(\mathrm{LiAlH_4}\). Carboxylic acids and esters are reduced
+  to 1° alcohols only by the stronger \(\mathrm{LiAlH_4}\).
+\item
+  \textbf{Grignard reagents with carbonyl compounds} (Section~\ref{sec:alc-grignard-reagents-building}).
+\item
+  \textbf{Hydrolysis of haloalkanes} with aqueous NaOH (\chref{ch:halo}).
+\item
+  \textbf{Fermentation} of sugars by yeast:
+  \(\mathrm{C_6H_{12}O_6 \xrightarrow{zymase} 2C_2H_5OH + 2CO_2}\).
+\end{enumerate}
+
+\end{reactionbox}
+
+\begin{figure}[htbp]
+\centering
+\figinput{alc_two_ways_add}
+\figcaption{fig:alc-two-ways-add}{Two ways to add water to propene, with opposite regiochemistry. Acid-catalysed hydration goes through the more stable carbocation and puts OH on the more substituted carbon. In hydroboration the boron (the electrophilic end of B--H) goes to the less hindered, less substituted carbon, and it is later replaced by OH.}
+\end{figure}
+
+\subsection{Grignard reagents: building alcohols carbon by carbon}\label{sec:alc-grignard-reagents-building}
+
+The most versatile preparation joins two carbon fragments. The nucleophilic carbon of a Grignard reagent
+(\chref{ch:halo}, Section~\ref{sec:halo-reactions-metals-grignard}) attacks the electrophilic carbon of a
+carbonyl group; acid work-up then protonates the alkoxide:
+
+\begin{mechbox}{Grignard addition to a carbonyl group}
+
+\begin{center}
+\setchemfig{atom sep=2.0em}
+\chemfig{R-[@{rm}]MgX}\hspace{1.2em}\chemfig{@{c}C(-[:150]R')(-[:210]R'')=[@{co}]@{o}O}
+\chemmove{\draw[curly](rm)..controls +(-90:8mm) and +(-90:9mm)..(c.south); \draw[curly](co)..controls +(90:6mm) and +(90:6mm)..(o.north);}
+\ \ $\longrightarrow$\ \
+\chemfig{R'-C(-[2]R'')(-[6]R)-O^{-}\,{}^{+}MgX}
+\ \ $\xrightarrow{\ \mathrm{H_3O^+}\ }$\ \
+\chemfig{R'-C(-[2]R'')(-[6]R)-OH}
+\end{center}
+
+The C--Mg bond electrons attack the δ+ carbonyl carbon, while the C=O π electrons move onto oxygen. The
+magnesium alkoxide is hydrolysed by dilute acid to the alcohol. One new C--C bond has been made.
+
+\end{mechbox}
+
+The type of alcohol depends only on the carbonyl compound used:
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}\toprule
+Carbonyl compound & Product after hydrolysis \\
+\midrule
+methanal, HCHO & primary alcohol, \(\mathrm{RCH_2OH}\) \\
+any other aldehyde, \(\mathrm{R'CHO}\) & secondary alcohol, \(\mathrm{RR'CHOH}\) \\
+ketone, \(\mathrm{R'R''CO}\) & tertiary alcohol, \(\mathrm{RR'R''COH}\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{exbox}{}
+
+\textbf{Make 2-methylbutan-2-ol by a Grignard route.} The product is tertiary,
+\(\mathrm{(CH_3)_2C(OH)CH_2CH_3}\), so it comes from a ketone. Disconnect any one of the three C--C bonds to
+the carbinol carbon: \(\mathrm{CH_3CH_2MgBr}\) + propanone, or \(\mathrm{CH_3MgBr}\) + butanone. Either
+works.
+
+\end{exbox}
+
+\subsection{Physical properties}\label{sec:alc-physical-properties}
+
+Alcohols boil much higher than hydrocarbons or ethers of similar molar mass, because their molecules are
+linked by hydrogen bonds that must be broken on boiling:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{alc_boiling_points_three}
+\figcaption{fig:alc-boiling-points-three}{Boiling points of three compounds of almost equal molar mass (g mol$^{-1}$ in brackets). The ether, which cannot hydrogen-bond to itself, boils like the alkane; the alcohol boils over 80 $^\circ$C higher.}
+\end{figure}
+
+The same hydrogen bonding, this time to water, makes the lower alcohols soluble in water. Methanol, ethanol
+and propanol mix with water in all proportions. As the hydrocarbon chain lengthens, the nonpolar part
+dominates and solubility falls: butan-1-ol dissolves to about 7.7 g per 100 g of water, pentan-1-ol 2.2 g,
+hexan-1-ol only 0.6 g. Branching \emph{increases} solubility, because a more compact hydrocarbon part
+disturbs the water structure less.
+
+\subsection{Reactions: three kinds of bond to break}\label{sec:alc-reactions-three-kinds}
+
+An alcohol can react in three ways: by breaking the \textbf{O--H} bond (acting as an acid or a nucleophile),
+by breaking the \textbf{C--O} bond (losing --OH as water, after protonation), or by losing hydrogen from
+both O and the carbinol carbon (oxidation).
+
+\textbf{(a) Cleavage of O--H.}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Acidity.} Alcohols are very weak acids (p\(K_a\) 15.5--18, \chref{ch:electronic}): they react with
+  sodium to give alkoxides and hydrogen, \(\mathrm{2ROH + 2Na \to 2RONa + H_2}\), but not with NaOH. Acidity
+  falls 1° \textgreater{} 2° \textgreater{} 3°, because alkyl groups (+I) destabilise the alkoxide and
+  hinder its solvation.
+\item
+  \emph{Esterification.} Alcohols react with carboxylic acids (with conc. \(\mathrm{H_2SO_4}\) as catalyst,
+  reversibly), acid chlorides or anhydrides to give esters:
+  \(\mathrm{RCOOH + R'OH \rightleftharpoons RCOOR' + H_2O}\). Ethanoylation of salicylic acid gives aspirin.
+\end{itemize}
+
+\textbf{(b) Cleavage of C--O.} The --OH group is a poor leaving group (\(\mathrm{OH^-}\) is a strong base),
+but protonation turns it into \(\mathrm{{-}OH_2^+}\), which leaves as neutral water. This is why alcohols
+react with HX, and why acids catalyse dehydration.
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{With hydrogen halides}: \(\mathrm{ROH + HX \to RX + H_2O}\). Tertiary alcohols react by
+  S\textsubscript{N}1, rapidly, even with conc. HCl alone; primary alcohols need \(\mathrm{ZnCl_2}\) (a
+  Lewis acid that helps the --OH leave) and react by S\textsubscript{N}2. Reactivity: 3° \textgreater{} 2°
+  \textgreater{} 1°, and HI \textgreater{} HBr \textgreater{} HCl.
+\end{itemize}
+
+\begin{connection}
+
+The \textbf{Lucas test} turns this reactivity order into a diagnostic. Concentrated HCl with anhydrous
+\(\mathrm{ZnCl_2}\) (Lucas reagent) converts an alcohol to an alkyl chloride, which is insoluble and makes
+the solution cloudy. Tertiary alcohols give turbidity \emph{immediately}, secondary alcohols within about
+\emph{five minutes}, and primary alcohols \emph{not at room temperature}. The test applies only to alcohols
+soluble in the reagent (about six carbons or fewer).
+
+\end{connection}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{With phosphorus halides and thionyl chloride}: as in
+  \chref{ch:halo}, Section~\ref{sec:halo-preparation}.
+\item
+  \emph{Dehydration}. Heated with concentrated \(\mathrm{H_2SO_4}\) or \(\mathrm{H_3PO_4}\), alcohols lose
+  water. With ethanol, the product depends on temperature: at 443 K, elimination gives ethene; at 413 K,
+  with excess ethanol, a second molecule of alcohol attacks the protonated alcohol (S\textsubscript{N}2) to
+  give ethoxyethane. Ease of dehydration is 3° \textgreater{} 2° \textgreater{} 1° (carbocation stability),
+  and the alkene follows Saytzeff's rule, with rearrangements where possible
+  (\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-structure-preparation}).
+\end{itemize}
+
+\begin{mechbox}{Acid-catalysed dehydration of ethanol}
+
+\textbf{Step 1.} Protonation: \(\mathrm{CH_3CH_2{-}\ddot{O}H + H^+ \rightleftharpoons CH_3CH_2{-}OH_2^+}\)
+(fast). \textbf{Step 2.} Loss of water. For a primary alcohol a free primary carbocation is too unstable, so
+a base (\(\mathrm{HSO_4^-}\) or water) removes a β-hydrogen as the water leaves (E2-like). For secondary and
+tertiary alcohols, water leaves first to give a carbocation (E1). \textbf{Step 3.} Loss of \(\mathrm{H^+}\)
+from the carbon next to the cation forms the C=C bond and regenerates the acid catalyst. At lower
+temperature with excess alcohol, step 2 is replaced by S\textsubscript{N}2 attack of a second ethanol
+molecule, which leads to the ether.
+
+\end{mechbox}
+
+\textbf{(c) Oxidation.} Oxidation of an alcohol removes the H of --OH and an H from the carbinol carbon,
+forming C=O. So the outcome depends on how many hydrogens that carbon carries:
+
+\begin{figure}[htbp]
+\centering
+\figinput{alc_oxidation_alcohols_acidified}
+\figcaption{fig:alc-oxidation-alcohols-acidified}{Oxidation of alcohols. Acidified dichromate (orange \ce{Cr2O7^{2-}} turning green \ce{Cr^{3+}}) oxidises primary alcohols all the way to acids unless the aldehyde is distilled off as it forms; pyridinium chlorochromate (PCC) in dichloromethane stops cleanly at the aldehyde.}
+\end{figure}
+
+Heated copper at 573 K dehydrogenates primary alcohols to aldehydes and secondary alcohols to ketones
+(releasing \(\mathrm{H_2}\)); tertiary alcohols, which have no carbinol hydrogen, are dehydrated to alkenes
+instead. These two tests distinguish the three classes of alcohol.
+
+\begin{beyondbox}{}
+
+The roadside breathalyser of the 1960s used exactly this chemistry: ethanol in exhaled breath reduced orange
+dichromate to green chromium(III), and the length of the green zone in a tube measured the alcohol. Your
+liver does the same oxidation enzymatically --- ethanol to ethanal (alcohol dehydrogenase) and on to
+ethanoic acid. Methanol is poisonous because the same enzymes oxidise it to methanal and methanoic acid,
+which damage the optic nerve; the antidote is ethanol itself, which competes for the enzyme and lets the
+methanol be excreted unchanged.
+
+\end{beyondbox}
+
+\textbf{The iodoform test.} Alcohols containing the group \(\mathrm{CH_3CH(OH){-}}\) (ethanol, propan-2-ol,
+butan-2-ol) give a yellow precipitate of iodoform, \(\mathrm{CHI_3}\), with iodine and sodium hydroxide. The
+reagent first oxidises \(\mathrm{CH_3CH(OH)R}\) to the methyl ketone \(\mathrm{CH_3COR}\), which then gives
+the iodoform reaction (\chref{ch:carbonyl}). Methanol and propan-1-ol give no precipitate.
+
+\subsection{Methanol and ethanol}\label{sec:alc-methanol-ethanol}
+
+\textbf{Methanol} (``wood spirit'', once made by distilling wood) is now made from synthesis gas:
+\(\mathrm{CO + 2H_2 \xrightarrow{ZnO{-}Cr_2O_3,\ 573\text{--}673\ K,\ 200\text{--}300\ atm} CH_3OH}\). It is
+a solvent and a feedstock for methanal, and it is highly poisonous: about 10 mL can cause blindness and 30
+mL can kill.
+
+\textbf{Ethanol} is made by fermentation of sugars from molasses, sugarcane, grain or fruit, and
+industrially by hydration of ethene. Ethanol for industrial use is made undrinkable (\textbf{denatured}) by
+adding copper sulphate (colour) and pyridine (smell); the product is methylated spirit.
+
+\begin{connection}
+
+India's ethanol blending programme mixes ethanol from sugarcane molasses and grain into petrol, with a
+target of 20\% (E20). Burning ethanol releases carbon dioxide that the sugarcane recently absorbed from the
+air, cuts crude-oil imports, and gives farmers another market --- though it also competes with food crops
+for land and water, a trade-off still debated.
+
+\end{connection}
+
+\section{Phenols}\label{sec:alc-part-phenols}
+
+\subsection{Preparation of phenol}\label{sec:alc-preparation-phenol}
+
+Phenol (carbolic acid) was isolated from coal tar in 1834. Joseph Lister used it in 1867 as the first
+surgical antiseptic, spraying it over wounds and instruments, and post-operative deaths in his wards fell
+dramatically. Today about ten million tonnes a year are made, mostly for plastics (Bakelite, polycarbonates,
+nylon intermediates).
+
+\begin{reactionbox}{Preparations of phenol}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{From haloarenes} (Dow process): chlorobenzene with NaOH at 623 K and 300 atm gives sodium
+  phenoxide; acidification gives phenol
+  (\chref{ch:halo}, Section~\ref{sec:halo-haloarenes-resist-nucleophilic}).
+\item
+  \textbf{From benzenesulphonic acid}: fusion with NaOH gives sodium phenoxide,
+  \(\mathrm{C_6H_5SO_3Na + 2NaOH \to C_6H_5ONa + Na_2SO_3 + H_2O}\); then acid.
+\item
+  \textbf{From diazonium salts}: warming an aqueous solution of benzenediazonium chloride releases nitrogen
+  and gives phenol, \(\mathrm{C_6H_5N_2^+Cl^- + H_2O \to C_6H_5OH + N_2 + HCl}\) (\chref{ch:amines}).
+\item
+  \textbf{From cumene} (the main industrial route): cumene (isopropylbenzene, from benzene and propene) is
+  oxidised by air to cumene hydroperoxide, which is cleaved by dilute acid into phenol and propanone.
+\end{enumerate}
+
+\end{reactionbox}
+
+\begin{figure}[htbp]
+\centering
+\figinput{alc_cumene_process_makes}
+\figcaption{fig:alc-cumene-process-makes}{The cumene process makes two valuable products at once: every tonne of phenol comes with about 0.6 tonne of acetone. The economics of the process depend on selling both.}
+\end{figure}
+
+\subsection{Physical properties and acidity}\label{sec:alc-physical-properties-acidity}
+
+Phenol is a colourless crystalline solid (m.p. 314 K) that turns pink on standing in air through slow
+oxidation. Like alcohols, phenols hydrogen-bond, so they boil much higher than arenes of similar mass
+(phenol 455 K, toluene 384 K) and are moderately soluble in water (8 g per 100 g).
+
+Phenol is a weak acid (p\(K_a\) 10.0), about a million times stronger than ethanol, because its conjugate
+base, the phenoxide ion, is stabilised by delocalisation of the negative charge into the ring
+(\chref{ch:electronic}, Section~\ref{sec:elec-alcohols-phenols-carboxylic}). It dissolves in aqueous NaOH to
+form sodium phenoxide but does \emph{not} react with sodium hydrogencarbonate. Electron-withdrawing groups
+at \emph{ortho} and \emph{para} positions increase acidity (\emph{p}-nitrophenol 7.15, picric acid 0.4);
+electron-releasing groups decrease it (\emph{p}-cresol 10.26).
+
+\subsection{Reactions of phenol}\label{sec:alc-reactions-phenol}
+
+\textbf{(a) Electrophilic substitution.} The --OH group donates electrons into the ring (+R) so strongly
+that phenol reacts with electrophiles far faster than benzene, at the \emph{ortho} and \emph{para} positions
+(\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-directive-influence-substituents}). Often no catalyst is
+needed, and the problem is stopping at one substitution.
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Bromination}: with bromine water, phenol gives an immediate white precipitate of
+  2,4,6-tribromophenol. In water, phenol is partly ionised to the even more reactive phenoxide, and the
+  polar solvent helps polarise \(\mathrm{Br_2}\). To obtain monobromophenols, the reaction is run in a
+  nonpolar solvent (\(\mathrm{CS_2}\) or \(\mathrm{CHCl_3}\)) at 273 K, giving mainly \emph{p}-bromophenol
+  with some \emph{o}-bromophenol.
+\item
+  \emph{Nitration}: dilute nitric acid at 298 K gives a mixture of \emph{o}- and \emph{p}-nitrophenol, which
+  are separated by steam distillation. The \emph{ortho} isomer is steam-volatile because its intramolecular
+  O--H···O hydrogen bond leaves no --OH free to bond to water or to neighbouring molecules; the \emph{para}
+  isomer is held by intermolecular hydrogen bonds and stays behind. Concentrated nitric acid gives
+  2,4,6-trinitrophenol (picric acid), though in practice phenol is first sulphonated to avoid oxidation.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\figinput{alc_two_nitrophenols_ortho}
+\figcaption{fig:alc-two-nitrophenols-ortho}{The two nitrophenols. In the \emph{ortho} isomer the O--H points at a nitro oxygen and is satisfied internally, so its molecules interact only weakly with one another and with water.}
+\end{figure}
+
+\textbf{(b) Kolbe's reaction.} Sodium phenoxide reacts with carbon dioxide at about 400 K and 4--7 atm;
+acidification then gives 2-hydroxybenzoic acid (salicylic acid). The phenoxide ion, a far stronger
+nucleophile than phenol, attacks the weak electrophile \(\mathrm{CO_2}\) at the \emph{ortho} carbon.
+Salicylic acid is the starting material for aspirin (acetylsalicylic acid) and for methyl salicylate, the
+oil of wintergreen in pain-relief balms.
+
+\textbf{(c) Reimer--Tiemann reaction.} Phenol heated with chloroform and aqueous sodium hydroxide at about
+340 K, followed by acidification, gives 2-hydroxybenzaldehyde (salicylaldehyde). The base converts
+chloroform into dichlorocarbene, \(\mathrm{:CCl_2}\) (\(\mathrm{CHCl_3 + OH^- \to {}^-CCl_3 + H_2O}\);
+\(\mathrm{{}^-CCl_3 \to {:}CCl_2 + Cl^-}\)), an electron-deficient electrophile that attacks the
+\emph{ortho} position of phenoxide. The \(\mathrm{{-}CHCl_2}\) group formed is then hydrolysed to --CHO.
+
+\begin{figure}[htbp]
+\centering
+\figinput{alc_two_ortho_substitutions}
+\figcaption{fig:alc-two-ortho-substitutions}{Two \emph{ortho} substitutions of phenol by weak electrophiles. Both need the phenoxide ion, whose negative charge makes the ring reactive enough to attack \ce{CO2} or dichlorocarbene.}
+\end{figure}
+
+\textbf{(d) Other reactions.} Heating phenol with zinc dust removes the oxygen, giving benzene. Oxidation
+with sodium dichromate in sulphuric acid gives the yellow diketone 1,4-benzoquinone. Phenol forms esters
+with acid chlorides and anhydrides (not easily with carboxylic acids), and the --OH reacts with sodium to
+form sodium phenoxide and \(\mathrm{H_2}\).
+
+\textbf{Tests for phenol.} Phenols give a violet (sometimes blue or green) colour with neutral iron(III)
+chloride solution, from a coloured iron--phenoxide complex; alcohols do not. The white precipitate with
+bromine water is also characteristic.
+
+\section{Ethers}\label{sec:alc-part-ethers}
+
+\subsection{Preparation and properties}\label{sec:alc-preparation-properties}
+
+Ethers, \(\mathrm{R{-}O{-}R'}\), have two carbon groups on one oxygen. The C--O--C angle (about 111.7° in
+methoxymethane) is slightly larger than tetrahedral because of repulsion between the two bulky alkyl groups.
+
+\begin{reactionbox}{Preparations of ethers}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Dehydration of alcohols} (for symmetrical ethers from primary alcohols):
+  \(\mathrm{2C_2H_5OH \xrightarrow{conc.\ H_2SO_4,\ 413\ K} C_2H_5OC_2H_5 + H_2O}\). Secondary and tertiary
+  alcohols give alkenes instead.
+\item
+  \textbf{Williamson synthesis} (for any ether, symmetrical or not): an alkoxide or phenoxide reacts with a
+  primary haloalkane by S\textsubscript{N}2: \[
+  \mathrm{R{-}O^-Na^+ + R'{-}X \to R{-}O{-}R' + NaX}
+  \]
+\end{enumerate}
+
+\end{reactionbox}
+
+\begin{misconception}
+
+In the Williamson synthesis, the haloalkane \emph{must} be primary (or methyl). Alkoxides are strong bases,
+and with secondary or especially tertiary haloalkanes they cause elimination instead of substitution
+(\chref{ch:halo}, Section~\ref{sec:halo-elimination-substitution-elimination}). To make \emph{tert}-butyl
+methyl ether, use sodium \emph{tert}-butoxide with bromomethane --- not sodium methoxide with
+\emph{tert}-butyl bromide, which gives 2-methylpropene. Similarly, aryl ethers are made from phenoxide and a
+haloalkane, never from an alkoxide and a haloarene.
+
+\end{misconception}
+
+Ethers cannot hydrogen-bond with one another, so they boil like alkanes of similar mass (Figure 7.2). But
+their oxygen lone pairs can accept hydrogen bonds from water, so the lower ethers are about as soluble in
+water as the corresponding alcohols (ethoxyethane about 7 g per 100 g, close to butan-1-ol).
+
+\subsection{Reactions of ethers}\label{sec:alc-reactions-ethers}
+
+Ethers are among the least reactive organic compounds --- which is why they make good solvents. Their main
+reaction is cleavage of the C--O bond by concentrated hydrogen halides (HI \textgreater{} HBr ≫ HCl),
+especially hot HI:
+
+\[
+\mathrm{R{-}O{-}R' + HI \to RI + R'OH}, \qquad \text{with excess HI:}\ \mathrm{R'OH + HI \to R'I + H_2O}
+\]
+
+\begin{mechbox}{Cleavage of an ether by HI}
+
+\textbf{Step 1.} The ether oxygen is protonated, converting the poor leaving group \(\mathrm{RO^-}\) into a
+good one (ROH). \textbf{Step 2.} Iodide, a strong nucleophile, attacks one of the two carbons attached to
+the oxonium oxygen. If both groups are primary or methyl, attack is S\textsubscript{N}2 at the \textbf{less
+hindered} carbon, so methyl ethers give iodomethane. If one group is tertiary, the C--O bond on that side
+breaks first to give a tertiary carbocation (S\textsubscript{N}1), so the tertiary group becomes the iodide.
+
+\end{mechbox}
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}@{}}\toprule
+Ether & Products with one equivalent of HI & Why \\
+\midrule
+\(\mathrm{CH_3OCH_2CH_3}\) & \(\mathrm{CH_3I + CH_3CH_2OH}\) & S\textsubscript{N}2 at the less hindered methyl \\
+\(\mathrm{(CH_3)_3COCH_3}\) & \(\mathrm{(CH_3)_3CI + CH_3OH}\) & S\textsubscript{N}1 via the tertiary carbocation \\
+\(\mathrm{C_6H_5OCH_3}\) (anisole) & \(\mathrm{C_6H_5OH + CH_3I}\) & the aryl C--O bond has partial double-bond character and the phenyl carbon cannot be attacked (\chref{ch:halo}, Section~\ref{sec:halo-haloarenes-resist-nucleophilic}) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Electrophilic substitution of aryl ethers.} The alkoxy group of anisole activates the ring and
+directs \emph{ortho/para}, like --OH but more gently. Anisole is brominated by bromine in ethanoic acid
+without a catalyst (mainly \emph{p}-bromoanisole), nitrated by mixed acid (\emph{o}- and
+\emph{p}-nitroanisole), and undergoes Friedel--Crafts alkylation and acylation.
+
+\begin{connection}
+
+On 16 October 1846, at Massachusetts General Hospital, William Morton anaesthetised a patient with diethyl
+ether while a surgeon removed a tumour from his neck, painlessly. Within months ether anaesthesia was used
+across Europe. Ether is no longer used clinically --- it is highly flammable, and on standing in air it
+forms explosive peroxides --- but its modern successors, such as sevoflurane, are fluorinated ethers.
+
+\end{connection}
+
+\section{Summary}\label{sec:alc-summary}
+% TODO(upgrade): write the summary
+
+\section{Problem Types}\label{sec:alc-problem-types}
+
+\subsection*{Alcohols}
+
+\begin{archetype}{Grignard synthesis of alcohols}\label{arch:alc-1}
+
+\method HCHO → 1° (\(\mathrm{RCH_2OH}\)); RCHO → 2°; ketone → 3°; also epoxide (oxirane) → 1° alcohol with
+two extra carbons. To plan: identify the carbinol carbon, break one C--C bond to it, put MgX on the fragment
+you removed and C=O on the rest.
+
+\prob{NEET}\label{prob:alc-1-1} \(\mathrm{CH_3MgBr}\) + methanal, then hydrolysis, gives (a) methanol (b)
+ethanol (c) propan-2-ol (d) ethanal. \sol (b).
+
+\prob{NEET}\label{prob:alc-1-2} Which pair gives a tertiary alcohol: (a) \(\mathrm{C_2H_5MgBr}\) + HCHO (b)
+\(\mathrm{CH_3MgBr}\) + \(\mathrm{CH_3CHO}\) (c) \(\mathrm{CH_3MgBr}\) + \(\mathrm{CH_3COCH_3}\) (d)
+\(\mathrm{CH_3MgBr}\) + \(\mathrm{H_2O}\)? \sol (c): 2-methylpropan-2-ol.
+
+\prob{JEE Main}\label{prob:alc-1-3} Give two Grignard routes to butan-2-ol. \sol
+\(\mathrm{CH_3CH_2MgBr + CH_3CHO}\), or \(\mathrm{CH_3MgBr + CH_3CH_2CHO}\).
+
+\prob{JEE Advanced}\label{prob:alc-1-4} Which carbonyl compound and Grignard reagent give
+2-phenylpropan-2-ol, and why can't phenol be used to make the Grignard reagent? \sol \(\mathrm{C_6H_5MgBr}\)
++ propanone, or \(\mathrm{CH_3MgBr}\) + acetophenone. A Grignard reagent cannot carry an acidic O--H in the
+same molecule (it would protonate itself), so phenol is no use; bromobenzene is.
+
+\end{archetype}
+
+\begin{archetype}{Hydration versus hydroboration--oxidation}\label{arch:alc-2}
+
+\method \(\mathrm{H_2O/H^+}\): Markovnikov, via carbocation, rearrangement possible. \(\mathrm{B_2H_6}\)
+then \(\mathrm{H_2O_2/OH^-}\): anti-Markovnikov, syn addition, no rearrangement. Choose by where you want
+the OH.
+
+\prob{NEET}\label{prob:alc-2-1} Propene to propan-1-ol: (a) \(\mathrm{H_2O/H^+}\) (b) \(\mathrm{B_2H_6}\),
+then \(\mathrm{H_2O_2/NaOH}\) (c) \(\mathrm{KMnO_4}\) (d) HBr then KOH(aq). \sol (b). (HBr \emph{without}
+peroxide followed by KOH would give propan-2-ol.)
+
+\prob{JEE Main}\label{prob:alc-2-2} 3,3-Dimethylbut-1-ene with \(\mathrm{H_2O/H^+}\) gives mainly
+2,3-dimethylbutan-2-ol, but by hydroboration--oxidation gives 3,3-dimethylbutan-1-ol. Explain. \sol Acid
+hydration forms a secondary cation that undergoes a methyl shift to a tertiary cation before water adds.
+Hydroboration involves no carbocation, so no rearrangement; boron (then OH) goes to the terminal carbon.
+
+\end{archetype}
+
+\begin{archetype}{Distinguishing primary, secondary and tertiary alcohols}\label{arch:alc-3}
+
+\method Lucas reagent: 3° immediate turbidity, 2° about 5 min, 1° none at room temperature. Cu at 573 K: 1°
+→ aldehyde, 2° → ketone, 3° → alkene. Dichromate: 1° and 2° turn it green, 3° do not. Iodoform: positive
+only for \(\mathrm{CH_3CH(OH)}{-}\).
+
+\prob{NEET}\label{prob:alc-3-1} Which alcohol gives immediate turbidity with Lucas reagent: (a) butan-1-ol
+(b) butan-2-ol (c) 2-methylpropan-2-ol (d) 2-methylpropan-1-ol? \sol (c).
+
+\prob{JEE Main}\label{prob:alc-3-2} Which gives a positive iodoform test: (a) methanol (b) propan-1-ol (c)
+propan-2-ol (d) 2-methylpropan-2-ol? \sol (c): it contains \(\mathrm{CH_3CH(OH)}{-}\).
+
+\prob{JEE Main}\label{prob:alc-3-3} An alcohol \(\mathrm{C_4H_{10}O}\) gives an alkene, not a carbonyl
+compound, over hot copper. Identify it. \sol 2-Methylpropan-2-ol (tertiary).
+
+\end{archetype}
+
+\begin{archetype}{Oxidation, dehydration and esterification products}\label{arch:alc-4}
+
+\method 1° → RCHO (PCC, Cu) → RCOOH (\(\mathrm{KMnO_4}\), \(\mathrm{K_2Cr_2O_7/H^+}\)); 2° → ketone; 3°
+resists. Dehydration: conc. \(\mathrm{H_2SO_4}\), 443 K → alkene (Saytzeff, check rearrangement); 413 K,
+excess 1° alcohol → ether. Acid + alcohol (\(\mathrm{H^+}\)) → ester.
+
+\prob{NEET}\label{prob:alc-4-1} Ethanol with excess conc. \(\mathrm{H_2SO_4}\) at 443 K gives (a) ethene (b)
+ethoxyethane (c) ethanal (d) ethanoic acid. \sol (a).
+
+\prob{JEE Main}\label{prob:alc-4-2} Product of oxidation of propan-1-ol with PCC? With acidified
+\(\mathrm{K_2Cr_2O_7}\) under reflux? \sol Propanal; propanoic acid.
+
+\prob{JEE Advanced}\label{prob:alc-4-3} A compound \(\mathrm{C_5H_{12}O}\) is oxidised to a ketone, gives a
+positive iodoform test, and on dehydration gives 2-methylbut-2-ene as the major alkene. Identify it. \sol It
+is a secondary alcohol with \(\mathrm{CH_3CH(OH)}{-}\): 3-methylbutan-2-ol,
+\(\mathrm{CH_3CH(OH)CH(CH_3)_2}\). Dehydration gives a secondary cation that shifts H to become tertiary,
+losing H to give the trisubstituted 2-methylbut-2-ene.
+
+\end{archetype}
+
+\subsection*{Phenols and Ethers}
+
+\begin{archetype}{Preparation of phenol and its named reactions}\label{arch:alc-5}
+
+\method Phenol from: ArCl (Dow, NaOH 623 K/300 atm), \(\mathrm{ArSO_3H}\) (NaOH fusion),
+\(\mathrm{ArN_2^+}\) (warm water), cumene (\(\mathrm{O_2}\) then \(\mathrm{H^+}\), with propanone). Phenol
+to: salicylic acid (Kolbe: NaOPh + \(\mathrm{CO_2}\)); salicylaldehyde (Reimer--Tiemann:
+\(\mathrm{CHCl_3}\)/NaOH, via \(\mathrm{:CCl_2}\)); benzene (Zn dust); benzoquinone
+(\(\mathrm{Na_2Cr_2O_7/H^+}\)).
+
+\prob{NEET}\label{prob:alc-5-1} The by-product of the cumene process for phenol is (a) ethanal (b) propanone
+(c) methanol (d) propanal. \sol (b).
+
+\prob{NEET}\label{prob:alc-5-2} The electrophile in the Reimer--Tiemann reaction is (a) \(\mathrm{CHCl_3}\)
+(b) \(\mathrm{{}^-CCl_3}\) (c) \(\mathrm{:CCl_2}\) (d) \(\mathrm{CCl_4}\). \sol (c), dichlorocarbene.
+
+\prob{JEE Main}\label{prob:alc-5-3} Phenol, when heated with zinc dust, gives? Phenol with \(\mathrm{CO_2}\)
+and NaOH at 400 K, then acid, gives? \sol Benzene; salicylic acid (2-hydroxybenzoic acid).
+
+\end{archetype}
+
+\begin{archetype}{Electrophilic substitution of phenol}\label{arch:alc-6}
+
+\method --OH strongly activates and directs \emph{o/p}. Bromine water → 2,4,6-tribromophenol (white ppt);
+\(\mathrm{Br_2}\) in \(\mathrm{CS_2}\), 273 K → mainly \emph{p}-bromophenol. Dilute \(\mathrm{HNO_3}\) →
+\emph{o}- + \emph{p}-nitrophenol (separate by steam distillation; \emph{o} volatile). Conc.
+\(\mathrm{HNO_3}\) → picric acid.
+
+\prob{NEET}\label{prob:alc-6-1} Phenol with bromine water gives (a) \emph{o}-bromophenol (b)
+\emph{p}-bromophenol (c) 2,4,6-tribromophenol (d) bromobenzene. \sol (c).
+
+\prob{JEE Main}\label{prob:alc-6-2} Why is \emph{o}-nitrophenol steam-volatile while \emph{p}-nitrophenol is
+not? \sol Intramolecular hydrogen bonding in the \emph{ortho} isomer prevents association with other
+molecules and with water; the \emph{para} isomer is associated by intermolecular hydrogen bonds.
+
+\prob{JEE Advanced}\label{prob:alc-6-3} Why does bromination of phenol stop at monobromination in
+\(\mathrm{CS_2}\) at low temperature but not in water? \sol In water, phenol partly ionises to the much more
+reactive phenoxide and the polar solvent polarises \(\mathrm{Br_2}\), so substitution is fast at every
+activated position. In nonpolar \(\mathrm{CS_2}\) there is no phenoxide, \(\mathrm{Br_2}\) is less
+polarised, and the low temperature slows the reaction enough to stop after one substitution, mainly
+\emph{para} (less hindered).
+
+\end{archetype}
+
+\begin{archetype}{Williamson synthesis: choosing the reagents}\label{arch:alc-7}
+
+\method Ether \(\mathrm{R{-}O{-}R'}\): choose the disconnection in which the halide is primary (or methyl)
+and the alkoxide carries the bulky or aryl group. Tertiary or aryl halides never work. Check: would the
+alkoxide cause elimination instead?
+
+\prob{NEET}\label{prob:alc-7-1} Best reagents for 2-methoxy-2-methylpropane: (a)
+\(\mathrm{CH_3ONa + (CH_3)_3CBr}\) (b) \(\mathrm{(CH_3)_3CONa + CH_3Br}\) (c)
+\(\mathrm{CH_3OH + (CH_3)_3COH}\) (d) \(\mathrm{CH_3Br + (CH_3)_3CBr}\). \sol (b).
+
+\prob{JEE Main}\label{prob:alc-7-2} How would you prepare anisole by the Williamson synthesis? \sol Sodium
+phenoxide + iodomethane (or bromomethane). Bromobenzene with sodium methoxide does not react under ordinary
+conditions.
+
+\prob{JEE Main}\label{prob:alc-7-3} What is formed when sodium ethoxide reacts with 2-bromo-2-methylpropane?
+\sol Mainly 2-methylpropene (elimination), with little ether.
+
+\end{archetype}
+
+\begin{archetype}{Cleavage of ethers by HI}\label{arch:alc-8}
+
+\method Protonate O. Two primary/methyl groups: I\(^-\) attacks the less hindered carbon
+(S\textsubscript{N}2) → smaller alkyl iodide + larger alcohol. One tertiary group: S\textsubscript{N}1 →
+tertiary iodide + other alcohol. Aryl--O bond never breaks: ArOR → ArOH + RI. Excess HI converts the alcohol
+to RI too (but never ArOH to ArI).
+
+\prob{NEET}\label{prob:alc-8-1} Anisole + HI gives (a) iodobenzene + methanol (b) phenol + iodomethane (c)
+benzene + methanol (d) phenol + methanol. \sol (b).
+
+\prob{JEE Main}\label{prob:alc-8-2} 1-Methoxypropane with one equivalent of hot HI gives? \sol Iodomethane
+and propan-1-ol.
+
+\prob{JEE Main}\label{prob:alc-8-3} \emph{tert}-Butyl ethyl ether with HI gives? \sol 2-Iodo-2-methylpropane
+and ethanol (S\textsubscript{N}1 at the tertiary carbon).
+
+\end{archetype}
+
+\begin{archetype}{Distinguishing alcohols, phenols and ethers}\label{arch:alc-9}
+
+\method Phenol: violet with neutral \(\mathrm{FeCl_3}\); white ppt with bromine water; dissolves in NaOH,
+not in \(\mathrm{NaHCO_3}\). Alcohol: \(\mathrm{H_2}\) with Na; Lucas, dichromate, iodoform as appropriate.
+Ether: no reaction with Na; soluble in cold conc. \(\mathrm{H_2SO_4}\).
+
+\prob{NEET}\label{prob:alc-9-1} Which gives a violet colour with neutral \(\mathrm{FeCl_3}\): (a) ethanol
+(b) phenol (c) benzyl alcohol (d) anisole? \sol (b).
+
+\prob{JEE Main}\label{prob:alc-9-2} How would you distinguish benzyl alcohol from \emph{p}-cresol (both
+\(\mathrm{C_7H_8O}\))? \sol \emph{p}-Cresol is a phenol: it gives a violet colour with \(\mathrm{FeCl_3}\)
+and dissolves in NaOH; benzyl alcohol does neither.
+
+\prob{JEE Advanced}\label{prob:alc-9-3} Compounds A, B and C are isomers \(\mathrm{C_7H_8O}\). A dissolves
+in NaOH; B reacts with sodium but not with NaOH; C reacts with neither. Identify them. \sol A: a cresol
+(phenol). B: benzyl alcohol. C: anisole (methoxybenzene).
+
+\end{archetype}
+
+\section{Practice Problems}\label{sec:alc-practice}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Give the product of hydroboration--oxidation of 2-methylpropene.
+\item
+  Which Grignard reagent and carbonyl compound give 3-methylpentan-3-ol?
+\item
+  Arrange in increasing boiling point: ethanol, methoxymethane, propane.
+\item
+  Arrange in increasing acidity: ethanol, phenol, \emph{p}-nitrophenol, water.
+\item
+  Write the products when 2-methylbutan-2-ol is heated with conc. \(\mathrm{H_2SO_4}\).
+\item
+  Name the product of the Kolbe reaction of sodium phenoxide, and one medicine made from it.
+\item
+  Which reagents would you use to make ethyl phenyl ether?
+\item
+  Predict the products of treating 2-ethoxy-2-methylpropane with hot HI.
+\end{enumerate}
+
+\subsection*{Answers}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  2-Methylpropan-1-ol (anti-Markovnikov).
+\item
+  \(\mathrm{CH_3CH_2MgBr}\) + butanone (or \(\mathrm{CH_3MgBr}\) + pentan-3-one).
+\item
+  Propane (231 K) \textless{} methoxymethane (248 K) \textless{} ethanol (351 K).
+\item
+  Ethanol \textless{} water \textless{} phenol \textless{} \emph{p}-nitrophenol.
+\item
+  2-Methylbut-2-ene (major, Saytzeff) and 2-methylbut-1-ene (minor).
+\item
+  Salicylic acid (2-hydroxybenzoic acid); aspirin (acetylsalicylic acid).
+\item
+  Sodium phenoxide and bromoethane (or iodoethane).
+\item
+  2-Iodo-2-methylpropane and ethanol (with excess HI, ethanol becomes iodoethane).
+\end{enumerate}

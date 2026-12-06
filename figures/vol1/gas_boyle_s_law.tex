@@ -1,0 +1,11 @@
+% fig:gas-boyle-s-law: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=6.2cm,height=5cm,xlabel={$V$},ylabel={$P$},xmin=0,xmax=10,ymin=0,ymax=10,xtick=\empty,ytick=\empty,title={\footnotesize $P$ vs $V$ (isotherms)}]
+\addplot[hlblue,thick,domain=0.6:10,samples=60]{6/x}; \addplot[hlteal,thick,domain=1:10,samples=60]{10/x}; \addplot[hlred,thick,domain=1.5:10,samples=60]{15/x};
+\node[text=hlblue,font=\scriptsize,anchor=south west] at (axis cs:5,1.2){$T_1$}; \node[text=hlteal,font=\scriptsize,anchor=south west] at (axis cs:5,2.0){$T_2$}; \node[text=hlred,font=\scriptsize,anchor=south west] at (axis cs:5,3.0){$T_3$};
+\end{axis}
+\begin{axis}[xshift=7cm,width=6.2cm,height=5cm,xlabel={$1/V$},ylabel={$P$},xmin=0,xmax=1,ymin=0,ymax=10,xtick=\empty,ytick=\empty,title={\footnotesize $P$ vs $1/V$}]
+\addplot[hlblue,thick,domain=0:1]{6*x}; \addplot[hlteal,thick,domain=0:1]{10*x}; \addplot[hlred,thick,domain=0:0.66]{15*x};
+\node[font=\scriptsize,align=center] at (axis cs:0.62,2.2){slope $= nRT$};
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,2342 @@
+% Volume I, Chapter 4: Chemical Bonding and Molecular Structure
+% Converted from the Physical Chemistry source by tools/convert/md2tex.py
+\partdivider{B}{Bonds and Energy}{Why atoms join, what shapes the molecules they make, and the energy bookkeeping that decides whether any change can happen at all.}{\chref{ch:bonding} Chemical Bonding and Molecular Structure\\[1.2mm]
+\chref{ch:thermo} Thermodynamics}
+
+\ncertchapter{4}{Chemical Bonding and Molecular Structure}\chlabel{ch:bonding}
+
+\section{Foundations: Why Atoms Bond}\label{sec:bond-part-foundations-atoms-bond}
+
+Every substance you have ever touched is held together by chemical bonds, yet a bond is not a little stick
+between atoms: it is an arrangement of electrons that leaves the atoms with \emph{lower energy} together
+than apart. This chapter asks why that happens, which arrangements nature chooses, and how those choices fix
+the shapes, polarities and magnetic properties of molecules. It draws directly on the orbitals of
+\chref{ch:atom} and the ionisation enthalpies and electronegativities of Chapter 3.
+
+\begin{notepanel}
+
+\textbf{What you should be able to do by the end of this chapter:}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  explain, in terms of \emph{energy}, why atoms form chemical bonds at all;
+\item
+  draw Lewis symbols and complete Lewis structures for molecules and polyatomic ions;
+\item
+  distinguish ionic, covalent and coordinate (dative) bonds, and explain the continuum between them;
+\item
+  calculate formal charges and use them to choose between competing Lewis structures;
+\item
+  identify resonance structures, compute average bond order, and state precisely what resonance does and
+  does not mean;
+\item
+  account for the principal exceptions to the octet rule;
+\item
+  define and reason about bond length, bond angle, bond enthalpy, bond order and bond polarity;
+\item
+  predict molecular shape using VSEPR theory, including the lone-pair effects that distort ideal angles;
+\item
+  explain covalent bonding through valence-bond theory in terms of orbital overlap, and distinguish
+  \(\sigma\) and \(\pi\) bonds;
+\item
+  assign hybridisation and connect it to molecular geometry;
+\item
+  construct molecular-orbital configurations for homonuclear diatomics of the second period;
+\item
+  compute molecular-orbital bond order and predict magnetic behaviour (paramagnetic vs diamagnetic);
+\item
+  explain intermolecular and intramolecular hydrogen bonding and the physical anomalies it produces.
+\end{enumerate}
+
+\end{notepanel}
+
+\subsection{Why do atoms form bonds? The energy picture}\label{sec:bond-do-atoms-form}
+
+The single most important idea in this entire chapter is contained in one sentence:
+
+\begin{keybox}{}
+
+A chemical bond forms whenever bringing atoms together lowers the total energy of the system.
+
+\end{keybox}
+
+Everything else --- octets, Lewis dots, hybridisation --- is bookkeeping built on top of this. So we must
+understand it physically before anything else.
+
+\subsubsection{The classic experiment in your head: two hydrogen atoms}
+
+Imagine two hydrogen atoms infinitely far apart. Each is neutral, each has one electron, and they do not
+feel each other. We agree to call the energy of this ``infinitely separated'' situation \textbf{zero} --- it
+is our reference level.
+
+Now slowly push them together and watch the total potential energy. Four electrical interactions switch on,
+two attractive and two repulsive:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Attractions} (energy-lowering): the electron of atom A is attracted to the nucleus of atom B, and
+  the electron of atom B is attracted to the nucleus of atom A.
+\item
+  \textbf{Repulsions} (energy-raising): the two nuclei repel each other, and the two electrons repel each
+  other.
+\end{itemize}
+
+At large separations the attractions dominate, because each electron can sit \emph{between} the nuclei and
+be pulled by both. The total energy therefore \textbf{falls} as the atoms approach. But the nuclei cannot
+get arbitrarily close: nucleus--nucleus repulsion grows extremely steeply at short range (it scales like
+\(1/r\) and there is nothing to screen it once the atoms interpenetrate). At some separation the falling
+attraction is exactly balanced by the rising repulsion, and the energy reaches a \textbf{minimum}. Push
+closer than this and the energy shoots back up.
+
+The graph of potential energy versus internuclear distance --- the \textbf{potential-energy curve} --- is
+the most important picture in chemistry:
+
+\begin{figure}[htbp]
+\centering
+\figinput{bond_potential_energy_curve}
+\figcaption{fig:bond-potential-energy-curve}{The potential-energy curve for two approaching atoms. The minimum fixes the bond length; its depth below the zero reference equals the bond dissociation enthalpy.}
+\end{figure}
+
+From this one curve, three quantities that the syllabus treats as separate definitions all fall out at once:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Bond length} is the internuclear distance at the minimum of the curve --- the equilibrium
+  separation the atoms settle at. For \(\mathrm{H_2}\) this is about \(74\ \mathrm{pm}\) (picometres;
+  \(1\ \mathrm{pm} = 10^{-12}\ \mathrm{m}\)).
+\item
+  \textbf{Bond (dissociation) enthalpy} is the \emph{depth} of the well: the energy you must supply to climb
+  back out of the minimum to zero, i.e.~to pull the atoms apart again. For \(\mathrm{H_2}\) this is about
+  \(436\ \mathrm{kJ\,mol^{-1}}\).
+\item
+  \textbf{Bond vibration} happens because the atoms are not frozen at the minimum; they oscillate within the
+  well, which is why ``bond length'' is really an average.
+\end{itemize}
+
+\subsubsection{Why "more stable" means "lower energy"}
+
+Students often hear ``the bonded state is more stable'' without a definition of stable. Here it is precise:
+a system is more stable when it sits in a lower potential-energy state, because it would have to
+\emph{absorb} energy to leave that state. Forming the \(\mathrm{H_2}\) bond releases
+\(436\ \mathrm{kJ\,mol^{-1}}\); to break it you must put that energy back. Nature tends downhill in energy,
+so atoms bond.
+
+\subsubsection{\texorpdfstring{The octet rule is a \emph{consequence}, not a cause}{The octet rule is a consequence, not a cause}}
+
+\begin{ideabox}{}
+
+An atom does not bond because it ``wants eight electrons.'' It bonds because the bonded arrangement is lower
+in energy. It just happens that, for many main-group elements, the lowest-energy arrangement
+\emph{coincides} with each atom acquiring a noble-gas-like eight-electron shell.
+
+\end{ideabox}
+
+The octet rule (Section~\ref{sec:bond-octet-rule}) is therefore an extraordinarily useful \emph{pattern}
+that summarises the outcome of energy minimisation for the common elements --- but it is a model, not a law
+of nature. We will spend Section~\ref{sec:bond-limitations-octet-rule} cataloguing exactly where it fails,
+precisely because treating it as sacred is the commonest conceptual error in this chapter.
+
+\subsection{Valence electrons and Lewis symbols}\label{sec:bond-valence-electrons-lewis}
+
+\subsubsection{Why only the outermost electrons matter}
+
+An atom's electrons are arranged in shells of increasing energy and average distance from the nucleus. The
+\textbf{inner (core) electrons} are held tightly, are shielded by no one, and sit at low energy; they are
+spectators in ordinary chemistry. The \textbf{outermost-shell electrons --- the valence electrons ---} are
+the highest in energy, the least tightly held, and the most exposed to a neighbouring atom. Chemistry is
+overwhelmingly the rearrangement of valence electrons, so those are the only ones we track.
+
+\subsubsection{Lewis symbols}
+
+A \textbf{Lewis symbol} (or electron-dot symbol) writes the element's chemical symbol and places one dot for
+each valence electron around it (top, bottom, left, right; pair them only after all four sides have one).
+
+Examples:
+
+\begin{itemize}
+\tightlist
+\item
+  Na has one valence electron, written \(\mathrm{Na}\,\bullet\)
+\item
+  Mg has two valence electrons, written \(\bullet\,\mathrm{Mg}\,\bullet\)
+\item
+  C has four valence electrons (one on each side).
+\item
+  O has six valence electrons (two sides paired, two single).
+\item
+  Cl has seven valence electrons (three pairs and one single electron).
+\end{itemize}
+
+The number of \emph{unpaired} dots is a quick guide to how many covalent bonds the atom typically forms (one
+for Cl, two for O, three for N, four for C) --- a preview of valence-bond theory.
+
+\begin{figure}[htbp]
+\centering
+\figinput{bond_lewis_symbols_across}
+\figcaption{fig:bond-lewis-symbols-across}{Lewis symbols across period 2. Dots go one to each side before any pairing, so the number of single dots (1, 2, 3, 4, 3, 2, 1, 0) matches the usual number of bonds each atom forms.}
+\end{figure}
+
+\subsubsection{The group-number rule and why it works}
+
+For main-group (representative) elements, the number of valence electrons equals the group number's units
+digit, because moving across a period adds electrons one at a time to the same outer shell:
+
+\begin{center}\small
+\begin{tabular}{@{}lr@{}}\toprule
+Group & Valence electrons \\
+\midrule
+1 & 1 \\
+2 & 2 \\
+13 & 3 \\
+14 & 4 \\
+15 & 5 \\
+16 & 6 \\
+17 & 7 \\
+18 & 8 (except He, which has 2) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+This regularity is exactly why elements in the same group have similar chemistry: same valence-electron
+count, same bonding tendencies.
+
+\subsection{The octet rule}\label{sec:bond-octet-rule}
+
+The \textbf{octet rule} states that atoms tend to gain, lose or share electrons so as to reach \textbf{eight
+electrons in their valence shell} --- the stable configuration of the nearest noble gas (\(ns^2 np^6\)).
+
+The three routes to an octet correspond to the three bond types in this chapter:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Losing} electrons \(\to\) a cation \(\to\) \emph{ionic bonding}. Na (\([\mathrm{Ne}]3s^1\)) loses
+  one electron to become \(\mathrm{Na^+}\), which has the neon configuration.
+\item
+  \textbf{Gaining} electrons \(\to\) an anion \(\to\) \emph{ionic bonding}. Cl (\([\mathrm{Ne}]3s^2 3p^5\))
+  gains one electron to become \(\mathrm{Cl^-}\), which has the argon configuration.
+\item
+  \textbf{Sharing} electrons \(\to\) \emph{covalent bonding}. Two Cl atoms share one pair in
+  \(\mathrm{Cl_2}\); carbon shares four pairs in \(\mathrm{CH_4}\). Each shared pair ``counts'' toward the
+  octet of \emph{both} atoms --- this double-counting is the whole trick of covalent bonding.
+\end{itemize}
+
+\subsubsection{The duplet rule}
+
+Hydrogen and helium are stable with just \textbf{two} electrons, not eight. The reason is structural, not
+exceptional: their valence shell is the first shell (\(n=1\)), which contains only the \(1s\) orbital and
+can hold a maximum of two electrons. A full first shell \emph{is} their ``noble-gas'' target. So H seeks a
+duplet (as in \(\mathrm{H_2}\), \(\mathrm{HCl}\), \(\mathrm{CH_4}\)), and He is already complete.
+
+\subsection{Limitations of the octet rule}\label{sec:bond-limitations-octet-rule}
+
+Because the octet rule is a pattern rather than a law, it has well-defined failure modes. CBSE expects all
+three categories with examples; understanding \emph{why} each occurs is what separates rote recall from
+mastery.
+
+\subsubsection{Incomplete octet (electron-deficient molecules)}
+
+Some perfectly stable molecules have a central atom surrounded by \textbf{fewer than eight} electrons.
+
+Examples: \(\mathrm{BeCl_2}\) (Be has 4 around it), \(\mathrm{BF_3}\) (B has 6), \(\mathrm{AlCl_3}\) (Al has
+6).
+
+\emph{Why:} these central atoms (Be in group 2, B and Al in group 13) simply do not have enough valence
+electrons to reach eight even after bonding, and the energetic cost of acquiring more (e.g.~forming
+additional bonds or accepting charge) is not repaid. The molecules are stable as they are. Their hunger for
+electron pairs is exactly why \(\mathrm{BF_3}\) and \(\mathrm{AlCl_3}\) are strong \textbf{Lewis acids}
+(Section~\ref{sec:bond-coordinate-dative-covalent}; see also Lewis acid--base chemistry) --- they readily
+accept a lone pair to complete the octet.
+
+\subsubsection{Odd-electron molecules (free radicals)}
+
+Some molecules contain an \textbf{odd total number} of valence electrons, so it is arithmetically impossible
+to pair every electron, let alone give every atom eight.
+
+Examples: \(\mathrm{NO}\) (11 valence electrons), \(\mathrm{NO_2}\) (17), \(\mathrm{ClO_2}\) (19).
+
+\emph{Why:} with an odd electron count at least one electron must remain unpaired. Such species are called
+\textbf{free radicals}, are usually reactive, and their unpaired electron makes them paramagnetic --- a
+direct experimental fingerprint that the simple octet picture cannot capture but molecular-orbital theory
+(Section~\ref{sec:bond-core-idea-lcao}) handles naturally.
+
+\subsubsection{Expanded octet (hypervalent molecules)}
+
+Elements in the \textbf{third period and beyond} can appear to have \textbf{more than eight} electrons
+around the central atom.
+
+Examples: \(\mathrm{PCl_5}\) (10 around P), \(\mathrm{SF_6}\) (12 around S), \(\mathrm{XeF_4}\) (12 around
+Xe).
+
+\emph{Why (the NCERT explanation):} third-period elements have energetically accessible, empty \(3d\)
+orbitals that can, on this account, accommodate the extra electron pairs; first- and second-period elements
+have no \(d\) orbitals in their valence shell and so are strictly capped at an octet. This is the
+explanation you should give in the CBSE exam.
+
+\begin{beyondbox}{}
+
+modern computational chemistry shows that \(d\)-orbital participation in molecules like \(\mathrm{SF_6}\) is
+in fact very small. The bonding is better described by highly polar bonds and delocalised (three-centre,
+four-electron) interactions that spread charge without ever truly placing twelve electrons in localised
+pairs on sulphur. You do not need this for the exam, and the \(d\)-orbital story remains the expected answer
+--- but keep a mental asterisk on it, because the ``octet is unbreakable below period 3, freely breakable
+above it'' slogan is a simplification.
+
+\end{beyondbox}
+
+\begin{misconception}
+
+``Stable'' and ``obeys the octet rule'' are not synonyms. \(\mathrm{BF_3}\), \(\mathrm{NO}\) and
+\(\mathrm{SF_6}\) are all stable, isolable substances that violate the octet in three different directions.
+The octet rule predicts \emph{most} main-group structures well; the skill is knowing its boundaries.
+
+\end{misconception}
+
+\section{Ionic Bonding}\label{sec:bond-part-ionic-bonding}
+
+\subsection{Formation of ionic bonds --- the full energy accounting}\label{sec:bond-formation-ionic-bonds}
+
+An \textbf{ionic bond} is the electrostatic attraction between oppositely charged ions. The textbook
+three-step story for sodium chloride is:
+
+\textbf{Step 1 --- sodium loses an electron:} \[
+\mathrm{Na \to Na^+ + e^-}
+\]
+
+\textbf{Step 2 --- chlorine gains that electron:} \[
+\mathrm{Cl + e^- \to Cl^-}
+\]
+
+\textbf{Step 3 --- the oppositely charged ions attract:} \[
+\mathrm{Na^+ + Cl^- \to NaCl}
+\]
+
+This is correct but it hides a genuine puzzle, and resolving the puzzle is where the real understanding
+lies.
+
+\subsubsection{\texorpdfstring{The puzzle: making the ions actually \emph{costs} energy}{The puzzle: making the ions actually costs energy}}
+
+If you only look at Steps 1 and 2 in the gas phase --- the ionisation and electron-gain enthalpies of
+\chref{ch:periodic} --- ionic bonding looks like a bad deal:
+
+\begin{itemize}
+\tightlist
+\item
+  Removing an electron from sodium \textbf{costs} energy --- the ionisation enthalpy,
+  \(+496\ \mathrm{kJ\,mol^{-1}}\).
+\item
+  Adding an electron to chlorine \textbf{releases} energy --- the electron-gain enthalpy,
+  \(-349\ \mathrm{kJ\,mol^{-1}}\).
+\item
+  Net so far: \(+496 - 349 = +147\ \mathrm{kJ\,mol^{-1}}\) --- energy is \emph{required}. Forming a pair of
+  gaseous ions \(\mathrm{Na^+(g)}\) and \(\mathrm{Cl^-(g)}\) is \emph{uphill}.
+\end{itemize}
+
+So why does \(\mathrm{NaCl}\) form at all, and form so exothermically? The answer is \textbf{Step 3}, and it
+is far larger than people expect, because in a real solid each ion is not attracted to one counter-ion but
+is surrounded by many. This enormous Step-3 release is the \textbf{lattice enthalpy}, and it is what pays
+for everything else.
+
+\subsubsection{The Born--Haber cycle}
+
+Because enthalpy is a state function (a standard result from thermodynamics), the total enthalpy of forming
+solid NaCl from solid sodium and chlorine gas is the same whether we go directly or via gaseous ions. Laying
+out the indirect path lets us \emph{see} every contribution. All values in \(\mathrm{kJ\,mol^{-1}}\):
+
+\begin{center}\small
+\begin{tabular}{@{}llr@{}}\toprule
+Step & Process & \(\Delta H\) \\
+\midrule
+Sublimation of Na & \(\mathrm{Na(s)\to Na(g)}\) & \(+108\) \\
+Ionisation of Na & \(\mathrm{Na(g)\to Na^+(g)+e^-}\) & \(+496\) \\
+Bond dissociation of \(\tfrac12\mathrm{Cl_2}\) & \(\tfrac12\mathrm{Cl_2(g)\to Cl(g)}\) & \(+121\) \\
+Electron gain by Cl & \(\mathrm{Cl(g)+e^-\to Cl^-(g)}\) & \(-349\) \\
+Lattice enthalpy & \(\mathrm{Na^+(g)+Cl^-(g)\to NaCl(s)}\) & \(-788\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Adding the column: \[
+\Delta_f H^\circ(\mathrm{NaCl}) = 108 + 496 + 121 - 349 - 788 = -412\ \mathrm{kJ\,mol^{-1}}
+\]
+
+\begin{figure}[htbp]
+\centering
+\figinput{bond_born_haber_cycle}
+\figcaption{fig:bond-born-haber-cycle}{Born--Haber cycle for NaCl (heights schematic; values in kJ\,mol$^{-1}$). Making gaseous ions is uphill; the large lattice enthalpy overpays the cost, giving $\Delta_f H = -412$.}
+\end{figure}
+
+This computed value matches the experimentally measured enthalpy of formation of sodium chloride
+(\(\approx -411\ \mathrm{kJ\,mol^{-1}}\)) almost exactly --- a striking confirmation that the model is
+right.
+
+The lesson is unmistakable: \textbf{ionic compounds form not because making ions is easy (it is not) but
+because packing those ions into a lattice releases so much energy that it overpays the cost of making them.}
+The lattice enthalpy is the hero of ionic bonding.
+
+\begin{misconception}
+
+A common error is to think \(\mathrm{NaCl}\) exists as little \(\mathrm{Na^+Cl^-}\) ``molecules.'' Solid
+sodium chloride is a single, continuous \textbf{three-dimensional lattice} in which each \(\mathrm{Na^+}\)
+is surrounded by six \(\mathrm{Cl^-}\) and vice versa. There is no such thing as one isolated NaCl molecule
+in the solid; the formula \(\mathrm{NaCl}\) is just the simplest whole-number ratio of ions.
+
+\end{misconception}
+
+\subsection{Factors favouring ionic-bond formation}\label{sec:bond-factors-favouring-ionic}
+
+Everything in Section~\ref{sec:bond-formation-ionic-bonds} tells us exactly when ionic bonding will win.
+Ionic-bond formation is favoured when:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{the metal has a low ionisation enthalpy} --- so making the cation is cheap (favours groups 1 and
+  2, and elements low in a group);
+\item
+  \textbf{the non-metal has a strongly negative (favourable) electron-gain enthalpy} --- so making the anion
+  releases energy (favours group 17, then 16);
+\item
+  \textbf{the resulting crystal has a high (large-magnitude) lattice enthalpy} --- so Step 3 is large enough
+  to pay for Steps 1--2 with energy to spare;
+\item
+  \textbf{the electronegativity difference between the two elements is large} --- which is really a
+  restatement of the above: a large gap means one atom releases its electron easily and the other grabs it
+  eagerly.
+\end{enumerate}
+
+Conditions (1)--(3) are not independent wishes; they are the three terms of the Born--Haber sum that must
+net out negative.
+
+\subsection{Lattice enthalpy}\label{sec:bond-lattice-enthalpy}
+
+\textbf{Lattice enthalpy} is the enthalpy change associated with separating one mole of a solid ionic
+compound into its gaseous ions, or --- with the opposite sign --- forming the solid from gaseous ions. Two
+sign conventions are in use, so always state which:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Lattice enthalpy of formation} (gaseous ions \(\to\) solid): negative, exothermic. For NaCl,
+  \(-788\ \mathrm{kJ\,mol^{-1}}\) (this is the value used in the Born--Haber cycle above).
+\item
+  \textbf{Lattice dissociation enthalpy} (solid \(\to\) gaseous ions): positive, endothermic,
+  \(+788\ \mathrm{kJ\,mol^{-1}}\).
+\end{itemize}
+
+\subsubsection{What controls its magnitude}
+
+The lattice is held together by Coulomb attraction, and the energy of attraction between two point charges
+\(q_1\) and \(q_2\) separated by distance \(r\) scales as
+
+\[
+\text{Lattice attraction}\propto \frac{|q_1 q_2|}{r}
+\]
+
+(In a full treatment a geometric factor called the Madelung constant accounts for summing over the whole
+lattice, but the proportionality already tells the whole qualitative story.) Reading the formula:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Charge dominates.} Because the charges multiply, doubling each ion's charge roughly
+  \emph{quadruples} the attraction. This is why \(\mathrm{MgO}\) (\(2+\) and \(2-\)) has a vastly larger
+  lattice enthalpy (\(\approx -3800\ \mathrm{kJ\,mol^{-1}}\)) than \(\mathrm{NaCl}\) (\(1+\) and \(1-\)),
+  and hence a much higher melting point.
+\item
+  \textbf{Smaller ions bind more tightly.} Because \(r\) is in the denominator, smaller ions sit closer and
+  attract more strongly: lattice enthalpy magnitude rises as ionic radii fall
+  (e.g.~\(\mathrm{LiF} > \mathrm{NaCl} > \mathrm{KBr}\)).
+\end{itemize}
+
+In short: \textbf{high charges and small ions \(\Rightarrow\) large lattice enthalpy \(\Rightarrow\) very
+stable, high-melting ionic solid.}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_lattice_enthalpy_falls}
+\figcaption{fig:bond-lattice-enthalpy-falls}{Lattice enthalpy falls as either ion gets larger, because the ions sit farther apart. Doubling both charges has a far larger effect: MgO, with 2+ and 2$-$ ions, reaches about 3800\,kJ\,mol$^{-1}$, off the top of this chart.}
+\end{figure}
+
+\subsection{Properties of ionic compounds --- each one explained from the lattice}\label{sec:bond-properties-ionic-compounds}
+
+The hallmark properties of ionic compounds are not a list to memorise; every one follows from the picture of
+a rigid lattice of charged ions.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Crystalline solids at room temperature.} The strong, non-directional Coulomb forces pull ions into
+  a regular, repeating geometric array.
+\item
+  \textbf{High melting and boiling points.} Melting requires breaking apart the entire lattice against
+  strong electrostatic attraction; that takes a lot of thermal energy, hence high melting points (and the
+  bigger the lattice enthalpy, the higher the melting point --- see
+  Section~\ref{sec:bond-lattice-enthalpy}).
+\item
+  \textbf{Hard but brittle.} Hard, because the lattice resists deformation. Brittle, because if you knock
+  one plane of ions to slide over another, like charges are forced opposite like charges; the sudden
+  repulsion splits the crystal cleanly. (Contrast metals, whose layers slide without this catastrophe.)
+\item
+  \textbf{Conduct electricity when molten or dissolved, but not when solid.} Conduction needs mobile charge
+  carriers. In the solid, ions are locked in place --- no conduction. Melt the solid or dissolve it in water
+  and the ions become free to move and carry current.
+\item
+  \textbf{Often soluble in polar solvents (e.g.~water).} Polar water molecules surround and stabilise
+  (hydrate) the separated ions, and the energy released on hydration helps offset the lattice enthalpy that
+  must be paid to break the crystal apart. Non-polar solvents cannot do this, so ionic solids are generally
+  insoluble in them.
+\end{itemize}
+
+\subsection{Covalent character in ionic compounds (Fajans' rules)}\label{sec:bond-covalent-character-ionic}
+
+No bond is perfectly ionic or perfectly covalent; real bonds lie on a continuum, and it is useful to ask
+\emph{how much} covalent character an ``ionic'' bond has.
+
+The mechanism is \textbf{polarisation}. A cation is a small ball of positive charge; placed next to an anion
+(a larger, softer cloud of negative charge), it pulls the anion's electron cloud toward itself. If it pulls
+hard enough, electron density piles up \emph{between} the two ions --- and shared electron density between
+nuclei is precisely what a covalent bond is. So a strongly polarising cation gives an ``ionic'' bond partial
+covalent character.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_polarisation_fajans_rules}
+\figcaption{fig:bond-polarisation-fajans-rules}{Polarisation (Fajans' rules). A small, highly charged cation distorts a large, soft anion, drawing electron density into the region between the nuclei --- the beginning of a covalent bond.}
+\end{figure}
+
+\textbf{Fajans' rules} summarise when covalent character is large:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Small cation} --- concentrates its positive charge and polarises strongly.
+\item
+  \textbf{High cationic charge} --- more pull on the anion's electrons (e.g.~\(\mathrm{Al^{3+}}\) polarises
+  far more than \(\mathrm{Na^+}\)).
+\item
+  \textbf{Large anion} --- its outer electrons are far from its own nucleus, loosely held, and easily
+  distorted (more polarisable).
+\item
+  \textbf{High anionic charge} --- a more diffuse, more easily distorted cloud.
+\item
+  \textbf{(Beyond strict syllabus, but commonly asked):} a cation with a \emph{pseudo-noble-gas}
+  (18-electron) outer configuration, such as \(\mathrm{Cu^+}\) or \(\mathrm{Ag^+}\), polarises more strongly
+  than a true noble-gas-core cation of the same size, because its \(d\) electrons shield the nuclear charge
+  poorly.
+\end{itemize}
+
+A neat illustration: among the silver halides, covalent character increases
+\(\mathrm{AgF} < \mathrm{AgCl} < \mathrm{AgBr} < \mathrm{AgI}\) as the anion grows larger and more
+polarisable --- which is why \(\mathrm{AgI}\) is much less soluble in water and far more ``covalent'' in
+behaviour than \(\mathrm{AgF}\).
+
+\begin{misconception}
+
+Covalent character does not make a bond ``weaker'' --- it makes it more \emph{directional} and changes
+solubility, melting point and colour. Polarisation is a refinement of the ionic model, not a contradiction
+of it.
+
+\end{misconception}
+
+\section{Covalent Bonding and Lewis Structures}\label{sec:bond-part-covalent-bonding-lewis}
+
+\subsection{The covalent bond}\label{sec:bond-covalent-bond}
+
+When two atoms are \emph{both} reluctant to lose electrons outright (typically two non-metals, with a small
+electronegativity difference), neither can simply hand an electron to the other. Instead they \textbf{share}
+one or more pairs of electrons. The shared pair is attracted to \emph{both} nuclei simultaneously, and ---
+exactly as in the hydrogen potential-energy curve of Section~\ref{sec:bond-do-atoms-form} --- this shared
+density between the nuclei lowers the energy and binds the atoms.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Single bond:} one shared pair (e.g.~\(\mathrm{H{-}H}\), \(\mathrm{Cl{-}Cl}\)).
+\item
+  \textbf{Double bond:} two shared pairs (e.g.~\(\mathrm{O{=}O}\), \(\mathrm{C{=}C}\)).
+\item
+  \textbf{Triple bond:} three shared pairs (e.g.~\(\mathrm{N{\equiv}N}\), \(\mathrm{C{\equiv}C}\)).
+\end{itemize}
+
+Each shared pair counts toward the octet (or duplet) of \emph{both} bonded atoms, which is how sharing lets
+atoms reach noble-gas counts without any net transfer of electrons.
+
+\subsection{Procedure for drawing Lewis structures}\label{sec:bond-procedure-drawing-lewis}
+
+A Lewis structure is a map of where every valence electron lives: which are shared (bonds) and which are not
+(lone pairs). Follow a fixed algorithm so you never lose an electron:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Count total valence electrons.} Sum the valence electrons of all atoms. For an \textbf{anion}, add
+  one electron per unit of negative charge; for a \textbf{cation}, subtract one per unit of positive charge.
+\item
+  \textbf{Choose the central atom.} Usually the least electronegative atom (it shares its electrons most
+  willingly) and the one that can form the most bonds. Hydrogen and fluorine are almost always terminal.
+  Carbon is almost always central.
+\item
+  \textbf{Draw a skeleton} connecting the central atom to each terminal atom with a single bond. Each single
+  bond uses 2 electrons.
+\item
+  \textbf{Complete the octets of the terminal atoms} (duplets for H) using the remaining electrons as lone
+  pairs.
+\item
+  \textbf{Place any electrons still left over} as lone pairs on the central atom.
+\item
+  \textbf{If the central atom lacks an octet, form multiple bonds} by converting a terminal lone pair into a
+  shared (bonding) pair, until the central atom reaches eight (or its appropriate count).
+\item
+  \textbf{Check formal charges} (Section~\ref{sec:bond-formal-charge}) and pick the best structure if more
+  than one is possible.
+\end{enumerate}
+
+The discipline of counting electrons \emph{first} and never creating or destroying one along the way is what
+makes Lewis structures reliable.
+
+\subsection{\texorpdfstring{Worked example: carbon dioxide, $\mathrm{CO_2}$}{Worked example: carbon dioxide, CO2}}\label{sec:bond-worked-example-carbon}
+
+\textbf{Step 1 --- count electrons.} Carbon contributes 4, each oxygen 6: \[
+4 + 2(6) = 16 \text{ valence electrons (8 pairs).}
+\]
+
+\textbf{Step 2 --- central atom.} Carbon is less electronegative than oxygen \(\to\) carbon is central:
+\(\mathrm{O{-}C{-}O}\).
+
+\textbf{Step 3 --- skeleton.} Two single bonds use 4 electrons; 12 remain.
+
+\textbf{Step 4 --- complete terminal octets.} Place 12 electrons as lone pairs (3 per O) on the two oxygens.
+Now both oxygens have 8 electrons, but carbon has only the 4 in its two single bonds --- short of an octet.
+
+\textbf{Step 5 --- leftover electrons on the central atom.} None remain --- all 12 went to the oxygens ---
+so we move on. \textbf{Step 6 --- form multiple bonds.} Convert one lone pair from \emph{each} oxygen into a
+second C--O bond. Carbon now shares four pairs (8 electrons), and each oxygen still has 8 (two lone pairs +
+two bonding pairs). Final structure: \[
+\mathrm{O{=}C{=}O}
+\]
+
+A linear molecule with two C=O double bonds. (Formal charges, Section~\ref{sec:bond-formal-charge}, are all
+zero --- confirming this is the right structure.)
+
+\subsection{\texorpdfstring{Worked example: the ammonium ion, $\mathrm{NH_4^+}$}{Worked example: the ammonium ion, NH4+}}\label{sec:bond-worked-example-ammonium}
+
+\textbf{Step 1 --- count electrons,} remembering to subtract one for the \(+1\) charge: \[
+\underbrace{5}_{\mathrm{N}} + \underbrace{4(1)}_{4\,\mathrm{H}} - \underbrace{1}_{\text{charge}} = 8 \text{ valence electrons (4 pairs).}
+\]
+
+\textbf{Steps 2--4.} Nitrogen is central; draw four N--H single bonds. That uses all 8 electrons. Each
+hydrogen has its duplet; nitrogen is surrounded by four bonding pairs = 8 electrons = a complete octet, with
+\textbf{no lone pair left}.
+
+The structure is a nitrogen bonded to four hydrogens, carrying an overall \(+1\) charge. Note that one of
+those four N--H bonds is special in origin --- it is a \emph{coordinate} bond, because the fourth proton
+brought no electron of its own (Section~\ref{sec:bond-coordinate-dative-covalent}). Once formed, however,
+all four N--H bonds are completely identical and indistinguishable.
+
+\subsection{Formal charge}\label{sec:bond-formal-charge}
+
+When several valid Lewis structures can be drawn, we need an objective tiebreaker. \textbf{Formal charge} is
+a bookkeeping device that assigns to each atom the charge it \emph{would} carry if every bond were perfectly
+evenly shared.
+
+\subsubsection{Deriving the formula}
+
+Start from the idea that an atom ``owns'': (i) \emph{all} of its lone-pair (non-bonding) electrons, because
+nobody shares them, and (ii) exactly \emph{half} of every bonding pair, because a bond is split equally
+between the two atoms. The atom's electron count in the molecule is therefore \(N + \tfrac{B}{2}\), where
+\(N\) is its non-bonding electrons and \(B\) its bonding electrons. The formal charge is how this compares
+to the number of electrons a \emph{free, neutral} atom of that element brings (its valence number \(V\)):
+
+\begin{keybox}{}
+
+\[
+\text{Formal charge} = V - N - \frac{B}{2}
+\]
+
+\end{keybox}
+
+where \(V\) = valence electrons of the free atom, \(N\) = non-bonding (lone-pair) electrons on the atom,
+\(B\) = electrons in bonds to the atom (i.e.~twice the number of bonds).
+
+\subsubsection{How to use it}
+
+A good Lewis structure minimises formal charges. When choosing among candidates, prefer the structure that:
+
+\begin{itemize}
+\tightlist
+\item
+  has the \textbf{smallest magnitudes} of formal charge (ideally all zero);
+\item
+  has the \textbf{least charge separation} (no large positive next to large negative);
+\item
+  places any \textbf{negative} formal charge on the \textbf{more electronegative} atom (and positive on the
+  less electronegative).
+\end{itemize}
+
+Worked check --- \(\mathrm{CO_2}\) (\(\mathrm{O{=}C{=}O}\)): carbon has \(V=4\), \(N=0\), \(B=8\) \(\to\)
+\(4 - 0 - 4 = 0\). Each oxygen has \(V=6\), \(N=4\), \(B=4\) \(\to\) \(6 - 4 - 2 = 0\). All zero --- this
+structure is excellent, confirming the choice in Section 12.
+
+\begin{misconception}
+
+Formal charge is \emph{not} the real charge on the atom. Real charge distribution depends on
+electronegativity (oxygen really does carry partial negative charge in \(\mathrm{CO_2}\)). Formal charge is
+a deliberately crude accounting tool whose only job is to rank Lewis structures.
+
+\end{misconception}
+
+\subsection{Resonance}\label{sec:bond-resonance}
+
+\subsubsection{The problem resonance solves}
+
+Some molecules cannot be drawn faithfully with a single Lewis structure. The ozone molecule \(\mathrm{O_3}\)
+is the standard case: any Lewis structure forces you to draw one O--O single bond and one O=O double bond.
+But experiment shows the \textbf{two O--O bonds in ozone are identical} --- same length, same strength,
+intermediate between a single and a double bond. No single Lewis structure can express ``both bonds are the
+same and both are one-and-a-half.''
+
+\subsubsection{What resonance actually is}
+
+We draw all the reasonable Lewis structures (the \textbf{resonance structures} or \textbf{canonical forms}),
+connect them with a double-headed arrow \(\leftrightarrow\), and understand the true molecule to be a single
+\textbf{resonance hybrid} --- a blend that is none of the individual drawings but a weighted average of
+them.
+
+\begin{misconception}
+
+The molecule does \textbf{not} flicker back and forth between the resonance structures. There is no
+oscillation in time. The resonance structures are \emph{imaginary, alternative drawings}; reality is one
+unchanging structure that our simple Lewis notation is too clumsy to draw in one diagram. The arrow
+\(\leftrightarrow\) means ``average of,'' not ``converts to'' (which would be \(\rightleftharpoons\)).
+
+\end{misconception}
+
+The carbonate ion is the standard example. Three equivalent Lewis structures differ only in which oxygen
+carries the double bond; the real ion is their average, with three identical C--O bonds of order
+\(1\tfrac13\) and the \(-2\) charge spread evenly over the three oxygens.
+
+\begin{figure}[htbp]
+\centering
+\figinput{bond_resonance_carbonate_ion}
+\figcaption{fig:bond-resonance-carbonate-ion}{Resonance in the carbonate ion. The double bond is not hopping between positions; the single real structure (right) has three identical bonds of order $4/3$ and a charge of $-2/3$ on each oxygen.}
+\end{figure}
+
+Molecules requiring resonance include \(\mathrm{O_3}\), \(\mathrm{CO_3^{2-}}\), \(\mathrm{NO_3^-}\) and
+benzene. The real molecule is always \textbf{more stable} (lower in energy) than any single resonance
+structure would predict; this extra stability is the \textbf{resonance energy}, and it is why benzene is so
+unusually unreactive for a ring of alternating double bonds.
+
+\subsubsection{Average bond order from resonance}
+
+When a set of equivalent resonance structures spreads bonding over several positions, the bond order is the
+average. For the carbonate ion \(\mathrm{CO_3^{2-}}\): across its three equivalent resonance structures, one
+of the three C--O bonds is double and the other two are single, and which one is double rotates among the
+structures. Averaging over the three C--O positions:
+
+\[
+\text{Average C–O bond order} = \frac{2 + 1 + 1}{3} = \frac{4}{3} \approx 1.33
+\]
+
+So all three C--O bonds are identical, each with bond order \(4/3\) --- exactly what experiment finds.
+
+\subsection{Coordinate (dative) covalent bond}\label{sec:bond-coordinate-dative-covalent}
+
+In an ordinary covalent bond each atom contributes one electron to the shared pair. In a \textbf{coordinate}
+(or \textbf{dative}) covalent bond, \textbf{both} electrons of the shared pair come from the \emph{same}
+atom. The donor must have a lone pair to give; the acceptor must have an empty orbital to receive it. We
+sometimes mark it with an arrow from donor to acceptor.
+
+The classic example is the protonation of ammonia: \[
+\mathrm{NH_3 + H^+ \to NH_4^+}
+\] The bare proton \(\mathrm{H^+}\) has no electron at all; nitrogen's lone pair supplies \emph{both}
+electrons of the new N--H bond. Yet --- crucially --- once formed, this bond is \textbf{completely
+identical} to the other three N--H bonds. The ``coordinate'' label records only the bond's \emph{history}
+(where the electrons came from), not any lasting physical difference.
+
+Other important examples:
+
+\begin{itemize}
+\tightlist
+\item
+  \(\mathrm{H_2O + H^+ \to H_3O^+}\) (the hydronium ion; oxygen's lone pair).
+\item
+  \(\mathrm{BF_3 + NH_3 \to F_3B{\leftarrow}NH_3}\): electron-deficient boron accepts nitrogen's lone pair,
+  completing its octet --- the prototypical Lewis acid--base adduct (Section 4.1; the Lewis acid--base
+  picture).
+\end{itemize}
+
+\begin{misconception}
+
+A coordinate bond is not a ``third type'' of bond chemically distinct from covalent. It \emph{is} a covalent
+bond; only the bookkeeping of who donated the electrons differs.
+
+\end{misconception}
+
+\section{Bond Parameters}\label{sec:bond-part-bond-parameters}
+
+The ``parameters'' of a bond are the measurable numbers that characterise it. They are not independent ---
+they are different views of the same potential-energy curve from Section~\ref{sec:bond-do-atoms-form} ---
+and seeing how they interlock is the point of this part.
+
+\subsection{Bond length}\label{sec:bond-bond-length}
+
+\textbf{Bond length} is the equilibrium internuclear distance between two bonded atoms --- the position of
+the minimum of the potential-energy curve. It is measured in picometres
+(\(1\ \mathrm{pm}=10^{-12}\ \mathrm{m}\)) by techniques such as X-ray diffraction and spectroscopy.
+
+Two reliable trends:
+
+\begin{itemize}
+\item
+  \textbf{For the same pair of atoms, higher bond order \(\Rightarrow\) shorter bond.} More shared pairs
+  pull the nuclei closer: \[
+  \mathrm{C{\equiv}C} < \mathrm{C{=}C} < \mathrm{C{-}C}\quad(\text{in length})
+  \] (About \(120\), \(134\) and \(154\ \mathrm{pm}\) respectively.)
+\item
+  \textbf{Bond length is roughly additive from covalent radii.} Each atom can be assigned a covalent radius,
+  and a bond length is approximately the sum of the two radii. Larger atoms (down a group) give longer
+  bonds: \(\mathrm{H{-}F} < \mathrm{H{-}Cl} < \mathrm{H{-}Br} < \mathrm{H{-}I}\).
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_bond_order_length}
+\figcaption{fig:bond-bond-order-length}{Bond order, length and strength move together. Each extra shared pair pulls the carbon atoms closer and makes the bond harder to break --- though a double bond is not twice as strong as a single one, because a $\pi$ bond is weaker than a $\sigma$ bond.}
+\end{figure}
+
+\subsection{Bond enthalpy}\label{sec:bond-bond-enthalpy}
+
+\textbf{Bond enthalpy} (bond dissociation enthalpy) is the energy required to break \textbf{one mole} of a
+particular bond in the \textbf{gaseous} state, separating the atoms. It equals the depth of the
+potential-energy well (Section~\ref{sec:bond-do-atoms-form}).
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Bond breaking is endothermic} (you climb out of the well --- energy in).
+\item
+  \textbf{Bond formation is exothermic} (you fall into the well --- energy out).
+\item
+  These have equal magnitude and opposite sign for the same bond.
+\end{itemize}
+
+Two refinements worth knowing:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Higher bond order \(\Rightarrow\) greater bond enthalpy} (stronger bond): \(\mathrm{N{\equiv}N}\)
+  (\(946\ \mathrm{kJ\,mol^{-1}}\)) is far harder to break than \(\mathrm{N{-}N}\). The exceptional strength
+  of the \(\mathrm{N{\equiv}N}\) triple bond is the chemical reason nitrogen gas is so inert and why
+  nitrogen fixation is so difficult.
+\end{itemize}
+
+\begin{connection}
+
+Almost all of nature's nitrogen is locked inside that triple bond as inert \(\mathrm{N_2}\) \(-\) nearly
+80\% of the air you breathe. Prising it apart to make fertiliser (the Haber\(-\)Bosch process) consumes a
+few percent of the entire world's energy supply and feeds roughly half of humanity. The same locked-up
+energy, released suddenly instead of slowly, is exactly why nitrogen compounds sit at the heart of most
+explosives.
+
+\end{connection}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Mean bond enthalpy.} In a polyatomic molecule like \(\mathrm{CH_4}\), the four C--H bonds do not
+  all break with exactly equal energy (breaking the first changes the molecule for the rest). The tabulated
+  C--H ``bond enthalpy'' is therefore an \textbf{average} over many molecules --- useful for estimating
+  reaction enthalpies (in thermodynamics) but inherently approximate.
+\end{itemize}
+
+\subsection{Bond angle}\label{sec:bond-bond-angle}
+
+\textbf{Bond angle} is the angle between two bonds at a central atom --- a direct descriptor of molecular
+shape, measured in degrees. Representative values you should know:
+
+\begin{itemize}
+\tightlist
+\item
+  \(\mathrm{CH_4}\): \(109.5^\circ\) (perfect tetrahedral)
+\item
+  \(\mathrm{NH_3}\): \(\approx 107^\circ\) (compressed by one lone pair)
+\item
+  \(\mathrm{H_2O}\): \(\approx 104.5^\circ\) (compressed by two lone pairs)
+\item
+  \(\mathrm{CO_2}\): \(180^\circ\) (linear)
+\item
+  \(\mathrm{BF_3}\): \(120^\circ\) (trigonal planar)
+\end{itemize}
+
+The systematic \emph{reasons} these angles deviate from the ideal --- especially the
+\(\mathrm{CH_4} > \mathrm{NH_3} > \mathrm{H_2O}\) sequence --- are the heart of VSEPR theory (the chapter on
+molecular shape).
+
+\subsection{Bond order}\label{sec:bond-bond-order}
+
+\textbf{Bond order} is the number of bonding electron pairs shared between two atoms:
+
+\begin{itemize}
+\tightlist
+\item
+  Single bond \(\to\) bond order 1
+\item
+  Double bond \(\to\) bond order 2
+\item
+  Triple bond \(\to\) bond order 3
+\end{itemize}
+
+(Resonance and molecular-orbital theory allow fractional bond orders such as \(4/3\) for carbonate or
+\(2.5\) for \(\mathrm{O_2^+}\).) The unifying rule across all the parameters:
+
+\begin{keybox}{}
+
+Higher bond order \(\Rightarrow\) shorter bond \(\Rightarrow\) greater bond enthalpy \(\Rightarrow\)
+stronger bond.
+
+\end{keybox}
+
+These are not four facts to memorise separately; they are one fact about how tightly the nuclei are held.
+
+\subsection{Bond polarity}\label{sec:bond-bond-polarity}
+
+A covalent bond is \textbf{non-polar} when the two atoms are identical (or have equal electronegativity),
+because the shared electrons sit symmetrically. When the atoms differ in \textbf{electronegativity} (the
+power of an atom to attract the shared electron pair toward itself --- the periodic trend of
+\chref{ch:periodic}), the pair is pulled toward the more electronegative atom. That atom acquires a partial
+negative charge \(\delta-\), the other a partial positive charge \(\delta+\), and the bond is
+\textbf{polar}:
+
+\[
+\mathrm{H^{\delta+}{-}Cl^{\delta-}}
+\]
+
+Electronegativity rises across a period (nuclear charge increases) and falls down a group (the valence shell
+is farther from the nucleus); fluorine is the most electronegative element. The larger the electronegativity
+difference, the more polar the bond --- and, in the limit of a very large difference, the bond becomes
+effectively ionic. Covalent (non-polar) \(\to\) polar covalent \(\to\) ionic is one continuous spectrum, not
+three separate categories.
+
+\subsection{Dipole moment}\label{sec:bond-dipole-moment}
+
+\subsubsection{Definition}
+
+A polar bond has a \textbf{bond dipole}: a separation of charge \(+q\) and \(-q\) over a distance \(r\). Its
+\textbf{dipole moment} is
+
+\begin{keybox}{}
+
+\[
+\mu = q \times r
+\]
+
+\end{keybox}
+
+measured in \textbf{debye} (\(1\ \mathrm{D} = 3.33 \times 10^{-30}\ \mathrm{C\,m}\)). Crucially,
+\textbf{dipole moment is a vector} --- it has direction (conventionally pointing from \(\delta+\) toward
+\(\delta-\)).
+
+\subsubsection{The key consequence: polar bonds need not make a polar molecule}
+
+Because bond dipoles are vectors, a molecule's \emph{net} dipole moment is their \textbf{vector sum}. If the
+individual bond dipoles are arranged symmetrically, they can cancel completely, giving a non-polar molecule
+\textbf{despite having polar bonds}. This is one of the most-tested ideas in the chapter:
+
+\begin{figure}[htbp]
+\centering
+\figinput{bond_bond_dipoles_add}
+\figcaption{fig:bond-bond-dipoles-add}{Bond dipoles add as vectors. In linear CO$_2$ they point in opposite directions and cancel ($\mu=0$); in bent H$_2$O they reinforce into a large net dipole ($\mu\approx1.85$ D).}
+\end{figure}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\(\mathrm{CO_2}\) (\(\mu = 0\)):} two equal, strongly polar C=O bond dipoles point in exactly
+  opposite directions along the linear molecule. They cancel. \(\mathrm{CO_2}\) has polar bonds but
+  \textbf{zero} net dipole.
+\item
+  \textbf{\(\mathrm{H_2O}\) (\(\mu \approx 1.85\ \mathrm{D}\)):} the molecule is bent, so the two O--H
+  dipoles do \textbf{not} oppose; they add to a large net dipole. Water is strongly polar --- the basis of
+  its solvent power and hydrogen bonding.
+\item
+  \textbf{\(\mathrm{BF_3}\) (\(\mu = 0\)):} three equal B--F dipoles at \(120^\circ\) in a flat
+  trigonal-planar arrangement sum to zero by symmetry. Non-polar, despite very polar bonds.
+\item
+  \textbf{\(\mathrm{CCl_4}\) (\(\mu = 0\)) vs \(\mathrm{CHCl_3}\) (\(\mu \ne 0\)):} the four symmetric C--Cl
+  dipoles of tetrahedral \(\mathrm{CCl_4}\) cancel; replacing one Cl with H destroys the symmetry, so
+  chloroform has a net dipole.
+\end{itemize}
+
+\subsubsection{\texorpdfstring{A subtle classic: $\mathrm{NH_3}$ vs $\mathrm{NF_3}$}{A subtle classic: NH3 vs NF3}}
+
+Both molecules are trigonal pyramidal with a lone pair on nitrogen, yet \(\mathrm{NH_3}\) has a large dipole
+(\(\approx 1.47\ \mathrm{D}\)) while \(\mathrm{NF_3}\) has a surprisingly tiny one
+(\(\approx 0.24\ \mathrm{D}\)). Why?
+
+In both, the nitrogen lone pair contributes a dipole pointing ``up,'' away from the three bonds. In
+\(\mathrm{NH_3}\), nitrogen is more electronegative than hydrogen, so the three N--H bond dipoles also point
+\emph{toward} nitrogen --- \textbf{the same general direction as the lone-pair dipole} --- and the two
+contributions \textbf{reinforce}, giving a large net moment. In \(\mathrm{NF_3}\), fluorine is more
+electronegative than nitrogen, so the three N--F bond dipoles point \emph{away} from nitrogen ---
+\textbf{opposite} to the lone-pair dipole --- and they largely \textbf{cancel} it, leaving only a small
+residual moment. This single example shows that you cannot judge polarity from shape alone; you must add the
+vectors, lone pair included.
+
+\begin{misconception}
+
+``Has polar bonds'' \(\neq\) ``is a polar molecule.'' Always check the \emph{geometry} and sum the bond
+dipoles (and any lone-pair dipole) as vectors before concluding.
+
+\end{misconception}
+
+\section{Molecular Shape: VSEPR Theory}\label{sec:bond-part-molecular-shape-vsepr}
+
+Lewis structures tell us \emph{which} atoms are bonded; they say nothing about the three-dimensional
+\emph{shape} of the molecule. VSEPR (Valence Shell Electron Pair Repulsion) theory fills that gap with one
+beautifully simple idea.
+
+\subsection{The basic idea}\label{sec:bond-basic-idea}
+
+\begin{keybox}{}
+
+Electron pairs in the valence shell of the central atom repel one another, so they arrange themselves as far
+apart in space as possible. The shape that maximises the angular separation of the electron \emph{domains}
+is the shape the molecule adopts.
+
+\end{keybox}
+
+A subtlety that explains almost every ``non-ideal'' bond angle: the repulsions are \textbf{not all equal in
+strength}. A lone pair is held by only one nucleus, so its electron cloud is fatter and closer to the
+central atom, and it pushes harder than a bonding pair (which is pulled out between two nuclei and is more
+compact). The ranking is:
+
+\begin{keybox}{}
+
+\[
+\text{lone pair–lone pair} > \text{lone pair–bond pair} > \text{bond pair–bond pair}
+\]
+
+\end{keybox}
+
+This single ordering predicts that lone pairs squeeze bonding pairs together, shrinking bond angles below
+their ideal values --- which is exactly the
+\(\mathrm{CH_4}(109.5^\circ) > \mathrm{NH_3}(107^\circ) > \mathrm{H_2O}(104.5^\circ)\) trend (one extra lone
+pair each step, one extra squeeze).
+
+\begin{figure}[htbp]
+\centering
+\figinput{bond_lone_pairs_squeeze}
+\figcaption{fig:bond-lone-pairs-squeeze}{Lone pairs squeeze bond angles. All three molecules have four electron domains arranged roughly tetrahedrally, but each lone pair (shaded) is fatter than a bonding pair and pushes the bonds closer together.}
+\end{figure}
+
+\subsection{Electron-domain geometries}\label{sec:bond-electron-domain-geometries}
+
+First count the number of \textbf{electron domains} around the central atom (a domain is any group of
+electron density --- a single, double or triple bond all count as \textbf{one} domain, as does each lone
+pair). The number of domains fixes the \emph{electron geometry}, the arrangement that keeps them maximally
+apart:
+
+\begin{center}\small
+\begin{tabular}{@{}rll@{}}\toprule
+Electron domains & Electron geometry & Ideal angle(s) \\
+\midrule
+2 & Linear & \(180^\circ\) \\
+3 & Trigonal planar & \(120^\circ\) \\
+4 & Tetrahedral & \(109.5^\circ\) \\
+5 & Trigonal bipyramidal & \(90^\circ\) and \(120^\circ\) \\
+6 & Octahedral & \(90^\circ\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{figure}[htbp]
+\centering
+\figinput{bond_five_vsepr_electron}
+\figcaption{fig:bond-five-vsepr-electron}{The five VSEPR electron-domain geometries. Bold wedges point toward the viewer; dashed bonds point away.}
+\end{figure}
+
+These five arrangements are simply the solutions to the geometry problem ``place \(n\) points on a sphere as
+far apart as possible.'' They are worth committing to memory because every molecular shape is a sub-case of
+one of them.
+
+\subsection{From electron geometry to molecular shape}\label{sec:bond-electron-geometry-molecular}
+
+The \textbf{molecular shape} describes the arrangement of the \emph{atoms} only. If all domains are bonding,
+the molecular shape equals the electron geometry. But each \textbf{lone pair occupies a domain without
+placing an atom there}, so lone pairs change the molecular shape from the electron geometry. The standard
+catalogue:
+
+\begin{center}\small
+\begin{tabular}{@{}lrlrl@{}}\toprule
+Molecule & Domains & Electron geometry & Lone pairs & Molecular shape \\
+\midrule
+\(\mathrm{BeCl_2}\) & 2 & Linear & 0 & Linear \\
+\(\mathrm{BF_3}\) & 3 & Trigonal planar & 0 & Trigonal planar \\
+\(\mathrm{SO_2}\) & 3 & Trigonal planar & 1 & Bent \\
+\(\mathrm{CH_4}\) & 4 & Tetrahedral & 0 & Tetrahedral \\
+\(\mathrm{NH_3}\) & 4 & Tetrahedral & 1 & Trigonal pyramidal \\
+\(\mathrm{H_2O}\) & 4 & Tetrahedral & 2 & Bent \\
+\(\mathrm{PCl_5}\) & 5 & Trigonal bipyramidal & 0 & Trigonal bipyramidal \\
+\(\mathrm{SF_4}\) & 5 & Trigonal bipyramidal & 1 & Seesaw \\
+\(\mathrm{ClF_3}\) & 5 & Trigonal bipyramidal & 2 & T-shaped \\
+\(\mathrm{XeF_2}\) & 5 & Trigonal bipyramidal & 3 & Linear \\
+\(\mathrm{SF_6}\) & 6 & Octahedral & 0 & Octahedral \\
+\(\mathrm{BrF_5}\) & 6 & Octahedral & 1 & Square pyramidal \\
+\(\mathrm{XeF_4}\) & 6 & Octahedral & 2 & Square planar \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsubsection{Why the five-domain cases are special: lone pairs go equatorial}
+
+The trigonal-bipyramidal family (\(\mathrm{SF_4}\), \(\mathrm{ClF_3}\), \(\mathrm{XeF_2}\)) confuses
+students because the five positions are \emph{not equivalent}: there are two \textbf{axial} sites (straight
+up and down, at \(90^\circ\) to everything in the middle) and three \textbf{equatorial} sites (around the
+waist, at \(120^\circ\) to each other). An axial position has three neighbours at a punishing \(90^\circ\);
+an equatorial position has only two close \(90^\circ\) neighbours (the axial atoms) and the rest at a
+comfortable \(120^\circ\).
+
+Since lone pairs repel most strongly, they take the \textbf{least crowded} sites --- the \textbf{equatorial}
+positions --- to minimise the worst (\(90^\circ\)) repulsions. Working through it:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\(\mathrm{SF_4}\)} (1 lone pair): the lone pair sits equatorial; the four F atoms occupy two axial
+  and two equatorial sites \(\to\) a \textbf{seesaw} shape.
+\item
+  \textbf{\(\mathrm{ClF_3}\)} (2 lone pairs): both lone pairs go equatorial; the three F atoms take the two
+  axial sites plus one equatorial site \(\to\) a \textbf{T-shape} (bent toward \(\approx 87^\circ\) by the
+  lone pairs).
+\item
+  \textbf{\(\mathrm{XeF_2}\)} (3 lone pairs): all three lone pairs fill the equatorial belt; the two F atoms
+  are forced into the axial positions, directly opposite each other \(\to\) \textbf{linear}.
+\end{itemize}
+
+This ``lone pairs choose equatorial'' rule is the single insight that makes the whole five-domain row
+predictable rather than memorised.
+
+\subsection{A reliable shape-identification method (AXE notation)}\label{sec:bond-reliable-shape-identification}
+
+For any molecule, march through these steps:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Draw the Lewis structure} of the central atom.
+\item
+  \textbf{Count electron domains} = (number of atoms bonded to the centre) + (number of lone pairs on the
+  centre). Multiple bonds count once.
+\item
+  \textbf{Read off the electron geometry} from the table in Section 24.
+\item
+  \textbf{Count the lone pairs} on the central atom.
+\item
+  \textbf{Name the molecular shape} by removing the lone-pair positions (using the equatorial rule for five
+  domains).
+\item
+  \textbf{Estimate the bond angle:} start from the ideal angle, then \emph{decrease} it slightly for each
+  lone pair (lone-pair repulsion squeezes the bonds).
+\end{enumerate}
+
+A compact notation captures all of this: write \(\mathrm{AX}_m\mathrm{E}_n\), where A is the central atom, X
+a bonded atom, E a lone pair. \(\mathrm{AX_2}\) = linear, \(\mathrm{AX_3}\) = trigonal planar,
+\(\mathrm{AX_2E}\) = bent, \(\mathrm{AX_4}\) = tetrahedral, \(\mathrm{AX_3E}\) = trigonal pyramidal,
+\(\mathrm{AX_2E_2}\) = bent, and so on. The subscripts on X and E, read against the domain count \(m+n\),
+give the shape immediately.
+
+\begin{misconception}
+
+VSEPR is about the geometry of \emph{electron domains}, not about hybridisation or orbitals. It is a
+remarkably accurate predictor of shape and angle for main-group molecules, but it is a geometric rule of
+thumb --- it does not, by itself, explain \emph{why} orbitals point where they do. That explanation is the
+job of valence-bond theory and hybridisation, which we turn to next.
+
+\end{misconception}
+
+\section{Valence Bond Theory}\label{sec:bond-part-valence-bond-theory}
+
+VSEPR predicts shapes but offers no mechanism. \textbf{Valence-bond (VB) theory} supplies the mechanism by
+returning to quantum mechanics: bonds are made of \emph{overlapping atomic orbitals}.
+
+\subsection{The basic idea}\label{sec:bond-basic-idea-27}
+
+\begin{keybox}{}
+
+A covalent bond forms when a half-filled atomic orbital on one atom overlaps a half-filled atomic orbital on
+another, the two electrons having opposite spin. The shared electron density concentrates between the
+nuclei, and (as in the Section~\ref{sec:bond-do-atoms-form} energy picture) this lowers the energy and binds
+the atoms.
+
+\end{keybox}
+
+The \textbf{greater the overlap, the stronger the bond} --- which is why bond strength and bond
+directionality both come out of \emph{where} the orbitals point. Two important geometric ways orbitals can
+overlap give the two fundamental bond types.
+
+\subsection{\texorpdfstring{The sigma ($\sigma$) bond}{The sigma (sigma) bond}}\label{sec:bond-sigma-bond}
+
+A \textbf{\(\sigma\) bond} forms by \textbf{head-on (axial) overlap} of orbitals \emph{along the
+internuclear axis} --- the line joining the two nuclei. Examples: \(s\)--\(s\) overlap (as in
+\(\mathrm{H_2}\)), \(s\)--\(p\) overlap (as in \(\mathrm{HCl}\)), and end-on \(p\)--\(p\) overlap.
+
+Key facts:
+
+\begin{itemize}
+\tightlist
+\item
+  The electron density of a \(\sigma\) bond lies \textbf{directly between} the nuclei and is symmetric about
+  the bond axis.
+\item
+  This is the \textbf{strongest} kind of overlap, because the orbitals point straight at each other (maximum
+  overlap).
+\item
+  \textbf{Every single bond is a \(\sigma\) bond.} In any multiple bond, exactly one component is a
+  \(\sigma\) bond.
+\item
+  A \(\sigma\) bond permits \textbf{free rotation} about the bond axis, because rotating the atoms does not
+  reduce the (cylindrically symmetric) overlap.
+\end{itemize}
+
+\subsection{\texorpdfstring{The pi ($\pi$) bond}{The pi (pi) bond}}\label{sec:bond-pi-bond}
+
+A \textbf{\(\pi\) bond} forms by \textbf{sideways (lateral) overlap} of two parallel \(p\) orbitals,
+\emph{perpendicular} to the internuclear axis. The electron density sits in two lobes, above and below the
+bond axis, with none directly on the axis.
+
+Key facts:
+
+\begin{itemize}
+\tightlist
+\item
+  Sideways overlap is \textbf{less effective} than head-on overlap, so a \(\pi\) bond is generally
+  \textbf{weaker} than a \(\sigma\) bond.
+\item
+  A \(\pi\) bond \textbf{locks rotation:} twisting the atoms would force the parallel \(p\) orbitals out of
+  alignment and break the \(\pi\) overlap. This restricted rotation about double bonds is the structural
+  origin of \emph{cis--trans} (geometric) isomerism in alkenes.
+\item
+  Multiple bonds are built from one \(\sigma\) plus the rest \(\pi\):
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \textbf{double bond = one \(\sigma\) + one \(\pi\)} (e.g.~\(\mathrm{C{=}C}\) in ethene);
+  \item
+    \textbf{triple bond = one \(\sigma\) + two \(\pi\)} (e.g.~\(\mathrm{C{\equiv}C}\) in ethyne,
+    \(\mathrm{N{\equiv}N}\) in nitrogen).
+  \end{itemize}
+\end{itemize}
+
+\begin{misconception}
+
+A double bond is \emph{not} simply ``two of the same bond,'' and so it is \textbf{not twice as strong} as a
+single bond. It is one strong \(\sigma\) plus one weaker \(\pi\). This is why the \(\pi\) bond, being the
+weaker component, is the one that breaks first in addition reactions of alkenes.
+
+\end{misconception}
+
+\begin{figure}[htbp]
+\centering
+\figinput{bond_head_overlap_gives}
+\figcaption{fig:bond-head-overlap-gives}{Head-on overlap gives a $\sigma$ bond (electron density on the internuclear axis); sideways overlap of parallel $p$ orbitals gives a $\pi$ bond (density above and below, with the axis as a nodal plane).}
+\end{figure}
+
+\section{Hybridisation}\label{sec:bond-part-hybridisation}
+
+\subsection{The problem hybridisation solves}\label{sec:bond-problem-hybridisation-solves}
+
+Naive valence-bond theory runs into trouble immediately with carbon. Carbon's ground configuration is
+\(2s^2\,2p^2\) --- only two half-filled orbitals, so it should form only two bonds, and those two bonds (one
+from a \(2p\), say) would point at \(90^\circ\). Yet methane \(\mathrm{CH_4}\) has \textbf{four identical}
+C--H bonds pointing at \(109.5^\circ\). Plain atomic orbitals cannot explain four equivalent, tetrahedrally
+arranged bonds.
+
+\textbf{Hybridisation} is the resolution. It proposes that, in the bonding environment, atomic orbitals of
+\emph{similar energy} on the \textbf{same atom} mix to form an equal number of new, \textbf{equivalent
+hybrid orbitals} that point in the directions the molecule actually needs. For carbon, one \(2s\) and three
+\(2p\) orbitals mix into four identical \(sp^3\) hybrids aimed at the corners of a tetrahedron --- and now
+four equivalent \(109.5^\circ\) C--H bonds follow naturally.
+
+The mixing is best seen on an energy diagram: one \(s\) and three \(p\) orbitals, close in energy, are
+redistributed into four hybrids at a single intermediate energy --- the same \emph{number} of orbitals in,
+the same number out, but now equivalent and pointing where the molecule needs them.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_hybridisation_orbital_redistribution}
+\figcaption{fig:bond-hybridisation-orbital-redistribution}{Hybridisation as orbital redistribution. The \(2s\) and three \(2p\) orbitals of carbon, similar in energy, are recombined into four equivalent \(sp^3\) hybrids --- explaining methane's four identical, tetrahedrally arranged bonds.}
+\end{figure}
+
+\begin{beyondbox}{}
+
+Hybridisation is a \emph{mathematical rationalisation we apply after the fact} to make orbital pictures
+match observed geometry; it is not a physical process the atom ``does'' before bonding, and an isolated atom
+is not sitting around in a hybridised state. Treat it as a powerful description, not a mechanism. (This
+mirrors the spirit of the octet rule: a model that organises the facts, used with awareness of its status.)
+
+\end{beyondbox}
+
+\subsubsection{Predicting hybridisation: the steric number}
+
+You do \textbf{not} need to know the shape in advance to assign hybridisation. Compute the \textbf{steric
+number} of the central atom directly from its Lewis structure:
+
+\[
+\text{Steric number} = (\text{number of }\sigma\text{ bonds}) + (\text{number of lone pairs})
+\]
+
+(Equivalently, the number of electron domains --- exactly the quantity VSEPR uses. Note that a multiple bond
+contributes only \textbf{one} \(\sigma\), so it counts once.) The steric number then fixes the hybridisation
+and the underlying geometry:
+
+\begin{center}\small
+\begin{tabular}{@{}rll@{}}\toprule
+Steric number & Hybridisation & Orbital geometry \\
+\midrule
+2 & \(sp\) & Linear \\
+3 & \(sp^2\) & Trigonal planar \\
+4 & \(sp^3\) & Tetrahedral \\
+5 & \(sp^3d\) & Trigonal bipyramidal \\
+6 & \(sp^3d^2\) & Octahedral \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+This is the bridge between VSEPR and VB theory: \textbf{the steric number simultaneously gives the electron
+geometry (VSEPR) and the hybridisation (VB).} They are two languages for the same count.
+
+The three common hybridisations give three geometries, and the angles are not memorised but \emph{forced}:
+the hybrids, being equivalent and mutually repelling, spread as far apart as possible --- two orbitals go to
+\(180^\circ\), three to \(120^\circ\), four to \(109.5^\circ\), exactly the VSEPR electron-geometry angles
+of Section 24. Hybridisation and VSEPR are two languages for the same spatial fact.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_geometry_hybrid_orbitals}
+\figcaption{fig:bond-geometry-hybrid-orbitals}{The geometry of the hybrid orbitals themselves. Equivalent hybrids repel to maximum separation, so their number fixes the shape and angle --- \(sp\to\) linear, \(sp^2\to\) trigonal planar, \(sp^3\to\) tetrahedral --- matching VSEPR exactly.}
+\end{figure}
+
+\subsection{Worked assignments}\label{sec:bond-worked-assignments}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\(sp\) (steric number 2):} \(\mathrm{BeCl_2}\), \(\mathrm{CO_2}\), \(\mathrm{C_2H_2}\) (ethyne).
+  In ethyne, each carbon is \(sp\)-hybridised; the two \(sp\) hybrids form \(\sigma\) bonds (one C--H, one
+  C--C), while the two leftover unhybridised \(p\) orbitals on each carbon form the two \(\pi\) bonds of the
+  triple bond. Linear, \(180^\circ\).
+\item
+  \textbf{\(sp^2\) (steric number 3):} \(\mathrm{BF_3}\), \(\mathrm{C_2H_4}\) (ethene). In ethene, each
+  carbon is \(sp^2\); three \(sp^2\) hybrids make \(\sigma\) bonds (two C--H, one C--C), and the single
+  leftover \(p\) orbital on each carbon forms the one \(\pi\) bond of the double bond. Trigonal planar,
+  \(120^\circ\).
+\item
+  \textbf{\(sp^3\) (steric number 4):} \(\mathrm{CH_4}\), \(\mathrm{NH_3}\), \(\mathrm{H_2O}\). All three
+  have \(sp^3\) hybridisation and an underlying tetrahedral electron geometry; they differ only in how many
+  of the four hybrids hold lone pairs (0, 1, 2 respectively), which is why their \emph{shapes} differ
+  (tetrahedral, pyramidal, bent) while their \emph{hybridisation} is the same.
+\item
+  \textbf{\(sp^3d\) (steric number 5):} \(\mathrm{PCl_5}\), \(\mathrm{SF_4}\), \(\mathrm{ClF_3}\),
+  \(\mathrm{XeF_2}\).
+\item
+  \textbf{\(sp^3d^2\) (steric number 6):} \(\mathrm{SF_6}\), \(\mathrm{BrF_5}\), \(\mathrm{XeF_4}\).
+\end{itemize}
+
+A worked illustration tying the threads together --- \textbf{carbon across its hybridisations:}
+
+\begin{center}\small
+\begin{tabular}{@{}llrrrl@{}}\toprule
+Molecule & C hybridisation & \(\sigma\) bonds at C & \(\pi\) bonds at C & C--C bond order & Geometry at C \\
+\midrule
+\(\mathrm{CH_4}\) & \(sp^3\) & 4 & 0 & --- & Tetrahedral \\
+\(\mathrm{C_2H_4}\) & \(sp^2\) & 3 & 1 & 2 & Trigonal planar \\
+\(\mathrm{C_2H_2}\) & \(sp\) & 2 & 2 & 3 & Linear \\
+\(\mathrm{CO_2}\) & \(sp\) & 2 & 2 & --- & Linear \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Notice the pattern: more \(s\)-character in the hybrid (going \(sp^3 \to sp^2 \to sp\)) means shorter,
+stronger bonds and a steadily decreasing number of \(\sigma\) bonds compensated by more \(\pi\) bonds.
+
+\begin{misconception}
+
+Hybridisation and molecular shape are related but \textbf{not identical}. \(\mathrm{CH_4}\),
+\(\mathrm{NH_3}\) and \(\mathrm{H_2O}\) are all \(sp^3\), yet their shapes are tetrahedral, pyramidal and
+bent. Hybridisation describes the \emph{orbital} arrangement (including lone-pair orbitals); shape describes
+only where the \emph{atoms} are.
+
+\end{misconception}
+
+\section{Molecular Orbital Theory}\label{sec:bond-part-molecular-orbital-theory}
+
+Valence-bond theory pictures bonds as \emph{localised} overlaps between specific pairs of atoms. It is
+intuitive and powerful, but it has a famous, embarrassing failure: it predicts that \(\mathrm{O_2}\) ---
+with its tidy \(\mathrm{O{=}O}\) double bond and all electrons paired --- should be \textbf{diamagnetic}. In
+fact, liquid oxygen is \textbf{paramagnetic}: it sticks to a magnet, proof of \emph{unpaired} electrons.
+Molecular-orbital (MO) theory is the model that gets this right, and much else besides.
+
+\subsection{The core idea (LCAO)}\label{sec:bond-core-idea-lcao}
+
+\begin{keybox}{}
+
+When atoms combine, their atomic orbitals merge into new orbitals --- molecular orbitals --- that belong to
+the molecule as a whole, not to any single atom. Electrons then fill these molecular orbitals following the
+same rules (Aufbau, Pauli, Hund) used for atoms.
+
+\end{keybox}
+
+The standard recipe is the \textbf{Linear Combination of Atomic Orbitals (LCAO):} combine atomic orbitals by
+adding and subtracting their wavefunctions. Two atomic orbitals always produce \textbf{two} molecular
+orbitals:
+
+\begin{itemize}
+\tightlist
+\item
+  a \textbf{bonding molecular orbital} (from constructive overlap, wavefunctions \emph{added}): electron
+  density piles up \emph{between} the nuclei, the energy is \textbf{lower} than the original atomic orbitals
+  --- putting electrons here \emph{stabilises} the molecule;
+\item
+  an \textbf{antibonding molecular orbital} (from destructive overlap, wavefunctions \emph{subtracted},
+  marked with an asterisk \(*\)): a node appears between the nuclei, electron density is pushed
+  \emph{outward}, the energy is \textbf{higher} than the atomic orbitals --- putting electrons here
+  \emph{destabilises} the molecule.
+\end{itemize}
+
+Bonding orbitals are labelled \(\sigma\) or \(\pi\) by the same overlap geometry as in VB theory;
+antibonding orbitals get the asterisk (\(\sigma^*\), \(\pi^*\)).
+
+The reason bonding lowers the energy is the wave nature of the electron once more: adding two atomic
+wavefunctions \emph{in phase} is constructive interference, which piles electron density into the region
+\emph{between} the nuclei, where it is attracted by both --- a lower-energy home. Subtracting them is
+destructive interference, which carves a node between the nuclei and pushes density to the outside, leaving
+the nuclei poorly screened from each other --- a higher-energy arrangement. The same two orbitals in, two
+out, that we saw for hybridisation, but now spanning \emph{two} atoms.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_lcao_idea_adding}
+\figcaption{fig:bond-lcao-idea-adding}{The LCAO idea. Adding two atomic orbitals in phase concentrates electron density between the nuclei (a bonding orbital, lower in energy); subtracting them puts a node there (an antibonding orbital, higher in energy). Two atomic orbitals always give one of each.}
+\end{figure}
+
+\subsection{Bond order in MO theory}\label{sec:bond-bond-order-mo}
+
+The net bonding is the excess of bonding electrons over antibonding electrons, divided by two (because it
+takes a \emph{pair} to make a bond):
+
+\begin{keybox}{}
+
+\[
+\text{Bond order} = \dfrac{N_b - N_a}{2}
+\]
+
+\end{keybox}
+
+where \(N_b\) = number of electrons in bonding MOs and \(N_a\) = number in antibonding MOs. A bond order of
+zero means no net bond (the molecule does not exist as a stable species --- e.g.~\(\mathrm{He_2}\)); higher
+bond order means a shorter, stronger bond, exactly as before.
+
+\subsection{The energy-level ordering (and a crucial subtlety)}\label{sec:bond-energy-level-ordering}
+
+To fill the MOs you need their energy order. For second-period homonuclear diatomics there are \textbf{two}
+orderings, and knowing when to switch is essential:
+
+\textbf{For \(\mathrm{Li_2}\) up to and including \(\mathrm{N_2}\)} (total electrons \(\le 14\)): \[
+\sigma_{1s} < \sigma^*_{1s} < \sigma_{2s} < \sigma^*_{2s} < (\pi_{2p_x}=\pi_{2p_y}) < \sigma_{2p_z} < (\pi^*_{2p_x}=\pi^*_{2p_y}) < \sigma^*_{2p_z}
+\]
+
+\textbf{For \(\mathrm{O_2}\) and \(\mathrm{F_2}\)} (total electrons \(\ge 15\)): \[
+\sigma_{1s} < \sigma^*_{1s} < \sigma_{2s} < \sigma^*_{2s} < \sigma_{2p_z} < (\pi_{2p_x}=\pi_{2p_y}) < (\pi^*_{2p_x}=\pi^*_{2p_y}) < \sigma^*_{2p_z}
+\]
+
+The only difference is whether \(\sigma_{2p_z}\) sits \textbf{below} the \(\pi_{2p}\) pair (true for
+\(\mathrm{O_2}\), \(\mathrm{F_2}\)) or \textbf{above} it (true for \(\mathrm{B_2}\), \(\mathrm{C_2}\),
+\(\mathrm{N_2}\)). The reason is \textbf{\(s\)--\(p\) mixing:} in the lighter elements the \(2s\) and \(2p\)
+orbitals are close in energy and interact, pushing \(\sigma_{2p_z}\) up above the \(\pi_{2p}\) orbitals. In
+oxygen and fluorine the \(2s\)--\(2p\) gap is larger, the mixing is small, and the ``natural'' order
+(\(\sigma_{2p_z}\) below \(\pi_{2p}\)) is restored. This is not a quirk to memorise blindly --- it is the
+direct fingerprint of how close the \(s\) and \(p\) levels are.
+
+\begin{figure}[htbp]
+\centering
+\figinput{bond_two_valence_mo}
+\figcaption{fig:bond-two-valence-mo}{The two valence MO orderings. In $\mathrm{N_2}$ (and lighter diatomics) $s$--$p$ mixing pushes $\sigma_{2p}$ above $\pi_{2p}$; in $\mathrm{O_2}$ and $\mathrm{F_2}$ the normal order returns. Both give the right bond orders (3 and 2); only $\mathrm{O_2}$ has two unpaired electrons in $\pi^*$.}
+\end{figure}
+
+\subsection{Worked configurations}\label{sec:bond-worked-configurations}
+
+\subsubsection{\texorpdfstring{Nitrogen, $\mathrm{N_2}$ (14 electrons; use the $\le \mathrm{N_2}$ ordering)}{Nitrogen, N2 (14 electrons; use the le N2 ordering)}}
+
+\[
+\mathrm{N_2:}\quad \sigma_{1s}^2\,\sigma^*_{1s}{}^2\,\sigma_{2s}^2\,\sigma^*_{2s}{}^2\,\pi_{2p_x}^2\,\pi_{2p_y}^2\,\sigma_{2p_z}^2
+\]
+
+Counting only the valence (\(n=2\)) shell: bonding
+\(N_b = \sigma_{2s}(2) + \pi_{2p}(4) + \sigma_{2p_z}(2) = 8\); antibonding \(N_a = \sigma^*_{2s}(2) = 2\).
+\[
+\text{Bond order} = \frac{8-2}{2} = 3
+\] Every electron is paired, so \(\mathrm{N_2}\) is \textbf{diamagnetic}, with a very strong triple bond ---
+consistent with nitrogen's famous inertness.
+
+\subsubsection{\texorpdfstring{Oxygen, $\mathrm{O_2}$ (16 electrons; use the $\mathrm{O_2}$ ordering)}{Oxygen, O2 (16 electrons; use the O2 ordering)}}
+
+\[
+\mathrm{O_2:}\quad \sigma_{1s}^2\,\sigma^*_{1s}{}^2\,\sigma_{2s}^2\,\sigma^*_{2s}{}^2\,\sigma_{2p_z}^2\,\pi_{2p_x}^2\,\pi_{2p_y}^2\,\pi^*_{2p_x}{}^1\,\pi^*_{2p_y}{}^1
+\]
+
+The last two electrons go \textbf{one each} into the two degenerate \(\pi^*\) orbitals (Hund's rule),
+leaving \textbf{two unpaired electrons}. Valence counts: bonding
+\(N_b = \sigma_{2s}(2) + \sigma_{2p_z}(2) + \pi_{2p}(4) = 8\); antibonding
+\(N_a = \sigma^*_{2s}(2) + \pi^*_{2p}(2) = 4\). \[
+\text{Bond order} = \frac{8-4}{2} = 2
+\]
+
+\begin{figure}[htbp]
+\centering
+\figinput{bond_molecular_orbital_diagram}
+\figcaption{fig:bond-molecular-orbital-diagram}{Molecular-orbital diagram for O$_2$. The final two electrons singly occupy the degenerate $\pi^*_{2p}$ orbitals (Hund's rule), giving two unpaired electrons --- O$_2$ is paramagnetic, with bond order 2.}
+\end{figure}
+
+So \(\mathrm{O_2}\) has a double bond \emph{and} two unpaired electrons --- it is \textbf{paramagnetic}.
+This is the triumph of MO theory: it predicts both the bond order (2) and the magnetism (paramagnetic) that
+the Lewis/VB picture cannot reconcile.
+
+\begin{connection}
+
+You can actually see this. Pour liquid oxygen between the poles of a strong magnet and it clings there,
+visibly suspended, because every \(\mathrm{O_2}\) molecule is a tiny magnet thanks to its two unpaired
+electrons. No amount of Lewis-structure drawing anticipates it \(-\) the molecular-orbital diagram predicts
+it on sight.
+
+\end{connection}
+
+\subsection{Magnetic behaviour and the oxygen species}\label{sec:bond-magnetic-behaviour-oxygen}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Diamagnetic:} all electrons paired; the substance is weakly \emph{repelled} by a magnetic field.
+\item
+  \textbf{Paramagnetic:} one or more unpaired electrons; the substance is \emph{attracted} into a magnetic
+  field. The more unpaired electrons, the stronger the effect.
+\end{itemize}
+
+Removing or adding electrons to \(\mathrm{O_2}\) changes only the population of the high-lying \(\pi^*\)
+(antibonding) orbitals, so it changes the bond order in a perfectly predictable way:
+
+\begin{center}\small
+\begin{tabular}{@{}llrl@{}}\toprule
+Species & Change to \(\pi^*\) population & Bond order & Bond length \\
+\midrule
+\(\mathrm{O_2^+}\) (dioxygenyl) & one \(\pi^*\) electron removed & \(2.5\) & shortest \\
+\(\mathrm{O_2}\) & reference & \(2\) &  \\
+\(\mathrm{O_2^-}\) (superoxide) & one \(\pi^*\) electron added & \(1.5\) &  \\
+\(\mathrm{O_2^{2-}}\) (peroxide) & two \(\pi^*\) electrons added & \(1\) & longest \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Because every added electron goes into an \emph{antibonding} orbital, each one \textbf{weakens} the bond:
+bond order falls and bond length rises down the column. \(\mathrm{O_2^+}\) (bond order 2.5) has a shorter,
+stronger bond than \(\mathrm{O_2}\) itself --- a clean, memorable demonstration of the bonding/antibonding
+logic.
+
+\begin{misconception}
+
+Antibonding orbitals are real, occupied orbitals, not empty ``holes.'' Electrons placed in them genuinely
+subtract from the net bonding --- that is why \(\mathrm{He_2}\) (bond order 0) does not exist while
+\(\mathrm{He_2^+}\) (bond order 0.5) does.
+
+\end{misconception}
+
+\section{Hydrogen Bonding}\label{sec:bond-part-hydrogen-bonding}
+
+\subsection{Definition}\label{sec:bond-definition}
+
+A \textbf{hydrogen bond} is an attractive interaction between a hydrogen atom \emph{covalently bonded to a
+small, highly electronegative atom} (F, O or N) and a \emph{lone pair} on another electronegative atom
+(again F, O or N), in the same or a different molecule:
+
+\[
+\mathrm{X{-}H \cdots Y}\qquad (\mathrm{X, Y = F, O, N})
+\]
+
+\textbf{Why only F, O, N?} Two conditions must be met simultaneously. First, X must be electronegative
+enough to pull strongly on the X--H bonding pair, leaving the hydrogen as an unusually bare, exposed
+\(\delta+\) proton (hydrogen has no inner electrons to shield its nucleus, so this exposure is extreme).
+Second, Y must be small and electronegative so its lone pair is compact and charge-dense. Only F, O and N
+satisfy both the high electronegativity and the small size; Cl, although electronegative, is too large and
+diffuse to form strong hydrogen bonds.
+
+A hydrogen bond is much \textbf{weaker than a covalent bond} (roughly \(10\)--\(40\ \mathrm{kJ\,mol^{-1}}\)
+versus several hundred) but considerably \textbf{stronger than ordinary van der Waals forces}. It is, in
+essence, a particularly strong, directional dipole--dipole attraction with a little covalent character ---
+not a true chemical bond, but far more than a passing attraction.
+
+\subsection{Types of hydrogen bonding}\label{sec:bond-types-hydrogen-bonding}
+
+\subsubsection{Intermolecular hydrogen bonding}
+
+Occurs \textbf{between separate molecules}, linking them into larger associated networks. Examples: liquid
+water (each molecule hydrogen-bonds to up to four neighbours), hydrogen fluoride (zig-zag chains), alcohols,
+carboxylic acids (which pair into dimers), and ammonia. Because it links molecules together, intermolecular
+hydrogen bonding \textbf{raises} boiling point, viscosity and surface tension.
+
+\subsubsection{Intramolecular hydrogen bonding}
+
+Occurs \textbf{within a single molecule}, when an X--H group and a Y lone pair are positioned (usually by an
+\emph{ortho} arrangement) to reach each other and form a ring. Examples: \emph{ortho}-nitrophenol and
+salicylaldehyde.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_two_kinds_hydrogen}
+\figcaption{fig:bond-two-kinds-hydrogen}{Two kinds of hydrogen bond (red dotted). (a) Between molecules, linking HF into chains. (b) Within one molecule, closing a six-membered ring in \emph{ortho}-nitrophenol, which is why it is more volatile and less water-soluble than its \emph{para} isomer.}
+\end{figure}
+
+The contrast between \emph{ortho}- and \emph{para}-nitrophenol is the classic exam illustration: in
+\emph{ortho}-nitrophenol the --OH and --NO\(_2\) groups are adjacent and form an \textbf{intramolecular}
+hydrogen bond, so the molecule satisfies itself internally and bonds less to its neighbours --- giving it a
+\textbf{lower} boiling point and making it steam-volatile. In \emph{para}-nitrophenol the groups are too far
+apart for an internal bond, so molecules hydrogen-bond to \textbf{each other} (intermolecular), associating
+into a higher-melting, higher-boiling, less volatile solid.
+
+\subsection{Effects of hydrogen bonding}\label{sec:bond-effects-hydrogen-bonding}
+
+Hydrogen bonding explains a remarkable list of ``anomalies'':
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Anomalously high boiling points.} \(\mathrm{H_2O}\), \(\mathrm{HF}\) and \(\mathrm{NH_3}\) boil at
+  far higher temperatures than the trend of their groups predicts (compare \(\mathrm{H_2O}\) at
+  \(100\,^\circ\mathrm{C}\) with \(\mathrm{H_2S}\) at \(-60\,^\circ\mathrm{C}\)). The extra energy needed to
+  break the hydrogen-bond network is the reason.
+\item
+  \textbf{Raised viscosity and surface tension} (e.g.~glycerol, water): molecules cling to one another.
+\item
+  \textbf{High water solubility} of molecules that can hydrogen-bond to water (alcohols, sugars, ammonia).
+\item
+  \textbf{The open structure and lower density of ice.} In ice, each water molecule forms four hydrogen
+  bonds in a rigid, open tetrahedral lattice with large hexagonal ``holes.'' This open framework is
+  \emph{less} dense than liquid water, so \textbf{ice floats} --- an anomaly with enormous ecological
+  consequences (ponds freeze top-down, life survives beneath). On melting, the lattice partly collapses, the
+  molecules pack closer, and density actually \emph{increases} up to about \(4\,^\circ\mathrm{C}\).
+\end{itemize}
+
+Plotting the boiling points of the hydrides of groups 14 to 17 shows the first of these anomalies at a
+glance. Down each group the boiling point normally rises, because larger molecules have stronger dispersion
+forces; only the period-2 hydrides that can hydrogen-bond --- \(\mathrm{NH_3}\), \(\mathrm{H_2O}\) and
+\(\mathrm{HF}\) --- break the pattern.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_boiling_points_main}
+\figcaption{fig:bond-boiling-points-main}{Boiling points of the main-group hydrides. Methane follows the smooth trend; ammonia, water and hydrogen fluoride sit far above it, the extra energy being what it costs to break their hydrogen bonds.}
+\end{figure}
+
+\begin{connection}
+
+Because ice floats, lakes freeze from the \emph{top down}: the floating sheet insulates the water beneath
+it, so fish and other life survive the winter. If ice sank \(-\) as nearly every other solid does in its own
+liquid \(-\) bodies of water would freeze solid from the bottom up, and life as we know it might never have
+taken hold. One quirk of hydrogen-bond geometry quietly shapes the whole biosphere.
+
+\end{connection}
+
+\subsection{Misconceptions to retire (whole-chapter checklist)}\label{sec:bond-misconceptions-retire-whole}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{The octet rule is not universal} --- incomplete octets, odd-electron radicals and expanded octets
+  all exist (Section~\ref{sec:bond-limitations-octet-rule}).
+\item
+  \textbf{A double bond is not exactly twice as strong as a single bond} --- it is one strong \(\sigma\)
+  plus one weaker \(\pi\) (Section~\ref{sec:bond-pi-bond}).
+\item
+  \textbf{Polar bonds do not always make a polar molecule} --- symmetry can cancel the bond dipoles
+  (\(\mathrm{CO_2}\), \(\mathrm{BF_3}\), \(\mathrm{CCl_4}\); Section~\ref{sec:bond-dipole-moment}).
+\item
+  \textbf{Hybridisation and molecular shape are not the same} --- \(\mathrm{CH_4}\), \(\mathrm{NH_3}\),
+  \(\mathrm{H_2O}\) are all \(sp^3\) yet differently shaped (Section~\ref{sec:bond-worked-assignments}).
+\item
+  \textbf{\(\mathrm{O_2}\) is paramagnetic, not diamagnetic} --- the Lewis double bond hides two unpaired
+  \(\pi^*\) electrons that only MO theory reveals (Section~\ref{sec:bond-worked-configurations}).
+\item
+  \textbf{Resonance structures do not interconvert} --- the real molecule is one unchanging hybrid
+  (Section~\ref{sec:bond-resonance}).
+\item
+  \textbf{A coordinate bond is still a covalent bond} --- only the electrons' origin differs
+  (Section~\ref{sec:bond-coordinate-dative-covalent}).
+\item
+  \textbf{A hydrogen bond is not a covalent bond} --- it is a strong directional attraction, an order of
+  magnitude weaker (Section~\ref{sec:bond-definition}).
+\end{itemize}
+
+\section{Synthesis: Choosing the Right Model}\label{sec:bond-part-synthesis-choosing-right}
+
+The four models of this chapter form a ladder of increasing sophistication. Use the \emph{simplest} one that
+can answer your question:
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.327\linewidth-2\tabcolsep\relax}@{}}\toprule
+Question you are asking & Best tool & Why \\
+\midrule
+Which atoms are bonded, and where are the lone pairs? & \textbf{Lewis structure} & Tracks every valence electron; gives connectivity. \\
+Is this Lewis structure the best one? & \textbf{Formal charge} & Objective tiebreaker among candidates. \\
+Are all bonds equivalent / is the species delocalised? & \textbf{Resonance} & Averages over equivalent Lewis structures. \\
+What is the 3-D shape and the bond angle? & \textbf{VSEPR} & Geometric repulsion of electron domains. \\
+Why do the bonds point where they do; \(\sigma\) vs \(\pi\)? & \textbf{Valence-bond theory + hybridisation} & Orbital overlap and mixing. \\
+Bond order, magnetism, spectra, delocalised systems? & \textbf{Molecular-orbital theory} & Only model that gives magnetism and fractional bond orders correctly. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The throughline: each rung handles cases the rung below cannot, at the cost of more abstraction. A skilled
+chemist switches fluidly between them, always remembering that \textbf{all four are approximations to the
+same quantum-mechanical reality} introduced by the potential-energy curve of Section 1.
+
+\section{Summary}\label{sec:bond-summary}
+% TODO(upgrade): write the summary
+
+\section{Problem Types}\label{sec:bond-problem-types}
+
+\subsection*{Ionic Bonding}
+
+\begin{archetype}{Fajans' rules and covalent character}\label{arch:bond-1}
+
+\method Covalent character grows with a \textbf{small, highly charged cation} and a \textbf{large,
+polarisable anion} (both increase polarisation of the anion's cloud). This ranks melting points,
+solubilities and ``ionic vs covalent'' calls.
+
+\prob{NEET}\label{prob:bond-1-1} Order the covalent character of \(\mathrm{LiF,\ LiCl,\ LiBr,\ LiI}\). \sol
+Anion size (polarisability) rises down the halogens, so covalent character rises:
+\(\mathrm{LiF < LiCl < LiBr < LiI}\).
+
+\prob{JEE}\label{prob:bond-1-2} Which is most covalent: \(\mathrm{NaCl,\ MgCl_2,\ AlCl_3}\)? \sol
+\(\mathrm{AlCl_3}\) --- the small, \(+3\) \(\mathrm{Al^{3+}}\) polarises \(\mathrm{Cl^-}\) most strongly (it
+is in fact a covalent, low-melting chloride).
+
+\end{archetype}
+
+\begin{archetype}{Lattice energy of ionic solids}\label{arch:bond-2}
+
+\method Lattice energy \(\propto \dfrac{q_+q_-}{r_++r_-}\): it rises sharply with ionic \emph{charge} and
+falls with ionic \emph{size}. It governs melting point, hardness and solubility trends.
+
+\prob{NEET}\label{prob:bond-2-1} Order the lattice energy of \(\mathrm{NaF,\ NaCl,\ NaBr,\ NaI}\). \sol
+Anion size rises down the halogens, so lattice energy falls: \(\mathrm{NaF > NaCl > NaBr > NaI}\).
+
+\prob{JEE Main}\label{prob:bond-2-2} Which has the largest lattice energy: \(\mathrm{NaCl,\ CaO,\ MgO}\)?
+\sol \(\mathrm{MgO}\) --- doubly charged, small ions (\(q_+q_- = 4\), smallest \(r\)); order
+\(\mathrm{MgO > CaO > NaCl}\).
+
+\prob{JEE}\label{prob:bond-2-3} Which has the higher melting point, \(\mathrm{NaCl}\) or \(\mathrm{MgO}\),
+and why? \sol \(\mathrm{MgO}\) --- its \(2+/2-\) charges give a much larger lattice energy, hence a far
+higher melting point (\(\sim2850\,^\circ\mathrm{C}\)).
+
+\end{archetype}
+
+\subsection*{Covalent Bonding and Lewis Structures}
+
+\begin{archetype}{Formal charge, resonance, and canonical forms}\label{arch:bond-3}
+
+\method Formal charge \(= V - N - \tfrac{B}{2}\); the best Lewis structure minimises formal charges and
+places negatives on electronegative atoms. Equivalent resonance forms delocalise charge and give fractional
+bond orders.
+
+\prob{JEE Main}\label{prob:bond-3-1} Formal charge on each atom of the best \(\mathrm{O_3}\) (ozone)
+structure? \sol Central O: \(V=6,N=2,B=6\to 6-2-3 = +1\); terminal double-bonded O: \(6-4-2 = 0\); terminal
+single-bonded O: \(6-6-1 = -1\). Net \(0\), as required.
+
+\prob{NEET}\label{prob:bond-3-2} Average N--O bond order in the nitrate ion, \(\mathrm{NO_3^-}\)? \sol One
+double \(+\) two single bonds over three equivalent forms: \((2+1+1)/3 = 4/3\).
+
+\prob{JEE Advanced}\label{prob:bond-3-3} Number of resonance (canonical) structures of the carbonate ion,
+\(\mathrm{CO_3^{2-}}\)? \sol The C=O double bond can sit on any of the three oxygens: \textbf{3} equivalent
+canonical forms, bond order \(4/3\).
+
+\end{archetype}
+
+\begin{archetype}{Octet exceptions and odd-electron molecules}\label{arch:bond-4}
+
+\method Watch three departures from the octet: \emph{incomplete} (electron-deficient,
+e.g.~\(\mathrm{BF_3,\ BeCl_2}\)), \emph{expanded} (period-3+ central atoms using \(d\) orbitals,
+e.g.~\(\mathrm{SF_6,\ PCl_5}\)), and \emph{odd-electron} (paramagnetic radicals,
+e.g.~\(\mathrm{NO,\ NO_2,\ ClO_2}\)).
+
+\prob{NEET}\label{prob:bond-4-1} Which has an incomplete octet: \(\mathrm{BF_3,\ CO_2,\ NH_3}\)? \sol
+\(\mathrm{BF_3}\) --- boron is surrounded by only six electrons.
+
+\prob{JEE Main}\label{prob:bond-4-2} Which has an expanded octet: \(\mathrm{SF_6,\ CCl_4,\ H_2O}\)? \sol
+\(\mathrm{SF_6}\) --- sulphur holds twelve electrons.
+
+\prob{JEE}\label{prob:bond-4-3} Which is an odd-electron (paramagnetic) molecule:
+\(\mathrm{NO,\ CO,\ N_2}\)? \sol \(\mathrm{NO}\) --- \(11\) valence electrons leave one unpaired.
+
+\end{archetype}
+
+\begin{archetype}{Coordinate (dative) bonds}\label{arch:bond-5}
+
+\method A coordinate bond is a shared pair supplied entirely by one atom. Spot it wherever a lone-pair donor
+meets an electron-pair acceptor (\(\mathrm{H^+}\), an incomplete octet, or a second atom in a resonance
+form).
+
+\prob{JEE}\label{prob:bond-5-1} Number of coordinate bonds in the ammonium ion, \(\mathrm{NH_4^+}\)? \sol
+One --- the fourth N--H bond, where the proton brought no electron (though all four become identical
+afterward).
+
+\prob{NEET}\label{prob:bond-5-2} Does \(\mathrm{H_3O^+}\) contain a coordinate bond? \sol Yes --- one O--H
+bond forms by donation of an oxygen lone pair to \(\mathrm{H^+}\).
+
+\prob{JEE}\label{prob:bond-5-3} How many coordinate bonds does the ozone molecule \(\mathrm{O_3}\) have in a
+single canonical form? \sol One --- the central O donates a lone pair to a terminal O.
+
+\end{archetype}
+
+\subsection*{Bond Parameters}
+
+\begin{archetype}{Dipole moment, polarity, and percentage ionic character}\label{arch:bond-6}
+
+\method A molecule is polar only if its bond dipoles fail to cancel --- symmetry (linear, trigonal planar,
+tetrahedral, octahedral, square planar) forces \(\mu=0\). For a diatomic, the \textbf{percentage ionic
+character} \(= \dfrac{\mu_{\text{observed}}}{\mu_{\text{ionic}}}\times100\), where
+\(\mu_{\text{ionic}} = e\times d\) is the dipole for a full unit charge separation.
+
+\prob{NEET}\label{prob:bond-6-1} Which are non-polar: \(\mathrm{CO_2,\ H_2O,\ BF_3,\ NH_3,\ CCl_4}\)? \sol
+\(\mathrm{CO_2}\) (linear), \(\mathrm{BF_3}\) (trigonal planar), \(\mathrm{CCl_4}\) (tetrahedral) ---
+symmetric, \(\mu=0\); \(\mathrm{H_2O}\) and \(\mathrm{NH_3}\) are polar.
+
+\prob{JEE Advanced}\label{prob:bond-6-2} The dipole moment of \(\mathrm{KCl}\) is
+\(3.336\times10^{-29}\ \mathrm{C\,m}\) and the K--Cl distance is \(2.6\times10^{-10}\ \mathrm{m}\).
+Percentage ionic character? \sol
+\(\mu_{\text{ionic}} = e\,d = (1.6\times10^{-19})(2.6\times10^{-10}) = 4.16\times10^{-29}\ \mathrm{C\,m}\);
+\(\%\) ionic \(= \dfrac{3.336}{4.16}\times100 = \mathbf{80.2\%}\).
+
+\prob{JEE}\label{prob:bond-6-3} Why is \(\mu(\mathrm{NH_3}) > \mu(\mathrm{NF_3})\) though F is more
+electronegative than H? \sol In \(\mathrm{NH_3}\) the bond dipoles and the lone-pair dipole point the
+\emph{same} way and add; in \(\mathrm{NF_3}\) they oppose (bonds point toward F, lone pair the other way)
+and partly cancel --- so \(\mathrm{NF_3}\) has the smaller net moment.
+
+\end{archetype}
+
+\begin{archetype}{Bond-angle comparisons}\label{arch:bond-7}
+
+\method For the same central atom, more \textbf{lone pairs} shrink the angle; a \textbf{larger central atom}
+shrinks it (bonding pairs spread less); more electronegative \textbf{surrounding atoms} pull bonding pairs
+away and shrink it.
+
+\prob{NEET}\label{prob:bond-7-1} Order the bond angles: \(\mathrm{CH_4,\ NH_3,\ H_2O}\). \sol Lone pairs
+increase \(0\to1\to2\), so
+\(\mathrm{CH_4}(109.5^\circ) > \mathrm{NH_3}(107^\circ) > \mathrm{H_2O}(104.5^\circ)\).
+
+\prob{JEE}\label{prob:bond-7-2} Compare the bond angles of \(\mathrm{NH_3,\ NF_3,\ PH_3}\). \sol
+\(\mathrm{NH_3}(107^\circ) > \mathrm{NF_3}(102^\circ)\) (electronegative F pulls pairs in) and
+\(\mathrm{NH_3} > \mathrm{PH_3}(94^\circ)\) (P is larger). Overall \(\mathrm{NH_3 > NF_3 > PH_3}\) --- but
+note \(\mathrm{NF_3}\) vs \(\mathrm{PH_3}\) is close and context-dependent.
+
+\prob{JEE}\label{prob:bond-7-3} Why is the \(\mathrm{H{-}O{-}H}\) angle (\(104.5^\circ\)) larger than
+\(\mathrm{H{-}S{-}H}\) (\(\approx92^\circ\))? \sol The larger, less electronegative S uses almost pure \(p\)
+orbitals for bonding (little \(s\)-character), pushing the angle toward \(90^\circ\).
+
+\end{archetype}
+
+\begin{archetype}{Bond length and bond strength order}\label{arch:bond-8}
+
+\method Higher bond order means a shorter, stronger bond. For a given atom pair, rank by bond order;
+resonance gives fractional orders that sit between the integer cases.
+
+\prob{JEE Main}\label{prob:bond-8-1} Order the C--C bond lengths in ethane, ethene and ethyne. \sol Bond
+order \(1<2<3\Rightarrow\) length \(\mathrm{C{\equiv}C} < \mathrm{C{=}C} < \mathrm{C{-}C}\).
+
+\prob{JEE}\label{prob:bond-8-2} Order the C--O bond length in \(\mathrm{CO,\ CO_2,\ CO_3^{2-}}\). \sol Bond
+orders \(\approx3,\ 2,\ 1.33\Rightarrow\) length \(\mathrm{CO < CO_2 < CO_3^{2-}}\).
+
+\prob{JEE Advanced}\label{prob:bond-8-3} Order the N--O bond length in
+\(\mathrm{NO_2^+,\ NO_2^-,\ NO_3^-}\). \sol Bond orders
+\(2,\ 1.5,\ 1.33\Rightarrow \mathrm{NO_2^+ < NO_2^- < NO_3^-}\).
+
+\end{archetype}
+
+\begin{archetype}{Dipole moment and molecular symmetry}\label{arch:bond-9}
+
+\method A molecule is polar only if its bond dipoles fail to cancel. Symmetry (linear \(\mathrm{AX_2}\),
+trigonal planar \(\mathrm{AX_3}\), tetrahedral \(\mathrm{AX_4}\), the \emph{trans} and \emph{para} isomers)
+forces \(\mu=0\).
+
+\prob{JEE}\label{prob:bond-9-1} Which has a dipole moment: \emph{cis}- or \emph{trans}-1,2-dichloroethene?
+\sol The \emph{cis} isomer (its two C--Cl dipoles add); the \emph{trans} isomer is symmetric, \(\mu=0\).
+
+\prob{NEET}\label{prob:bond-9-2} Which has zero dipole moment: \(\mathrm{BeF_2,\ SO_2,\ NH_3}\)? \sol
+\(\mathrm{BeF_2}\) --- linear and symmetric, so its bond dipoles cancel.
+
+\prob{JEE Main}\label{prob:bond-9-3} Which dichlorobenzene isomer has zero dipole moment? \sol
+\emph{para}-dichlorobenzene --- the two C--Cl dipoles point exactly opposite and cancel; \emph{ortho} and
+\emph{meta} are polar.
+
+\end{archetype}
+
+\begin{archetype}{Counting sigma and pi bonds}\label{arch:bond-10}
+
+\method Every single bond is one \(\sigma\); a double bond is \(1\sigma+1\pi\); a triple bond is
+\(1\sigma+2\pi\). Count each bond in the Lewis structure and tally.
+
+\prob{JEE Main}\label{prob:bond-10-1} Number of \(\sigma\) and \(\pi\) bonds between the two carbons in
+calcium carbide (\(\mathrm{C_2^{2-}}\), \(\mathrm{C{\equiv}C}\))? \sol A triple bond: \(1\sigma\) and
+\(2\pi\).
+
+\prob{JEE}\label{prob:bond-10-2} Total \(\sigma\) and \(\pi\) bonds in benzene, \(\mathrm{C_6H_6}\)? \sol
+\(6\) C--C \(+\) \(6\) C--H \(= 12\ \sigma\); three delocalised double bonds \(= 3\ \pi\).
+
+\prob{NEET}\label{prob:bond-10-3} \(\sigma\) and \(\pi\) bonds in \(\mathrm{HCN}\)? \sol \(\mathrm{H{-}C}\)
+(\(1\sigma\)) and \(\mathrm{C{\equiv}N}\) (\(1\sigma+2\pi\)): total \(2\sigma,\ 2\pi\).
+
+\end{archetype}
+
+\subsection*{Molecular Shape: VSEPR Theory}
+
+\begin{archetype}{VSEPR: electron geometry to molecular shape}\label{arch:bond-11}
+
+\method Steric number \(=\) (\(\sigma\)-bonds) \(+\) (lone pairs) sets the electron geometry (\(2\) linear,
+\(3\) trigonal planar, \(4\) tetrahedral, \(5\) trigonal bipyramidal, \(6\) octahedral, \(7\) pentagonal
+bipyramidal); lone pairs then carve the molecular shape from it, always taking equatorial sites in the
+\(5\)- and \(6\)-domain cases.
+
+\begin{figbox}
+\centering
+\tikzfig{bond_electron_domain_geometries}
+\figcaption{fig:bond-electron-domain-geometries}{Electron-domain geometries by steric number (SN). The count of electron domains --- $\sigma$-bonds plus lone pairs --- around the central atom fixes the geometry and the ideal bond angle: $2\to$ linear, $3\to$ trigonal planar, $4\to$ tetrahedral, $5\to$ trigonal bipyramidal, $6\to$ octahedral, $7\to$ pentagonal bipyramidal. Lone pairs then carve the molecular shape from this electron geometry.}
+\end{figbox}
+
+\prob{JEE Main}\label{prob:bond-11-1} Shapes of \(\mathrm{XeF_4,\ SF_4,\ ClF_3,\ I_3^-}\)? \sol
+\(\mathrm{XeF_4}\): SN \(6\ (4+2)\to\) \textbf{square planar}. \(\mathrm{SF_4}\): SN \(5\ (4+1)\to\)
+\textbf{seesaw}. \(\mathrm{ClF_3}\): SN \(5\ (3+2)\to\) \textbf{T-shaped}. \(\mathrm{I_3^-}\): SN
+\(5\ (2+3)\to\) \textbf{linear}.
+
+\prob{NEET}\label{prob:bond-11-2} Shape of \(\mathrm{BrF_5}\) and of \(\mathrm{IF_7}\)? \sol
+\(\mathrm{BrF_5}\): SN \(6\ (5+1)\to\) \textbf{square pyramidal}; \(\mathrm{IF_7}\): SN \(7\to\)
+\textbf{pentagonal bipyramidal}.
+
+\prob{JEE}\label{prob:bond-11-3} In which is the bond angle largest: \(\mathrm{H_2O,\ CO_2,\ NH_3,\ CH_4}\)?
+\sol \(\mathrm{CO_2}\) --- linear, \(180^\circ\), because the central C has no lone pairs.
+
+\prob{JEE Advanced}\label{prob:bond-11-4} Shape and hybridisation of \(\mathrm{OF_2}\)? \sol O has \(2\)
+bonds \(+2\) lone pairs, SN \(4\to sp^3\), \textbf{bent} (\(\approx103^\circ\)); oxidation states: O is
+\(+2\), F is \(-1\).
+
+\end{archetype}
+
+\subsection*{Hybridisation}
+
+\begin{archetype}{Hybridisation}\label{arch:bond-12}
+
+\method Hybridisation follows the steric number directly: \(2\to sp\), \(3\to sp^2\), \(4\to sp^3\),
+\(5\to sp^3d\), \(6\to sp^3d^2\), \(7\to sp^3d^3\). For ions, count the central atom's \(\sigma\)-bonds and
+lone pairs after adjusting for charge.
+
+\prob{JEE Main}\label{prob:bond-12-1} In \(\mathrm{PF_5}\), the hybridisation of P is \(sp^xd^y\). Find
+\(y\). \sol SN \(5\to sp^3d^1\), so \(y=1\).
+
+\prob{JEE Main}\label{prob:bond-12-2} Hybridisation of N in
+\(\mathrm{NO_2^-},\ \mathrm{NO_2^+},\ \mathrm{NH_4^+}\)? \sol \(\mathrm{NO_2^-}\): \(2\) bonds \(+1\) lone
+pair \(\to sp^2\); \(\mathrm{NO_2^+}\): \(2\) bonds, no lone pair \(\to sp\) (linear); \(\mathrm{NH_4^+}\):
+\(4\) bonds \(\to sp^3\).
+
+\prob{NEET}\label{prob:bond-12-3} Hybridisation and shape of the central atom in \(\mathrm{XeF_2}\)? \sol SN
+\(5\ (2+3)\to sp^3d\), \textbf{linear}.
+
+\end{archetype}
+
+\begin{archetype}{Hybridisation change and MO wavefunctions}\label{arch:bond-13}
+
+\method When a Lewis acid accepts a lone pair, its steric number rises by one and its hybridisation changes
+accordingly. In MO theory the bonding orbital is the in-phase sum of atomic orbitals and the antibonding the
+out-of-phase difference.
+
+\prob{JEE Main}\label{prob:bond-13-1} Hybridisation change of boron when \(\mathrm{BF_3}\) forms the adduct
+\(\mathrm{F_3B{\leftarrow}NH_3}\)? \sol B gains a fourth bond (SN \(3\to4\)): \(sp^2\to sp^3\).
+
+\prob{JEE Main}\label{prob:bond-13-2} If \(\psi_A\) and \(\psi_B\) are the combining atomic orbitals, how is
+the antibonding \(\sigma^*\) represented? \sol \(\sigma^* \propto \psi_A - \psi_B\) (out-of-phase, with a
+nodal plane between the nuclei).
+
+\prob{JEE Advanced}\label{prob:bond-13-3} Identify the set in which \emph{all four} have a permanent dipole:
+(a) \(\mathrm{NO_2, NH_3, POCl_3, CH_3Cl}\); (b) \(\mathrm{BF_3, O_3, SF_6, XeF_6}\). \sol Set (a) --- all
+four are unsymmetrical; in (b), \(\mathrm{BF_3}\) and \(\mathrm{SF_6}\) are symmetric (\(\mu=0\)).
+
+\end{archetype}
+
+\subsection*{Molecular Orbital Theory}
+
+\begin{archetype}{Molecular orbital theory: bond order, magnetism, stability}\label{arch:bond-14}
+
+\method Fill the MO diagram (remember the \(\le\mathrm{N_2}\) swap of \(\sigma_{2p}\) and \(\pi_{2p}\));
+bond order \(= \tfrac12(N_b-N_a)\). Unpaired electrons \(\Rightarrow\) paramagnetic. Removing an electron
+from an \textbf{antibonding} MO \emph{raises} bond order (molecule strengthens); from a \textbf{bonding} MO
+it lowers it.
+
+\prob{JEE Main}\label{prob:bond-14-1} Bond orders of \(\mathrm{O_2,\ O_2^+,\ O_2^-,\ O_2^{2-}}\)? \sol
+\(2,\ 2.5,\ 1.5,\ 1\) --- each added electron enters an antibonding \(\pi^*\).
+
+\prob{JEE Advanced}\label{prob:bond-14-2} On removing one electron, which of \(\mathrm{N_2}\) and
+\(\mathrm{O_2}\) becomes \emph{stronger}? \sol \(\mathrm{O_2}\): its highest electron is antibonding
+(\(\pi^*\)), so \(\mathrm{O_2^+}\) has bond order \(2.5>2\) --- stronger, shorter bond.
+\(\mathrm{N_2\to N_2^+}\) removes a \emph{bonding} electron (\(3\to2.5\)) --- weaker, longer.
+
+\prob{JEE Advanced}\label{prob:bond-14-3} Order the bond orders of
+\(\mathrm{C_2^{2-},\ N_2^{2-},\ O_2^{2-}}\). \sol Valence electrons \(10,12,14\Rightarrow\) bond orders
+\(3,\ 2,\ 1\); so \(\mathrm{C_2^{2-} > N_2^{2-} > O_2^{2-}}\).
+
+\prob{NEET}\label{prob:bond-14-4} Which are paramagnetic: \(\mathrm{N_2,\ O_2,\ O_2^+,\ CN^-}\)? \sol
+\(\mathrm{O_2}\) (\(2\) unpaired) and \(\mathrm{O_2^+}\) (\(1\) unpaired); \(\mathrm{N_2}\) and
+\(\mathrm{CN^-}\) (both bond order \(3\), all paired) are diamagnetic.
+
+\prob{JEE}\label{prob:bond-14-5} When \(\mathrm{N_2\to N_2^+}\) the bond length \textbf{\emph{, and when
+\(\mathrm{O_2\to O_2^+}\) it }}. \sol \emph{increases} (bond order \(3\to2.5\)); \emph{decreases}
+(\(2\to2.5\)).
+
+\end{archetype}
+
+\begin{archetype}{Paramagnetism and magnetic moment to configuration}\label{arch:bond-15}
+
+\method Count unpaired electrons \(n\) and use \(\mu = \sqrt{n(n+2)}\ \mathrm{BM}\); run it backwards to fix
+an ion's configuration. Peroxides (\(\mathrm{O_2^{2-}}\)) are diamagnetic, superoxides (\(\mathrm{O_2^-}\))
+paramagnetic.
+
+\prob{JEE Main}\label{prob:bond-15-1} How many of \(\mathrm{Li_2O,\ CaO,\ Na_2O_2,\ KO_2,\ MgO,\ K_2O}\) are
+paramagnetic? \sol Only \(\mathrm{KO_2}\) (superoxide, \(\mathrm{O_2^-}\), one unpaired electron); peroxide
+\(\mathrm{Na_2O_2}\) and all the \(\mathrm{O^{2-}}\) oxides are diamagnetic. Answer: \textbf{1}.
+
+\prob{JEE Advanced}\label{prob:bond-15-2} A vanadium compound has \(\mu = 1.73\ \mathrm{BM}\). Configuration
+of the vanadium ion? \sol \(\sqrt{n(n+2)} = 1.73\Rightarrow n=1\) unpaired \(\Rightarrow 3d^1\),
+i.e.~\(\mathrm{V^{4+}}\) (\([\mathrm{Ar}]3d^1\)).
+
+\end{archetype}
+
+\begin{archetype}{Bond order of heteronuclear species and ions (MOT)}\label{arch:bond-16}
+
+\method Count valence electrons, fill the MO diagram, and take \(\tfrac12(N_b-N_a)\). Removing a bonding
+electron lowers the order; removing an antibonding one raises it.
+
+\prob{JEE Main}\label{prob:bond-16-1} Bond orders of \(\mathrm{NO}\) and \(\mathrm{NO^+}\)? \sol
+\(\mathrm{NO}\) (\(11\ e^-\)) \(= 2.5\); \(\mathrm{NO^+}\) (\(10\ e^-\)) \(= 3\) --- losing the antibonding
+\(\pi^*\) electron strengthens and shortens the bond.
+
+\prob{NEET}\label{prob:bond-16-2} Bond order of the cyanide ion, \(\mathrm{CN^-}\)? \sol \(14\) valence
+electrons \(\Rightarrow\) bond order \(3\) (isoelectronic with \(\mathrm{N_2}\) and \(\mathrm{CO}\)).
+
+\prob{JEE}\label{prob:bond-16-3} Explain why \(\mathrm{He_2^+}\) exists but \(\mathrm{He_2}\) does not. \sol
+\(\mathrm{He_2^+}\) (\(3\ e^-\)) has bond order \((2-1)/2 = 0.5\) --- net bonding; \(\mathrm{He_2}\)
+(\(4\ e^-\)) has bond order \(0\).
+
+\end{archetype}
+
+\begin{archetype}{Bond order and magnetism of molecular-ion ladders}\label{arch:bond-17}
+
+\method For the \(\mathrm{O_2}\) family, electrons enter or leave the \(\pi^*\) antibonding pair, so
+removing an electron \emph{raises} bond order (shorter, stronger bond) and adding one \emph{lowers} it.
+Recompute \((N_b - N_a)/2\) and count unpaired \(\pi^*\) electrons for magnetism. This is the single
+most-tested MO pattern.
+
+\prob{JEE Main}\label{prob:bond-17-1} Bond orders of \(\mathrm{O_2^+}\), \(\mathrm{O_2}\),
+\(\mathrm{O_2^-}\), \(\mathrm{O_2^{2-}}\)? \sol With \(N_b = 10\) throughout and \(N_a = 5, 6, 7, 8\): bond
+orders \(2.5,\ 2.0,\ 1.5,\ 1.0\) --- bond length increases down the list.
+
+\prob{JEE}\label{prob:bond-17-2} Which of the above are paramagnetic? \sol Count \(\pi^*\) electrons:
+\(\mathrm{O_2^+}\) (1) and \(\mathrm{O_2}\) (2) and \(\mathrm{O_2^-}\) (3, one unpaired) are paramagnetic;
+\(\mathrm{O_2^{2-}}\) (4, all paired) is diamagnetic.
+
+\prob{JEE Advanced}\label{prob:bond-17-3} Compare the bond dissociation energies of \(\mathrm{N_2}\) and
+\(\mathrm{N_2^+}\). \sol \(\mathrm{N_2}\) has bond order \(3\); removing an electron from the \emph{bonding}
+\(\sigma_{2p}\) gives \(\mathrm{N_2^+}\) bond order \(2.5\), so \(\mathrm{N_2^+}\) is weaker --- unlike the
+oxygen case, where the electron leaves an \emph{antibonding} orbital and the ion is stronger. The orbital
+that loses the electron decides the direction.
+
+\prob{NEET}\label{prob:bond-17-4} Which has the highest bond order: \(\mathrm{N_2}\), \(\mathrm{O_2}\),
+\(\mathrm{F_2}\)? \sol \(3, 2, 1\) respectively --- \(\mathrm{N_2}\), reflecting the filling of \(\pi^*\)
+across the period.
+
+\begin{connection}
+
+The chapter's ladder pays off directly in these problems: Lewis and formal charge screen structures, VSEPR
+and the steric number deliver shape and hybridisation, and MO theory settles bond order and magnetism where
+the simpler pictures fail (\(\mathrm{O_2}\)). Choosing the \emph{right rung} for each question --- not the
+most sophisticated one --- is the whole skill.
+
+\end{connection}
+
+\end{archetype}
+
+\subsection*{Hydrogen Bonding}
+
+\begin{archetype}{Hydrogen bonding}\label{arch:bond-18}
+
+\method A hydrogen bond forms when H is bonded to a small, electronegative atom (\(\mathrm{N, O, F}\)) and
+attracted to a lone pair on another. \emph{Inter}molecular H-bonding raises boiling point and viscosity;
+\emph{intra}molecular (chelation) lowers them by satisfying the bond internally.
+
+\prob{NEET}\label{prob:bond-18-1} Why does \(\mathrm{HF}\) boil far higher than \(\mathrm{HCl}\), despite
+its lower molar mass? \sol \(\mathrm{HF}\) forms strong intermolecular hydrogen bonds; \(\mathrm{HCl}\) has
+only weak dipole and dispersion forces.
+
+\prob{JEE}\label{prob:bond-18-2} Why does \emph{ortho}-nitrophenol boil lower than \emph{para}-nitrophenol?
+\sol The \emph{ortho} isomer forms an \emph{intra}molecular H-bond (chelation), so it does not associate;
+the \emph{para} isomer H-bonds intermolecularly and boils higher.
+
+\prob{NEET}\label{prob:bond-18-3} Which has the highest boiling point: \(\mathrm{H_2O, H_2S, H_2Se}\)? \sol
+\(\mathrm{H_2O}\) --- extensive hydrogen bonding, absent in the heavier hydrides.
+
+\end{archetype}
+
+\subsection*{Synthesis: Choosing the Right Model}
+
+\begin{archetype}{Back-bonding and Lewis acidity}\label{arch:bond-19}
+
+\method An atom with an empty orbital next to one bearing a lone pair can accept it (back-bonding), gaining
+partial \(\pi\) character and losing electron deficiency. Better orbital overlap \(\Rightarrow\) more
+back-bonding \(\Rightarrow\) weaker Lewis acid.
+
+\prob{JEE Advanced}\label{prob:bond-19-1} Explain the Lewis-acid order \(\mathrm{BF_3 < BCl_3 < BBr_3}\).
+\sol F\(\to\)B \(p\pi\text{--}p\pi\) back-bonding is strongest (best \(2p\text{--}2p\) overlap) and most
+relieves boron's electron deficiency, so \(\mathrm{BF_3}\) is the \emph{weakest} acceptor; overlap worsens
+down the halogens, making \(\mathrm{BBr_3}\) the strongest.
+
+\prob{JEE}\label{prob:bond-19-2} Why is the B--F bond length in \(\mathrm{BF_3}\) shorter than expected for
+a single bond? \sol Back-bonding gives it partial double-bond character (three equivalent resonance forms),
+shortening it below a pure \(\mathrm{B{-}F}\) single bond.
+
+\end{archetype}
+
+\begin{archetype}{Isoelectronic and isostructural species}\label{arch:bond-20}
+
+\method Isoelectronic species share the \emph{total electron count} (and usually the shape); isostructural
+species share the geometry. Both are fast to spot by counting valence electrons or steric numbers.
+
+\prob{JEE Main}\label{prob:bond-20-1} Which are isostructural with \(\mathrm{CO_2}\):
+\(\mathrm{N_2O,\ NO_2^+,\ SO_2,\ H_2O}\)? \sol \(\mathrm{N_2O}\) and \(\mathrm{NO_2^+}\) --- both linear,
+\(16\) valence electrons, \(sp\); \(\mathrm{SO_2}\) and \(\mathrm{H_2O}\) are bent.
+
+\prob{NEET}\label{prob:bond-20-2} Which species is isoelectronic with \(\mathrm{CO}\):
+\(\mathrm{N_2,\ NO^+,\ CN^-,\ O_2}\)? \sol \(\mathrm{N_2,\ NO^+,\ CN^-}\) --- all have \(14\) electrons and
+bond order \(3\); \(\mathrm{O_2}\) does not.
+
+\end{archetype}
+
+\begin{archetype}{Bent's rule and Drago's rule}\label{arch:bond-21}
+
+\method \textbf{Drago's rule:} for a central atom of period 3 or below bonded to \(\mathrm{H}\) (or
+low-electronegativity atoms), hybridisation is negligible --- near-pure \(p\) orbitals give bond angles
+close to \(90^\circ\). \textbf{Bent's rule:} more electronegative substituents prefer hybrid orbitals with
+more \(p\)-character (axial sites in a trigonal bipyramid).
+
+\prob{JEE}\label{prob:bond-21-1} Why is the bond angle in \(\mathrm{H_2S}\) (\(\approx92^\circ\)) so close
+to \(90^\circ\)? \sol By Drago's rule, S uses nearly pure \(3p\) orbitals for the two S--H bonds (little
+\(s\)--\(p\) mixing), so the angle stays near \(90^\circ\).
+
+\prob{NEET}\label{prob:bond-21-2} Order the bond angles of \(\mathrm{NH_3, PH_3, AsH_3}\). \sol
+\(\mathrm{NH_3}(107^\circ) \gg \mathrm{PH_3}(94^\circ) > \mathrm{AsH_3}(92^\circ)\) --- heavier central
+atoms hybridise less and tend toward \(90^\circ\).
+
+\prob{JEE Advanced}\label{prob:bond-21-3} In \(\mathrm{PCl_3F_2}\) (trigonal bipyramidal), which positions
+do the two F atoms occupy, and why? \sol Axial --- by Bent's rule the more electronegative F prefers the
+higher-\(p\)-character axial hybrids.
+
+\end{archetype}
+
+\begin{archetype}{Diborane and three-centre two-electron bonds}\label{arch:bond-22}
+
+\method Electron-deficient boranes bond through \textbf{3-centre--2-electron (banana) bridges}: two
+electrons shared over a B--H--B unit. Diborane \(\mathrm{B_2H_6}\) has four normal terminal B--H bonds and
+two bridging 3c--2e bonds.
+
+\begin{figbox}
+\centering
+\tikzfig{bond_bonding_diborane_four}
+\figcaption{fig:bond-bonding-diborane-four}{Bonding in diborane, $\mathrm{B_2H_6}$. The four terminal B--H bonds are ordinary 2-centre--2-electron bonds; the two B--H--B bridges are electron-deficient 3-centre--2-electron (``banana'') bonds, each holding one pair of electrons over three atoms.}
+\end{figbox}
+
+\prob{JEE Main}\label{prob:bond-22-1} Number of 3c--2e bonds in diborane? \sol Two --- the two B--H--B
+bridges.
+
+\prob{NEET}\label{prob:bond-22-2} How many terminal and how many bridging hydrogens does \(\mathrm{B_2H_6}\)
+have? \sol Four terminal, two bridging.
+
+\prob{JEE}\label{prob:bond-22-3} How many B--H--B bridge electrons bond the two borons in diborane? \sol
+\(4\) electrons (two 3c--2e bonds), which is why the molecule is electron-deficient.
+
+\end{archetype}
+
+\begin{archetype}{Assertion--Reason (bonding and structure)}\label{arch:bond-23}
+
+\method Test A and R separately for truth, then whether R explains A. Bonding A--R traps often pair a
+correct fact with a wrong cause (or the reverse), so resist matching them just because both sound plausible.
+
+\prob{JEE Main}\label{prob:bond-23-1} \emph{A:} \(\mathrm{BeF_2}\) is a non-polar molecule though the Be--F
+bond is polar. \emph{R:} \(\mathrm{BeF_2}\) is linear, so the two bond dipoles cancel. \sol Both
+\textbf{true}, R \textbf{explains} A --- symmetry cancels the vector sum of the dipoles.
+
+\prob{JEE Advanced}\label{prob:bond-23-2} \emph{A:} The \(\mathrm{O_2}\) molecule is paramagnetic. \emph{R:}
+Its two highest electrons occupy degenerate \(\pi^*\) orbitals singly. \sol Both \textbf{true}, R
+\textbf{explains} A --- MO theory places two unpaired electrons in \(\pi^*_{2p}\), which VB/Lewis pictures
+miss.
+
+\prob{JEE Main}\label{prob:bond-23-3} \emph{A:} \(\mathrm{H_2O}\) has a larger bond angle than
+\(\mathrm{H_2S}\). \emph{R:} Oxygen is more electronegative, drawing the bonding pairs closer and increasing
+their repulsion. \sol Both \textbf{true}, R \textbf{explains} A --- greater electronegativity and more
+\(s\)-character at O widen the angle (\(104.5^\circ\) vs \(92^\circ\)).
+
+\end{archetype}
+
+\section{Practice Problems}\label{sec:bond-practice}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Lewis structure of \(\mathrm{NH_3}\).
+\item
+  Resonance structures of \(\mathrm{NO_3^-}\).
+\item
+  Formal charges in carbonate, \(\mathrm{CO_3^{2-}}\).
+\item
+  Why \(\mathrm{BF_3}\) is electron-deficient.
+\item
+  Shapes (VSEPR).
+\item
+  Carbon hybridisation.
+\item
+  \(\sigma\) vs \(\pi\) bond.
+\item
+  Why \(\mathrm{CO_2}\) is non-polar but \(\mathrm{H_2O}\) is polar.
+\item
+  Bond order for \(N_b = 8,\ N_a = 4\).
+\item
+  Paramagnetism of \(\mathrm{O_2}\).
+\end{enumerate}
+
+\subsection*{Answers}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Total valence electrons \(= 5 + 3(1) = 8\) (4 pairs). Nitrogen is central with three N--H single bonds
+  (using 3 pairs) and \textbf{one lone pair} on nitrogen (the 4th pair). Nitrogen thus has a complete octet;
+  each hydrogen has its duplet.
+\item
+  Total valence electrons \(= 5 + 3(6) + 1 = 24\). Nitrogen is central, bonded to three oxygens, with
+  \textbf{one} N=O double bond and \textbf{two} N--O single bonds in any one structure. Because the double
+  bond can be drawn to \emph{any} of the three oxygens, there are \textbf{three equivalent resonance
+  structures}; the true nitrate ion is their hybrid, with all three N--O bonds identical at bond order
+  \(= (2+1+1)/3 = 4/3\).
+\item
+  Take one resonance structure (one C=O, two C--O\(^-\)):
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Carbon: \(V=4,\ N=0,\ B=8 \Rightarrow 4 - 0 - 4 = 0\).
+  \item
+    Double-bonded O: \(V=6,\ N=4,\ B=4 \Rightarrow 6 - 4 - 2 = 0\).
+  \item
+    Each single-bonded O: \(V=6,\ N=6,\ B=2 \Rightarrow 6 - 6 - 1 = -1\). The two singly-bonded oxygens
+    carry \(-1\) each; total \(= -2\), matching the ion's charge. (By resonance, the \(-1\) is shared
+    equally over all three oxygens, \(-2/3\) each.)
+  \end{itemize}
+\item
+  Boron (group 13) has only three valence electrons. After forming three B--F bonds it is surrounded by just
+  \textbf{six} electrons --- two short of an octet --- and it has no lone pair. The empty orbital makes
+  \(\mathrm{BF_3}\) hungry for an electron pair, i.e.~a strong \textbf{Lewis acid} (it readily forms
+  \(\mathrm{F_3B{\leftarrow}NH_3}\)).
+\item
+  \begin{center}\small
+  \begin{tabular}{@{}lrrl@{}}\toprule
+  Molecule & Domains & Lone pairs & Shape \\
+  \midrule
+  \(\mathrm{BeCl_2}\) & 2 & 0 & Linear \\
+  \(\mathrm{BF_3}\) & 3 & 0 & Trigonal planar \\
+  \(\mathrm{CH_4}\) & 4 & 0 & Tetrahedral \\
+  \(\mathrm{NH_3}\) & 4 & 1 & Trigonal pyramidal \\
+  \(\mathrm{H_2O}\) & 4 & 2 & Bent \\
+  \(\mathrm{PCl_5}\) & 5 & 0 & Trigonal bipyramidal \\
+  \(\mathrm{SF_4}\) & 5 & 1 & Seesaw \\
+  \(\mathrm{ClF_3}\) & 5 & 2 & T-shaped \\
+  \(\mathrm{XeF_2}\) & 5 & 3 & Linear \\
+  \(\mathrm{SF_6}\) & 6 & 0 & Octahedral \\
+  \(\mathrm{XeF_4}\) & 6 & 2 & Square planar \\
+  \bottomrule
+  \end{tabular}
+  \end{center}
+\item
+  \(\mathrm{CH_4}\): \(sp^3\) (steric number 4). \(\mathrm{C_2H_4}\): \(sp^2\) (steric number 3).
+  \(\mathrm{C_2H_2}\): \(sp\) (steric number 2). \(\mathrm{CO_2}\): \(sp\) (steric number 2). Pattern: count
+  \(\sigma\) bonds + lone pairs on carbon.
+\item
+  \begin{center}\small
+  \begin{tabular}{@{}lll@{}}\toprule
+  Feature & \(\sigma\) bond & \(\pi\) bond \\
+  \midrule
+  Overlap & Head-on, along the axis & Sideways, parallel \(p\) orbitals \\
+  Electron density & Between the nuclei, on the axis & Above and below the axis \\
+  Strength & Stronger (greater overlap) & Weaker \\
+  Rotation & Free rotation allowed & Rotation restricted \\
+  Occurrence & Every single bond; one per multiple bond & Only in double/triple bonds \\
+  \bottomrule
+  \end{tabular}
+  \end{center}
+\item
+  Both have polar bonds. \(\mathrm{CO_2}\) is \textbf{linear}, so its two equal C=O bond dipoles point in
+  exactly opposite directions and \textbf{cancel} \(\to\) net \(\mu = 0\). \(\mathrm{H_2O}\) is
+  \textbf{bent} (two lone pairs on oxygen), so its two O--H bond dipoles do not oppose; they \textbf{add} to
+  a substantial net dipole (\(\approx 1.85\ \mathrm{D}\)). Shape, not bond polarity, is decisive.
+\item
+  \[
+   \text{Bond order} = \frac{N_b - N_a}{2} = \frac{8 - 4}{2} = 2.
+   \] (These are precisely the valence counts for \(\mathrm{O_2}\).)
+\item
+  Filling oxygen's molecular orbitals places the final two electrons singly into the two degenerate
+  \(\pi^*_{2p}\) orbitals (Hund's rule), leaving \textbf{two unpaired electrons}. Unpaired electrons make
+  the molecule attracted to a magnetic field --- paramagnetic. The Lewis/VB \(\mathrm{O{=}O}\) picture, with
+  all electrons paired, wrongly predicts diamagnetism; MO theory resolves the paradox.
+\end{enumerate}
+
+\section{Challenge Problems}\label{sec:bond-challenge}
+
+\textbf{C1. Rank the bond lengths: \(\mathrm{O_2^+},\ \mathrm{O_2},\ \mathrm{O_2^-},\ \mathrm{O_2^{2-}}\).}
+\emph{Solution.} Bond order falls \(2.5 \to 2 \to 1.5 \to 1\) as electrons are added to antibonding
+\(\pi^*\) orbitals. Bond length is inversely related to bond order, so length increases: \[
+\mathrm{O_2^+} < \mathrm{O_2} < \mathrm{O_2^-} < \mathrm{O_2^{2-}}.
+\]
+
+\textbf{C2. Both \(\mathrm{BeCl_2}\) and \(\mathrm{H_2O}\) are triatomic \(\mathrm{AX_2}\) molecules --- why
+is one linear and the other bent?} \emph{Solution.} The atom count is the same but the \emph{domain} count
+is not. Beryllium in \(\mathrm{BeCl_2}\) has two bonding domains and \textbf{no lone pairs} (steric number
+2, \(sp\)) \(\to\) linear, \(180^\circ\). Oxygen in \(\mathrm{H_2O}\) has two bonding domains \textbf{plus
+two lone pairs} (steric number 4, \(sp^3\)) \(\to\) the four domains are tetrahedral, and removing the two
+lone-pair positions leaves a bent shape, \(\approx 104.5^\circ\). Lone pairs, not atoms, make the
+difference.
+
+\textbf{C3. Why does \(\mathrm{HF}\) boil at \(20\,^\circ\mathrm{C}\) while \(\mathrm{HCl}\) boils at
+\(-85\,^\circ\mathrm{C}\), even though HCl is heavier?} \emph{Solution.} Fluorine is small and highly
+electronegative, so HF forms strong \textbf{hydrogen bonds}; chlorine is larger and less able to, so HCl
+experiences only weaker dipole--dipole and dispersion forces. Breaking HF's hydrogen-bond network costs far
+more energy, giving HF the anomalously high boiling point despite its lower molar mass.
+
+\textbf{C4. Predict whether \(\mathrm{Be_2}\) should exist as a stable molecule.} \emph{Solution.}
+\(\mathrm{Be_2}\) has 8 electrons: \(\sigma_{1s}^2\,\sigma^*_{1s}{}^2\,\sigma_{2s}^2\,\sigma^*_{2s}{}^2\).
+Valence \(N_b = 2\) (\(\sigma_{2s}\)), \(N_a = 2\) (\(\sigma^*_{2s}\)). Bond order \(= (2-2)/2 = 0\). A zero
+bond order means no net bonding, so \(\mathrm{Be_2}\) is \textbf{not} a stable molecule under ordinary
+conditions --- the same logic that rules out \(\mathrm{He_2}\).
+
+\emph{End of the bonding material. Companion volumes on Thermodynamics and Equilibrium follow the same
+approach --- central idea first, derivations in full, worked examples, misconception checks, and full worked
+solutions.}

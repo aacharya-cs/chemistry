@@ -1,0 +1,19 @@
+% fig:atom-three-rules-acting: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[y=1.0cm,x=1.0cm,font=\footnotesize]
+ \draw[->,ink] (-0.6,-0.3)--(-0.6,3.9) node[above,font=\scriptsize]{energy};
+ \node[left,font=\scriptsize] at (-0.05,0){$1s$};
+ \draw[ink] (0,-0.22) rectangle (0.7,0.22);
+ \node at (0.2,0){{\color{hlblue}$\uparrow$}}; \node at (0.5,0){{\color{hlred}$\downarrow$}};
+ \node[left,font=\scriptsize] at (-0.05,1.1){$2s$};
+ \draw[ink] (0,0.88) rectangle (0.7,1.32);
+ \node at (0.2,1.1){{\color{hlblue}$\uparrow$}}; \node at (0.5,1.1){{\color{hlred}$\downarrow$}};
+ \node[left,font=\scriptsize] at (-0.05,2.6){$2p$};
+ \foreach \i in {0,1,2}{
+   \draw[ink] (\i*0.85,2.38) rectangle (\i*0.85+0.7,2.82);
+   \node at (\i*0.85+0.35,2.6){{\color{hlblue}$\uparrow$}};
+ }
+ \node[hlgreen,font=\scriptsize,anchor=west,align=left] at (3.0,2.6){Hund: the three $2p$ electrons\\ occupy separate orbitals,\\ spins parallel};
+ \node[hlvio,font=\scriptsize,anchor=west,align=left] at (3.0,0.35){Aufbau: fill $1s$, then $2s$,\\ then $2p$ (lowest first)};
+ \node[hlred,font=\scriptsize,anchor=west,align=left] at (3.0,1.15){Pauli: a full box holds\\ two \emph{opposite} spins};
+ \node[ink,font=\scriptsize] at (1.4,3.35){nitrogen $(Z=7)$: $1s^2\,2s^2\,2p^3$};
+\end{tikzpicture}

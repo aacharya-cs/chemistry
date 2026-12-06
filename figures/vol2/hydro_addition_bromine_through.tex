@@ -1,0 +1,19 @@
+% fig:hydro-addition-bromine-through: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\setchemfig{atom sep=2.0em}
+\begin{tikzpicture}
+\node at (0,0) {\chemfig{C(-[:150]R)(-[:210]H)=[@{pb}]C(-[:30]H)-[:-30]R}};
+\node at (0,1.1) {\chemfig{@{b1}Br-[@{bb},,,,]@{b2}Br}};
+\draw[->,very thick,ink!50] (1.7,0.4)--(2.5,0.4);
+\begin{scope}[font=\small,every node/.style={inner sep=1pt}]
+\node (c1) at (3.8,0.2) {C}; \node (c2) at (4.8,0.2) {C}; \node (brp) at (4.3,1.0) {Br$^+$};
+\draw[thick] (c1)--(c2) (c1)--(brp) (c2)--(brp);
+\draw[thick] (c1)--++(-0.55,0.35) node[left]{R}; \draw[thick] (c1)--++(-0.55,-0.35) node[left]{H};
+\draw[thick] (c2)--++(0.55,0.35) node[right]{H}; \draw[thick] (c2)--++(0.55,-0.35) node[right]{R};
+\end{scope}
+\node[font=\scriptsize] at (4.3,-0.6){bromonium ion};
+\draw[curly] (5.3,-1.35) .. controls (5.15,-0.8) and (5.0,-0.4) .. (4.85,0.0);
+\node[font=\scriptsize] at (5.4,-1.55){\ce{Br-} attacks from below};
+\draw[->,very thick,ink!50] (6.1,0.4)--(6.9,0.4);
+\node at (8.6,0.25) {\chemfig{C(-[:150]R)(-[:210]H)(-[2]Br)-C(-[:30]H)(-[:-30]R)(-[6]Br)}};
+\node[font=\scriptsize] at (8.6,-1.1){\emph{anti} addition};
+\end{tikzpicture}

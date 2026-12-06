@@ -1,0 +1,50 @@
+% fig:bond-molecular-orbital-diagram: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[scale=1.0,>=Stealth]
+  \def\orb#1#2#3{\draw[thick] (#1-0.3,#2)--(#1+0.3,#2); \node[below,font=\scriptsize] at (#1,#2-0.05){#3};}
+  % atomic columns
+  \def\AL{-3.6} \def\AR{3.6} \def\M{0}
+  % left atomic
+  \orb{\AL}{0.4}{$2s$}
+  \draw[thick] (\AL-0.3,2.9)--(\AL+0.3,2.9);
+  \draw[thick] (\AL-0.3,3.05)--(\AL+0.3,3.05);
+  \draw[thick] (\AL-0.3,3.2)--(\AL+0.3,3.2);
+  \node[left,font=\scriptsize] at (\AL-0.35,3.05){$2p$};
+  % right atomic
+  \draw[thick] (\AR-0.3,0.4)--(\AR+0.3,0.4); \node[below,font=\scriptsize] at (\AR,0.35){$2s$};
+  \draw[thick] (\AR-0.3,2.9)--(\AR+0.3,2.9);
+  \draw[thick] (\AR-0.3,3.05)--(\AR+0.3,3.05);
+  \draw[thick] (\AR-0.3,3.2)--(\AR+0.3,3.2);
+  \node[right,font=\scriptsize] at (\AR+0.35,3.05){$2p$};
+  \node[font=\small] at (\AL,5.05){O atom};
+  \node[font=\small] at (\AR,5.05){O atom};
+  \node[font=\small] at (\M,5.05){O$_2$ molecule};
+  % molecular orbitals (O2 ordering)
+  % sigma2s 0 ; sigma*2s 1.0 ; sigma2pz 2.4 ; pi2p 3.2 (pair) ; pi*2p 4.4 (pair) ; sigma*2pz 5.4
+  \orb{\M}{0.0}{$\sigma_{2s}$}
+  \orb{\M}{1.0}{$\sigma^{*}_{2s}$}
+  \orb{\M}{2.4}{$\sigma_{2p_z}$}
+  \draw[thick] (\M-0.75,3.2)--(\M-0.15,3.2);
+  \draw[thick] (\M+0.15,3.2)--(\M+0.75,3.2);
+  \node[below,font=\scriptsize] at (\M,3.05){$\pi_{2p}$};
+  \draw[thick] (\M-0.75,4.4)--(\M-0.15,4.4);
+  \draw[thick] (\M+0.15,4.4)--(\M+0.75,4.4);
+  \node[font=\scriptsize] at (\M,4.02){$\pi^{*}_{2p}$};
+  \orb{\M}{5.9}{$\sigma^{*}_{2p_z}$}
+  % electrons (up/down arrows) as small nodes
+  \def\eud#1#2{\node at (#1,#2){\scriptsize$\uparrow\!\downarrow$};}
+  \def\eu#1#2{\node at (#1,#2){\scriptsize$\uparrow$};}
+  \eud{\M}{0.18}    % sigma2s
+  \eud{\M}{1.18}    % sigma*2s
+  \eud{\M}{2.58}    % sigma2pz
+  \eud{\M-0.45}{3.38} \eud{\M+0.45}{3.38}   % pi pair filled
+  \eu{\M-0.45}{4.62}  \eu{\M+0.45}{4.62}    % pi* one each -> unpaired
+  % guide lines atomic 2p to pi/sigma
+  \draw[dashed,gray] (\AL+0.3,3.05)--(\M-0.78,3.2);
+  \draw[dashed,gray] (\AR-0.3,3.05)--(\M+0.78,3.2);
+  \draw[dashed,gray] (\AL+0.3,0.4)--(\M-0.32,0.0);
+  \draw[dashed,gray] (\AR-0.3,0.4)--(\M+0.32,0.0);
+  \node[font=\scriptsize,align=center,red!70!black] at (\M+2.5,4.62){two unpaired\\ $\Rightarrow$ paramagnetic};
+  \draw[->,red!70!black] (\M+1.5,4.62)--(\M+0.65,4.62);
+\end{tikzpicture}
+
+\label{fig:mo-o2}

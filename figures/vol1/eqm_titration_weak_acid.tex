@@ -1,0 +1,14 @@
+% fig:eqm-titration-weak-acid: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,yscale=0.34,xscale=1.25]
+ \draw[->,thick](0,0)--(6,0) node[right,font=\small,scale=0.8]{volume of strong base added};
+ \draw[->,thick](0,0)--(0,14.6) node[above,font=\small,scale=0.8]{pH};
+ \foreach \y in {0,7,14}{\draw (-0.08,\y)--(0.08,\y); \node[left,font=\footnotesize,scale=0.8] at (-0.05,\y){\y};}
+ \fill[hlamb!13] (0.6,0) rectangle (3.4,14);
+ \draw[hlblue,very thick] plot[smooth,tension=0.6] coordinates{(0.2,2.9)(1,4.0)(2,4.7)(3,5.3)(3.5,6.0)(3.85,8.0)(4.0,9.8)(4.2,11.0)(5,11.6)(5.8,11.9)};
+ \draw[dashed,gray](2,0)--(2,4.7)--(0,4.7);
+ \fill[hlamb] (2,4.7) circle (1.2pt);
+ \node[font=\footnotesize,scale=0.85,hlamb,align=center] at (2,1.7){half-equiv.\\$\mathrm{pH}=\mathrm{p}K_a$};
+ \fill[hlred] (3.95,9.0) circle (1.4pt);
+ \node[font=\footnotesize,scale=0.85,hlred,right] at (4.1,8.0){equivalence point};
+ \node[font=\footnotesize,scale=0.85,hlamb] at (2,13.0){buffer region};
+\end{tikzpicture}

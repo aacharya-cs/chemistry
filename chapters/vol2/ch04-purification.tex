@@ -1,0 +1,622 @@
+% Volume II, Chapter 4: Purification and Analysis of Organic Compounds
+% Converted from the Organic Chemistry source by tools/convert/md2tex.py
+\ncertchapter{4}{Purification and Analysis of Organic Compounds}\chlabel{ch:purification}
+
+A chemist who has just made a new compound, or extracted one from a plant, faces two questions before
+anything else: \emph{is it pure?} and \emph{what is it made of?} A drug contaminated with a fraction of a
+percent of a toxic by-product can harm patients; a structure proposed for an impure sample will be wrong.
+The answers come from techniques that exploit small differences in physical properties --- boiling point,
+solubility, volatility, how strongly a molecule clings to a surface --- and from chemical tests that convert
+the elements hidden in an organic molecule into simple inorganic ions that can be seen and weighed. These
+methods are the oldest in organic chemistry, and every one of them is still used daily in pharmaceutical
+quality control, forensic laboratories and the food industry. In JEE Main they form the unit
+\emph{Purification and Characterisation of Organic Compounds}.
+
+\section{Purification}\label{sec:purif-part-purification}
+
+\subsection{Choosing a method}\label{sec:purif-choosing-method}
+
+Every purification method separates substances by a difference in one physical property. Choosing the right
+method is therefore a matter of asking which property differs most between the compound and its impurities:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{purif_decision_tree_choosing}
+\figcaption{fig:purif-decision-tree-choosing}{A decision tree for choosing a purification method. Chromatography and extraction apply to both solids and liquids.}
+\end{figure}
+
+\subsection{Sublimation and crystallisation}\label{sec:purif-sublimation-crystallisation}
+
+\textbf{Sublimation} purifies solids that pass directly from solid to vapour on heating without melting, and
+condense back to solid on a cold surface. Camphor, naphthalene, anthracene and benzoic acid can be freed in
+this way from non-volatile impurities.
+
+\textbf{Crystallisation} is the most common method for solids. It relies on the compound being much more
+soluble in a hot solvent than in the same solvent cold, while the impurities are either very soluble (and
+stay in solution) or nearly insoluble (and can be filtered off hot). The impure solid is dissolved in the
+minimum amount of hot solvent, filtered hot, and allowed to cool slowly; pure crystals separate and the
+impurities stay in the \emph{mother liquor}. Activated charcoal added to the hot solution adsorbs coloured
+impurities. When two compounds have similar solubilities, repeating the process many times ---
+\textbf{fractional crystallisation} --- separates them gradually.
+
+A pure solid melts sharply at a fixed temperature; impurities lower the melting point and spread it over a
+range. A sharp melting point that does not change on further recrystallisation is the classical test of
+purity.
+
+\subsection{Distillation in its four forms}\label{sec:purif-distillation-four-forms}
+
+\textbf{Simple distillation} separates a volatile liquid from non-volatile impurities, or two liquids whose
+boiling points differ by more than about 25 °C (chloroform, 61 °C, from aniline, 184 °C). The liquid is
+boiled, the vapour passes into a water-cooled condenser, and the pure liquid (the \textbf{distillate}) is
+collected.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{purif_simple_distillation_thermometer}
+\figcaption{fig:purif-simple-distillation-thermometer}{Simple distillation. The thermometer bulb sits at the level of the side arm so that it reads the temperature of the vapour actually entering the condenser; cooling water enters at the lower end so that the jacket stays full.}
+\end{figure}
+
+\textbf{Fractional distillation} separates liquids whose boiling points are close. A tall column packed with
+glass beads or rings is fitted between the flask and the condenser. Vapour rising through the column
+repeatedly condenses and re-evaporates on the packing; each cycle enriches the vapour in the more volatile
+component, so that it reaches the top almost pure. A column with many such \emph{theoretical plates}
+separates liquids differing by only a few degrees. Crude oil is separated into fractions this way, and
+liquid air into nitrogen and oxygen.
+
+\textbf{Distillation under reduced pressure} (vacuum distillation) is used for liquids that decompose at or
+below their normal boiling point. A liquid boils when its vapour pressure equals the external pressure, so
+lowering the pressure lowers the boiling point. Glycerol (normal b.p. 290 °C, with decomposition) is
+recovered from the spent lye of soap factories by this method.
+
+\textbf{Steam distillation} separates compounds that are volatile in steam, immiscible with water, and have
+an appreciable vapour pressure near 100 °C --- aniline, nitrobenzene, essential oils such as eucalyptus and
+clove oil. Steam is blown through the hot mixture. Because the two liquids are immiscible, each exerts its
+own vapour pressure independently, and the mixture boils when their \emph{sum} reaches atmospheric pressure:
+
+\begin{keybox}{}
+
+\[
+p_{\text{water}} + p_{\text{compound}} = p_{\text{atm}} \quad\Rightarrow\quad \text{boiling below } 100\ ^\circ\mathrm{C}
+\]
+
+\end{keybox}
+
+Aniline (b.p. 184 °C) therefore steam-distils at about 98.5 °C, far below the temperature at which it would
+begin to darken and decompose. The distillate separates into two layers, which are parted in a separating
+funnel.
+
+\begin{connection}
+
+Perfume and aromatherapy oils are steam-distilled from petals, leaves and bark: rose oil, sandalwood oil and
+the eucalyptus oil in cold remedies are all obtained this way, because their delicate molecules would
+decompose at their own boiling points. Kannauj in Uttar Pradesh has distilled \emph{attar} by a traditional
+version of the same process for centuries.
+
+\end{connection}
+
+\subsection{Differential extraction}\label{sec:purif-differential-extraction}
+
+When an organic compound is dissolved in water, it can often be recovered by shaking the solution with an
+immiscible organic solvent (diethyl ether, dichloromethane, hexane) in which the compound is more soluble.
+In a \textbf{separating funnel}, the two liquids form layers; the compound distributes itself between them
+in a fixed ratio, the \textbf{distribution (partition) coefficient}
+\(K = c_{\text{organic}}/c_{\text{water}}\). The layers are run off separately and the solvent is
+evaporated.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{purif_separating_funnel_denser}
+\figcaption{fig:purif-separating-funnel-denser}{A separating funnel. The denser layer is at the bottom: water lies below diethyl ether or hexane but above dichloromethane or chloroform.}
+\end{figure}
+
+\begin{exbox}{}
+
+\textbf{Why several small extractions beat one large one.} Suppose \(K = 4\), and 100 mL of an aqueous
+solution is extracted. With one 100 mL portion of ether, the fraction left in the water is
+\(V_w/(V_w + K V_o) = 100/(100 + 400) = 0.20\). With two 50 mL portions, each leaves
+\(100/(100 + 200) = 1/3\), so after both \((1/3)^2 = 0.11\) remains. The same total volume of solvent
+recovers 89\% instead of 80\%. In general, after \(n\) extractions with volume \(V_o\) each, the fraction
+remaining is \(\left(\dfrac{V_w}{V_w + K V_o}\right)^{n}\).
+
+\end{exbox}
+
+\subsection{Chromatography}\label{sec:purif-chromatography}
+
+\textbf{Chromatography} (Greek \emph{chroma}, colour, after its first use by Mikhail Tsvet in 1906 to
+separate plant pigments) separates the components of a mixture by distributing them between a
+\textbf{stationary phase} (a solid, or a liquid held on a solid) and a \textbf{mobile phase} (a liquid or
+gas that flows past it). Each component spends a different fraction of its time attached to the stationary
+phase, so each moves at a different speed and the mixture spreads into bands.
+
+In \textbf{adsorption chromatography} the stationary phase is a polar solid (silica gel or alumina), and
+compounds are held on its surface by adsorption. Polar compounds cling more strongly and move more slowly;
+nonpolar compounds are carried along faster. In \textbf{column chromatography} the adsorbent is packed in a
+glass tube, the mixture is loaded at the top, and solvent (the \emph{eluent}) is run through; the separated
+bands are collected one by one as they emerge. In \textbf{thin-layer chromatography (TLC)} the adsorbent is
+spread as a thin layer on a glass or plastic plate, a spot of the mixture is placed near the bottom, and the
+plate is stood in a little solvent, which rises by capillary action.
+
+In \textbf{partition chromatography} the stationary phase is a liquid. In \textbf{paper chromatography} it
+is water held in the fibres of special paper; the components partition between this water and the moving
+solvent.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{purif_developed_tlc_plate}
+\figcaption{fig:purif-developed-tlc-plate}{A developed TLC plate. Each compound travels a characteristic fraction of the solvent's distance, its retardation factor $R_f$ (always between 0 and 1). Colourless spots are made visible under ultraviolet light, in iodine vapour, or with a spray reagent such as ninhydrin for amino acids.}
+\end{figure}
+
+\begin{ideabox}{}
+
+On silica or alumina, which are polar, the more polar a compound is, the more strongly it is adsorbed, the
+more slowly it moves, and the \emph{smaller} its \(R_f\). A more polar solvent competes better for the
+surface and moves every compound further. Under fixed conditions, \(R_f\) is characteristic of a compound,
+so comparing it with an authentic sample on the same plate helps identify an unknown.
+
+\end{ideabox}
+
+\section{Qualitative Analysis: Which Elements Are Present?}\label{sec:purif-part-qualitative-analysis-which}
+
+\subsection{Carbon and hydrogen}\label{sec:purif-carbon-hydrogen}
+
+Organic compounds are covalent, so their elements do not give the simple ionic tests of inorganic analysis.
+The strategy is always the same: \textbf{destroy the molecule and convert each element into an inorganic ion
+or molecule that can be detected.}
+
+Carbon and hydrogen are detected by heating the compound with dry copper(II) oxide. Carbon is oxidised to
+carbon dioxide, which turns lime water milky; hydrogen is oxidised to water, which turns white anhydrous
+copper(II) sulphate blue:
+
+\[
+\mathrm{C + 2CuO \to 2Cu + CO_2}, \qquad \mathrm{2H + CuO \to Cu + H_2O}
+\] \[
+\mathrm{CO_2 + Ca(OH)_2 \to CaCO_3\!\downarrow + H_2O}, \qquad \mathrm{5H_2O + CuSO_4 \to CuSO_4{\cdot}5H_2O\ (blue)}
+\]
+
+\subsection{Lassaigne's test for nitrogen, sulphur and halogens}\label{sec:purif-lassaigne-s-test}
+
+Nitrogen, sulphur and the halogens are detected by \textbf{sodium fusion}, introduced by Jean Lassaigne in
+1843. A small piece of sodium is heated with the compound in a fusion tube until red-hot; the tube is
+plunged into water, and the mixture is boiled and filtered. The fierce reducing power of molten sodium
+converts the covalently bound elements into water-soluble sodium salts:
+
+\[
+\mathrm{Na + C + N \xrightarrow{\Delta} NaCN} \qquad \mathrm{2Na + S \xrightarrow{\Delta} Na_2S} \qquad \mathrm{Na + X \xrightarrow{\Delta} NaX}
+\] \[
+\mathrm{Na + C + N + S \xrightarrow{\Delta} NaSCN}\ \ \text{(when N and S are both present and sodium is not in excess)}
+\]
+
+The filtrate, the \textbf{sodium fusion extract} or Lassaigne's extract, is then tested for each ion:
+
+\begin{figure}[htbp]
+\centering
+\figinput{purif_tests_lassaigne_s}
+\figcaption{fig:purif-tests-lassaigne-s}{Tests on Lassaigne's extract. In each, an element invisible in the organic molecule becomes a strongly coloured inorganic species.}
+\end{figure}
+
+The chemistry behind each colour:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Nitrogen.} Cyanide ions react with iron(II) to form hexacyanidoferrate(II); iron(III), formed by
+  partial aerial oxidation or added as \(\mathrm{FeCl_3}\), then precipitates Prussian blue:
+  \[\mathrm{6CN^- + Fe^{2+} \to [Fe(CN)_6]^{4-}}, \qquad \mathrm{3[Fe(CN)_6]^{4-} + 4Fe^{3+} \to Fe_4[Fe(CN)_6]_3}\]
+  The mixture is acidified with sulphuric acid to dissolve the iron hydroxides that would otherwise hide the
+  colour.
+\item
+  \textbf{Sulphur.} Sulphide ions give a violet complex with sodium nitroprusside, or a black precipitate of
+  lead sulphide with lead acetate:
+  \[\mathrm{S^{2-} + [Fe(CN)_5NO]^{2-} \to [Fe(CN)_5NOS]^{4-}}, \qquad \mathrm{S^{2-} + Pb^{2+} \to PbS\!\downarrow}\]
+\item
+  \textbf{Nitrogen and sulphur together.} Thiocyanate gives a blood-red colour with iron(III),
+  \(\mathrm{Fe^{3+} + SCN^- \to [Fe(SCN)]^{2+}}\), and no Prussian blue (there is no free cyanide). With
+  excess sodium the thiocyanate decomposes to cyanide and sulphide, and the separate tests then both work.
+\item
+  \textbf{Halogens.} The extract is first boiled with dilute nitric acid. This step is essential: it
+  decomposes any cyanide and sulphide (as HCN and \(\mathrm{H_2S}\)), which would otherwise give
+  precipitates of AgCN and \(\mathrm{Ag_2S}\) with silver nitrate and be mistaken for halides.
+\end{itemize}
+
+\begin{misconception}
+
+Lassaigne's test fails for compounds that lose their nitrogen before it can combine with carbon and sodium.
+Diazonium salts lose \(\mathrm{N_2}\) on gentle heating, and hydrazine (\(\mathrm{N_2H_4}\)) has no carbon
+to form NaCN. Such compounds give no Prussian blue even though they contain nitrogen. The test also cannot
+detect fluorine with silver nitrate, because AgF is soluble.
+
+\end{misconception}
+
+\textbf{Phosphorus} is detected by heating the compound with an oxidising agent (sodium peroxide), which
+converts it to phosphate; the solution is boiled with nitric acid and ammonium molybdate, giving a
+canary-yellow precipitate of ammonium phosphomolybdate, \(\mathrm{(NH_4)_3PO_4{\cdot}12MoO_3}\).
+
+\textbf{Beilstein's test} is a quick preliminary check for halogens: a copper wire, cleaned in a flame, is
+dipped in the compound and returned to the flame. A green or blue-green flame (from volatile copper halides)
+indicates Cl, Br or I. The test is not conclusive, because some nitrogen compounds such as urea and thiourea
+also give a green flame (from volatile copper cyanide), and it does not detect fluorine.
+
+\section{Quantitative Analysis: How Much of Each Element?}\label{sec:purif-part-quantitative-analysis-much}
+
+\subsection{Carbon and hydrogen: Liebig's method}\label{sec:purif-carbon-hydrogen-liebig}
+
+Once the elements are known, their percentages are measured, and from these the empirical formula follows.
+Every method below follows one pattern: convert all of one element into a compound of known formula, weigh
+or measure that compound, and calculate back.
+
+In \textbf{Liebig's combustion method}, a weighed sample is burned in a stream of dry oxygen over hot
+copper(II) oxide. All the carbon becomes \(\mathrm{CO_2}\) and all the hydrogen becomes \(\mathrm{H_2O}\).
+The water is absorbed in a weighed U-tube of anhydrous calcium chloride, and the carbon dioxide in a weighed
+U-tube of concentrated potassium hydroxide; the gains in mass give the masses of \(\mathrm{H_2O}\) and
+\(\mathrm{CO_2}\).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{purif_liebig_s_combustion}
+\figcaption{fig:purif-liebig-s-combustion}{Liebig's combustion train. The calcium chloride tube must come first: if the KOH tube were first, it would absorb water as well as carbon dioxide.}
+\end{figure}
+
+\begin{keybox}{}
+
+\[
+\%\,\mathrm{C} = \frac{12}{44}\times\frac{m_{\mathrm{CO_2}}}{m}\times100 \qquad\qquad \%\,\mathrm{H} = \frac{2}{18}\times\frac{m_{\mathrm{H_2O}}}{m}\times100
+\]
+
+\end{keybox}
+
+Here \(m\) is the mass of the sample; 12/44 is the fraction of carbon in \(\mathrm{CO_2}\) by mass, and 2/18
+the fraction of hydrogen in water.
+
+\begin{exbox}{}
+
+\textbf{0.246 g of an organic compound gave 0.198 g of \(\mathrm{CO_2}\) and 0.1014 g of \(\mathrm{H_2O}\)
+on combustion.} \(\%\mathrm{C} = (12/44)(0.198/0.246)(100) = 21.95\%\);
+\(\%\mathrm{H} = (2/18)(0.1014/0.246)(100) = 4.58\%\).
+
+\end{exbox}
+
+\subsection{Nitrogen: the Dumas and Kjeldahl methods}\label{sec:purif-nitrogen-dumas-kjeldahl}
+
+\textbf{Dumas method.} The compound is heated with copper(II) oxide in an atmosphere of \(\mathrm{CO_2}\).
+Carbon and hydrogen become \(\mathrm{CO_2}\) and water, and nitrogen becomes \(\mathrm{N_2}\) (any oxides of
+nitrogen formed are reduced to \(\mathrm{N_2}\) over hot copper gauze). The gases are passed into
+concentrated KOH, which absorbs all the \(\mathrm{CO_2}\), and the nitrogen is collected over it and its
+volume measured. Converting the volume to STP (allowing for the aqueous tension if collected over water)
+gives the mass of nitrogen; at STP, 22,400 mL of \(\mathrm{N_2}\) has a mass of 28 g:
+
+\begin{keybox}{}
+
+\[
+\%\,\mathrm{N} = \frac{28}{22\,400}\times\frac{V_{\mathrm{N_2}}\ (\text{mL at STP})}{m}\times100
+\]
+
+\end{keybox}
+
+\begin{exbox}{}
+
+\textbf{0.30 g of a compound gave 50 mL of \(\mathrm{N_2}\) collected at 300 K and 715 mm Hg (aqueous
+tension at 300 K = 15 mm Hg).} Pressure of dry \(\mathrm{N_2}\) \(= 715 - 15 = 700\) mm. Volume at STP
+\(= 50 \times (700/760) \times (273/300) = 41.9\) mL.
+\(\%\mathrm{N} = (28/22400)(41.9/0.30)(100) = 17.46\%\).
+
+\end{exbox}
+
+\textbf{Kjeldahl method.} The compound is heated with concentrated sulphuric acid (with \(\mathrm{K_2SO_4}\)
+to raise the boiling point and a little \(\mathrm{CuSO_4}\) as catalyst), which converts the nitrogen into
+ammonium sulphate. The mixture is made alkaline with excess NaOH and the liberated ammonia is distilled into
+a known, excess volume of standard acid; the unused acid is titrated with standard alkali, which gives the
+amount of acid neutralised by the ammonia:
+
+\[
+\mathrm{N\ (organic) \xrightarrow{conc.\ H_2SO_4} (NH_4)_2SO_4 \xrightarrow{NaOH} NH_3 \xrightarrow{\text{standard acid}}\ \text{titrate the excess}}
+\]
+
+\begin{keybox}{}
+
+\[
+\%\,\mathrm{N} = \frac{1.4 \times N_{\text{acid}} \times V_{\text{acid used}}\ (\text{mL})}{m}
+\]
+
+\end{keybox}
+
+The factor 1.4 combines the 14 g of nitrogen per equivalent of ammonia with the conversion from millilitres
+and the factor 100. \(N_{\text{acid}}\) is the normality of the acid (for \(\mathrm{H_2SO_4}\), twice its
+molarity) and \(V_{\text{acid used}}\) the volume of acid actually neutralised by ammonia.
+
+\begin{misconception}
+
+The Kjeldahl method gives low or no results for nitro and azo compounds and for nitrogen in a ring
+(pyridine, quinoline), because their nitrogen is not converted quantitatively to ammonium sulphate under the
+digestion conditions. Use the Dumas method for these. The Kjeldahl method is, however, simple and fast, and
+it is still the official method for the protein content of food: protein is about 16\% nitrogen, so
+\%protein ≈ 6.25 × \%N.
+
+\end{misconception}
+
+\begin{connection}
+
+In 2008, milk powder in China was found adulterated with melamine, \(\mathrm{C_3H_6N_6}\), which is 67\%
+nitrogen by mass. Because routine protein tests measured only \emph{nitrogen} by Kjeldahl-type methods, the
+adulterant made watered-down milk appear protein-rich. Hundreds of thousands of infants were harmed. The
+scandal led food laboratories worldwide to add tests that identify the \emph{molecules} present, not just
+the elements.
+
+\end{connection}
+
+\subsection{Halogens, sulphur and phosphorus: the Carius method}\label{sec:purif-halogens-sulphur-phosphorus}
+
+In the \textbf{Carius method}, a weighed sample is heated with fuming nitric acid in a sealed hard-glass
+tube. The carbon and hydrogen are oxidised away, and each other element is converted into an ion that can be
+precipitated and weighed:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Halogens}: heated with fuming \(\mathrm{HNO_3}\) and silver nitrate; the halogen is precipitated
+  as AgX, filtered, dried and weighed.
+\item
+  \textbf{Sulphur}: oxidised to sulphuric acid; precipitated with barium chloride as \(\mathrm{BaSO_4}\).
+\item
+  \textbf{Phosphorus}: oxidised to phosphoric acid; precipitated as ammonium phosphomolybdate, or as
+  \(\mathrm{MgNH_4PO_4}\), which is ignited to \(\mathrm{Mg_2P_2O_7}\).
+\end{itemize}
+
+\begin{keybox}{}
+
+\[
+\%\,\mathrm{X} = \frac{A_{\mathrm{X}}}{M_{\mathrm{AgX}}}\times\frac{m_{\mathrm{AgX}}}{m}\times100 \qquad \%\,\mathrm{S} = \frac{32}{233}\times\frac{m_{\mathrm{BaSO_4}}}{m}\times100 \qquad \%\,\mathrm{P} = \frac{62}{222}\times\frac{m_{\mathrm{Mg_2P_2O_7}}}{m}\times100
+\]
+
+\end{keybox}
+
+Here \(A_{\mathrm{X}}\) is the atomic mass of the halogen (35.5, 80, 127) and \(M_{\mathrm{AgX}}\) the molar
+mass of the silver halide (AgCl 143.5, AgBr 188, AgI 235).
+
+\textbf{Oxygen} is usually found by difference:
+\(\%\mathrm{O} = 100 - (\text{sum of all other percentages})\). (It can be measured directly by heating the
+compound in nitrogen and converting its oxygen to CO, then to \(\mathrm{CO_2}\) with \(\mathrm{I_2O_5}\).)
+
+\subsection{From percentages to formulae}\label{sec:purif-percentages-formulae}
+
+Percentages lead to the \textbf{empirical formula} (the simplest whole-number ratio of atoms) by the method
+of \chref{ch:basic}: divide each percentage by the atomic mass to get relative moles, divide by the
+smallest, and round to whole numbers (multiplying through if a ratio ends in .5, .33 or .25). The
+\textbf{molecular formula} is a whole-number multiple of the empirical formula, fixed by the molar mass:
+
+\[
+n = \frac{\text{molar mass}}{\text{empirical formula mass}}, \qquad \text{molecular formula} = (\text{empirical formula})_n
+\]
+
+\begin{exbox}{}
+
+\textbf{A compound contains 40.0\% C and 6.67\% H; the rest is oxygen. Its molar mass is 180
+\(\mathrm{g\,mol^{-1}}\). Find its molecular formula.} O \(= 53.33\%\). Moles: C \(40.0/12 = 3.33\); H
+\(6.67/1 = 6.67\); O \(53.33/16 = 3.33\). Ratio \(1:2:1\), empirical formula \(\mathrm{CH_2O}\) (mass 30).
+\(n = 180/30 = 6\): \(\mathrm{C_6H_{12}O_6}\), the formula of glucose.
+
+\end{exbox}
+
+\section{Summary}\label{sec:purif-summary}
+% TODO(upgrade): write the summary
+
+\section{Problem Types}\label{sec:purif-problem-types}
+
+\subsection*{Purification}
+
+\begin{archetype}{Choosing a purification method}\label{arch:purif-1}
+
+\method Match the property that differs: sublimes → sublimation; solubility changes with temperature →
+crystallisation; b.p. difference large → simple distillation, small → fractional; decomposes at b.p. →
+reduced pressure; steam-volatile and water-immiscible → steam distillation; similar compounds or tiny
+amounts → chromatography; partitions into organic solvent → extraction.
+
+\prob{NEET}\label{prob:purif-1-1} Glycerol is purified by (a) simple distillation (b) steam distillation (c)
+distillation under reduced pressure (d) sublimation. \sol (c): it decomposes near its normal boiling point.
+
+\prob{NEET}\label{prob:purif-1-2} A mixture of camphor and sodium chloride is separated by (a) sublimation
+(b) crystallisation (c) distillation (d) chromatography. \sol (a): camphor sublimes; NaCl does not.
+
+\prob{JEE Main}\label{prob:purif-1-3} Aniline is purified by steam distillation because it is (a) miscible
+with water and volatile (b) immiscible with water and steam-volatile (c) a solid (d) ionic. \sol (b).
+
+\prob{JEE Main}\label{prob:purif-1-4} Which pair can be separated by fractional distillation: (a) ethanol
+(78 °C) and water (100 °C) to give pure ethanol (b) chloroform (61 °C) and aniline (184 °C) (c) acetone (56
+°C) and methanol (65 °C) (d) naphthalene and sand? \sol (c): close boiling points. (b) needs only simple
+distillation; (a) forms an azeotrope at 95.6\% ethanol, which no distillation can pass.
+
+\end{archetype}
+
+\begin{archetype}{\texorpdfstring{Chromatography and $R_f$}{Chromatography and Rf}}\label{arch:purif-2}
+
+\method \(R_f = d_{\text{compound}}/d_{\text{solvent}}\), measured from the baseline. On polar adsorbents,
+more polar → smaller \(R_f\). In column chromatography the least strongly adsorbed (least polar) compound
+elutes first.
+
+\prob{NEET}\label{prob:purif-2-1} A spot moves 3.2 cm while the solvent front moves 8.0 cm. Find \(R_f\).
+\sol \(3.2/8.0 = 0.40\).
+
+\prob{JEE Main}\label{prob:purif-2-2} On a silica TLC plate, which moves furthest: (a) benzoic acid (b)
+benzaldehyde (c) benzyl alcohol (d) toluene? \sol (d): least polar, least adsorbed, largest \(R_f\).
+
+\prob{JEE Main}\label{prob:purif-2-3} A mixture of \emph{o}- and \emph{p}-nitrophenol is separated by column
+chromatography on silica. Which elutes first? \sol \emph{o}-Nitrophenol: its intramolecular hydrogen bond
+hides its --OH, so it is less polar and less adsorbed. (The same hydrogen bond makes the \emph{ortho} isomer
+steam-volatile, which is the classical separation.)
+
+\end{archetype}
+
+\begin{archetype}{Steam distillation and extraction calculations}\label{arch:purif-3}
+
+\method Steam distillation: \(p_{\text{w}} + p_{\text{c}} = p_{\text{atm}}\); the mole ratio in the
+distillate equals the ratio of vapour pressures, \(n_{\text{c}}/n_{\text{w}} = p_{\text{c}}/p_{\text{w}}\).
+Extraction: fraction left after \(n\) portions \(= [V_w/(V_w + K V_o)]^n\).
+
+\prob{JEE Main}\label{prob:purif-3-1} A liquid immiscible with water steam-distils at 98 °C, where water's
+vapour pressure is 707 mm Hg. Find the liquid's vapour pressure at that temperature
+(\(p_{\text{atm}} = 760\) mm). \sol \(760 - 707 = 53\) mm Hg.
+
+\prob{JEE Advanced}\label{prob:purif-3-2} For the liquid in 4.3.1 (molar mass 123 \(\mathrm{g\,mol^{-1}}\),
+nitrobenzene), find the mass ratio of nitrobenzene to water in the distillate. \sol \(n_c/n_w = 53/707\);
+mass ratio \(= (53 \times 123)/(707 \times 18) = 0.51\). About one gram of nitrobenzene distils with every
+two grams of water, even though its own vapour pressure is small --- because its molar mass is large.
+
+\prob{JEE Advanced}\label{prob:purif-3-3} A compound has \(K = 9\) between ether and water. What fraction
+remains in 50 mL of water after three extractions with 10 mL ether each? \sol Each extraction leaves
+\(50/(50 + 90) = 0.357\); after three, \(0.357^3 = 0.046\): 4.6\% remains.
+
+\end{archetype}
+
+\subsection*{Qualitative and Quantitative Analysis}
+
+\begin{archetype}{Interpreting Lassaigne's test}\label{arch:purif-4}
+
+\method N alone → NaCN → Prussian blue with \(\mathrm{Fe^{2+}/Fe^{3+}}\). S alone → \(\mathrm{Na_2S}\) →
+violet (nitroprusside) or black PbS. N + S → NaSCN → blood red with \(\mathrm{Fe^{3+}}\). Halogens → boil
+with \(\mathrm{HNO_3}\) first, then \(\mathrm{AgNO_3}\). No C (hydrazine) or easily lost N (diazonium) → no
+blue.
+
+\prob{NEET}\label{prob:purif-4-1} The Prussian blue in Lassaigne's test is (a) \(\mathrm{Fe_4[Fe(CN)_6]_3}\)
+(b) \(\mathrm{Na_4[Fe(CN)_6]}\) (c) \(\mathrm{Fe(CNS)_3}\) (d) \(\mathrm{Na_3[Fe(CN)_6]}\). \sol (a),
+iron(III) hexacyanidoferrate(II).
+
+\prob{NEET}\label{prob:purif-4-2} Why is the sodium fusion extract boiled with \(\mathrm{HNO_3}\) before
+adding \(\mathrm{AgNO_3}\) to test for halogens? \sol To decompose NaCN and \(\mathrm{Na_2S}\), which would
+otherwise precipitate AgCN and \(\mathrm{Ag_2S}\) and give a false positive.
+
+\prob{JEE Main}\label{prob:purif-4-3} A compound gives a blood-red colour with \(\mathrm{FeCl_3}\) in
+Lassaigne's test. Which elements are present? \sol Both N and S (as thiocyanate).
+
+\prob{JEE Main}\label{prob:purif-4-4} Which compound does \emph{not} give a positive Lassaigne test for
+nitrogen: (a) urea (b) aniline (c) hydrazine (d) glycine? \sol (c): hydrazine has no carbon, so NaCN cannot
+form.
+
+\end{archetype}
+
+\begin{archetype}{Percentage of carbon, hydrogen and nitrogen}\label{arch:purif-5}
+
+\method \%C \(= (12/44)(m_{\mathrm{CO_2}}/m)(100)\); \%H \(= (2/18)(m_{\mathrm{H_2O}}/m)(100)\). Dumas:
+correct the gas volume to STP (subtract aqueous tension), then \%N \(= (28/22400)(V/m)(100)\). Kjeldahl: \%N
+\(= 1.4\,N V/m\), with \(V\) the acid neutralised by \(\mathrm{NH_3}\).
+
+\prob{NEET}\label{prob:purif-5-1} 0.20 g of an organic compound gives 0.44 g of \(\mathrm{CO_2}\). Find \%C.
+\sol \((12/44)(0.44/0.20)(100) = 60\%\).
+
+\prob{JEE Main}\label{prob:purif-5-2} In a Dumas experiment, 0.25 g of a compound gave 40 mL of
+\(\mathrm{N_2}\) at STP. Find \%N. \sol \((28/22400)(40/0.25)(100) = 20\%\).
+
+\prob{JEE Main}\label{prob:purif-5-3} 0.50 g of a compound was Kjeldahlised; the ammonia neutralised 10 mL
+of 1 M \(\mathrm{H_2SO_4}\). Find \%N. \sol Normality \(= 2\) N.
+\(\%\mathrm{N} = 1.4 \times 2 \times 10/0.50 = 56\%\).
+
+\prob{JEE Main}\label{prob:purif-5-4} In a Kjeldahl estimation, the ammonia from 1.0 g of a compound was
+absorbed in 50 mL of 0.5 M \(\mathrm{H_2SO_4}\). The excess acid required 60 mL of 0.5 M NaOH. Find \%N.
+\sol Acid taken: \(50 \times 0.5 \times 2 = 50\) meq. Excess: \(60 \times 0.5 = 30\) meq. Used by
+\(\mathrm{NH_3}\): 20 meq \(= 20 \times 14 = 280\) mg N. \(\%\mathrm{N} = 0.280/1.0 \times 100 = 28\%\).
+
+\prob{JEE Advanced}\label{prob:purif-5-5} 0.30 g of a compound gave 0.22 g \(\mathrm{CO_2}\) and 0.18 g
+\(\mathrm{H_2O}\) on combustion. In a Kjeldahl estimation, 0.30 g gave ammonia that neutralised 20 mL of
+0.25 M \(\mathrm{H_2SO_4}\). The rest is oxygen. Find the empirical formula and identify the compound if its
+molar mass is 60 \(\mathrm{g\,mol^{-1}}\). \sol \%C \(= (12/44)(0.22/0.30)(100) = 20.0\%\); \%H
+\(= (2/18)(0.18/0.30)(100) = 6.67\%\); \%N \(= 1.4 \times 0.50 \times 20/0.30 = 46.7\%\); \%O
+\(= 100 - 73.3 = 26.7\%\). Moles: C 1.67, H 6.67, N 3.33, O 1.67; dividing by 1.67 gives \(1:4:2:1\).
+Empirical formula \(\mathrm{CH_4N_2O}\) (mass 60), which is also the molecular formula: urea,
+\(\mathrm{NH_2CONH_2}\).
+
+\end{archetype}
+
+\begin{archetype}{Carius estimations}\label{arch:purif-6}
+
+\method \%X \(= (A_X/M_{\mathrm{AgX}})(m_{\mathrm{AgX}}/m)(100)\) with AgCl 143.5, AgBr 188, AgI 235. \%S
+\(= (32/233)(m_{\mathrm{BaSO_4}}/m)(100)\). \%P \(= (62/222)(m_{\mathrm{Mg_2P_2O_7}}/m)(100)\).
+
+\prob{NEET}\label{prob:purif-6-1} 0.15 g of a compound gave 0.12 g of AgBr. Find \%Br. \sol
+\((80/188)(0.12/0.15)(100) = 34.0\%\).
+
+\prob{JEE Main}\label{prob:purif-6-2} 0.157 g of a compound gave 0.4813 g of \(\mathrm{BaSO_4}\). Find \%S.
+\sol \((32/233)(0.4813/0.157)(100) = 42.1\%\).
+
+\prob{JEE Main}\label{prob:purif-6-3} 0.25 g of a compound gave 0.287 g of AgCl. Find \%Cl. \sol
+\((35.5/143.5)(0.287/0.25)(100) = 28.4\%\).
+
+\prob{JEE Advanced}\label{prob:purif-6-4} A compound \(\mathrm{C_xH_yBr}\) contains 58.4\% Br and has molar
+mass 137 \(\mathrm{g\,mol^{-1}}\). What mass of AgBr would 0.50 g of it give in a Carius estimation, and
+what is the compound? \sol One Br per molecule: \(80/137 = 58.4\%\) ✓. Mass of AgBr
+\(= 0.50 \times (188/137) = 0.686\) g. The remaining 57 \(\mathrm{g\,mol^{-1}}\) is \(\mathrm{C_4H_9}\): the
+compound is a bromobutane, \(\mathrm{C_4H_9Br}\).
+
+\end{archetype}
+
+\begin{archetype}{Empirical and molecular formula from analysis}\label{arch:purif-7}
+
+\method Percentages → divide by atomic masses → divide by the smallest → round (multiply through for .5,
+.33, .25) → empirical formula. Molecular formula \(=\) (empirical)\(_n\), \(n = M/M_{\text{emp}}\). O by
+difference.
+
+\prob{NEET}\label{prob:purif-7-1} A hydrocarbon contains 85.7\% C. Its molar mass is 56
+\(\mathrm{g\,mol^{-1}}\). Find its molecular formula. \sol C \(85.7/12 = 7.14\), H \(14.3/1 = 14.3\): ratio
+1:2, \(\mathrm{CH_2}\) (14). \(n = 4\): \(\mathrm{C_4H_8}\).
+
+\prob{JEE Main}\label{prob:purif-7-2} A compound has C 54.5\%, H 9.1\%, O 36.4\%, and its vapour density is
+44. Find the molecular formula. \sol Moles C 4.54, H 9.1, O 2.27 → 2:4:1, \(\mathrm{C_2H_4O}\) (44). Molar
+mass \(= 2 \times 44 = 88\); \(n = 2\): \(\mathrm{C_4H_8O_2}\) (e.g.~ethyl ethanoate or butanoic acid).
+
+\prob{JEE Main}\label{prob:purif-7-3} 0.12 g of an organic compound containing C, H and O gave 0.176 g
+\(\mathrm{CO_2}\) and 0.072 g \(\mathrm{H_2O}\). Find its empirical formula. \sol \%C \(= 40.0\%\), \%H
+\(= 6.67\%\), \%O \(= 53.3\%\): \(\mathrm{CH_2O}\).
+
+\end{archetype}
+
+\section{Practice Problems}\label{sec:purif-practice}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Name the purification method for each: (a) naphthalene from salt (b) essential oil from leaves (c) a
+  mixture of plant pigments.
+\item
+  A spot travels 2.1 cm and the solvent 7.0 cm. Find \(R_f\).
+\item
+  What colour is obtained in Lassaigne's test for a compound containing sulphur but no nitrogen, using
+  sodium nitroprusside?
+\item
+  Why does copper wire give a green flame with chlorobenzene, and why is this not a conclusive test?
+\item
+  0.2 g of a compound gave 0.18 g of water on combustion. Find \%H.
+\item
+  0.4 g of a compound in a Kjeldahl estimation gave ammonia that neutralised 25 mL of 0.1 N HCl. Find \%N.
+\item
+  0.3 g of a compound gave 0.466 g of \(\mathrm{BaSO_4}\). Find \%S.
+\item
+  A compound contains C 92.3\% and H 7.7\%, molar mass 78 \(\mathrm{g\,mol^{-1}}\). Find its molecular
+  formula.
+\end{enumerate}
+
+\subsection*{Answers}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \begin{enumerate}
+  \def\labelenumii{(\alph{enumii})}
+  \tightlist
+  \item
+    Sublimation. (b) Steam distillation. (c) Chromatography (column, TLC or paper).
+  \end{enumerate}
+\item
+  \(2.1/7.0 = 0.30\).
+\item
+  Violet.
+\item
+  Volatile copper chloride colours the flame green. Some nitrogen compounds (urea, thiourea) also give green
+  flames through volatile copper cyanide, so a positive result must be confirmed by the silver nitrate test.
+\item
+  \((2/18)(0.18/0.2)(100) = 10\%\).
+\item
+  \(1.4 \times 0.1 \times 25/0.4 = 8.75\%\).
+\item
+  \((32/233)(0.466/0.3)(100) = 21.3\%\).
+\item
+  C 7.69, H 7.7 → 1:1, CH (13). \(n = 78/13 = 6\): \(\mathrm{C_6H_6}\), benzene.
+\end{enumerate}

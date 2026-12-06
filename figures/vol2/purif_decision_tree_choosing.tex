@@ -1,0 +1,16 @@
+% fig:purif-decision-tree-choosing: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize]
+\tikzset{q/.style={draw=hlblue,fill=hlbluebg,rounded corners=2pt,align=center,text width=26mm,minimum height=8mm},
+         m/.style={draw=hlgreen,fill=hlgreenbg,rounded corners=2pt,align=center,text width=24mm,minimum height=13mm}}
+\node[q] (s) at (0,0) {is the compound a solid or a liquid?};
+\node[q] (sol) at (-4.1,-1.35) {solid};
+\node[q] (liq) at (3.0,-1.35) {liquid};
+\node[m] (sub) at (-5.55,-3.0) {sublimes on heating?\\\textbf{sublimation}};
+\node[m] (cry) at (-2.75,-3.0) {solubility rises with $T$?\\\textbf{crystallisation}};
+\node[m] (dis) at (0.2,-3.0) {b.p.\ differs, stable at b.p.?\\\textbf{distillation}};
+\node[m] (vac) at (3.0,-3.0) {decomposes at b.p.?\\\textbf{reduced pressure}};
+\node[m] (ste) at (5.8,-3.0) {steam-volatile, water-immiscible?\\\textbf{steam distillation}};
+\node[m,draw=hlamb,fill=hlambbg,text width=58mm] at (-3.0,-4.75) {small amounts, similar compounds, many components?\\\textbf{chromatography}};
+\node[m,draw=hlamb,fill=hlambbg,text width=58mm] at (3.6,-4.75) {more soluble in an organic solvent than in water?\\\textbf{differential extraction}};
+\foreach \a/\b in {s/sol,s/liq,sol/sub,sol/cry,liq/dis,liq/vac,liq/ste}{\draw[->,thick,ink!60] (\a)--(\b);}
+\end{tikzpicture}

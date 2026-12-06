@@ -1,0 +1,43 @@
+% fig:roadmap-aliphatic-conversion-network: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\scriptsize,x=1.0cm,y=1.0cm,>=Stealth]
+\tikzset{fg/.style={draw=#1,fill=#1bg,rounded corners=3pt,minimum width=17mm,minimum height=7mm,font=\footnotesize\bfseries,text=#1!80!black},
+         r/.style={midway,fill=white,inner sep=1pt,font=\tiny,align=center}}
+\node[fg=hlgrey] (alk) at (0,0) {alkane};
+\node[fg=hlteal] (ene) at (4.2,0) {alkene};
+\node[fg=hlteal] (yne) at (8.4,0) {alkyne};
+\node[fg=hlred] (rx) at (0,-2.4) {R--X};
+\node[fg=hlblue] (oh) at (4.2,-2.4) {R--OH};
+\node[fg=hlblue] (eth) at (8.4,-2.4) {R--O--R$'$};
+\node[fg=hlvio] (cn) at (0,-4.8) {R--CN};
+\node[fg=hlamb] (cho) at (4.2,-4.8) {RCHO};
+\node[fg=hlamb] (ket) at (8.4,-4.8) {RCOR$'$};
+\node[fg=hlgreen] (nh2) at (0,-7.2) {R--NH$_2$};
+\node[fg=hlmag] (cooh) at (4.2,-7.2) {RCOOH};
+\node[fg=hlmag] (est) at (8.4,-7.2) {RCOOR$'$};
+\node[fg=hlmag] (amd) at (4.2,-9.2) {RCONH$_2$};
+\draw[->,thick] (ene.170)--(alk.10) node[r,above=1pt]{\ce{H2}/Ni};
+\draw[->,thick] (yne.170)--(ene.10) node[r,above=1pt]{\ce{H2}/Lindlar};
+\draw[->,thick] (alk)--(rx) node[r]{\ce{X2}/h$\nu$};
+\draw[->,thick] (ene.250)--(rx.20) node[r,pos=0.22]{HX};
+\draw[->,thick] (rx.40)--(ene.200) node[r,pos=0.25]{alc.\ KOH};
+\draw[->,thick] (ene.280)--(oh.80) node[r]{\ce{H2O}/\ce{H+}\\ or \ce{B2H6}};
+\draw[->,thick] (rx.10)--(oh.170) node[r,above=1pt]{aq.\ KOH};
+\draw[->,thick] (oh.190)--(rx.350) node[r,below=1pt]{\ce{SOCl2}};
+\draw[->,thick] (oh)--(eth) node[r,above=1pt]{\ce{H2SO4}, 413 K};
+\draw[->,thick] (rx.330) to[out=-20,in=200] node[r,pos=0.2]{RO$^-$\\(Williamson)} (eth.200);
+\draw[->,thick] (yne)--(ket.70) node[r,pos=0.25]{\ce{Hg^{2+}}, \ce{H3O+}};
+\draw[->,thick] (ene.300) to[out=-40,in=110] node[r,pos=0.35]{\ce{O3}, Zn} (ket.110);
+\draw[->,thick] (oh.280)--(cho.80) node[r]{PCC};
+\draw[->,thick] (cho.100)--(oh.260) node[r]{\ce{NaBH4}};
+\draw[->,thick] (oh.330)--(ket.150) node[r,pos=0.72]{\ce{K2Cr2O7}\\(2$^\circ$)};
+\draw[->,thick] (rx)--(cn) node[r]{KCN};
+\draw[->,thick] (cn)--(nh2) node[r]{\ce{LiAlH4}};
+\draw[->,thick] (cn.330)--(cooh.150) node[r,pos=0.4]{\ce{H3O+}};
+\draw[->,thick] (cho)--(cooh) node[r]{\ce{KMnO4}\\Tollens'};
+\draw[->,thick] (cooh.190) to[out=170,in=250] node[r,pos=0.5]{\ce{LiAlH4}} (oh.200);
+\draw[->,thick] (cooh.10)--(est.170) node[r,above=1pt]{R$'$OH/\ce{H+}};
+\draw[->,thick] (est.190)--(cooh.350) node[r,below=1pt]{\ce{OH-}, \ce{H3O+}};
+\draw[->,thick] (cooh)--(amd) node[r]{\ce{SOCl2}; \ce{NH3}};
+\draw[->,thick] (amd.180) to[out=180,in=-60] node[r,pos=0.5]{\ce{Br2}/NaOH\\($-1$ C)} (nh2.300);
+\draw[->,thick] (rx.180) to[out=200,in=160] node[r,pos=0.5]{\ce{NH3}} (nh2.180);
+\end{tikzpicture}

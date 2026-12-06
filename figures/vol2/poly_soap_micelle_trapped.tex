@@ -1,0 +1,11 @@
+% fig:poly-soap-micelle-trapped: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize]
+\fill[hlamb!35] (0,0) circle (0.75); \node at (0,0){grease};
+\foreach \a in {0,24,...,359}{
+ \draw[ink!70,thick,decorate,decoration={zigzag,amplitude=1.2pt,segment length=3pt}] (\a:0.8)--(\a:1.7);
+ \fill[hlred] (\a:1.82) circle (0.12);}
+\node[anchor=west] at (2.3,0.9){\textcolor{hlred}{$\bullet$} polar head, \ce{-COO^-} (in water)};
+\node[anchor=west] at (2.3,0.3){zig-zag: hydrocarbon tail (in grease)};
+\node[anchor=west] at (2.3,-0.3){\ce{Na+} ions in the surrounding water};
+\node[anchor=west] at (2.3,-0.9){negatively charged micelles repel one another};
+\end{tikzpicture}

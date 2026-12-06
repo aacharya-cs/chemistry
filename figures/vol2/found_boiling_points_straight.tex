@@ -1,0 +1,11 @@
+% fig:found-boiling-points-straight: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=11cm,height=5.6cm,xlabel={number of carbon atoms $n$},ylabel={boiling point / $^\circ$C},
+  xmin=0.5,xmax=10.5,ymin=-200,ymax=250,xtick={1,...,10},grid=major,grid style={ink!12},legend pos=north west,legend style={font=\scriptsize,draw=none,fill=none}]
+\addplot[hlblue,very thick,mark=*,mark size=1.8pt] coordinates {(1,-161.5)(2,-88.6)(3,-42.1)(4,-0.5)(5,36.1)(6,68.7)(7,98.4)(8,125.7)(9,150.8)(10,174.1)};
+\addlegendentry{alkanes $\mathrm{C_nH_{2n+2}}$}
+\addplot[hlred,very thick,mark=square*,mark size=1.8pt] coordinates {(1,64.7)(2,78.4)(3,97.2)(4,117.7)(5,138.0)(6,157.0)(7,176.0)(8,195.0)(9,214.0)(10,231.0)};
+\addlegendentry{alcohols $\mathrm{C_nH_{2n+1}OH}$}
+\draw[dashed,ink!50] (axis cs:0.5,25)--(axis cs:10.5,25) node[pos=0.97,above,font=\scriptsize]{25 $^\circ$C};
+\end{axis}
+\end{tikzpicture}

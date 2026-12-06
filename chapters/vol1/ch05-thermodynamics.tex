@@ -1,0 +1,1354 @@
+% Volume I, Chapter 5: Thermodynamics
+% Converted from the Physical Chemistry source by tools/convert/md2tex.py
+\ncertchapter{5}{Thermodynamics}\chlabel{ch:thermo}
+
+\section{Foundations: Systems, States, and Functions}\label{sec:thermo-part-foundations-systems-states}
+
+Thermodynamics is the accounting of energy. It does not care \emph{how} a change happens or how fast ---
+only about the energy bookkeeping between a before-state and an after-state. That narrow focus is exactly
+what makes it so powerful: a handful of laws predict whether a reaction can release energy, how much, and
+whether it will happen at all.
+
+\subsection{The system, the surroundings, and the boundary}\label{sec:thermo-system-surroundings-boundary}
+
+The first act of any thermodynamic analysis is to draw a line around the part of the universe you care
+about.
+
+\begin{itemize}
+\tightlist
+\item
+  The \textbf{system} is the portion under study (a reaction mixture, a gas in a cylinder).
+\item
+  The \textbf{surroundings} are everything else that can exchange energy or matter with it.
+\item
+  The \textbf{boundary} is the real or imaginary surface separating them; it is across this boundary that we
+  measure heat and work flowing.
+\end{itemize}
+
+Everything in thermodynamics is a statement about transfers \emph{across the boundary}, so defining it
+carefully is not pedantry --- it fixes the sign of every quantity that follows.
+
+\subsection{Types of system: open, closed, isolated}\label{sec:thermo-types-system-open}
+
+Systems are classified by what their boundary lets through:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Open system} --- exchanges both matter and energy with the surroundings (an open beaker of
+  reacting liquid; a living cell).
+\item
+  \textbf{Closed system} --- exchanges energy but \textbf{not} matter (a sealed flask that can still be
+  heated or cooled).
+\item
+  \textbf{Isolated system} --- exchanges neither matter nor energy (an ideal thermos; the universe as a
+  whole).
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\figinput{thermo_three_kinds_system}
+\figcaption{fig:thermo-three-kinds-system}{The three kinds of system, classified by what crosses the boundary. An insulated, sealed vessel (right) approximates an isolated system; the universe as a whole is the only perfect one.}
+\end{figure}
+
+\begin{ideabox}{}
+
+Most laboratory thermochemistry is done on \textbf{closed} systems, and the entire universe is treated as an
+\textbf{isolated} system. The second law's master statement --- that the entropy of the universe always
+increases --- works precisely because the universe exchanges nothing with anything outside it.
+
+\end{ideabox}
+
+\subsection{State functions and path functions}\label{sec:thermo-state-functions-path}
+
+This distinction is the conceptual backbone of the whole unit.
+
+A \textbf{state function} depends only on the present state of the system, not on how it got there. Internal
+energy \(U\), enthalpy \(H\), entropy \(S\), Gibbs energy \(G\), temperature, pressure and volume are all
+state functions. For any state function \(X\), the change
+\(\Delta X = X_{\text{final}} - X_{\text{initial}}\) is fixed by the endpoints alone.
+
+A \textbf{path function} depends on the \emph{route} taken between states. \textbf{Heat} \(q\) and
+\textbf{work} \(w\) are path functions: the same change in state can be reached by different combinations of
+heat and work.
+
+A homely analogy: your \emph{altitude} on a mountain is a state function --- it depends only on where you
+are, not the trail you climbed. The \emph{distance you walked} to get there is a path function --- a
+switchback trail and a direct scramble reach the same summit by very different distances.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_state_versus_path}
+\figcaption{fig:thermo-state-versus-path}{State versus path functions. Two routes from state A to state B give the same $\Delta U$ (a state function), but the work, equal to the area under each curve, differs --- so $q$ must differ too.}
+\end{figure}
+
+\begin{keybox}{}
+
+For a state function, the change around any closed loop (back to the starting state) is exactly zero. This
+single fact is what makes Hess's law work and lets us build thermochemical cycles.
+
+\end{keybox}
+
+\subsection{Extensive and intensive properties}\label{sec:thermo-extensive-intensive-properties}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Extensive} properties depend on the \emph{amount} of substance: mass, volume, internal energy,
+  enthalpy, entropy, heat capacity. Double the system, double the property.
+\item
+  \textbf{Intensive} properties are independent of amount: temperature, pressure, density, molar quantities,
+  concentration. Half a glass of water is the same temperature as a full one.
+\end{itemize}
+
+A useful trick: the ratio of two extensive properties is intensive. Volume (extensive) divided by moles
+(extensive) gives molar volume (intensive).
+
+\subsection{Thermodynamic processes}\label{sec:thermo-thermodynamic-processes}
+
+A \textbf{process} is any change of state. The common idealised processes, defined by what is held constant:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Isothermal} --- constant temperature (\(\Delta T = 0\)); heat flows to keep \(T\) fixed.
+\item
+  \textbf{Adiabatic} --- no heat exchange (\(q = 0\)); the system is thermally insulated.
+\item
+  \textbf{Isobaric} --- constant pressure (\(\Delta P = 0\)); the usual condition for open-air chemistry.
+\item
+  \textbf{Isochoric} --- constant volume (\(\Delta V = 0\)); no expansion work is possible.
+\end{itemize}
+
+A separate, crucial distinction is \textbf{reversible vs irreversible}. A \textbf{reversible} process
+proceeds through a continuous succession of equilibrium states, infinitely slowly, so it could be reversed
+by an infinitesimal change in conditions. It is an idealisation --- real processes are \textbf{irreversible}
+(they happen at finite rate, through non-equilibrium states). The importance of the reversible path is that
+it represents the \emph{maximum work} a system can deliver, as we will see next.
+
+\section{The First Law of Thermodynamics}\label{sec:thermo-part-first-law-thermodynamics}
+
+With the vocabulary in place, we meet the first great law. Its content sounds almost too simple --- energy
+is conserved --- yet applied with care it prices every fuel, sizes every engine, and fixes how much heat any
+reaction can possibly deliver. The art lies entirely in the bookkeeping: what counts as the system's energy,
+and by which routes it can change.
+
+\subsection{Internal energy}\label{sec:thermo-internal-energy}
+
+The \textbf{internal energy} \(U\) of a system is the total energy stored within it: the kinetic energy of
+molecular motion (translation, rotation, vibration) plus all the potential energy of intermolecular and
+intramolecular (bonding) interactions. We can never measure its absolute value, but --- because \(U\) is a
+state function --- we can always measure \emph{changes} \(\Delta U\), and that is all chemistry needs.
+
+\subsection{Heat, work, and the first law}\label{sec:thermo-heat-work-first}
+
+A system's internal energy can change in only two ways: by \textbf{heat} \(q\) flowing across the boundary
+(driven by a temperature difference) or by \textbf{work} \(w\) done across it (organised energy transfer,
+e.g.~a gas pushing a piston). The \textbf{first law of thermodynamics} --- the principle of conservation of
+energy applied to a system --- states:
+
+\begin{keybox}{}
+
+\[
+\Delta U = q + w
+\]
+
+\end{keybox}
+
+Read it as: the change in a system's internal energy equals the heat added to it plus the work done on it.
+We adopt the modern \textbf{IUPAC sign convention}, in which energy \emph{entering} the system is positive:
+
+\begin{itemize}
+\tightlist
+\item
+  \(q > 0\): heat absorbed \emph{by} the system (endothermic).
+\item
+  \(q < 0\): heat released \emph{by} the system (exothermic).
+\item
+  \(w > 0\): work done \emph{on} the system (e.g.~compression).
+\item
+  \(w < 0\): work done \emph{by} the system (e.g.~expansion).
+\end{itemize}
+
+\begin{misconception}
+
+Older textbooks write \(\Delta U = q - w\), defining \(w\) as work done \emph{by} the system. Both
+conventions are internally consistent and give the same physics; what matters is never mixing them within
+one calculation. This book uses \(\Delta U = q + w\) throughout, with ``energy in is positive.''
+
+\end{misconception}
+
+For an \textbf{isolated system} (\(q = 0\), \(w = 0\)), the first law gives \(\Delta U = 0\): the internal
+energy of an isolated system is constant. Applied to the whole universe, this is the famous statement that
+energy can be neither created nor destroyed.
+
+\subsection{Pressure--volume work}\label{sec:thermo-pressure-volume-work}
+
+The most common work in chemistry is the \textbf{expansion (or pressure--volume) work} a gas does when it
+pushes back the atmosphere or a piston.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_pressure_volume_work}
+\figcaption{fig:thermo-pressure-volume-work}{Pressure--volume work. The reversible path traces the isotherm and encloses the largest possible area, so it delivers the maximum work; an irreversible expansion against the lower constant pressure does less. The state change $(V_1,P_1)\to(V_2,P_2)$ is identical for both.}
+\end{figure}
+``` If a gas expands by a small volume \(\mathrm{d}V\) against an external pressure \(P_{\text{ext}}\), the work done *on* the system is
+
+\[
+\mathrm{d}w = -P_{\text{ext}}\,\mathrm{d}V
+\]
+
+The minus sign encodes the convention: when the gas expands (\(\mathrm{d}V > 0\)), it does work on the surroundings, so \(w\) is negative. Integrating over a finite change:
+
+```{=latex}
+\begin{keybox}{}
+
+\[
+w = -\int_{V_1}^{V_2} P_{\text{ext}}\,\mathrm{d}V
+\]
+
+\end{keybox}
+
+\textbf{Irreversible expansion against constant pressure.} If \(P_{\text{ext}}\) is constant (e.g.~a gas
+suddenly released against fixed atmospheric pressure), it comes out of the integral: \[
+w = -P_{\text{ext}}(V_2 - V_1) = -P_{\text{ext}}\,\Delta V
+\]
+
+\textbf{Reversible isothermal expansion of an ideal gas.} Here the external pressure is kept only
+infinitesimally below the gas pressure at every instant, so \(P_{\text{ext}} = P = nRT/V\). Then \[
+w_{\text{rev}} = -\int_{V_1}^{V_2}\frac{nRT}{V}\,\mathrm{d}V = -nRT\ln\frac{V_2}{V_1}
+\]
+
+\begin{keybox}{}
+
+The reversible path extracts the maximum possible work from an expansion. Because the gas always pushes
+against the highest possible opposing pressure, \(|w_{\text{rev}}| > |w_{\text{irrev}}|\) for the same
+change of state --- even though \(\Delta U\) (a state function) is identical for both. This is the cleanest
+illustration that work is a path function.
+
+\end{keybox}
+
+\subsubsection{9. Free expansion and special cases}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Free expansion} (into a vacuum): \(P_{\text{ext}} = 0\), so \(w = 0\). A gas rushing into an
+  evacuated space does no work, because it pushes against nothing.
+\item
+  \textbf{Isothermal expansion of an ideal gas:} the internal energy of an ideal gas depends only on
+  temperature, so \(\Delta U = 0\); the first law then gives \(q = -w\). All the heat absorbed is converted
+  to work.
+\item
+  \textbf{Adiabatic process:} \(q = 0\), so \(\Delta U = w\). With no heat exchange, any work done on the
+  system raises its internal energy (and temperature); work done by it cools it. This is why a gas cools as
+  it expands adiabatically --- the basis of cloud formation and refrigeration.
+\end{itemize}
+
+\subsubsection{Problems: The First Law of Thermodynamics}
+
+\subsubsection{Archetype 5.2 --- First law: q, w, and internal energy}
+
+\textbf{Method.} \(\Delta U = q + w\), with \(q>0\) for heat absorbed and \(w>0\) for work done \emph{on}
+the system. For an isolated system \(q=w=0\), so \(\Delta U = 0\).
+
+\textbf{5.2.1 (NEET).} A gas absorbs \(300\ \mathrm{J}\) of heat and has \(150\ \mathrm{J}\) of work done on
+it. \(\Delta U\)? \emph{Solution.} \(\Delta U = q + w = 300 + 150 = +450\ \mathrm{J}\).
+
+\textbf{5.2.2 (JEE).} In an adiabatic process a gas is compressed, \(200\ \mathrm{J}\) of work being done on
+it. \(\Delta U\)? \emph{Solution.} Adiabatic \(\Rightarrow q=0\), so \(\Delta U = w = +200\ \mathrm{J}\)
+(the gas heats up).
+
+\subsubsection{Archetype 5.3 --- Pressure--volume work}
+
+\textbf{Method.} Reversible isothermal (ideal gas): \(w = -nRT\ln\dfrac{V_2}{V_1}\). Irreversible against
+constant external pressure: \(w = -P_{\text{ext}}\,\Delta V\). Free expansion into vacuum:
+\(P_{\text{ext}} = 0\Rightarrow w = 0\). Reversible work is the maximum a system can deliver.
+
+\textbf{5.3.1 (JEE Main).} Work when a gas expands from \(2\ \mathrm{L}\) to \(5\ \mathrm{L}\) against a
+constant \(3\ \mathrm{atm}\)? \emph{Solution.}
+\(w = -P_{\text{ext}}\Delta V = -3\times3 = -9\ \mathrm{L\,atm} = -9\times101.3 = -911.7\ \mathrm{J}\).
+
+\textbf{5.3.2 (JEE Main).} Work in the isothermal reversible expansion of \(2\ \mathrm{mol}\) of an ideal
+gas from \(10\ \mathrm{L}\) to \(100\ \mathrm{L}\) at \(300\ \mathrm{K}\)? \emph{Solution.}
+\(w = -nRT\ln\dfrac{V_2}{V_1} = -2(8.314)(300)\ln 10 = -11488\ \mathrm{J} \approx -11.5\ \mathrm{kJ}\).
+
+\textbf{5.3.3 (JEE Advanced).} For the free expansion of an ideal gas into vacuum under isolated conditions,
+give \(w\), \(q\) and \(\Delta U\). \emph{Solution.} \(P_{\text{ext}}=0\Rightarrow w=0\); isolated
+\(\Rightarrow q=0\); hence \(\Delta U=0\) (and \(\Delta T=0\)).
+
+\subsubsection{Archetype 5.4 --- Adiabatic, isothermal, and free processes}
+
+\textbf{Method.} Adiabatic: \(q=0\Rightarrow\Delta U = w\). Isothermal ideal gas:
+\(\Delta U = \Delta H = 0\), so \(q=-w\). Free expansion into vacuum under isolation:
+\(w=q=\Delta U=\Delta T=0\).
+
+\textbf{5.4.1 (JEE Main).} A gas is compressed adiabatically, \(50\ \mathrm{J}\) of work being done on it.
+\(\Delta U\)? \emph{Solution.} \(q=0\Rightarrow\Delta U = w = +50\ \mathrm{J}\).
+
+\textbf{5.4.2 (NEET).} \(\Delta U\) and \(\Delta H\) for the isothermal expansion of an ideal gas?
+\emph{Solution.} Both zero --- they depend only on \(T\), which is constant.
+
+\textbf{5.4.3 (JEE).} For the free expansion of an ideal gas into vacuum in an isolated container, give
+\(q, w, \Delta U\). \emph{Solution.} \(w=0\) (no opposing pressure), \(q=0\) (isolated), \(\Delta U = 0\).
+
+\subsubsection{Archetype 5.5 --- First-law sign combinations and cyclic work}
+
+\textbf{Method.} Apply \(\Delta U = q + w\) with strict signs (in \(=+\), out \(=-\); work \emph{on}
+\(=+\)). Around any cycle \(\Delta U = 0\), so \(q = -w\); reversible paths deliver the maximum work.
+
+\textbf{5.5.1 (NEET).} A system releases \(100\ \mathrm{J}\) of heat while \(40\ \mathrm{J}\) of work is
+done on it. \(\Delta U\)? \emph{Solution.} \(q=-100,\ w=+40\Rightarrow\Delta U = -60\ \mathrm{J}\).
+
+\textbf{5.5.2 (JEE Main).} In a cyclic process a system absorbs \(500\ \mathrm{J}\) of heat. Net work done
+\emph{by} the system? \emph{Solution.} \(\Delta U = 0\Rightarrow w_{\text{by}} = q = 500\ \mathrm{J}\).
+
+\textbf{5.5.3 (JEE).} Which delivers more work, the reversible or the irreversible isothermal expansion of a
+gas between the same states? \emph{Solution.} The reversible path --- it represents the maximum work a
+system can do.
+
+\subsubsection{Archetype 5.6 --- Cyclic processes and P--V diagrams}
+
+\textbf{Method.} Around any closed cycle, \(\Delta U = 0\) (state function), so
+\(q_{\text{cycle}} = -w_{\text{cycle}}\). On a P--V diagram the magnitude of \(w_{\text{cycle}}\) is the
+\textbf{enclosed area}; a clockwise cycle does net work \emph{by} the gas (\(w < 0\) in our convention). For
+a single leg, read the path: work is the area under \emph{that} curve.
+
+\textbf{5.6.1 (JEE Main).} A gas is taken clockwise around a rectangle with \(P\) from \(1\) to
+\(3\ \mathrm{atm}\) and \(V\) from \(2\) to \(4\ \mathrm{L}\). Net work and heat per cycle? \emph{Solution.}
+Area \(= (2\ \mathrm{atm})(2\ \mathrm{L}) = 4\ \mathrm{L\,atm} = 405\ \mathrm{J}\). Clockwise:
+\(w = -405\ \mathrm{J}\), and since \(\Delta U = 0\), \(q = +405\ \mathrm{J}\).
+
+\textbf{5.6.2 (JEE Main).} Taking a gas from A to B absorbs \(5\ \mathrm{J}\) of heat while the gas does
+\(8\ \mathrm{J}\) of work. On the return path B \(\to\) A, \(\Delta U\) is? \emph{Solution.} Forward:
+\(\Delta U = q + w = 5 - 8 = -3\ \mathrm{J}\). \(U\) is a state function, so the return gives
+\(+3\ \mathrm{J}\), whatever the path.
+
+\textbf{5.6.3 (NEET).} In a cyclic process, which of \(q\), \(w\), \(\Delta U\), \(\Delta H\) must be zero?
+\emph{Solution.} Only the state functions: \(\Delta U = \Delta H = 0\); \(q\) and \(w\) are path functions
+and are generally non-zero (equal and opposite).
+
+\subsubsection{Archetype 5.7 --- Expansion work of chemical reactions}
+
+\textbf{Method.} A reaction that changes the number of gas moles does expansion work against the atmosphere:
+\(w_{\text{by}} = \Delta n_g RT\) at constant \(T, P\) --- the same term that separates \(\Delta H\) from
+\(\Delta U\) (Section 11).
+
+\textbf{5.7.1 (JEE Advanced).} \(144\ \mathrm{g}\) of water is completely electrolysed at
+\(300\ \mathrm{K}\), constant pressure. Expansion work done (\(R = 8.3\))? \emph{Solution.}
+\(8\ \mathrm{mol}\ \mathrm{H_2O(l)} \to 8\,\mathrm{H_2} + 4\,\mathrm{O_2}\): \(\Delta n_g = 12\);
+\(w = 12\times8.3\times300 = 29.9\ \mathrm{kJ}\) done \emph{by} the system.
+
+\textbf{5.7.2 (JEE Main).} For the combustion of one mole of heptane, \[
+\mathrm{C_7H_{16}(l) + 11O_2(g) \to 7CO_2(g) + 8H_2O(l)},
+\] \(\Delta H - \Delta U\) equals? \emph{Solution.} \(\Delta n_g = 7 - 11 = -4\), so
+\(\Delta H - \Delta U = -4RT\).
+
+\begin{connection}
+
+Every quantity here traces back to two laws: the first (energy is conserved, \(\Delta U = q + w\)) and the
+second (the universe's entropy rises, packaged for the chemist as \(\Delta G = \Delta H - T\Delta S\)).
+Thermochemistry is the first law applied to reactions via Hess; spontaneity is the second applied via
+\(\Delta G\); and \(\Delta G^\circ = -RT\ln K\) is the bridge that carries you straight into the next
+chapter.
+
+\end{connection}
+
+\subsection{Enthalpy}
+
+\subsubsection{10. Why we need enthalpy}
+
+Most reactions are run not at constant volume but \textbf{open to the atmosphere --- at constant pressure}
+--- where the system can expand or contract. Under those conditions the heat exchanged is \emph{not} simply
+\(\Delta U\), because some energy is spent doing expansion work. We want a state function whose change
+equals the heat at constant pressure, so we can measure reaction heats directly. That function is the
+\textbf{enthalpy}:
+
+\begin{keybox}{}
+
+\[
+H = U + PV
+\]
+
+\end{keybox}
+
+Since \(U\), \(P\) and \(V\) are all state functions, so is \(H\). Consider a change at constant pressure.
+From the first law, \(\Delta U = q_p + w = q_p - P\Delta V\), so \(q_p = \Delta U + P\Delta V\). And at
+constant pressure \(\Delta H = \Delta U + \Delta(PV) = \Delta U + P\Delta V\). Comparing the two:
+
+\begin{keybox}{}
+
+\[
+q_p = \Delta H \qquad\text{(heat at constant pressure)} \qquad\text{and}\qquad q_v = \Delta U
+\]
+
+\end{keybox}
+
+\begin{ideabox}{}
+
+Enthalpy is engineered so that \textbf{the heat absorbed or released by a reaction at constant pressure is
+exactly \(\Delta H\)}. This is why chemists quote reaction ``heats'' as enthalpy changes: it is the quantity
+a thermometer in an open beaker actually measures. At constant \emph{volume} (a sealed bomb), the measured
+heat is instead \(\Delta U\).
+
+\end{ideabox}
+
+\subsubsection{\texorpdfstring{11. The relation between \(\Delta H\) and
+\(\Delta U\)}{11. The relation between \textbackslash Delta H and \textbackslash Delta U}}
+
+The two differ only by the expansion-work term \(P\Delta V\). For reactions involving solids and liquids,
+volume changes are tiny and \(\Delta H \approx \Delta U\). For reactions involving \textbf{gases}, the
+difference matters. Assuming ideal-gas behaviour, \(P\Delta V = \Delta n_g RT\), where
+\(R = 8.314\ \mathrm{J\,K^{-1}\,mol^{-1}}\) is the \textbf{gas constant} and \(\Delta n_g\) is the change in
+the number of moles of \textbf{gas} (products minus reactants). Therefore:
+
+\begin{keybox}{}
+
+\[
+\Delta H = \Delta U + \Delta n_g RT
+\]
+
+\end{keybox}
+
+\textbf{Worked example.} For the combustion \(\mathrm{C(s) + \tfrac12 O_2(g) \to CO(g)}\), gas moles go from
+\(\tfrac12\) to \(1\), so \(\Delta n_g = +\tfrac12\). At \(298\ \mathrm{K}\),
+\(\Delta n_g RT = 0.5 \times 8.314 \times 298 \approx +1.24\ \mathrm{kJ\,mol^{-1}}\), so \(\Delta H\)
+exceeds \(\Delta U\) by about \(1.24\ \mathrm{kJ\,mol^{-1}}\). When \(\Delta n_g = 0\), the two are equal.
+
+\subsubsection{12. Exothermic and endothermic processes}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Exothermic} reaction: releases heat, \(\Delta H < 0\); the products sit lower in enthalpy than the
+  reactants (combustion, neutralisation, most oxidations).
+\item
+  \textbf{Endothermic} reaction: absorbs heat, \(\Delta H > 0\); products lie higher in enthalpy
+  (photosynthesis, thermal decomposition of limestone, dissolving ammonium nitrate).
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_enthalpy_profiles_exothermic}
+\figcaption{fig:thermo-enthalpy-profiles-exothermic}{Enthalpy profiles. In an exothermic reaction the products lie below the reactants ($\Delta H<0$); in an endothermic reaction they lie above ($\Delta H>0$).}
+\end{figure}
+
+\begin{misconception}
+
+A negative \(\Delta H\) does \textbf{not} guarantee a reaction happens. Exothermicity favours spontaneity
+but does not decide it --- some endothermic reactions are spontaneous (ice melting above
+\(0\,^\circ\mathrm{C}\), many dissolutions). The true arbiter is Gibbs energy, which weighs enthalpy
+\emph{against} entropy. Holding ``exothermic = spontaneous'' is the single most common error in this
+chapter.
+
+\end{misconception}
+
+\subsubsection{Problems: Enthalpy}
+
+\subsubsection{\texorpdfstring{Archetype 5.8 --- Enthalpy: \(\Delta H\) versus \(\Delta U\), and from
+formation
+data}{Archetype 5.8 --- Enthalpy: \textbackslash Delta H versus \textbackslash Delta U, and from formation data}}
+
+\textbf{Method.} \(\Delta H = \Delta U + \Delta n_g RT\) (\(\Delta n_g\) is the change in moles of gas). For
+a reaction,
+\(\Delta_r H^\circ = \sum\nu\,\Delta_f H^\circ(\text{products}) - \sum\nu\,\Delta_f H^\circ(\text{reactants})\),
+with elements in their standard state at zero.
+
+\textbf{5.8.1 (NEET).} For \(\mathrm{N_2(g)+3H_2(g)\to2NH_3(g)}\) at \(300\ \mathrm{K}\), by how much does
+\(\Delta H\) differ from \(\Delta U\)? \emph{Solution.} \(\Delta n_g = 2-4 = -2\);
+\(\Delta H - \Delta U = \Delta n_g RT = -2(8.314)(300) = -4988\ \mathrm{J} \approx -5\ \mathrm{kJ}\).
+
+\textbf{5.8.2 (JEE Advanced).} \(\Delta_f H^\circ\) of \(\mathrm{CO_2, H_2O(l)}\) and glucose are
+\(-400,\ -300,\ -1300\ \mathrm{kJ\,mol^{-1}}\). Enthalpy of combustion of glucose \emph{per gram}?
+\emph{Solution.} \(\mathrm{C_6H_{12}O_6 + 6O_2 \to 6CO_2 + 6H_2O}\):
+\(\Delta_c H = [6(-400)+6(-300)] - (-1300) = -4200 + 1300 = -2900\ \mathrm{kJ\,mol^{-1}}\); per gram
+\(= -2900/180 = -16.1\ \mathrm{kJ\,g^{-1}}\).
+
+\subsubsection{Archetype 5.9 --- Enthalpy of neutralisation}
+
+\textbf{Method.} Strong acid \(+\) strong base always releases about \(57.1\ \mathrm{kJ\,mol^{-1}}\) --- it
+is simply \(\mathrm{H^+ + OH^- \to H_2O}\). A \emph{weak} acid or base releases less, because some of that
+energy is first spent ionising it.
+
+\textbf{5.9.1 (NEET).} Enthalpy of neutralisation of \(\mathrm{HCl}\) by \(\mathrm{NaOH}\)? \emph{Solution.}
+\(-57.1\ \mathrm{kJ\,mol^{-1}}\) --- the fixed value for any strong acid--strong base pair.
+
+\textbf{5.9.2 (JEE).} Why is the neutralisation of \(\mathrm{HF}\) by \(\mathrm{NaOH}\) less exothermic than
+\(-57.1\ \mathrm{kJ\,mol^{-1}}\)? \emph{Solution.} \(\mathrm{HF}\) is weak; energy is absorbed to ionise it
+first, reducing the net heat released. (\(\mathrm{HF}\) is a rare exception where extra hydration can raise
+it instead.)
+
+\textbf{5.9.3 (JEE Main).} Heat released when \(0.5\ \mathrm{mol}\) \(\mathrm{HCl}\) is neutralised by
+\(\mathrm{NaOH}\)? \emph{Solution.} \(0.5\times57.1 = 28.55\ \mathrm{kJ}\).
+
+\subsubsection{Archetype 5.10 --- Combustion and formation relations}
+
+\textbf{Method.} \(\Delta_c H = \sum\Delta_f H(\text{products}) - \Delta_f H(\text{fuel})\); rearrange to
+extract a formation enthalpy from a combustion value, or scale by moles for a given mass.
+
+\textbf{5.10.1 (JEE Advanced).} \(\Delta_c H(\mathrm{C_2H_2}) = -1300\),
+\(\Delta_f H(\mathrm{CO_2}) = -394\), \(\Delta_f H(\mathrm{H_2O}) = -286\ \mathrm{kJ\,mol^{-1}}\). Find
+\(\Delta_f H(\mathrm{C_2H_2})\). \emph{Solution.}
+\(-1300 = [2(-394)+(-286)] - \Delta_f H\Rightarrow \Delta_f H = -1074 + 1300 = +226\ \mathrm{kJ\,mol^{-1}}\)
+(acetylene is endothermic).
+
+\textbf{5.10.2 (NEET).} Heat released on burning \(32\ \mathrm{g}\) of \(\mathrm{CH_4}\), given
+\(\Delta_c H = -890\ \mathrm{kJ\,mol^{-1}}\)? \emph{Solution.}
+\(32/16 = 2\ \mathrm{mol}\Rightarrow 2\times890 = 1780\ \mathrm{kJ}\).
+
+\textbf{5.10.3 (JEE).} What is \(\Delta_f H(\mathrm{CO_2})\), given
+\(\Delta_c H(\mathrm{C,graphite}) = -394\ \mathrm{kJ\,mol^{-1}}\)? \emph{Solution.} Combustion of graphite
+\emph{is} the formation of \(\mathrm{CO_2}\), so
+\(\Delta_f H(\mathrm{CO_2}) = -394\ \mathrm{kJ\,mol^{-1}}\).
+
+\subsubsection{Archetype 5.11 --- The family of enthalpy changes}
+
+\textbf{Method.} Beyond formation and combustion, name the specialised enthalpies: \emph{atomisation}
+(\(\to\) gaseous atoms), \emph{sublimation}, \emph{hydration}, \emph{solution}, \emph{ionisation},
+\emph{bond dissociation}. Two key relations:
+\(\Delta_{\text{sol}}H = \Delta_{\text{lattice}}H + \Delta_{\text{hyd}}H\), and atomisation of a liquid
+element \(=\) vaporisation \(+\) bond dissociation.
+
+\textbf{5.11.1 (JEE Main).} Lattice enthalpy of \(\mathrm{NaCl}\) is \(+788\) and its enthalpy of solution
+is \(+4\ \mathrm{kJ\,mol^{-1}}\). Hydration enthalpy? \emph{Solution.}
+\(\Delta_{\text{hyd}}H = \Delta_{\text{sol}}H - \Delta_{\text{lattice}}H = 4 - 788 = -784\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{5.11.2 (JEE).} How does the enthalpy of atomisation of \(\mathrm{Br_2(l)}\) relate to the Br--Br
+bond enthalpy? \emph{Solution.} Atomisation of the \emph{liquid} also breaks intermolecular forces:
+\(\Delta_{\text{atom}}H(\mathrm{Br_2,l}) = \Delta_{\text{vap}}H + \Delta_{\text{bond}}H\), so it exceeds the
+bond enthalpy by \(\Delta_{\text{vap}}H\).
+
+\textbf{5.11.3 (JEE Main).} Average N--H bond enthalpy from \(\Delta_f H(\mathrm{NH_3}) = -46\),
+\(\mathrm{N{\equiv}N} = 946\), \(\mathrm{H{-}H} = 436\ \mathrm{kJ\,mol^{-1}}\)? \emph{Solution.}
+\(-46 = [\tfrac12(946)+\tfrac32(436)] - 3E = 1127 - 3E\Rightarrow E = 391\ \mathrm{kJ\,mol^{-1}}\).
+
+\subsection{Heat Capacity and Calorimetry}
+
+\subsubsection{13. Heat capacity, specific and molar}
+
+\textbf{Heat capacity} \(C\) is the heat required to raise a system's temperature by one kelvin:
+\(q = C\,\Delta T\). It is extensive. Two intensive versions are used in practice:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Specific heat capacity} \(c\): heat to raise \emph{one gram} by one kelvin, so
+  \(q = m\,c\,\Delta T\). For water, \(c = 4.18\ \mathrm{J\,g^{-1}\,K^{-1}}\) --- unusually high, thanks to
+  hydrogen bonding, which is why water moderates climate and is an excellent coolant.
+\item
+  \textbf{Molar heat capacity} \(C_m\): heat to raise \emph{one mole} by one kelvin, so
+  \(q = nC_m\,\Delta T\).
+\end{itemize}
+
+Because heat is a path function, heat capacity depends on the conditions: \(C_p\) (constant pressure) and
+\(C_V\) (constant volume) are different.
+
+\subsubsection{\texorpdfstring{14. The relation \(C_p - C_V = R\)}{14. The relation C\_p - C\_V = R}}
+
+For an ideal gas, \(C_p\) exceeds \(C_V\) by exactly the gas constant. The reason is physical, not
+algebraic: at constant volume, all heat goes into internal energy (raising \(T\)); at constant pressure, the
+gas also \emph{expands and does work}, so extra heat is needed for the same temperature rise. Deriving it:
+at constant volume \(q_V = \Delta U = nC_V\Delta T\); at constant pressure
+\(q_p = \Delta H = nC_p\Delta T\). Since \(H = U + PV = U + nRT\) for an ideal gas,
+\(\Delta H = \Delta U + nR\Delta T\). Substituting, \[
+nC_p\Delta T = nC_V\Delta T + nR\Delta T \;\Rightarrow\; C_p - C_V = R
+\]
+
+\begin{keybox}{}
+
+\(C_p - C_V = R\) (per mole, ideal gas). The extra heat capacity at constant pressure is precisely the
+energy diverted into expansion work --- a tidy confirmation that \(R\) is, at heart, a work term.
+
+\end{keybox}
+
+\subsubsection{15. Calorimetry}
+
+A \textbf{calorimeter} measures reaction heat by capturing it in a medium (usually water) of known heat
+capacity and reading the temperature change.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Constant-pressure (coffee-cup) calorimeter:} an insulated open vessel; the heat measured is
+  \(q_p = \Delta H\). The reaction heat equals minus the heat gained by the solution:
+  \(\Delta H_{\text{rxn}} = -\,m\,c\,\Delta T\) (per mole of reaction).
+\item
+  \textbf{Constant-volume (bomb) calorimeter:} a sealed rigid vessel, used for combustions; no expansion
+  work is possible, so the heat measured is \(q_V = \Delta U\). One then converts to \(\Delta H\) using
+  \(\Delta H = \Delta U + \Delta n_g RT\).
+\end{itemize}
+
+\textbf{Worked example.} Burning \(0.50\ \mathrm{g}\) of a fuel in a bomb calorimeter (heat capacity
+\(2.5\ \mathrm{kJ\,K^{-1}}\)) raises the temperature by \(3.2\ \mathrm{K}\). The heat released is
+\(q = C\,\Delta T = 2.5 \times 3.2 = 8.0\ \mathrm{kJ}\); since the bomb is rigid, this equals \(|\Delta U|\)
+for the sample burned.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_bomb_calorimeter_sample}
+\figcaption{fig:thermo-bomb-calorimeter-sample}{A bomb calorimeter. The sample burns in excess oxygen inside a sealed steel bomb, so no expansion work is done and the heat absorbed by the surrounding water, $C\,\Delta T$, measures $\Delta U$ directly.}
+\end{figure}
+
+\subsubsection{Problems: Heat Capacity and Calorimetry}
+
+\subsubsection{Archetype 5.12 --- Heat capacity and calorimetry}
+
+\textbf{Method.} For an ideal gas, \(C_p - C_V = R\); the ratio \(\gamma = C_p/C_V\) is \(5/3\) (monatomic)
+or \(7/5\) (diatomic). A \textbf{bomb} (rigid) calorimeter measures \(q_V = \Delta U\); a coffee-cup
+(constant \(P\)) measures \(q_p = \Delta H\); heat released \(= C\,\Delta T\).
+
+\textbf{5.12.1 (NEET).} \(C_p - C_V\) for one mole of an ideal gas, and \(\gamma\) for a monatomic gas?
+\emph{Solution.} \(C_p - C_V = R = 8.314\ \mathrm{J\,K^{-1}\,mol^{-1}}\); monatomic
+\(\gamma = \tfrac{5/2R}{3/2R} = 5/3 \approx 1.67\).
+
+\textbf{5.12.2 (JEE).} Burning \(0.5\ \mathrm{g}\) of a fuel in a bomb calorimeter (heat capacity
+\(2.5\ \mathrm{kJ\,K^{-1}}\)) raises \(T\) by \(4.0\ \mathrm{K}\). Heat released, and which quantity is it?
+\emph{Solution.} \(q = C\,\Delta T = 2.5\times4.0 = 10.0\ \mathrm{kJ}\); the vessel is rigid, so this is
+\(|\Delta U|\).
+
+\subsubsection{\texorpdfstring{Archetype 5.13 --- Kirchhoff's equation (temperature dependence of
+\(\Delta H\))}{Archetype 5.13 --- Kirchhoff's equation (temperature dependence of \textbackslash Delta H)}}
+
+\textbf{Method.} \(\Delta H_{T_2} = \Delta H_{T_1} + \Delta C_p\,(T_2-T_1)\), where
+\(\Delta C_p = \sum C_p(\text{products}) - \sum C_p(\text{reactants})\).
+
+\textbf{5.13.1 (JEE).} \(\Delta H = -100\ \mathrm{kJ}\) at \(300\ \mathrm{K}\) and
+\(\Delta C_p = +10\ \mathrm{J\,K^{-1}}\). \(\Delta H\) at \(310\ \mathrm{K}\)? \emph{Solution.}
+\(\Delta H = -100000 + 10(10) = -99900\ \mathrm{J} = -99.9\ \mathrm{kJ}\).
+
+\textbf{5.13.2 (JEE Main).} Write \(\Delta C_p\) for \(\mathrm{H_2 + Cl_2 \to 2HCl}\). \emph{Solution.}
+\(\Delta C_p = 2C_p(\mathrm{HCl}) - C_p(\mathrm{H_2}) - C_p(\mathrm{Cl_2})\).
+
+\textbf{5.13.3 (JEE).} If \(\Delta C_p = 0\) for a reaction, how does \(\Delta H\) vary with temperature?
+\emph{Solution.} It does not --- \(\Delta H\) is temperature-independent when the heat capacities of
+products and reactants match.
+
+\subsection{Thermochemistry}
+
+\subsubsection{16. Standard states and thermochemical equations}
+
+To tabulate and compare reaction enthalpies, we fix a reference: the \textbf{standard state} is the pure
+substance at \(1\ \mathrm{bar}\) pressure (and a specified temperature, usually \(298\ \mathrm{K}\)); for
+solutions, \(1\ \mathrm{mol\,L^{-1}}\). A quantity measured under these conditions carries the superscript
+\(^\circ\) (e.g.~\(\Delta_r H^\circ\)). A \textbf{thermochemical equation} pairs a balanced equation with
+its \(\Delta_r H\), and physical states must be shown, because they change the value: \[
+\mathrm{H_2(g) + \tfrac12 O_2(g) \to H_2O(l)} \qquad \Delta_r H^\circ = -286\ \mathrm{kJ\,mol^{-1}}
+\] Producing water \emph{vapour} instead releases less (\(-242\ \mathrm{kJ\,mol^{-1}}\)), the difference
+being the enthalpy of vaporisation.
+
+\subsubsection{17. Standard enthalpy of formation}
+
+The \textbf{standard enthalpy of formation} \(\Delta_f H^\circ\) is the enthalpy change when \textbf{one
+mole} of a compound forms from its elements in their \textbf{most stable (reference) forms} under standard
+conditions. By definition, the \(\Delta_f H^\circ\) of an element in its reference state
+(e.g.~\(\mathrm{O_2(g)}\), \(\mathrm{C(graphite)}\)) is \textbf{zero} --- it is the baseline against which
+all compounds are measured.
+
+\subsubsection{18. Reaction enthalpy from formation enthalpies}
+
+Because enthalpy is a state function, any reaction can be imagined as decomposing the reactants into
+elements and reassembling them into products. This gives the workhorse formula:
+
+\begin{keybox}{}
+
+\[
+\Delta_r H^\circ = \sum \nu\,\Delta_f H^\circ(\text{products}) - \sum \nu\,\Delta_f H^\circ(\text{reactants})
+\]
+
+\end{keybox}
+
+where \(\nu\) are the stoichiometric coefficients. \textbf{Worked example.} For the combustion of methane,
+\[
+\mathrm{CH_4(g) + 2O_2(g) \to CO_2(g) + 2H_2O(l)},
+\] using \(\Delta_f H^\circ\) values (\(\mathrm{CH_4}: -74.8\); \(\mathrm{CO_2}: -393.5\);
+\(\mathrm{H_2O(l)}: -285.8\); \(\mathrm{O_2}: 0\)): \[
+\Delta_r H^\circ = [(-393.5) + 2(-285.8)] - [(-74.8) + 0] = -890.3\ \mathrm{kJ\,mol^{-1}}
+\] the well-known heat of combustion of methane.
+
+Why does ``products minus reactants'' work? Because enthalpy is a state function, we may route the reaction
+through the elements: take the reactants apart into their elements (the reverse of formation, costing
+\(-\sum\Delta_fH^\circ_{\text{reactants}}\)), then build the products from those same elements
+(\(+\sum\Delta_fH^\circ_{\text{products}}\)). The elements are the common zero from which every
+\(\Delta_fH^\circ\) is measured:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_reaction_enthalpy_routed}
+\figcaption{fig:thermo-reaction-enthalpy-routed}{Reaction enthalpy routed through the elements. Decomposing methane to its elements costs 74.8\,kJ; forming carbon dioxide and water from them releases 965.1\,kJ; the net is $-890.3$\,kJ\,mol$^{-1}$, whichever path is taken.}
+\end{figure}
+
+\subsubsection{19. Bond enthalpies and reaction enthalpy}
+
+A reaction breaks some bonds (costing energy) and forms others (releasing it). Using \textbf{mean bond
+enthalpies} (introduced in Chapter 4):
+
+\begin{keybox}{}
+
+\[
+\Delta_r H^\circ \approx \sum (\text{bond enthalpies of bonds broken}) - \sum (\text{bond enthalpies of bonds formed})
+\]
+
+\end{keybox}
+
+This is only an estimate, because bond enthalpies are averages over many molecules, but it is invaluable
+when formation data are unavailable and it makes the energetic logic of a reaction transparent: a reaction
+is exothermic when the bonds formed are stronger (collectively) than the bonds broken.
+
+\begin{misconception}
+
+Bond \emph{breaking} is endothermic and bond \emph{forming} is exothermic --- never the reverse. Students
+often flip the sign because they picture ``breaking'' as releasing energy. It does not: pulling bonded atoms
+apart always costs energy (Chapter 4's potential-energy well). Energy is released only when new, and ideally
+stronger, bonds form.
+
+\end{misconception}
+
+\subsubsection{20. The family of enthalpy changes}
+
+Many named enthalpies are just \(\Delta H\) for specific processes; knowing the vocabulary lets you assemble
+cycles:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Atomisation} \(\Delta_a H^\circ\): forming one mole of gaseous atoms from the element.
+\item
+  \textbf{Sublimation, fusion, vaporisation:} phase-change enthalpies (always endothermic going solid
+  \(\to\) liquid \(\to\) gas).
+\item
+  \textbf{Ionisation} and \textbf{electron-gain} enthalpies: forming gaseous ions (Chapter 3).
+\item
+  \textbf{Lattice enthalpy:} forming an ionic solid from gaseous ions --- the hero of the Born--Haber cycle
+  in Chapter 4, which is itself just a Hess's-law cycle.
+\item
+  \textbf{Enthalpy of solution} and \textbf{of hydration:} dissolving a solute, and surrounding its gaseous
+  ions with water. Whether dissolving is exo- or endothermic is a contest between the (endothermic) lattice
+  break-up and the (exothermic) hydration.
+\end{itemize}
+
+\subsubsection{Problems: Thermochemistry}
+
+\subsubsection{Archetype 5.14 --- Bond enthalpies}
+
+\textbf{Method.} \(\Delta_r H \approx \sum(\text{bonds broken}) - \sum(\text{bonds formed})\). Rearranged,
+this pins down an unknown bond energy from a known \(\Delta_f H\) and an atomisation/sublimation cycle.
+
+\textbf{5.14.1 (JEE).} Estimate \(\Delta H\) for \(\mathrm{H_2 + Cl_2 \to 2HCl}\) given
+\(\mathrm{H{-}H}=436,\ \mathrm{Cl{-}Cl}=242,\ \mathrm{H{-}Cl}=431\). \emph{Solution.}
+\((436+242) - 2(431) = 678 - 862 = -184\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{5.14.2 (JEE Main).} Find the C--H bond energy given \(\Delta_f H(\mathrm{CH_4}) = -75\),
+\(\Delta_{\text{sub}}H(\mathrm{C}) = 715\), \(\mathrm{H{-}H} = 436\ \mathrm{kJ\,mol^{-1}}\).
+\emph{Solution.} \(\mathrm{C(s)+2H_2\to CH_4}\):
+\(-75 = [715 + 2(436)] - 4\,E_{\mathrm{C{-}H}}\Rightarrow 4E = 1662\Rightarrow E_{\mathrm{C{-}H}} = 415.5\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{5.14.3 (JEE Main).} For \(\mathrm{A_2 + B_2 \to 2AB}\), \(\Delta H = -100\ \mathrm{kJ\,mol^{-1}}\);
+bond enthalpies are in the ratio \(\mathrm{A_2:B_2:AB} = 1:0.5:1\). Find the bond enthalpy of
+\(\mathrm{A_2}\). \emph{Solution.} Let it be \(x\):
+\(\Delta H = (x + 0.5x) - 2x = -0.5x = -100\Rightarrow x = 200\ \mathrm{kJ\,mol^{-1}}\).
+
+\subsubsection{Archetype 5.15 --- Bond enthalpy and resonance energy}
+
+\textbf{Method.} \(\Delta_r H \approx \sum(\text{broken}) - \sum(\text{formed})\). The \textbf{resonance
+energy} is the gap between the value a bond-enthalpy estimate predicts and the measured enthalpy --- the
+extra stability from delocalisation.
+
+\textbf{5.15.1 (JEE Advanced).} If hydrogenation of cyclohexene releases \(120\ \mathrm{kJ\,mol^{-1}}\) but
+that of benzene only \(208\ \mathrm{kJ\,mol^{-1}}\), the resonance energy of benzene? \emph{Solution.}
+Expected \(= 3\times120 = 360\); resonance energy \(= 360 - 208 = 152\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{5.15.2 (JEE Main).} Estimate \(\Delta H\) of \(\mathrm{CH_4 + 2O_2 \to CO_2 + 2H_2O}\) from bond
+enthalpies \(\mathrm{C{-}H}=414,\ \mathrm{O{=}O}=499,\ \mathrm{C{=}O}=799,\ \mathrm{O{-}H}=463\).
+\emph{Solution.} Broken \(= 4(414)+2(499) = 2654\); formed \(= 2(799)+4(463) = 3450\);
+\(\Delta H = 2654-3450 = -796\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{5.15.3 (JEE).} Why does a bond-enthalpy estimate give only an \emph{approximate} \(\Delta_r H\)?
+\emph{Solution.} Bond enthalpies are averages over many molecules, and they ignore resonance and strain in
+any specific one.
+
+\subsection{Hess's Law}
+
+\subsubsection{21. The law and why it must be true}
+
+\begin{keybox}{}
+
+Hess's law: the total enthalpy change of a reaction is the same whether it occurs in one step or in several,
+depending only on the initial and final states.
+
+\end{keybox}
+
+This is not a new postulate --- it is a direct consequence of \(H\) being a \textbf{state function} (Section
+3). If the enthalpy of a route depended on the path, you could find a loop that released net energy each
+cycle, building a perpetual-motion machine. Hess's law is conservation of energy wearing a chemist's coat.
+Practically, it lets us obtain \(\Delta H\) for reactions that cannot be measured directly (too slow, or
+giving side-products) by adding known steps.
+
+\subsubsection{22. Worked example}
+
+Find \(\Delta_r H\) for \(\mathrm{C(graphite) + \tfrac12 O_2(g) \to CO(g)}\), which cannot be measured
+cleanly (some \(\mathrm{CO_2}\) always forms). Use two combustions that \emph{can} be measured:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \(\mathrm{C(graphite) + O_2(g) \to CO_2(g)}\), \(\Delta H_1 = -393.5\ \mathrm{kJ\,mol^{-1}}\)
+\item
+  \(\mathrm{CO(g) + \tfrac12 O_2(g) \to CO_2(g)}\), \(\Delta H_2 = -283.0\ \mathrm{kJ\,mol^{-1}}\)
+\end{enumerate}
+
+The target is reaction 1 minus reaction 2 (reverse reaction 2 and add): \[
+\Delta_r H = \Delta H_1 - \Delta H_2 = -393.5 - (-283.0) = -110.5\ \mathrm{kJ\,mol^{-1}}
+\] A value impossible to weigh out directly, recovered exactly from two that can be.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_hess_s_law}
+\figcaption{fig:thermo-hess-s-law}{A Hess's-law cycle for carbon. The direct oxidation of graphite to $\mathrm{CO_2}$ releases the same enthalpy as the two-step route through $\mathrm{CO}$, because enthalpy is a state function.}
+\end{figure}
+
+\subsubsection{Problems: Hess's Law}
+
+\subsubsection{Archetype 5.16 --- Hess's law}
+
+\textbf{Method.} Because \(H\) is a state function, add or reverse thermochemical steps (flipping the sign
+of \(\Delta H\) on reversal) so they sum to the target reaction; the enthalpies add the same way.
+
+\textbf{5.16.1 (JEE).} From \(\mathrm{C+O_2\to CO_2}\ (-393)\) and
+\(\mathrm{CO+\tfrac12O_2\to CO_2}\ (-283)\), find \(\Delta H\) for \(\mathrm{C+\tfrac12O_2\to CO}\).
+\emph{Solution.} Subtract the second from the first: \(-393-(-283) = -110\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{5.16.2 (JEE Advanced).} \(\Delta_f G^\circ[\mathrm{C(graphite)}] = 0\) and
+\(\Delta_f G^\circ[\mathrm{C(diamond)}] = 2.9\ \mathrm{kJ\,mol^{-1}}\). Is the graphite \(\to\) diamond
+conversion spontaneous at \(298\ \mathrm{K}\)? \emph{Solution.}
+\(\Delta G = 2.9 - 0 = +2.9\ \mathrm{kJ\,mol^{-1}} > 0\): \textbf{non-spontaneous} (graphite is the stable
+form).
+
+\subsection{Entropy and the Second Law}
+
+The first law is an accountant: it balances the books but forbids nothing. It is perfectly happy for heat to
+flow from cold to hot, for mixed gases to unmix, for a rusted nail to un-rust --- none of which ever
+happens. Something beyond energy conservation decides the \emph{direction} of natural change, and finding
+that something is the deepest business of this chapter.
+
+\subsubsection{23. Spontaneity: the question thermodynamics answers}
+
+A \textbf{spontaneous} process is one that occurs on its own, without continuous outside help, once started.
+Heat flows hot \(\to\) cold; gases mix; iron rusts. Spontaneity says nothing about \emph{speed} (diamond
+turning to graphite is spontaneous but unimaginably slow). The first law cannot explain direction --- energy
+is conserved whether heat flows hot-to-cold or cold-to-hot. A second principle is needed to explain why
+nature has a preferred direction.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_spontaneous_processes_have}
+\figcaption{fig:thermo-spontaneous-processes-have}{Spontaneous processes have a direction. Energy is conserved in each of these changes and in its reverse, so the first law cannot say which way they run; that is the job of entropy and the second law.}
+\end{figure}
+
+\subsubsection{24. Entropy as a measure of dispersal}
+
+\textbf{Entropy} \(S\) measures the number of microscopic ways (microstates) a system's energy and matter
+can be arranged --- loosely, its ``dispersal'' or ``spread-out-ness.'' More accessible arrangements means
+higher entropy.
+
+You can see why dispersal wins by literally counting. Put four labelled particles in a box split into two
+halves; each particle is free to be on the left or right, giving \(2^4 = 16\) equally likely arrangements
+(microstates). Sort them by \emph{how many} land on the left: the all-on-one-side outcomes have just one
+arrangement each, but the even \(2\!:\!2\) split has six. The spread-out macrostate is favoured not by any
+force but by sheer counting --- there are simply more ways to be spread out. Scale from \(4\) particles to a
+mole (\(10^{23}\)) and ``more ways'' becomes ``overwhelmingly certain'': a gas fills its container because
+the alternative is astronomically improbable, not forbidden.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_matter_spreads_out}
+\figcaption{fig:thermo-matter-spreads-out}{Why matter spreads out. Sorting the \(16\) equally likely arrangements of four particles by how many sit on the left, the even \(2\!:\!2\) split (\(W=6\)) vastly outnumbers the all-on-one-side cases (\(W=1\)). Entropy, \(S = k\ln W\), simply counts these arrangements --- and for a mole the even spread is a certainty.}
+\end{figure}
+
+Entropy is a \textbf{state function}, extensive, with units \(\mathrm{J\,K^{-1}\,mol^{-1}}\). Qualitative
+rules that follow:
+
+\begin{itemize}
+\tightlist
+\item
+  Entropy rises \textbf{gas \textgreater{} liquid \textgreater{} solid} (more freedom of motion).
+\item
+  Entropy rises on \textbf{melting, vaporising, and dissolving}.
+\item
+  Entropy rises when \textbf{a reaction produces more gas molecules} than it consumes.
+\item
+  Entropy rises with \textbf{temperature} (more thermal motion).
+\end{itemize}
+
+For a reversible exchange of heat at temperature \(T\), the entropy change is
+\(\Delta S = q_{\text{rev}}/T\).
+
+These rules can be seen together by following the molar entropy of water as it is heated from the solid to
+the gas. Entropy rises smoothly within each phase (more thermal motion), then \emph{jumps} at each phase
+change, where heat flows in at constant temperature: \(\Delta S = \Delta H/T\), about
+\(22\ \mathrm{J\,K^{-1}mol^{-1}}\) on melting but \(109\ \mathrm{J\,K^{-1}mol^{-1}}\) on boiling, because
+vaporising releases molecules into a vastly larger volume:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_molar_entropy_water}
+\figcaption{fig:thermo-molar-entropy-water}{Molar entropy of water against temperature (schematic below 273\,K). Entropy climbs within each phase and jumps at melting and boiling; the boiling jump is about five times larger, matching the rule gas $\gg$ liquid $>$ solid.}
+\end{figure}
+
+\subsubsection{25. Entropy change and the second law}
+
+The \textbf{second law of thermodynamics} states the criterion for spontaneity in its most general form:
+
+\begin{keybox}{}
+
+\[
+\Delta S_{\text{universe}} = \Delta S_{\text{system}} + \Delta S_{\text{surroundings}} > 0 \quad\text{for a spontaneous process}
+\]
+
+\end{keybox}
+
+A spontaneous change increases the total entropy of the universe; at equilibrium,
+\(\Delta S_{\text{universe}} = 0\). Crucially, the \emph{system's} entropy may \textbf{decrease} (water
+freezing, a cell organising itself) provided the surroundings gain even more --- which they do when the
+process releases heat to them, since \(\Delta S_{\text{surr}} = -\Delta H_{\text{sys}}/T\).
+
+\begin{misconception}
+
+``Entropy is disorder'' is a serviceable slogan but it misleads. Entropy is really about the \emph{number of
+accessible microstates} (how many ways energy and particles can be arranged). A neatly crystallised salt
+dissolving into a uniform solution looks more ``mixed,'' yes --- but the rigorous statement is that the
+dissolved state has vastly more accessible arrangements. Lean on microstates, not tidiness.
+
+\end{misconception}
+
+For an ideal gas the entropy change is directly computable from \(q_{\text{rev}}\). In a reversible
+isothermal expansion \(\Delta U = 0\), so \(q_{\text{rev}} = -w = nRT\ln(V_2/V_1)\), giving \[
+\begin{aligned}
+\Delta S &= nR\ln\frac{V_2}{V_1} && (\text{isothermal}),\\
+\Delta S &= nC\ln\frac{T_2}{T_1} && (\text{heating at constant }C),\\
+\Delta S &= \frac{\Delta H_{\text{trans}}}{T_{\text{trans}}} && (\text{phase change}),
+\end{aligned}
+\] the middle result following from summing \(\mathrm{d}q_{\text{rev}}/T = nC\,\mathrm{d}T/T\), and the last
+because a phase change at its transition temperature is reversible heat flow at constant \(T\). Because
+\(S\) is a state function, a complicated change (ice at \(273\ \mathrm{K}\) to steam at \(383\ \mathrm{K}\),
+say) is handled by chaining these three along any convenient path.
+
+\subsubsection{Problems: Entropy and the Second Law}
+
+\subsubsection{Archetype 5.17 --- Entropy and the second law}
+
+\textbf{Method.} For isothermal expansion of an ideal gas,
+\(\Delta S_{\text{sys}} = nR\ln\dfrac{V_2}{V_1}\). The surroundings change by
+\(\Delta S_{\text{surr}} = -\dfrac{\Delta H_{\text{sys}}}{T}\). A phase change at its transition temperature
+gives \(\Delta S = \dfrac{\Delta H_{\text{trans}}}{T}\). A process is spontaneous iff
+\(\Delta S_{\text{univ}} > 0\).
+
+\textbf{5.17.1 (JEE Main).} Entropy change of \(2\ \mathrm{mol}\) of an ideal gas expanding isothermally and
+reversibly from \(10\ \mathrm{dm^3}\) to \(100\ \mathrm{dm^3}\) at \(27\,^\circ\mathrm{C}\)?
+\emph{Solution.} \(\Delta S = nR\ln\dfrac{V_2}{V_1} = 2(8.314)\ln 10 = 38.3\ \mathrm{J\,K^{-1}}\).
+
+\textbf{5.17.2 (NEET).} \(\Delta S_{\text{fus}}\) of ice, given
+\(\Delta H_{\text{fus}} = 6.0\ \mathrm{kJ\,mol^{-1}}\) at \(273\ \mathrm{K}\)? \emph{Solution.}
+\(\Delta S = 6000/273 = 22.0\ \mathrm{J\,K^{-1}\,mol^{-1}}\).
+
+\textbf{5.17.3 (JEE).} An exothermic reaction releases \(300\ \mathrm{kJ}\) to surroundings at
+\(300\ \mathrm{K}\). \(\Delta S_{\text{surr}}\)? \emph{Solution.}
+\(\Delta S_{\text{surr}} = -\Delta H/T = +300000/300 = +1000\ \mathrm{J\,K^{-1}}\) (surroundings gain heat,
+so their entropy rises).
+
+\subsubsection{\texorpdfstring{Archetype 5.18 --- Predicting the sign of \(\Delta S\), and
+\(\Delta S_{\text{univ}}\)}{Archetype 5.18 --- Predicting the sign of \textbackslash Delta S, and \textbackslash Delta S\_\{\textbackslash text\{univ\}\}}}
+
+\textbf{Method.} Entropy rises when disorder rises --- more gas moles, solid \(\to\) liquid \(\to\) gas,
+dissolving, mixing. Spontaneity needs
+\(\Delta S_{\text{univ}} = \Delta S_{\text{sys}} + \Delta S_{\text{surr}} > 0\), with
+\(\Delta S_{\text{surr}} = -\Delta H/T\).
+
+\textbf{5.18.1 (NEET).} Sign of \(\Delta S\) for \(\mathrm{2H_2O(l)\to2H_2(g)+O_2(g)}\)? \emph{Solution.}
+Positive --- liquid becomes three moles of gas, a large rise in dispersal.
+
+\textbf{5.18.2 (JEE).} Sign of \(\Delta S_{\text{sys}}\) for \(\mathrm{N_2(g)+3H_2(g)\to2NH_3(g)}\)?
+\emph{Solution.} Negative --- \(4\) gas moles collapse to \(2\).
+
+\textbf{5.18.3 (JEE Main).} A reaction has \(\Delta S_{\text{sys}} = +50\) and
+\(\Delta S_{\text{surr}} = -20\ \mathrm{J\,K^{-1}}\). Is it spontaneous? \emph{Solution.}
+\(\Delta S_{\text{univ}} = 50-20 = +30\ \mathrm{J\,K^{-1}} > 0\): \textbf{yes}.
+
+\subsubsection{Archetype 5.19 --- The third law and absolute entropy}
+
+\textbf{Method.} The third law fixes the entropy of a perfect crystal at \(0\ \mathrm{K}\) as zero, so
+\emph{absolute} entropies can be tabulated. On heating at constant pressure,
+\(\Delta S = nC_p\ln(T_2/T_1)\).
+
+\textbf{5.19.1 (NEET).} Entropy of a perfect crystalline solid at \(0\ \mathrm{K}\)? \emph{Solution.} Zero
+--- the third law of thermodynamics.
+
+\textbf{5.19.2 (JEE Main).} \(\Delta S\) when \(1\ \mathrm{mol}\) of a gas
+(\(C_p = 20\ \mathrm{J\,K^{-1}\,mol^{-1}}\)) is heated from \(300\) to \(600\ \mathrm{K}\) at constant
+\(P\)? \emph{Solution.} \(\Delta S = C_p\ln(T_2/T_1) = 20\ln2 = 13.86\ \mathrm{J\,K^{-1}}\).
+
+\textbf{5.19.3 (JEE).} Why can absolute zero never be reached? \emph{Solution.} Reaching \(0\ \mathrm{K}\)
+would require infinitely many steps (the entropy removed per step shrinks toward zero) --- a consequence of
+the third law.
+
+\subsubsection{Archetype 5.20 --- Reversible versus irreversible: the comparison}
+
+\textbf{Method.} Reversible work is the extremum: an ideal gas does \emph{maximum} work expanding reversibly
+and requires \emph{minimum} work to be compressed reversibly. On a \(P\)--\(V\) plot the adiabat lies below
+the isotherm, so an isothermal expansion does more work than an adiabatic one between the same volumes.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_reversible_expansion_between}
+\figcaption{fig:thermo-reversible-expansion-between}{Reversible expansion between the same two volumes. The adiabat ($PV^\gamma=\text{const}$) falls more steeply and lies below the isotherm ($PV=\text{const}$), enclosing less area --- so an isothermal expansion delivers more work than an adiabatic one.}
+\end{figure}
+
+\textbf{5.20.1 (JEE Advanced).} Which does more work: the reversible isothermal or the reversible adiabatic
+expansion of a gas between the same two volumes? \emph{Solution.} Isothermal --- its curve lies above the
+adiabat, enclosing greater area (more work).
+
+\textbf{5.20.2 (JEE Advanced).} To compress a gas from \((P_2,V_2)\) to \((P_1,V_1)\), is more work done on
+it reversibly or irreversibly (against constant \(P_1\))? \emph{Solution.} Irreversibly --- compressing
+against the full final pressure \(P_1\) throughout demands the \emph{most} work; the reversible path needs
+the least.
+
+\textbf{5.20.3 (JEE Advanced).} Why is a free expansion into vacuum simultaneously isothermal and adiabatic?
+\emph{Solution.} \(P_{\text{ext}}=0\Rightarrow w=0\); isolated \(\Rightarrow q=0\) (adiabatic); and
+\(\Delta U=0\Rightarrow\Delta T=0\) for an ideal gas (isothermal).
+
+\subsubsection{Archetype 5.21 --- Entropy of ideal-gas processes and phase changes}
+
+\textbf{Method.} From \(\Delta S = q_{\text{rev}}/T\): isothermal ideal-gas expansion gives
+\(\Delta S = nR\ln(V_2/V_1)\); heating at (approximately) constant heat capacity gives
+\(\Delta S = nC\ln(T_2/T_1)\); a phase change at its transition temperature gives
+\(\Delta S = \Delta H_{\text{trans}}/T_{\text{trans}}\). Chain them for multi-stage paths --- entropy is a
+state function, so the stages simply add. For two identical blocks (heat capacity \(C_p\)) equilibrating
+from \(T_1, T_2\) to \(T_f = (T_1+T_2)/2\), \(\Delta S = C_p\ln\!\big[(T_1+T_2)^2/4T_1T_2\big] > 0\).
+
+\textbf{5.21.1 (JEE Main).} \(\Delta S\) for the isothermal reversible expansion of \(2\ \mathrm{mol}\) of
+an ideal gas from \(10\ \mathrm{dm^3}\) to \(100\ \mathrm{dm^3}\)? \emph{Solution.}
+\(\Delta S = 2(8.314)\ln10 = 38.3\ \mathrm{J\,K^{-1}}\).
+
+\textbf{5.21.2 (NEET).} \(\Delta S\) when \(1\ \mathrm{mol}\) of water is heated from \(300\) to
+\(310\ \mathrm{K}\) (\(C_p = 75.3\ \mathrm{J\,K^{-1}mol^{-1}}\))? \emph{Solution.}
+\(75.3\ln(310/300) = 2.47\ \mathrm{J\,K^{-1}}\).
+
+\textbf{5.21.3 (JEE).} Molar entropy of fusion of ice at \(273\ \mathrm{K}\)
+(\(\Delta H_{\text{fus}} = 6.0\ \mathrm{kJ\,mol^{-1}}\))? \emph{Solution.}
+\(6000/273 = 22.0\ \mathrm{J\,K^{-1}mol^{-1}}\).
+
+\textbf{5.21.4 (JEE Main).} Two identical metal blocks at \(T_1\) and \(T_2\) reach thermal equilibrium at
+constant pressure. \(\Delta S\) of the process? \emph{Solution.} \(T_f = (T_1+T_2)/2\);
+\(\Delta S = C_p\big[\ln(T_f/T_1) + \ln(T_f/T_2)\big] = C_p\ln\dfrac{(T_1+T_2)^2}{4T_1T_2}\), positive since
+the arithmetic mean exceeds the geometric mean --- irreversible heat flow creates entropy.
+
+\subsection{Gibbs Energy}
+
+The entropy criterion works, but it has an awkward reach: it needs \(\Delta S\) of the \emph{universe}, and
+no laboratory can measure the universe. The genius of Gibbs was to repackage the same criterion into a
+quantity built entirely from the system's own properties --- measurable, tabulated, and destined to become
+the single most used function in chemical thermodynamics.
+
+\subsubsection{\texorpdfstring{26. Defining \(G\) and deriving
+\(\Delta G = \Delta H - T\Delta S\)}{26. Defining G and deriving \textbackslash Delta G = \textbackslash Delta H - T\textbackslash Delta S}}
+
+Tracking \(\Delta S_{\text{universe}}\) is awkward because it needs information about the surroundings. The
+genius of \textbf{Gibbs energy} is to repackage the second law entirely in terms of the \textbf{system}, at
+constant temperature and pressure. Define
+
+\begin{keybox}{}
+
+\[
+G = H - TS
+\]
+
+\end{keybox}
+
+Start from the second law, \(\Delta S_{\text{univ}} = \Delta S_{\text{sys}} + \Delta S_{\text{surr}} > 0\).
+At constant \(T\) and \(P\), the surroundings receive heat \(-\Delta H_{\text{sys}}\), so
+\(\Delta S_{\text{surr}} = -\Delta H_{\text{sys}}/T\). Substituting: \[
+\Delta S_{\text{univ}} = \Delta S_{\text{sys}} - \frac{\Delta H_{\text{sys}}}{T} > 0
+\] Multiply through by \(-T\) (which flips the inequality): \[
+-T\Delta S_{\text{univ}} = \Delta H_{\text{sys}} - T\Delta S_{\text{sys}} < 0
+\] The left side is \emph{defined} as \(\Delta G\), giving the central result of the chapter:
+
+\begin{keybox}{}
+
+\[
+\Delta G = \Delta H - T\Delta S
+\]
+
+\end{keybox}
+
+\subsubsection{27. The spontaneity criterion and the four cases}
+
+Because \(\Delta G = -T\Delta S_{\text{univ}}\), the sign of \(\Delta G\) is the system-only verdict on
+spontaneity:
+
+\begin{itemize}
+\tightlist
+\item
+  \(\Delta G < 0\): \textbf{spontaneous} (the universe's entropy rises).
+\item
+  \(\Delta G = 0\): system at \textbf{equilibrium}.
+\item
+  \(\Delta G > 0\): \textbf{non-spontaneous} (the reverse is spontaneous).
+\end{itemize}
+
+The interplay of the enthalpy and entropy terms gives four cases:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_four_spontaneity_regimes}
+\figcaption{fig:thermo-four-spontaneity-regimes}{The four spontaneity regimes. The sign of $\Delta G=\Delta H-T\Delta S$ — and hence whether a reaction proceeds — is fixed by the signs of $\Delta H$ and $\Delta S$ and, in two cases, by temperature.}
+\end{figure}
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}\toprule
+\(\Delta H\) & \(\Delta S\) & Spontaneity \\
+\midrule
+\(-\) (exo) & \(+\) & Spontaneous at \textbf{all} temperatures \\
+\(+\) (endo) & \(-\) & Non-spontaneous at all temperatures \\
+\(-\) (exo) & \(-\) & Spontaneous \textbf{only at low} \(T\) (enthalpy wins) \\
+\(+\) (endo) & \(+\) & Spontaneous \textbf{only at high} \(T\) (entropy wins) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{ideabox}{}
+
+\(\Delta G = \Delta H - T\Delta S\) is a tug-of-war. Enthalpy pulls toward low-energy (bonded, ordered)
+states; entropy pulls toward dispersed states; and temperature is the lever that sets how much weight
+entropy carries. This is why some reactions reverse direction with temperature --- the defining feature of
+the last two cases above.
+
+\end{ideabox}
+
+\begin{beyondbox}{}
+
+The sign of \(\Delta G\) is the accountant of the living and industrial world. Your body couples the
+\emph{un}favourable synthesis of proteins to the strongly favourable breakdown of ATP, so that the
+\emph{sum} has \(\Delta G < 0\) --- life runs by paying for uphill reactions with downhill ones. Industry
+does the same trick in reverse: iron is won from its ore by coupling to carbon oxidation in a blast furnace,
+and the \(\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ\) line is exactly why that reaction only
+"switches on" above a threshold temperature. A cold pack that turns icy when squeezed is \(\Delta H > 0\)
+made spontaneous by \(\Delta S > 0\) --- endothermic yet downhill in \(G\).
+
+\end{beyondbox}
+
+\subsubsection{28. Temperature dependence and the crossover temperature}
+
+For the two temperature-dependent cases, the reaction switches between spontaneous and not at the
+temperature where \(\Delta G = 0\): \[
+T_{\text{crossover}} = \frac{\Delta H}{\Delta S}
+\] \textbf{Worked example.} For \(\mathrm{CaCO_3(s) \to CaO(s) + CO_2(g)}\) (decomposition of limestone),
+\(\Delta H^\circ \approx +178\ \mathrm{kJ\,mol^{-1}}\) and
+\(\Delta S^\circ \approx +161\ \mathrm{J\,K^{-1}\,mol^{-1}}\). The crossover is
+\(T = 178000/161 \approx 1106\ \mathrm{K}\) (about \(833\,^\circ\mathrm{C}\)): below it limestone is stable,
+above it the entropy gain from releasing \(\mathrm{CO_2}\) gas drives decomposition --- which is exactly why
+lime kilns run red-hot.
+
+\subsubsection{29. Gibbs energy and equilibrium}
+
+The standard Gibbs energy change \(\Delta G^\circ\) is connected to the equilibrium constant \(K\) (the
+subject of Chapter 6) by one of the most important bridges in chemistry:
+
+\begin{keybox}{}
+
+\[
+\Delta G^\circ = -RT\ln K
+\]
+
+\end{keybox}
+
+A strongly negative \(\Delta G^\circ\) gives a large \(K\) (products favoured); a positive
+\(\Delta G^\circ\) gives \(K < 1\) (reactants favoured); \(\Delta G^\circ = 0\) gives \(K = 1\). This single
+equation welds thermodynamics to equilibrium: it explains \emph{why} a reaction reaches the particular
+balance point it does, and lets you predict an equilibrium constant from tabulated enthalpies and entropies
+alone --- the theme that opens the next chapter.
+
+\begin{connection}
+
+This bridge is why thermodynamic tables are so powerful in industry. Before building a plant, an engineer
+computes \(\Delta H^\circ\) and \(\Delta S^\circ\) from tables, gets \(\Delta G^\circ\), and from
+\(\Delta G^\circ = -RT\ln K\) predicts the best attainable yield and the temperature that optimises it ---
+all on paper, before a single reactor is welded. The Haber process for ammonia was tuned exactly this way.
+
+\end{connection}
+
+\subsubsection{Problems: Gibbs Energy}
+
+\subsubsection{Archetype 5.22 --- Gibbs energy and spontaneity}
+
+\textbf{Method.} \(\Delta G = \Delta H - T\Delta S\); spontaneous at constant \(T,P\) iff \(\Delta G < 0\).
+When \(\Delta H\) and \(\Delta S\) are both positive, spontaneity switches on \emph{above} the crossover
+\(T = \Delta H/\Delta S\); both negative, \emph{below} it. Fuel-cell efficiency is \(\Delta G/\Delta H\).
+
+\textbf{5.22.1 (NEET).} A reaction has \(\Delta H = +40\ \mathrm{kJ\,mol^{-1}}\),
+\(\Delta S = +100\ \mathrm{J\,K^{-1}\,mol^{-1}}\). Above what temperature is it spontaneous?
+\emph{Solution.} \(T > \Delta H/\Delta S = 40000/100 = 400\ \mathrm{K}\).
+
+\textbf{5.22.2 (JEE Main).} For a reversible reaction with \(\Delta H>0\) and \(\Delta S>0\) and equilibrium
+temperature \(T_e\), it becomes spontaneous when? \emph{Solution.} When \(T > T_e\) (at \(T_e\),
+\(\Delta G = 0\); higher \(T\) makes \(-T\Delta S\) dominate and \(\Delta G<0\)).
+
+\textbf{5.22.3 (JEE Main).} Standard Gibbs energies of formation of
+\(\mathrm{CH_3OH(l)}, \mathrm{H_2O(l)}, \mathrm{CO_2(g)}\) are
+\(-166.2, -237.2, -394.4\ \mathrm{kJ\,mol^{-1}}\);
+\(\Delta_c H(\mathrm{CH_3OH}) = -726\ \mathrm{kJ\,mol^{-1}}\). Efficiency of a methanol fuel cell?
+\emph{Solution.} \(\Delta_c G = [(-394.4) + 2(-237.2)] - (-166.2) = -702.6\ \mathrm{kJ}\); efficiency
+\(= \Delta G/\Delta H = 702.6/726 = 0.968 = \mathbf{96.8\%}\).
+
+\subsubsection{\texorpdfstring{Archetype 5.23 --- Linking \(\Delta G^\circ\) to the equilibrium
+constant}{Archetype 5.23 --- Linking \textbackslash Delta G\^{}\textbackslash circ to the equilibrium constant}}
+
+\textbf{Method.} \(\Delta G = \Delta G^\circ + RT\ln Q\); at equilibrium \(\Delta G = 0\), \(Q = K\), giving
+\(\Delta G^\circ = -RT\ln K = -2.303\,RT\log K\). The sign of \(\Delta G^\circ\) fixes whether \(K\) exceeds
+or falls below \(1\).
+
+\textbf{5.23.1 (JEE Main).} If \(\Delta G^\circ = -RT\ln K\) and \(\Delta G^\circ < 0\), what does it say
+about \(K\)? \emph{Solution.} \(\ln K > 0\Rightarrow K > 1\): products are favoured at equilibrium.
+
+\textbf{5.23.2 (JEE).} At \(300\ \mathrm{K}\) a reaction has \(K = 10\). \(\Delta G^\circ\)?
+\emph{Solution.}
+\(\Delta G^\circ = -2.303\,RT\log K = -2.303(8.314)(300)(1) = -5744\ \mathrm{J\,mol^{-1}} \approx -5.74\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{5.23.3 (JEE Advanced).} The standard reaction Gibbs energy is \(\Delta_r G^\circ = A - BT\). What do
+\(A\) and \(B\) represent? \emph{Solution.} Comparing with
+\(\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ\): \(A = \Delta H^\circ\) and \(B = \Delta S^\circ\)
+(assuming both roughly temperature-independent).
+
+\subsubsection{Archetype 5.24 --- Gibbs energy: the four sign cases}
+
+\textbf{Method.} \(\Delta G = \Delta H - T\Delta S\). Both signs decide the temperature window:
+\(\Delta H<0,\Delta S>0\) always spontaneous; both flipped, never; the mixed cases switch at the crossover
+\(T = \Delta H/\Delta S\).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_gibbs_energy_versus}
+\figcaption{fig:thermo-gibbs-energy-versus}{Gibbs energy versus temperature for the four sign combinations of $\Delta G = \Delta H - T\Delta S$ (intercept $\Delta H$, slope $-\Delta S$). Two cases keep a fixed sign of $\Delta G$ at all temperatures; the two mixed cases cross $\Delta G = 0$ at the crossover temperature $T_c = \Delta H/\Delta S$, switching between spontaneous and non-spontaneous.}
+\end{figure}
+
+\textbf{5.24.1 (NEET).} \(\Delta H<0\) and \(\Delta S>0\): at what temperatures is the reaction spontaneous?
+\emph{Solution.} All temperatures --- \(\Delta G<0\) always.
+
+\textbf{5.24.2 (JEE).} \(\Delta H>0\) and \(\Delta S<0\): spontaneous when? \emph{Solution.} Never ---
+\(\Delta G>0\) at every temperature.
+
+\textbf{5.24.3 (JEE Main).} \(\Delta H = -50\ \mathrm{kJ}\), \(\Delta S = -100\ \mathrm{J\,K^{-1}}\): below
+what temperature is it spontaneous? \emph{Solution.}
+\(T < \Delta H/\Delta S = 50000/100 = 500\ \mathrm{K}\).
+
+\textbf{5.24.4 (JEE).} \(\Delta H>0,\ \Delta S>0\): the reaction becomes spontaneous when? \emph{Solution.}
+Above the crossover \(T = \Delta H/\Delta S\) (endothermic reactions driven by entropy at high \(T\)).
+
+\subsubsection{Archetype 5.25 --- Adiabatic reversible relations}
+
+\textbf{Method.} For a reversible adiabatic change of an ideal gas: \(PV^\gamma = \text{const}\),
+\(TV^{\gamma-1} = \text{const}\), and \(P^{1-\gamma}T^\gamma = \text{const}\), with \(\gamma = C_p/C_V\).
+
+\textbf{5.25.1 (JEE).} State the \(P\)--\(V\) relation for a reversible adiabatic process. \emph{Solution.}
+\(PV^\gamma = \text{constant}\) (steeper than the isotherm \(PV=\text{const}\)).
+
+\textbf{5.25.2 (JEE Main).} A monatomic gas (\(\gamma = 5/3\)) is expanded reversibly and adiabatically to
+double its volume. \(T_2/T_1\)? \emph{Solution.}
+\(TV^{\gamma-1}=\text{const}\Rightarrow T_2/T_1 = (V_1/V_2)^{\gamma-1} = (1/2)^{2/3} = 0.63\).
+
+\textbf{5.25.3 (JEE).} In an adiabatic process the pressure varies as \(P\propto T^3\). Find \(\gamma\).
+\emph{Solution.} \(P^{1-\gamma}T^{\gamma}=\text{const}\Rightarrow P\propto T^{\gamma/(\gamma-1)}\);
+\(\gamma/(\gamma-1)=3\Rightarrow \gamma = 1.5\).
+
+\subsubsection{\texorpdfstring{Archetype 5.26 --- Reading \(\Delta G^\circ(T)\): feasibility
+temperatures}{Archetype 5.26 --- Reading \textbackslash Delta G\^{}\textbackslash circ(T): feasibility temperatures}}
+
+\textbf{Method.} Comparing \(\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ\) with a given linear form
+\(\Delta_rG^\circ = A - BT\) identifies \(\Delta H^\circ = A\) and \(\Delta S^\circ = B\) at sight. The
+reaction turns spontaneous (or \(K\) passes through \(1\)) at the crossover \(T = A/B\) --- Section 28's
+idea, run in reverse from data.
+
+\textbf{5.26.1 (JEE Main).} For \(\Delta_rG^\circ = A - BT\) with \(A, B > 0\): what are \(\Delta H^\circ\),
+\(\Delta S^\circ\), and the feasibility condition? \emph{Solution.} \(\Delta H^\circ = A > 0\),
+\(\Delta S^\circ = B > 0\); spontaneous (\(\Delta G^\circ < 0\)) for \(T > A/B\) --- the
+endothermic-but-entropy-driven case.
+
+\textbf{5.26.2 (JEE Main).} \(\mathrm{MgO(s) + C(s) \to Mg(s) + CO(g)}\) has
+\(\Delta_rH^\circ = +491.1\ \mathrm{kJ\,mol^{-1}}\),
+\(\Delta_rS^\circ = 198.0\ \mathrm{J\,K^{-1}mol^{-1}}\). Above what temperature is it feasible?
+\emph{Solution.} \(T > \Delta H^\circ/\Delta S^\circ = 491100/198 = 2480\ \mathrm{K}\) --- why magnesium
+extraction is so energy-hungry.
+
+\textbf{5.26.3 (JEE).} For \(\mathrm{X \rightleftharpoons Y}\),
+\(\Delta_rG^\circ(\mathrm{kJ}) = 60 - 0.2\,T\). At \(350\ \mathrm{K}\), which species dominates?
+\emph{Solution.} \(\Delta G^\circ = 60 - 70 = -10\ \mathrm{kJ} < 0\Rightarrow K > 1\): Y dominates
+(crossover at \(300\ \mathrm{K}\)).
+
+\subsection{Worked Solutions}
+
+\subsubsection{Solutions to the practice questions}
+
+\textbf{1. State whether work is done on or by the system when a gas is compressed.} Compression means the
+surroundings push \emph{in} on the gas (\(\Delta V < 0\)), so work is done \textbf{on} the system and
+\(w > 0\) in the IUPAC convention.
+
+\textbf{2. A reaction releases \(50\ \mathrm{kJ}\) of heat at constant pressure. What is \(\Delta H\)?} At
+constant pressure \(q_p = \Delta H\), and heat is released, so \(\Delta H = -50\ \mathrm{kJ}\).
+
+\textbf{3. For \(\mathrm{N_2(g) + 3H_2(g) \to 2NH_3(g)}\), find \(\Delta n_g\) and relate \(\Delta H\) to
+\(\Delta U\).} Gas moles: \(2 - 4 = -2\), so \(\Delta n_g = -2\) and \(\Delta H = \Delta U - 2RT\);
+\(\Delta H\) is \emph{less} than \(\Delta U\) because the system contracts and the surroundings do work on
+it.
+
+\textbf{4. Why is \(\Delta_f H^\circ\) of \(\mathrm{O_2(g)}\) zero?} It is an element in its standard
+reference state, the baseline from which formation enthalpies are measured.
+
+\textbf{5. Predict the sign of \(\Delta S\) for \(\mathrm{2H_2O(l) \to 2H_2(g) + O_2(g)}\).} Liquid converts
+to three moles of gas, a large increase in dispersal, so \(\Delta S > 0\).
+
+\textbf{6. A reaction has \(\Delta H = +30\ \mathrm{kJ\,mol^{-1}}\) and
+\(\Delta S = +100\ \mathrm{J\,K^{-1}\,mol^{-1}}\). Is it spontaneous at \(298\ \mathrm{K}\)?}
+\(\Delta G = \Delta H - T\Delta S = 30000 - 298(100) = 30000 - 29800 = +200\ \mathrm{J\,mol^{-1}} > 0\):
+non-spontaneous at \(298\ \mathrm{K}\), but it becomes spontaneous just above
+\(T = 30000/100 = 300\ \mathrm{K}\).
+
+\textbf{7. Use Hess's law:} given \(\mathrm{C + O_2 \to CO_2}\) (\(-393\)) and
+\(\mathrm{CO + \tfrac12 O_2 \to CO_2}\) (\(-283\)), find \(\Delta H\) for
+\(\mathrm{C + \tfrac12 O_2 \to CO}\). As in Section 22,
+\(\Delta H = -393 - (-283) = -110\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{8. Why does \(C_p > C_V\)?} At constant pressure some absorbed heat is spent on expansion work, so
+more heat is needed for the same temperature rise; the difference is \(R\) per mole for an ideal gas.
+
+\textbf{9. Classify the dissolution of \(\mathrm{NH_4NO_3}\) (which cools the water) by sign of
+\(\Delta H\).} The water cools, so heat is absorbed by the system: \(\Delta H > 0\), endothermic --- yet it
+is spontaneous because the entropy of dissolution is strongly positive.
+
+\textbf{10. If \(\Delta G^\circ = -RT\ln K\) and \(\Delta G^\circ < 0\), what does that imply for \(K\)?}
+\(\ln K > 0\), so \(K > 1\): products are favoured at equilibrium.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Summary}\label{sec:thermo-summary}
+% TODO(upgrade): write the summary
+
+\section{Problem Types}\label{sec:thermo-problem-types}
+
+\subsection*{Foundations: Systems, States, and Functions}
+
+\begin{archetype}{State functions, path functions, and property types}\label{arch:thermo-1}
+
+\method State functions (\(U,H,S,G,T,P,V\)) depend only on the endpoints; around any closed loop their
+change is zero. Heat \(q\) and work \(w\) are path functions. An \emph{intensive} property is independent of
+amount (\(T,P,\) density, molar quantities, concentration, \(E^\circ\)); an \emph{extensive} one scales with
+it (\(V,U,H,S,G,\) mass, moles).
+
+\prob{JEE Main}\label{prob:thermo-1-1} A system goes \(A\to B\) (reversible) and returns \(B\to A\)
+(irreversible). Net \(\Delta U\)? \sol Zero --- \(U\) is a state function, so any complete cycle gives
+\(\Delta U = 0\), regardless of path.
+
+\prob{JEE Main}\label{prob:thermo-1-2} How many of these are intensive: volume, molar heat capacity,
+molarity, \(E^\circ_{\text{cell}}\), Gibbs energy change, molar mass, mole? \sol Intensive: molar heat
+capacity, molarity, \(E^\circ_{\text{cell}}\), molar mass --- \textbf{4}. (Volume, \(\Delta G\), and mole
+are extensive.)
+
+\end{archetype}

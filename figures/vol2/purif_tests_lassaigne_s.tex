@@ -1,0 +1,15 @@
+% fig:purif-tests-lassaigne-s: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\scriptsize,node distance=3mm]
+\tikzset{t/.style={draw=hlblue,fill=hlbluebg,rounded corners=2pt,text width=33mm,align=center,minimum height=13mm},
+         r/.style={draw=#1,fill=#1bg,rounded corners=2pt,text width=33mm,align=center,minimum height=11mm}}
+\node[draw=hlgrey,fill=hlgreybg,rounded corners,text width=60mm,align=center] (ex) at (5.6,1.6) {sodium fusion extract (alkaline): \ce{NaCN}, \ce{Na2S}, \ce{NaSCN}, \ce{NaX}};
+\node[t] (n) at (0,0) {\textbf{N}: boil with \ce{FeSO4}, add \ce{FeCl3}/acidify with \ce{H2SO4}};
+\node[t] (s) at (3.75,0) {\textbf{S}: add sodium nitroprusside, or \ce{(CH3COO)2Pb} with acetic acid};
+\node[t] (ns) at (7.5,0) {\textbf{N + S}: add \ce{FeCl3}};
+\node[t] (x) at (11.25,0) {\textbf{X}: boil with \ce{HNO3}, then add \ce{AgNO3}};
+\node[r=hlblue,below=of n] {Prussian blue\\\ce{Fe4[Fe(CN)6]3}};
+\node[r=hlvio,below=of s] {violet \ce{[Fe(CN)5NOS]^{4-}}\\or black \ce{PbS}};
+\node[r=hlred,below=of ns] {blood-red\\\ce{[Fe(SCN)]^{2+}}};
+\node[r=hlamb,below=of x] {AgCl white (dissolves in \ce{NH3}); AgBr pale yellow; AgI yellow};
+\foreach \a in {n,s,ns,x}{\draw[->,thick,ink!50] (ex.south)--(\a.north);}
+\end{tikzpicture}

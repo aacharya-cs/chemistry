@@ -1,0 +1,15 @@
+% fig:bond-electron-domain-geometries: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,font=\footnotesize]
+ \foreach \cx/\cy/\name/\sn/\ang/\angs in {%
+   0/0/{Linear}/{2}/{$180^\circ$}/{90,270},
+   4.2/0/{Trigonal planar}/{3}/{$120^\circ$}/{90,210,330},
+   8.4/0/{Tetrahedral}/{4}/{$109.5^\circ$}/{90,180,270,0},
+   0/-4/{Trig.\ bipyramidal}/{5}/{$120^\circ,90^\circ$}/{90,162,234,306,18},
+   4.2/-4/{Octahedral}/{6}/{$90^\circ$}/{90,150,210,270,330,30},
+   8.4/-4/{Pentag.\ bipyramidal}/{7}/{$72^\circ,90^\circ$}/{90,141.4,192.9,244.3,295.7,347.1,38.6}}{
+   \foreach \a in \angs { \draw[hlblue,thick] (\cx,\cy)--++(\a:0.85) node[circle,fill=hlblue,inner sep=1.1pt]{}; }
+   \node[circle,draw=ink,fill=hlblue!15,inner sep=1pt,minimum size=4.4mm] at (\cx,\cy){A};
+   \node[ink,font=\scriptsize] at (\cx,\cy+1.35){\textbf{SN \sn}};
+   \node[ink,align=center,font=\scriptsize] at (\cx,\cy-1.55){\name\\ \ang};
+ }
+\end{tikzpicture}

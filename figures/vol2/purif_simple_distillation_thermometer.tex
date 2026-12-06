@@ -1,0 +1,26 @@
+% fig:purif-simple-distillation-thermometer: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[thick,font=\scriptsize]
+% heater
+\draw[fill=hlred!20] (-0.9,-1.55) rectangle (0.9,-1.3); \node at (0,-1.75){heat};
+% flask
+\draw[fill=hlblue!8] (0,-0.25) circle (0.95);
+\fill[hlblue!25] (-0.86,-0.55) arc (200:340:0.92) -- cycle;
+\draw (-0.18,0.68)--(-0.18,1.5) (0.18,0.68)--(0.18,1.5);
+% thermometer
+\draw[ink!70,line width=0.6pt] (0,2.6)--(0,1.25); \fill[hlred] (0,1.2) circle(0.06); \node[anchor=west] at (0.08,2.5){thermometer};
+% side arm and condenser
+\draw (0.18,1.35)--(1.0,1.05);
+\begin{scope}[rotate around={-22:(1.0,1.05)}]
+\draw[fill=hltealbg] (1.0,0.85) rectangle (4.6,1.25);
+\draw (0.9,1.05)--(4.9,1.05);
+\draw[->,hlblue] (4.2,0.6)--(4.2,0.85); \draw[->,hlblue] (1.45,1.25)--(1.45,1.55);
+\node[text=hlblue,anchor=north] at (4.2,0.6){water in};
+\node[text=hlblue,anchor=south] at (1.45,1.55){water out};
+\node at (2.8,1.42){condenser};
+\end{scope}
+% receiver
+\draw[fill=hlblue!8] (4.85,-0.75) -- (4.7,-1.45) -- (5.6,-1.45) -- (5.45,-0.75) -- (5.4,-0.2) -- (4.9,-0.2) -- cycle;
+\fill[hlblue!30] (4.75,-1.42) rectangle (5.55,-1.15);
+\node[anchor=west] at (5.65,-1.0){distillate};
+\node[anchor=east] at (-1.05,0){mixture};
+\end{tikzpicture}

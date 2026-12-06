@@ -1,0 +1,20 @@
+% fig:atom-energy-levels-hydrogen: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,scale=1.0]
+ % y positions for n=1..5,inf using y=En*0.25+3.4
+ \def\lv{{0,2.55,3.02,3.19,3.27,3.40}}
+ \foreach \n/\y/\e in {1/0/{-13.6},2/2.55/{-3.40},3/3.02/{-1.51},4/3.19/{-0.85},5/3.27/{-0.54}}{
+   \draw[ink,thick] (0,\y)--(5,\y);
+   \node[right,font=\footnotesize] at (5,\y){$n=\n$};
+   \node[left,font=\scriptsize,gray] at (0,\y){\e};}
+ \draw[ink,thick,dashed] (0,3.40)--(5,3.40); \node[right,font=\footnotesize] at (5,3.40){$n=\infty$ (0 eV)};
+ % Lyman (to n=1)
+ \draw[->,hlblue] (0.7,2.55)--(0.7,0); \draw[->,hlblue] (1.1,3.02)--(1.1,0);
+ \node[hlblue,font=\scriptsize] at (0.9,-0.3){Lyman};
+ % Balmer (to n=2)
+ \draw[->,hlred] (2.3,3.02)--(2.3,2.55); \draw[->,hlred] (2.7,3.19)--(2.7,2.55);
+ \node[hlred,font=\scriptsize] at (2.5,1.9){Balmer};
+ % Paschen (to n=3)
+ \draw[->,hlgreen] (3.8,3.19)--(3.8,3.02);
+ \node[hlgreen,font=\scriptsize] at (3.8,2.7){Paschen};
+ \node[left,font=\footnotesize] at (-0.7,1.7){energy};
+\end{tikzpicture}

@@ -1,0 +1,19 @@
+% fig:atom-number-orbitals-per: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,font=\footnotesize]
+ \shade[ball color=hlblue!35] (0,0) circle(0.5);
+ \draw[hlblue,dashed] (0,0) circle(0.6);
+ \node[below,align=center,font=\scriptsize] at (0,-0.95){$s$: $l=0$\\1 orbital, 0 angular nodes};
+ \begin{scope}[shift={(3.0,0)}]
+   \fill[hlred!55] (0,0.5) ellipse[x radius=0.28,y radius=0.5];
+   \fill[hlred!25] (0,-0.5) ellipse[x radius=0.28,y radius=0.5];
+   \node[font=\scriptsize] at (0,0.5){$+$}; \node[font=\scriptsize] at (0,-0.5){$-$};
+   \draw[ink,dotted] (-0.75,0)--(0.75,0);
+   \node[below,align=center,font=\scriptsize] at (0,-1.05){$p$: $l=1$\\3 orbitals, 1 angular node};
+ \end{scope}
+ \begin{scope}[shift={(6.0,0)}]
+   \foreach \a in {45,135,225,315}{\fill[hlgreen!50] (\a:0.12) ellipse[x radius=0.24,y radius=0.55,rotate=\a+90];}
+   \node[font=\scriptsize] at (48:0.8){$+$}; \node[font=\scriptsize] at (132:0.8){$-$};
+   \node[font=\scriptsize] at (228:0.8){$+$}; \node[font=\scriptsize] at (312:0.8){$-$};
+   \node[below,align=center,font=\scriptsize] at (0,-1.05){$d$: $l=2$\\5 orbitals, 2 angular nodes};
+ \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+% fig:elec-effect-chlorine-1: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+\foreach \x/\l/\c/\d in {0/C4/40/{\scriptsize$\delta\delta\delta\delta+$},1.7/C3/55/{\scriptsize$\delta\delta\delta+$},3.4/C2/72/{\scriptsize$\delta\delta+$},5.1/C1/90/{$\delta+$}}{
+  \node[circle,draw=hlblue,fill=hlblue!\c!white,text=white,minimum size=9mm,font=\small\bfseries] at (\x,0){\l};
+  \node[above=5mm,text=hlblue] at (\x,0){\d};}
+\node[circle,draw=hlred,fill=hlred,text=white,minimum size=10mm,font=\small\bfseries] at (6.8,0){Cl};
+\node[above=5mm,text=hlred] at (6.8,0){$\delta-$};
+\foreach \a/\b in {0/1.7,1.7/3.4,3.4/5.1,5.1/6.8}{\draw[-{Stealth[length=6pt]},very thick,hlred!70] (\a+0.48,0)--(\b-0.5,0);}
+\draw[<-,thick,ink!50] (0,-0.85)--(5.1,-0.85) node[midway,below,font=\scriptsize]{effect fades rapidly with distance};
+\end{tikzpicture}

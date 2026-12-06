@@ -1,0 +1,11 @@
+% fig:hydro-propagation-steps-form: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\node[draw=hlred,fill=hlredbg,circle,minimum size=13mm] (cl) at (0,1.4) {\ce{Cl^.}};
+\node[draw=hlblue,fill=hlbluebg,circle,minimum size=13mm] (me) at (0,-1.4) {\ce{^.CH3}};
+\draw[->,very thick,hlamb] (cl.east) to[out=-20,in=20] node[right,align=left]{+ \ce{CH4}\\$\to$ HCl out} (me.east);
+\draw[->,very thick,hlamb] (me.west) to[out=160,in=200] node[left,align=right]{+ \ce{Cl2}\\$\to$ \ce{CH3Cl} out} (cl.west);
+\node[draw=hlgrey,fill=hlgreybg,rounded corners,align=center] at (4.6,1.4) {initiation:\\\ce{Cl2 ->[h\nu] 2Cl^.}};
+\draw[->,thick,ink!50] (3.5,1.4)--(cl.east|-0,1.75);
+\node[draw=hlgrey,fill=hlgreybg,rounded corners,align=center] at (4.6,-1.4) {termination:\\two radicals combine};
+\node[align=center,text=hlgrey,font=\scriptsize] at (0,0){chain\\cycle};
+\end{tikzpicture}

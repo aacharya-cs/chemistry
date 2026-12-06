@@ -1,0 +1,10 @@
+% fig:periodic-shielding-effective-nuclear: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth]
+ \draw[gray] (0,0) circle (1.1); \draw[gray] (0,0) circle (2.1);
+ \node[circle,fill=hlred,inner sep=1.5pt,font=\footnotesize,text=white] at (0,0) {$+Z$};
+ \foreach \a in {30,150,270}{\fill[hlblue] (\a:1.1) circle (2.4pt);}
+ \fill[hlblue] (10:2.1) circle (2.4pt);
+ \node[hlblue,font=\footnotesize,right] at (10:2.1) {outer $e^-$};
+ \draw[->,hlamb,thick] (10:2.0)--(10:1.25) node[midway,above,font=\scriptsize,hlamb]{net pull $Z_{\text{eff}}$};
+ \node[font=\footnotesize,align=center] at (0,-2.7){inner electrons \textbf{shield} the outer one:\ \ $Z_{\text{eff}}=Z-\sigma$};
+\end{tikzpicture}

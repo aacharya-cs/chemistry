@@ -1,0 +1,13 @@
+% fig:isomer-potential-energy-butane: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=12cm,height=6cm,xmin=0,xmax=360,ymin=-2,ymax=24,xtick={0,60,120,180,240,300,360},
+  xlabel={dihedral angle between the two CH$_3$ groups / degrees},ylabel={energy / kJ mol$^{-1}$},grid=major,grid style={ink!10}]
+\addplot[hlblue,very thick,samples=181,domain=0:360]{9.767+2.267*cos(x)-0.267*cos(2*x)+7.233*cos(3*x)};
+\node[font=\scriptsize,anchor=south] at (axis cs:0,19.2){fully eclipsed};
+\node[font=\scriptsize,anchor=south] at (axis cs:120,16.3){eclipsed};
+\node[font=\scriptsize,anchor=north] at (axis cs:62,3.4){gauche};
+\node[font=\scriptsize,anchor=north,text=hlgreen] at (axis cs:180,-0.2){anti};
+\node[font=\scriptsize,anchor=north] at (axis cs:298,3.4){gauche};
+\draw[<->,hlred,thick] (axis cs:180,0)--(axis cs:180,19) node[midway,right,font=\scriptsize]{19 kJ mol$^{-1}$};
+\end{axis}
+\end{tikzpicture}

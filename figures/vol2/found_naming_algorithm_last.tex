@@ -1,0 +1,11 @@
+% fig:found-naming-algorithm-last: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize,node distance=4mm]
+\tikzset{st/.style={draw=hlblue,fill=hlbluebg,rounded corners=2pt,text width=26mm,minimum height=11mm,align=center}}
+\node[st] (1) {1. find the\\principal group\\(seniority table)};
+\node[st,right=of 1] (2) {2. choose the chain:\\contains it, max\\multiple bonds, longest};
+\node[st,right=of 2] (3) {3. number: principal\\group, then multiple\\bonds, then prefixes};
+\node[st,right=of 3] (4) {4. name prefixes,\\alphabetise (ignore\\di-, tri-, sec-, tert-)};
+\node[st,below=7mm of 4,draw=hlred,fill=hlredbg] (5) {5. assemble:\\prefixes + root +\\-ane/-ene/-yne + suffix};
+\node[st,left=of 5,draw=hlgreen,fill=hlgreenbg] (6) {check: draw the\\structure back from\\your name};
+\foreach \a/\b in {1/2,2/3,3/4,4/5,5/6}{\draw[->,thick] (\a)--(\b);}
+\end{tikzpicture}

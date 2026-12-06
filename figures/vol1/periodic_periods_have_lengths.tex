@@ -1,0 +1,9 @@
+% fig:periodic-periods-have-lengths: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=0.5cm,>=Stealth,font=\footnotesize]
+ \foreach \p/\len/\c/\sub in {1/2/hlblue/{$s$},2/8/hlred/{$s\,p$},3/8/hlred/{$s\,p$},4/18/hlgreen/{$s\,p\,d$},5/18/hlgreen/{$s\,p\,d$},6/32/hlamb/{$s\,p\,d\,f$}}{
+   \fill[\c!65] (0,-\p) rectangle (\len/4.5,-\p+0.72);
+   \node[left,font=\scriptsize] at (-0.1,-\p+0.36){period \p};
+   \node[right,font=\scriptsize] at (\len/4.5+0.12,-\p+0.36){\len\ elements \ (\sub)};
+ }
+ \node[ink,font=\scriptsize,anchor=west] at (0,-7.35){period length \(=\) capacity of the subshells being filled: \(2,8,8,18,18,32\)};
+\end{tikzpicture}

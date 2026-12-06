@@ -1,0 +1,12 @@
+% fig:poly-vulcanisation-disulphide-bridges: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize]
+\begin{scope}
+\foreach \y/\c in {0/hlblue,0.7/hlteal,1.4/hlgreen}{\draw[\c,very thick] plot[smooth,domain=0:4,samples=40] (\x,{\y+0.18*sin(deg(3*\x+\y*4))});}
+\node at (2,-0.6){raw rubber: chains slide past one another};
+\end{scope}
+\begin{scope}[xshift=5.6cm]
+\foreach \y/\c in {0/hlblue,0.7/hlteal,1.4/hlgreen}{\draw[\c,very thick] plot[smooth,domain=0:4,samples=40] (\x,{\y+0.18*sin(deg(3*\x+\y*4))});}
+\foreach \x/\a/\b in {0.7/0/0.7,1.9/0.7/1.4,2.6/0/0.7,3.4/0.7/1.4}{\draw[hlamb,thick] (\x,\a+0.1)--(\x,\b-0.1); \node[fill=white,inner sep=0.3pt,text=hlamb,font=\tiny] at (\x,{(\a+\b)/2}){S--S};}
+\node at (2,-0.6){vulcanised: --S--S-- cross-links};
+\end{scope}
+\end{tikzpicture}

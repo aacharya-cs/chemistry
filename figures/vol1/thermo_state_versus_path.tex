@@ -1,0 +1,14 @@
+% fig:thermo-state-versus-path: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=8.5cm,height=5.4cm,xlabel={$V$},ylabel={$P$},xmin=0,xmax=10,ymin=0,ymax=10,xtick=\empty,ytick=\empty]
+\addplot[hlblue,very thick,->] coordinates {(2,8)(2,2)}; \addplot[hlblue,very thick,->] coordinates {(2,2)(8,2)};
+\addplot[hlred,very thick,->,domain=2:8,samples=40]{16/x};
+\addplot[only marks,mark=*,mark size=2.2pt,ink] coordinates {(2,8)(8,2)};
+\addplot[draw=none,fill=hlblue!12] coordinates {(2,0)(2,2)(8,2)(8,0)} -- cycle;
+\node[anchor=south east,font=\footnotesize] at (axis cs:2,8){A};
+\node[anchor=north west,font=\footnotesize] at (axis cs:8,2){B};
+\node[text=hlred,font=\scriptsize,anchor=south west] at (axis cs:4.2,4.2){path 2};
+\node[text=hlblue,font=\scriptsize,anchor=north] at (axis cs:5,1.9){path 1};
+\node[font=\scriptsize,align=center] at (axis cs:6.4,7.5){$\Delta U$ the same for both\\$w$ = area under each path: different};
+\end{axis}
+\end{tikzpicture}

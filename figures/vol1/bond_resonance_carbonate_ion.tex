@@ -1,0 +1,16 @@
+% fig:bond-resonance-carbonate-ion: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\footnotesize]
+\def\carb#1{\begin{scope}[shift={(#1,0)}]\node (C) at (0,0){C}; \node (O1) at (90:0.95){O}; \node (O2) at (210:0.95){O}; \node (O3) at (330:0.95){O};
+\draw[thick] (C)--(O1); \draw[thick] (C)--(O2); \draw[thick] (C)--(O3);\end{scope}}
+\carb{0} \draw[thick] ($(0,0)+(-0.07,0.2)$)--($(0,0.95)+(-0.07,-0.2)$); \node[text=hlred,font=\scriptsize] at ($(210:0.95)+(-0.3,0)$){$-$}; \node[text=hlred,font=\scriptsize] at ($(330:0.95)+(0.3,0)$){$-$};
+\node at (1.65,0){$\leftrightarrow$};
+\carb{3.3} \draw[thick] ($(3.3,0)+(-0.25,-0.04)$)--($(3.3,0)+(210:0.95)+(0.15,0.15)$); \node[text=hlred,font=\scriptsize] at ($(3.3,0)+(90:0.95)+(0.3,0)$){$-$}; \node[text=hlred,font=\scriptsize] at ($(3.3,0)+(330:0.95)+(0.3,0)$){$-$};
+\node at (4.95,0){$\leftrightarrow$};
+\carb{6.6} \draw[thick] ($(6.6,0)+(0.25,-0.04)$)--($(6.6,0)+(330:0.95)+(-0.15,0.15)$); \node[text=hlred,font=\scriptsize] at ($(6.6,0)+(90:0.95)+(0.3,0)$){$-$}; \node[text=hlred,font=\scriptsize] at ($(6.6,0)+(210:0.95)+(-0.3,0)$){$-$};
+\node at (8.35,0){\large $\equiv$};
+\begin{scope}[shift={(10.0,0)}]
+\node (C) at (0,0){C}; \foreach \a in {90,210,330}{\node (O\a) at (\a:0.95){O}; \draw[thick] (C)--(O\a); \draw[thick,dashed] ($(0,0)!0.2!(\a:0.95)+(\a+90:0.08)$)--($(0,0)!0.78!(\a:0.95)+(\a+90:0.08)$); \node[text=hlred,font=\tiny] at (\a:1.35){$-\tfrac23$};}
+\end{scope}
+\node[font=\scriptsize] at (3.3,-1.35){three resonance structures (lone pairs omitted)};
+\node[font=\scriptsize,align=center] at (10.0,-1.45){hybrid: bond order $\tfrac43$};
+\end{tikzpicture}

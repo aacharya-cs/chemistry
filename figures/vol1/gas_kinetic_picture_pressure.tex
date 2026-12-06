@@ -1,0 +1,9 @@
+% fig:gas-kinetic-picture-pressure: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+\draw[ink,very thick] (0,0) rectangle (5,3.2); \fill[pattern=north east lines,pattern color=ink!40] (5,0) rectangle (5.25,3.2);
+\foreach \p/\a/\l in {(0.8,0.7)/35/0.5,(1.7,2.4)/-30/0.6,(2.6,1.2)/160/0.45,(1.2,1.7)/250/0.4,(3.2,2.6)/200/0.5,(3.8,0.6)/70/0.55,(2.1,0.5)/10/0.4,(0.6,2.7)/300/0.45}{\shade[ball color=hlblue!65] \p circle(0.14); \draw[->,hlblue] \p -- ++(\a:\l);}
+\shade[ball color=hlred!75] (4.55,1.6) circle(0.16);
+\draw[->,hlred,very thick] (3.6,1.85)--(4.4,1.85) node[midway,above,font=\scriptsize]{$+mu$};
+\draw[->,hlred,very thick] (4.4,1.35)--(3.6,1.35) node[midway,below,font=\scriptsize]{$-mu$};
+\node[align=left,anchor=west] at (5.6,1.6){momentum change\\per collision $=2mu$\\[3pt] pressure $=$ impulse\\per second per area};
+\end{tikzpicture}

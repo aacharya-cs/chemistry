@@ -1,0 +1,661 @@
+% Volume I, Chapter 8: States of Matter: Gases and Liquids
+% Converted from the Physical Chemistry source by tools/convert/md2tex.py
+\ncertchapter{8}{States of Matter: Gases and Liquids}\chlabel{ch:gases}
+
+\section{The Gas Laws and the Ideal Gas}\label{sec:gas-part-gas-laws-ideal}
+
+A gas fills its container, mixes completely with any other gas, and responds smoothly to pressure and
+temperature --- behaviour so regular that a \emph{single} equation captures it. This chapter derives that
+equation from the gas laws, explains it from the motion of molecules through kinetic theory, and then
+confronts the ways real gases deviate. It is retained in the JEE Advanced syllabus, and its ideal-gas
+equation has already served us throughout thermodynamics and equilibrium; here we finally justify it.
+
+\subsection{The gas laws}\label{sec:gas-gas-laws}
+
+Four experimental laws, each holding the other variables fixed, describe an ideal gas:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Boyle's law:} at constant \(T,n\), \(PV = \text{constant}\) (\(P\propto1/V\)).
+\item
+  \textbf{Charles's law:} at constant \(P,n\), \(V\propto T\) (absolute temperature).
+\item
+  \textbf{Gay-Lussac's law:} at constant \(V,n\), \(P\propto T\).
+\item
+  \textbf{Avogadro's law:} at constant \(T,P\), \(V\propto n\) --- equal volumes of gases contain equal
+  numbers of molecules.
+\end{itemize}
+
+Combining the first three gives the \textbf{combined gas law},
+\(\dfrac{P_1V_1}{T_1} = \dfrac{P_2V_2}{T_2}\).
+
+Each law is best remembered as a graph. Boyle's law gives a family of hyperbolas, one for each temperature
+--- but plot \(P\) against \(1/V\) and every one becomes a straight line through the origin, the form
+experimenters used to test the law:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{gas_boyle_s_law}
+\figcaption{fig:gas-boyle-s-law}{Boyle's law. At fixed temperature $PV$ is constant, giving hyperbolas that move outward as $T_1<T_2<T_3$; against $1/V$ the same data fall on straight lines of slope $nRT$.}
+\end{figure}
+
+Charles's law hides a deeper discovery. Measure the volume of a gas at several Celsius temperatures and
+extrapolate the straight line backwards: for \emph{every} gas, at every pressure, the line reaches zero
+volume at the same temperature, \(-273.15\,^\circ\mathrm{C}\). No real gas gets there (it liquefies first),
+but the common intercept is a temperature that cannot be beaten --- \textbf{absolute zero} --- and measuring
+from it defines the kelvin scale, \(T/\mathrm{K} = t/^\circ\mathrm{C} + 273.15\). Only on this scale is
+\(V\) proportional to \(T\).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{gas_charles_s_law}
+\figcaption{fig:gas-charles-s-law}{Charles's law and the discovery of absolute zero. Lines for different gas samples and pressures have different slopes, but all extrapolate to zero volume at $-273.15\,^\circ$C.}
+\end{figure}
+
+\subsection{The ideal gas equation}\label{sec:gas-ideal-gas-equation}
+
+Merging all four laws yields the \textbf{ideal gas equation}:
+
+\begin{keybox}{}
+
+\[
+PV = nRT
+\]
+
+\end{keybox}
+
+with the gas constant
+\(R = 0.0821\ \mathrm{L\,atm\,K^{-1}\,mol^{-1}} = 8.314\ \mathrm{J\,K^{-1}\,mol^{-1}} = 0.0831\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}}\).
+One rearrangement earns its keep constantly. You cannot put a gas on a balance pan, but you \emph{can}
+measure its density \(d = m/V\) --- and the ideal gas equation converts that density into a molar mass.
+Write \(n = m/M\) (mass over molar mass) and substitute: \[
+PV = \frac{m}{M}RT \qquad\Rightarrow\qquad P M = \frac{m}{V}RT = d\,RT,
+\] so \(M = dRT/P\). Weighing a flask of vapour is how the molar masses of countless volatile compounds were
+first pinned down.
+
+\subsection{Dalton's law of partial pressures}\label{sec:gas-dalton-s-law}
+
+In a mixture of non-reacting gases, each exerts the pressure it would alone, and these add:
+\(P_{\text{total}} = \sum_i P_i\). Each partial pressure is the total scaled by that gas's mole fraction,
+\(P_i = x_i P_{\text{total}}\) --- the basis of the \(K_p\) expressions of Chapter 6.
+
+\begin{figure}[htbp]
+\centering
+\figinput{gas_dalton_s_law}
+\figcaption{fig:gas-dalton-s-law}{Dalton's law. In the same container at the same temperature, each gas exerts the pressure it would exert alone, so the total is the sum; each partial pressure is the gas's mole fraction times the total.}
+\end{figure}
+
+\begin{beyondbox}{}
+
+Dalton's law is a matter of life and death for divers. At \(30\ \mathrm{m}\) depth a diver breathes air at
+about \(4\ \mathrm{atm}\), so the partial pressure of nitrogen is \(0.79\times4 \approx 3.2\ \mathrm{atm}\)
+--- enough to dissolve dangerous amounts of \(\mathrm{N_2}\) in the blood. Surface too fast and it bubbles
+out like an opened soda: decompression sickness, ``the bends.'' Deep-dive gas mixes replace nitrogen with
+helium precisely to manage partial pressures.
+
+\end{beyondbox}
+
+\section{Diffusion and the Kinetic Theory}\label{sec:gas-part-diffusion-kinetic-theory}
+
+\subsection{Graham's law of diffusion and effusion}\label{sec:gas-graham-s-law}
+
+Why does a burst of perfume cross a room while a heavier vapour lingers near the floor? At a given
+temperature all gases carry the \emph{same} average kinetic energy
+(Section~\ref{sec:gas-kinetic-molecular-theory} will justify this), so for two gases
+\(\tfrac12 M_1 u_1^2 = \tfrac12 M_2 u_2^2\), giving \(u_1/u_2 = \sqrt{M_2/M_1}\): the lighter gas must move
+faster to carry the same energy. Since the rate \(r\) at which a gas spreads (diffusion) or leaks through a
+pinhole (effusion) is proportional to its molecular speed, \textbf{Graham's law} follows at once: \[
+\frac{r_1}{r_2} = \sqrt{\frac{M_2}{M_1}}.
+\] This is no curiosity: gaseous effusion through porous barriers, exploiting the tiny \(\sqrt{352/349}\)
+speed advantage of \(^{235}\mathrm{UF_6}\) over \(^{238}\mathrm{UF_6}\), was the method used to enrich
+uranium --- repeated thousands of times.
+
+A classic demonstration makes Graham's law visible. Cotton plugs soaked in ammonia and in hydrochloric acid
+are placed at opposite ends of a glass tube; where the two gases meet, a white ring of ammonium chloride
+forms. Ammonia (\(M=17\)) diffuses \(\sqrt{36.5/17} = 1.47\) times faster than HCl (\(M=36.5\)), so the ring
+forms about \(59\%\) of the way along, much closer to the HCl end:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{gas_graham_s_law}
+\figcaption{fig:gas-graham-s-law}{Graham's law in a glass tube. The lighter ammonia molecules cover more distance in the same time, so ammonium chloride forms nearer the hydrochloric-acid end.}
+\end{figure}
+
+\subsection{Kinetic molecular theory}\label{sec:gas-kinetic-molecular-theory}
+
+Kinetic theory explains the laws from a few postulates: gas molecules are point masses in constant random
+motion, with negligible volume and no intermolecular forces, undergoing perfectly elastic collisions; their
+average kinetic energy is proportional to absolute temperature. From these follows the kinetic-gas equation
+\(PV = \tfrac13 mN\,\overline{u^2}\), where \(m\) is the mass of one molecule, \(N\) the number of
+molecules, and \(\overline{u^2}\) the mean of the squared molecular speeds. Comparing it with \(PV = nRT\)
+yields the central result that \textbf{average kinetic energy depends only on temperature}:
+
+\begin{ideabox}{}
+
+The average translational kinetic energy of a gas molecule is \(\tfrac32 kT\), where
+\(k = R/N_A = 1.38\times10^{-23}\ \mathrm{J\,K^{-1}}\) is the \textbf{Boltzmann constant} (the gas constant
+per molecule); per mole it is \(\tfrac32 RT\) --- independent of the gas's identity. Temperature \emph{is}
+molecular kinetic energy; two gases at the same \(T\) have the same mean molecular energy, though not the
+same speed.
+
+\end{ideabox}
+
+The origin of pressure in this model is mechanical. A molecule of mass \(m\) striking a wall head-on with
+speed \(u\) bounces back with speed \(u\), so its momentum changes by \(2mu\); the wall feels that impulse.
+Pressure is the total impulse per second per unit area from an enormous number of such collisions --- which
+is why it grows with both the number of molecules and how fast they move.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{gas_kinetic_picture_pressure}
+\figcaption{fig:gas-kinetic-picture-pressure}{The kinetic picture of pressure. Molecules move at random; each rebound from a wall reverses its momentum, and the sum of these impulses is the pressure the gas exerts.}
+\end{figure}
+
+\subsection{Molecular speeds}\label{sec:gas-molecular-speeds}
+
+The kinetic-gas equation hands us molecular speeds almost for free. For one mole (\(N = N_A\), and
+\(mN_A = M\), the molar mass), compare the two expressions for \(PV\): \[
+PV = \tfrac13 M\,\overline{u^2} \quad\text{and}\quad PV = RT
+\qquad\Longrightarrow\qquad \overline{u^2} = \frac{3RT}{M},
+\] and taking the square root gives the \textbf{root-mean-square speed} \(u_{\text{rms}} = \sqrt{3RT/M}\)
+--- for nitrogen at room temperature, about \(515\ \mathrm{m\,s^{-1}}\), faster than a passenger jet.
+Averaging over the full Maxwell--Boltzmann distribution in different ways yields two companions, all scaling
+as \(\sqrt{T/M}\) (with \(M\) in \(\mathrm{kg\,mol^{-1}}\) when \(R = 8.314\ \mathrm{J\,K^{-1}\,mol^{-1}}\)
+is used): \[
+u_{\text{rms}} = \sqrt{\frac{3RT}{M}},\quad u_{\text{avg}} = \sqrt{\frac{8RT}{\pi M}},\quad u_{\text{mp}} = \sqrt{\frac{2RT}{M}},
+\] in the fixed ratio \(u_{\text{mp}} : u_{\text{avg}} : u_{\text{rms}} = 1 : 1.128 : 1.224\). The full
+spread of speeds is the \textbf{Maxwell--Boltzmann distribution}, which broadens and shifts to higher speeds
+as temperature rises.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{gas_maxwell_boltzmann_distribution}
+\figcaption{fig:gas-maxwell-boltzmann-distribution}{The Maxwell--Boltzmann distribution of molecular speeds at two temperatures. Raising the temperature ($T_2 > T_1$) broadens the curve and shifts the most-probable speed to the right; the peak falls because the total area (the whole population) is fixed.}
+\end{figure}
+
+\section{Real Gases}\label{sec:gas-part-real-gases}
+
+\subsection{Real gases and the compressibility factor}\label{sec:gas-real-gases-compressibility}
+
+Real gases obey \(PV = nRT\) only at low pressure and high temperature. The deviation is measured by the
+\textbf{compressibility factor} \(Z = \dfrac{PV}{nRT}\): \(Z=1\) is ideal, \(Z<1\) means attractive forces
+dominate (the gas is more compressible than ideal), and \(Z>1\) means molecular volume and repulsion
+dominate. \textbf{Van der Waals} corrected the ideal equation for both effects:
+
+\begin{keybox}{}
+
+\[
+\left(P + \frac{an^2}{V^2}\right)(V - nb) = nRT
+\]
+
+\end{keybox}
+
+The two corrections repair the two false postulates of kinetic theory, and their signs tell the story. Real
+molecules attract one another, so a molecule about to strike the wall is tugged \emph{backward} by the bulk
+of the gas: the measured pressure \(P\) is \emph{less} than the ideal pressure, and the deficit grows as the
+square of the crowding (each of the \(\sim n/V\) pairs contributes), hence the \emph{added} term
+\(an^2/V^2\). Real molecules also occupy space, so the volume actually available for flight is not \(V\) but
+\(V\) minus the molecules' own excluded volume, hence the \emph{subtracted} \(nb\). Thus \(a\) measures
+intermolecular attraction (large for easily liquefied gases like \(\mathrm{NH_3}\), small for
+\(\mathrm{He}\)) and \(b\) the molecular size.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{gas_compressibility_factor_versus}
+\figcaption{fig:gas-compressibility-factor-versus}{Compressibility factor $Z$ versus pressure. Gases such as $\mathrm{N_2}$ dip below $Z=1$ (attraction dominates) before rising above it at high pressure (molecular size dominates); $\mathrm{H_2}$ and $\mathrm{He}$, with weak attraction, rise above $1$ from the start.}
+\end{figure}
+
+\subsection{Critical constants and the Boyle temperature}\label{sec:gas-critical-constants-boyle}
+
+Every gas has a \textbf{critical temperature} \(T_c\) above which no pressure can liquefy it. The critical
+constants follow from the van der Waals constants: \(T_c = \dfrac{8a}{27Rb}\), \(P_c = \dfrac{a}{27b^2}\),
+\(V_c = 3b\), giving the universal ratio \(Z_c = \dfrac{P_cV_c}{RT_c} = \dfrac{3}{8} = 0.375\). The
+\textbf{Boyle temperature} \(T_B = \dfrac{a}{Rb}\) is where attraction and size effects cancel and a real
+gas behaves ideally over a wide pressure range.
+
+What the critical temperature \emph{means} is clearest in the experiment that discovered it. Thomas Andrews
+(1869) compressed carbon dioxide at a series of fixed temperatures. Above \(31\,^\circ\mathrm{C}\) the
+pressure rose smoothly as the volume fell, like a gas. Below it, the curve went flat: compressing further
+did not raise the pressure, because the gas was condensing into liquid, and the flat stretch spans the
+region where liquid and vapour coexist. As the temperature is raised the flat stretch shortens, and at
+\(T_c\) it shrinks to a single point --- the \textbf{critical point}, where liquid and vapour become
+indistinguishable. The van der Waals equation reproduces this whole picture; the figure is drawn directly
+from it.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{gas_isotherms_real_gas}
+\figcaption{fig:gas-isotherms-real-gas}{Isotherms of a real gas (van der Waals, in reduced units). Below $T_c$ the horizontal plateau is condensation at constant pressure inside the shaded two-phase region; at $T_c$ the plateau shrinks to the critical point; above $T_c$ no compression produces a liquid.}
+\end{figure}
+
+\section{The Liquid State}\label{sec:gas-part-liquid-state}
+
+\subsection{The liquid state}\label{sec:gas-liquid-state}
+
+When attraction wins, molecules condense to a liquid. Three properties recur in problems: \textbf{vapour
+pressure} (the pressure of vapour in equilibrium with its liquid, rising with temperature; a liquid boils
+when its vapour pressure equals the external pressure --- which is why a pressure cooker, by raising the
+external pressure, pushes water's boiling point to about \(120\,^\circ\mathrm{C}\) and cooks food faster,
+and why tea brewed at high altitude is disappointingly weak); \textbf{surface tension} (the energy needed to
+increase surface area, which pulls drops spherical and drives capillary rise, falling with temperature); and
+\textbf{viscosity} (resistance to flow, arising from intermolecular attraction and falling with
+temperature). All three trace back to the same intermolecular forces the van der Waals \(a\) tries to
+capture.
+
+Vapour pressure rises steeply with temperature because the fraction of molecules energetic enough to escape
+the liquid grows rapidly (the high-speed tail of the Maxwell distribution). A liquid boils when its curve
+crosses the external pressure, so the \textbf{normal boiling point} is simply where the curve reaches 760
+mmHg --- and liquids with weaker intermolecular forces reach it at lower temperatures:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{gas_vapour_pressure_versus}
+\figcaption{fig:gas-vapour-pressure-versus}{Vapour pressure versus temperature for three liquids (from the Antoine equation). Each normal boiling point (34.6, 78.3 and 100.0\,$^\circ$C) is where its curve meets 1 atm; water, with the strongest hydrogen bonding, boils last.}
+\end{figure}
+
+\begin{connection}
+
+One equation, \(PV = nRT\), unifies the gas laws; one idea, that temperature is average kinetic energy,
+explains it; and one correction, van der Waals, repairs it where real molecules have size and attraction.
+The very forces that make \(Z\) dip below one at high pressure are the forces that, taken further, produce
+the liquid state --- so the two halves of this chapter are the same physics at different densities.
+
+\end{connection}
+
+\section{Summary}\label{sec:gas-summary}
+% TODO(upgrade): write the summary
+
+\section{Problem Types}\label{sec:gas-problem-types}
+
+\subsection*{The Gas Laws and the Ideal Gas}
+
+\begin{archetype}{The gas laws}\label{arch:gas-1}
+
+\method Hold the stated quantities fixed and use the matching law: Boyle (\(PV\) const), Charles (\(V/T\)
+const), Gay-Lussac (\(P/T\) const), or the combined \(P_1V_1/T_1 = P_2V_2/T_2\). Temperatures must be in
+kelvin.
+
+\prob{NEET}\label{prob:gas-1-1} A gas occupies \(2\ \mathrm{L}\) at \(1\ \mathrm{atm}\). Its volume at
+\(2\ \mathrm{atm}\) (constant \(T\))? \sol \(V_2 = P_1V_1/P_2 = (1)(2)/2 = 1\ \mathrm{L}\).
+
+\prob{JEE Main}\label{prob:gas-1-2} A gas at \(273\ \mathrm{K}\) fills \(300\ \mathrm{mL}\). Its volume at
+\(546\ \mathrm{K}\) (constant \(P\))? \sol \(V_2 = V_1 T_2/T_1 = 300(546/273) = 600\ \mathrm{mL}\).
+
+\prob{JEE}\label{prob:gas-1-3} \(2\ \mathrm{L}\) at \(300\ \mathrm{K}\), \(1\ \mathrm{atm}\) is taken to
+\(600\ \mathrm{K}\), \(2\ \mathrm{atm}\). New volume? \sol
+\(V_2 = V_1\dfrac{P_1}{P_2}\dfrac{T_2}{T_1} = 2\cdot\tfrac12\cdot2 = 2\ \mathrm{L}\).
+
+\prob{NEET}\label{prob:gas-1-4} A rigid vessel at \(1\ \mathrm{atm}\), \(300\ \mathrm{K}\) is heated to
+\(600\ \mathrm{K}\). New pressure? \sol \(P_2 = P_1 T_2/T_1 = 1(600/300) = 2\ \mathrm{atm}\).
+
+\prob{JEE Main}\label{prob:gas-1-5} At constant \(T\), by what factor does volume change if pressure
+triples? \sol \(V\propto1/P\), so it falls to \(1/3\).
+
+\end{archetype}
+
+\begin{archetype}{The ideal gas equation}\label{arch:gas-2}
+
+\method Use \(PV = nRT\) directly, solving for the unknown; match \(R\) to the pressure unit.
+
+\prob{NEET}\label{prob:gas-2-1} Moles of gas in \(22.4\ \mathrm{L}\) at \(273\ \mathrm{K}\),
+\(1\ \mathrm{atm}\)? \sol \(n = PV/RT = (1)(22.4)/(0.0821\times273) = 1.0\ \mathrm{mol}\).
+
+\prob{JEE Main}\label{prob:gas-2-2} Pressure of \(0.5\ \mathrm{mol}\) of gas in \(2\ \mathrm{L}\) at
+\(300\ \mathrm{K}\)? \sol \(P = nRT/V = 0.5(0.0821)(300)/2 = 6.16\ \mathrm{atm}\).
+
+\prob{JEE}\label{prob:gas-2-3} Volume of \(2\ \mathrm{mol}\) of gas at \(1\ \mathrm{atm}\),
+\(273\ \mathrm{K}\)? \sol \(V = nRT/P = 2(0.0821)(273) = 44.8\ \mathrm{L}\).
+
+\prob{NEET}\label{prob:gas-2-4} Temperature at which \(1\ \mathrm{mol}\) fills \(24.6\ \mathrm{L}\) at
+\(1\ \mathrm{atm}\)? \sol \(T = PV/nR = 24.6/0.0821 = 300\ \mathrm{K}\).
+
+\prob{JEE}\label{prob:gas-2-5} If \(T\) (in K) doubles and \(P\) halves, the volume of a fixed amount of gas
+changes by what factor? \sol \(V\propto T/P\), so it increases fourfold.
+
+\end{archetype}
+
+\begin{archetype}{Gas density and molar mass}\label{arch:gas-3}
+
+\method From \(PM = dRT\): \(M = dRT/P\) and \(d = PM/RT\). Vapour density (relative to \(\mathrm{H_2}\))
+gives \(M = 2\times\text{VD}\).
+
+\prob{JEE Main}\label{prob:gas-3-1} Molar mass of a gas of density \(1.96\ \mathrm{g\,L^{-1}}\) at
+\(273\ \mathrm{K}\), \(1\ \mathrm{atm}\)? \sol \(M = dRT/P = 1.96(0.0821)(273) = 44\) (\(\mathrm{CO_2}\)).
+
+\prob{NEET}\label{prob:gas-3-2} Density of \(\mathrm{CO_2}\) (\(M=44\)) at \(300\ \mathrm{K}\),
+\(1\ \mathrm{atm}\)? \sol \(d = PM/RT = (1)(44)/(0.0821\times300) = 1.79\ \mathrm{g\,L^{-1}}\).
+
+\prob{JEE}\label{prob:gas-3-3} A gas of density \(0.717\ \mathrm{g\,L^{-1}}\) at \(273\ \mathrm{K}\),
+\(1\ \mathrm{atm}\). Identify it. \sol \(M = 0.717(0.0821)(273) = 16.1\) (methane).
+
+\prob{NEET}\label{prob:gas-3-4} Vapour density of a gas is \(22\). Molar mass? \sol \(M = 2\times22 = 44\).
+
+\prob{JEE}\label{prob:gas-3-5} Two flasks of equal volume at the same \(T,P\) hold \(\mathrm{H_2}\) and
+\(\mathrm{O_2}\). Ratio of their masses? \sol Equal moles, so mass ratio \(= M\)-ratio \(= 2:32 = 1:16\).
+
+\end{archetype}
+
+\begin{archetype}{Dalton's law of partial pressures}\label{arch:gas-4}
+
+\method \(P_i = x_i P_{\text{total}}\) and \(P_{\text{total}} = \sum P_i\). For a gas collected over water,
+subtract the water vapour pressure.
+
+\prob{NEET}\label{prob:gas-4-1} A mixture of \(2\ \mathrm{mol}\) \(\mathrm{N_2}\) and \(3\ \mathrm{mol}\)
+\(\mathrm{O_2}\) has total pressure \(5\ \mathrm{atm}\). Partial pressure of \(\mathrm{O_2}\)? \sol
+\(x_{\mathrm{O_2}} = 3/5\); \(P = \tfrac35(5) = 3\ \mathrm{atm}\).
+
+\prob{JEE Main}\label{prob:gas-4-2} \(4\ \mathrm{g}\) \(\mathrm{H_2}\) and \(16\ \mathrm{g}\)
+\(\mathrm{O_2}\) exert a total pressure of \(3\ \mathrm{atm}\). Partial pressure of \(\mathrm{H_2}\)? \sol
+Moles \(2\) and \(0.5\); \(x_{\mathrm{H_2}} = 2/2.5 = 0.8\); \(P = 2.4\ \mathrm{atm}\).
+
+\prob{JEE}\label{prob:gas-4-3} A gas is collected over water at a total pressure of \(760\ \mathrm{mmHg}\);
+the water vapour pressure is \(24\ \mathrm{mmHg}\). Pressure of the dry gas? \sol
+\(760 - 24 = 736\ \mathrm{mmHg}\).
+
+\prob{NEET}\label{prob:gas-4-4} In a mixture, \(\mathrm{N_2}\) has partial pressure \(0.6\ \mathrm{atm}\)
+out of \(2\ \mathrm{atm}\) total. Its mole fraction? \sol \(x = 0.6/2 = 0.3\).
+
+\prob{JEE}\label{prob:gas-4-5} A vessel holds \(0.25\ \mathrm{mol}\) A and \(0.75\ \mathrm{mol}\) B at a
+total pressure of \(4\ \mathrm{atm}\). Partial pressure of A? \sol \(x_A = 0.25\);
+\(P_A = 0.25(4) = 1\ \mathrm{atm}\).
+
+\end{archetype}
+
+\begin{archetype}{Open-vessel and connected-vessel problems}\label{arch:gas-5}
+
+\method In an \emph{open} vessel heated at constant \(P\) and \(V\), gas escapes so that \(n \propto 1/T\):
+the fraction remaining is \(T_1/T_2\), the fraction expelled \(1 - T_1/T_2\). For \emph{connected} rigid
+vessels, moles are conserved and the common final pressure is the mole-weighted average,
+\(P_f = \dfrac{P_1V_1 + P_2V_2}{V_1 + V_2}\) (same \(T\)).
+
+\prob{NEET}\label{prob:gas-5-1} An open flask is heated from \(300\ \mathrm{K}\) to \(600\ \mathrm{K}\).
+Fraction of air expelled? \sol \(1 - 300/600 = \tfrac12\) --- half the molecules leave.
+
+\prob{JEE Main}\label{prob:gas-5-2} A \(2\ \mathrm{L}\) bulb at \(3\ \mathrm{atm}\) is connected to a
+\(3\ \mathrm{L}\) bulb at \(1\ \mathrm{atm}\) (same \(T\)). Final pressure? \sol
+\(P_f = (2\times3 + 3\times1)/(2+3) = 9/5 = 1.8\ \mathrm{atm}\).
+
+\prob{JEE}\label{prob:gas-5-3} To what temperature must an open vessel of air at \(27\,^\circ\mathrm{C}\) be
+heated so that one-third of the air escapes? \sol Remaining fraction
+\(\tfrac23 = 300/T_2 \Rightarrow T_2 = 450\ \mathrm{K}\).
+
+\end{archetype}
+
+\subsection*{Diffusion and the Kinetic Theory}
+
+\begin{archetype}{Graham's law of diffusion and effusion}\label{arch:gas-6}
+
+\method \(r\propto1/\sqrt{M}\), so \(r_1/r_2 = \sqrt{M_2/M_1}\); effusion \emph{times} scale as
+\(\sqrt{M}\).
+
+\prob{JEE Main}\label{prob:gas-6-1} How much faster does \(\mathrm{H_2}\) effuse than \(\mathrm{O_2}\)? \sol
+\(r_{\mathrm{H_2}}/r_{\mathrm{O_2}} = \sqrt{32/2} = 4\) times.
+
+\prob{NEET}\label{prob:gas-6-2} A gas effuses \(1.4\) times as fast as \(\mathrm{O_2}\). Its molar mass?
+\sol \(\sqrt{32/M} = 1.4 \Rightarrow M = 32/1.96 = 16.3\).
+
+\prob{JEE}\label{prob:gas-6-3} An unknown gas effuses at half the rate of helium (\(M=4\)). Its molar mass?
+\sol \(\sqrt{4/M} = 0.5 \Rightarrow M = 16\).
+
+\prob{JEE}\label{prob:gas-6-4} If \(\mathrm{H_2}\) takes \(t\) to effuse, how long does \(\mathrm{O_2}\)
+take through the same hole? \sol Time \(\propto\sqrt{M}\): \(\sqrt{32/2} = 4\), so \(4t\).
+
+\prob{NEET}\label{prob:gas-6-5} Which effuses fastest: \(\mathrm{CO_2, N_2, He}\)? \sol \(\mathrm{He}\)
+(lightest, \(M=4\)).
+
+\end{archetype}
+
+\begin{archetype}{Kinetic energy and temperature}\label{arch:gas-7}
+
+\method Average translational KE is \(\tfrac32 kT\) per molecule, \(\tfrac32 RT\) per mole --- a function of
+temperature \emph{only}, identical for all gases at the same \(T\).
+
+\prob{JEE Main}\label{prob:gas-7-1} Average kinetic energy of one mole of gas at \(300\ \mathrm{K}\)? \sol
+\(\tfrac32 RT = 1.5(8.314)(300) = 3741\ \mathrm{J\,mol^{-1}}\).
+
+\prob{NEET}\label{prob:gas-7-2} Ratio of the average KE of \(\mathrm{H_2}\) and \(\mathrm{O_2}\) molecules
+at the same temperature? \sol \(1:1\) --- KE depends only on \(T\).
+
+\prob{JEE}\label{prob:gas-7-3} At what temperature is the average KE double its value at
+\(300\ \mathrm{K}\)? \sol \(\mathrm{KE}\propto T\), so \(600\ \mathrm{K}\).
+
+\prob{JEE}\label{prob:gas-7-4} If two gases are at the same \(T\) but differ in mass, which has the greater
+molecular \emph{speed}? \sol The lighter one --- equal KE with smaller \(m\) means larger \(u\).
+
+\prob{NEET}\label{prob:gas-7-5} Average kinetic energy of a single molecule at \(300\ \mathrm{K}\)
+(\(k = 1.38\times10^{-23}\ \mathrm{J\,K^{-1}}\))? \sol
+\(\tfrac32 kT = 1.5(1.38\times10^{-23})(300) = 6.21\times10^{-21}\ \mathrm{J}\).
+
+\end{archetype}
+
+\begin{archetype}{Molecular speeds}\label{arch:gas-8}
+
+\method \(u_{\text{rms}} = \sqrt{3RT/M}\), \(u_{\text{avg}} = \sqrt{8RT/\pi M}\),
+\(u_{\text{mp}} = \sqrt{2RT/M}\), in the fixed ratio \(1 : 1.128 : 1.224\). Use \(M\) in
+\(\mathrm{kg\,mol^{-1}}\) with \(R = 8.314\).
+
+\prob{JEE Main}\label{prob:gas-8-1} \(u_{\text{rms}}\) of \(\mathrm{O_2}\)
+(\(M = 0.032\ \mathrm{kg\,mol^{-1}}\)) at \(300\ \mathrm{K}\)? \sol
+\(\sqrt{3(8.314)(300)/0.032} = \sqrt{2.338\times10^{5}} = 484\ \mathrm{m\,s^{-1}}\).
+
+\prob{NEET}\label{prob:gas-8-2} Ratio \(u_{\text{mp}} : u_{\text{avg}} : u_{\text{rms}}\)? \sol
+\(\sqrt2 : \sqrt{8/\pi} : \sqrt3 = 1 : 1.128 : 1.224\).
+
+\prob{JEE}\label{prob:gas-8-3} Ratio of \(u_{\text{rms}}\) of \(\mathrm{H_2}\) to \(\mathrm{O_2}\) at the
+same \(T\)? \sol \(\sqrt{32/2} = 4\).
+
+\prob{JEE Main}\label{prob:gas-8-4} By what factor does \(u_{\text{rms}}\) change if \(T\) is quadrupled?
+\sol \(u\propto\sqrt{T}\), so it doubles.
+
+\prob{NEET}\label{prob:gas-8-5} Which is largest for a gas sample: \(u_{\text{mp}}\), \(u_{\text{avg}}\) or
+\(u_{\text{rms}}\)? \sol \(u_{\text{rms}}\) (largest of the three).
+
+\end{archetype}
+
+\begin{archetype}{Mean free path and collision frequency}\label{arch:gas-9}
+
+\method Between collisions a molecule travels, on average, the \textbf{mean free path}
+\(\lambda = \dfrac{k_BT}{\sqrt{2}\,\pi d^2 P}\) --- so \(\lambda\) grows with temperature and \emph{falls}
+with pressure and molecular size \(d\). The \textbf{collision frequency}
+\(Z_1 = \sqrt{2}\,\pi d^2 \langle u\rangle\, n^*\) (with number density \(n^* = N/V \propto P/T\)) rises
+with pressure and speed. The two are linked by \(\lambda = \langle u\rangle / Z_1\): a molecule's average
+flight length is its speed divided by how often it is interrupted.
+
+\prob{JEE Main}\label{prob:gas-9-1} If the pressure on a gas is halved at constant temperature, how does the
+mean free path change? \sol \(\lambda \propto 1/P\), so halving \(P\) \emph{doubles} \(\lambda\) --- fewer
+molecules per unit volume, longer free flights.
+
+\prob{JEE Advanced}\label{prob:gas-9-2} At constant volume, the temperature of a gas is raised from \(300\)
+to \(1200\ \mathrm{K}\). By what factor does the collision frequency change? \sol At fixed \(V\), \(n^*\) is
+constant, so \(Z_1 \propto \langle u\rangle \propto \sqrt{T}\): \(\sqrt{1200/300} = 2\), so collisions
+become twice as frequent.
+
+\prob{NEET}\label{prob:gas-9-3} Which has the larger mean free path at the same \(T\) and \(P\): a gas of
+small molecules or one of large molecules? \sol The small-molecule gas --- \(\lambda \propto 1/d^2\), so
+smaller \(d\) means longer free paths.
+
+\end{archetype}
+
+\begin{archetype}{Reading the Maxwell--Boltzmann distribution}\label{arch:gas-10}
+
+\method The speed distribution is \emph{asymmetric}: it rises steeply, peaks at the most-probable speed
+\(u_{mp}\), and has a long high-speed tail. This tail is why \(u_{mp} < u_{avg} < u_{rms}\) always. Raising
+\(T\) flattens and broadens the curve and shifts the peak right; the area (total molecules) is unchanged.
+Watch for the trap: a \emph{symmetric} curve would force \(u_{mp} = u_{avg}\), but the real curve's tail
+always pulls the average above the peak.
+
+\prob{JEE Advanced}\label{prob:gas-10-1} For any real gas sample, arrange \(u_{mp}\), \(u_{avg}\),
+\(u_{rms}\) and give their ratio. \sol \(u_{mp} < u_{avg} < u_{rms}\), in the fixed ratio
+\(1 : 1.128 : 1.224\) (that is, \(\sqrt2 : \sqrt{8/\pi} : \sqrt3\)) --- the long high-speed tail lifts
+\(u_{avg}\) and \(u_{rms}\) above the peak.
+
+\prob{JEE Main}\label{prob:gas-10-2} As temperature rises, what happens to (i) the peak height and (ii) the
+fraction of molecules exceeding a fixed high speed? \sol The peak \emph{falls} and broadens (area is
+conserved), while the fraction above any fixed high speed \emph{rises} --- the basis of why reaction rates
+climb steeply with temperature.
+
+\prob{JEE}\label{prob:gas-10-3} Two gases He and \(\mathrm{O_2}\) are at the same temperature. Which has its
+distribution peak at the higher speed? \sol He --- since \(u_{mp} = \sqrt{2RT/M}\) and He is lighter, its
+whole curve sits at higher speeds.
+
+\end{archetype}
+
+\begin{archetype}{Multi-gas vessels and rms-ratio problems}\label{arch:gas-11}
+
+\method For gases sharing a vessel at one \(T\), partial pressures are proportional to moles
+(\(p_i \propto n_i\)). Combine this with \(n_i = m_i/M_i\) to extract an unknown molar mass, then feed it
+into \(u_{rms} = \sqrt{3RT/M}\) for speed ratios (\(u_{rms,1}/u_{rms,2} = \sqrt{M_2/M_1}\)).
+
+\prob{JEE Advanced}\label{prob:gas-11-1} A closed vessel holds \(10\ \mathrm{g}\) of ideal gas X at
+\(300\ \mathrm{K}\), exerting \(2\ \mathrm{atm}\). Adding \(80\ \mathrm{g}\) of gas Y at the same
+temperature raises the total pressure to \(6\ \mathrm{atm}\). Find the ratio of rms speeds
+\(u_{rms}(\mathrm{X}) : u_{rms}(\mathrm{Y})\). \sol Y contributes \(p_Y = 6 - 2 = 4\ \mathrm{atm}\), so
+\(n_X/n_Y = 2/4 = 1/2\). Then \(\dfrac{10/M_X}{80/M_Y} = \dfrac12 \Rightarrow M_Y = 4M_X\), giving
+\(u_{rms}(\mathrm{X})/u_{rms}(\mathrm{Y}) = \sqrt{M_Y/M_X} = 2\).
+
+\prob{JEE Main}\label{prob:gas-11-2} Equal \emph{masses} of \(\mathrm{He}\) and \(\mathrm{CH_4}\) are in a
+container; the total pressure is \(3\ \mathrm{atm}\). What is the partial pressure of helium
+(\(M_{\mathrm{He}}=4\), \(M_{\mathrm{CH_4}}=16\))? \sol For equal mass \(m\),
+\(n_{\mathrm{He}}:n_{\mathrm{CH_4}} = \tfrac{m}{4}:\tfrac{m}{16} = 4:1\), so
+\(p_{\mathrm{He}} = \tfrac{4}{5}(3) = 2.4\ \mathrm{atm}\).
+
+\prob{NEET}\label{prob:gas-11-3} In a mixture, the rms speed of \(\mathrm{H_2}\) is how many times that of
+\(\mathrm{O_2}\) at the same temperature? \sol
+\(\sqrt{M_{\mathrm{O_2}}/M_{\mathrm{H_2}}} = \sqrt{32/2} = 4\).
+
+\end{archetype}
+
+\subsection*{Real Gases}
+
+\begin{archetype}{Real gases and the compressibility factor}\label{arch:gas-12}
+
+\method \(Z = PV/nRT\): \(Z=1\) ideal, \(Z<1\) attraction dominates (low--moderate \(P\)), \(Z>1\) molecular
+size/repulsion dominates (high \(P\)).
+
+\prob{JEE Main}\label{prob:gas-12-1} For a gas with \(Z<1\), which effect dominates? \sol Intermolecular
+attraction --- the gas is more compressible than ideal.
+
+\prob{JEE}\label{prob:gas-12-2} \(Z\) for \(1\ \mathrm{mol}\) of gas occupying \(22.4\ \mathrm{L}\) at
+\(273\ \mathrm{K}\), \(1\ \mathrm{atm}\)? \sol \(Z = PV/nRT = 22.4/(0.0821\times273) \approx 1.0\) (nearly
+ideal).
+
+\prob{NEET}\label{prob:gas-12-3} At very high pressure, \(Z>1\) because? \sol The finite molecular volume
+(repulsion) dominates, making the gas \emph{less} compressible than ideal.
+
+\prob{JEE}\label{prob:gas-12-4} Which behaves most ideally at ordinary conditions:
+\(\mathrm{H_2, O_2, CO_2, NH_3}\)? \sol \(\mathrm{H_2}\) --- weakest intermolecular forces and smallest
+size.
+
+\prob{JEE Advanced}\label{prob:gas-12-5} In the van der Waals equation, which constant corrects for
+attraction and which for molecular volume? \sol \(a\) corrects the pressure (attraction); \(b\) corrects the
+volume (molecular size).
+
+\end{archetype}
+
+\begin{archetype}{Van der Waals and critical constants}\label{arch:gas-13}
+
+\method \(\left(P + \tfrac{an^2}{V^2}\right)(V - nb) = nRT\); critical constants \(T_c = \tfrac{8a}{27Rb}\),
+\(P_c = \tfrac{a}{27b^2}\), \(V_c = 3b\), and \(Z_c = 3/8\); Boyle temperature \(T_B = a/Rb\).
+
+\prob{JEE Main}\label{prob:gas-13-1} Units of the van der Waals constants \(a\) and \(b\)? \sol \(a\):
+\(\mathrm{atm\,L^2\,mol^{-2}}\); \(b\): \(\mathrm{L\,mol^{-1}}\).
+
+\prob{JEE Advanced}\label{prob:gas-13-2} Critical compressibility factor \(Z_c = P_cV_c/RT_c\) for a van der
+Waals gas? \sol \(3/8 = 0.375\), the same for all such gases.
+
+\prob{JEE}\label{prob:gas-13-3} Critical volume in terms of \(b\)? \sol \(V_c = 3b\).
+
+\prob{JEE Main}\label{prob:gas-13-4} Boyle temperature for \(a = 1.36\ \mathrm{atm\,L^2\,mol^{-2}}\),
+\(b = 0.0318\ \mathrm{L\,mol^{-1}}\)? \sol \(T_B = a/Rb = 1.36/(0.0821\times0.0318) = 521\ \mathrm{K}\).
+
+\prob{NEET}\label{prob:gas-13-5} Above the critical temperature, can a gas be liquefied by pressure alone?
+\sol No --- above \(T_c\) no pressure suffices; the gas must first be cooled below \(T_c\).
+
+\end{archetype}
+
+\begin{archetype}{Limiting forms of the van der Waals equation}\label{arch:gas-14}
+
+\method At \emph{high} pressure the size term dominates: \((P)(V - nb) \approx nRT\) gives
+\(Z = 1 + Pb/RT > 1\). At \emph{low} pressure the attraction term dominates: \(Z \approx 1 - a/VRT < 1\).
+The gas with the largest \(a\) is the most easily liquefied; the largest \(b\) has the biggest molecules.
+
+\prob{JEE Advanced}\label{prob:gas-14-1} At high pressure, \(Z\) for one mole of a gas with
+\(b = 0.0391\ \mathrm{L\,mol^{-1}}\) at \(P = 10\ \mathrm{atm}\), \(T = 300\ \mathrm{K}\)? \sol
+\(Z \approx 1 + Pb/RT = 1 + (10)(0.0391)/(0.0821\times300) = 1.016\).
+
+\prob{JEE}\label{prob:gas-14-2} Given \(a\) (in \(\mathrm{atm\,L^2\,mol^{-2}}\)): \(\mathrm{H_2}\ 0.24\),
+\(\mathrm{CH_4}\ 2.25\), \(\mathrm{CO_2}\ 3.59\). Which liquefies most easily? \sol \(\mathrm{CO_2}\) ---
+the largest \(a\) means the strongest intermolecular attraction and the highest critical temperature.
+
+\prob{NEET}\label{prob:gas-14-3} For an ideal gas, what are \(a\) and \(b\)? \sol Both zero --- no
+intermolecular attraction and no molecular volume, so van der Waals collapses to \(PV = nRT\) and \(Z = 1\)
+at all \(P\).
+
+\end{archetype}
+
+\subsection*{The Liquid State}
+
+\begin{archetype}{The liquid state}\label{arch:gas-15}
+
+\method Vapour pressure rises with temperature (boiling occurs when it equals the external pressure);
+surface tension and viscosity both arise from intermolecular attraction and both \emph{fall} as temperature
+rises.
+
+\prob{NEET}\label{prob:gas-15-1} A liquid boils when its vapour pressure equals what? \sol The external
+(atmospheric) pressure --- which is why water boils below \(100\,^\circ\mathrm{C}\) at altitude.
+
+\prob{JEE Main}\label{prob:gas-15-2} How do surface tension and viscosity change as temperature increases?
+\sol Both decrease --- thermal motion weakens the intermolecular attraction responsible for them.
+
+\prob{JEE}\label{prob:gas-15-3} Why do liquid drops tend to be spherical? \sol Surface tension minimises
+surface area, and a sphere has the least area for a given volume.
+
+\prob{NEET}\label{prob:gas-15-4} Which has the higher boiling point at a given pressure: a liquid of high or
+low vapour pressure? \sol Low vapour pressure --- it must be heated more to reach the external pressure.
+
+\prob{JEE}\label{prob:gas-15-5} Why does water rise in a narrow capillary tube? \sol Surface tension:
+adhesion to the glass plus cohesion pulls the liquid column up until balanced by its weight (capillary
+action).
+
+\end{archetype}
+
+\section{Practice Problems}\label{sec:gas-practice}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  A gas at \(2\ \mathrm{atm}\), \(4\ \mathrm{L}\) is compressed to \(2\ \mathrm{L}\) at constant \(T\). New
+  pressure?
+\item
+  Volume of \(1\ \mathrm{mol}\) of ideal gas at \(300\ \mathrm{K}\), \(2\ \mathrm{atm}\)?
+\item
+  Molar mass of a gas of density \(0.09\ \mathrm{g\,L^{-1}}\) at \(273\ \mathrm{K}\), \(1\ \mathrm{atm}\)?
+\item
+  Partial pressure of \(\mathrm{O_2}\) in a \(1:3\) \(\mathrm{O_2\!:\!N_2}\) mixture at \(4\ \mathrm{atm}\)?
+\item
+  Ratio of effusion rates of \(\mathrm{He}\) to \(\mathrm{CH_4}\)?
+\item
+  Average KE per mole at \(600\ \mathrm{K}\)?
+\item
+  Factor by which \(u_{\text{rms}}\) changes when \(T\) rises from \(300\) to \(1200\ \mathrm{K}\)?
+\item
+  Value of \(Z_c\) for a van der Waals gas?
+\end{enumerate}
+
+\subsection*{Answers}
+
+\textbf{1.} \(P_2 = P_1V_1/V_2 = 2(4)/2 = 4\ \mathrm{atm}\). \textbf{2.}
+\(V = nRT/P = 1(0.0821)(300)/2 = 12.3\ \mathrm{L}\). \textbf{3.} \(M = dRT/P = 0.09(0.0821)(273) = 2.0\)
+(hydrogen). \textbf{4.} \(x_{\mathrm{O_2}} = 1/4\); \(P = 1\ \mathrm{atm}\). \textbf{5.} \(\sqrt{16/4} = 2\)
+(He twice as fast as \(\mathrm{CH_4}\)). \textbf{6.}
+\(\tfrac32 RT = 1.5(8.314)(600) = 7483\ \mathrm{J\,mol^{-1}}\). \textbf{7.} \(u\propto\sqrt{T}\):
+\(\sqrt{1200/300} = 2\). \textbf{8.} \(3/8 = 0.375\).
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\emph{End of the states-of-matter material --- and of this volume. From the mole in \chref{ch:basic} to the
+compressibility factor here, the physical chemistry of Class 11 is a small set of conservation laws and
+equations of state, applied with care. The organic chemistry of Class 11 --- the basic principles and the
+hydrocarbons --- is taken up in the companion volume.}

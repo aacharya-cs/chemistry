@@ -1,0 +1,8 @@
+% fig:periodic-first-ionisation-enthalpy: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=10.5cm,height=5.6cm,xlabel={atomic number $Z$},ylabel={IE$_1$ / kJ mol$^{-1}$},xmin=0,xmax=21,ymin=0,ymax=2600,xtick={2,4,...,20}]
+\addplot[hlblue,thick,mark=*,mark size=1.4pt] coordinates {(1,1312)(2,2372)(3,520)(4,899)(5,801)(6,1086)(7,1402)(8,1314)(9,1681)(10,2081)(11,496)(12,738)(13,578)(14,787)(15,1012)(16,1000)(17,1251)(18,1521)(19,419)(20,590)};
+\foreach \z/\v/\s in {2/2372/He,10/2081/Ne,18/1521/Ar}{\edef\temp{\noexpand\node[font=\noexpand\scriptsize,text=hlred,anchor=south] at (axis cs:\z,\v){\s};}\temp}
+\foreach \z/\v/\s in {3/520/Li,11/496/Na,19/419/K}{\edef\temp{\noexpand\node[font=\noexpand\scriptsize,text=hlgreen,anchor=north] at (axis cs:\z,\v){\s};}\temp}
+\end{axis}
+\end{tikzpicture}

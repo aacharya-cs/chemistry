@@ -1,0 +1,16 @@
+% fig:alc-oxidation-alcohols-acidified: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\footnotesize,node distance=6mm]
+\tikzset{b/.style={draw=#1,fill=#1bg,rounded corners=2pt,align=center,text width=27mm,minimum height=11mm}}
+\node[b=hlblue] (p) at (0,0) {1$^\circ$ alcohol\\\ce{RCH2OH}\\(2 H on C)};
+\node[b=hlteal] (al) at (5.0,0) {aldehyde\\\ce{RCHO}};
+\node[b=hlgreen] (ac) at (10.0,0) {carboxylic acid\\\ce{RCOOH}};
+\node[b=hlblue] (s) at (0,-1.7) {2$^\circ$ alcohol\\\ce{R2CHOH}\\(1 H on C)};
+\node[b=hlteal] (k) at (5.0,-1.7) {ketone\\\ce{R2CO}};
+\node[b=hlblue] (t) at (0,-3.4) {3$^\circ$ alcohol\\\ce{R3COH}\\(no H on C)};
+\node[b=hlred] (n) at (5.0,-3.4) {no oxidation\\(under mild conditions)};
+\draw[->,thick] (p)--(al) node[midway,above,font=\scriptsize,align=center]{PCC,\\or Cu/573 K};
+\draw[->,thick] (al)--(ac) node[midway,above,font=\scriptsize,align=center]{\ce{KMnO4} or\\\ce{K2Cr2O7/H+}};
+\draw[->,thick] (s)--(k) node[midway,above,font=\scriptsize,align=center]{\ce{K2Cr2O7/H+},\\or Cu/573 K};
+\draw[->,thick] (t)--(n);
+\draw[->,thick,dashed,hlamb] (t.south east) to[out=-15,in=195] node[below,font=\scriptsize]{Cu, 573 K: dehydration to alkene instead} (10.0,-3.8);
+\end{tikzpicture}

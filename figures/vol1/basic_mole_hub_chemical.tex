@@ -1,0 +1,13 @@
+% fig:basic-mole-hub-chemical: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth]
+ \node[bx,fill=hlblue!16,minimum width=26mm] (mol) at (0,0) {\textbf{amount in}\\\textbf{MOLES} ($n$)};
+ \node[bx,fill=ink!10] (mass) at (-4.2,0) {Mass\\(g)};
+ \node[bx,fill=ink!10] (part) at (4.2,0) {Number of\\particles};
+ \node[bx,fill=ink!10] (vol) at (0,2.8) {Gas volume\\/ L (STP)};
+ \draw[<->,thick] (mass)--(mol) node[midway,above,font=\footnotesize]{$\div M$};
+ \node[font=\footnotesize] at (-2.1,-0.32){$\times M$};
+ \draw[<->,thick] (mol)--(part) node[midway,above,font=\footnotesize]{$\times N_A$};
+ \node[font=\footnotesize] at (2.1,-0.32){$\div N_A$};
+ \draw[<->,thick] (mol)--(vol) node[midway,right,font=\footnotesize]{$\times 22.7$};
+ \node[font=\footnotesize,gray] at (0,-1.4){every problem routes through moles};
+\end{tikzpicture}

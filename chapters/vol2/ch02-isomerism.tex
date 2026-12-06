@@ -1,0 +1,887 @@
+% Volume II, Chapter 2: Isomerism and Stereochemistry
+% Converted from the Organic Chemistry source by tools/convert/md2tex.py
+\ncertchapter{2}{Isomerism and Stereochemistry}\chlabel{ch:isomerism}
+
+In 1874, two young chemists working independently, Jacobus van 't Hoff in Utrecht and Joseph Le Bel in
+Paris, faced a puzzle. Lactic acid extracted from muscle tissue rotated polarised light; lactic acid from
+sour milk did not; yet Johannes Wislicenus had just shown that the two had the same structure, with the same
+atoms joined in the same order. Both men saw the same answer: if carbon's four bonds point to the corners of
+a tetrahedron, then four different groups can be arranged around it in two ways that are mirror images, like
+a left and a right hand. Muscle makes only one of the two forms; souring milk makes both in equal amounts,
+and their opposite rotations cancel. The idea that molecules have a \emph{shape in space} --- and that shape
+alone can make two compounds different --- founded stereochemistry. A century later it was the difference
+between a safe sedative and a drug that caused birth defects. This chapter is about the many ways one
+molecular formula can correspond to several distinct compounds.
+
+\section{Structural Isomerism}\label{sec:isomer-part-structural-isomerism}
+
+\subsection{What isomers are}\label{sec:isomer-isomers}
+
+Compounds with the same molecular formula but different properties are \textbf{isomers} (Greek \emph{isos},
+equal; \emph{meros}, part). Isomerism comes in two broad kinds. In \textbf{structural (constitutional)
+isomers} the atoms are joined in a different order --- different connectivity. In \textbf{stereoisomers} the
+connectivity is identical, but the atoms are arranged differently in space.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{isomer_family_tree_isomerism}
+\figcaption{fig:isomer-family-tree-isomerism}{The family tree of isomerism. Conformations interconvert by rotation about single bonds at room temperature and are usually not separable; geometrical and optical isomers are distinct, isolable compounds.}
+\end{figure}
+
+\begin{ideabox}{}
+
+To test whether two drawings are isomers or the \emph{same} compound, name both. Two structures with the
+same IUPAC name (ignoring stereodescriptors) have the same connectivity; if their names differ, they are
+structural isomers. Rotating a drawing on the page or flipping a chain end-to-end never makes a new
+compound.
+
+\end{ideabox}
+
+\subsection{The five kinds of structural isomerism}\label{sec:isomer-five-kinds-structural}
+
+\textbf{Chain isomerism.} The carbon skeleton differs: straight versus branched. Pentane, 2-methylbutane and
+2,2-dimethylpropane are the three chain isomers of \(\mathrm{C_5H_{12}}\). Branching makes molecules more
+compact, reducing the surface area available for London forces, so boiling points fall with branching: 36
+°C, 28 °C and 9.5 °C respectively.
+
+\begin{figure}[htbp]
+\centering
+\figinput{isomer_chain_isomers_c5h12}
+\figcaption{fig:isomer-chain-isomers-c5h12}{Chain isomers of \ce{C5H12}. The more nearly spherical the molecule, the smaller its contact area with neighbours and the lower its boiling point.}
+\end{figure}
+
+\textbf{Position isomerism.} The skeleton is the same, but a functional group or substituent sits at a
+different position: propan-1-ol and propan-2-ol; but-1-ene and but-2-ene; 1,2-, 1,3- and
+1,4-dichlorobenzene.
+
+\textbf{Functional group isomerism.} The same formula supports different functional groups.
+\(\mathrm{C_2H_6O}\) is ethanol (an alcohol) or methoxymethane (an ether); \(\mathrm{C_3H_6O}\) is propanal
+(aldehyde) or propanone (ketone); \(\mathrm{C_2H_4O_2}\) is ethanoic acid or methyl methanoate (ester). The
+common pairs are worth knowing, because they follow from the general formulae:
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}\toprule
+General formula & Functional isomers \\
+\midrule
+\(\mathrm{C_nH_{2n+2}O}\) & alcohols and ethers \\
+\(\mathrm{C_nH_{2n}O}\) & aldehydes and ketones (also enols, cyclic alcohols) \\
+\(\mathrm{C_nH_{2n}O_2}\) & carboxylic acids and esters \\
+\(\mathrm{C_nH_{2n}}\) & alkenes and cycloalkanes \\
+\(\mathrm{C_nH_{2n-2}}\) & alkynes, dienes and cycloalkenes \\
+\(\mathrm{C_nH_{2n+3}N}\) & 1°, 2° and 3° amines \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Metamerism.} A special case found in compounds with a divalent group (--O--, --S--, --NH--, --CO--)
+flanked by two alkyl groups: the alkyl groups on either side differ in size. Ethoxyethane
+(\(\mathrm{C_2H_5OC_2H_5}\)) and 1-methoxypropane (\(\mathrm{CH_3OC_3H_7}\)) are metamers; so are
+N-ethylethanamine and N-methylpropan-1-amine.
+
+\textbf{Tautomerism.} Two structural isomers that interconvert rapidly by the movement of a hydrogen atom
+(as \(\mathrm{H^+}\)) together with a shift of a double bond, and exist together in equilibrium. The most
+important case is \textbf{keto--enol tautomerism}: a carbonyl compound with a hydrogen on the carbon next to
+C=O (an α-hydrogen) is in equilibrium with an enol (\emph{ene} + \emph{ol}).
+
+\begin{figure}[htbp]
+\centering
+\figinput{isomer_keto_enol_tautomerism}
+\figcaption{fig:isomer-keto-enol-tautomerism}{Keto--enol tautomerism of propanone. A hydrogen (red) moves from the α-carbon to oxygen while the double bond shifts from C=O to C=C. Because the C=O bond is much stronger than the C=C bond, simple ketones exist almost entirely in the keto form.}
+\end{figure}
+
+The position of a tautomeric equilibrium depends on stability. For simple aldehydes and ketones the keto
+form wins overwhelmingly. But when the enol is stabilised --- by conjugation, by an internal hydrogen bond,
+or by aromaticity --- the balance shifts. Pentane-2,4-dione (acetylacetone) is about 80\% enol as a pure
+liquid, because its enol is conjugated and closes a six-membered ring through an O--H···O hydrogen bond.
+Phenol is the extreme case: its ``keto'' tautomer would destroy the aromatic ring, so phenol exists entirely
+as the enol.
+
+\begin{misconception}
+
+Tautomers are \emph{not} resonance structures. Tautomers are different compounds with different positions of
+atoms (a hydrogen has actually moved), in a real equilibrium that can in principle be shifted or frozen.
+Resonance structures differ only in the positions of electrons; they are different drawings of one single
+molecule. A double-headed arrow \(\leftrightarrow\) is used for resonance; equilibrium arrows
+\(\rightleftharpoons\) for tautomerism.
+
+\end{misconception}
+
+\subsection{Counting structural isomers systematically}\label{sec:isomer-counting-structural-isomers}
+
+Exam questions often ask ``how many isomers'' a formula has. The only reliable method is to \emph{generate}
+them in a fixed order so none are missed and none repeated:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Compute the degree of unsaturation to know whether rings or π bonds are needed.
+\item
+  Enumerate the carbon skeletons from longest chain to most branched.
+\item
+  On each skeleton, place the functional group or substituent at every \emph{distinct} position ---
+  positions related by the symmetry of the skeleton give the same compound.
+\item
+  Repeat for every functional-group class the formula allows.
+\end{enumerate}
+
+\begin{exbox}{}
+
+\textbf{How many structural isomers does \(\mathrm{C_4H_9Cl}\) have?} DoU \(= (8+2-9-1)/2 = 0\): saturated,
+acyclic. Skeletons of four carbons: the straight chain C--C--C--C and the branched C--C(C)--C. On the
+straight chain there are two distinct positions (end and inner): 1-chlorobutane, 2-chlorobutane. On the
+branched skeleton, two distinct positions (a methyl carbon or the central carbon): 1-chloro-2-methylpropane,
+2-chloro-2-methylpropane. \textbf{Four} structural isomers.
+
+\textbf{How many for \(\mathrm{C_4H_{10}O}\)?} DoU 0. Alcohols: put --OH on each distinct position of the
+two skeletons, exactly as for Cl: butan-1-ol, butan-2-ol, 2-methylpropan-1-ol, 2-methylpropan-2-ol (4).
+Ethers: split four carbons across the oxygen as 1+3 (methoxypropane, 2-methoxypropane) or 2+2
+(ethoxyethane): 3. Total \textbf{seven}.
+
+\end{exbox}
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}\toprule
+Formula & Structural isomers & Notes \\
+\midrule
+\(\mathrm{C_4H_{10}}\) & 2 & butane, 2-methylpropane \\
+\(\mathrm{C_5H_{12}}\) & 3 &  \\
+\(\mathrm{C_6H_{14}}\) & 5 &  \\
+\(\mathrm{C_4H_9Cl}\) & 4 & 5 counting the enantiomers of 2-chlorobutane \\
+\(\mathrm{C_5H_{11}Cl}\) & 8 & 11 counting stereoisomers \\
+\(\mathrm{C_4H_{10}O}\) & 7 & 4 alcohols + 3 ethers \\
+\(\mathrm{C_4H_8}\) & 5 & 3 alkenes + 2 cycloalkanes; 6 counting \emph{cis}/\emph{trans}-but-2-ene \\
+\(\mathrm{C_7H_8O}\) (aromatic) & 5 & three cresols, benzyl alcohol, anisole \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Conformations}\label{sec:isomer-part-conformations}
+
+\subsection{Rotation about single bonds}\label{sec:isomer-rotation-about-single}
+
+A σ bond is cylindrically symmetric, so the two ends of a single bond can rotate relative to each other
+without breaking it. The different spatial arrangements produced by such rotation are \textbf{conformations}
+(or conformers). They are not separate compounds: at room temperature they interconvert millions of times
+per second. But they are not all equal in energy, and the differences explain a surprising amount of
+chemistry, from the shape of fats to the folding of proteins.
+
+Two drawings are used to show conformations. A \textbf{sawhorse} projection views the C--C bond obliquely. A
+\textbf{Newman} projection looks straight down the bond: the front carbon is a point where three bonds meet,
+and the rear carbon is a circle from whose edge its three bonds emerge.
+
+\begin{figure}[htbp]
+\centering
+\figinput{isomer_conformations_ethane_newman}
+\figcaption{fig:isomer-conformations-ethane-newman}{Conformations of ethane. In the Newman projections the front carbon's bonds (black) meet at the centre and the rear carbon's bonds (blue) emerge from the circle. In the eclipsed form the rear bonds are drawn slightly offset so that they can be seen.}
+\end{figure}
+
+The staggered conformation of ethane is about \(12.5\ \mathrm{kJ\,mol^{-1}}\) lower in energy than the
+eclipsed one. The difference, called \textbf{torsional strain}, arises mainly because in the eclipsed form
+the bonding electron pairs of the front and rear C--H bonds are closest together and repel each other. At
+room temperature the average thermal energy (\(RT \approx 2.5\ \mathrm{kJ\,mol^{-1}}\)) is enough for
+collisions to carry molecules over a \(12.5\ \mathrm{kJ\,mol^{-1}}\) barrier constantly, so rotation is
+effectively free; ethane spends most of its time near staggered geometry.
+
+\subsection{Butane: when groups get in each other's way}\label{sec:isomer-butane-when-groups}
+
+Butane, viewed down its C2--C3 bond, has a methyl group on each carbon, and now the conformations differ
+much more. When the methyl groups are \(180^\circ\) apart (\textbf{anti}), the molecule is most stable. At
+\(60^\circ\) (\textbf{gauche}) the methyls are close enough to jostle, adding about
+\(3.8\ \mathrm{kJ\,mol^{-1}}\) of \textbf{steric strain} --- the repulsion between electron clouds of groups
+forced too close together. Eclipsed forms add torsional strain, and the worst arrangement, with methyl
+directly behind methyl, lies about \(19\ \mathrm{kJ\,mol^{-1}}\) above anti.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{isomer_potential_energy_butane}
+\figcaption{fig:isomer-potential-energy-butane}{Potential energy of butane as the C2--C3 bond rotates. Anti is the global minimum and the two gauche forms are local minima; at room temperature about 70\% of butane molecules are anti. Long hydrocarbon chains, such as the tails of fat molecules, therefore prefer zig-zag, all-anti shapes.}
+\end{figure}
+
+\begin{misconception}
+
+The gauche form is not always less stable than anti. In ethane-1,2-diol (\(\mathrm{HOCH_2CH_2OH}\)) and
+2-fluoroethanol, the gauche conformation is favoured, because only in gauche are the --OH and the
+neighbouring O or F close enough for an intramolecular hydrogen bond, which outweighs the small steric
+strain.
+
+\end{misconception}
+
+\begin{beyondbox}{}
+
+Cyclohexane avoids both angle strain and torsional strain by puckering into a \textbf{chair} conformation,
+in which every C--C--C angle is close to \(109.5^\circ\) and every C--H bond is perfectly staggered. Each
+carbon has one \textbf{axial} hydrogen (parallel to the ring axis, pointing up or down) and one
+\textbf{equatorial} hydrogen (pointing outward around the ring's ``equator''). A substituent prefers the
+equatorial position, where it avoids crowding against the axial hydrogens two carbons away;
+\emph{tert}-butylcyclohexane is locked almost entirely with its bulky group equatorial. The sugar glucose
+owes its stability to a chair in which every large group is equatorial.
+
+\begin{center}
+\begin{tikzpicture}[thick,font=\scriptsize]
+\draw (1.50,0.30)--(0.75,0.24)--(-0.75,0.84)--(-1.50,-0.30)--(-0.75,-0.24)--(0.75,-0.84)--cycle;
+\draw[hlred] (1.50,0.30)--(1.50,0.95);
+\draw[hlred] (0.75,0.24)--(0.75,-0.41);
+\draw[hlred] (-0.75,0.84)--(-0.75,1.49);
+\draw[hlred] (-1.50,-0.30)--(-1.50,-0.95);
+\draw[hlred] (-0.75,-0.24)--(-0.75,0.41);
+\draw[hlred] (0.75,-0.84)--(0.75,-1.49);
+\draw[hlblue] (1.50,0.30)--(2.40,0.10);
+\draw[hlblue] (0.75,0.24)--(1.20,0.76);
+\draw[hlblue] (-0.75,0.84)--(-1.20,0.96);
+\draw[hlblue] (-1.50,-0.30)--(-2.40,-0.10);
+\draw[hlblue] (-0.75,-0.24)--(-1.20,-0.76);
+\draw[hlblue] (0.75,-0.84)--(1.20,-0.96);
+\node[text=hlred] at (2.2,1.15){axial};
+\node[text=hlblue] at (3.2,0.0){equatorial};
+\end{tikzpicture}
+\end{center}
+
+\end{beyondbox}
+
+\section{Geometrical Isomerism}\label{sec:isomer-part-geometrical-isomerism}
+
+\subsection{When rotation is forbidden}\label{sec:isomer-when-rotation-forbidden}
+
+Rotation about a single bond is free, but rotation about a C=C double bond is not: turning one end through
+\(90^\circ\) would twist the two \(p\) orbitals of the π bond perpendicular to each other and break the π
+bond, which costs about \(260\ \mathrm{kJ\,mol^{-1}}\) --- far more than collisions supply at room
+temperature. The groups on a double bond are therefore frozen in place. If each doubly bonded carbon carries
+two \emph{different} groups, two distinct arrangements exist: with similar groups on the same side
+(\textbf{\emph{cis}}) or on opposite sides (\textbf{\emph{trans}}). These are \textbf{geometrical
+(\emph{cis--trans}) isomers}.
+
+\begin{figure}[htbp]
+\centering
+\figinput{isomer_geometrical_isomerism_needs}
+\figcaption{fig:isomer-geometrical-isomerism-needs}{Geometrical isomerism needs two different groups on \emph{each} doubly bonded carbon. In 2-methylpropene one carbon carries two identical methyl groups, so swapping them gives the same molecule.}
+\end{figure}
+
+\begin{keybox}{}
+
+A compound \(\mathrm{abC{=}Cde}\) shows geometrical isomerism if and only if \(\mathrm{a \ne b}\) \emph{and}
+\(\mathrm{d \ne e}\). (a and d may be the same.) The same condition applies to C=N bonds in oximes and
+imines, to N=N in azo compounds, and to rings, where the ring prevents rotation.
+
+\end{keybox}
+
+Geometrical isomers are genuinely different compounds with different physical properties, and the
+differences can be predicted from shape:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Dipole moment and boiling point.} In \emph{cis}-1,2-dichloroethene the two C--Cl bond dipoles
+  point to the same side and add up (\(\mu \approx 1.9\) D); in the \emph{trans} isomer they cancel exactly
+  (\(\mu = 0\)). The polar \emph{cis} isomer has stronger intermolecular attractions and boils higher (60 °C
+  versus 48 °C).
+\item
+  \textbf{Melting point.} \emph{Trans} isomers are more symmetrical and pack better into a crystal lattice,
+  so they usually melt higher, even when they boil lower.
+\item
+  \textbf{Chemistry.} Maleic acid (\emph{cis}-butenedioic acid) loses water on heating to form a cyclic
+  anhydride, because its two --COOH groups are on the same side and can reach each other. Fumaric acid
+  (\emph{trans}) cannot; it melts at 287 °C, while maleic acid, whose internal hydrogen bond reduces
+  intermolecular bonding, melts near 135 °C.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\figinput{isomer_shape_decides_chemistry}
+\figcaption{fig:isomer-shape-decides-chemistry}{Shape decides chemistry. Only the \emph{cis} acid can close a five-membered anhydride ring.}
+\end{figure}
+
+\begin{connection}
+
+Your eyes detect light with a \emph{cis--trans} switch. The pigment rhodopsin holds a molecule of
+11-\emph{cis}-retinal; when a photon is absorbed, the π bond briefly breaks and the molecule snaps to
+all-\emph{trans}-retinal, changing shape enough to trigger a nerve signal. In the food industry, partial
+hydrogenation of vegetable oils converts some natural \emph{cis} fatty-acid double bonds to \emph{trans};
+these ``\emph{trans} fats'' pack like saturated fats and raise heart-disease risk, which is why many
+countries now restrict them.
+
+\end{connection}
+
+\subsection{The E/Z system and the CIP priority rules}\label{sec:isomer-e-z-system}
+
+\emph{Cis} and \emph{trans} work when each carbon carries a hydrogen, but fail for a compound such as
+\(\mathrm{BrClC{=}CHF}\): which groups are ``similar''? The general \textbf{E/Z system} removes the
+ambiguity. On each carbon of the double bond, rank the two groups by the \textbf{Cahn--Ingold--Prelog (CIP)
+priority rules}. If the two higher-priority groups are on the same side, the isomer is \textbf{\emph{Z}}
+(German \emph{zusammen}, together); if on opposite sides, \textbf{\emph{E}} (\emph{entgegen}, opposite).
+
+The CIP rules are the single most reused procedure in stereochemistry --- they return in
+Section~\ref{sec:isomer-naming-configurations-r} for \emph{R/S} --- so learn them carefully:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Higher atomic number of the atom directly attached wins.} For the common atoms, the order is
+  \[\mathrm{I > Br > Cl > S > F > O > N > C > H}.\]
+\item
+  \textbf{If the first atoms tie, move outward.} List the three atoms attached to each tied atom in
+  decreasing order and compare the lists at the first point of difference. For example,
+  \(\mathrm{{-}CH_2OH}\) (O, H, H) beats \(\mathrm{{-}CH(CH_3)_2}\) (C, C, H), because O beats C at the
+  first point of difference --- even though isopropyl has more atoms.
+\item
+  \textbf{Multiple bonds count as duplicated atoms.} A C=O is treated as C bonded to (O, O); a C\(\equiv\)N
+  as C bonded to (N, N, N). So \(\mathrm{{-}CHO}\) is (O, O, H), and \(\mathrm{{-}CH{=}CH_2}\) is (C, C, H).
+\item
+  \textbf{For isotopes, higher mass wins}: D \textgreater{} H.
+\end{enumerate}
+
+\begin{figure}[htbp]
+\centering
+\figinput{isomer_applying_cip_rules}
+\figcaption{fig:isomer-applying-cip-rules}{Applying the CIP rules to carbon-based groups. The comparison is made atom by atom outward from the stereocentre or double bond, and a multiple bond counts its partner atom twice.}
+\end{figure}
+
+\begin{exbox}{}
+
+\textbf{Assign E or Z to \(\mathrm{BrClC{=}CHF}\).} Left carbon: Br (35) \textgreater{} Cl (17), so Br is
+higher. Right carbon: F (9) \textgreater{} H (1). If Br and F are drawn on the same side, the isomer is
+\emph{Z}; on opposite sides, \emph{E}.
+
+\textbf{Is \emph{trans} always \emph{E}?} No.~In \(\mathrm{CH_3CH{=}C(Br)CH_3}\), the isomer with the two
+methyl groups \emph{trans} has, on the right carbon, Br (higher) on the same side as the left carbon's
+\(\mathrm{CH_3}\) (higher than H). That is \emph{Z}, although the methyls are \emph{trans}. \emph{Cis/trans}
+describes a chosen pair of groups; \emph{E/Z} is defined only by priority.
+
+\end{exbox}
+
+\subsection{Counting geometrical isomers}\label{sec:isomer-counting-geometrical-isomers}
+
+Each stereogenic double bond can be \emph{E} or \emph{Z}, so a molecule with \(n\) such double bonds can
+have up to \(2^n\) geometrical isomers. Symmetry reduces the count when the two ends of the molecule are
+identical, because then \emph{EZ} and \emph{ZE} are the same compound. Hexa-2,4-diene,
+\(\mathrm{CH_3CH{=}CHCH{=}CHCH_3}\), has two stereogenic double bonds but only three isomers:
+(2\emph{E},4\emph{E}), (2\emph{Z},4\emph{Z}) and (2\emph{E},4\emph{Z}).
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}\toprule
+Molecule with \(n\) stereogenic C=C & Number of geometrical isomers \\
+\midrule
+ends different & \(2^n\) \\
+ends identical, \(n\) even & \(2^{n-1} + 2^{n/2-1}\) \\
+ends identical, \(n\) odd & \(2^{n-1} + 2^{(n-1)/2}\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Rings also produce \emph{cis--trans} isomers: in 1,2-dimethylcyclopropane the two methyl groups can be on
+the same face of the ring or on opposite faces, and since the ring cannot open without breaking a bond, the
+two forms are distinct compounds.
+
+\section{Optical Isomerism}\label{sec:isomer-part-optical-isomerism}
+
+\subsection{Chirality: handedness in molecules}\label{sec:isomer-chirality-handedness-molecules}
+
+Hold your hands palm to palm. They are mirror images, yet you cannot superimpose one on the other: a left
+glove does not fit a right hand. An object that is not superimposable on its mirror image is \textbf{chiral}
+(Greek \emph{cheir}, hand). A cup, a sphere or a fork is \textbf{achiral}: its mirror image is identical to
+itself.
+
+Molecules can be chiral too. The commonest cause is a carbon atom bonded to \textbf{four different groups},
+called a \textbf{stereocentre} (or chiral centre, or asymmetric carbon, often marked with an asterisk).
+Butan-2-ol, \(\mathrm{CH_3{-}{}^{*}CH(OH){-}CH_2CH_3}\), has one: its C2 carries H, OH, \(\mathrm{CH_3}\)
+and \(\mathrm{C_2H_5}\). Arranging these four groups at the corners of a tetrahedron gives two molecules
+that are mirror images of each other and cannot be superimposed, however they are rotated. Such a pair is
+called a pair of \textbf{enantiomers}.
+
+\begin{figure}[htbp]
+\centering
+\figinput{isomer_enantiomers_butan_2}
+\figcaption{fig:isomer-enantiomers-butan-2}{The enantiomers of butan-2-ol. Each is the mirror image of the other; no rotation can make them coincide, just as no rotation turns a left hand into a right hand.}
+\end{figure}
+
+The most reliable test for chirality is symmetry: a molecule that has an internal \textbf{plane of symmetry}
+(a mirror plane cutting it into two halves that are reflections of each other) is achiral, even if it
+contains stereocentres. A molecule with one stereocentre has no such plane and is always chiral.
+
+\begin{ideabox}{}
+
+Enantiomers have \emph{identical} physical and chemical properties in a symmetric environment --- same
+melting point, boiling point, solubility, density and reactions with achiral reagents. They differ in only
+two ways: they rotate plane-polarised light in opposite directions, and they behave differently towards
+other chiral things, including the enzymes and receptors of living organisms.
+
+\end{ideabox}
+
+\subsection{Optical activity and the polarimeter}\label{sec:isomer-optical-activity-polarimeter}
+
+Ordinary light consists of waves vibrating in all planes perpendicular to its direction of travel. A
+polarising filter (a Nicol prism or a Polaroid sheet) passes only waves vibrating in one plane, producing
+\textbf{plane-polarised light}. When such light passes through a solution of one enantiomer, the plane of
+polarisation is rotated. Compounds that do this are \textbf{optically active}. One enantiomer rotates the
+plane clockwise as seen by the observer --- it is \textbf{dextrorotatory}, written (+) or \emph{d} --- and
+the other rotates it by exactly the same angle anticlockwise, \textbf{laevorotatory}, (−) or \emph{l}.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{isomer_polarimeter_analyser_turned}
+\figcaption{fig:isomer-polarimeter-analyser-turned}{A polarimeter. The analyser is turned until the light is again brightest (or darkest); the angle through which it is turned is the observed rotation $\alpha$.}
+\end{figure}
+
+The observed rotation depends on how many chiral molecules the light meets, so it is proportional to the
+path length and the concentration. Dividing these out gives a characteristic constant of the compound, its
+\textbf{specific rotation}:
+
+\begin{keybox}{}
+
+\[
+[\alpha]^{T}_{\lambda} = \frac{\alpha}{l \times c}
+\]
+
+\end{keybox}
+
+Here \(\alpha\) is the observed rotation in degrees, \(l\) the path length in \textbf{decimetres}, and \(c\)
+the concentration in \(\mathrm{g\,mL^{-1}}\); \(T\) and \(\lambda\) record the temperature and the
+wavelength (usually the sodium D line, 589 nm). Sucrose has \([\alpha]_D = +66.5^\circ\).
+
+A 50:50 mixture of two enantiomers rotates light not at all: each molecule's rotation is cancelled by its
+mirror image. Such a mixture is a \textbf{racemic mixture} or \textbf{racemate}, written (±). A mixture that
+is not 50:50 is described by its \textbf{enantiomeric excess} (ee), the excess of one enantiomer over the
+other as a percentage of the total:
+
+\[
+\text{ee}\ (\%) = \frac{\text{observed specific rotation}}{\text{specific rotation of pure enantiomer}} \times 100
+\]
+
+\begin{misconception}
+
+The sign of rotation (+ or −) cannot be predicted from the structure, and it has no fixed relationship to
+the \emph{R/S} label of Section 11. (\emph{R})-glyceraldehyde is dextrorotatory, but (\emph{R})-lactic acid
+is laevorotatory. \emph{R/S} describes the arrangement of atoms; (+)/(−) describes an experimental
+measurement.
+
+\end{misconception}
+
+\subsection{Naming configurations: R and S, and Fischer projections}\label{sec:isomer-naming-configurations-r}
+
+Each stereocentre has one of two possible arrangements, called its \textbf{configuration}. The \emph{R/S}
+system labels it unambiguously, using the same CIP priorities as Section~\ref{sec:isomer-e-z-system}:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Rank the four groups on the stereocentre by CIP priority, 1 (highest) to 4 (lowest).
+\item
+  View the molecule with the lowest-priority group (4) pointing \emph{away} from you.
+\item
+  Trace the path 1 → 2 → 3. If it runs \textbf{clockwise}, the configuration is \textbf{\emph{R}} (Latin
+  \emph{rectus}, right); if \textbf{anticlockwise}, \textbf{\emph{S}} (\emph{sinister}, left).
+\end{enumerate}
+
+Drawing tetrahedral carbons repeatedly is tedious, so chemists use \textbf{Fischer projections}: the
+stereocentre is the crossing point of two lines, the \textbf{horizontal bonds point towards the viewer} and
+the \textbf{vertical bonds point away}. A Fischer projection may be rotated by \(180^\circ\) in the plane of
+the paper, but not by \(90^\circ\) (that would swap the forward and backward bonds and invert the
+configuration), and swapping any two groups inverts the configuration.
+
+\begin{figure}[htbp]
+\centering
+\figinput{isomer_assigning_r_s}
+\figcaption{fig:isomer-assigning-r-s}{Assigning \emph{R/S} from a Fischer projection. If the lowest-priority group is on a \emph{vertical} bond (pointing away), read the direction directly. If it is on a \emph{horizontal} bond (pointing towards you), read the direction and reverse it.}
+\end{figure}
+
+\begin{exbox}{}
+
+\textbf{Assign R/S to the stereocentre of (+)-lactic acid drawn in Fischer projection with COOH at the top,
+\(\mathrm{CH_3}\) at the bottom, OH on the left and H on the right.} Priorities: OH (1) \textgreater{} COOH
+(2) \textgreater{} \(\mathrm{CH_3}\) (3) \textgreater{} H (4). Path: left (OH) → top (COOH) → bottom
+(\(\mathrm{CH_3}\)): from the 9 o'clock position to 12 to 6, which is clockwise. H is on a horizontal bond,
+so reverse: \textbf{\emph{S}}. This is L-(+)-lactic acid, the isomer produced in working muscle.
+
+\end{exbox}
+
+An older system, still used for sugars and amino acids, labels a molecule \textbf{D} or \textbf{L} by
+comparison with glyceraldehyde: in the Fischer projection with the most oxidised carbon at the top, D has
+the --OH (or --NH\(_2\)) on the lowest stereocentre on the right, L on the left. D/L, R/S and (+)/(−) are
+three independent descriptors: D-glyceraldehyde happens to be \emph{R} and (+), but D-fructose is (−).
+
+\subsection{More than one stereocentre: diastereomers and meso compounds}\label{sec:isomer-more-than-one}
+
+With two stereocentres, each can be \emph{R} or \emph{S}, giving up to \(2^2 = 4\) stereoisomers:
+(\emph{R,R}), (\emph{S,S}), (\emph{R,S}) and (\emph{S,R}). (\emph{R,R}) and (\emph{S,S}) are mirror images:
+enantiomers. So are (\emph{R,S}) and (\emph{S,R}). But (\emph{R,R}) and (\emph{R,S}) are stereoisomers that
+are \emph{not} mirror images; such pairs are \textbf{diastereomers}. Unlike enantiomers, diastereomers have
+different physical properties --- different melting points, solubilities and boiling points --- and can be
+separated by ordinary methods such as crystallisation or chromatography. (Geometrical isomers are also
+diastereomers.)
+
+When the two stereocentres carry identical sets of groups, symmetry can make one of the forms superimposable
+on its mirror image. Tartaric acid, \(\mathrm{HOOC{-}CH(OH){-}CH(OH){-}COOH}\), has two stereocentres but
+only \textbf{three} stereoisomers: (+)-tartaric acid (\emph{R,R}), (−)-tartaric acid (\emph{S,S}), and
+\textbf{\emph{meso}-tartaric acid} (\emph{R,S}), which has an internal mirror plane and is optically
+inactive although it contains two stereocentres. The rotation caused by one half of the molecule is exactly
+cancelled by the other half.
+
+\begin{figure}[htbp]
+\centering
+\figinput{isomer_three_stereoisomers_tartaric}
+\figcaption{fig:isomer-three-stereoisomers-tartaric}{The three stereoisomers of tartaric acid. The \emph{meso} form is a diastereomer of the other two and has different physical properties.}
+\end{figure}
+
+\begin{keybox}{}
+
+A molecule with \(n\) stereocentres has at most \(2^n\) stereoisomers. If the molecule can be divided into
+two identical halves, \emph{meso} forms reduce the total: for \(n\) even, \(2^{n-1}\) optically active forms
+plus \(2^{n/2-1}\) \emph{meso} forms; for \(n\) odd, \(2^{n-1} - 2^{(n-1)/2}\) active plus \(2^{(n-1)/2}\)
+\emph{meso}, \(2^{n-1}\) in all.
+
+\end{keybox}
+
+Separating a racemic mixture into its enantiomers is called \textbf{resolution}. Because enantiomers have
+identical physical properties, they cannot be separated by distillation or simple crystallisation. Instead,
+the racemate is reacted with a single enantiomer of another chiral compound (a \emph{resolving agent}); this
+converts the pair of enantiomers into a pair of \emph{diastereomers}, which have different solubilities and
+can be separated. Louis Pasteur performed the first resolution in 1848, by hand, picking apart the
+mirror-image crystals of sodium ammonium tartrate with tweezers under a microscope.
+
+\begin{connection}
+
+Biology is chiral: proteins are built almost exclusively from L-amino acids, and the receptors that
+recognise drugs, smells and tastes are chiral pockets. (\emph{R})-carvone smells of spearmint while
+(\emph{S})-carvone smells of caraway seeds. In the 1950s the sedative thalidomide was sold as a racemate;
+one enantiomer is a sedative, but the other caused severe birth defects --- and because the two interconvert
+in the body, even the pure ``safe'' enantiomer would not have been safe. Since then, regulators have
+required each enantiomer of a chiral drug to be tested separately, and many drugs (esomeprazole,
+levocetirizine) are sold as single enantiomers.
+
+\end{connection}
+
+\section{Summary}\label{sec:isomer-summary}
+% TODO(upgrade): write the summary
+
+\section{Problem Types}\label{sec:isomer-problem-types}
+
+\subsection*{Structural Isomerism}
+
+\begin{archetype}{Identifying the type of isomerism}\label{arch:isomer-1}
+
+\method Same skeleton? If not, chain isomers. Same functional group at a different place? Position.
+Different functional groups? Functional. Different alkyl groups around --O--, --S--, --NH--, --CO--?
+Metamers. Interconverting by an H shift with a double-bond shift? Tautomers.
+
+\prob{NEET}\label{prob:isomer-1-1} Propanal and propanone are (a) chain (b) position (c) functional (d)
+metamers. \sol (c): aldehyde versus ketone.
+
+\prob{NEET}\label{prob:isomer-1-2} Diethyl ether and methyl propyl ether are (a) position isomers (b)
+metamers (c) functional isomers (d) chain isomers. \sol (b): same ether group, different alkyl groups on
+each side.
+
+\prob{JEE Main}\label{prob:isomer-1-3} But-1-yne and buta-1,3-diene are related as? \sol Both
+\(\mathrm{C_4H_6}\); an alkyne versus a diene: functional group isomers.
+
+\prob{JEE Main}\label{prob:isomer-1-4} Which pair are \emph{not} isomers: (a) ethanol, dimethyl ether (b)
+pentane, 2,2-dimethylpropane (c) propan-1-ol, propanal (d) acetic acid, methyl formate? \sol (c):
+\(\mathrm{C_3H_8O}\) versus \(\mathrm{C_3H_6O}\).
+
+\end{archetype}
+
+\begin{archetype}{Counting structural isomers}\label{arch:isomer-2}
+
+\method DoU first. Enumerate skeletons from straight to most branched; place each group at symmetry-distinct
+positions; repeat for every functional class allowed by the formula. Check against known counts.
+
+\prob{NEET}\label{prob:isomer-2-1} Number of structural isomers of \(\mathrm{C_6H_{14}}\)? \sol Hexane,
+2-methylpentane, 3-methylpentane, 2,2-dimethylbutane, 2,3-dimethylbutane: \textbf{5}.
+
+\prob{JEE Main}\label{prob:isomer-2-2} Number of aromatic isomers of \(\mathrm{C_8H_{10}}\)? \sol
+Ethylbenzene and the three xylenes (1,2-, 1,3-, 1,4-dimethylbenzene): \textbf{4}.
+
+\prob{JEE Main}\label{prob:isomer-2-3} How many isomeric esters have the formula \(\mathrm{C_4H_8O_2}\)?
+\sol Methyl propanoate, ethyl ethanoate, propyl methanoate, isopropyl (propan-2-yl) methanoate: \textbf{4}.
+
+\prob{JEE Advanced}\label{prob:isomer-2-4} How many structural isomers of \(\mathrm{C_5H_{11}Cl}\) are
+there, and how many of them are chiral? \sol Pentane gives 3 (1-, 2-, 3-chloro); 2-methylbutane gives 4
+(1-chloro-2-methyl, 2-chloro-2-methyl, 2-chloro-3-methyl, 1-chloro-3-methyl); 2,2-dimethylpropane gives 1.
+Total \textbf{8}. Chiral: 2-chloropentane, 1-chloro-2-methylbutane and 2-chloro-3-methylbutane: \textbf{3}
+(Section~\ref{sec:isomer-chirality-handedness-molecules} explains why).
+
+\end{archetype}
+
+\begin{archetype}{Tautomerism and enol content}\label{arch:isomer-3}
+
+\method A carbonyl compound shows keto--enol tautomerism only if it has an α-hydrogen. The enol is favoured
+when it gains conjugation, an intramolecular hydrogen bond (six-membered ring) or aromaticity. Count enols
+by moving each distinct α-H to oxygen.
+
+\prob{NEET}\label{prob:isomer-3-1} Which cannot show keto--enol tautomerism: (a) propanone (b) ethanal (c)
+benzaldehyde (d) cyclohexanone? \sol (c): the CHO carbon of benzaldehyde is attached to a ring carbon with
+no hydrogen; there is no α-H.
+
+\prob{JEE Main}\label{prob:isomer-3-2} Arrange in increasing enol content: propanone, pentane-2,4-dione,
+ethyl 3-oxobutanoate. \sol Propanone (tiny) \textless{} ethyl 3-oxobutanoate (about 8\%) \textless{}
+pentane-2,4-dione (about 80\%). In both dicarbonyl compounds the enol is conjugated and hydrogen-bonded; the
+ester carbonyl is less able to share the enol's electrons because the ester oxygen already donates into it.
+
+\prob{JEE Advanced}\label{prob:isomer-3-3} How many enol forms (counting geometric isomers) does butan-2-one
+have? \sol α-H on C1 gives \(\mathrm{CH_2{=}C(OH)CH_2CH_3}\) (no geometric isomers, since C1 carries two H).
+α-H on C3 gives \(\mathrm{CH_3C(OH){=}CHCH_3}\), which exists as \emph{E} and \emph{Z}. Total \textbf{3}.
+
+\end{archetype}
+
+\subsection*{Conformations}
+
+\begin{archetype}{Conformational stability}\label{arch:isomer-4}
+
+\method Staggered beats eclipsed (torsional strain). Among staggered forms, anti beats gauche unless an
+intramolecular hydrogen bond or dipole interaction favours gauche. Dihedral angles: anti \(180^\circ\),
+gauche \(60^\circ\), eclipsed \(0^\circ\) and \(120^\circ\).
+
+\prob{NEET}\label{prob:isomer-4-1} The most stable conformation of butane is (a) eclipsed (b) fully eclipsed
+(c) gauche (d) anti. \sol (d).
+
+\prob{JEE Main}\label{prob:isomer-4-2} Arrange the conformations of butane in increasing energy: gauche,
+anti, fully eclipsed, partially eclipsed. \sol Anti \textless{} gauche \textless{} partially eclipsed
+\textless{} fully eclipsed.
+
+\prob{JEE Main}\label{prob:isomer-4-3} The torsional barrier in ethane is \(12.5\ \mathrm{kJ\,mol^{-1}}\).
+Why can the conformers not be isolated at room temperature? \sol The barrier is only about five times \(RT\)
+(\(2.5\ \mathrm{kJ\,mol^{-1}}\)), so molecular collisions overcome it constantly; interconversion happens
+far faster than any separation method.
+
+\prob{JEE Advanced}\label{prob:isomer-4-4} Explain why the gauche conformer of ethane-1,2-diol is more
+stable than its anti conformer, while the reverse holds for butane. \sol In the gauche diol the two --OH
+groups are close enough to form an intramolecular O--H···O hydrogen bond (worth more than
+\(10\ \mathrm{kJ\,mol^{-1}}\)), outweighing the small steric cost; in anti they are too far apart. Butane's
+methyl groups cannot hydrogen-bond, so only the steric repulsion remains and anti wins.
+
+\end{archetype}
+
+\subsection*{Geometrical Isomerism}
+
+\begin{archetype}{Does the compound show geometrical isomerism?}\label{arch:isomer-5}
+
+\method Find each C=C, C=N or N=N (or a ring with two substituted carbons). Check that each end carries two
+\emph{different} groups. Terminal \(\mathrm{{=}CH_2}\) groups and carbons with two identical groups
+disqualify that double bond.
+
+\prob{NEET}\label{prob:isomer-5-1} Which shows geometrical isomerism: (a) propene (b) but-1-ene (c)
+pent-2-ene (d) 2-methylbut-2-ene? \sol (c): \(\mathrm{CH_3CH{=}CHCH_2CH_3}\) has H and a different alkyl
+group on each carbon. (d) has two methyls on one carbon.
+
+\prob{JEE Main}\label{prob:isomer-5-2} Which compound shows geometrical isomerism: (a)
+\(\mathrm{CH_3CH{=}NOH}\) (b) \(\mathrm{(CH_3)_2C{=}NOH}\) (c) \(\mathrm{H_2C{=}NOH}\) (d)
+\(\mathrm{CH_3COCH_3}\)? \sol (a): in acetaldoxime the carbon carries H and \(\mathrm{CH_3}\), and the
+nitrogen carries OH and a lone pair (which counts as a group), so \emph{syn/anti} (\emph{E/Z}) isomers
+exist.
+
+\prob{JEE Main}\label{prob:isomer-5-3} Can 1,2-dimethylcyclohexane show \emph{cis--trans} isomerism? \sol
+Yes: the two methyls can be on the same face or on opposite faces of the ring.
+
+\end{archetype}
+
+\begin{archetype}{Assigning E/Z using CIP priorities}\label{arch:isomer-6}
+
+\method On each double-bond carbon separately, rank the two groups by the CIP rules (atomic number, then
+outward atom lists, multiple bonds duplicated). Higher priorities on the same side → \emph{Z}; opposite →
+\emph{E}.
+
+\prob{NEET}\label{prob:isomer-6-1} Rank by CIP priority: --OH, --CH\(_3\), --Cl, --H. \sol --Cl
+\textgreater{} --OH \textgreater{} --CH\(_3\) \textgreater{} --H.
+
+\prob{JEE Main}\label{prob:isomer-6-2} Rank: --CHO, --CH\(_2\)OH, --COOH, --CH\(_3\). \sol --COOH (O,O,O)
+\textgreater{} --CHO (O,O,H) \textgreater{} --CH\(_2\)OH (O,H,H) \textgreater{} --CH\(_3\) (H,H,H).
+
+\prob{JEE Main}\label{prob:isomer-6-3} In \(\mathrm{ClCH{=}CHBr}\), the isomer with Cl and Br on opposite
+sides is \emph{E} or \emph{Z}? \sol On one carbon Cl \textgreater{} H, on the other Br \textgreater{} H; the
+higher groups are opposite: \emph{E}.
+
+\prob{JEE Advanced}\label{prob:isomer-6-4} Assign \emph{E/Z} to the isomer of
+\(\mathrm{HOCH_2(CH_3)C{=}C(CH_3)CH(CH_3)_2}\) in which the two methyl groups are on the same side. \sol
+Left carbon: \(\mathrm{CH_2OH}\) (O,H,H) \textgreater{} \(\mathrm{CH_3}\). Right carbon:
+\(\mathrm{CH(CH_3)_2}\) (C,C,H) \textgreater{} \(\mathrm{CH_3}\). With both methyls on one side, the two
+higher groups (\(\mathrm{CH_2OH}\) and isopropyl) are together on the other side: \emph{Z}.
+
+\end{archetype}
+
+\begin{archetype}{Counting geometrical isomers}\label{arch:isomer-7}
+
+\method Count stereogenic double bonds \(n\). If the molecule's ends differ, \(2^n\). If the ends are
+identical, use \(2^{n-1} + 2^{n/2-1}\) (\(n\) even) or \(2^{n-1} + 2^{(n-1)/2}\) (\(n\) odd). Add ring
+\emph{cis/trans} centres if present.
+
+\prob{NEET}\label{prob:isomer-7-1} Number of geometrical isomers of
+\(\mathrm{CH_3CH{=}CH{-}CH{=}CH{-}C_2H_5}\)? \sol Two stereogenic double bonds, ends different: \(2^2 = 4\).
+
+\prob{JEE Main}\label{prob:isomer-7-2} Number of geometrical isomers of hepta-2,5-diene?
+\[\mathrm{CH_3CH{=}CHCH_2CH{=}CHCH_3}\] \sol \(n = 2\), ends identical: \(2^1 + 2^0 = 3\).
+
+\prob{JEE Advanced}\label{prob:isomer-7-3} Number of geometrical isomers of octa-2,4,6-triene,
+\(\mathrm{CH_3(CH{=}CH)_3CH_3}\)? \sol \(n = 3\), ends identical: \(2^2 + 2^1 = 6\) (\emph{EEE}, \emph{ZZZ},
+\emph{EEZ}, \emph{EZE}, \emph{ZEZ}, \emph{EZZ}).
+
+\end{archetype}
+
+\subsection*{Optical Isomerism}
+
+\begin{archetype}{Identifying stereocentres and chiral molecules}\label{arch:isomer-8}
+
+\method A stereocentre is an sp\(^3\) carbon with four different groups; compare groups all the way out
+along the chain if needed. sp\(^2\) and sp carbons, \(\mathrm{CH_2}\) and \(\mathrm{CH_3}\) groups are never
+stereocentres. A molecule with one stereocentre is chiral; with two or more, check for a plane of symmetry.
+
+\prob{NEET}\label{prob:isomer-8-1} Which is optically active: (a) propan-2-ol (b) butan-2-ol (c)
+2-methylpropan-2-ol (d) ethanol? \sol (b): C2 carries H, OH, \(\mathrm{CH_3}\) and \(\mathrm{C_2H_5}\). In
+(a) C2 carries two methyls.
+
+\prob{JEE Main}\label{prob:isomer-8-2} How many stereocentres are in open-chain glucose,
+\(\mathrm{OHC(CHOH)_4CH_2OH}\)? \sol C2, C3, C4 and C5 each carry H, OH and two different chain fragments:
+\textbf{4}, so \(2^4 = 16\) stereoisomeric aldohexoses.
+
+\prob{JEE Main}\label{prob:isomer-8-3} Which of the following is the smallest chiral alkane: (a)
+3-methylpentane (b) 3-methylhexane (c) 2-methylhexane (d) 2,3-dimethylbutane? \sol (b): C3 carries H,
+\(\mathrm{CH_3}\), \(\mathrm{C_2H_5}\) and \(\mathrm{C_3H_7}\). In (a) C3 carries two ethyl groups.
+
+\prob{JEE Advanced}\label{prob:isomer-8-4} Is \emph{cis}-1,2-dimethylcyclopropane chiral? \sol It has two
+stereocentres but a mirror plane passing through the \(\mathrm{CH_2}\) carbon and bisecting the C1--C2 bond,
+so it is a \emph{meso} compound and achiral. The \emph{trans} isomer has no mirror plane and exists as a
+pair of enantiomers.
+
+\end{archetype}
+
+\begin{archetype}{Assigning R and S}\label{arch:isomer-9}
+
+\method Rank the four groups by CIP. With the lowest group pointing away, 1 → 2 → 3 clockwise is \emph{R}.
+In a Fischer projection, read directly if the lowest group is vertical; reverse if it is horizontal.
+Swapping two groups inverts the label.
+
+\prob{NEET}\label{prob:isomer-9-1} In the Fischer projection of glyceraldehyde with CHO at the top,
+\(\mathrm{CH_2OH}\) at the bottom, H on the right and OH on the left, what is the configuration? \sol OH (1)
+left → CHO (2) top → \(\mathrm{CH_2OH}\) (3) bottom: clockwise. H is horizontal, so reverse:
+\textbf{\emph{S}} (L-glyceraldehyde).
+
+\prob{JEE Main}\label{prob:isomer-9-2} Two groups in a Fischer projection of an \emph{R} compound are
+exchanged once. What is the new configuration? Exchanged twice? \sol One swap inverts: \emph{S}. Two swaps
+restore: \emph{R}.
+
+\prob{JEE Main}\label{prob:isomer-9-3} Assign the configuration of (+)-alanine,
+\(\mathrm{CH_3CH(NH_2)COOH}\), whose Fischer projection has COOH top, \(\mathrm{CH_3}\) bottom,
+\(\mathrm{NH_2}\) left, H right. \sol \(\mathrm{NH_2}\) (1) \textgreater{} COOH (2) \textgreater{}
+\(\mathrm{CH_3}\) (3) \textgreater{} H. Left → top → bottom is clockwise; H horizontal, reverse:
+\textbf{\emph{S}}. This is L-alanine; nearly all natural L-amino acids are \emph{S}.
+
+\prob{JEE Advanced}\label{prob:isomer-9-4} Assign \emph{R/S} to C2 of 2-bromobutane drawn with Br on a
+wedge, H on a hash, \(\mathrm{CH_3}\) to the left in the plane and \(\mathrm{C_2H_5}\) to the right in the
+plane. \sol Br (1) \textgreater{} \(\mathrm{C_2H_5}\) (2) \textgreater{} \(\mathrm{CH_3}\) (3)
+\textgreater{} H (4). H points away (hash), so read directly. With Br towards the viewer at the top, ethyl
+on the right and methyl on the left, the path Br → ethyl → methyl runs top → right → left: clockwise.
+\textbf{\emph{R}}.
+
+\end{archetype}
+
+\begin{archetype}{Relationships between stereoisomers}\label{arch:isomer-10}
+
+\method Assign \emph{R/S} to every stereocentre in both structures. All centres inverted → enantiomers. Some
+but not all inverted → diastereomers. None inverted → identical. A form with an internal mirror plane is
+\emph{meso} and has no enantiomer.
+
+\prob{NEET}\label{prob:isomer-10-1} (2\emph{R},3\emph{R})- and (2\emph{R},3\emph{S})-2,3-dibromopentane are
+(a) enantiomers (b) diastereomers (c) identical (d) structural isomers. \sol (b): only one centre differs.
+
+\prob{JEE Main}\label{prob:isomer-10-2} \emph{meso}-Tartaric acid and (+)-tartaric acid are (a) enantiomers
+(b) diastereomers (c) identical (d) conformers. \sol (b): they are stereoisomers but not mirror images.
+
+\prob{JEE Main}\label{prob:isomer-10-3} Which pair has identical melting points: (a) (+)- and (−)-tartaric
+acid (b) (+)- and \emph{meso}-tartaric acid (c) maleic and fumaric acids (d) \emph{cis}- and
+\emph{trans}-but-2-ene? \sol (a): enantiomers. All the others are diastereomers.
+
+\end{archetype}
+
+\begin{archetype}{Counting stereoisomers}\label{arch:isomer-11}
+
+\method Count stereocentres \(n\) and stereogenic double bonds \(m\). Unsymmetrical molecule: \(2^{n+m}\).
+Symmetrical molecule: use the \emph{meso} formulae, \(2^{n-1} + 2^{n/2-1}\) for even \(n\) and \(2^{n-1}\)
+for odd \(n\) (Section~\ref{sec:isomer-more-than-one}).
+
+\prob{NEET}\label{prob:isomer-11-1} Number of optical isomers of lactic acid? \sol One stereocentre: 2.
+
+\prob{JEE Main}\label{prob:isomer-11-2} Number of stereoisomers of 2,3-dichlorobutane? \sol Two
+stereocentres, symmetrical: \(2 + 1 = 3\) (one pair of enantiomers and one \emph{meso} form).
+
+\prob{JEE Main}\label{prob:isomer-11-3} Number of stereoisomers of \(\mathrm{CH_3CH{=}CH{-}CH(OH){-}CH_3}\)
+(pent-3-en-2-ol)? \sol One stereocentre and one stereogenic C=C, unsymmetrical: \(2^2 = 4\).
+
+\prob{JEE Advanced}\label{prob:isomer-11-4} Number of stereoisomers of 2,3,4-trihydroxypentanedioic acid,
+\(\mathrm{HOOC(CHOH)_3COOH}\)? \sol Three stereocentres in a symmetrical molecule (\(n\) odd): \(2^{2} = 4\)
+in all: 2 optically active and 2 \emph{meso} forms. (C3 is a ``pseudo-asymmetric'' centre in the \emph{meso}
+forms.)
+
+\end{archetype}
+
+\begin{archetype}{Specific rotation and enantiomeric excess}\label{arch:isomer-12}
+
+\method \([\alpha] = \alpha/(l\,c)\) with \(l\) in dm and \(c\) in \(\mathrm{g\,mL^{-1}}\). Enantiomeric
+excess \(=\) observed \([\alpha]\) / pure \([\alpha]\) \(\times 100\%\). With ee known, the major enantiomer
+is \((100 + \text{ee})/2\)\%.
+
+\prob{NEET}\label{prob:isomer-12-1} A solution of 2.0 g of a compound in 50 mL, in a 2 dm tube, rotates
+light by \(+2.6^\circ\). Find \([\alpha]\). \sol \(c = 0.040\ \mathrm{g\,mL^{-1}}\);
+\([\alpha] = 2.6/(2 \times 0.040) = +32.5^\circ\).
+
+\prob{JEE Main}\label{prob:isomer-12-2} Pure (\emph{S})-butan-2-ol has \([\alpha] = +13.5^\circ\). A sample
+shows \(+6.75^\circ\). What is its composition? \sol ee \(= 50\%\): 75\% (\emph{S}) and 25\% (\emph{R}).
+
+\prob{JEE Advanced}\label{prob:isomer-12-3} A sample of an enantiomerically impure compound contains 80\% of
+the (+) enantiomer. Its pure form has \([\alpha] = +40^\circ\). What rotation does a 0.10 g mL\(^{-1}\)
+solution show in a 1 dm tube? \sol ee \(= 80 - 20 = 60\%\), so observed
+\([\alpha] = 0.60 \times 40 = 24^\circ\); \(\alpha = 24 \times 1 \times 0.10 = +2.4^\circ\).
+
+\end{archetype}
+
+\section{Practice Problems}\label{sec:isomer-practice}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Draw and name the three chain isomers of \(\mathrm{C_5H_{12}}\) and arrange them by boiling point.
+\item
+  Give one functional isomer of ethanoic acid.
+\item
+  Which conformation of butane has a dihedral angle of \(60^\circ\) between the methyl groups?
+\item
+  Does pent-1-ene show geometrical isomerism? Explain.
+\item
+  Assign \emph{E/Z} to the isomer of 1-bromo-1-chloropropene, \(\mathrm{BrClC{=}CHCH_3}\), in which Br and
+  \(\mathrm{CH_3}\) are on the same side.
+\item
+  How many stereocentres does 2,3-dibromobutane have, and how many stereoisomers?
+\item
+  A solution with \(c = 0.05\ \mathrm{g\,mL^{-1}}\) in a 2 dm tube shows \(\alpha = -3.0^\circ\). Find
+  \([\alpha]\).
+\item
+  Why can enantiomers not be separated by fractional crystallisation, while diastereomers can?
+\end{enumerate}
+
+\subsection*{Answers}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Pentane (36 °C) \textgreater{} 2-methylbutane (28 °C) \textgreater{} 2,2-dimethylpropane (9.5 °C).
+  Branching lowers surface area and London forces.
+\item
+  Methyl methanoate, \(\mathrm{HCOOCH_3}\) (both \(\mathrm{C_2H_4O_2}\)).
+\item
+  The gauche conformation.
+\item
+  No: C1 carries two hydrogens (\(\mathrm{CH_2{=}}\)), so swapping them gives the same molecule.
+\item
+  Left carbon: Br \textgreater{} Cl. Right carbon: \(\mathrm{CH_3}\) \textgreater{} H. The higher groups (Br
+  and \(\mathrm{CH_3}\)) are together: \textbf{\emph{Z}}.
+\item
+  Two stereocentres (C2 and C3), symmetrical molecule: three stereoisomers (an enantiomeric pair and a
+  \emph{meso} form).
+\item
+  \([\alpha] = -3.0/(2 \times 0.05) = -30^\circ\).
+\item
+  Enantiomers have identical solubilities, so they crystallise together. Diastereomers have different
+  solubilities, so one crystallises first; this is why resolution converts enantiomers into diastereomers
+  before separating them.
+\end{enumerate}

@@ -1,0 +1,11 @@
+% fig:eqm-buffer-works-each: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+\node[draw=hlblue,fill=hlbluebg,rounded corners,minimum width=4.4cm,minimum height=1.6cm,align=center] (buf) at (0,0){large reservoirs of\\[2pt]\textbf{HA} \quad and \quad \textbf{A$^-$}};
+\node[draw=hlred,fill=hlredbg,rounded corners,align=center] (h) at (-4.6,1.2){add H$^+$};
+\node[draw=hlgreen,fill=hlgreen!10,rounded corners,align=center] (oh) at (4.6,1.2){add OH$^-$};
+\draw[->,thick,hlred] (h)--(buf.north west);
+\draw[->,thick,hlgreen] (oh)--(buf.north east);
+\node[text=hlred,align=center,font=\scriptsize] at (-4.2,-0.6){A$^-$ + H$^+$ $\to$ HA\\(base consumes acid)};
+\node[text=hlgreen,align=center,font=\scriptsize] at (4.2,-0.6){HA + OH$^-$ $\to$ A$^-$ + H$_2$O\\(acid consumes base)};
+\node[align=center,font=\scriptsize] at (0,-1.45){ratio [A$^-$]/[HA] changes only slightly $\Rightarrow$ pH $=$ p$K_a$ + log ratio barely moves};
+\end{tikzpicture}

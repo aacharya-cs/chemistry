@@ -1,0 +1,49 @@
+% fig:bond-five-vsepr-electron: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[scale=0.9,every node/.style={font=\scriptsize}]
+  \def\R{0.85}
+  % Linear
+  \begin{scope}
+    \fill (0,0) circle (2pt);
+    \draw (0,0)--(-\R,0); \draw (0,0)--(\R,0);
+    \fill (-\R,0) circle (1.5pt); \fill (\R,0) circle (1.5pt);
+    \node at (0,-1.4) {Linear};
+  \end{scope}
+  % Trigonal planar
+  \begin{scope}[xshift=2.6cm]
+    \fill (0,0) circle (2pt);
+    \foreach \a in {90,210,330}{\draw (0,0)--(\a:\R); \fill (\a:\R) circle (1.5pt);}
+    \node at (0,-1.4) {Trigonal planar};
+  \end{scope}
+  % Tetrahedral
+  \begin{scope}[xshift=5.6cm]
+    \fill (0,0) circle (2pt);
+    \draw (0,0)--(150:\R); \fill (150:\R) circle (1.5pt);
+    \draw (0,0)--(30:\R);  \fill (30:\R) circle (1.5pt);
+    \draw[line width=2.4pt] (0,0)--(0,-\R); \fill (0,-\R) circle (1.5pt); % wedge approx
+    \draw[dashed] (0,0)--(-50:\R*0.9); \fill (-50:\R*0.9) circle (1.5pt);
+    \node at (0,-1.4) {Tetrahedral};
+  \end{scope}
+  % Trigonal bipyramidal
+  \begin{scope}[xshift=8.6cm]
+    \fill (0,0) circle (2pt);
+    \draw (0,0)--(0,\R); \fill (0,\R) circle (1.5pt);     % axial up
+    \draw (0,0)--(0,-\R); \fill (0,-\R) circle (1.5pt);   % axial down
+    \draw (0,0)--(20:\R); \fill (20:\R) circle (1.5pt);   % eq right
+    \draw[line width=2.2pt] (0,0)--(200:\R); \fill (200:\R) circle (1.5pt); % eq wedge
+    \draw[dashed] (0,0)--(160:\R); \fill (160:\R) circle (1.5pt);            % eq dash
+    \node at (0,-1.4) {Trigonal bipyramidal};
+  \end{scope}
+  % Octahedral
+  \begin{scope}[xshift=11.8cm]
+    \fill (0,0) circle (2pt);
+    \draw (0,0)--(0,\R); \fill (0,\R) circle (1.5pt);
+    \draw (0,0)--(0,-\R); \fill (0,-\R) circle (1.5pt);
+    \draw (0,0)--(-\R,0); \fill (-\R,0) circle (1.5pt);
+    \draw (0,0)--(\R,0); \fill (\R,0) circle (1.5pt);
+    \draw[line width=2.2pt] (0,0)--(35:\R*0.8); \fill (35:\R*0.8) circle (1.5pt);
+    \draw[dashed] (0,0)--(215:\R*0.8); \fill (215:\R*0.8) circle (1.5pt);
+    \node at (0,-1.4) {Octahedral};
+  \end{scope}
+\end{tikzpicture}
+
+\label{fig:vsepr}

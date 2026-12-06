@@ -1,0 +1,17 @@
+% fig:bond-bonding-diborane-four: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,font=\footnotesize]
+ \node[circle,draw=ink,fill=hlblue!15,minimum size=8mm] (bl) at (-1.1,0){B};
+ \node[circle,draw=ink,fill=hlblue!15,minimum size=8mm] (br) at (1.1,0){B};
+ \node[circle,draw=ink,fill=hlamb!20,minimum size=6mm] (hb1) at (0,0.9){H};
+ \node[circle,draw=ink,fill=hlamb!20,minimum size=6mm] (hb2) at (0,-0.9){H};
+ \node[circle,draw=ink,fill=hlgreen!16,minimum size=6mm] (t1) at (-2.4,0.8){H};
+ \node[circle,draw=ink,fill=hlgreen!16,minimum size=6mm] (t2) at (-2.4,-0.8){H};
+ \node[circle,draw=ink,fill=hlgreen!16,minimum size=6mm] (t3) at (2.4,0.8){H};
+ \node[circle,draw=ink,fill=hlgreen!16,minimum size=6mm] (t4) at (2.4,-0.8){H};
+ \draw[ink,thick] (bl)--(t1); \draw[ink,thick] (bl)--(t2);
+ \draw[ink,thick] (br)--(t3); \draw[ink,thick] (br)--(t4);
+ \draw[hlred,thick] (bl) to[bend left=28] (hb1) to[bend left=28] (br);
+ \draw[hlred,thick] (bl) to[bend right=28] (hb2) to[bend right=28] (br);
+ \node[hlred,align=center] at (0,-2.0){two 3c--2e bridge bonds};
+ \node[hlgreen] at (-2.4,1.55){terminal 2c--2e};
+\end{tikzpicture}

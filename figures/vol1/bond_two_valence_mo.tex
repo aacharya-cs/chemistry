@@ -1,0 +1,25 @@
+% fig:bond-two-valence-mo: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\footnotesize,y=0.55cm]
+\def\lv#1#2#3{\draw[thick] (#1,#2)--(#1+0.7,#2); \node[right,font=\scriptsize] at (#1+0.75,#2){#3};}
+\def\pr#1#2{\draw[->,hlblue] (#1+0.25,#2-0.32)--(#1+0.25,#2+0.32); \draw[->,hlred] (#1+0.45,#2+0.32)--(#1+0.45,#2-0.32);}
+\def\up#1#2{\draw[->,hlblue] (#1+0.35,#2-0.32)--(#1+0.35,#2+0.32);}
+\node at (1.6,9.6){\textbf{N$_2$} (B$_2$, C$_2$, N$_2$)};
+\lv{0}{0}{} \pr{0}{0} \node[right,font=\scriptsize] at (0.75,0){$\sigma_{2s}$};
+\lv{0}{1.5}{} \pr{0}{1.5} \node[right,font=\scriptsize] at (0.75,1.5){$\sigma^*_{2s}$};
+\lv{-0.45}{4}{} \pr{-0.45}{4} \lv{0.45}{4}{} \pr{0.45}{4} \node[right,font=\scriptsize] at (1.25,4){$\pi_{2p}$};
+\lv{0}{5.5}{} \pr{0}{5.5} \node[right,font=\scriptsize] at (0.75,5.5){$\sigma_{2p}$};
+\lv{-0.45}{7.2}{} \lv{0.45}{7.2}{} \node[right,font=\scriptsize] at (1.25,7.2){$\pi^*_{2p}$};
+\lv{0}{8.6}{} \node[right,font=\scriptsize] at (0.75,8.6){$\sigma^*_{2p}$};
+\begin{scope}[xshift=5.5cm]
+\node at (0.8,9.6){\textbf{O$_2$} (O$_2$, F$_2$)};
+\lv{0}{0}{} \pr{0}{0} \node[right,font=\scriptsize] at (0.75,0){$\sigma_{2s}$};
+\lv{0}{1.5}{} \pr{0}{1.5} \node[right,font=\scriptsize] at (0.75,1.5){$\sigma^*_{2s}$};
+\lv{0}{3.6}{} \pr{0}{3.6} \node[right,font=\scriptsize] at (0.75,3.6){$\sigma_{2p}$};
+\lv{-0.45}{4.9}{} \pr{-0.45}{4.9} \lv{0.45}{4.9}{} \pr{0.45}{4.9} \node[right,font=\scriptsize] at (1.25,4.9){$\pi_{2p}$};
+\lv{-0.45}{7.2}{} \up{-0.45}{7.2} \lv{0.45}{7.2}{} \up{0.45}{7.2} \node[right,font=\scriptsize] at (1.25,7.2){$\pi^*_{2p}$};
+\lv{0}{8.6}{} \node[right,font=\scriptsize] at (0.75,8.6){$\sigma^*_{2p}$};
+\end{scope}
+\draw[<->,hlamb,thick,dashed] (2.6,4.2)--(5.2,3.7); \draw[<->,hlamb,thick,dashed] (2.6,5.3)--(4.85,4.9);
+\node[text=hlamb,font=\scriptsize,align=center] at (3.9,6.2){$\sigma_{2p}$ and $\pi_{2p}$\\swap places};
+\draw[->,ink] (-1.1,-0.5)--(-1.1,9) node[above,font=\scriptsize]{energy};
+\end{tikzpicture}

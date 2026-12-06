@@ -1,0 +1,739 @@
+% Volume II, Chapter 6: Haloalkanes and Haloarenes
+% Converted from the Organic Chemistry source by tools/convert/md2tex.py
+\ncertchapter{6}{Haloalkanes and Haloarenes}\chlabel{ch:halo}
+
+Replace one hydrogen of a hydrocarbon with a halogen and the molecule is transformed. The inert alkane
+becomes a reactive starting point for alcohols, amines, nitriles, ethers and new carbon--carbon bonds;
+benzene becomes the precursor of phenol and of the Grignard reagents that build complex molecules. Halogen
+compounds are also important in their own right: chloroform was the first widely used surgical anaesthetic,
+halothane replaced it, chloroquine fought malaria, and the fluorinated drug fluoxetine treats depression.
+Some, such as the freons and DDT, became famous for the damage they did. The chemistry of this chapter is
+dominated by one bond, C--X, and by one question about it: when a nucleophile attacks the carbon, does the
+halide leave first, or at the same moment? The answer --- S\textsubscript{N}1 or S\textsubscript{N}2 ---
+follows directly from the carbocation and steric ideas of Chapter 3.
+
+\section{The Carbon--Halogen Bond and Its Formation}\label{sec:halo-part-carbon-halogen-bond}
+
+\subsection{Classification and the nature of the C--X bond}\label{sec:halo-classification-nature-c}
+
+Halogen compounds are classified by the hybridisation of the carbon bearing the halogen. In
+\textbf{haloalkanes} (alkyl halides, R--X) it is sp\(^3\), and they are further labelled primary, secondary
+or tertiary (\chref{ch:orgfound}, Section~\ref{sec:found-degrees-carbon-hydrogen}). \textbf{Allylic} halides
+have X on an sp\(^3\) carbon next to a C=C (\(\mathrm{CH_2{=}CH{-}CH_2Cl}\)); \textbf{benzylic} halides have
+X on an sp\(^3\) carbon attached to a ring (\(\mathrm{C_6H_5CH_2Cl}\)). In \textbf{vinylic} halides
+(\(\mathrm{CH_2{=}CHCl}\)) and \textbf{haloarenes} (aryl halides, \(\mathrm{C_6H_5Cl}\)) the halogen is on
+an sp\(^2\) carbon, and as Section~\ref{sec:halo-haloarenes-resist-nucleophilic} shows, they behave very
+differently.
+
+Halogens are more electronegative than carbon, so the C--X bond is polar,
+\(\mathrm{C^{\delta+}{-}X^{\delta-}}\). The carbon is electron-poor and is the site of nucleophilic attack.
+Down the group, the halogen atom gets larger, its orbitals overlap less well with carbon's, and the bond
+becomes longer and weaker:
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}@{}}\toprule
+Bond & Bond length / pm & Bond enthalpy / \(\mathrm{kJ\,mol^{-1}}\) & Dipole moment of \(\mathrm{CH_3X}\) / D \\
+\midrule
+C--F & 139 & 452 & 1.85 \\
+C--Cl & 178 & 351 & 1.86 \\
+C--Br & 193 & 293 & 1.83 \\
+C--I & 214 & 234 & 1.64 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{ideabox}{}
+
+Polarity tells you \emph{where} a nucleophile attacks (the δ+ carbon); bond strength tells you \emph{how
+easily} the halide leaves. Because C--I is the weakest bond and iodide the most stable, least basic anion,
+reactivity in substitution is \(\mathrm{R{-}I > R{-}Br > R{-}Cl > R{-}F}\) --- the opposite of what polarity
+alone would suggest. Fluoroalkanes are so unreactive that fluorine is used in drugs and non-stick coatings
+precisely because the C--F bond survives.
+
+\end{ideabox}
+
+\subsection{Preparation}\label{sec:halo-preparation}
+
+\begin{reactionbox}{Preparations of haloalkanes}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{From alcohols} --- the most important laboratory route; the --OH, a poor leaving group, is
+  converted into a good one:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    with hydrogen halides: \(\mathrm{ROH + HCl \xrightarrow{ZnCl_2} RCl + H_2O}\) (Lucas reagent for 1° and
+    2°; 3° react with conc. HCl alone); HBr and HI need no catalyst.
+  \item
+    with phosphorus halides: \(\mathrm{3ROH + PCl_3 \to 3RCl + H_3PO_3}\);
+    \(\mathrm{ROH + PCl_5 \to RCl + POCl_3 + HCl}\); red P with \(\mathrm{Br_2}\) or \(\mathrm{I_2}\)
+    generates \(\mathrm{PBr_3}\) or \(\mathrm{PI_3}\) in situ.
+  \item
+    with thionyl chloride:
+    \(\mathrm{ROH + SOCl_2 \xrightarrow{pyridine} RCl + SO_2\!\uparrow + HCl\!\uparrow}\). The preferred
+    method: both by-products are gases, leaving pure RCl.
+  \end{itemize}
+\item
+  \textbf{From hydrocarbons}: free-radical halogenation of alkanes (gives mixtures,
+  \chref{ch:hydrocarbons}); addition of HX or \(\mathrm{X_2}\) to alkenes (Markovnikov or anti-Markovnikov,
+  \chref{ch:hydrocarbons}); allylic bromination with N-bromosuccinimide.
+\item
+  \textbf{Halogen exchange}:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \emph{Finkelstein reaction}:
+    \(\mathrm{RCl\ or\ RBr + NaI \xrightarrow{dry\ acetone} RI + NaCl\ or\ NaBr\!\downarrow}\). NaI
+    dissolves in acetone but NaCl and NaBr do not; their precipitation drives the equilibrium forward (Le
+    Chatelier).
+  \item
+    \emph{Swarts reaction}: \(\mathrm{RBr\ or\ RCl + AgF\ (or\ Hg_2F_2,\ CoF_2,\ SbF_3) \to RF}\).
+  \end{itemize}
+\end{enumerate}
+
+\end{reactionbox}
+
+Haloarenes are made by electrophilic halogenation of arenes with \(\mathrm{X_2}\) and a Lewis acid
+(\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-electrophilic-aromatic-substitution}) --- which works for
+Cl and Br but not for I (reversible) or F (too violent) --- and, more cleanly, from \textbf{diazonium salts}
+(\chref{ch:amines}): the \textbf{Sandmeyer reaction} replaces \(\mathrm{{-}N_2^+}\) by Cl or Br using
+CuCl/HCl or CuBr/HBr; the \textbf{Gattermann reaction} uses copper powder with HX; and simply warming with
+KI gives iodobenzene.
+
+\subsection{Physical properties}\label{sec:halo-physical-properties}
+
+Haloalkanes are polar, but they cannot hydrogen-bond to one another, so their boiling points are higher than
+those of alkanes of similar size but lower than those of alcohols. For a given alkyl group, the boiling
+point rises \(\mathrm{RF < RCl < RBr < RI}\), because the larger, more polarisable halogens give stronger
+London forces. Branching lowers the boiling point, as for alkanes: 1-bromobutane boils at 375 K,
+2-bromo-2-methylpropane at 346 K. Haloalkanes are only slightly soluble in water, since dissolving them
+would break water's hydrogen bonds without forming equally strong new ones. Bromo, iodo and polychloro
+compounds are denser than water.
+
+Among the dihalobenzenes the boiling points are close, but the \emph{para} isomer melts far higher
+(\emph{p}-dichlorobenzene 326 K; \emph{ortho} 256 K; \emph{meta} 249 K), because its symmetry lets it pack
+efficiently into a crystal --- the same pattern seen in \emph{trans} alkenes.
+
+\section{Nucleophilic Substitution and Elimination}\label{sec:halo-part-nucleophilic-substitution-elimination}
+
+\subsection{\texorpdfstring{The $\mathrm{S_N2}$ mechanism}{The SN2 mechanism}}\label{sec:halo-mechanism}
+
+When hydroxide reacts with bromomethane, \(\mathrm{CH_3Br + OH^- \to CH_3OH + Br^-}\), the rate is
+proportional to the concentrations of \emph{both} reactants: rate \(= k[\mathrm{CH_3Br}][\mathrm{OH^-}]\).
+Both must therefore be present in the slow step. The mechanism is a single concerted step, called
+\textbf{S\textsubscript{N}2} (substitution, nucleophilic, bimolecular):
+
+\begin{mechbox}{S$_\mathrm{N}$2 --- backside attack and inversion}
+
+\begin{center}
+\setchemfig{atom sep=2.0em}
+\chemfig{@{nu}HO^{-}}\ \ \chemfig{@{c}C(-[:90]H)(<[:220]H)(<:[:310]H)-[@{cb}]@{br}Br}
+\chemmove{\draw[curly](nu.east)..controls +(30:6mm) and +(150:6mm)..(c.west); \draw[curly](cb)..controls +(-90:5mm) and +(-120:5mm)..(br.south);}
+\ \ $\longrightarrow$\ \
+$\left[\ \chemfig{HO-[,1.1,,,dash pattern=on 2pt off 1.5pt]C(-[:90]H)(-[:220]H)(-[:320]H)-[,1.1,,,dash pattern=on 2pt off 1.5pt]Br}\ \right]^{\ddagger\,-}$
+\ \ $\longrightarrow$\ \
+\chemfig{HO-C(-[:90]H)(<[:-40]H)(<:[:230]H)}\ \ \chemfig{Br^{-}}
+\end{center}
+
+The nucleophile attacks the carbon from the side \textbf{opposite} to the leaving group (backside attack),
+where the C--Br σ\(^*\) antibonding orbital is largest and where the nucleophile is not repelled by the
+bromine's electrons. In the transition state the carbon is partly bonded to both OH and Br, which lie on a
+straight line, and the three hydrogens lie flat in a plane. As the Br leaves, the three hydrogens flip to
+the other side, like an umbrella turning inside out in the wind.
+
+\end{mechbox}
+
+Two consequences follow from this picture.
+
+\textbf{Stereochemistry: inversion of configuration.} If the carbon is a stereocentre, the product has the
+opposite spatial arrangement --- the \textbf{Walden inversion}. (\emph{R})-2-bromobutane with hydroxide
+gives (\emph{S})-butan-2-ol (the CIP label inverts here because OH takes the same priority rank that Br
+had). An S\textsubscript{N}2 reaction of a single enantiomer gives a single enantiomer of product.
+
+\textbf{Reactivity: steric hindrance controls the rate.} The nucleophile must reach the back of the carbon,
+which is shielded by whatever groups are attached to it. Each alkyl group in place of a hydrogen crowds the
+approach, so S\textsubscript{N}2 rates fall steeply:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{halo_approximate_relative_rates}
+\figcaption{fig:halo-approximate-relative-rates}{Approximate relative rates of S$_\mathrm{N}$2 reaction of alkyl bromides with a common nucleophile. Methyl reacts fastest; tertiary halides essentially do not react by S$_\mathrm{N}$2. Neopentyl bromide is primary, but its bulky \emph{tert}-butyl group next door blocks the backside almost completely.}
+\end{figure}
+
+S\textsubscript{N}2 is favoured by strong nucleophiles (\(\mathrm{OH^-}\), \(\mathrm{RO^-}\),
+\(\mathrm{CN^-}\), \(\mathrm{I^-}\)) and by \textbf{polar aprotic solvents} (acetone, DMSO, DMF), which
+dissolve ionic nucleophiles but do not hydrogen-bond to the anion, leaving it ``naked'' and reactive.
+
+\subsection{\texorpdfstring{The $\mathrm{S_N1}$ mechanism}{The SN1 mechanism}}\label{sec:halo-mechanism-5}
+
+2-Bromo-2-methylpropane reacts with water or hydroxide at a rate that depends only on its own concentration:
+rate \(= k[\mathrm{(CH_3)_3CBr}]\). The nucleophile is not involved in the slow step. The mechanism,
+\textbf{S\textsubscript{N}1} (unimolecular), has two steps:
+
+\begin{mechbox}{S$_\mathrm{N}$1 --- ionisation, then capture}
+
+\begin{center}
+\setchemfig{atom sep=2.0em}
+\chemfig{H_3C-C(-[2]CH_3)(-[6]CH_3)-[@{b}]@{br}Br}
+\chemmove{\draw[curly](b)..controls +(90:7mm) and +(90:7mm)..(br.north);}
+\ \ $\xrightarrow{\ \text{slow}\ }$\ \
+\chemfig{H_3C-C^{+}(-[:90]CH_3)-CH_3}\ \ \chemfig{Br^{-}}
+\ \ $\xrightarrow[\ \text{fast}\ ]{\ \mathrm{OH^-}\ \text{or}\ \mathrm{H_2O}\ }$\ \
+\chemfig{H_3C-C(-[2]CH_3)(-[6]CH_3)-OH}
+\end{center}
+
+\textbf{Step 1 (slow, rate-determining).} The C--Br bond ionises heterolytically, giving a planar tertiary
+carbocation and bromide. \textbf{Step 2 (fast).} The nucleophile bonds to the carbocation. Because the
+cation is planar, the nucleophile can attack from either face.
+
+\end{mechbox}
+
+The rate of S\textsubscript{N}1 depends on how easily the carbocation forms, so it follows carbocation
+stability (\chref{ch:electronic}, Section~\ref{sec:elec-carbocations}): \textbf{3° \textgreater{} 2°
+\textgreater{} 1° \textgreater{} methyl}, with allylic and benzylic halides also fast because their cations
+are resonance-stabilised. Tertiary bromides ionise roughly \(10^8\) times faster than methyl bromide in
+polar solvents. S\textsubscript{N}1 is favoured by weak nucleophiles (water, alcohols --- reactions in which
+the solvent is the nucleophile are called \emph{solvolysis}) and by \textbf{polar protic solvents} (water,
+alcohols, formic acid), which stabilise both the carbocation and the leaving anion by solvation.
+
+\textbf{Stereochemistry: racemisation.} Attack on either face of the planar carbocation is (nearly) equally
+likely, so a single enantiomer of a chiral tertiary or secondary halide gives a nearly racemic product. In
+practice there is usually a slight excess of inversion, because the departing halide partly shields the
+front face for a moment.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{halo_s_2_s}
+\figcaption{fig:halo-s-2-s}{S$_\mathrm{N}$2 and S$_\mathrm{N}$1 side by side. Every difference follows from whether the nucleophile is present in the rate-determining step.}
+\end{figure}
+
+\begin{misconception}
+
+``Tertiary halides react slowly'' is true only for S\textsubscript{N}2. Tertiary halides are the
+\emph{fastest} substrates for S\textsubscript{N}1. The question ``which reacts fastest?'' is meaningless
+until you know the conditions: with \(\mathrm{I^-}\) in acetone (S\textsubscript{N}2) the order is
+\(\mathrm{CH_3Br > CH_3CH_2Br > (CH_3)_2CHBr > (CH_3)_3CBr}\); in aqueous ethanol (S\textsubscript{N}1) it
+is exactly reversed. Benzyl and allyl halides are fast by both mechanisms.
+
+\end{misconception}
+
+\subsection{Nucleophiles and the products they give}\label{sec:halo-nucleophiles-products-they}
+
+Because the halide is such a good leaving group, haloalkanes are the gateway to most other functional
+groups:
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}@{}}\toprule
+Reagent & Nucleophile & Product & Class \\
+\midrule
+NaOH or KOH (aq) & \(\mathrm{OH^-}\) & ROH & alcohol \\
+\(\mathrm{H_2O}\) & \(\mathrm{H_2O}\) & ROH & alcohol \\
+\(\mathrm{NaOR'}\) & \(\mathrm{R'O^-}\) & \(\mathrm{ROR'}\) & ether (Williamson synthesis) \\
+NaI & \(\mathrm{I^-}\) & RI & iodoalkane \\
+\(\mathrm{NH_3}\) & \(\mathrm{NH_3}\) & \(\mathrm{RNH_2}\) (then \(\mathrm{R_2NH}\), \(\mathrm{R_3N}\), \(\mathrm{R_4N^+}\)) & amine \\
+\(\mathrm{LiAlH_4}\) & \(\mathrm{H^-}\) & RH & alkane \\
+\(\mathrm{R'COOAg}\) & \(\mathrm{R'COO^-}\) & \(\mathrm{R'COOR}\) & ester \\
+KCN & \(\mathrm{{:}C{\equiv}N^-}\) (attacks via C) & RCN & nitrile \\
+AgCN & attacks via N & RNC & isocyanide \\
+\(\mathrm{KNO_2}\) & \(\mathrm{{}^-O{-}N{=}O}\) (attacks via O) & R--O--N=O & alkyl nitrite \\
+\(\mathrm{AgNO_2}\) & attacks via N & \(\mathrm{R{-}NO_2}\) & nitroalkane \\
+\(\mathrm{R'C{\equiv}C^-Na^+}\) & acetylide & \(\mathrm{R'C{\equiv}CR}\) & alkyne \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Ambident nucleophiles.} Cyanide and nitrite have two different atoms that can donate an electron
+pair. Cyanide's charge and lone pairs make both C and N nucleophilic. With ionic KCN, the free cyanide ion
+attacks through carbon, the softer and more nucleophilic end, forming the stronger C--C bond:
+\textbf{nitriles}. With largely covalent AgCN, the carbon is tied up in the Ag--C bond and only the nitrogen
+lone pair is free: \textbf{isocyanides}. The same logic gives alkyl nitrites with \(\mathrm{KNO_2}\) and
+nitroalkanes with \(\mathrm{AgNO_2}\).
+
+\begin{connection}
+
+The reaction with cyanide is one of the few simple ways to make a new carbon--carbon bond, lengthening a
+chain by one carbon: hydrolysis of RCN gives RCOOH and reduction gives \(\mathrm{RCH_2NH_2}\). In industry,
+chemists avoid handling cyanide where possible, but the logic --- a carbon nucleophile replacing a halide
+--- is the basis of many syntheses of medicines.
+
+\end{connection}
+
+\subsection{Elimination, and the substitution--elimination competition}\label{sec:halo-elimination-substitution-elimination}
+
+Hydroxide and alkoxide ions are not only nucleophiles but also bases. Instead of attacking carbon, they can
+remove a proton from a carbon \emph{adjacent} to the C--X carbon (a β-hydrogen), while the halide leaves and
+a C=C forms. This \textbf{β-elimination} (dehydrohalogenation) was met in \chref{ch:hydrocarbons} as a
+preparation of alkenes; it follows Saytzeff's rule. The concerted, one-step version, \textbf{E2}, has rate
+\(= k[\mathrm{RX}][\mathrm{base}]\) and needs the β-H and the leaving group to be \emph{anti} to each other
+in the same plane; the two-step version, \textbf{E1}, goes through the same carbocation as
+S\textsubscript{N}1.
+
+Substitution and elimination always compete, and the conditions decide the winner:
+
+\begin{keybox}{}
+
+Elimination is favoured by a strong, bulky base (\(\mathrm{(CH_3)_3CO^-}\)), high temperature, alcoholic
+(rather than aqueous) KOH, and a tertiary substrate. Substitution is favoured by a good nucleophile that is
+a weak base (\(\mathrm{I^-}\), \(\mathrm{CN^-}\), \(\mathrm{RS^-}\)), lower temperature, aqueous solvent,
+and a primary substrate. Aqueous KOH on 1-bromopropane gives mainly propan-1-ol; alcoholic KOH on
+2-bromo-2-methylpropane gives almost entirely 2-methylpropene.
+
+\end{keybox}
+
+\subsection{Reactions with metals: Grignard reagents}\label{sec:halo-reactions-metals-grignard}
+
+In 1900 Victor Grignard discovered that haloalkanes react with magnesium turnings in dry ether to form
+\textbf{organomagnesium halides}, RMgX. The Mg inserts into the C--X bond and reverses the polarity of the
+carbon: in RMgX, carbon is bonded to the electropositive metal and carries a partial \emph{negative} charge,
+\(\mathrm{C^{\delta-}{-}Mg^{\delta+}}\). A Grignard reagent is therefore a source of a strongly basic and
+nucleophilic carbanion --- one of the most useful reagents in all of synthesis
+(Chapters~\ref{ch:alcohols}--\ref{ch:acids}).
+
+\[
+\mathrm{CH_3CH_2Br + Mg \xrightarrow{dry\ ether} CH_3CH_2MgBr}
+\]
+
+The carbanion is so basic that it takes a proton from any source more acidic than an alkane --- water,
+alcohols, amines, terminal alkynes --- giving the alkane: \(\mathrm{RMgX + H_2O \to RH + Mg(OH)X}\). That is
+why Grignard reagents must be prepared and used with rigorously dry reagents and glassware. (The ether
+solvent stabilises RMgX by coordinating to Mg with its lone pairs.) Haloalkanes also react with sodium in
+the Wurtz reaction (\chref{ch:hydrocarbons}).
+
+\begin{beyondbox}{}
+
+``Umpolung'' --- German for polarity reversal --- is the deep idea behind the Grignard reagent. In a
+haloalkane the carbon is an electrophile; in RMgX the same carbon is a nucleophile. By switching a carbon
+from one role to the other, chemists can join two carbons that would otherwise both be electrophilic.
+Grignard shared the 1912 Nobel Prize in Chemistry for the discovery.
+
+\end{beyondbox}
+
+\section{Haloarenes and Polyhalogen Compounds}\label{sec:halo-part-haloarenes-polyhalogen-compounds}
+
+\subsection{Why haloarenes resist nucleophilic substitution}\label{sec:halo-haloarenes-resist-nucleophilic}
+
+Chlorobenzene and chloroethane both contain a C--Cl bond, yet chloroethane is hydrolysed by warm aqueous
+NaOH while chlorobenzene survives boiling with it. Converting chlorobenzene to phenol industrially (the
+\textbf{Dow process}) needs 6--8\% NaOH at 623 K and 300 atm. Four reasons work together:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Resonance.} A chlorine lone pair is delocalised into the ring (+R effect, \chref{ch:electronic}),
+  giving the C--Cl bond partial double-bond character. It is shorter (169 pm, against 177 pm in
+  \(\mathrm{CH_3Cl}\)) and harder to break.
+\item
+  \textbf{Hybridisation.} The carbon is sp\(^2\); its greater \(s\)-character holds the bonding electrons
+  more tightly than an sp\(^3\) carbon would.
+\item
+  \textbf{No S\textsubscript{N}1 route.} Ionisation would give a phenyl cation, whose empty orbital is an
+  sp\(^2\) orbital in the ring plane, at right angles to the π system --- it cannot be stabilised by
+  resonance and is extremely unstable.
+\item
+  \textbf{No S\textsubscript{N}2 route.} Backside attack is impossible: the back of the C--Cl carbon lies
+  inside the ring, and the electron-rich π cloud repels an approaching nucleophile.
+\end{enumerate}
+
+Vinyl halides (\(\mathrm{CH_2{=}CHCl}\)) are unreactive for the same reasons.
+
+\subsection{\texorpdfstring{Activation by electron-withdrawing groups: $\mathrm{S_NAr}$}{Activation by electron-withdrawing groups: SNAr}}\label{sec:halo-activation-electron-withdrawing}
+
+The picture changes dramatically when nitro groups sit \emph{ortho} or \emph{para} to the halogen:
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}\toprule
+Compound & Conditions for hydrolysis to the phenol \\
+\midrule
+chlorobenzene & NaOH, 623 K, 300 atm \\
+4-nitrochlorobenzene & NaOH (aq), 443 K \\
+2,4-dinitrochlorobenzene & NaOH (aq), 368 K \\
+2,4,6-trinitrochlorobenzene & warm water, 323 K \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The mechanism here, \textbf{nucleophilic aromatic substitution} (S\textsubscript{N}Ar), is neither
+S\textsubscript{N}1 nor S\textsubscript{N}2. It is \emph{addition--elimination}: the nucleophile adds to the
+ring carbon bearing the halogen, forming a resonance-stabilised carbanion (the \textbf{Meisenheimer
+complex}), and then the halide leaves, restoring aromaticity.
+
+\begin{mechbox}{S$_\mathrm{N}$Ar --- addition then elimination}
+
+\begin{center}
+\setchemfig{atom sep=1.55em}
+\chemfig{[:-120]*6((-[:90]Cl)=-=(-[:-90]NO_2)-=-)}\ \ $\xrightarrow[\text{slow}]{\ \mathrm{OH^-}\ }$\ \
+\chemfig{[:-120]*6((-[:60]OH)(-[:120]Cl)-=-(=[:-90]N^{+}(-[:-150]O^{-})-[:-30]O^{-})-=-)}\ \ $\xrightarrow[\text{fast}]{\ -\mathrm{Cl^-}\ }$\ \
+\chemfig{[:-120]*6((-[:90]OH)=-=(-[:-90]NO_2)-=-)}
+\end{center}
+
+\textbf{Step 1 (slow).} Hydroxide attacks the carbon carrying Cl. That carbon becomes sp\(^3\), and the
+negative charge is pushed into the ring, onto the carbons \emph{ortho} and \emph{para} to the site of
+attack. With a nitro group \emph{para} (or \emph{ortho}), one resonance structure places the charge on the
+nitro-group oxygens, as drawn --- a large stabilisation. \textbf{Step 2 (fast).} Chloride leaves and the
+aromatic ring is restored. (The final phenol is deprotonated in base; acidification gives 4-nitrophenol.)
+
+\end{mechbox}
+
+\begin{ideabox}{}
+
+S\textsubscript{N}Ar is the mirror image of electrophilic aromatic substitution. There, a positive arenium
+ion is stabilised by electron-\emph{donating} groups at \emph{ortho/para}; here, a negative Meisenheimer
+complex is stabilised by electron-\emph{withdrawing} groups at \emph{ortho/para}. A \emph{meta} nitro group
+helps only by induction, because the charge never reaches the carbon that bears it --- so
+3-nitrochlorobenzene reacts far more slowly than its 2- and 4-isomers.
+
+\end{ideabox}
+
+\subsection{Other reactions of haloarenes}\label{sec:halo-other-reactions-haloarenes}
+
+\textbf{Electrophilic substitution.} The halogen is deactivating but \emph{ortho/para}-directing
+(\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-directive-influence-substituents}). Chlorobenzene is
+chlorinated, nitrated, sulphonated and Friedel--Crafts alkylated or acylated more slowly than benzene,
+giving mainly the \emph{para} product (with some \emph{ortho}): nitration gives 1-chloro-4-nitrobenzene as
+the major product.
+
+\textbf{Reactions with metals.} Haloarenes join alkyl or aryl groups with sodium:
+
+\[
+\textbf{Wurtz–Fittig:}\ \mathrm{C_6H_5Cl + CH_3Cl + 2Na \xrightarrow{dry\ ether} C_6H_5CH_3 + 2NaCl}
+\] \[
+\textbf{Fittig:}\ \mathrm{2C_6H_5Cl + 2Na \xrightarrow{dry\ ether} C_6H_5{-}C_6H_5 + 2NaCl}
+\]
+
+Bromobenzene forms a Grignard reagent, \(\mathrm{C_6H_5MgBr}\), in dry tetrahydrofuran or ether;
+chlorobenzene does so only with difficulty.
+
+\subsection{Polyhalogen compounds: uses and hazards}\label{sec:halo-polyhalogen-compounds-uses}
+
+Several compounds with more than one halogen atom are important enough to know individually --- partly for
+their uses, and partly as case studies in how useful chemicals can turn out to be harmful.
+
+\textbf{Dichloromethane} (\(\mathrm{CH_2Cl_2}\)) is a solvent for paint stripping, degreasing and
+decaffeinating coffee. At high exposure it depresses the central nervous system and is converted in the body
+to carbon monoxide.
+
+\textbf{Trichloromethane} (chloroform, \(\mathrm{CHCl_3}\)) was introduced as a surgical anaesthetic in 1847
+but abandoned because it damages the liver and heart. In light and air it is slowly oxidised to the
+extremely poisonous gas phosgene (carbonyl chloride):
+
+\[
+\mathrm{2CHCl_3 + O_2 \xrightarrow{light} 2COCl_2 + 2HCl}
+\]
+
+It is therefore stored in dark-coloured bottles filled to the brim, and 1\% ethanol is added, which converts
+any phosgene into the harmless diethyl carbonate.
+
+\textbf{Triiodomethane} (iodoform, \(\mathrm{CHI_3}\)), a yellow solid with a distinctive smell, was once
+used as an antiseptic. Its activity comes from the free iodine it releases, not from iodoform itself. It is
+the product of the iodoform test for methyl ketones and ethanol (\chsref{ch:alcohols}{ch:carbonyl}).
+
+\textbf{Tetrachloromethane} (carbon tetrachloride, \(\mathrm{CCl_4}\)) was used in fire extinguishers and
+dry cleaning. It damages the liver, and in the upper atmosphere it releases chlorine atoms that destroy
+ozone.
+
+\textbf{Freons} (chlorofluorocarbons, CFCs) such as \(\mathrm{CCl_2F_2}\) (freon-12) are unreactive,
+non-toxic and non-flammable, which made them ideal refrigerants and aerosol propellants. That very stability
+lets them survive long enough to reach the stratosphere, where ultraviolet light breaks the C--Cl bond, and
+each chlorine atom destroys thousands of ozone molecules in a radical chain:
+
+\[
+\mathrm{Cl^{\bullet} + O_3 \to ClO^{\bullet} + O_2}, \qquad \mathrm{ClO^{\bullet} + O \to Cl^{\bullet} + O_2}
+\]
+
+\textbf{DDT} (\emph{p,p'}-dichlorodiphenyltrichloroethane) was the first modern insecticide. Paul Müller
+received the 1948 Nobel Prize in Medicine for discovering its action, and it saved millions of lives by
+controlling the mosquitoes that carry malaria. But DDT is chemically very stable and fat-soluble, so it is
+not metabolised and accumulates in fatty tissue, its concentration rising at each step up a food chain
+(\textbf{biomagnification}). It thinned the eggshells of birds of prey, and its use was banned in many
+countries from the 1970s.
+
+\begin{connection}
+
+The Montreal Protocol of 1987, which phased out CFCs worldwide, is often called the most successful
+environmental treaty ever signed. The Antarctic ozone hole, first reported in 1985, has been slowly
+shrinking since about 2000, and is expected to recover to 1980 levels around the 2060s. The chemistry in
+this section --- a radical chain reaction started by the photolysis of a C--Cl bond --- is exactly the
+free-radical chemistry of \chref{ch:hydrocarbons}, played out over a whole planet.
+
+\end{connection}
+
+\section{Summary}\label{sec:halo-summary}
+% TODO(upgrade): write the summary
+
+\section{Problem Types}\label{sec:halo-problem-types}
+
+\subsection*{The C--X Bond, Substitution and Elimination}
+
+\begin{archetype}{Preparing haloalkanes and haloarenes}\label{arch:halo-1}
+
+\method Alcohol → RCl: \(\mathrm{SOCl_2}\) (cleanest), \(\mathrm{PCl_5}\), \(\mathrm{PCl_3}\),
+HCl/\(\mathrm{ZnCl_2}\). RBr/RI: HBr, HI, red P + \(\mathrm{X_2}\). RCl/RBr → RI: NaI in acetone
+(Finkelstein). → RF: AgF, \(\mathrm{Hg_2F_2}\), \(\mathrm{SbF_3}\) (Swarts). ArX: \(\mathrm{X_2/FeX_3}\) or
+diazonium + CuX (Sandmeyer).
+
+\prob{NEET}\label{prob:halo-1-1} Best reagent to convert ethanol into chloroethane with gaseous by-products
+only? \sol Thionyl chloride, \(\mathrm{SOCl_2}\) (by-products \(\mathrm{SO_2}\) and HCl).
+
+\prob{NEET}\label{prob:halo-1-2} \(\mathrm{CH_3CH_2Br + NaI \xrightarrow{acetone} CH_3CH_2I + NaBr}\) is the
+(a) Swarts (b) Finkelstein (c) Sandmeyer (d) Wurtz reaction. \sol (b).
+
+\prob{JEE Main}\label{prob:halo-1-3} Why does the Finkelstein reaction go to completion in acetone but not
+in water? \sol In acetone, NaCl and NaBr are insoluble and precipitate, removing a product and driving the
+equilibrium right. In water all the salts dissolve and the equilibrium is not pulled.
+
+\end{archetype}
+
+\begin{archetype}{Physical properties of halogen compounds}\label{arch:halo-2}
+
+\method Boiling point: larger halogen and longer chain → higher; branching → lower; RX between alkane and
+alcohol. Melting point of dihalobenzenes: \emph{para} highest (symmetry). Density: RI \textgreater{} RBr
+\textgreater{} RCl; polychloro and bromo compounds denser than water.
+
+\prob{NEET}\label{prob:halo-2-1} Highest boiling: (a) \(\mathrm{CH_3Cl}\) (b) \(\mathrm{CH_3Br}\) (c)
+\(\mathrm{CH_3I}\) (d) \(\mathrm{CH_3F}\)? \sol (c).
+
+\prob{JEE Main}\label{prob:halo-2-2} Arrange in increasing boiling point: 1-chlorobutane,
+2-chloro-2-methylpropane, 1-chloropropane, 1-bromobutane. \sol 1-Chloropropane (320 K) \textless{}
+2-chloro-2-methylpropane (324 K) \textless{} 1-chlorobutane (351 K) \textless{} 1-bromobutane (375 K).
+
+\prob{JEE Main}\label{prob:halo-2-3} Why does \emph{p}-dichlorobenzene melt higher than its \emph{o}- and
+\emph{m}-isomers? \sol It is symmetrical and packs closely in the crystal lattice, so more energy is needed
+to break the lattice.
+
+\end{archetype}
+
+\begin{archetype}{\texorpdfstring{$\mathrm{S_N1}$ versus $\mathrm{S_N2}$ reactivity}{SN1 versus SN2 reactivity}}\label{arch:halo-3}
+
+\method First decide the mechanism from the conditions: strong nucleophile + aprotic solvent →
+S\textsubscript{N}2 (methyl \textgreater{} 1° \textgreater{} 2° \textgreater{} 3°; neopentyl very slow);
+weak nucleophile + protic solvent → S\textsubscript{N}1 (3° \textgreater{} 2° \textgreater{} 1°; allyl,
+benzyl fast). Then use leaving group I \textgreater{} Br \textgreater{} Cl \textgreater{} F.
+
+\prob{NEET}\label{prob:halo-3-1} Most reactive towards S\textsubscript{N}2: (a) \(\mathrm{(CH_3)_3CCl}\) (b)
+\(\mathrm{(CH_3)_2CHCl}\) (c) \(\mathrm{CH_3CH_2Cl}\) (d) \(\mathrm{CH_3Cl}\)? \sol (d).
+
+\prob{NEET}\label{prob:halo-3-2} Most reactive towards S\textsubscript{N}1: (a) \(\mathrm{CH_3CH_2Br}\) (b)
+\(\mathrm{(CH_3)_2CHBr}\) (c) \(\mathrm{(CH_3)_3CBr}\) (d) \(\mathrm{CH_3Br}\)? \sol (c).
+
+\prob{JEE Main}\label{prob:halo-3-3} Arrange in decreasing S\textsubscript{N}1 reactivity:
+\(\mathrm{C_6H_5CH_2Br}\), \(\mathrm{C_6H_5CH(CH_3)Br}\), \(\mathrm{C_6H_5C(CH_3)_2Br}\),
+\(\mathrm{CH_3CH_2Br}\). \sol \(\mathrm{C_6H_5C(CH_3)_2Br}\) \textgreater{} \(\mathrm{C_6H_5CH(CH_3)Br}\)
+\textgreater{} \(\mathrm{C_6H_5CH_2Br}\) \textgreater{} \(\mathrm{CH_3CH_2Br}\) (tertiary benzylic
+\textgreater{} secondary benzylic \textgreater{} primary benzylic \textgreater{} primary).
+
+\prob{JEE Main}\label{prob:halo-3-4} Arrange in decreasing S\textsubscript{N}2 reactivity: 1-bromopentane,
+2-bromopentane, 1-bromo-2,2-dimethylpropane, 2-bromo-2-methylbutane. \sol 1-Bromopentane \textgreater{}
+2-bromopentane \textgreater{} 1-bromo-2,2-dimethylpropane (neopentyl) \textgreater{} 2-bromo-2-methylbutane
+(tertiary).
+
+\prob{JEE Advanced}\label{prob:halo-3-5} Doubling {[}\(\mathrm{OH^-}\){]} doubles the rate of reaction of a
+bromoalkane but doubling the bromoalkane concentration also doubles it. Which mechanism operates, and what
+happens to the optical activity if the substrate is (\emph{S})-2-bromobutane? \sol First order in each
+reactant: S\textsubscript{N}2. A single enantiomer of product forms, with inverted configuration:
+(\emph{R})-butan-2-ol, optically active.
+
+\end{archetype}
+
+\begin{archetype}{Stereochemical outcome of substitution}\label{arch:halo-4}
+
+\method S\textsubscript{N}2: complete inversion, optical activity retained (opposite configuration).
+S\textsubscript{N}1: racemisation (mostly), optical activity lost. Check whether the CIP label changes with
+priorities, not just geometry.
+
+\prob{NEET}\label{prob:halo-4-1} Hydrolysis of optically active 2-bromobutane by S\textsubscript{N}1 gives
+(a) retention (b) inversion (c) racemic mixture (d) \emph{meso} compound. \sol (c).
+
+\prob{JEE Main}\label{prob:halo-4-2} (\emph{R})-2-iodobutane is treated with \(\mathrm{NaI^*}\) (radioactive
+iodide) in acetone. Explain why the optical rotation falls to zero at twice the rate at which radioactive
+iodine is incorporated. \sol Each S\textsubscript{N}2 exchange inverts one molecule from \emph{R} to
+\emph{S}. One inverted molecule cancels the rotation of one unchanged \emph{R} molecule, so each exchange
+removes the rotation of \emph{two} molecules: racemisation is twice as fast as exchange. (This experiment
+proved the S\textsubscript{N}2 inversion.)
+
+\end{archetype}
+
+\begin{archetype}{Ambident nucleophiles and product prediction}\label{arch:halo-5}
+
+\method KCN → RCN (nitrile); AgCN → RNC (isocyanide). \(\mathrm{KNO_2}\) → R--ONO (nitrite);
+\(\mathrm{AgNO_2}\) → \(\mathrm{RNO_2}\) (nitro). Then follow the nucleophile table for other reagents.
+
+\prob{NEET}\label{prob:halo-5-1} \(\mathrm{CH_3CH_2Br + AgCN \to}\) (a) \(\mathrm{CH_3CH_2CN}\) (b)
+\(\mathrm{CH_3CH_2NC}\) (c) \(\mathrm{CH_3CH_2OH}\) (d) \(\mathrm{CH_2{=}CH_2}\). \sol (b).
+
+\prob{JEE Main}\label{prob:halo-5-2} Which reagent converts bromoethane into nitroethane? \sol Silver
+nitrite, \(\mathrm{AgNO_2}\).
+
+\prob{JEE Main}\label{prob:halo-5-3} Bromoethane with KCN followed by hydrolysis gives? \sol Propanenitrile,
+then propanoic acid: one carbon is added.
+
+\end{archetype}
+
+\begin{archetype}{Substitution versus elimination}\label{arch:halo-6}
+
+\method Aqueous \(\mathrm{OH^-}\), primary substrate, low temperature → substitution. Alcoholic KOH, bulky
+base, heat, tertiary substrate → elimination (Saytzeff). Good nucleophile/weak base (\(\mathrm{I^-}\),
+\(\mathrm{CN^-}\)) → substitution.
+
+\prob{NEET}\label{prob:halo-6-1} 2-Bromopropane with alcoholic KOH gives mainly (a) propan-2-ol (b) propene
+(c) propane (d) 2-ethoxypropane. \sol (b).
+
+\prob{JEE Main}\label{prob:halo-6-2} \emph{tert}-Butyl bromide with sodium ethoxide gives mainly
+2-methylpropene rather than \emph{tert}-butyl ethyl ether. Explain. \sol The tertiary carbon is too hindered
+for S\textsubscript{N}2, and ethoxide is a strong base; removing one of the nine accessible β-hydrogens (E2)
+is much easier. (To make the ether, use \emph{tert}-butoxide with bromoethane instead --- Chapter 7.)
+
+\end{archetype}
+
+\begin{archetype}{Grignard reagents}\label{arch:halo-7}
+
+\method RX + Mg (dry ether) → RMgX, with nucleophilic, basic carbon. Any compound with an acidic H
+(\(\mathrm{H_2O}\), ROH, \(\mathrm{RNH_2}\), RCOOH, terminal alkyne) destroys it, giving RH. Count acidic
+hydrogens to predict how many moles of RH (e.g.~methane from \(\mathrm{CH_3MgBr}\)) form.
+
+\prob{NEET}\label{prob:halo-7-1} \(\mathrm{CH_3MgBr + H_2O \to}\) (a) methanol (b) methane (c) ethane (d)
+methanal. \sol (b).
+
+\prob{JEE Main}\label{prob:halo-7-2} How many moles of methane are released when 1 mol of
+\(\mathrm{HOCH_2CH_2NH_2}\) reacts with excess \(\mathrm{CH_3MgBr}\)? \sol Acidic hydrogens: one O--H and
+two N--H: 3 mol \(\mathrm{CH_4}\).
+
+\prob{JEE Advanced}\label{prob:halo-7-3} Why can a Grignard reagent not be prepared from
+\(\mathrm{HOCH_2CH_2CH_2Br}\)? \sol As soon as any RMgBr forms, its carbanion takes the O--H proton of
+another molecule (an intramolecular or intermolecular acid--base reaction), destroying the reagent. The --OH
+must first be protected (e.g.~as an ether).
+
+\end{archetype}
+
+\subsection*{Haloarenes and Polyhalogen Compounds}
+
+\begin{archetype}{Reactivity of haloarenes towards nucleophiles}\label{arch:halo-8}
+
+\method Plain haloarenes and vinyl halides: very unreactive (resonance, sp\(^2\) C, no S\textsubscript{N}1
+or S\textsubscript{N}2 path). −R groups (--NO\(_2\), --CN) at \emph{ortho/para} activate
+S\textsubscript{N}Ar; more groups, more activation; \emph{meta} groups help little. Electron-donating groups
+deactivate.
+
+\prob{NEET}\label{prob:halo-8-1} Chlorobenzene is less reactive than chloroethane towards nucleophiles
+because (a) C--Cl in chlorobenzene has partial double-bond character (b) chlorobenzene is aromatic (c) Cl is
+more electronegative in chlorobenzene (d) chlorobenzene is a gas. \sol (a) (together with the sp\(^2\)
+carbon).
+
+\prob{JEE Main}\label{prob:halo-8-2} Arrange in increasing reactivity towards aqueous NaOH: chlorobenzene,
+2,4-dinitrochlorobenzene, 4-nitrochlorobenzene, 3-nitrochlorobenzene. \sol Chlorobenzene \textless{}
+3-nitrochlorobenzene \textless{} 4-nitrochlorobenzene \textless{} 2,4-dinitrochlorobenzene.
+
+\prob{JEE Advanced}\label{prob:halo-8-3} Why is 4-methoxychlorobenzene even less reactive than chlorobenzene
+towards hydroxide? \sol The +R methoxy group pushes electron density into the ring, destabilising the
+negatively charged Meisenheimer intermediate.
+
+\end{archetype}
+
+\begin{archetype}{Electrophilic substitution and metal coupling of haloarenes}\label{arch:halo-9}
+
+\method Halogen on the ring: deactivating, \emph{o/p}-directing; \emph{para} usually major. Na with ArX + RX
+→ Ar--R (Wurtz--Fittig); ArX + ArX → Ar--Ar (Fittig).
+
+\prob{NEET}\label{prob:halo-9-1} Nitration of chlorobenzene gives mainly (a) \emph{m}-chloronitrobenzene (b)
+\emph{p}-chloronitrobenzene (c) nitrobenzene (d) 2,4-dinitrochlorobenzene. \sol (b).
+
+\prob{JEE Main}\label{prob:halo-9-2} Chlorobenzene + bromoethane + Na in dry ether gives mainly? \sol
+Ethylbenzene (Wurtz--Fittig), with some biphenyl and butane as by-products.
+
+\end{archetype}
+
+\begin{archetype}{Polyhalogen compounds}\label{arch:halo-10}
+
+\method Recall key facts: chloroform → phosgene in light/air (dark bottles, 1\% ethanol); iodoform
+antiseptic by releasing \(\mathrm{I_2}\); CFCs and \(\mathrm{CCl_4}\) deplete ozone via Cl radicals; DDT
+stable, fat-soluble, biomagnifies.
+
+\prob{NEET}\label{prob:halo-10-1} Chloroform is stored in dark bottles because it is oxidised to (a)
+\(\mathrm{CO_2}\) (b) phosgene (c) \(\mathrm{CCl_4}\) (d) \(\mathrm{Cl_2}\). \sol (b).
+
+\prob{JEE Main}\label{prob:halo-10-2} Why are CFCs harmless at ground level but harmful in the stratosphere?
+\sol They are chemically inert in the lower atmosphere, so they persist and diffuse upwards; in the
+stratosphere UV light breaks the C--Cl bond, releasing Cl atoms that catalyse ozone destruction.
+
+\end{archetype}
+
+\begin{archetype}{Multi-step conversions through halogen compounds}\label{arch:halo-11}
+
+\method Use RX as a hub: ROH → RX (\(\mathrm{SOCl_2}\), PBr\(_3\)); RX → ROH, \(\mathrm{ROR'}\), RCN (+1 C),
+\(\mathrm{RNH_2}\), RMgX, alkene (alc. KOH). Alkene + HBr (with/without peroxide) installs X on the chosen
+carbon. Plan backwards from the product.
+
+\prob{JEE Main}\label{prob:halo-11-1} Convert propene into propan-1-ol. \sol HBr with peroxide gives
+1-bromopropane (anti-Markovnikov); aqueous KOH then gives propan-1-ol.
+
+\prob{JEE Main}\label{prob:halo-11-2} Convert ethanol into propanoic acid. \sol
+\[\mathrm{CH_3CH_2OH \xrightarrow{SOCl_2} CH_3CH_2Cl \xrightarrow{KCN} CH_3CH_2CN \xrightarrow{H_3O^+} CH_3CH_2COOH}\]
+
+\prob{JEE Advanced}\label{prob:halo-11-3} Convert 1-bromopropane into 2-bromopropane. \sol Alcoholic KOH
+(elimination) gives propene; HBr without peroxide adds by Markovnikov's rule to give 2-bromopropane.
+
+\end{archetype}
+
+\section{Practice Problems}\label{sec:halo-practice}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The C--Cl bonds of chloromethane and 2-chloro-2-methylpropane are similarly polar. Why does the second
+  react far faster by S\textsubscript{N}1?
+\item
+  Write the product of 1-bromobutane with (a) aqueous KOH (b) alcoholic KOH (c) KCN (d) AgNO\(_2\).
+\item
+  Which isomer of \(\mathrm{C_4H_9Br}\) reacts fastest by S\textsubscript{N}2 and which fastest by
+  S\textsubscript{N}1?
+\item
+  What happens to the optical activity when (\emph{S})-2-bromobutane undergoes hydrolysis by an
+  S\textsubscript{N}1 mechanism?
+\item
+  Why must Grignard reagents be prepared under anhydrous conditions?
+\item
+  Explain why 2,4,6-trinitrochlorobenzene is hydrolysed by warm water.
+\item
+  Write the products of the Fittig reaction of bromobenzene.
+\item
+  Why is 1\% ethanol added to chloroform?
+\end{enumerate}
+
+\subsection*{Answers}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The S\textsubscript{N}1 rate is set by how easily the carbocation forms, not by bond polarity. The
+  tertiary carbocation from 2-chloro-2-methylpropane is stabilised by +I and hyperconjugation (nine
+  α-hydrogens); the methyl cation has neither.
+\item
+  \begin{enumerate}
+  \def\labelenumii{(\alph{enumii})}
+  \tightlist
+  \item
+    Butan-1-ol. (b) But-1-ene. (c) Pentanenitrile, \(\mathrm{CH_3(CH_2)_3CN}\). (d) 1-Nitrobutane.
+  \end{enumerate}
+\item
+  S\textsubscript{N}2: 1-bromobutane (primary, unhindered). S\textsubscript{N}1: 2-bromo-2-methylpropane
+  (tertiary).
+\item
+  The product, butan-2-ol, is largely racemic, so optical activity is (almost entirely) lost.
+\item
+  The carbanion-like carbon of RMgX is a very strong base; water protonates it, giving the alkane and
+  destroying the reagent.
+\item
+  Three nitro groups at \emph{ortho} and \emph{para} positions stabilise the Meisenheimer intermediate so
+  strongly that even water is a good enough nucleophile.
+\item
+  Biphenyl, \(\mathrm{C_6H_5{-}C_6H_5}\), and sodium bromide.
+\item
+  To convert any phosgene formed by aerial oxidation into harmless diethyl carbonate.
+\end{enumerate}

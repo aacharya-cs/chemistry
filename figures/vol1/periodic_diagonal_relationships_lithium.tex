@@ -1,0 +1,9 @@
+% fig:periodic-diagonal-relationships-lithium: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+\foreach \c/\e in {0/Li,1/Be,2/B,3/C}{\node[draw=hlblue,fill=hlbluebg,minimum size=10mm,rounded corners=2pt] (a\c) at (\c*1.6,1.4){\textbf{\e}};}
+\foreach \c/\e in {0/Na,1/Mg,2/Al,3/Si}{\node[draw=hlblue,fill=hlbluebg,minimum size=10mm,rounded corners=2pt] (b\c) at (\c*1.6,0){\textbf{\e}};}
+\foreach \i/\j in {0/1,1/2,2/3}{\draw[<->,hlred,very thick] (a\i.south east)--(b\j.north west);}
+\node[font=\scriptsize,anchor=west] at (5.5,1.4){period 2};
+\node[font=\scriptsize,anchor=west] at (5.5,0){period 3};
+\node[font=\scriptsize,align=left,anchor=west] at (5.5,0.7){\textcolor{hlred}{diagonal pairs}: one step right\\(smaller) and one step down\\(larger) roughly cancel};
+\end{tikzpicture}

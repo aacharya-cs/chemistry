@@ -1,0 +1,17 @@
+% fig:bond-lewis-symbols-across: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\large]
+\def\d#1#2{\fill[hlred] #1++(#2) circle(1.6pt);}
+\foreach \e/\x in {Li/0,Be/1.5,B/3,C/4.5,N/6,O/7.5,F/9,Ne/10.5}{\node (\e) at (\x,0){\textbf{\e}};}
+% positions: top (0,0.32) right (0.42,0) bottom (0,-0.32) left (-0.42,0); pair offsets +-0.08
+\foreach \x/\n in {0/1,1.5/2,3/3,4.5/4,6/5,7.5/6,9/7,10.5/8}{
+ \pgfmathtruncatemacro{\t}{\n>=5 ? 2 : (\n>=1 ? 1 : 0)}
+ \pgfmathtruncatemacro{\r}{\n>=6 ? 2 : (\n>=2 ? 1 : 0)}
+ \pgfmathtruncatemacro{\b}{\n>=7 ? 2 : (\n>=3 ? 1 : 0)}
+ \pgfmathtruncatemacro{\l}{\n>=8 ? 2 : (\n>=4 ? 1 : 0)}
+ \ifnum\t=1 \fill[hlred] (\x,0.33) circle(1.6pt);\fi \ifnum\t=2 \fill[hlred] (\x-0.08,0.33) circle(1.6pt); \fill[hlred] (\x+0.08,0.33) circle(1.6pt);\fi
+ \ifnum\r=1 \fill[hlred] (\x+0.38,0) circle(1.6pt);\fi \ifnum\r=2 \fill[hlred] (\x+0.38,0.08) circle(1.6pt); \fill[hlred] (\x+0.38,-0.08) circle(1.6pt);\fi
+ \ifnum\b=1 \fill[hlred] (\x,-0.33) circle(1.6pt);\fi \ifnum\b=2 \fill[hlred] (\x-0.08,-0.33) circle(1.6pt); \fill[hlred] (\x+0.08,-0.33) circle(1.6pt);\fi
+ \ifnum\l=1 \fill[hlred] (\x-0.38,0) circle(1.6pt);\fi \ifnum\l=2 \fill[hlred] (\x-0.38,0.08) circle(1.6pt); \fill[hlred] (\x-0.38,-0.08) circle(1.6pt);\fi
+ \node[font=\scriptsize,text=hlgrey] at (\x,-0.75){\n};}
+\node[font=\scriptsize,text=hlgrey,anchor=east] at (-0.6,-0.75){valence e$^-$:};
+\end{tikzpicture}

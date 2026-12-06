@@ -1,0 +1,12 @@
+% fig:redox-n-factor-fall: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,y=0.62cm]
+\draw[->,thick,ink] (0,1.4)--(0,7.8) node[above]{ON of Mn};
+\foreach \n in {2,3,4,5,6,7}{\draw (-0.1,\n)--(0.1,\n); \node[left,font=\scriptsize] at (-0.15,\n){$+\n$};}
+\node[draw=hlvio,fill=hlviobg,rounded corners,anchor=west] (s) at (0.5,7){$\mathrm{MnO_4^-}$ (purple)};
+\node[draw=hlgreen,fill=hlgreenbg,rounded corners,anchor=west] (b) at (4.2,6){strongly basic, $n=1$: $\mathrm{MnO_4^{2-}}$ (green)};
+\node[draw=hlamb,fill=hlambbg,rounded corners,anchor=west] (n) at (4.2,4){neutral or weakly basic, $n=3$: $\mathrm{MnO_2}$ (brown solid)};
+\node[draw=hlblue,fill=hlbluebg,rounded corners,anchor=west] (a) at (4.2,2){acidic, $n=5$: $\mathrm{Mn^{2+}}$ (nearly colourless)};
+\draw[->,thick,hlgreen] (s.east) to[out=0,in=180] (b.west);
+\draw[->,thick,hlamb] (s.east) to[out=-15,in=180] (n.west);
+\draw[->,thick,hlblue] (s.east) to[out=-30,in=180] (a.west);
+\end{tikzpicture}

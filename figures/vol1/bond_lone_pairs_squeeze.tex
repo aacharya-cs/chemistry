@@ -1,0 +1,23 @@
+% fig:bond-lone-pairs-squeeze: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\footnotesize]
+\def\lp#1#2{\fill[hlamb!35,rotate around={#2:#1}] ($#1+(0,0.5)$) ellipse[x radius=0.22,y radius=0.38]; \fill[hlamb] ($#1+(#2+90:0.45)+(#2+180:0.06)$) circle(1.2pt); \fill[hlamb] ($#1+(#2+90:0.45)+(#2:0.06)$) circle(1.2pt);}
+\begin{scope}
+\node[circle,fill=ink!70,text=white,inner sep=1.5pt] (c) at (0,0){C};
+\foreach \a in {90,210,330}{\draw[thick] (c)--(\a:0.95); \node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] at (\a:1.1){H};}
+\draw[thick,dashed] (c)--(0,-0.45); \node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] at (0.15,-0.55){H};
+\node at (0,-1.6){CH$_4$: $109.5^\circ$}; \node[text=hlgrey,font=\scriptsize] at (0,-2.0){0 lone pairs};
+\end{scope}
+\begin{scope}[xshift=4cm]
+\node[circle,fill=hlblue!70,text=white,inner sep=1.5pt] (n) at (0,0){N};
+\fill[hlamb!35] (0,0.62) ellipse[x radius=0.24,y radius=0.36]; \fill[hlamb] (-0.07,0.7) circle(1.3pt); \fill[hlamb] (0.07,0.7) circle(1.3pt);
+\foreach \a in {200,270,340}{\draw[thick] (n)--(\a:0.95); \node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] at (\a:1.12){H};}
+\node at (0,-1.6){NH$_3$: $107^\circ$}; \node[text=hlgrey,font=\scriptsize] at (0,-2.0){1 lone pair};
+\end{scope}
+\begin{scope}[xshift=8cm]
+\node[circle,fill=hlred!75,text=white,inner sep=1.5pt] (o) at (0,0){O};
+\foreach \a in {60,120}{\fill[hlamb!35,rotate=\a-90] (0,0.62) ellipse[x radius=0.22,y radius=0.34];}
+\fill[hlamb] (60:0.66) circle(1.3pt); \fill[hlamb] (120:0.66) circle(1.3pt);
+\foreach \a in {232,308}{\draw[thick] (o)--(\a:0.95); \node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] at (\a:1.12){H};}
+\node at (0,-1.6){H$_2$O: $104.5^\circ$}; \node[text=hlgrey,font=\scriptsize] at (0,-2.0){2 lone pairs};
+\end{scope}
+\end{tikzpicture}

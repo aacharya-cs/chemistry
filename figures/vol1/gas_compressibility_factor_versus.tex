@@ -1,0 +1,10 @@
+% fig:gas-compressibility-factor-versus: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[x=0.9cm,y=1.4cm,>=Stealth,font=\footnotesize]
+ \draw[->,ink](0,0)--(6.4,0) node[right]{$P$};
+ \draw[->,ink](0,0)--(0,2.1) node[above]{$Z=\dfrac{PV}{nRT}$};
+ \draw[ink,dashed](0,1)--(6,1) node[right,font=\scriptsize]{ideal, $Z=1$};
+ \draw[hlblue,thick,smooth,tension=0.7] plot coordinates{(0,1)(1.2,0.82)(2.4,0.72)(3.6,0.83)(4.8,1.06)(6,1.35)};
+ \draw[hlred,thick,smooth,tension=0.7] plot coordinates{(0,1)(1.5,1.12)(3,1.25)(4.5,1.42)(6,1.6)};
+ \node[hlblue,font=\scriptsize] at (2.5,0.5){$\mathrm{N_2},\ \mathrm{CO_2}$};
+ \node[hlred,font=\scriptsize] at (4.7,1.78){$\mathrm{H_2},\ \mathrm{He}$};
+\end{tikzpicture}

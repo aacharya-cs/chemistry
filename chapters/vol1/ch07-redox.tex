@@ -1,0 +1,726 @@
+% Volume I, Chapter 7: Redox Reactions
+% Converted from the Physical Chemistry source by tools/convert/md2tex.py
+\ncertchapter{7}{Redox Reactions}\chlabel{ch:redox}
+
+\section{Foundations of Electron Transfer}\label{sec:redox-part-foundations-electron-transfer}
+
+Almost every reaction that releases usable energy --- burning fuel, respiring glucose, discharging a
+battery, corroding iron --- is a \textbf{redox} reaction: a transfer of electrons from one species to
+another. This chapter gives that transfer a precise accounting. It builds directly on the equivalent concept
+of \chref{ch:basic}, sharpens it with the idea of an \emph{oxidation number}, and ends by pointing toward
+the electrochemistry of Class 12, where the electron transfer is made to do work through a wire.
+
+\subsection{Oxidation and reduction: from oxygen to electrons}\label{sec:redox-oxidation-reduction-oxygen}
+
+The oldest definitions were about oxygen and hydrogen: \textbf{oxidation} was gaining oxygen (or losing
+hydrogen), \textbf{reduction} was losing oxygen (or gaining hydrogen). That view explained rusting and
+smelting but missed reactions with no oxygen at all, such as \(\mathrm{2Na + Cl_2 \to 2NaCl}\).
+
+The three definitions are not rivals but successive widenings, each one containing the last as a special
+case:
+
+\begin{figure}[htbp]
+\centering
+\figinput{redox_three_generations_definition}
+\figcaption{fig:redox-three-generations-definition}{Three generations of the definition of oxidation. Gaining oxygen and losing hydrogen both mean that the element's electrons are pulled away from it, so both are special cases of electron loss.}
+\end{figure}
+
+The modern, unifying definition is about electrons. \textbf{Oxidation is loss of electrons; reduction is
+gain of electrons.} The two always occur together --- electrons have to go somewhere --- so the combined
+process is \emph{redox}. Two mnemonics capture it: \textbf{OIL RIG} (Oxidation Is Loss, Reduction Is Gain)
+and \textbf{LEO the lion says GER} (Lose Electrons Oxidation, Gain Electrons Reduction).
+
+\begin{ideabox}{}
+
+Oxidation and reduction are two halves of one event. Whenever a species loses electrons (is oxidised),
+another must gain them (is reduced), in exactly equal number. Redox bookkeeping is, at bottom, just
+conservation of electrons.
+
+\end{ideabox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_oxidation_reduction_one}
+\figcaption{fig:redox-oxidation-reduction-one}{Oxidation and reduction as one event. Zinc gives two electrons to a copper ion: the species that is oxidised is the reducing agent, and the species that is reduced is the oxidising agent.}
+\end{figure}
+
+\subsection{Oxidation number: a bookkeeping charge}\label{sec:redox-oxidation-number-bookkeeping}
+
+To track electrons even in covalent molecules, we assign each atom an \textbf{oxidation number} (ON) --- the
+charge it \emph{would} carry if every shared pair went entirely to the more electronegative atom. It is a
+bookkeeping device, not a real charge, but it is exact and rule-based:
+
+\begin{itemize}
+\tightlist
+\item
+  A free element (\(\mathrm{O_2}\), \(\mathrm{Na}\), \(\mathrm{P_4}\)) has ON \(0\).
+\item
+  A monatomic ion's ON equals its charge (\(\mathrm{Na^+}\) is \(+1\), \(\mathrm{S^{2-}}\) is \(-2\)).
+\item
+  Fluorine is always \(-1\); group 1 always \(+1\), group 2 always \(+2\).
+\item
+  Oxygen is usually \(-2\), but \(-1\) in peroxides (\(\mathrm{H_2O_2}\)), \(-\tfrac12\) in superoxides
+  (\(\mathrm{KO_2}\)), and \(+2\) in \(\mathrm{OF_2}\).
+\item
+  Hydrogen is usually \(+1\), but \(-1\) in metal hydrides (\(\mathrm{NaH}\)).
+\item
+  The ONs in a neutral molecule sum to \(0\); in an ion, to the ion's charge.
+\end{itemize}
+
+The definition is easiest to see on a single molecule. In water every bonding pair is handed, for counting
+purposes, to the more electronegative oxygen:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_oxidation_number_bookkeeping}
+\figcaption{fig:redox-oxidation-number-bookkeeping}{Oxidation number as a bookkeeping charge. Giving both bonding pairs to the more electronegative oxygen leaves each H one electron short ($+1$) and O two electrons over ($-2$). The sum, $2(+1)+(-2)=0$, matches the neutral molecule.}
+\end{figure}
+
+One element can sit at many oxidation numbers, and laying them out on a vertical scale is the quickest way
+to see what a species can do. Nitrogen spans the whole range from \(-3\) to \(+5\):
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_oxidation_number_ladder}
+\figcaption{fig:redox-oxidation-number-ladder}{The oxidation-number ladder for nitrogen. A species at the top can only accept electrons, one at the bottom can only give them, and one in the middle can do both --- the origin of disproportionation.}
+\end{figure}
+
+These rules let us find even fractional \emph{average} oxidation states, which signal a mixture of oxidation
+states within one formula.
+
+\begin{exbox}{}
+
+\textbf{Oxidation number of S in \(\mathrm{S_4O_6^{2-}}\) (dithionate/tetrathionate).} Let it be \(x\).
+Oxygen contributes \(6(-2) = -12\); the total must equal the charge, \(-2\):
+\(4x - 12 = -2 \Rightarrow x = +2.5\). The fraction is an \emph{average} --- two of the four sulphurs are
+\(+5\) and two are \(0\).
+
+\end{exbox}
+
+\subsection{Oxidising and reducing agents}\label{sec:redox-oxidising-reducing-agents}
+
+The \textbf{oxidising agent} (oxidant) is the species that \emph{causes} oxidation by accepting electrons
+--- so it is itself \emph{reduced}. The \textbf{reducing agent} (reductant) donates electrons and is itself
+\emph{oxidised}. Identify them by watching which atom's oxidation number falls (reduced, the oxidant) and
+which rises (oxidised, the reductant).
+
+\begin{misconception}
+
+A common slip is to think the oxidising agent is the one oxidised. It is the opposite: the oxidising agent
+is \emph{reduced} (it takes electrons), and the reducing agent is \emph{oxidised} (it gives them). The agent
+does \emph{to} the other what its own name describes.
+
+\end{misconception}
+
+\subsection{Types of redox reactions}\label{sec:redox-types-redox-reactions}
+
+Four familiar patterns and two special ones cover almost every case:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Combination:} elements unite, e.g.~\(\mathrm{C + O_2 \to CO_2}\).
+\item
+  \textbf{Decomposition:} a compound splits with ON changes, e.g.~\(\mathrm{2H_2O \to 2H_2 + O_2}\).
+\item
+  \textbf{Displacement:} a more reactive element ejects a less reactive one --- metal displacement
+  (\(\mathrm{Zn + CuSO_4 \to ZnSO_4 + Cu}\)) or non-metal displacement
+  (\(\mathrm{Cl_2 + 2KBr \to 2KCl + Br_2}\)).
+\item
+  \textbf{Disproportionation:} \emph{one} element in a single intermediate oxidation state is simultaneously
+  oxidised \emph{and} reduced, e.g.~\(\mathrm{Cl_2 + 2OH^- \to Cl^- + ClO^- + H_2O}\).
+\item
+  \textbf{Comproportionation:} the reverse --- two species of the same element in different states meet at
+  one intermediate state.
+\end{itemize}
+
+Disproportionation needs an element in an intermediate oxidation state (one with a state both above and
+below available); an element already at its highest or lowest state cannot disproportionate.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_disproportionation_chlorine_element}
+\figcaption{fig:redox-disproportionation-chlorine-element}{Disproportionation of chlorine, $\mathrm{Cl_2 + 2OH^- \to Cl^- + ClO^- + H_2O}$. The element starts in an intermediate state ($0$) and moves both down (reduced to $-1$) and up (oxidised to $+1$) in the same reaction.}
+\end{figure}
+
+\section{Balancing Redox Equations}\label{sec:redox-part-balancing-redox-equations}
+
+\subsection{Balancing redox equations: the oxidation-number method}\label{sec:redox-balancing-redox-equations}
+
+Because electrons are conserved, the total drop in oxidation number (electrons gained) must equal the total
+rise (electrons lost). The method: assign ONs, find the change per atom, cross-multiply so the losses and
+gains balance, then finish by balancing the remaining atoms and charge.
+
+Drawn as brackets over the equation, the electron count for the worked example below takes one glance:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_oxidation_number_method}
+\figcaption{fig:redox-oxidation-number-method}{The oxidation-number method as two brackets. The fall in oxidation number (blue) and the rise (red) are multiplied by the smallest factors that make them equal; those factors become the coefficients of the oxidant and the reductant.}
+\end{figure}
+
+\begin{exbox}{}
+
+\textbf{Balance \(\mathrm{MnO_4^- + C_2O_4^{2-} \to Mn^{2+} + CO_2}\) (acidic).} Mn falls \(+7 \to +2\)
+(gain \(5\)); each C rises \(+3 \to +4\), and each \(\mathrm{C_2O_4^{2-}}\) has two C (loss \(2\)). To
+match, take \(2\,\mathrm{MnO_4^-}\) (gain \(10\)) and \(5\,\mathrm{C_2O_4^{2-}}\) (loss \(10\)). Balancing O
+with \(\mathrm{H_2O}\) and H with \(\mathrm{H^+}\): \[
+2\mathrm{MnO_4^-} + 5\mathrm{C_2O_4^{2-}} + 16\mathrm{H^+} \to 2\mathrm{Mn^{2+}} + 10\mathrm{CO_2} + 8\mathrm{H_2O}.
+\]
+
+\end{exbox}
+
+\subsection{Balancing redox equations: the ion-electron (half-reaction) method}\label{sec:redox-balancing-redox-equations-6}
+
+The half-reaction method balances mass and charge separately and is the cleaner route for ionic equations.
+The steps: split into an oxidation and a reduction half-reaction; balance the main atoms; balance O by
+adding \(\mathrm{H_2O}\); balance H by adding \(\mathrm{H^+}\); balance charge by adding electrons; scale
+the two halves to equal electrons; add them. \textbf{In basic medium}, add as many \(\mathrm{OH^-}\) to both
+sides as there are \(\mathrm{H^+}\), converting \(\mathrm{H^+ + OH^- \to H_2O}\).
+
+\begin{exbox}{}
+
+\textbf{Reduction half of \(\mathrm{MnO_4^-}\) in acid.} \(\mathrm{MnO_4^-} \to \mathrm{Mn^{2+}}\); balance
+O with \(4\mathrm{H_2O}\), H with \(8\mathrm{H^+}\), charge with \(5e^-\): \[
+\mathrm{MnO_4^- + 8H^+ + 5e^- \to Mn^{2+} + 4H_2O}.
+\] The \(5\) electrons here are exactly the permanganate n-factor in acid.
+
+\end{exbox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_ion_electron_method}
+\figcaption{fig:redox-ion-electron-method}{The ion-electron method as a fixed sequence. Mass is balanced first (steps 2--4), charge last (step 5), and the electrons must cancel exactly when the halves are added.}
+\end{figure}
+
+\section{Equivalents, Titrations, and Their Applications}\label{sec:redox-part-equivalents-titrations-applications}
+
+\subsection{The n-factor, equivalent mass, and redox titrations}\label{sec:redox-n-factor-equivalent}
+
+The \textbf{n-factor} of a species in a redox reaction is the number of electrons it gains or loses per
+formula unit. As in \chref{ch:basic}, the \textbf{equivalent mass} is \(M/n\text{-factor}\), and equivalents
+react one-to-one, so \(N_1V_1 = N_2V_2\). Crucially, the n-factor depends on the \emph{reaction}, not the
+formula --- permanganate is a \(5\)-electron oxidant in acid, \(3\) in neutral/weakly basic, and \(1\) in
+strongly basic medium.
+
+\begin{keybox}{}
+
+\[
+n\text{-factor} = |\Delta(\text{oxidation number})|\times(\text{atoms}),\qquad E = \frac{M}{n\text{-factor}},\qquad N_1V_1 = N_2V_2
+\]
+
+\end{keybox}
+
+Here \(E\) is the equivalent mass, \(M\) the molar mass, and in the titration relation \(N_1V_1 = N_2V_2\)
+each side is (normality \(\times\) volume) --- the equivalents delivered by each solution, which the law of
+equivalence sets equal. For the common oxidants: \(\mathrm{KMnO_4}\) (acid) \(n=5\), \(E = 158/5 = 31.6\);
+\(\mathrm{K_2Cr_2O_7}\) (acid) \(n=6\), \(E = 294/6 = 49\); \(\mathrm{H_2O_2}\) \(n=2\), \(E = 17\).
+
+Permanganate is the standard example of an n-factor that depends on the medium. The same
+\(\mathrm{MnO_4^-}\) ion stops at a different rung of the manganese ladder in acid, neutral and strongly
+basic solution:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_n_factor_fall}
+\figcaption{fig:redox-n-factor-fall}{The n-factor of $\mathrm{KMnO_4}$ is the fall in manganese's oxidation number, which depends on the medium: $7\to2$ in acid ($n=5$, $E=31.6$), $7\to4$ in neutral solution ($n=3$, $E=52.7$), and $7\to6$ in strongly basic solution ($n=1$, $E=158$).}
+\end{figure}
+
+\subsection{Redox titrations in practice}\label{sec:redox-redox-titrations-practice}
+
+Three families dominate. \textbf{Permanganometry} uses \(\mathrm{KMnO_4}\), which is self-indicating --- the
+first excess drop turns the solution pink. \textbf{Dichrometry} uses \(\mathrm{K_2Cr_2O_7}\), a primary
+standard, with an external redox indicator. \textbf{Iodometry} liberates \(\mathrm{I_2}\) from an oxidant
+(via \(\mathrm{I^-}\)) and titrates it against standard \textbf{thiosulphate},
+\(\mathrm{I_2 + 2S_2O_3^{2-} \to 2I^- + S_4O_6^{2-}}\), with starch as indicator; \emph{iodimetry} instead
+titrates a reductant directly with standard \(\mathrm{I_2}\).
+
+Iodometry is indirect, which is why it confuses students: the oxidant being measured never meets the
+burette. It is converted, mole for mole of electrons, into iodine, and the iodine is what gets titrated:
+
+\begin{figure}[htbp]
+\centering
+\figinput{redox_logic_iodometric_titration}
+\figcaption{fig:redox-logic-iodometric-titration}{The logic of an iodometric titration. Because each step transfers the same number of electrons, the thiosulphate used measures the original oxidant. Starch is added near the end, because a large amount of iodine binds to it irreversibly and blurs the endpoint.}
+\end{figure}
+
+\begin{beyondbox}{}
+
+Redox titrations run the modern world quietly. The classic roadside breathalyser was a dichromate redox
+reaction: ethanol vapour reduces orange \(\mathrm{Cr_2O_7^{2-}}\) to green \(\mathrm{Cr^{3+}}\), and the
+depth of the colour change measures the alcohol. The vitamin C content printed on a juice carton is
+determined by iodimetry --- ascorbic acid reduces \(\mathrm{I_2}\), and the endpoint comes with starch's
+blue-black flash. And the residual chlorine that keeps a swimming pool safe is checked daily by iodometric
+titration.
+
+\end{beyondbox}
+
+\section{Redox and Reactivity}\label{sec:redox-part-redox-reactivity}
+
+\subsection{Redox and reactivity: activity series and cell potential}\label{sec:redox-redox-reactivity-activity}
+
+Whether a displacement will actually happen is set by the \textbf{activity (reactivity) series}: a metal
+displaces the ions of any metal below it. This ordering is quantified in Class 12 by the \textbf{standard
+electrode potential} \(E^\circ\): a reaction is feasible when the cell potential
+\(E^\circ_{\text{cell}} = E^\circ_{\text{cathode}} - E^\circ_{\text{anode}}\) is positive, which is the same
+statement as \chref{ch:thermo}'s spontaneity criterion \(\Delta G^\circ < 0\), written in electrical form:
+the work a cell can do is charge times voltage, so \(\Delta G^\circ = -nFE^\circ_{\text{cell}}\), where
+\(n\) is the number of electrons transferred and \(F = 96\,485\ \mathrm{C\,mol^{-1}}\) is the charge on a
+mole of electrons. Redox is where thermodynamics, equilibrium, and electricity meet.
+
+Two pictures make this concrete. The activity series is a ranking of how readily each metal gives up
+electrons; a galvanic cell such as the Daniell cell lets that electron transfer happen through an external
+wire, so it can be measured as a voltage.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_left_activity_series}
+\figcaption{fig:redox-left-activity-series}{Left: the activity series --- any metal displaces the ions of metals below it. Right: the Daniell cell, in which the reaction $\mathrm{Zn + Cu^{2+} \to Zn^{2+} + Cu}$ is split into two half-cells so that the transferred electrons flow through a wire and register as a cell potential.}
+\end{figure}
+
+\begin{connection}
+
+Everything in this chapter is one conservation law --- electrons are neither created nor destroyed ---
+wearing different clothes. Oxidation numbers count the electrons, the two balancing methods enforce the
+count, the n-factor turns it into equivalents, and the electrode potential turns it into a voltage. Master
+the electron count and redox becomes bookkeeping you can always close.
+
+\end{connection}
+
+\section{Summary}\label{sec:redox-summary}
+% TODO(upgrade): write the summary
+
+\section{Problem Types}\label{sec:redox-problem-types}
+
+\subsection*{Foundations of Electron Transfer}
+
+\begin{archetype}{Assigning oxidation numbers}\label{arch:redox-1}
+
+\method Apply the rules in order (F \(=-1\); group 1/2 fixed; O \(=-2\) except peroxide/superoxide; H
+\(=+1\) except hydride) and let the sum equal the species charge. A fractional result is an \emph{average}
+over atoms in different states.
+
+\prob{NEET}\label{prob:redox-1-1} Oxidation number of Mn in \(\mathrm{KMnO_4}\)? \sol
+\(+1 + x + 4(-2) = 0 \Rightarrow x = +7\).
+
+\prob{JEE Main}\label{prob:redox-1-2} Oxidation number of Cr in \(\mathrm{K_2Cr_2O_7}\)? \sol
+\(2(+1) + 2x + 7(-2) = 0 \Rightarrow 2x = 12 \Rightarrow x = +6\).
+
+\prob{JEE}\label{prob:redox-1-3} Average oxidation number of S in \(\mathrm{Na_2S_2O_3}\) (sodium
+thiosulphate)? \sol \(2(+1) + 2x + 3(-2) = 0 \Rightarrow 2x = 4 \Rightarrow x = +2\).
+
+\prob{JEE Main}\label{prob:redox-1-4} Oxidation number of Fe in \(\mathrm{Fe_3O_4}\)? \sol
+\(3x + 4(-2) = 0 \Rightarrow x = +8/3\) (a mix of one \(\mathrm{Fe^{2+}}\) and two \(\mathrm{Fe^{3+}}\)).
+
+\end{archetype}
+
+\begin{archetype}{Oxidising and reducing agents}\label{arch:redox-2}
+
+\method The species whose oxidation number \emph{falls} is reduced and is the oxidising agent; the one whose
+number \emph{rises} is oxidised and is the reducing agent.
+
+\prob{NEET}\label{prob:redox-2-1} In \(\mathrm{Zn + CuSO_4 \to ZnSO_4 + Cu}\), name the oxidant and
+reductant. \sol \(\mathrm{Cu^{2+}}\) is reduced (\(+2\to0\)) --- the oxidant; Zn is oxidised (\(0\to+2\))
+--- the reductant.
+
+\prob{JEE Main}\label{prob:redox-2-2} In
+\(\mathrm{MnO_4^- + 5Fe^{2+} + 8H^+ \to Mn^{2+} + 5Fe^{3+} + 4H_2O}\), which is the oxidising agent? \sol
+\(\mathrm{MnO_4^-}\) (Mn \(+7\to+2\)); \(\mathrm{Fe^{2+}}\) is the reducing agent.
+
+\prob{JEE}\label{prob:redox-2-3} How many electrons are transferred in the reduction of one
+\(\mathrm{MnO_4^-}\) to \(\mathrm{Mn^{2+}}\)? \sol \(+7\to+2\) is a gain of \(5\) electrons.
+
+\prob{NEET}\label{prob:redox-2-4} In \(\mathrm{H_2S + Cl_2 \to 2HCl + S}\), the reducing agent is? \sol
+\(\mathrm{H_2S}\) --- sulphur rises \(-2\to0\); chlorine (\(0\to-1\)) is the oxidant.
+
+\end{archetype}
+
+\begin{archetype}{Classifying redox reactions}\label{arch:redox-3}
+
+\method Combination, decomposition and displacement follow the atom rearrangement; \emph{disproportionation}
+is one element in an intermediate state going both up and down; \emph{comproportionation} is its reverse. An
+element already at its highest or lowest state cannot disproportionate.
+
+\prob{JEE Main}\label{prob:redox-3-1} Classify \(\mathrm{Cl_2 + 2OH^- \to Cl^- + ClO^- + H_2O}\). \sol
+Disproportionation --- Cl goes \(0\to-1\) and \(0\to+1\).
+
+\prob{NEET}\label{prob:redox-3-2} Classify \(\mathrm{2H_2O_2 \to 2H_2O + O_2}\). \sol Disproportionation of
+oxygen: peroxide O (\(-1\)) goes to \(-2\) (in \(\mathrm{H_2O}\)) and \(0\) (in \(\mathrm{O_2}\)).
+
+\prob{JEE}\label{prob:redox-3-3} Classify \(\mathrm{Cl_2 + 2KBr \to 2KCl + Br_2}\). \sol Displacement ---
+the more reactive \(\mathrm{Cl_2}\) displaces bromine.
+
+\prob{JEE Advanced}\label{prob:redox-3-4} Can \(\mathrm{F^-}\) or \(\mathrm{MnO_4^-}\) disproportionate?
+\sol Neither easily --- F is at its lowest state (\(-1\)) and Mn in \(\mathrm{MnO_4^-}\) is at its highest
+(\(+7\)); disproportionation needs an intermediate state.
+
+\end{archetype}
+
+\begin{archetype}{Average and mixed oxidation states}\label{arch:redox-4}
+
+\method When one element occupies two environments, the rule gives an \emph{average}; identify the
+individual states from the structure.
+
+\prob{JEE}\label{prob:redox-4-1} Oxidation states of the two nitrogens in \(\mathrm{NH_4NO_3}\)? \sol \(-3\)
+(ammonium) and \(+5\) (nitrate); the average is \(+1\).
+
+\prob{NEET}\label{prob:redox-4-2} Average oxidation number of C in \(\mathrm{C_6H_{12}O_6}\) (glucose)? \sol
+\(6x + 12(+1) + 6(-2) = 0 \Rightarrow x = 0\).
+
+\prob{JEE Advanced}\label{prob:redox-4-3} Oxidation number of S in \(\mathrm{S_4O_6^{2-}}\)? \sol
+\(4x - 12 = -2 \Rightarrow x = +2.5\) (average of two \(+5\) and two \(0\)).
+
+\end{archetype}
+
+\subsection*{Balancing Redox Equations}
+
+\begin{archetype}{Balancing by the oxidation-number method}\label{arch:redox-5}
+
+\method Equate total electrons lost and gained by cross-multiplying the ON changes, then balance the
+remaining atoms (O with \(\mathrm{H_2O}\), H with \(\mathrm{H^+}\)) and charge.
+
+\prob{JEE Main}\label{prob:redox-5-1} Coefficients in
+\(\mathrm{MnO_4^- + C_2O_4^{2-} + H^+ \to Mn^{2+} + CO_2 + H_2O}\)? \sol \(2,\ 5,\ 16 \to 2,\ 10,\ 8\) (Mn
+gains \(5\times2\), C loses \(1\times10\)).
+
+\prob{JEE}\label{prob:redox-5-2} Balance \(\mathrm{Cu + HNO_3(dilute) \to Cu(NO_3)_2 + NO + H_2O}\). \sol \[
+\mathrm{3Cu + 8HNO_3 \to 3Cu(NO_3)_2 + 2NO + 4H_2O}
+\] (Cu loses \(2\times3\) electrons, N gains \(3\times2\)).
+
+\prob{JEE Advanced}\label{prob:redox-5-3} How many moles of \(\mathrm{CO_2}\) form per mole of
+\(\mathrm{MnO_4^-}\) in D1? \sol \(10\) \(\mathrm{CO_2}\) per \(2\) \(\mathrm{MnO_4^-}\), i.e.~\(5\) per
+\(\mathrm{MnO_4^-}\).
+
+\prob{NEET}\label{prob:redox-5-4} In \(\mathrm{2MnO_4^- + 5H_2O_2 + 6H^+ \to 2Mn^{2+} + 5O_2 + 8H_2O}\),
+what is \(\mathrm{H_2O_2}\) acting as? \sol A reducing agent (O rises \(-1\to0\); Mn is reduced).
+
+\end{archetype}
+
+\begin{archetype}{Balancing by the ion-electron method (acidic)}\label{arch:redox-6}
+
+\method Balance each half-reaction's atoms, then O with \(\mathrm{H_2O}\), H with \(\mathrm{H^+}\), charge
+with electrons; scale to equal electrons and add.
+
+\prob{JEE Main}\label{prob:redox-6-1} Write the reduction half-reaction of \(\mathrm{MnO_4^-}\) in acid.
+\sol \[
+\mathrm{MnO_4^- + 8H^+ + 5e^- \to Mn^{2+} + 4H_2O}.
+\]
+
+\prob{JEE}\label{prob:redox-6-2} Write the reduction half-reaction of \(\mathrm{Cr_2O_7^{2-}}\) in acid.
+\sol \[
+\mathrm{Cr_2O_7^{2-} + 14H^+ + 6e^- \to 2Cr^{3+} + 7H_2O}.
+\]
+
+\prob{JEE Advanced}\label{prob:redox-6-3} Combine E2 with \(\mathrm{Fe^{2+}\to Fe^{3+}+e^-}\). \sol \[
+\mathrm{Cr_2O_7^{2-} + 6Fe^{2+} + 14H^+ \to 2Cr^{3+} + 6Fe^{3+} + 7H_2O}.
+\]
+
+\end{archetype}
+
+\begin{archetype}{Balancing by the ion-electron method (basic)}\label{arch:redox-7}
+
+\method Balance as in acid, then neutralise every \(\mathrm{H^+}\) by adding an equal number of
+\(\mathrm{OH^-}\) to both sides (\(\mathrm{H^+ + OH^- \to H_2O}\)).
+
+\prob{JEE}\label{prob:redox-7-1} Reduction half-reaction of \(\mathrm{MnO_4^-}\) in neutral/weakly basic
+medium (to \(\mathrm{MnO_2}\))? \sol \(\mathrm{MnO_4^- + 2H_2O + 3e^- \to MnO_2 + 4OH^-}\) (n-factor \(3\)).
+
+\prob{JEE Advanced}\label{prob:redox-7-2} In strongly basic medium,
+\(\mathrm{MnO_4^- + e^- \to MnO_4^{2-}}\); the n-factor is? \sol \(1\) (Mn \(+7\to+6\)).
+
+\end{archetype}
+
+\subsection*{Equivalents, Titrations, and Their Applications}
+
+\begin{archetype}{The n-factor}\label{arch:redox-8}
+
+\method The n-factor is the electrons exchanged per formula unit --- read it from the half-reaction, not the
+formula.
+
+\prob{JEE Main}\label{prob:redox-8-1} n-factors of \(\mathrm{KMnO_4}\) in acidic, neutral and strongly basic
+media? \sol \(5,\ 3,\ 1\).
+
+\prob{NEET}\label{prob:redox-8-2} n-factor of \(\mathrm{K_2Cr_2O_7}\) as an acid-medium oxidant? \sol \(6\)
+(two Cr, each \(+6\to+3\)).
+
+\prob{JEE}\label{prob:redox-8-3} n-factors of oxalate \(\mathrm{C_2O_4^{2-}}\) and of \(\mathrm{FeSO_4}\)?
+\sol Oxalate \(2\) (two C, each \(+3\to+4\)); \(\mathrm{FeSO_4}\) \(1\).
+
+\prob{JEE}\label{prob:redox-8-4} n-factor of thiosulphate in \(\mathrm{2S_2O_3^{2-}\to S_4O_6^{2-}+2e^-}\)?
+\sol \(1\) per \(\mathrm{S_2O_3^{2-}}\) (average S \(+2\to+2.5\), two S).
+
+\end{archetype}
+
+\begin{archetype}{Equivalent mass in redox}\label{arch:redox-9}
+
+\method Equivalent mass \(= M/n\text{-factor}\), with the n-factor from the specific reaction.
+
+\prob{JEE Main}\label{prob:redox-9-1} Equivalent mass of \(\mathrm{KMnO_4}\) (\(M=158\)) in acid? \sol
+\(158/5 = 31.6\).
+
+\prob{NEET}\label{prob:redox-9-2} Equivalent mass of \(\mathrm{K_2Cr_2O_7}\) (\(M=294\)) as an oxidant? \sol
+\(294/6 = 49\).
+
+\prob{JEE}\label{prob:redox-9-3} Equivalent mass of \(\mathrm{H_2O_2}\) (\(M=34\)) acting as an oxidant or
+reductant? \sol \(34/2 = 17\) (n-factor \(2\) either way).
+
+\prob{JEE}\label{prob:redox-9-4} Equivalent mass of oxalic acid dihydrate \(\mathrm{H_2C_2O_4\cdot2H_2O}\)
+(\(M=126\)) in redox? \sol \(126/2 = 63\).
+
+\end{archetype}
+
+\begin{archetype}{Redox titration stoichiometry}\label{arch:redox-10}
+
+\method Equate equivalents (\(N_1V_1=N_2V_2\)) or moles via electron balance: (moles oxidant
+\(\times n_{\text{ox}}\)) \(=\) (moles reductant \(\times n_{\text{red}}\)).
+
+\prob{JEE Main}\label{prob:redox-10-1} \(20\ \mathrm{mL}\) of \(0.1\ \mathrm{M}\) \(\mathrm{KMnO_4}\) (acid)
+oxidises how many moles of \(\mathrm{Fe^{2+}}\)? \sol \(5(0.1\times0.020) = 0.010\ \mathrm{mol}\).
+
+\prob{JEE}\label{prob:redox-10-2} \(25\ \mathrm{mL}\) of \(0.02\ \mathrm{M}\) \(\mathrm{K_2Cr_2O_7}\)
+titrates how many moles of \(\mathrm{Fe^{2+}}\)? \sol \(6(0.02\times0.025) = 0.003\ \mathrm{mol}\).
+
+\prob{NEET}\label{prob:redox-10-3} Moles of \(\mathrm{C_2O_4^{2-}}\) oxidised by \(0.004\ \mathrm{mol}\)
+\(\mathrm{MnO_4^-}\) in acid? \sol Electron balance: \(0.004\times5 = 0.020\) electrons; oxalate n-factor
+\(2\Rightarrow 0.020/2 = 0.010\ \mathrm{mol}\).
+
+\prob{JEE Advanced}\label{prob:redox-10-4} \(0.010\ \mathrm{mol}\) \(\mathrm{Fe^{2+}}\) needs how many mL of
+\(0.02\ \mathrm{M}\) \(\mathrm{KMnO_4}\) (acid)? \sol meq \(\mathrm{Fe^{2+}} = 10\);
+\(V = 10/(0.02\times5\times1000)\times1000 = 100\ \mathrm{mL}\).
+
+\end{archetype}
+
+\begin{archetype}{Iodometry and iodimetry}\label{arch:redox-11}
+
+\method An oxidant liberates \(\mathrm{I_2}\) from excess \(\mathrm{I^-}\); the \(\mathrm{I_2}\) is titrated
+with thiosulphate, \(\mathrm{I_2 + 2S_2O_3^{2-}\to 2I^- + S_4O_6^{2-}}\).
+
+\prob{JEE Main}\label{prob:redox-11-1} Moles of thiosulphate needed for \(0.010\ \mathrm{mol}\)
+\(\mathrm{I_2}\)? \sol \(0.020\ \mathrm{mol}\) (\(1:2\)).
+
+\prob{JEE}\label{prob:redox-11-2} In \(\mathrm{2Cu^{2+} + 4I^- \to 2CuI + I_2}\), how much \(\mathrm{I_2}\)
+(and then thiosulphate) comes from \(0.020\ \mathrm{mol}\) \(\mathrm{Cu^{2+}}\)? \sol
+\(\mathrm{I_2} = 0.010\ \mathrm{mol}\); thiosulphate \(= 0.020\ \mathrm{mol}\).
+
+\prob{NEET}\label{prob:redox-11-3} What is the n-factor of \(\mathrm{I_2}\) when reduced to
+\(\mathrm{I^-}\)? \sol \(2\) (each \(\mathrm{I_2 + 2e^- \to 2I^-}\)).
+
+\end{archetype}
+
+\begin{archetype}{Volume strength and peroxide redox}\label{arch:redox-12}
+
+\method For \(\mathrm{H_2O_2}\), ``\(x\) volume'' gives normality \(x/5.6\) and molarity \(x/11.2\); its
+redox n-factor is \(2\).
+
+\prob{JEE}\label{prob:redox-12-1} Normality of ``\(11.2\) volume'' \(\mathrm{H_2O_2}\)? \sol
+\(11.2/5.6 = 2\ \mathrm{N}\).
+
+\prob{JEE Main}\label{prob:redox-12-2} Volume of \(0.1\ \mathrm{N}\) \(\mathrm{KMnO_4}\) needed to titrate
+\(10\ \mathrm{mL}\) of ``\(5.6\) volume'' \(\mathrm{H_2O_2}\)? \sol \(\mathrm{H_2O_2}\) is
+\(1\ \mathrm{N}\); meq \(= 10\); \(V = 10/0.1 = 100\ \mathrm{mL}\).
+
+\end{archetype}
+
+\begin{archetype}{Disproportionation stoichiometry}\label{arch:redox-13}
+
+\method Split the single reactant's atoms into the oxidised and reduced products by electron balance.
+
+\prob{JEE}\label{prob:redox-13-1} In \(\mathrm{Cl_2 + 2OH^- \to Cl^- + ClO^- + H_2O}\), moles of
+\(\mathrm{ClO^-}\) per mole of \(\mathrm{Cl_2}\)? \sol \(1\) mole \(\mathrm{ClO^-}\) (and \(1\) mole
+\(\mathrm{Cl^-}\)) per \(\mathrm{Cl_2}\).
+
+\prob{JEE Advanced}\label{prob:redox-13-2} Balance the manganate disproportionation
+\(\mathrm{MnO_4^{2-} \to MnO_4^- + MnO_2}\) in acid. \sol \[
+\mathrm{3MnO_4^{2-} + 4H^+ \to 2MnO_4^- + MnO_2 + 2H_2O}
+\] (Mn \(+6\to+7\) twice, \(+6\to+4\) once).
+
+\end{archetype}
+
+\begin{archetype}{Electron and mole relationships}\label{arch:redox-14}
+
+\method Total electrons transferred \(=\) (moles) \(\times\) (n-factor); equate across oxidant and
+reductant.
+
+\prob{JEE Main}\label{prob:redox-14-1} Moles of electrons gained when \(2\ \mathrm{mol}\)
+\(\mathrm{MnO_4^-}\) is reduced to \(\mathrm{Mn^{2+}}\)? \sol \(2\times5 = 10\ \mathrm{mol}\).
+
+\prob{NEET}\label{prob:redox-14-2} Moles of electrons lost when \(3\ \mathrm{mol}\) \(\mathrm{C_2O_4^{2-}}\)
+is oxidised to \(\mathrm{CO_2}\)? \sol \(3\times2 = 6\ \mathrm{mol}\).
+
+\prob{JEE}\label{prob:redox-14-3} How many moles of \(\mathrm{Fe^{2+}}\) does \(1\ \mathrm{mol}\)
+\(\mathrm{K_2Cr_2O_7}\) oxidise in acid? \sol Electron balance:
+\(1\times6 = 6 = n_{\mathrm{Fe}}\times1 \Rightarrow 6\ \mathrm{mol}\).
+
+\end{archetype}
+
+\begin{archetype}{Multi-centre reductants and mixed samples}\label{arch:redox-15}
+
+\method When one formula unit carries \emph{several} oxidisable centres, its n-factor is the \textbf{sum} of
+the electron losses: for ferrous oxalate \(\mathrm{FeC_2O_4}\), iron gives \(1\) (\(+2\to+3\)) and the
+oxalate gives \(2\), so \(n = 3\). A species with nothing left to oxidise (e.g.~\(\mathrm{Fe^{3+}}\) with
+sulphate) contributes \(n = 0\). For mixtures, total the electrons and divide by the oxidant's n-factor.
+
+\prob{JEE Main}\label{prob:redox-15-1} Moles of \(\mathrm{KMnO_4}\) (acid) needed to oxidise a mixture of
+one mole each of \(\mathrm{FeC_2O_4}\), \(\mathrm{Fe_2(C_2O_4)_3}\), \(\mathrm{FeSO_4}\) and
+\(\mathrm{Fe_2(SO_4)_3}\)? \sol Electron count: \(\mathrm{FeC_2O_4}\) gives \(3\);
+\(\mathrm{Fe_2(C_2O_4)_3}\) has \(\mathrm{Fe^{3+}}\) (nothing) but three oxalates, \(6\);
+\(\mathrm{FeSO_4}\) gives \(1\); \(\mathrm{Fe_2(SO_4)_3}\) gives \(0\). Total \(= 10\); moles
+\(\mathrm{KMnO_4} = 10/5 = 2\).
+
+\prob{JEE}\label{prob:redox-15-2} Equivalent mass of \(\mathrm{FeC_2O_4}\) (\(M = 144\)) against
+\(\mathrm{KMnO_4}\)? \sol \(n = 1 + 2 = 3\), so \(E = 144/3 = 48\).
+
+\prob{JEE Advanced}\label{prob:redox-15-3} \(0.144\ \mathrm{g}\) of pure \(\mathrm{FeC_2O_4}\) is dissolved
+in dilute \(\mathrm{H_2SO_4}\). Volume of \(0.1\ \mathrm{M}\) \(\mathrm{KMnO_4}\) needed? \sol Moles
+\(= 10^{-3}\); equivalents \(= 3\times10^{-3}\); \(N_{\mathrm{KMnO_4}} = 0.5\);
+\(V = 3\times10^{-3}/0.5 = 6\ \mathrm{mL}\).
+
+\prob{NEET}\label{prob:redox-15-4} Mohr's salt is \(\mathrm{FeSO_4\cdot(NH_4)_2SO_4\cdot6H_2O}\), of molar
+mass \(M\). What is its equivalent mass in a \(\mathrm{KMnO_4}\) titration? \sol Only \(\mathrm{Fe^{2+}}\)
+is oxidised (\(n=1\)), so the equivalent mass equals the molar mass, \(M/1\).
+
+\end{archetype}
+
+\begin{archetype}{Back-titration and multi-step redox sequences}\label{arch:redox-16}
+
+\method Track equivalents through each stage: (equivalents consumed by the sample) \(=\) (equivalents taken)
+\(-\) (equivalents left over, found by titrating the excess). In multi-step schemes, conserve the key
+element across the steps.
+
+\prob{JEE}\label{prob:redox-16-1} A sample of \(\mathrm{MnO_2}\) consumes \(0.08\) equivalents of oxalic
+acid out of \(0.1\) equivalents added. The excess oxalic acid requires what volume of \(0.02\ \mathrm{M}\)
+\(\mathrm{KMnO_4}\) (acid)? \sol Excess \(= 0.02\) eq; \(N = 0.02\times5 = 0.1\);
+\(V = 0.02/0.1 = 0.2\ \mathrm{L} = 200\ \mathrm{mL}\).
+
+\prob{JEE Main}\label{prob:redox-16-2} \(0.01\ \mathrm{M}\) \(\mathrm{KMnO_4}\) is run from a
+\(50\ \mathrm{mL}\) burette (initial reading zero) into \(20.0\ \mathrm{mL}\) of \(0.05\ \mathrm{M}\) Mohr's
+salt. The volume left in the burette at the end point? \sol meq of
+\(\mathrm{Fe^{2+}} = 20\times0.05\times1 = 1\); \(V_{\mathrm{KMnO_4}} = 1/(0.01\times5) = 20\ \mathrm{mL}\);
+left \(= 50 - 20 = 30\ \mathrm{mL}\).
+
+\prob{JEE Advanced}\label{prob:redox-16-3} \(\mathrm{MnCl_2}\) in solution is quantitatively converted to
+\(\mathrm{KMnO_4}\) (by peroxodisulphate); the permanganate is then just destroyed by \(225\ \mathrm{g}\) of
+oxalic acid dihydrate-free basis (\(M = 90\)). Mass of \(\mathrm{MnCl_2}\) (\(M = 126\)) in the original
+solution? \sol Oxalic acid \(= 2.5\ \mathrm{mol} = 5\) eq \(=\) eq of \(\mathrm{MnO_4^-}\); moles
+\(\mathrm{MnO_4^-} = 5/5 = 1\). Mn is conserved, so \(\mathrm{MnCl_2} = 1\ \mathrm{mol} = 126\ \mathrm{g}\).
+
+\end{archetype}
+
+\begin{archetype}{Percentage composition by redox titration}\label{arch:redox-17}
+
+\method Titrate an aliquot, scale to the whole solution, convert moles to mass, and divide by the sample
+mass. This is \chref{ch:basic}'s purity archetype powered by redox equivalents.
+
+\prob{JEE Advanced}\label{prob:redox-17-1} A \(5.6\ \mathrm{g}\) iron-containing sample is dissolved and
+made up to \(250\ \mathrm{mL}\); a \(25.0\ \mathrm{mL}\) aliquot needs \(12.5\ \mathrm{mL}\) of
+\(0.03\ \mathrm{M}\) \(\mathrm{KMnO_4}\). Percentage of iron (\(M = 56\)) by weight? \sol
+\(\mathrm{MnO_4^-} = 3.75\times10^{-4}\ \mathrm{mol}\); \(\mathrm{Fe^{2+}}\) in aliquot
+\(= 5\times3.75\times10^{-4} = 1.875\times10^{-3}\); in \(250\ \mathrm{mL}\):
+\(1.875\times10^{-2}\ \mathrm{mol} = 1.05\ \mathrm{g}\); \(y = 1.05/5.6\times100 = 18.75\%\).
+
+\prob{NEET}\label{prob:redox-17-2} A \(1.58\ \mathrm{g}\) sample of impure \(\mathrm{KMnO_4}\) (\(M = 158\))
+oxidises exactly \(0.045\ \mathrm{mol}\) of \(\mathrm{Fe^{2+}}\) in acid. Percentage purity? \sol Moles
+\(\mathrm{KMnO_4} = 0.045/5 = 9\times10^{-3}\); mass \(= 1.422\ \mathrm{g}\); purity
+\(= 1.422/1.58\times100 = 90\%\).
+
+\end{archetype}
+
+\begin{archetype}{Medium-dependent products and stoichiometry}\label{arch:redox-18}
+
+\method The \emph{products} --- and hence the n-factors on both sides --- change with the medium. Balance
+electrons with the correct pair for the stated medium before touching the mole ratios.
+
+\prob{JEE Advanced}\label{prob:redox-18-1} In neutral or faintly alkaline solution, \(8\) moles of
+\(\mathrm{MnO_4^-}\) quantitatively oxidise thiosulphate to a sulphur product. How many moles of it form?
+\sol Here \(\mathrm{MnO_4^-}\to\mathrm{MnO_2}\) (\(3e^-\)) and
+\(\mathrm{S_2O_3^{2-}}\to2\,\mathrm{SO_4^{2-}}\) (\(8e^-\) per thiosulphate). Electrons \(= 8\times3 = 24\);
+thiosulphate \(= 3\); sulphate \(= 6\) moles.
+
+\prob{JEE}\label{prob:redox-18-2} In basic medium, how many moles of \(\mathrm{MnO_4^-}\)
+(\(\to\mathrm{MnO_2}\)) oxidise one mole of \(\mathrm{I^-}\) to \(\mathrm{IO_3^-}\)? \sol
+\(\mathrm{I^-}\to\mathrm{IO_3^-}\) loses \(6e^-\); each \(\mathrm{MnO_4^-}\) gains \(3\); so \(2\) moles: \[
+\mathrm{2MnO_4^- + I^- + H_2O \to 2MnO_2 + IO_3^- + 2OH^-}.
+\]
+
+\end{archetype}
+
+\begin{archetype}{Available chlorine and unusual oxidation states}\label{arch:redox-19}
+
+\method \emph{Available chlorine} is the mass of \(\mathrm{Cl_2}\) a bleaching-powder sample can liberate,
+per unit sample mass, usually measured iodometrically (\(\mathrm{Cl_2}\) has \(n = 2\)). For exotic species,
+fall back on the oxidation-number rules --- peroxide linkages and mixed sites produce the ``strange''
+answers.
+
+\prob{JEE}\label{prob:redox-19-1} \(5\ \mathrm{g}\) of bleaching powder liberates iodine that needs
+\(40\ \mathrm{mL}\) of \(1\ \mathrm{N}\) thiosulphate. Percentage of available chlorine
+(\(M_{\mathrm{Cl_2}} = 71\))? \sol Equivalents \(= 0.04\); moles \(\mathrm{Cl_2} = 0.02\); mass
+\(= 1.42\ \mathrm{g}\); available chlorine \(= 1.42/5\times100 = 28.4\%\).
+
+\prob{JEE Advanced}\label{prob:redox-19-2} Ozonolysis of \(\mathrm{ClO_2}\) yields the oxide
+\(\mathrm{Cl_2O_6}\). Average oxidation state of chlorine in it? \sol \(2x - 12 = 0 \Rightarrow x = +6\)
+(structurally one \(+5\) and one \(+7\), averaging \(+6\) --- the archetype 7.14 idea again).
+
+\prob{NEET}\label{prob:redox-19-3} Oxidation state of chromium in the blue peroxide \(\mathrm{CrO_5}\)? \sol
+Four of the five oxygens are peroxidic (\(-1\)), one is oxidic (\(-2\)):
+\(x - 2 - 4 = 0 \Rightarrow x = +6\).
+
+\end{archetype}
+
+\subsection*{Redox and Reactivity}
+
+\begin{archetype}{Activity series and feasibility}\label{arch:redox-20}
+
+\method A metal displaces the ions of any metal below it in the reactivity series; quantitatively, a redox
+reaction is feasible when \(E^\circ_{\text{cell}} > 0\), equivalently
+\(\Delta G^\circ = -nFE^\circ_{\text{cell}} < 0\).
+
+\prob{NEET}\label{prob:redox-20-1} Will \(\mathrm{Zn}\) displace \(\mathrm{Cu^{2+}}\) from solution? \sol
+Yes --- Zn lies above Cu in the activity series (more readily oxidised).
+
+\prob{JEE Main}\label{prob:redox-20-2} Will copper displace \(\mathrm{Fe^{2+}}\)? \sol No --- Cu is below
+Fe, so the reaction is non-spontaneous (\(E^\circ_{\text{cell}} < 0\)).
+
+\prob{JEE}\label{prob:redox-20-3} A cell has \(E^\circ_{\text{cell}} = +1.10\ \mathrm{V}\) with \(n = 2\).
+Sign of \(\Delta G^\circ\)? \sol \(\Delta G^\circ = -nFE^\circ < 0\) --- spontaneous.
+
+\prob{JEE Advanced}\label{prob:redox-20-4} Order the reducing power implied by \(E^\circ\): a more negative
+\(E^\circ\) means a \_\_\_ reducing agent. \sol \emph{stronger} --- it is more readily oxidised (loses
+electrons more easily).
+
+\end{archetype}
+
+\section{Practice Problems}\label{sec:redox-practice}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Oxidation number of Cl in \(\mathrm{HClO_4}\)?
+\item
+  In \(\mathrm{2Na + Cl_2 \to 2NaCl}\), which is oxidised?
+\item
+  Classify \(\mathrm{3Br_2 + 6OH^- \to 5Br^- + BrO_3^- + 3H_2O}\).
+\item
+  n-factor of \(\mathrm{KMnO_4}\) titrated in acid.
+\item
+  Equivalent mass of \(\mathrm{KMnO_4}\) (\(M=158\)) in acid.
+\item
+  Moles of \(\mathrm{Fe^{2+}}\) oxidised by \(0.002\ \mathrm{mol}\) \(\mathrm{MnO_4^-}\) in acid.
+\item
+  Moles of thiosulphate to titrate \(0.005\ \mathrm{mol}\) \(\mathrm{I_2}\).
+\item
+  Will \(\mathrm{Ag}\) displace \(\mathrm{Cu^{2+}}\)?
+\end{enumerate}
+
+\subsection*{Answers}
+
+\textbf{1.} \(+1 + x + 4(-2) = 0 \Rightarrow x = +7\). \textbf{2.} Sodium (\(0\to+1\)); \(\mathrm{Cl_2}\) is
+reduced. \textbf{3.} Disproportionation of bromine (\(0 \to -1\) and \(0 \to +5\)). \textbf{4.} \(5\).
+\textbf{5.} \(158/5 = 31.6\). \textbf{6.} \(0.002\times5 = 0.010\) electrons; \(\mathrm{Fe^{2+}}\) n-factor
+\(1\Rightarrow 0.010\ \mathrm{mol}\). \textbf{7.} \(2\times0.005 = 0.010\ \mathrm{mol}\). \textbf{8.} No ---
+Ag lies below Cu in the activity series.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\emph{End of the redox material. Electron bookkeeping --- oxidation numbers, half-reactions, n-factors ---
+is the same conservation law that returns, quantified as voltage, in the electrochemistry of Class 12.}

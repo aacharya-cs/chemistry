@@ -1,0 +1,23 @@
+% fig:bond-two-kinds-hydrogen: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+\begin{scope}
+\foreach \i in {0,1,2,3}{
+ \coordinate (F\i) at (\i*1.5,{mod(\i,2)*0.6});
+ \node[circle,fill=hlgreen!60,inner sep=1.5pt] at (F\i){F};
+ \node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] (H\i) at ($(F\i)+({0.55},{0.3-mod(\i,2)*0.6})$){H};
+ \draw[thick] (F\i)--(H\i);}
+\foreach \i/\j in {0/1,1/2,2/3}{\draw[hlred,very thick,dotted] (H\i)--(F\j);}
+\node[align=center] at (2.3,-1.0){(a) intermolecular: zig-zag chains in HF};
+\end{scope}
+\begin{scope}[xshift=7.6cm,yshift=0.1cm]
+\foreach \a in {30,90,...,330}{\coordinate (r\a) at (\a:0.62);}
+\draw[thick] (r30)--(r90)--(r150)--(r210)--(r270)--(r330)--cycle;
+\draw[thick] (r90)--++(90:0.55) node[above,inner sep=1pt] (Oh){O};
+\node[circle,fill=hlblue!25,inner sep=1pt,font=\scriptsize] (Hh) at ($(Oh)+(0.6,0.1)$){H}; \draw[thick] (Oh)--(Hh);
+\draw[thick] (r30)--++(30:0.55) node[right,inner sep=1pt] (N){N};
+\node[inner sep=1pt] (On) at ($(N)+(0.05,0.62)$){O}; \draw[thick] (N)--(On);
+\node[inner sep=1pt] at ($(N)+(0.62,-0.18)$){O}; \draw[thick] (N)--++(0.45,-0.13);
+\draw[hlred,very thick,dotted] (Hh)--(On);
+\node[align=center] at (0.4,-1.1){(b) intramolecular: \emph{o}-nitrophenol};
+\end{scope}
+\end{tikzpicture}

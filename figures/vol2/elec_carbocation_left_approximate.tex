@@ -1,0 +1,16 @@
+% fig:elec-carbocation-left-approximate: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+\begin{scope}
+\fill[hlblue!22] (0,0) .. controls (0.42,0.42) and (0.38,1.2) .. (0,1.25) .. controls (-0.38,1.2) and (-0.42,0.42) .. (0,0);
+\fill[hlblue!22] (0,0) .. controls (0.42,-0.42) and (0.38,-1.2) .. (0,-1.25) .. controls (-0.38,-1.2) and (-0.42,-0.42) .. (0,0);
+\draw[thick] (0,0)--(-1.1,-0.25) node[left]{R}; \draw[thick] (0,0)--(1.0,-0.35) node[right]{R}; \draw[thick] (0,0)--(0.35,0.55)--(0.5,0.8) node[above right]{R};
+\fill (0,0) circle(1.6pt); \node at (0.3,-0.2){$+$};
+\node[text=hlblue] at (-0.95,1.0){empty $2p$};
+\node[align=center] at (0,-1.75){sp$^2$, planar, 120$^\circ$};
+\end{scope}
+\begin{scope}[xshift=5.2cm,font=\scriptsize]
+\draw[->,thick,ink!70] (-2.2,-1.4)--(-2.2,1.6) node[above,align=center]{stability};
+\foreach \y/\t/\c in {-1.2/{\ce{CH3+} (methyl)}/hlgrey, -0.55/{1$^\circ$: \ce{CH3CH2+}}/hlblue, 0.1/{2$^\circ$: \ce{(CH3)2CH+}; allyl \ce{CH2=CH-CH2+}}/hlteal, 0.75/{3$^\circ$: \ce{(CH3)3C+}; benzyl \ce{C6H5CH2+}}/hlgreen, 1.4/{tropylium; \ce{(C6H5)3C+}}/hlamb}{
+ \node[draw=\c,fill=\c!12,rounded corners=2pt,anchor=west,minimum width=55mm] at (-1.9,\y){\t};}
+\end{scope}
+\end{tikzpicture}

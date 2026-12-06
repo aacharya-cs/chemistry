@@ -1,0 +1,15 @@
+% fig:isomer-assigning-r-s: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\setchemfig{atom sep=2.4em}
+\begin{tikzpicture}
+\node at (0,0) {\chemfig{C(-[2]CHO)(-[6]CH_2OH)(-[4]H)-[0]OH}};
+\node[font=\scriptsize,align=center] at (0,-1.6){Fischer projection of\\D-glyceraldehyde};
+\draw[->,very thick,ink!50] (1.55,0)--(2.35,0) node[midway,above,font=\scriptsize]{means};
+\node at (3.9,0) {\chemfig{C(-[2]CHO)(-[6]CH_2OH)(<[4]H)<[0]OH}};
+\node[font=\scriptsize,align=center] at (3.9,-1.6){horizontal: towards you\\vertical: away};
+\begin{scope}[xshift=8.3cm]
+\node at (0,0) {\chemfig{C(-[2]\textcolor{hlamb}{CHO})(-[6]\textcolor{hlblue}{CH_2OH})(-[4]H)-[0]\textcolor{hlred}{OH}}};
+\draw[->,thick,hlvio] (1.25,0.22) arc (10:78:1.27);
+\draw[->,thick,hlvio] (-0.3,1.22) arc (104:252:1.26);
+\node[font=\scriptsize,align=center] at (0,-1.6){1 (OH) $\to$ 2 (CHO) $\to$ 3 (CH$_2$OH):\\anticlockwise, but H is horizontal\\(towards you), so reverse: \textbf{\emph{R}}};
+\end{scope}
+\end{tikzpicture}

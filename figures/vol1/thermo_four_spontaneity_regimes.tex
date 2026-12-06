@@ -1,0 +1,19 @@
+% fig:thermo-four-spontaneity-regimes: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+ \def\w{3.7}\def\h{2.0}
+ \fill[hlgreen!12] (0,\h) rectangle (\w,2*\h);
+ \fill[hlblue!10] (\w,\h) rectangle (2*\w,2*\h);
+ \fill[hlamb!13] (0,0) rectangle (\w,\h);
+ \fill[hlred!12] (\w,0) rectangle (2*\w,\h);
+ \draw (0,0) rectangle (2*\w,2*\h);
+ \draw (\w,0)--(\w,2*\h);
+ \draw (0,\h)--(2*\w,\h);
+ \node[align=center] at (0.5*\w,1.5*\h){$\Delta H<0,\ \Delta S>0$\\[3pt]\textbf{spontaneous}\\at all $T$};
+ \node[align=center] at (1.5*\w,1.5*\h){$\Delta H<0,\ \Delta S<0$\\[3pt]spontaneous\\\textbf{only at low} $T$};
+ \node[align=center] at (0.5*\w,0.5*\h){$\Delta H>0,\ \Delta S>0$\\[3pt]spontaneous\\\textbf{only at high} $T$};
+ \node[align=center] at (1.5*\w,0.5*\h){$\Delta H>0,\ \Delta S<0$\\[3pt]\textbf{never}\\spontaneous};
+ \node[above,font=\bfseries] at (0.5*\w,2*\h+0.1){$\Delta S>0$};
+ \node[above,font=\bfseries] at (1.5*\w,2*\h+0.1){$\Delta S<0$};
+ \node[left,font=\bfseries] at (-0.1,1.5*\h){$\Delta H<0$};
+ \node[left,font=\bfseries] at (-0.1,0.5*\h){$\Delta H>0$};
+\end{tikzpicture}

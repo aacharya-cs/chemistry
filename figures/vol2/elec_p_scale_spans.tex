@@ -1,0 +1,10 @@
+% fig:elec-p-scale-spans: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize,x=0.27cm]
+\shade[left color=hlred!70,right color=hlblue!70] (-2,0) rectangle (52,0.32);
+\foreach \v in {0,5,...,50}{\draw (\v,0)--(\v,-0.12) node[below]{\v};}
+\node[below=12pt] at (25,-0.05){\footnotesize p$K_a$ (approximate, in water)};
+\node[text=hlred,anchor=west,font=\footnotesize\bfseries] at (-2,-1.05){$\leftarrow$ stronger acid};
+\node[text=hlblue,anchor=east,font=\footnotesize\bfseries] at (52,-1.05){weaker acid $\rightarrow$};
+\foreach \v/\t/\h in {0.7/{\ce{CCl3COOH}}/1, 4.2/{\ce{C6H5COOH}}/3, 4.8/{\ce{CH3COOH}}/5, 7.2/{\emph{p}-nitrophenol}/2, 10.0/{phenol}/4, 15.7/{\ce{H2O}}/1, 16/{ethanol}/3, 25/{ethyne}/1, 38/{\ce{NH3}}/1, 44/{ethene}/2.5, 50/{ethane}/1}{
+ \draw[ink!50] (\v,0.32)--(\v,0.32+\h*0.36); \node[anchor=south,inner sep=1pt] at (\v,0.32+\h*0.36){\t};}
+\end{tikzpicture}

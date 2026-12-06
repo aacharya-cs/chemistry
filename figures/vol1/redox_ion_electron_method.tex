@@ -1,0 +1,14 @@
+% fig:redox-ion-electron-method: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize,node distance=3mm]
+\tikzset{st/.style={draw=hlblue,fill=hlbluebg,rounded corners=2pt,minimum width=20mm,minimum height=9mm,align=center}}
+\node[st] (1) {1. split into\\two halves};
+\node[st,right=of 1] (2) {2. balance\\atoms $\neq$ O, H};
+\node[st,right=of 2] (3) {3. balance O\\with H$_2$O};
+\node[st,right=of 3] (4) {4. balance H\\with H$^+$};
+\node[st,below=7mm of 4] (5) {5. balance\\charge with e$^-$};
+\node[st,left=of 5] (6) {6. equalise\\electrons};
+\node[st,left=of 6] (7) {7. add and\\cancel};
+\node[st,left=of 7,draw=hlamb,fill=hlambbg] (8) {basic medium:\\add OH$^-$ to both\\sides per H$^+$};
+\foreach \a/\b in {1/2,2/3,3/4,4/5,5/6,6/7}{\draw[->,thick] (\a)--(\b);}
+\draw[->,thick,dashed,hlamb] (7)--(8);
+\end{tikzpicture}

@@ -1,0 +1,13 @@
+% fig:atom-radial-probability-distribution: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[x=0.55cm,y=1.02cm,>=Stealth,font=\footnotesize]
+ \draw[->,ink] (0,0)--(12.5,0) node[right]{$r/a_0$};
+ \draw[->,ink] (0,0)--(0,3.2) node[above]{$4\pi r^2R^2$};
+ \draw[hlblue,thick,samples=200,domain=0.02:12] plot(\x,{19.2*exp(-2*\x)*\x*\x});
+ \draw[hlred,thick,samples=240,domain=0.02:12] plot(\x,{1.70*exp(-\x)*(2-\x)*(2-\x)*\x*\x});
+ \draw[hlgreen,thick,samples=240,domain=0.02:12] plot(\x,{0.555*exp(-\x)*\x*\x*\x*\x});
+ \fill[hlred] (2,0) circle(1.7pt);
+ \node[hlred,below,font=\scriptsize] at (2,-0.04){radial node};
+ \node[hlblue,right] at (6.4,2.9){$1s$: 1 peak, 0 nodes};
+ \node[hlred,right] at (6.4,2.5){$2s$: 2 peaks, 1 node};
+ \node[hlgreen,right] at (6.4,2.1){$2p$: 1 peak, 0 nodes};
+\end{tikzpicture}

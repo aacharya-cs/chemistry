@@ -1,0 +1,11 @@
+% fig:acid-cyclic-hydrogen-bonded: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+\node (c1) at (0,0) {C}; \node (o1) at (0.75,0.55) {O}; \node (o2) at (0.75,-0.55) {O}; \node (r1) at (-1.0,0) {\ce{H3C}};
+\node (h2) at (1.45,-0.55) {H};
+\node (c2) at (3.6,0) {C}; \node (o3) at (2.85,-0.55) {O}; \node (o4) at (2.85,0.55) {O}; \node (r2) at (4.6,0) {\ce{CH3}};
+\node (h4) at (2.15,0.55) {H};
+\draw[thick] (r1)--(c1); \draw[thick,double] (c1)--(o1); \draw[thick] (c1)--(o2)--(h2);
+\draw[thick] (c2)--(r2); \draw[thick,double] (c2)--(o3); \draw[thick] (c2)--(o4)--(h4);
+\draw[dashed,hlred,very thick] (h2)--(o3); \draw[dashed,hlred,very thick] (h4)--(o1);
+\node[text=hlred,font=\scriptsize] at (1.8,1.0){hydrogen bonds};
+\end{tikzpicture}

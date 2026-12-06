@@ -1,0 +1,18 @@
+% fig:redox-three-generations-definition: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\scriptsize]
+\tikzset{pan/.style={draw=#1,fill=#1!8,rounded corners=3pt,minimum width=40mm,minimum height=26mm,align=center}}
+\node[pan=hlamb] (a) at (0,0) {};
+\node[pan=hlteal] (b) at (4.5,0) {};
+\node[pan=hlblue] (c) at (9,0) {};
+\node[font=\footnotesize\bfseries,text=hlamb] at (0,1.0){1. oxygen};
+\node[align=center] at (0,0){$\mathrm{2Mg + O_2 \to 2MgO}$\\Mg \textcolor{hlred}{gains O}: oxidised};
+\node[align=center,text=hlgrey] at (0,-0.85){rusting, combustion,\\smelting};
+\node[font=\footnotesize\bfseries,text=hlteal] at (4.5,1.0){2. hydrogen};
+\node[align=center] at (4.5,0){$\mathrm{H_2S + Cl_2 \to 2HCl + S}$\\S \textcolor{hlred}{loses H}: oxidised};
+\node[align=center,text=hlgrey] at (4.5,-0.85){reactions with no\\oxygen involved};
+\node[font=\footnotesize\bfseries,text=hlblue] at (9,1.0){3. electrons};
+\node[align=center] at (9,0){$\mathrm{2Na + Cl_2 \to 2NaCl}$\\Na \textcolor{hlred}{loses e$^-$}: oxidised};
+\node[align=center,text=hlgrey] at (9,-0.85){every redox reaction,\\ionic or covalent};
+\draw[->,very thick,ink!60] (a.east)--(b.west); \draw[->,very thick,ink!60] (b.east)--(c.west);
+\node[text=hlgrey] at (4.5,-1.75){each definition widens the one before; electron transfer is the general case};
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+% fig:atom-orbital-three-orbitals: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\footnotesize]
+\def\axes{\draw[->,ink!50] (0,0)--(1.25,0) node[right,font=\scriptsize]{$y$}; \draw[->,ink!50] (0,0)--(0,1.25) node[above,font=\scriptsize]{$z$}; \draw[->,ink!50] (0,0)--(225:1.15) node[below left,font=\scriptsize]{$x$}; \draw[ink!25] (0,0)--(-1.1,0) (0,0)--(0,-1.1) (0,0)--(45:0.9);}
+\def\lobe#1#2#3{\fill[#2!60,rotate=#1] (0.5,0) ellipse[x radius=0.5,y radius=#3]; \fill[#2!25,rotate=#1] (-0.5,0) ellipse[x radius=0.5,y radius=#3];}
+\begin{scope}
+\axes \shade[ball color=hlblue!45,opacity=0.85] (0,0) circle(0.62);
+\node at (0,-1.55){$s$};
+\end{scope}
+\begin{scope}[xshift=3.3cm]
+\axes \lobe{225}{hlred}{0.24}
+\node at (0,-1.55){$p_x$};
+\end{scope}
+\begin{scope}[xshift=6.6cm]
+\axes \lobe{0}{hlgreen}{0.28}
+\node at (0,-1.55){$p_y$};
+\end{scope}
+\begin{scope}[xshift=9.9cm]
+\axes \lobe{90}{hlvio}{0.28}
+\node at (0,-1.55){$p_z$};
+\end{scope}
+\end{tikzpicture}

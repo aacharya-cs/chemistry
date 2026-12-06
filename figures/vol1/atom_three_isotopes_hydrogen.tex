@@ -1,0 +1,12 @@
+% fig:atom-three-isotopes-hydrogen: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\footnotesize]
+\def\pr#1#2{\shade[ball color=hlred!80] (#1,#2) circle(0.17);}
+\def\nu#1#2{\shade[ball color=ink!35] (#1,#2) circle(0.17);}
+\foreach \x/\name/\sym in {0/protium/$^1_1$H,3.4/deuterium/$^2_1$H (D),6.8/tritium/$^3_1$H (T)}{
+ \draw[hlblue!50,dashed] (\x,0) circle(1.05); \shade[ball color=hlblue!60] (\x+0.74,0.74) circle(0.07);
+ \node[below] at (\x,-1.15){\textbf{\name}}; \node[below] at (\x,-1.55){\sym};}
+\pr{0}{0}
+\pr{3.25}{0}\nu{3.55}{0}
+\pr{6.8}{0.15}\nu{6.62}{-0.13}\nu{6.98}{-0.13}
+\node[font=\scriptsize,align=left,anchor=west] at (8.3,0.5){\textcolor{hlred}{$\bullet$} proton\\ \textcolor{ink!50}{$\bullet$} neutron\\ \textcolor{hlblue}{$\bullet$} electron};
+\end{tikzpicture}

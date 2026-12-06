@@ -1,0 +1,33 @@
+% fig:bond-born-haber-cycle: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[>=Stealth,scale=1.0]
+  \draw[->,thick] (-0.3,-3.1) -- (-0.3,5.3) node[above]{\small enthalpy};
+  % levels: x spans, heights
+  % L0 0.00 Na(s)+1/2Cl2 ; L1 0.72 ; L2 4.02 ; L3 4.82 ; L4 2.49 ; L5 -2.76
+  \def\lw{1.15}
+  % level segments
+  \draw[thick] (0,0) -- (\lw,0);
+  \draw[thick] (\lw,0.72) -- (2*\lw,0.72);
+  \draw[thick] (2*\lw,4.02) -- (3*\lw,4.02);
+  \draw[thick] (3*\lw,4.82) -- (4*\lw,4.82);
+  \draw[thick] (4*\lw,2.49) -- (5*\lw,2.49);
+  \draw[thick] (5*\lw,-2.76) -- (6*\lw,-2.76);
+  % connectors with deltaH
+  \draw[->,red!60!black] (\lw,0) -- (\lw,0.72) node[midway,left,font=\scriptsize]{$+108$};
+  \draw[->,red!60!black] (2*\lw,0.72) -- (2*\lw,4.02) node[midway,left,font=\scriptsize]{$+496$};
+  \draw[->,red!60!black] (3*\lw,4.02) -- (3*\lw,4.82) node[midway,left,font=\scriptsize]{$+121$};
+  \draw[->,blue!60!black] (4*\lw,4.82) -- (4*\lw,2.49) node[midway,right,font=\scriptsize]{$-349$};
+  \draw[->,blue!60!black] (5*\lw,2.49) -- (5*\lw,-2.76) node[midway,right,font=\scriptsize]{$-788$ (lattice)};
+  % net
+  \draw[dashed] (0,0) -- (6.9*\lw,0);
+  \draw[<->,thick] (6.55*\lw,0) -- (6.55*\lw,-2.76);
+  \node[right,font=\scriptsize,align=left] at (6.6*\lw,-1.4){$\Delta_f H$\\$=-412$};
+  % labels
+  \node[below,font=\scriptsize] at (0.5*\lw,0) {Na(s)+$\tfrac12$Cl$_2$};
+  \node[above,font=\scriptsize] at (1.5*\lw,0.72) {Na(g)};
+  \node[above,font=\scriptsize] at (2.5*\lw,4.02) {Na$^+$+e$^-$};
+  \node[above,font=\scriptsize] at (3.5*\lw,4.82) {+Cl(g)};
+  \node[above,font=\scriptsize] at (4.5*\lw,2.49) {Na$^+$+Cl$^-$};
+  \node[below,font=\scriptsize] at (5.5*\lw,-2.76) {NaCl(s)};
+\end{tikzpicture}
+
+\label{fig:bornhaber}

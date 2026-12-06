@@ -1,0 +1,540 @@
+% Preamble for Chemistry: A Reasoning-First Companion (loaded by main.tex)
+
+% ============================================================================
+%  CHEMISTRY, in volumes (Volume I Physical, Volume II Organic)
+%  The same formal design as the companion Physics book: monochrome text,
+%  rule-based structure, colour reserved entirely for the illustrations.
+% ============================================================================
+
+\usepackage[fontsize=10.5pt]{fontsize}  % body 10.5pt: a formal A4 textbook page
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}                 % Palatino text + matching mathematics
+\usepackage[scaled=0.88]{helvet}      % sans, used only where unavoidable
+\linespread{1.0}
+
+\usepackage[a4paper,twoside,inner=25mm,outer=22mm,top=22mm,bottom=25mm,
+            headsep=6mm,footskip=12mm]{geometry}
+
+\usepackage{amsmath,amssymb,bm,mathtools}
+\usepackage{siunitx}
+\DeclareSIUnit{\amu}{u}              % atomic mass unit
+\DeclareSIUnit{\atm}{atm}
+\DeclareSIUnit{\bar}{bar}
+\DeclareSIUnit{\molar}{M}
+\DeclareSIUnit{\debye}{D}
+\usepackage{mathrsfs}
+\usepackage{tikz}
+\usepackage[american]{circuitikz}     % circuit diagrams (zigzag resistors, coil inductors)
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,decorations.pathmorphing,decorations.markings,%
+  decorations.pathreplacing,angles,quotes,patterns,patterns.meta,calc,positioning,%
+  shapes.geometric,shadings,fadings,backgrounds,shapes.misc,hobby,bending,3d,perspective}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{trees,fit}
+% ------------------------------------------------------------- chemistry ---
+% mhchem for equations in figures and tables; chemfig for structural formulae
+% and curly-arrow mechanisms (atoms upright; styles `curly' and `fishhook' are
+% in figures/bookstyle.tex).
+\usepackage[version=4]{mhchem}
+\usepackage{chemfig}
+\setchemfig{atom sep=2em,bond style={line width=0.75pt},double bond sep=2.4pt,cram width=2.2pt,arrow coeff=0.9}
+\renewcommand*\printatom[1]{\ensuremath{\mathrm{#1}}}
+\usepackage{array,longtable,tabularx}
+\usepackage{pifont}
+\usepackage[most]{tcolorbox}
+\usepackage{xcolor}
+\usepackage{multicol}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{cancel}
+\usepackage[explicit]{titlesec}
+\usepackage{titletoc}
+\usepackage{fancyhdr}
+\usepackage{booktabs}
+\usepackage{needspace}
+\usepackage{flafter}
+\usepackage[section]{placeins}
+\usepackage{emptypage}
+\usepackage[expansion=false]{microtype}
+\usepackage{hyperref}
+
+% ------------------------------------------------------- native figures ---
+% Figures drawn in TikZ/PGFPlots live one per file in figures/<part>/ (part =
+% foundations, vol1, vol2, vol3) and share the palette and styles of
+% figures/bookstyle.tex.  Include one by name alone (\tikzfig finds the folder):
+%   \tikzfig{grav_shell}
+% inside a figure float.  With shell-escape (latexmk does this via .latexmkrc)
+% each picture is compiled once and cached in figures-cache/; without it the
+% pictures are simply drawn inline, so the book always builds.
+\input{figures/bookstyle}
+\usetikzlibrary{external}
+\newif\iffigcache
+\ifdefined\pdfshellescape\ifnum\pdfshellescape=1 \figcachetrue\fi\fi
+\iffigcache
+  \tikzexternalize[prefix=figures-cache/]
+  % cache only \tikzfig pictures, never the tcolorbox frames or inline marks
+  \AtBeginDocument{\tikzexternaldisable}
+\fi
+\newcommand{\tikzfig}[1]{%
+  \begingroup
+  \iffigcache\tikzexternalenable\tikzsetnextfilename{#1}\fi
+  \tikzset{every picture/.append style={bookfigure}}%
+  \figfile{#1}\input{\thefigfile}\endgroup}
+% \figinput{NAME}: the same, never cached; for figures holding chemfig drawings
+% (whose curly arrows use remember picture) or several pictures side by side
+\newcommand{\figinput}[1]{%
+  \begingroup
+  \tikzset{every picture/.append style={bookfigure}}%
+  \figfile{#1}\input{\thefigfile}\endgroup}
+% the folder of a figure: the first of figures/{vol1,...,vol5}/ holding NAME.tex
+\makeatletter
+\newcommand{\figfile}[1]{\def\thefigfile{figures/#1}%
+  \@for\figdir:=foundations,vol1,vol2,vol3,vol4,vol5\do{%
+    \IfFileExists{figures/\figdir/#1.tex}{\edef\thefigfile{figures/\figdir/#1}}{}}}
+\makeatother
+
+% ---------------------------------------------------------------- palette ---
+% Text is black.  These two greys are for rules and secondary marks only;
+% every saturated colour in this book lives inside an illustration.
+\definecolor{ink}{gray}{0.00}
+\definecolor{rulegrey}{gray}{0.35}
+\definecolor{lightrule}{gray}{0.72}
+\definecolor{captiongrey}{gray}{0.25}
+
+% legacy colour names kept so that existing figure/TikZ code still compiles;
+% all are mapped onto the monochrome scheme for anything that sets type.
+\definecolor{inkblue}{gray}{0.00}
+\definecolor{primary}{gray}{0.00}
+\definecolor{accent}{gray}{0.00}
+\definecolor{teal}{gray}{0.00}
+\definecolor{plum}{gray}{0.00}
+\definecolor{crimson}{gray}{0.00}
+\definecolor{forest}{gray}{0.00}
+\definecolor{amber}{gray}{0.45}
+\definecolor{softgrey}{gray}{1.00}
+\definecolor{rule1}{gray}{0.72}
+
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=black,citecolor=black,
+            bookmarksnumbered=true,pdfborder={0 0 0},
+            pdftitle={Chemistry: A Reasoning-First Companion},
+            pdfauthor={Ayan Acharya},
+            pdfsubject={Chemistry for CBSE Classes 11 and 12, JEE and NEET: physical and organic chemistry},
+            pdfkeywords={chemistry, physical chemistry, organic chemistry, JEE, NEET, CBSE}}
+
+\tikzset{
+  lbl/.style={fill=white,draw=none,inner sep=2pt,rounded corners=1.5pt,font=\footnotesize},
+  lblbox/.style={fill=white,draw=lightrule,line width=0.4pt,inner sep=2.5pt,rounded corners=1.5pt,font=\footnotesize},
+  meas/.style={rulegrey,line width=0.7pt},
+  dimchip/.style={fill=white,draw=lightrule,line width=0.4pt,inner sep=2.2pt,rounded corners=1.5pt,font=\footnotesize\bfseries},
+  vec/.style={-{Stealth[length=3mm,width=2.2mm]},line width=1.1pt},
+  thinvec/.style={-{Stealth[length=2.4mm]},line width=0.8pt},
+  dashline/.style={dashed,line width=0.6pt,gray},
+  axis line/.style={-{Stealth[length=2.5mm]},line width=0.8pt,black!70}
+}
+\newcommand{\circled}[1]{\tikz[baseline=(c.base)]{\node[shape=circle,draw=black,
+  line width=0.5pt,inner sep=1pt,minimum size=1.4ex,font=\scriptsize\bfseries](c){#1};}}
+
+\raggedbottom
+% no single lines stranded at the top or bottom of a page, and no page
+% that ends on a hyphen
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\brokenpenalty=10000
+\setlength{\textfloatsep}{10pt plus 3pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.12}
+\renewcommand{\floatpagefraction}{0.72}
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.2em}
+\setlist[itemize]{leftmargin=1.4em,topsep=4pt,itemsep=2.5pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.6em,topsep=4pt,itemsep=3.5pt,parsep=0pt}
+
+% ======================================================= sectional units ====
+\renewcommand{\thepart}{\Alph{part}}
+
+\titleformat{\chapter}[display]
+  {\normalfont\filright}
+  {\vspace*{6pt}\normalsize\scshape\chapterword\ \Huge\bfseries\thechapter}
+  {6pt}
+  {\vspace{2pt}{\color{rulegrey}\titlerule[1.1pt]}\vspace{10pt}%
+   \parbox{\textwidth}{\raggedright\huge\bfseries\linespread{1.0}\selectfont#1}\vspace{6pt}%
+   {\color{rulegrey}\titlerule[0.5pt]}}
+\titlespacing*{\chapter}{0pt}{-12pt}{26pt}
+
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection}{0.8em}{#1}
+\titlespacing*{\section}{0pt}{14pt plus 3pt minus 2pt}{6pt}
+
+\titleformat{\subsection}{\normalfont\large\bfseries}{\thesubsection}{0.7em}{#1}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt minus 2pt}{4pt}
+
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries\itshape}{}{0pt}{#1}
+\titlespacing*{\subsubsection}{0pt}{11pt plus 2pt}{3pt}
+
+% running heads
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyhead[LE]{\small\scshape\nouppercase{\leftmark}}
+\fancyhead[RO]{\small\scshape\nouppercase{\rightmark}}
+\fancyhead[RE,LO]{\small\thepage}
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter.\ #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\ \ #1}}
+\fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[C]{\small\thepage}}
+
+% ----------------------------------------------------------------- TOC ------
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{3}
+% \volumetocline{numeral}{title}{page}: the top level of the contents
+\newcommand{\volumetocline}[3]{\par\addvspace{20pt}\noindent
+  {\Large\scshape Volume #1\quad\bfseries\upshape #2\hfill\normalsize\mdseries #3}\par\addvspace{2pt}}
+\titlecontents{part}[0pt]
+  {\addvspace{14pt}\large\bfseries}{}{}{}[\addvspace{4pt}]
+\titlecontents{chapter}[1.6em]
+  {\addvspace{6pt}\bfseries}
+  {\contentslabel{1.6em}}{}
+  {\titlerule*[0.6pc]{.}\contentspage}[\addvspace{2pt}]
+\titlecontents{section}[4.2em]
+  {\small}
+  {\contentslabel{2.9em}}{}
+  {\titlerule*[0.5pc]{.}\contentspage}
+
+% =========================================================== environments ===
+% One visual grammar for the whole book:
+%   * a statement that must be remembered       -> rules above and below
+%   * a derivation                              -> hairline rule at the left
+%   * an example, a caution, an aside           -> small type, hairline rule
+% Nothing is filled with colour; weight and white space carry the hierarchy.
+
+\newcounter{bxcount}[chapter]
+\renewcommand{\thebxcount}{\thechapter.\arabic{bxcount}}
+
+% --- rules above and below: definitions and key results ---------------------
+\newtcolorbox{statementbox}[2]{enhanced,breakable,colback=white,colframe=white,
+  boxrule=0pt,sharp corners,left=0pt,right=0pt,top=7pt,bottom=7pt,
+  before skip=13pt,after skip=7pt,
+  borderline north={0.9pt}{0pt}{ink},
+  borderline south={0.9pt}{0pt}{ink},
+  overlay unbroken and first={%
+    \node[anchor=north west,inner sep=0pt,font=\footnotesize\scshape,
+          fill=white,inner xsep=3pt]
+      at ([xshift=-3pt,yshift=5.5pt]frame.north west) {#1\ \ \textnormal{\textbf{#2}}};}}
+
+\newenvironment{defbox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{statementbox}{Definition \thebxcount}{#1}}
+  {\end{statementbox}}
+
+\newenvironment{keybox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{statementbox}{Result \thebxcount}{#1}}
+  {\end{statementbox}}
+
+% --- hairline at the left: derivations --------------------------------------
+\newtcolorbox{sidebox}[2]{enhanced,breakable,colback=white,colframe=white,
+  boxrule=0pt,sharp corners,left=11pt,right=0pt,top=4pt,bottom=4pt,
+  before skip=6.5pt,after skip=6.5pt,
+  borderline west={0.8pt}{3pt}{ink},
+  % The label is real text, not an overlay: an overlay's clearance (a \vspace)
+  % is discarded when the box starts at the top of a page, and the body then
+  % printed over the label.
+  before upper={{\noindent\footnotesize\scshape #1\ \ \textnormal{\textbf{#2}}\par}%
+    \nobreak\vspace{4pt}\nobreak}}
+
+\newenvironment{derivbox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{sidebox}{Derivation \thebxcount}{#1}}
+  {\end{sidebox}}
+
+\newenvironment{exbox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{sidebox}{Example \thebxcount}{#1}\small}
+  {\hfill$\square$\end{sidebox}}
+
+\newenvironment{archbox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{sidebox}{Problem type \thebxcount}{#1}\small}
+  {\end{sidebox}}
+
+\newenvironment{challengebox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{sidebox}{Challenge \thebxcount}{#1}\small}
+  {\end{sidebox}}
+
+\newenvironment{methodbox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{statementbox}{Method \thebxcount}{#1}}
+  {\end{statementbox}}
+
+\newenvironment{tablebox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{statementbox}{Table \thebxcount}{#1}\small}
+  {\end{statementbox}}
+
+\newenvironment{remarkbox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{sidebox}{Remark \thebxcount}{#1}\small}
+  {\end{sidebox}}
+
+% --- small type, light hairline: cautions, asides, motivation ---------------
+\newtcolorbox{notebox}[1]{enhanced,breakable,colback=white,colframe=white,
+  boxrule=0pt,sharp corners,left=10pt,right=0pt,top=2pt,bottom=2pt,
+  before skip=6pt,after skip=6pt,
+  borderline west={0.5pt}{3pt}{rulegrey},
+  before upper={\small\textit{#1}\ \ignorespaces}}
+
+\newenvironment{trapbox}[1]{\begin{notebox}{Caution: #1.}}{\end{notebox}}
+\newenvironment{motivbox}[1]{\begin{notebox}{#1.}}{\end{notebox}}
+\newenvironment{summarybox}{\begin{notebox}{What to carry forward.}}{\end{notebox}}
+
+\newcommand{\why}[1]{\begin{notebox}{Why this matters.}#1\end{notebox}}
+\newcommand{\inwords}[1]{\begin{notebox}{In words.}#1\end{notebox}}
+\newcommand{\scopebox}[1]{\begin{notebox}{Syllabus note.}#1\end{notebox}}
+
+% --- figures ----------------------------------------------------------------
+% Inline, unframed, centred.  The caption carries the number.
+\newenvironment{figbox}
+  {\par\addvspace{12pt}\begingroup\centering}
+  {\par\endgroup\addvspace{3pt}}
+
+\newcounter{figc}[chapter]
+\renewcommand{\thefigc}{\thechapter.\arabic{figc}}
+\newcommand{\figcaption}[2]{%
+  \refstepcounter{figc}\label{#1}%
+  \par\vspace{3pt}%
+  {\centering\begin{minipage}{0.93\textwidth}%
+   \footnotesize\color{captiongrey}\textbf{Figure~\thefigc.}\ #2\par
+   \end{minipage}\par}%
+  \vspace{7pt}}
+\newcommand{\figcap}[1]{\figcaption{autofig\thefigc}{#1}}
+
+% --- run-in marks -----------------------------------------------------------
+\newcommand{\stepn}[1]{\par\medskip\noindent\textbf{Step #1.}\ \ignorespaces}
+% \ans{...}: the answer sits flush right on the last line if it fits there,
+% otherwise flush right on a line of its own (TeXbook, p. 106)
+\newcommand{\ans}[1]{\ifvmode\par\noindent\fi\unskip\nobreak\hfil\penalty50
+  \hskip1.5em\hbox{}\nobreak\hfill\textbf{[#1]}{\parfillskip=0pt\finalhyphendemerits=0\par}}
+\newcommand{\archans}[2]{\gdef\archanswerstore{\par\smallskip\noindent\textbf{Answer: #1.}\ #2}}
+\let\archanswerstore\relax
+\newcommand{\challengeans}[1]{\par\medskip\noindent\textbf{Answer.}\ #1}
+
+\newcommand{\arch}[6]{\begin{archbox}{#1}%
+\textbf{Tell.}\ #2\par\textbf{Method.}\ #3\par\textbf{Trap.}\ #4\par
+\textbf{Try it.}\ #5 \ans{#6}\end{archbox}}
+
+\newcommand{\archq}[9]{\begin{archbox}{#1}%
+\textbf{Tell.}\ #2\par\textbf{Method.}\ #3\par\textbf{Trap.}\ #4\par
+\smallskip\textbf{Exam-style, single correct.}\ #5\par\smallskip
+\begin{tabular}{@{}p{0.45\linewidth}@{\hspace{8pt}}p{0.45\linewidth}@{}}
+(A)~#6 & (B)~#7\\[1pt](C)~#8 & (D)~#9
+\end{tabular}\archanswerstore\global\let\archanswerstore\relax\end{archbox}}
+
+\newcommand{\wex}[1]{\begin{exbox}{#1}}
+\newcommand{\wexend}{\end{exbox}}
+
+% --- chemistry boxes, in the same visual grammar ------------------------------
+% Key idea: the central principle of a section (rules above and below).
+\newenvironment{ideabox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{statementbox}{Key idea \thebxcount}{#1}}
+  {\end{statementbox}}
+% Reaction: reagents, conditions and products of a standard or named reaction.
+\newenvironment{reactionbox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{statementbox}{Reaction \thebxcount}{#1}}
+  {\end{statementbox}}
+% Mechanism: curly arrows and the argument behind them (an argument, so a
+% left hairline, like a derivation).
+\newenvironment{mechbox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{sidebox}{Mechanism \thebxcount}{#1}}
+  {\end{sidebox}}
+% Beyond the syllabus: true and illuminating, not examined.
+\newenvironment{beyondbox}[1]
+  {\refstepcounter{bxcount}%
+   \begin{sidebox}{Beyond the syllabus \thebxcount}{#1}\small}
+  {\end{sidebox}}
+% Light hairline commentary: a misconception (the chemistry form of a caution),
+% an application, a factual note.
+\newenvironment{misconception}{\begin{notebox}{Common misconception.}}{\end{notebox}}
+\newenvironment{connection}{\begin{notebox}{Why it matters.}}{\end{notebox}}
+\newenvironment{notepanel}{\begin{notebox}{Note.}}{\end{notebox}}
+
+% --- problem types (archetypes) ------------------------------------------------
+% A problem type names a recurring examination pattern, says how to recognise
+% it (Tell), how to solve it (Method) and where marks are lost (Trap), then
+% gives graded problems with full solutions:
+%   \begin{archetype}{Title}\label{arch:...}
+%   \tell ...  \method ...  \trap ...
+%   \prob{NEET}\label{prob:...} question ... \sol solution ...
+%   \prob{JEE Main} ...
+%   \end{archetype}
+% Problems are numbered within their problem type: Problem 6.12.2 is the
+% second problem of Problem type 6.12.
+\newcounter{probc}
+\renewcommand{\theprobc}{\thebxcount.\arabic{probc}}
+\newenvironment{archetype}[1]
+  {\refstepcounter{bxcount}\setcounter{probc}{0}%
+   \begin{sidebox}{Problem type \thebxcount}{#1}\small}
+  {\end{sidebox}}
+\newcommand{\tell}{\par\noindent\textbf{Tell.}\ \ignorespaces}
+\newcommand{\method}{\par\noindent\textbf{Method.}\ \ignorespaces}
+\newcommand{\trap}{\par\noindent\textbf{Trap.}\ \ignorespaces}
+\newcommand{\prob}[1]{\par\medskip\noindent\refstepcounter{probc}%
+  \textbf{\theprobc}\ \textsc{\MakeLowercase{#1}}.\ \ignorespaces}
+\newcommand{\sol}{\par\noindent\textit{Solution.}\ \ignorespaces}
+
+% --- volumes, chapter and part openers --------------------------------------
+% The book is one PDF in several volumes.  The Foundations chapter (the
+% mathematical toolkit) comes first and serves every volume; it is numbered F,
+% so its boxes and figures read F.1, F.2.  Chapter and part numbers restart in
+% each volume.  \currvol holds F, I, II, ...; hyperref's anchors include it,
+% so Figure 2.3 of Volume I and Figure 2.3 of Volume II never collide.
+\def\currvol{F}
+\def\chapterword{chapter}
+
+% \foundationschapter{Title}: the shared opening chapter
+\newcommand{\foundationschapter}[1]{%
+  \def\currvol{F}\def\chapterword{foundations}%
+  \renewcommand{\thechapter}{F}%
+  \setcounter{chapter}{0}%
+  \chapter{#1}}
+
+% \volumedivider{numeral}{Title}{thesis}{part list}: starts a volume
+\newcommand{\volumedivider}[4]{%
+  \cleardoublepage
+  \def\currvol{#1}\def\chapterword{chapter}%
+  \renewcommand{\thechapter}{\arabic{chapter}}%
+  \setcounter{chapter}{0}\setcounter{part}{0}%
+  \thispagestyle{empty}%
+  \phantomsection
+  \pdfbookmark[-2]{Volume #1: #2}{volume.#1}%
+  \addtocontents{toc}{\protect\volumetocline{#1}{#2}{\thepage}}%
+  \vspace*{4.2cm}
+  \begin{center}
+    {\Large\scshape Volume #1}\\[6mm]
+    {\color{rulegrey}\rule{0.5\textwidth}{0.9pt}}\\[9mm]
+    {\Huge\bfseries #2}\\[10mm]
+    {\color{rulegrey}\rule{0.5\textwidth}{0.4pt}}\\[10mm]
+    \begin{minipage}{0.76\textwidth}\centering\large\itshape #3\end{minipage}\\[14mm]
+    \begin{minipage}{0.80\textwidth}\centering #4\end{minipage}
+  \end{center}
+  \cleardoublepage}
+
+% \volumeopening{Title}: an unnumbered opening chapter of a volume (purpose,
+% map, notation).  It carries no numbered boxes or figures.
+\newcommand{\volumeopening}[1]{%
+  \chapter*{#1}\addcontentsline{toc}{chapter}{#1}\markboth{#1}{#1}}
+
+% \ncertchapter{n}{Title} sets the chapter number explicitly.
+\newcommand{\ncertchapter}[2]{%
+  \setcounter{chapter}{\numexpr#1-1\relax}%
+  \chapter{#2}}
+
+% \partdivider{Letter}{Title}{thesis}{chapter list}
+\newcommand{\partdivider}[4]{%
+  \cleardoublepage
+  \refstepcounter{part}%
+  \thispagestyle{empty}%
+  \vspace*{5.5cm}
+  \begin{center}
+    {\normalsize\scshape Part \thepart}\\[5mm]
+    {\color{rulegrey}\rule{0.42\textwidth}{0.9pt}}\\[7mm]
+    {\huge\bfseries #2}\\[9mm]
+    {\color{rulegrey}\rule{0.42\textwidth}{0.4pt}}\\[8mm]
+    \begin{minipage}{0.76\textwidth}\centering\itshape #3\end{minipage}\\[11mm]
+    \begin{minipage}{0.80\textwidth}\centering\small #4\end{minipage}
+  \end{center}
+  \addcontentsline{toc}{part}{\texorpdfstring{Part \thepart\quad #2}{Part \thepart: #2}}%
+  \cleardoublepage}
+
+% ---------------------------------------------------------------- macros ----
+% cross-references to chapters: never type a chapter number.  Every chapter
+% label is set with \chlabel, which also records its volume, so \chref prints
+% "Chapter~6" within a volume and "Volume~I, Chapter~6" from another volume.
+% Volume I (Physical Chemistry): ch:basic, ch:atom, ch:periodic, ch:bonding,
+%   ch:thermo, ch:equilibrium, ch:redox, ch:gases.
+% Volume II (Organic Chemistry): ch:orgfound, ch:isomerism, ch:electronic,
+%   ch:purification, ch:hydrocarbons, ch:halo, ch:alcohols, ch:carbonyl,
+%   ch:acids, ch:amines, ch:biomolecules, ch:polymers, ch:roadmap.
+\makeatletter
+\newcommand{\setchvol}[2]{\expandafter\gdef\csname chvol@#1\endcsname{#2}}
+\newcommand{\chlabel}[1]{\label{#1}%
+  \immediate\write\@auxout{\string\setchvol{#1}{\currvol}}}
+\def\chv@F{F}
+\newcommand{\chref}[1]{%
+  \ifcsname chvol@#1\endcsname
+    \expandafter\let\expandafter\chv@this\csname chvol@#1\endcsname
+    \ifx\chv@this\chv@F the Foundations%
+    \else\ifx\chv@this\currvol Chapter~\ref{#1}%
+    \else Volume~\chv@this, Chapter~\ref{#1}\fi\fi
+  \else Chapter~\ref{#1}\fi}
+\makeatother
+\makeatletter
+\newcommand{\chsref}[2]{%
+  \ifcsname chvol@#1\endcsname
+    \expandafter\let\expandafter\chv@this\csname chvol@#1\endcsname
+    \ifx\chv@this\currvol\else Volume~\chv@this, \fi
+  \fi Chapters~\ref{#1} and~\ref{#2}}
+\makeatother
+\newcommand{\vc}[1]{\vec{\bm{#1}}}
+\newcommand{\ex}{\times}
+\newcommand{\faExclam}{}
+
+% --- chemistry notation -------------------------------------------------------
+% \nuc{A}{Z}{X} a nuclide with mass and atomic number; \iso{A}{X} mass number only
+\newcommand{\nuc}[3]{\prescript{#1}{#2}{\mathrm{#3}}}
+\newcommand{\iso}[2]{\prescript{#1}{}{\mathrm{#2}}}
+\newcommand{\pKa}{\mathrm{p}K_{\mathrm{a}}}
+\newcommand{\pKb}{\mathrm{p}K_{\mathrm{b}}}
+\newcommand{\eqm}{\rightleftharpoons}
+
+% --- pandoc output used in converted chapters -----------------------------------
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+
+% --- Unicode characters used in the chapter sources ------------------------------
+\DeclareUnicodeCharacter{03C3}{\ensuremath{\sigma}}
+\DeclareUnicodeCharacter{03C0}{\ensuremath{\pi}}
+\DeclareUnicodeCharacter{03B1}{\ensuremath{\alpha}}
+\DeclareUnicodeCharacter{03B2}{\ensuremath{\beta}}
+\DeclareUnicodeCharacter{03B3}{\ensuremath{\gamma}}
+\DeclareUnicodeCharacter{03B4}{\ensuremath{\delta}}
+\DeclareUnicodeCharacter{0394}{\ensuremath{\Delta}}
+\DeclareUnicodeCharacter{03BB}{\ensuremath{\lambda}}
+\DeclareUnicodeCharacter{03BC}{\ensuremath{\mu}}
+\DeclareUnicodeCharacter{03BD}{\ensuremath{\nu}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\DeclareUnicodeCharacter{00B0}{\ensuremath{^\circ}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+\DeclareUnicodeCharacter{00B7}{\ensuremath{\cdot}}
+\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\le}}
+\DeclareUnicodeCharacter{2265}{\ensuremath{\ge}}
+\DeclareUnicodeCharacter{2260}{\ensuremath{\ne}}
+\DeclareUnicodeCharacter{00B1}{\ensuremath{\pm}}
+\DeclareUnicodeCharacter{2194}{\ensuremath{\leftrightarrow}}
+\DeclareUnicodeCharacter{21CC}{\ensuremath{\rightleftharpoons}}
+\DeclareUnicodeCharacter{2713}{\ensuremath{\checkmark}}
+\DeclareUnicodeCharacter{226B}{\ensuremath{\gg}}
+\DeclareUnicodeCharacter{226A}{\ensuremath{\ll}}
+\DeclareUnicodeCharacter{2261}{\ensuremath{\equiv}}
+\DeclareUnicodeCharacter{2026}{\ldots}
+
+% --- unique hyperlink anchors across volumes ---------------------------------
+\renewcommand{\theHpart}{\currvol.\arabic{part}}
+\renewcommand{\theHchapter}{\currvol.\arabic{chapter}}
+\renewcommand{\theHsection}{\theHchapter.\arabic{section}}
+\renewcommand{\theHequation}{\theHchapter.\arabic{equation}}
+\renewcommand{\theHfigure}{\theHchapter.\arabic{figure}}
+\renewcommand{\theHtable}{\theHchapter.\arabic{table}}
+\providecommand{\theHfigc}{}\renewcommand{\theHfigc}{\theHchapter.\arabic{figc}}
+\providecommand{\theHbxcount}{}\renewcommand{\theHbxcount}{\theHchapter.\arabic{bxcount}}
+\providecommand{\theHprobc}{}\renewcommand{\theHprobc}{\theHbxcount.\arabic{probc}}

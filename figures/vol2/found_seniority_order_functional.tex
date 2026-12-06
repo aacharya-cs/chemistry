@@ -1,0 +1,17 @@
+% fig:found-seniority-order-functional: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\scriptsize,node distance=1.2mm]
+\tikzset{sg/.style={draw=#1,fill=#1bg,rounded corners=2pt,minimum width=12.5mm,minimum height=10mm,align=center,inner sep=1pt}}
+\node[sg=hlred] (a) {acid\\--COOH};
+\node[sg=hlred,right=of a] (b) {sulphonic\\--SO$_3$H};
+\node[sg=hlamb,right=of b] (c) {ester\\--COOR};
+\node[sg=hlamb,right=of c] (d) {acid halide\\--COX};
+\node[sg=hlamb,right=of d] (e) {amide\\--CONH$_2$};
+\node[sg=hlgreen,right=of e] (f) {nitrile\\--CN};
+\node[sg=hlteal,right=of f] (g) {aldehyde\\--CHO};
+\node[sg=hlteal,right=of g] (h) {ketone\\$>$C=O};
+\node[sg=hlblue,right=of h] (i) {alcohol\\--OH};
+\node[sg=hlblue,right=of i] (j) {amine\\--NH$_2$};
+\node[sg=hlvio,right=of j] (k) {C=C\\C$\equiv$C};
+\draw[->,very thick,ink!60] ([yshift=-3mm]a.south west)--([yshift=-3mm]k.south east) node[midway,below,font=\footnotesize]{decreasing seniority as principal group};
+\node[draw=hlgrey,fill=hlgreybg,rounded corners,below=10mm of f,align=center,font=\footnotesize]{always prefixes, never suffixes: \ \ halo- (--X) \quad nitro- (--NO$_2$) \quad alkoxy- (--OR)};
+\end{tikzpicture}

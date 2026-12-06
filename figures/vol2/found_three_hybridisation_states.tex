@@ -1,0 +1,26 @@
+% fig:found-three-hybridisation-states: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\footnotesize]
+\def\lobe#1#2{\begin{scope}[rotate=#1]\fill[#2,opacity=0.55] (0,0) .. controls (0.25,0.32) and (1.0,0.34) .. (1.15,0) .. controls (1.0,-0.34) and (0.25,-0.32) .. (0,0);\fill[#2!40!white,opacity=0.7] (0,0) .. controls (-0.08,0.1) and (-0.28,0.1) .. (-0.3,0) .. controls (-0.28,-0.1) and (-0.08,-0.1) .. (0,0);\end{scope}}
+\def\plobe#1#2{\begin{scope}[rotate=#1]\fill[#2,opacity=0.35] (0,0) .. controls (0.35,0.38) and (0.7,0.32) .. (0.75,0) .. controls (0.7,-0.32) and (0.35,-0.38) .. (0,0);\fill[#2,opacity=0.18] (0,0) .. controls (-0.35,0.38) and (-0.7,0.32) .. (-0.75,0) .. controls (-0.7,-0.32) and (-0.35,-0.38) .. (0,0);\end{scope}}
+% sp3
+\begin{scope}
+\lobe{90}{hlblue}\lobe{-30}{hlblue}\lobe{210}{hlblue}\lobe{-75}{hlblue!70!black}
+\fill[ink] (0,0) circle(1.6pt);
+\node[align=center] at (0,-1.75){\textbf{sp$^3$}: 4 groups\\tetrahedral, 109.5$^\circ$\\e.g.\ \ce{CH4}};
+\end{scope}
+% sp2
+\begin{scope}[xshift=4.2cm]
+\lobe{90}{hlteal}\lobe{-30}{hlteal}\lobe{210}{hlteal}
+\plobe{-62}{hlred}
+\node[text=hlred,font=\scriptsize] at (1.05,-0.95){$p$};
+\fill[ink] (0,0) circle(1.6pt);
+\node[align=center] at (0,-1.75){\textbf{sp$^2$}: 3 groups\\trigonal planar, 120$^\circ$\\one $p$ left: one π bond};
+\end{scope}
+% sp
+\begin{scope}[xshift=8.4cm]
+\lobe{0}{hlgreen}\lobe{180}{hlgreen}
+\plobe{90}{hlred}\plobe{30}{hlamb}
+\fill[ink] (0,0) circle(1.6pt);
+\node[align=center] at (0,-1.75){\textbf{sp}: 2 groups\\linear, 180$^\circ$\\two $p$ left: two π bonds};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+% fig:bio-glucose-open-chain: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\setchemfig{atom sep=1.9em}
+\begin{tabular}{ccc}
+\chemfig{CHO-[6]C(-[0]OH)(-[4]H)-[6]C(-[4]HO)(-[0]H)-[6]C(-[0]OH)(-[4]H)-[6]C(-[0]OH)(-[4]H)-[6]CH_2OH}
+&\qquad\qquad&
+\begin{tikzpicture}[font=\small,baseline=(b)]
+\coordinate (b) at (0,-0.2);
+\coordinate (C1) at (2.2,0.15); \coordinate (C2) at (1.4,-0.6); \coordinate (C3) at (0.3,-0.6);
+\coordinate (C4) at (-0.5,0.15); \coordinate (C5) at (-0.05,1.0); \coordinate (O) at (1.45,1.0);
+\draw[thick] (C5)--(O); \draw[thick] (O)--(C1);
+\draw[line width=2.2pt] (C1)--(C2)--(C3)--(C4);
+\draw[thick] (C4)--(C5);
+\node[fill=white,inner sep=1pt] at (O){O};
+\draw (C1)--++(0,0.5) node[above]{H}; \draw (C1)--++(0,-0.55) node[below,text=hlred]{OH};
+\draw (C2)--++(0,0.4) node[above]{H}; \draw (C2)--++(0,-0.55) node[below]{OH};
+\draw (C3)--++(0,0.4) node[above]{OH}; \draw (C3)--++(0,-0.55) node[below]{H};
+\draw (C4)--++(0,0.5) node[above]{H}; \draw (C4)--++(0,-0.55) node[below]{OH};
+\draw (C5)--++(0,0.5) node[above]{\ce{CH2OH}}; \draw (C5)--++(0,-0.32) node[below,font=\scriptsize]{H};
+\node[font=\scriptsize,text=hlgrey] at (2.5,0.2){1}; \node[font=\scriptsize,text=hlgrey] at (-0.35,1.05){5};
+\end{tikzpicture}\\[4pt]
+\small open chain (Fischer): D-glucose && \small cyclic (Haworth): α-D-glucopyranose
+\end{tabular}

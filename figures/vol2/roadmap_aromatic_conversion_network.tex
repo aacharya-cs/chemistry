@@ -1,0 +1,38 @@
+% fig:roadmap-aromatic-conversion-network: converted from the source book; drawn inline by \figinput (chemfig or several pictures)
+\begin{tikzpicture}[font=\scriptsize,>=Stealth,scale=0.86,transform shape]
+\tikzset{fg/.style={draw=#1,fill=#1bg,rounded corners=3pt,minimum width=18mm,minimum height=7mm,font=\footnotesize\bfseries,text=#1!80!black,align=center},
+         r/.style={midway,fill=white,inner sep=1pt,font=\tiny,align=center}}
+\node[fg=hlgrey] (bz) at (0,0) {benzene};
+\node[fg=hlred] (no2) at (-4.2,0) {nitrobenzene};
+\node[fg=hlgreen] (an) at (-4.2,-2.4) {aniline};
+\node[fg=hlblue] (dz) at (-4.2,-4.8) {\ce{ArN2+}};
+\node[fg=hlvio] (ph) at (0,-4.8) {phenol};
+\node[fg=hlamb] (cl) at (0,-2.4) {chlorobenzene};
+\node[fg=hlteal] (tol) at (4.2,0) {toluene};
+\node[fg=hlmag] (bza) at (4.2,-2.4) {benzoic acid};
+\node[fg=hlamb] (cho) at (7.6,0) {benzaldehyde};
+\node[fg=hlteal] (acp) at (0,2.2) {acetophenone};
+\node[fg=hlteal] (etb) at (4.2,2.2) {ethylbenzene};
+\node[fg=hlred] (sa) at (4.2,-4.8) {salicylic acid};
+\node[fg=hlred] (sal) at (4.2,-6.6) {salicylaldehyde};
+\node[fg=hlblue] (azo) at (-4.2,-6.6) {azo dyes};
+\node[fg=hlgrey,font=\scriptsize\bfseries] (xs) at (-8.4,-4.8) {ArCl, ArBr, ArI,\\ArF, ArCN, ArH};
+\draw[->,thick] (bz)--(no2) node[r,above=1pt]{\ce{HNO3}/\ce{H2SO4}};
+\draw[->,thick] (no2)--(an) node[r]{Sn or Fe/HCl};
+\draw[->,thick] (an)--(dz) node[r]{\ce{NaNO2}/HCl\\273 K};
+\draw[->,thick] (dz)--(ph) node[r,above=1pt]{\ce{H2O}, warm};
+\draw[->,thick] (dz)--(xs) node[r,above=4pt]{CuX, KI, \ce{HBF4},\\CuCN, \ce{H3PO2}};
+\draw[->,thick] (dz)--(azo) node[r]{ArOH or \ce{ArNH2}};
+\draw[->,thick] (bz)--(cl) node[r]{\ce{Cl2}/\ce{FeCl3}};
+\draw[->,thick] (cl)--(ph) node[r]{NaOH, 623 K\\300 atm};
+\draw[->,thick] (bz)--(tol) node[r,above=1pt]{\ce{CH3Cl}/\ce{AlCl3}};
+\draw[->,thick] (tol)--(bza) node[r]{\ce{KMnO4}};
+\draw[->,thick] (tol)--(cho) node[r,above=1pt]{\ce{CrO2Cl2}};
+\draw[->,thick] (bza.200) to[out=200,in=-20] node[r,pos=0.4]{soda lime} (bz.340);
+\draw[->,thick] (bz)--(acp) node[r]{\ce{CH3COCl}/\ce{AlCl3}};
+\draw[->,thick] (acp)--(etb) node[r,above=1pt]{Zn--Hg/HCl};
+\draw[->,thick] (ph)--(sa) node[r,above=1pt]{NaOH, \ce{CO2}};
+\draw[->,thick] (ph.300) to[out=-60,in=180] node[r,pos=0.6]{\ce{CHCl3}/NaOH} (sal.180);
+\draw[->,thick] (ph.150) to[out=160,in=200,looseness=1.3] node[r,pos=0.5]{Zn dust} (bz.200);
+\draw[->,thick] (cho.270) to[out=-90,in=0] node[r,pos=0.5]{Tollens'} (bza.0);
+\end{tikzpicture}

@@ -1,0 +1,8 @@
+% fig:periodic-isoelectronic-series-all: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}
+ \foreach \cx/\r/\lab in {0/0.95/{$\mathrm{O^{2-}}$},2.4/0.78/{$\mathrm{F^-}$},4.5/0.55/{$\mathrm{Na^+}$},6.3/0.42/{$\mathrm{Mg^{2+}}$}}{
+   \shade[ball color=hlblue!35] (\cx,0) circle (\r);
+   \node[font=\small,below] at (\cx,-1.15){\lab};}
+ \draw[->,thick] (-0.6,-1.55)--(7.0,-1.55) node[midway,below,font=\footnotesize]{nuclear charge $Z$ increases $\;\to\;$ radius decreases};
+ \node[font=\footnotesize,gray] at (3.2,1.3){all have 10 electrons (isoelectronic)};
+\end{tikzpicture}

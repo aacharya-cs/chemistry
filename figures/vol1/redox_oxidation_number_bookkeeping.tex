@@ -1,0 +1,25 @@
+% fig:redox-oxidation-number-bookkeeping: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+\begin{scope}
+\node[circle,draw=hlred,fill=hlredbg,minimum size=10mm] (O) at (0,0){O};
+\node[circle,draw=hlblue,fill=hlbluebg,minimum size=7mm] (H1) at (-1.6,-1.0){H};
+\node[circle,draw=hlblue,fill=hlbluebg,minimum size=7mm] (H2) at (1.6,-1.0){H};
+\draw[thick] (O)--(H1) (O)--(H2);
+\fill (-0.75,-0.38) circle(1.3pt) (-0.88,-0.55) circle(1.3pt);
+\fill (0.75,-0.38) circle(1.3pt) (0.88,-0.55) circle(1.3pt);
+\node[text=hlgrey] at (0,-1.9){real molecule: pairs \emph{shared}};
+\end{scope}
+\draw[->,very thick,hlamb] (2.5,-0.5)--(3.6,-0.5) node[midway,above,font=\scriptsize]{assign};
+\begin{scope}[xshift=6.2cm]
+\node[circle,draw=hlred,fill=hlredbg,minimum size=10mm] (O) at (0,0){O};
+\node[circle,draw=hlblue,fill=hlbluebg,minimum size=7mm] (H1) at (-1.6,-1.0){H};
+\node[circle,draw=hlblue,fill=hlbluebg,minimum size=7mm] (H2) at (1.6,-1.0){H};
+\draw[thick,dashed,ink!40] (O)--(H1) (O)--(H2);
+\fill (-0.38,-0.45) circle(1.3pt) (-0.52,-0.42) circle(1.3pt);
+\fill (0.38,-0.45) circle(1.3pt) (0.52,-0.42) circle(1.3pt);
+\node[text=hlred,font=\scriptsize\bfseries] at (0,0.75){$-2$};
+\node[text=hlblue,font=\scriptsize\bfseries] at (-1.6,-0.45){$+1$};
+\node[text=hlblue,font=\scriptsize\bfseries] at (1.6,-0.45){$+1$};
+\node[text=hlgrey] at (0,-1.9){bookkeeping: pairs \emph{given} to O};
+\end{scope}
+\end{tikzpicture}

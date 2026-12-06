@@ -1,0 +1,17 @@
+% fig:basic-molarity-versus-molality: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+\begin{scope}
+\fill[hlblue!18] (-0.9,0) .. controls (-1.2,0.2) and (-1.2,1.1) .. (-0.25,1.5) -- (-0.25,2.6) -- (0.25,2.6) -- (0.25,1.5) .. controls (1.2,1.1) and (1.2,0.2) .. (0.9,0) -- cycle;
+\draw[ink,thick] (-0.9,0) .. controls (-1.2,0.2) and (-1.2,1.1) .. (-0.25,1.5) -- (-0.25,3.1) (0.25,3.1) -- (0.25,1.5) .. controls (1.2,1.1) and (1.2,0.2) .. (0.9,0) -- (-0.9,0);
+\draw[hlred,thick] (-0.3,2.6)--(0.3,2.6); \node[hlred,right,font=\scriptsize] at (0.35,2.6){mark: 1.000 L};
+\foreach \p in {(-0.4,0.4),(0.3,0.5),(-0.1,0.9),(0.5,0.95),(-0.5,0.85)}{\fill[hlamb] \p circle(0.07);}
+\node[align=center,below] at (0,-0.1){\textbf{1 M}: 1 mol solute,\\ topped up to 1 L of \emph{solution}};
+\end{scope}
+\begin{scope}[xshift=5.2cm]
+\draw[ink,thick] (-1,0)--(-1,2.2) (1,2.2)--(1,0)--(-1,0);
+\fill[hlblue!18] (-0.98,0.02) rectangle (0.98,1.7);
+\foreach \p in {(-0.5,0.4),(0.3,0.5),(-0.1,0.9),(0.5,1.1),(-0.6,1.2)}{\fill[hlamb] \p circle(0.07);}
+\draw[ink] (-1.4,-0.25) rectangle (1.4,-0.05); \node[font=\scriptsize] at (0,-0.4){balance};
+\node[align=center,below] at (0,-0.55){\textbf{1 m}: 1 mol solute added\\ to 1.000 kg of \emph{solvent}};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,9 @@
+% fig:eqm-van-t-hoff: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=8.5cm,height=5.4cm,xlabel={$1/T$},ylabel={$\ln K$},xmin=0,xmax=10,ymin=0,ymax=10,xtick=\empty,ytick=\empty]
+\addplot[hlred,very thick,domain=1:9]{9.5-0.9*x}; \addplot[hlblue,very thick,domain=1:9]{1+0.9*x};
+\node[text=hlred,font=\scriptsize,align=left,anchor=west] at (axis cs:1.2,9.2){endothermic: slope $=-\Delta H^\circ/R<0$};
+\node[text=hlblue,font=\scriptsize,align=left,anchor=west] at (axis cs:4.6,7.9){exothermic: slope $>0$};
+\draw[->,ink] (axis cs:8.6,5.0)--(axis cs:5.6,5.0) node[midway,above,font=\scriptsize]{heating};
+\end{axis}
+\end{tikzpicture}

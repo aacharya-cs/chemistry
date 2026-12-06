@@ -1,0 +1,13 @@
+% fig:eqm-approach-equilibrium-forward: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,scale=1.0]
+ \draw[->,thick](0,0)--(6.2,0) node[right,font=\small]{time};
+ \draw[->,thick](0,0)--(0,3.8) node[above,font=\small]{rate};
+ \draw[hlblue,very thick] plot[smooth,tension=0.7] coordinates{(0,3.3)(0.8,2.5)(1.6,1.95)(2.6,1.65)(3.6,1.55)(5.2,1.5)};
+ \draw[hlred,very thick] plot[smooth,tension=0.7] coordinates{(0,0)(0.8,0.7)(1.6,1.12)(2.6,1.38)(3.6,1.47)(5.2,1.5)};
+ \draw[dashed,gray](3.3,0)--(3.3,1.5);
+ \node[font=\small] at (3.3,-0.32){$t_{\text{eq}}$};
+ \node[hlblue,font=\small,right] at (1.8,2.6){forward rate (falls)};
+ \node[hlred,font=\small,right] at (1.9,0.55){reverse rate (rises)};
+ \node[gray,font=\small,align=center] at (4.7,2.5){equilibrium:\\rates equal};
+ \draw[gray,->] (4.7,2.05)--(4.45,1.55);
+\end{tikzpicture}

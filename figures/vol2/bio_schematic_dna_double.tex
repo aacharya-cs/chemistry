@@ -1,0 +1,14 @@
+% fig:bio-schematic-dna-double: converted from the source book; cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize]
+\draw[very thick,hlblue] plot[smooth,domain=0:10,samples=80] (\x,{0.9*sin(deg(\x*0.9))});
+\draw[very thick,hlteal] plot[smooth,domain=0:10,samples=80] (\x,{-0.9*sin(deg(\x*0.9))});
+\foreach \x/\a/\b/\c in {0.6/A/T/hlred,1.4/G/C/hlgreen,2.2/T/A/hlred,4.1/C/G/hlgreen,4.9/A/T/hlred,5.7/G/C/hlgreen,7.6/T/A/hlred,8.4/C/G/hlgreen,9.2/A/T/hlred}{
+ \pgfmathsetmacro{\y}{0.9*sin(deg(\x*0.9))}
+ \draw[\c,thick] (\x,\y)--(\x,-\y);
+ \node[fill=white,inner sep=0.5pt] at (\x,{\y*0.45}){\a};
+ \node[fill=white,inner sep=0.5pt] at (\x,{-\y*0.45}){\b};}
+\node[text=hlblue,anchor=west] at (10.15,0.4){strand 1 (sugar--phosphate backbone)};
+\node[text=hlteal,anchor=west] at (10.15,-0.4){strand 2 (antiparallel)};
+\node[text=hlred] at (2.6,-1.5){A=T: two H-bonds};
+\node[text=hlgreen] at (6.6,-1.5){G$\equiv$C: three H-bonds};
+\end{tikzpicture}
