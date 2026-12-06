@@ -1,0 +1,24 @@
+% fig:alc-reimer-tiemann-mechanism: mechanism of the Reimer-Tiemann reaction; drawn inline by
+% \figinput (chemfig + \chemmove curly arrows, which need remember picture).
+% Ring [:-120]*6(...): C1 top bears O; the carbene bonds to C6 (upper right), ortho to O.
+\setchemfig{atom sep=1.6em}%
+\begin{tabular}{c}
+\footnotesize\textbf{1. Dichlorocarbene from chloroform:}\quad
+\(\mathrm{CHCl_3 + OH^- \rightleftharpoons {}^{-}\!:\!CCl_3 + H_2O}\), \quad
+\(\mathrm{{}^{-}\!:\!CCl_3 \longrightarrow {:}CCl_2 + Cl^-}\)\\[10pt]
+\footnotesize\textbf{2. The phenoxide ring attacks the electron-deficient carbene at the \emph{ortho} carbon:}\\[2pt]
+\chemfig{[:-120]*6((-[@{ob}:90]@{o}O^{-})-=-=-=[@{pi}])}\hspace{2.4em}%
+\chemfig{@{cb}\charge{90=\:}{C}(-[:30]Cl)-[:-30]Cl}%
+\chemmove{\draw[curly](o.east)..controls +(0:5mm) and +(0:4mm)..(ob);
+          \draw[curly](pi)..controls +(30:8mm) and +(160:8mm)..(cb.west);}%
+\ \ \raisebox{-1.6em}{$\longrightarrow$}\ \
+\chemfig{[:-120]*6((=[:90]O)-=-=-(-[:60]H)(-[:0]CCl_2^{-})-)}%
+\ \ \raisebox{-1.6em}{$\xrightarrow[\text{\scriptsize aromaticity}]{\text{\scriptsize H shift restores}}$}\ \
+\chemfig{[:-120]*6((-[:90]O^{-})-=-=-(-[:30]CHCl_2)=)}\\[10pt]
+\footnotesize\textbf{3. Hydrolysis of --CHCl$_2$ to --CHO, then acidification:}\\[2pt]
+\chemfig{[:-120]*6((-[:90]O^{-})-=-=-(-[:30]CHCl_2)=)}%
+\ \ \raisebox{-1.6em}{$\xrightarrow[\text{\scriptsize $-$2Cl$^-$, $-$H$_2$O}]{\text{\scriptsize OH$^-$, H$_2$O}}$}\ \
+\chemfig{[:-120]*6((-[:90]O^{-})-=-=-(-[:30]CHO)=)}%
+\ \ \raisebox{-1.6em}{$\xrightarrow{\ \mathrm{H_3O^+}\ }$}\ \
+\chemfig{[:-120]*6((-[:90]OH)-=-=-(-[:30]CHO)=)}\ \ \raisebox{-1.6em}{\footnotesize salicylaldehyde}
+\end{tabular}
