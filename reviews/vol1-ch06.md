@@ -237,3 +237,27 @@ from the rows below.
 | U22 | All 15 figures | Re-checked against captions: syringe 16 N in each panel; Gibbs minimum near 0.73; HI end values; van 't Hoff slope signs; titration 2.88/4.76/8.73/7.00; pH-scale positions | No change needed | fixed |
 
 Build after this pass: 41 pages, 0 errors, 0 overfull boxes; qualitygate PASS; stylecheck 0 issues.
+
+## Class-10-readiness rewrite of 6.2 onwards (2026-12-07)
+
+Owner's request: sections 6.2 onwards were hard to follow for a student with Class 10 knowledge; make them
+coherent, well motivated and grounded, with much more explanation. Brief: every subsection opens with why it is
+needed, gives plain words before symbols and an `\inwords` gloss after key formulae, derives in small steps,
+introduces each mathematical tool at first use ("Maths toolkit" method boxes), and works every calculation as
+what we know / what we want / plan / table / solve / check. All existing content, labels and numbers kept; no
+errors found in the old text. Every new number recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| R1 | 6.2 | New run-in topics: crowding and molarity; searching the HI data for a constant (why HI is squared); why the ratio is constant (rate constants explained); method box for writing K; maths toolkit on powers and units | fixed |
+| R2 | 6.2 heterogeneous | Constant concentration of a solid shown algebraically folded into K; solvent water 55.5 M explained; link to vapour pressure | fixed |
+| R3 | 6.2 magnitude | Maths toolkit on scientific notation; new Figure eqm-k-magnitude-scale; worked estimate of NO in air (about 1e-17 M) | fixed |
+| R4 | 6.2 ICE | Why one unknown suffices (stoichiometry); two beginner traps; maths toolkit on quadratics; every example given plan and check; full quadratic for the NO example shown | fixed |
+| R5 | 6.2 manipulating K | Each rule demonstrated on the HI expression (1/54.8, square root) and the addition rule shown algebraically | fixed |
+| R6 | 6.2 Kp | Partial pressures from collisions with the wall; Kp derivation in steps; why R = 0.0831 L bar (1 L bar = 100 J); new Example eqm-kc-kp-ammonia (Δn = -2, Kp = 8.4e-4 at 500 K) | fixed |
+| R7 | 6.2 degree of dissociation | α ICE table in moles; Kp(α) algebra shown; vapour-density reasoning explained physically and derived; new Example eqm-alpha-vapour-density (PCl5, d = 62.0, α = 0.679) | fixed |
+| R8 | 6.3 | Q as a snapshot; full ICE solution of the Q example; natural log introduced; new Table eqm-dg-k (5.7 kJ per factor of ten); new Example eqm-direction-dg; ΔG = RT ln(Q/K) shown | fixed |
+| R9 | 6.4 | Position of equilibrium defined; each disturbance motivated; quadratic of the added-H2 example shown with the rejected root; inert-gas cases explained physically; van 't Hoff derived in steps, 1/T axis explained; new Table eqm-le-chatelier-summary | fixed |
+| R10 | 6.5-6.6 | Class 10 recap and open questions; why ions conduct; comparison Table eqm-acid-theories; method for spotting conjugate pairs; Kw derived by folding in water; logarithm toolkit rebuilt from scratch; Table eqm-ph-table; weak-acid ICE table before formulae, step-by-step derivations of pH = ½(pKa − log c) and Ostwald's law; new Figure eqm-dilution-weak-acid; new Examples eqm-classify-theories, eqm-kw-use, eqm-ph-to-conc, eqm-kakb | fixed |
+| R11 | 6.7 | Class 10 opening (baking soda, washing soda); ion-by-ion reasoning; Table eqm-salt-types and Figure eqm-salt-types-grid; 7-step pH derivations; Example eqm-nh4cl-ice; common-ion key box; buffer bookkeeping method, HH in 5 steps, range and capacity with numbers, Example eqm-basic-buffer-base; Table eqm-titration-points; indicator choice quantified; s for each formula type derived; cube-root toolkit; Example eqm-common-ion-caf2 | fixed |
+| R12 | every section | "Check your understanding" box (3-4 questions with answers) at the end of each section, for tutoring | fixed |

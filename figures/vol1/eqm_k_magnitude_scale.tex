@@ -1,0 +1,25 @@
+% fig:eqm-k-magnitude-scale: drawn 2026-12-07; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,x=0.14cm]
+ % bands
+ \fill[hlredbg]  (-40,-0.22) rectangle (-3,0.22);
+ \fill[hlbluebg] (-3,-0.22) rectangle (3,0.22);
+ \fill[hlgreenbg](3,-0.22) rectangle (40,0.22);
+ \draw[thick] (-40,0)--(40,0);
+ \foreach \e in {-40,-30,-20,-10,0,10,20,30,40}{
+   \draw (\e,0.12)--(\e,-0.12);
+   \node[below,font=\scriptsize] at (\e,-0.24) {$10^{\e}$};
+ }
+ \node[font=\footnotesize,anchor=east] at (-41,0) {$K$};
+ % band names, below the tick labels
+ \node[font=\footnotesize,hlred]  at (-21.5,-1.0) {almost all reactants};
+ \node[font=\footnotesize,hlblue,align=center] at (0,-1.1) {both present\\[-1pt]($10^{-3}$ to $10^{3}$)};
+ \node[font=\footnotesize,hlgreen] at (21.5,-1.0) {almost all products};
+ % examples, above the axis
+ \foreach \x/\eq/\kv in {-30.3/{$\mathrm{N_2+O_2\rightleftharpoons 2NO}$, 298 K}/{$K_c\approx5\times10^{-31}$},
+                          1.74/{$\mathrm{H_2+I_2\rightleftharpoons 2HI}$, 700 K}/{$K_c=54.8$},
+                          31.6/{$\mathrm{H_2+Cl_2\rightleftharpoons 2HCl}$, 300 K}/{$K_c\approx4\times10^{31}$}}{
+   \fill[cInk] (\x,0) circle (2pt);
+   \draw[cGrey] (\x,0.08)--(\x,0.42);
+   \node[font=\scriptsize,align=center,above] at (\x,0.5) {\eq\\[-1pt]\kv};
+ }
+\end{tikzpicture}
