@@ -261,3 +261,16 @@ errors found in the old text. Every new number recomputed in Python.
 | R10 | 6.5-6.6 | Class 10 recap and open questions; why ions conduct; comparison Table eqm-acid-theories; method for spotting conjugate pairs; Kw derived by folding in water; logarithm toolkit rebuilt from scratch; Table eqm-ph-table; weak-acid ICE table before formulae, step-by-step derivations of pH = ½(pKa − log c) and Ostwald's law; new Figure eqm-dilution-weak-acid; new Examples eqm-classify-theories, eqm-kw-use, eqm-ph-to-conc, eqm-kakb | fixed |
 | R11 | 6.7 | Class 10 opening (baking soda, washing soda); ion-by-ion reasoning; Table eqm-salt-types and Figure eqm-salt-types-grid; 7-step pH derivations; Example eqm-nh4cl-ice; common-ion key box; buffer bookkeeping method, HH in 5 steps, range and capacity with numbers, Example eqm-basic-buffer-base; Table eqm-titration-points; indicator choice quantified; s for each formula type derived; cube-root toolkit; Example eqm-common-ion-caf2 | fixed |
 | R12 | every section | "Check your understanding" box (3-4 questions with answers) at the end of each section, for tutoring | fixed |
+
+## Class-10-ready enrichment of 6.1 (2026-12-08)
+
+Section 6.1 brought to the depth of the rest of the chapter: Class 10 opening (reactions with a single arrow;
+copper sulphate hydrate), rate picture with a direct-proportion toolkit and Example eqm-rates-meet, isotope
+evidence explained, physical equilibria each with a molecular picture (Example eqm-water-flask, Table
+eqm-physical-equilibria), characteristics each with a reason, Example eqm-is-it-equilibrium (equilibrium versus
+steady state), a check-your-understanding box.
+
+| # | where | problem | fix | status |
+|---|---|---|---|---|
+| N1 | 6.1 isotope evidence | "Adding a little D2 leaves the totals unchanged" is wrong: it adds hydrogen | Replaced by the standard experiment: mix identical equilibrium mixtures made with H2 and with D2 | fixed |
+| N2 | 6.1 characteristics | "Same state from either direction" also needs the same volume when Δn_g ≠ 0 | "in the same volume" added | fixed |
