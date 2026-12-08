@@ -1,0 +1,26 @@
+% fig:redox-potential-ladder: drawn in the Class-10 enrichment pass; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,>=Stealth,y=4cm]
+% axis
+\draw[->,ink,thick] (0,-0.92)--(0,1.0) node[above,font=\footnotesize]{$E^\circ/\mathrm{V}$};
+\foreach \v/\t in {-0.8/{$-0.8$},-0.4/{$-0.4$},0/{$0$},0.4/{$+0.4$},0.8/{$+0.8$}}{\draw[ink] (-0.08,\v)--(0.08,\v); \node[left,font=\scriptsize] at (-0.08,\v){\t};}
+% rungs
+\foreach \v/\lab in {0.80/{$\mathrm{Ag^+/Ag}$\quad $+0.80$},0.34/{$\mathrm{Cu^{2+}/Cu}$\quad $+0.34$},-0.44/{$\mathrm{Fe^{2+}/Fe}$\quad $-0.44$},-0.76/{$\mathrm{Zn^{2+}/Zn}$\quad $-0.76$}}{
+  \draw[hlblue,very thick] (0.4,\v)--(3.0,\v);
+  \node[anchor=west,font=\scriptsize] at (3.05,\v){\lab};}
+\draw[hlamb,very thick] (0.4,0)--(3.0,0);
+\node[anchor=west,font=\scriptsize] at (3.05,0){$\mathrm{H^+/H_2}$ (SHE)\quad $0$, by definition};
+% cell voltage arrow Zn-Cu
+\draw[<->,hlred,thick] (0.75,-0.76)--(0.75,0.34);
+\node[anchor=west,font=\scriptsize,text=hlred,align=left] at (0.8,0.17){Daniell cell: $1.10\ \mathrm{V}$};
+% Zn vs SHE
+\draw[<->,hlgrey,thick] (2.4,-0.76)--(2.4,0);
+\node[anchor=west,font=\scriptsize,text=ink!70] at (2.45,-0.2){$0.76\ \mathrm{V}$};
+% Cu vs Ag
+\draw[<->,hlgrey,thick] (2.4,0.34)--(2.4,0.80);
+\node[anchor=west,font=\scriptsize,text=ink!70] at (2.45,0.57){$0.46\ \mathrm{V}$};
+% trend arrows on the right
+\draw[->,hlvio,thick] (7.0,-0.75)--(7.0,0.8);
+\draw[->,hlvio,thick] (7.3,0.8)--(7.3,-0.75);
+\node[anchor=west,font=\scriptsize,align=left,text=hlvio] at (7.45,0.5){up: the oxidised form\\pulls electrons\\more strongly};
+\node[anchor=west,font=\scriptsize,align=left,text=hlvio] at (7.45,-0.5){down: the reduced form\\gives up electrons\\more readily};
+\end{tikzpicture}

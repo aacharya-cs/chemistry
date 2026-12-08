@@ -1,0 +1,29 @@
+% fig:redox-basic-two-routes: two ways to balance in basic medium (MnO4- + Br-); cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize,>=Stealth]
+\tikzset{
+  bx/.style={draw=hlgrey,fill=hlgreybg,rounded corners=2pt,align=center,inner sep=4pt},
+  ra/.style={draw=hlblue,fill=hlbluebg,rounded corners=2pt,align=center,text width=60mm,inner sep=4pt},
+  rb/.style={draw=hlamb,fill=hlambbg,rounded corners=2pt,align=center,text width=52mm,inner sep=4pt},
+  fin/.style={draw=hlgreen,fill=hlgreenbg,rounded corners=2pt,align=center,inner sep=5pt}}
+\node[bx] (top) at (0,0) {after steps 1--4 (electrons: $2\times3 = 1\times6$):\\[1pt]
+  $\mathrm{2MnO_4^- + Br^- \to 2MnO_2 + BrO_3^-}$\qquad charge: left $-3$, right $-1$};
+% Route A
+\node[ra] (a1) at (-3.45,-1.45) {\textbf{Route A: acid first}\\ add $\mathrm{2H^+}$ to the left (charge $-1 = -1$)};
+\node[ra,below=3.5mm of a1] (a2) {add $\mathrm{H_2O}$ to the right (now 2 H and 8 O each side):\\[1pt]
+  $\mathrm{2MnO_4^- + Br^- + 2H^+ \to 2MnO_2 + BrO_3^- + H_2O}$};
+\node[ra,below=3.5mm of a2] (a3) {add $\mathrm{2OH^-}$ to \emph{both} sides;\\
+  $\mathrm{2H^+ + 2OH^- \to 2H_2O}$; cancel one $\mathrm{H_2O}$};
+% Route B
+\node[rb] (b1) at (3.85,-1.45) {\textbf{Route B: hydroxide directly}\\ add $\mathrm{2OH^-}$ to the right (charge $-3 = -3$)};
+\node[rb,below=3.5mm of b1] (b2) {add $\mathrm{H_2O}$ to the left\\ (now 2 H and 9 O each side)};
+% Result
+\node[fin] (fin) at (0,-5.05) {same result, no $\mathrm{H^+}$:\quad
+  $\mathrm{2MnO_4^- + Br^- + H_2O \to 2MnO_2 + BrO_3^- + 2OH^-}$};
+\draw[->,thick,hlblue] (top.south -| a1.north) -- (a1.north);
+\draw[->,thick,hlamb] (top.east) -| (b1.north);
+\draw[->,thick,hlblue] (a1) -- (a2);
+\draw[->,thick,hlblue] (a2) -- (a3);
+\draw[->,thick,hlblue] (a3.south) -- (a3.south |- fin.north);
+\draw[->,thick,hlamb] (b1) -- (b2);
+\draw[->,thick,hlamb] (b2.south) -- (b2.south |- fin.north);
+\end{tikzpicture}

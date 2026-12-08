@@ -1,0 +1,48 @@
+% fig:redox-peroxide-bookkeeping: oxidation numbers of O in H2O2 and OF2 by handing over bonding pairs; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+% ---------- H2O2 ----------
+\begin{scope}
+\node[font=\small] at (0,1.25){$\mathrm{H_2O_2}$: the O--O pair is split};
+\node[circle,draw=hlblue,fill=hlbluebg,minimum size=7mm] (H1) at (-2.3,0){H};
+\node[circle,draw=hlred,fill=hlredbg,minimum size=10mm] (O1) at (-0.8,0){O};
+\node[circle,draw=hlred,fill=hlredbg,minimum size=10mm] (O2) at (0.8,0){O};
+\node[circle,draw=hlblue,fill=hlbluebg,minimum size=7mm] (H2) at (2.3,0){H};
+\draw[thick,dashed,ink!40] (H1)--(O1) (O1)--(O2) (O2)--(H2);
+% O-H pairs handed to O
+\fill (-1.40,0.08) circle(1.3pt) (-1.40,-0.08) circle(1.3pt);
+\fill (1.40,0.08) circle(1.3pt) (1.40,-0.08) circle(1.3pt);
+% O-O pair split: one electron each
+\fill[hlred] (-0.17,0) circle(1.3pt);
+\fill[hlred] (0.17,0) circle(1.3pt);
+\draw[hlgrey] (0,-0.28)--(0,0.28);
+% two lone pairs on each O
+\foreach \x in {-0.8,0.8}{
+  \fill (\x-0.08,0.62) circle(1.3pt) (\x+0.08,0.62) circle(1.3pt);
+  \fill (\x-0.08,-0.62) circle(1.3pt) (\x+0.08,-0.62) circle(1.3pt);
+}
+\node[text=hlred,font=\scriptsize,align=center] at (0,-1.25){each O owns $4+2+1=7$, has $6$ $\Rightarrow -1$};
+\node[text=hlblue,font=\scriptsize,align=center] at (0,-1.65){each H owns $0$, has $1$ $\Rightarrow +1$};
+\end{scope}
+% ---------- OF2 ----------
+\begin{scope}[xshift=6.6cm]
+\node[font=\small] at (0,1.25){$\mathrm{OF_2}$: fluorine wins both pairs};
+\node[circle,draw=hlgreen,fill=hlgreenbg,minimum size=8mm] (F1) at (-1.7,0){F};
+\node[circle,draw=hlred,fill=hlredbg,minimum size=10mm] (O) at (0,0){O};
+\node[circle,draw=hlgreen,fill=hlgreenbg,minimum size=8mm] (F2) at (1.7,0){F};
+\draw[thick,dashed,ink!40] (F1)--(O) (O)--(F2);
+% O-F pairs handed to F
+\fill (-1.18,0.08) circle(1.3pt) (-1.18,-0.08) circle(1.3pt);
+\fill (1.18,0.08) circle(1.3pt) (1.18,-0.08) circle(1.3pt);
+% two lone pairs on O
+\fill (-0.08,0.62) circle(1.3pt) (0.08,0.62) circle(1.3pt);
+\fill (-0.08,-0.62) circle(1.3pt) (0.08,-0.62) circle(1.3pt);
+% three lone pairs on each F
+\foreach \x/\s in {-1.7/-1,1.7/1}{
+  \fill (\x-0.08,0.52) circle(1.3pt) (\x+0.08,0.52) circle(1.3pt);
+  \fill (\x-0.08,-0.52) circle(1.3pt) (\x+0.08,-0.52) circle(1.3pt);
+  \fill (\x+\s*0.52,0.08) circle(1.3pt) (\x+\s*0.52,-0.08) circle(1.3pt);
+}
+\node[text=hlred,font=\scriptsize,align=center] at (0,-1.25){O owns $4$, has $6$ $\Rightarrow +2$};
+\node[text=hlgreen,font=\scriptsize,align=center] at (0,-1.65){each F owns $8$, has $7$ $\Rightarrow -1$};
+\end{scope}
+\end{tikzpicture}

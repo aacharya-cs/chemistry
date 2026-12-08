@@ -1,0 +1,36 @@
+% fig:redox-titration-colours: colour logic of the three redox titrations (Class-10-ready enrichment); cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize,>=Stealth]
+% column headers
+\foreach \x/\h in {4.6/start, 7.6/during the titration, 10.6/near the end, 13.6/end point}{
+  \node[font=\footnotesize\bfseries,ink,anchor=base] at (\x,0.45) {\h};}
+% row labels
+\node[anchor=north west,text width=3.2cm,align=left] at (0,0) {\textbf{Permanganate}\\$\mathrm{KMnO_4}$ run into $\mathrm{Fe^{2+}}$ or oxalate in dilute $\mathrm{H_2SO_4}$; no indicator};
+\node[anchor=north west,text width=3.2cm,align=left] at (0,-3.3) {\textbf{Dichromate}\\$\mathrm{K_2Cr_2O_7}$ run into $\mathrm{Fe^{2+}}$ in dilute acid; diphenylamine indicator};
+\node[anchor=north west,text width=3.2cm,align=left] at (0,-6.6) {\textbf{Iodometry}\\$\mathrm{Na_2S_2O_3}$ run into the $\mathrm{I_2}$ set free by the oxidant; starch near the end};
+% flasks: x / y of base / liquid colour / caption
+\foreach \x/\y/\c/\t in {
+  4.6/-2.0/white/{colourless analyte},
+  7.6/-2.0/white/{each purple drop is decolourised},
+  10.6/-2.0/cPlum!40!cCrim!12/{pink flashes fade on swirling},
+  13.6/-2.0/cPlum!40!cCrim!32/{first drop in excess: permanent pale pink},
+  4.6/-5.3/cFor!10/{$\mathrm{Fe^{2+}}$: pale green},
+  7.6/-5.3/cFor!35/{green $\mathrm{Cr^{3+}}$ builds up},
+  10.6/-5.3/cFor!50/{orange of excess would be lost in the green},
+  13.6/-5.3/cPlum!70!cPrim/{indicator turns violet-blue},
+  4.6/-8.6/cAcc!75!cInk/{$\mathrm{I_2}$ (as $\mathrm{I_3^-}$): brown},
+  7.6/-8.6/cAcc!45/{brown fades as $\mathrm{I_2}$ is used up},
+  10.6/-8.6/cPrim!70!cInk/{at pale yellow, starch added: blue-black},
+  13.6/-8.6/white/{last $\mathrm{I_2}$ reduced: blue vanishes}}{
+  \begin{scope}[shift={(\x,\y)}]
+    \fill[\c] (-0.7,0)--(0.7,0)--(0.369,0.7)--(-0.369,0.7)--cycle;
+    \draw[ink,thick,line join=round] (-0.18,1.6)--(-0.18,1.1)--(-0.7,0)--(0.7,0)--(0.18,1.1)--(0.18,1.6);
+    \node[anchor=north,text width=2.8cm,align=center] at (0,-0.1) {\t};
+  \end{scope}}
+% titrant drops in the "during" column
+\fill[cPlum] (7.6,-0.05) circle (0.09);
+\fill[cAcc] (7.6,-3.35) circle (0.09);
+\draw[ink] (7.6,-6.65) circle (0.09);
+% separators
+\draw[cGrey] (0,-3.05)--(14.95,-3.05);
+\draw[cGrey] (0,-6.35)--(14.95,-6.35);
+\end{tikzpicture}

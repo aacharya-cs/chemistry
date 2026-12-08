@@ -185,3 +185,20 @@ problems and answers was recomputed (all correct to the stated figures except Co
 | 1 | Problem types and practice | Questions split from their solutions across pages (7.30.5, 7.36.4, 7.42.2, 7.46.5); "Problem Types", a problem-type subheading and "Answers" stranded at page feet; "Types of redox reactions" ended a page on a colon | `\needspace` before every `\prob`, problem type, problem-type subheading, Answers and the Types subsection; all pages re-checked | fixed |
 | 2 | tab:redox-n-factors, tab:redox-electrochemical-series | Superscripted charges crowded the row below | `\arraystretch` 1.15 / 1.1 inside the tables | fixed |
 | 3 | All 12 figures | Audited against captions and text: Daniell and SHE polarity, electron flow and salt-bridge ion directions correct; ladders, brackets and flow charts complete; nothing clipped or overlapping | No change needed | fixed |
+
+## Class-10-ready enrichment of the whole main text (2026-12-08)
+
+Owner's request: enrich the redox chapter in the manner of the ch06 rewrite (why-first openings, `\inwords`
+glosses, small-step derivations, "Maths toolkit" boxes, plan/table/check worked examples, a check-your-understanding
+box per section), keeping the quality goals. Four writers, one per section, to one brief; integrated and built
+together. All existing content, labels and numbers kept; every new number recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| E1 | 7.1 | Class 10 hooks (CuO/H2, corrosion, rancidity); Example redox-three-definitions-test; oxidation number from electron counting (carbon ladder), method box for assigning, Examples redox-on-from-structure, redox-rule-priority, redox-peroxide-test; peroxides, fractional states, Stock notation and limits as labelled topics; Figure redox-peroxide-bookkeeping; Table redox-common-agents; Examples redox-class10-agents, redox-classify-types | fixed |
+| E2 | 7.1 correctness | Old text said a fractional oxidation number is always an average over different sites; false for superoxide O2^- (identical atoms). Both cases now given | fixed |
+| E3 | 7.2 | New subsection on why balancing needs a method (atoms balance for any oxalate coefficient; charge fixes it), keybox of the three conditions, LCM toolkit; basic medium two ways (Figure redox-basic-two-routes, Example redox-om-bromide-basic); disproportionation balancing; Table redox-balancing-traps; limits (H2O2 + MnO4^- balances for any ratio; 18O labelling fixes 5:2) | fixed |
+| E4 | 7.3 | Why count electrons; derivation that equal equivalents follow from the balanced equation; Example redox-titr-moles-vs-equivalents; millimole and dilution toolkits; permanganate, dichromate, back and iodometric titrations with colour logic (Figure redox-titration-colours) and choice of acid; Example redox-titr-iron-ore; volume strength of H2O2 taught in the main text (22.7 L), Example redox-titr-volume-strength | fixed |
+| E5 | 7.4 | Displacement as a contest for electrons (Example redox-predict-displacement); why separating half-reactions gives a current; electricity recap and Q = It, W = QV toolkit; salt bridge; cell notation; origin of potential (Figure redox-double-layer); why a reference; SHE; Figure redox-potential-ladder; reading the series; why E° is intensive; keybox ΔG° = -nFE°, log K = nE°/0.0591; Table redox-ecell-k; feasibility method box; Example redox-k-from-ecell | fixed |
+| E6 | 7.4 Table of E° | Cu2+/Cu+ (+0.16 V) is flagged in the table as derived later in Example redox-copper-disproportionation (tutor note from pass 2 resolved) | fixed |
+| E7 | every section | "Check your understanding" box with 4 questions and answers | fixed |
