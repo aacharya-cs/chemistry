@@ -1,0 +1,24 @@
+% fig:gas-pair-energy: energy of a pair of molecules against their separation (Lennard-Jones shape), with a low and a high thermal energy; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=11cm,height=6.4cm,xlabel={separation $r$ between the centres of two molecules},ylabel={energy of the pair},
+ xmin=0.85,xmax=3.2,ymin=-1.35,ymax=1.7,xtick=\empty,ytick={0},yticklabels={$0$},axis lines=left,clip=false]
+\addplot[cInk,thin,dashed,domain=0.85:3.2]{0};
+\addplot[cPlum,very thick,domain=0.962:3.2,samples=160]{4*((1/x)^12-(1/x)^6)};
+% well depth at r0 = 2^(1/6)
+\draw[dim] (axis cs:1.1225,0)--(axis cs:1.1225,-1);
+\node[font=\footnotesize,anchor=west,align=left,text=cSteel] at (axis cs:1.62,-1.02){well depth: the energy needed\\to pull the pair apart};
+\draw[cSteel,thin] (axis cs:1.13,-0.95)--(axis cs:1.62,-1.02);
+\draw[cGrey,thin,dotted] (axis cs:1.1225,-1)--(axis cs:1.1225,-1.35);
+\node[font=\footnotesize,anchor=south west,text=cInk,inner sep=1pt] at (axis cs:1.13,-1.33){$r_0$};
+% low thermal energy: trapped
+\draw[cPrim,thick] (axis cs:1.0345,-0.6)--(axis cs:1.3266,-0.6);
+\draw[cPrim,thin] (axis cs:1.33,-0.61)--(axis cs:1.45,-0.64);
+\node[font=\footnotesize,anchor=west,text=cPrim] at (axis cs:1.45,-0.64){low $T$: the pair stays together};
+% high thermal energy: escapes
+\draw[cAcc,thick,->] (axis cs:0.9855,0.4)--(axis cs:3.1,0.4);
+\node[font=\footnotesize,anchor=south,text=cAcc] at (axis cs:2.3,0.42){high $T$: energy above zero, the molecules fly apart};
+% labels for the two parts of the curve
+\node[font=\footnotesize,anchor=west,align=left,text=cPlum] at (axis cs:1.02,1.4){steep repulsion:\\electron clouds overlap};
+\node[font=\footnotesize,anchor=south west,text=cPlum] at (axis cs:1.75,0.02){weak attraction, fading as $1/r^6$};
+\end{axis}
+\end{tikzpicture}

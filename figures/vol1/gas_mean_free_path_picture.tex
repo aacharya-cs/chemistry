@@ -1,0 +1,47 @@
+% fig:gas-mean-free-path-picture: (a) zigzag path of one molecule between collisions, free paths marked; (b) the collision cylinder of radius d swept by a molecule of diameter d; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+% (a) zigzag path among other molecules
+\begin{scope}
+\draw[cGrey] (-0.2,-0.2) rectangle (5.6,3.6);
+\foreach \x/\y in {0.5/2.9,0.9/3.1,1.6/1.3,1.2/2.6,2.7/0.9,4.6/1.4,5.1/0.9,0.4/1.9,3.3/2.7,4.9/3.2,2.2/0.35}
+  \fill[cGrey!70] (\x,\y) circle(0.13);
+% collision partners on the path
+\foreach \x/\y in {1.32/1.04,2.38/3.08,3.66/0.66,4.55/2.45} \fill[cGrey!70] (\x,\y) circle(0.13);
+\coordinate (A) at (0.3,0.45);
+\coordinate (B) at (1.15,1.2);
+\coordinate (C) at (2.25,2.9);
+\coordinate (D) at (3.5,0.8);
+\coordinate (E) at (4.4,2.3);
+\coordinate (F) at (5.3,1.8);
+\draw[cCrim,thick] (A)--(B)--(C)--(D)--(E);
+\draw[cCrim,thick,->] (E)--(F);
+\shade[ball color=cCrim!75] (A) circle(0.13);
+\foreach \p in {B,C,D,E} \fill[cAcc] (\p) circle(0.05);
+\node[font=\scriptsize,text=cCrim,anchor=east] at ($(A)!0.5!(B)+(-0.05,0.1)$){$\lambda_1$};
+\node[font=\scriptsize,text=cCrim,anchor=east] at ($(B)!0.5!(C)+(-0.05,0)$){$\lambda_2$};
+\node[font=\scriptsize,text=cCrim,anchor=west] at ($(C)!0.5!(D)+(0.08,0.05)$){$\lambda_3$};
+\node[font=\scriptsize,text=cCrim,anchor=east] at ($(D)!0.5!(E)+(-0.05,0.05)$){$\lambda_4$};
+\node[font=\scriptsize,align=center] at (2.7,-0.75){(a) a straight flight between collisions;\\ $\lambda$ is the average of $\lambda_1,\lambda_2,\ldots$};
+\end{scope}
+% (b) collision cylinder
+\begin{scope}[xshift=6.6cm,yshift=0.2cm]
+\fill[cPrim!10] (0.6,0.6) rectangle (5.4,2.6);
+\draw[cPrim,dashed] (0.6,0.6)--(5.4,0.6);
+\draw[cPrim,dashed] (0.6,2.6)--(5.4,2.6);
+\draw[cPrim] (0.6,1.6) ellipse (0.18 and 1.0);
+\draw[cPrim,dashed] (5.4,1.6) ellipse (0.18 and 1.0);
+% moving molecule, diameter d drawn as 1 unit
+\shade[ball color=cCrim!75] (0.6,1.6) circle(0.5);
+\draw[->,cCrim,thick] (1.15,1.6)--(5.9,1.6);
+\draw[<->,cInk] (0.15,1.1)--(0.15,2.1); \node[font=\scriptsize,anchor=east] at (0.1,1.6){$d$};
+\draw[<->,cPrim] (2.0,1.6)--(2.0,2.6); \node[font=\scriptsize,text=cPrim,anchor=west] at (2.0,2.25){radius $d$};
+% molecules hit (centre inside) and missed (centre outside)
+\fill[cAcc] (3.7,2.2) circle(0.5); \fill[cInk] (3.7,2.2) circle(0.03);
+\fill[cAcc] (4.15,1.05) circle(0.5); \fill[cInk] (4.15,1.05) circle(0.03);
+\fill[cGrey!70] (2.6,3.45) circle(0.5); \fill[cInk] (2.6,3.45) circle(0.03);
+\node[font=\scriptsize,anchor=west] at (3.15,3.45){missed};
+\node[font=\scriptsize,anchor=west] at (4.68,0.75){hit}; \node[font=\scriptsize,anchor=south] at (3.7,2.7){hit};
+\draw[<->,cInk] (0.6,0.1)--(5.4,0.1); \node[font=\scriptsize,anchor=north] at (3.0,0.1){distance $L$};
+\node[font=\scriptsize,align=center] at (3.0,-0.95){(b) every molecule whose centre lies inside\\the cylinder of cross-section $\pi d^2$ is hit};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+% fig:gas-vdw-corrections: new (Class-10 enrichment); the two van der Waals corrections: (a) excluded volume of a pair of hard spheres, radius 2r about one centre; (b) balanced pulls on a molecule in the bulk, net backward pull on a molecule about to hit the wall; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+% (a) excluded volume
+\fill[hlred!10] (1.6,1.6) circle (1.2);
+\draw[hlred,densely dashed,thin line] (1.6,1.6) circle (1.2);
+\shade[ball color=hlblue!60] (1.6,1.6) circle (0.6);
+\shade[ball color=hlblue!60] (2.8,1.6) circle (0.6);
+\fill[cInk] (1.6,1.6) circle (0.04); \fill[cInk] (2.8,1.6) circle (0.04);
+\draw[dim] (1.6,1.6)--(1.6,2.2) node[midway,left]{$r$};
+\draw[dimtick] (1.6,1.55)--(1.6,0.8); \draw[dimtick] (2.8,1.0)--(2.8,0.8);
+\draw[dim] (1.6,0.85)--(2.8,0.85);
+\node[anchor=west] at (2.85,0.85){$2r$};
+\node[text=hlred,align=center] at (1.6,-0.05){sphere of radius $2r$:\\no other centre can enter};
+\node[align=center] at (1.9,3.75){(a) two molecules cannot\\overlap};
+% (b) pulls in the bulk and at the wall
+\begin{scope}[xshift=5.6cm]
+\fill[pattern=north east lines,pattern color=cInk!40] (4.2,0) rectangle (4.45,3.2);
+\draw[cInk,line width=0.8pt] (4.2,0)--(4.2,3.2);
+\node[anchor=south,align=center] at (4.32,3.2){wall};
+% neighbours
+\foreach \px/\py in {0.2/0.5, 1.3/0.35, 0.15/1.7, 1.1/2.75, 0.25/2.7, 2.3/0.9, 2.1/2.3, 2.95/2.6, 2.6/1.85, 3.4/2.75}
+  \shade[ball color=cGrey] (\px,\py) circle (0.15);
+% molecule in the bulk
+\shade[ball color=hlblue!70] (1.2,1.5) circle (0.17);
+\foreach \dx/\dy in {0.55/0, -0.55/0, 0/0.55, 0/-0.55, 0.39/0.39, -0.39/-0.39, 0.39/-0.39, -0.39/0.39}
+  \draw[-smallhead,hlred,thin line] (1.2+0.2*\dx/0.55,1.5+0.2*\dy/0.55)--++(\dx,\dy);
+% molecule at the wall: neighbours only behind it
+\shade[ball color=hlblue!70] (3.85,1.5) circle (0.17);
+\foreach \dx/\dy in {-0.55/0, -0.39/0.39, -0.39/-0.39}
+  \draw[-smallhead,hlred,thin line] (3.85+0.2*\dx/0.55,1.5+0.2*\dy/0.55)--++(\dx,\dy);
+\draw[force] (3.8,0.75)--(2.95,0.75);
+\node[text=hlred,anchor=north] at (3.2,0.62){net pull back};
+\node[text=hlred,align=center] at (1.2,-0.15){pulls cancel};
+\node[align=center] at (2.1,3.75){(b) attraction slows molecules\\about to hit the wall};
+\end{scope}
+\end{tikzpicture}

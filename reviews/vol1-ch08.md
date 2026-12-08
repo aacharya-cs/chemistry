@@ -111,3 +111,23 @@ All numbers recomputed in Python (standard library); vdW curves, Maxwell constru
 |---|---|---|---|---|
 | O1 | `chapters/vol1/ch01-basic-concepts.tex` ~line 325 (not my file) | Says that if a problem says only "STP" with no value, "22.4 L remains the exam default", contradicting the owner's 22.7 L decision that this chapter now follows; ch01 problems at lines ~611 and ~913 also use 22.4 | Align ch01 with the decision (22.7 L at 273.15 K, 1 bar, with the one-sentence note on 22.4 L at 1 atm), or confirm that ch01's exam-default sentence is intended | owner |
 | O2 | syllabus note in this chapter | States that NCERT dropped the unit (2023) and JEE Main/NEET chemistry followed (2024), JEE Advanced keeps it; the Vol I opening says only "no longer in the rationalised CBSE syllabus" | Confirm against the current official syllabi and make the opening (`chapters/vol1/opening.tex`) consistent | owner |
+
+## Class-10-ready enrichment of the whole main text (2026-12-08)
+
+Owner's request: enrich this chapter in the manner of the ch06 rewrite (why-first openings from Class 9/10,
+`\inwords` glosses, small-step derivations, "Maths toolkit" and "Physics toolkit" boxes, plan/table/check worked
+examples, a check-your-understanding box per section), keeping the quality goals. Four writers, one per range, to
+one brief; integrated and built together. All existing content, labels and numbers kept; every new number
+recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| G1 | 8.1 | Class 9 opening; origin of intermolecular forces (1/r^6), Figure gas-pair-energy; four kinds of attraction expanded; Table gas-imf-boiling-points, ranking key idea and method, Example gas-bp-ranking; Example gas-rt-at-boiling (why boiling happens near ΔvapH ≈ 10 RT) | fixed |
+| G2 | 8.2 | Pressure from force/area, p = hdg, barometer and manometer (Figure gas-barometer-manometer), unit toolkit, gauge-pressure misconception; proportion and straight-line toolkits; Charles's law derived to V ∝ T, Example gas-absolute-zero-line; ideal gas equation by combining proportionalities, why R values differ, method box, d = pM/RT, Examples gas-co2-density, gas-everest-oxygen; Table gas-aqueous-tension | fixed |
+| G3 | 8.2 correctness | ex:gas-cylinder n = 60.6 mol (was 60.5; answer 1.94 kg unchanged); ex:gas-over-water n = 9.58e-3 mol (was 9.57e-3) | fixed |
+| G4 | 8.3 | Physics toolkit on momentum and impulse; pV = ⅓Nmū² derived in 8 steps; mean of squares toolkit; three speeds with five molecules (Figure gas-five-speeds); Maxwell curve explained without calculus; Graham's law derived from equal kinetic energies, Examples gas-graham-h2-o2, gas-graham-identify; mean free path cylinder argument (Figure gas-mean-free-path-picture) | fixed |
+| G5 | 8.3 correctness | "moves at the speed of sound" corrected to "faster than sound" (476 vs 343 m/s); distance renamed x in ex:gas-graham-tube (d is density); λ growing with T qualified (constant pressure) | fixed |
+| G6 | 8.4-8.5 | Z derived and read from graphs (method box, Examples gas-z-methane, gas-z-from-graph); van der Waals corrections pictured (Figure gas-vdw-corrections), unit toolkit, Example gas-radius-from-b; Boyle temperature with 1/(1-x) toolkit, Example gas-z-approx-n2; Andrews' isotherm walked point by point (Figure gas-andrews-walkthrough), Examples gas-andrews-co2, gas-liquefy-room-temp; critical constants via triple root (algebra only), Example gas-vdw-from-critical | fixed |
+| G7 | 8.5 correctness | "O2, N2, H2, He resisted every attempt in the nineteenth century" was false (O2, N2 1877; H2 1898; He 1908); CO2 Tc "31.1 °C" made consistent with the table's 304.1 K (31.0 °C). CO2 coexistence densities and pressures, propane/butane Tc and Andrews' temperature range checked against standard reference values | fixed |
+| G8 | 8.6 | Class 9 evaporation and cooling (Example gas-matka); vapour pressure linked to ch06 physical equilibrium, Example gas-sealed-flask; Boltzmann factor toolkit; Clausius–Clapeyron promoted from a beyond box to the main line, derived from van 't Hoff with Kp = p (Figure gas-ln-vapour-pressure, Example gas-clausius-clapeyron); surface tension energy picture, capillary rise derived (Figure gas-capillary-rise, Examples gas-spray-energy, gas-capillary); viscosity gradients toolkit, Example gas-viscosity-plate | fixed |
+| G9 | every section | "Check your understanding" box with 4 questions and answers | fixed |
