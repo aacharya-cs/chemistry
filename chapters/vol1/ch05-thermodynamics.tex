@@ -11,6 +11,18 @@ It does not care \emph{how} a change happens or how fast, and that narrow focus 
 powerful: a handful of laws predict how much heat a reaction can give, how much work it can do, and whether it
 can happen at all.
 
+Class~10 met the same facts as observations. Quicklime added to water hisses and the beaker becomes too hot to
+hold; natural gas burns with a hot flame; respiration releases the energy that keeps us warm. Those reactions
+were called \emph{exothermic}. Heating limestone, or letting sunlight fall on silver chloride, makes a reaction
+go only while energy is supplied; those were called \emph{endothermic}. Class~9 added the law of conservation of
+energy and the idea of work as force times distance. What those chapters left open is everything quantitative.
+\emph{How much} heat does a mole of methane give, and can we predict it without burning any? Why does the heat
+measured in a sealed steel vessel differ from the heat measured in an open beaker for the same reaction? And if
+exothermic reactions ``go downhill'', why does ammonium nitrate dissolve on its own while making the water
+colder? This chapter answers all three, using no mathematics beyond Class~10 algebra; the two or three places
+where a new tool is needed (the symbol \(\Delta\), converting pressure times volume into joules, the natural
+logarithm) each get a short toolkit box at first use.
+
 \begin{motivbox}{What this chapter does, and what it builds on}
 It begins with the vocabulary every later step needs: system and surroundings, state functions and path
 functions, and the kinds of process. The first law (energy is conserved) is written as
@@ -31,12 +43,16 @@ and why benzene is unusually stable (\chref{ch:hydrocarbons}).
 \section{Foundations: Systems, States, and Functions}\label{sec:thermo-part-foundations-systems-states}
 
 Before energy can be counted, we must say whose energy we are counting and what we mean by a change. This
-part fixes the words that every later equation uses: system, state, state function, and process.
+part fixes the words that every later equation uses: system, state, state function, and process. It may look
+like a list of definitions, but each word removes an ambiguity that would otherwise make the sign or the size
+of an answer uncertain, and the examples show how.
 
 \subsection{The system, the surroundings, and the boundary}\label{sec:thermo-system-surroundings-boundary}
 
-The first act of any thermodynamic analysis is to draw a line around the part of the universe you care
-about.
+Drop an ice cube into a glass of lemonade. Does heat flow ``in'' or ``out''? It depends on whose side you are
+on: the ice gains heat, the lemonade loses the same heat. A statement such as ``\(500\ \mathrm{J}\) of heat
+flowed'' is useless until we say \emph{into what}. So the first act of any thermodynamic analysis is to draw a
+line around the part of the universe you care about.
 
 \begin{defbox}{System, surroundings, boundary}
 The \textbf{system} is the part of the universe under study (a reaction mixture in a beaker, a gas in a
@@ -45,10 +61,44 @@ practice, the nearby part of the universe (the beaker, the air, the water bath).
 real or imaginary surface that separates them. System plus surroundings is the \textbf{universe}.
 \end{defbox}
 
+\inwords{Pick the piece of the world you are asking about and draw a closed line round it. Inside is the system,
+outside is the surroundings, and every energy figure in this chapter describes what crosses that line and in
+which direction.}
+
 Every quantity in this chapter is a statement about what crosses the boundary, and in which direction. If
 the reaction mixture is the system, heat that flows out of it into the water around it is heat \emph{lost}
 by the system; had we chosen the water as the system, the same heat would be heat \emph{gained}. Choosing the
 boundary is therefore not pedantry: it fixes the sign of every number that follows.
+
+A useful picture is a bank account. Before a payment of \(500\) rupees can be called ``plus'' or ``minus'' you
+must say whose account you are reading: the same transfer is a credit in one passbook and a debit in another.
+The boundary is the choice of passbook. (Where the analogy breaks: money can be counted note by note wherever
+it is, while energy can be located only roughly; what thermodynamics tracks reliably is the energy that crosses
+the boundary.)
+
+\begin{exbox}{Choosing the system fixes the sign}\label{ex:thermo-choose-system}
+\textbf{Question.} A \(30\ \mathrm{g}\) ice cube melts in a glass of lemonade, and \(10\ \mathrm{kJ}\) of heat
+passes between them; no heat is exchanged with the room. Give the sign of the heat (a) taking the ice as the
+system, (b) taking the lemonade as the system, (c) taking ice plus lemonade as the system.
+
+\textbf{What to look for.} Which way the heat crosses each chosen boundary: heat flows from the warmer body
+(lemonade) to the colder one (ice).
+
+\textbf{Reasoning and answer.} (a) Heat crosses the ice's boundary inwards: the ice gains \(10\ \mathrm{kJ}\).
+(b) Heat crosses the lemonade's boundary outwards: the lemonade loses \(10\ \mathrm{kJ}\). (c) The transfer now
+happens \emph{inside} the boundary, and nothing crosses it, so the heat exchanged by this system is zero.
+
+\textbf{Check.} One physical event, three different numbers: \(+10\), \(-10\) and \(0\ \mathrm{kJ}\), because
+three boundaries were drawn. The gain in (a) and the loss in (b) cancel, as they must in (c).
+\end{exbox}
+
+\begin{misconception}
+The boundary need not be a wall. It can be the glass of a beaker, but it can equally be an imaginary surface
+drawn round ``the gas that is now in the cylinder'' or ``the molecules taking part in the reaction''. What
+matters is that it is stated, and kept the same throughout one calculation.
+\end{misconception}
+
+Once the boundary is drawn, the next question is what it lets through, and that sorts systems into three kinds.
 
 \subsection{Types of system: open, closed, isolated}\label{sec:thermo-types-system-open}
 
@@ -73,6 +123,31 @@ Systems are classified by what their boundary lets through (Figure~\ref{fig:ther
 \figcaption{fig:thermo-three-kinds-system}{The three kinds of system, classified by what crosses the boundary. A sealed lid stops matter but not heat; an insulating wall stops heat as well. A real insulated vessel only approximates an isolated system; the universe as a whole is the one perfect example.}
 \end{figure}
 
+Two kinds of wall make the difference. A lid or a stopper stops matter: no molecule can leave a sealed flask,
+but heat still passes through its glass, as anyone who has held a stoppered flask of hot water knows. An
+\emph{insulating} wall, such as the vacuum gap of a vacuum flask or a thick layer of foam, stops heat as well,
+because heat needs either molecules to pass it on (conduction) or a moving fluid to carry it (convection), and
+a vacuum offers neither; the silvered walls of the flask reflect the radiant heat back. No wall is a perfect
+insulator, so ``isolated'' always means ``isolated well enough for the time the experiment takes'': coffee in a
+good vacuum flask is close to an isolated system for an hour, not for a week.
+
+\begin{exbox}{Classifying systems}\label{ex:thermo-classify-systems}
+\textbf{Question.} Classify each as open, closed or (approximately) isolated: (a) a candle burning in a room;
+(b) a sealed packet of chips warming in the sun; (c) hot tea in a capped vacuum flask over twenty minutes;
+(d) a human being; (e) a sealed glass ampoule of a reaction mixture immersed in a water bath.
+
+\textbf{What to look for.} Can matter cross the boundary? Can heat?
+
+\textbf{Reasoning and answer.} (a) Open: wax vapour and oxygen go in, carbon dioxide and water vapour come
+out, and heat leaves. (b) Closed: nothing escapes the packet, but heat enters through it. (c) Approximately
+isolated: the cap stops matter and the vacuum walls stop almost all heat over that time. (d) Open: we take in
+food, water and air, give out carbon dioxide and water, and exchange heat. (e) Closed: the glass is sealed but
+lets heat pass to and from the bath.
+
+\textbf{Check.} Only (c) blocks both matter and heat, and only approximately: leave it overnight and the tea
+cools, so even (c) is isolated only over a limited time.
+\end{exbox}
+
 \begin{ideabox}{Closed systems in the laboratory, an isolated universe in theory}
 Most laboratory thermochemistry is done on \textbf{closed} systems: a fixed amount of reacting matter that
 exchanges heat and work with its surroundings. When we want a statement about the direction of every
@@ -81,9 +156,14 @@ to exchange anything with. The second law at the end of this chapter is stated f
 system.
 \end{ideabox}
 
+With the boundary drawn and its type known, we can describe what is inside it, and that brings us to the most
+important distinction in the chapter.
+
 \subsection{State functions and path functions}\label{sec:thermo-state-functions-path}
 
-This distinction is the conceptual backbone of the whole chapter.
+This distinction is the conceptual backbone of the whole chapter. It answers a practical question: if we know
+what a system was like before a change and what it is like after, which quantities can we work out without
+knowing what happened in between?
 
 The \textbf{state} of a system is described by a few measurable properties, the \textbf{state variables}:
 for a fixed amount of gas, pressure \(p\), volume \(V\) and temperature \(T\) (in kelvin) are enough, because
@@ -102,6 +182,31 @@ A \textbf{path function} depends on the \emph{route} taken between the states. \
 heat and work.
 \end{defbox}
 
+\inwords{A state function is like the reading on a meter: look at the system now and you know its value. A path
+function is like the story of a journey: you cannot read it off the system, you have to know what happened on
+the way.}
+
+The Greek capital delta, \(\Delta\), will appear in almost every equation from here on, and its sign carries
+information, so it is worth fixing how it works.
+
+\begin{methodbox}{Maths toolkit: the symbol \texorpdfstring{$\Delta$}{Delta} and its sign}
+\begin{enumerate}
+\tightlist
+\item \(\Delta X\) means ``final value of \(X\) minus initial value of \(X\)'', always in that order:
+  \(\Delta X = X_\mathrm{final} - X_\mathrm{initial}\).
+\item The sign tells the direction. Warming from \(298\ \mathrm{K}\) to \(310\ \mathrm{K}\) gives
+  \(\Delta T = 310 - 298 = +12\ \mathrm{K}\); cooling back gives \(\Delta T = 298 - 310 = -12\ \mathrm{K}\).
+  Positive means the quantity grew; negative means it shrank.
+\item A temperature \emph{change} has the same size in kelvin and in degrees Celsius, because the two scales differ
+  only by the constant \(273.15\), which cancels in the subtraction: \(25\,^\circ\mathrm{C}\) to
+  \(37\,^\circ\mathrm{C}\) is \(\Delta T = 12\ \mathrm{K}\).
+\item For a state function, going there and back gives zero: \(\Delta X(\mathrm{A\to B}) + \Delta X(\mathrm{B\to
+  A}) = (X_\mathrm{B} - X_\mathrm{A}) + (X_\mathrm{A} - X_\mathrm{B}) = 0\).
+\item A very small change is written \(\mathrm{d}X\) instead of \(\Delta X\); it means the same thing, for a step
+  so small that everything else can be treated as constant during it.
+\end{enumerate}
+\end{methodbox}
+
 A homely analogy: your \emph{altitude} on a mountain is a state function; it depends only on where you are,
 not on the trail you climbed. The \emph{distance you walked} to get there is a path function: a switchback
 trail and a direct scramble reach the same summit by very different distances.
@@ -115,11 +220,30 @@ will show, the work done is the area under the path, and the two areas are plain
 \figcaption{fig:thermo-state-versus-path}{State versus path functions. Path 1 (first at constant volume, then at constant pressure) and path 2 (a smooth curve) join the same states A and B, so $\Delta U$ is the same for both. The work done by the gas is the area under each path (shaded): path 2 encloses more, so it does more work, and the heat taken in must differ by the same amount.}
 \end{figure}
 
+Why are heat and work path functions? Because the same change of state can be produced by quite different
+transfers. In the 1840s James Joule warmed a tank of water by letting a falling weight turn a paddle wheel
+inside it: the water's temperature rose by stirring alone, with no flame anywhere. The same temperature rise
+could have been produced by heating the tank over a burner, with no stirring at all. Final state identical;
+in one route the energy arrived entirely as work, in the other entirely as heat. Looking at the warm water
+afterwards, there is no way to tell which route was used, so ``the amount of heat in the water'' cannot be a
+property of the water. Only the total energy that arrived, the change in internal energy, is fixed by the two
+states.
+
+The bank analogy of the last section makes the same point. Your balance is a state function: it is a number in
+the passbook today, and the change in it over a month is simply this month's balance minus last month's. The
+deposits are path functions: a rise of \(1000\) rupees might be one deposit of \(1000\), or a deposit of
+\(3000\) and a withdrawal of \(2000\). The balance cannot tell you which. Heat and work are the deposits and
+withdrawals; internal energy is the balance.
+
 \begin{keybox}{A state function returns to its value around a closed loop}
 If a system is taken round any cycle back to its starting state, the change in every state function is
 exactly zero: \(\Delta U = \Delta H = \Delta S = \Delta G = 0\). Heat and work around the cycle need not be
 zero. This single fact is what makes Hess's law work and lets us build thermochemical cycles.
 \end{keybox}
+
+\inwords{Walk round a mountain and come back to your tent: your altitude has not changed, however far you
+walked. Take a system round a cycle: every state function is back where it began, however much heat and work
+changed hands on the way.}
 
 \begin{misconception}
 ``A hot body contains a lot of heat'' is wrong. Heat is energy \emph{in transit} across a boundary because of
@@ -128,7 +252,19 @@ whether it arrived as heat or as work. A body has internal energy; it does not h
 \(q\) and \(w\) are written without a \(\Delta\): there is no ``heat before'' and ``heat after'' to subtract.
 \end{misconception}
 
+The idea has a limit worth knowing. State functions are defined for \emph{equilibrium} states, in which the
+temperature and pressure are the same throughout the system. A gas swirling through a burst valve has no single
+temperature or pressure while it swirls, so during that moment its state, and every state function, is
+undefined; only the before and after states are. That is no handicap for \(\Delta U\) or \(\Delta H\), which
+need only the two ends, but it matters for work, as the section on reversible processes below shows.
+
+State functions describe a system of a given size. The next question is what happens to them when the size
+changes.
+
 \subsection{Extensive and intensive properties}\label{sec:thermo-extensive-intensive-properties}
+
+Tables of data cannot list the enthalpy of every possible amount of every substance; they must quote a value
+that can be scaled. Which properties scale with amount, and which do not?
 
 \begin{itemize}
 \tightlist
@@ -147,9 +283,24 @@ capacity. This is why tables list \emph{molar} enthalpies and entropies (per mol
 \(\mathrm{kJ\,mol^{-1}}\) or \(\mathrm{J\,K^{-1}\,mol^{-1}}\)): an intensive value can be quoted once and
 scaled to any amount.
 
+\inwords{Extensive means ``how much'': it adds up when you put two portions together. Intensive means ``what
+kind'' or ``how concentrated'': it stays the same however much you take.}
+
+\begin{misconception}
+Pouring one litre of water at \(300\ \mathrm{K}\) into another litre at \(300\ \mathrm{K}\) gives two litres at
+\(300\ \mathrm{K}\), not at \(600\ \mathrm{K}\). Volume and internal energy add; temperature does not. A bigger
+bonfire is not hotter than a small one because it is bigger: it releases more heat (extensive), while the
+temperature of its flames (intensive) is much the same.
+\end{misconception}
+
+The molar quantities that tables use are the bridge between the two: \(\mathrm{kJ\,mol^{-1}}\) is intensive, and
+multiplying it by an amount \(n\) gives the extensive energy for that sample. With the vocabulary of states in
+place, we can now name the routes between them.
+
 \subsection{Thermodynamic processes}\label{sec:thermo-thermodynamic-processes}
 
-A \textbf{process} is the route by which a system goes from one state to another. The common idealised
+Because heat and work depend on the route, a calculation of either must say what the route was. A
+\textbf{process} is the route by which a system goes from one state to another. The common idealised
 processes are named by what is held constant:
 
 \begin{itemize}
@@ -170,6 +321,20 @@ processes are named by what is held constant:
   \textbf{Cyclic}: the system returns to its initial state, so every state function changes by zero.
 \end{itemize}
 
+Each has a physical picture. An isothermal change is a slow one in a thin metal vessel standing in a large
+bath: the bath is so big that heat flowing in or out hardly changes its temperature, and the change is so slow
+that the system keeps up with the bath. An adiabatic change is either well insulated (a reaction in a foam
+cup) or too fast for heat to follow: the air squeezed in one quick stroke of a bicycle pump has no time to lose
+heat to the barrel. A reaction in an open beaker is isobaric because the atmosphere above it keeps the same
+pressure whatever the reaction does. A reaction in a sealed steel vessel is isochoric because the walls do not
+move.
+
+\begin{misconception}
+``Isothermal'' does not mean ``no heat flows''; it means the temperature stays constant, and usually heat
+\emph{must} flow to keep it so (a gas expanding isothermally takes in heat from the bath). ``Adiabatic'' is the
+process with no heat flow, and in it the temperature usually \emph{does} change. Students often swap the two.
+\end{misconception}
+
 A separate and crucial distinction is \textbf{reversible} versus \textbf{irreversible}. Picture a gas in a
 cylinder whose piston is held down by a pile of fine sand. Remove the whole pile at once and the piston flies
 up: the gas is swirling and its pressure is not even the same everywhere, so during the change it has no
@@ -184,19 +349,51 @@ infinitesimal at every step; an infinitesimal change in the conditions would rev
 which runs at a finite rate through non-equilibrium states, is \textbf{irreversible}.
 \end{defbox}
 
+\inwords{A reversible change is one so gentle that, at every moment, a nudge the other way would send it
+back. Real changes are never that gentle; the reversible one is the ideal limit they approach.}
+
 A reversible process is an idealisation, a limit that real processes approach but never reach. We study it
 for two reasons: only along a reversible path are the system's \(p\) and \(T\) defined at every instant, so
 only there can we calculate work and entropy exactly; and, as the next part shows, the reversible path is the
-one that gets the \emph{most} work out of an expansion.
+one that gets the \emph{most} work out of an expansion. The price of the ideal is time: removing infinitely
+many infinitely small grains takes for ever, so no real expansion is truly reversible.
+
+\begin{misconception}
+``Reversible'' here does not mean the same as in a ``reversible reaction'' (one that can run in either
+direction, met in \chref{ch:equilibrium}). A thermodynamically reversible process is one carried out through
+equilibrium states, infinitely slowly. An ordinary reaction that can go both ways, run at a normal speed, is
+thermodynamically irreversible.
+\end{misconception}
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item A cup of hot tea cools on a table. Taking the tea as the system, is the heat positive or negative?
+  (Negative: heat leaves the system.)
+\item A gas goes from state A to state B by two different routes. Which of \(\Delta U\), \(\Delta T\), \(q\) and
+  \(w\) must be the same for both? (\(\Delta U\) and \(\Delta T\), which are changes in state functions; \(q\) and
+  \(w\) depend on the route.)
+\item One litre of water at \(300\ \mathrm{K}\) is mixed with one litre at \(300\ \mathrm{K}\). What are the final
+  volume and temperature? (Two litres, \(300\ \mathrm{K}\): volume is extensive, temperature intensive.)
+\item In which of an isothermal and an adiabatic process is \(q = 0\)? (Adiabatic. In an isothermal process
+  \(T\) is constant and heat usually flows.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{The First Law of Thermodynamics}\label{sec:thermo-part-first-law-thermodynamics}
 
 With the vocabulary in place, we meet the first great law. Its content sounds almost too simple (energy is
 conserved), yet applied with care it prices every fuel, sizes every engine, and fixes how much heat any
 reaction can possibly deliver. The art lies in the bookkeeping: what counts as the system's energy, and by
-which routes it can change.
+which routes it can change. Class~9 science gave the raw material: work done by a force is the force times
+the distance moved in its direction, \(W = Fs\), measured in joules; a moving body has kinetic energy
+\(\tfrac12mv^2\), a raised one potential energy \(mgh\); and energy can change form but is never created or
+destroyed. What Class~9 did not do is apply this to the energy stored \emph{inside} matter, or to heat, and
+that is the step taken here.
 
 \subsection{Internal energy}\label{sec:thermo-internal-energy}
+
+When petrol burns, energy appears as heat and motion. Where was it before? It was stored in the petrol and
+oxygen, in the arrangement of their atoms and electrons. Thermodynamics needs a name for that store.
 
 The \textbf{internal energy} \(U\) of a system is the total energy stored within it: the kinetic energy of
 its molecules (translation, rotation and vibration) plus the potential energy of all the interactions
@@ -205,6 +402,42 @@ electrons and nuclei. (Some books write \(E\) for internal energy; it is the sam
 measure the absolute value of \(U\), because we cannot list every contribution, but \(U\) is a state function,
 so its \emph{change} \(\Delta U\) between two states is definite and measurable, and that is all chemistry
 needs.
+
+\inwords{Internal energy is all the energy locked up inside the system: the energy of its molecules moving
+and spinning and vibrating, plus the energy stored in the forces that hold atoms together in molecules and
+molecules close to one another.}
+
+The picture is Class~9 kinetic and potential energy, applied molecule by molecule. Each molecule rushes about
+(translational kinetic energy), tumbles (rotational) and flexes its bonds (vibrational): these three grow when
+the temperature rises. The bonds themselves behave like stretched or compressed springs, and the attractions
+between neighbouring molecules like weaker springs; both store potential energy. A chemical reaction rearranges
+the springs, so it changes \(U\) even at constant temperature. The situation is like measuring heights: nobody
+can say how high a hill is ``absolutely'', but everybody agrees on how much higher its top is than its foot,
+because the reference level cancels in the difference. \(\Delta U\) is that difference.
+
+\begin{exbox}{Which has the larger internal energy?}\label{ex:thermo-compare-u}
+\textbf{Question.} In each pair, which has the larger internal energy, and why? (a) \(1\ \mathrm{mol}\) of
+helium at \(300\ \mathrm{K}\) or at \(400\ \mathrm{K}\) (same volume); (b) \(1\ \mathrm{mol}\) or
+\(2\ \mathrm{mol}\) of water at \(298\ \mathrm{K}\); (c) \(1\ \mathrm{mol}\) of ice or \(1\ \mathrm{mol}\) of
+liquid water, both at \(273\ \mathrm{K}\).
+
+\textbf{What to look for.} Temperature (molecular motion), amount (extensive), and the potential energy of the
+attractions between molecules.
+
+\textbf{Reasoning and answer.} (a) At \(400\ \mathrm{K}\): the atoms move faster, so their kinetic energy is
+larger. (b) \(2\ \mathrm{mol}\): \(U\) is extensive. (c) The liquid: at the same temperature the kinetic energy is
+the same, but melting pulls molecules out of the rigid hydrogen-bonded network of ice, which takes energy (heat
+must be supplied to melt ice), so the liquid's potential energy, and its \(U\), is higher.
+
+\textbf{Check.} Case (c) shows that \(U\) can change while \(T\) stays constant, which is why temperature and
+internal energy must not be confused.
+\end{exbox}
+
+\begin{misconception}
+Temperature is not internal energy. Temperature measures the average kinetic energy of molecular motion only;
+internal energy also includes the potential energy of bonds and attractions, and it grows with the amount of
+substance. Melting ice at \(273\ \mathrm{K}\) gains internal energy while its temperature does not change at all.
+\end{misconception}
 
 One special case is used again and again. The molecules of an \textbf{ideal gas} do not attract or repel
 one another, so moving them farther apart (expanding the gas) changes no potential energy; its internal
@@ -216,6 +449,12 @@ The internal energy of a fixed amount of ideal gas depends only on its temperatu
 an ideal gas, \(\Delta U = 0\), however much the pressure and volume change.
 \end{keybox}
 
+The limit is in the word ``ideal''. Real molecules attract one another weakly, so pulling them apart on
+expansion costs a little potential energy, and the internal energy of a real gas depends slightly on its volume
+as well as its temperature. \chref{ch:gases} measures that attraction (the van der Waals constant \(a\)); for
+gases at ordinary pressures the effect is small, and we neglect it here. Knowing what \(U\) is, we next ask
+how it can change.
+
 \subsection{Heat, work, and the first law}\label{sec:thermo-heat-work-first}
 
 A closed system's internal energy can change in only two ways. \textbf{Heat} \(q\) is energy transferred
@@ -224,6 +463,12 @@ of faster molecules passing energy to slower ones. \textbf{Work} \(w\) is energy
 means, always describable as a force acting through a distance: a gas pushing a piston, a current driven
 through a wire. At the molecular level work is an \emph{organised} transfer: the piston moves all the
 molecules it touches the same way at once.
+
+Think of the hot plate under a beaker. The fast-vibrating atoms of the hot metal knock into the slower molecules
+of the glass, which knock into the water, each collision handing on a little energy in a random direction:
+that is heat. Now think of a piston pushed into a cylinder of gas. Every molecule that strikes the moving piston
+bounces back faster, all in the same direction, away from the piston: that is work. Both raise the energy of the
+gas; they differ only in how the energy is delivered.
 
 Since energy is conserved, whatever enters as heat or work must be stored as internal energy. This is the
 \textbf{first law of thermodynamics}, the principle of conservation of energy applied to a system:
@@ -235,8 +480,15 @@ Since energy is conserved, whatever enters as heat or work must be stored as int
 The change in a system's internal energy equals the heat \(q\) supplied to it plus the work \(w\) done on it.
 \end{keybox}
 
+\inwords{The energy stored in a system goes up by whatever arrives as heat plus whatever arrives as work, and
+down by whatever leaves by either route. Nothing appears from nowhere and nothing vanishes.}
+
+In the bank picture, \(\Delta U\) is the change in the balance, \(q\) the cheques paid in or out and \(w\) the
+cash paid in or out. The balance changes by the sum of both kinds of transaction, and the passbook does not
+remember which kind made up the total.
+
 The signs in this equation are a convention, and this book uses one convention, stated here once and used
-throughout.
+throughout (Figure~\ref{fig:thermo-sign-convention}).
 
 \begin{keybox}{Sign convention used throughout this book (IUPAC)}
 Energy \emph{entering} the system is positive; energy leaving it is negative.
@@ -247,6 +499,17 @@ Energy \emph{entering} the system is positive; energy leaving it is negative.
       \(w < 0\): work done \emph{by} the system (for example, expansion).
 \end{itemize}
 \end{keybox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_sign_convention}
+\figcaption{fig:thermo-sign-convention}{The IUPAC sign convention, seen from inside the system. Every arrow pointing into the boundary (heat absorbed, work done on the system) is positive and raises $U$; every arrow pointing out (heat released, work done by the system) is negative and lowers $U$. Then $\Delta U = q + w$ simply adds the arrows.}
+\end{figure}
+
+The convention is chosen so that the first law is a plain sum, with no minus signs to remember: the system is
+the bank account, and every transfer is counted from its point of view. A compression pushes energy in, so its
+work is positive; an expansion pushes the surroundings away and spends the system's energy, so its work is
+negative.
 
 \begin{remarkbox}{The physics sign convention}
 The companion \emph{Physics} book (Volume~II, Thermodynamics), like NCERT Physics and many older chemistry
@@ -260,11 +523,21 @@ meaning of the letter differs. Before borrowing any formula containing work, che
 \(100\ \mathrm{J}\) of work on the piston. Find \(\Delta U\) of the gas. What would \(\Delta U\) be if the gas
 were instead compressed by \(100\ \mathrm{J}\) of work while losing \(250\ \mathrm{J}\) of heat?
 
-\textbf{Solution.} Heat enters the gas, so \(q = +250\ \mathrm{J}\). The gas does work on the surroundings, so
+\textbf{What we know.} First case: heat in \(250\ \mathrm{J}\), work done \emph{by} the gas \(100\ \mathrm{J}\).
+Second case: heat out \(250\ \mathrm{J}\), work done \emph{on} the gas \(100\ \mathrm{J}\).
+
+\textbf{What we want.} \(\Delta U\) of the gas in each case.
+
+\textbf{Plan.} Translate each piece of data into a signed \(q\) or \(w\) using ``into the system is positive'';
+then add.
+
+\textbf{Solve.} Heat enters the gas, so \(q = +250\ \mathrm{J}\). The gas does work on the surroundings, so
 energy leaves it as work: \(w = -100\ \mathrm{J}\). Then \(\Delta U = q + w = 250 - 100 = +150\ \mathrm{J}\):
 the gas keeps \(150\ \mathrm{J}\) of the energy it received. In the second case \(q = -250\ \mathrm{J}\) and
-\(w = +100\ \mathrm{J}\), so \(\Delta U = -150\ \mathrm{J}\). Decide each sign from the direction of transfer
-first, then add.
+\(w = +100\ \mathrm{J}\), so \(\Delta U = -150\ \mathrm{J}\).
+
+\textbf{Check.} The second process is the first one run backwards, so \(\Delta U\) must be equal and opposite,
+as it is. Decide each sign from the direction of transfer first, then add.
 \end{exbox}
 
 \begin{misconception}
@@ -274,16 +547,68 @@ Mixing the two conventions inside one calculation is the commonest way to lose t
 \(\Delta U = q + w\).
 \end{misconception}
 
+The next example shows, with numbers, why \(q\) and \(w\) cannot be state functions while their sum is one.
+
+\begin{exbox}{Two routes, one \texorpdfstring{$\Delta U$}{Delta U}}\label{ex:thermo-two-paths}
+\textbf{Question.} A gas is taken from state A to state B by route 1, on which it absorbs \(300\ \mathrm{J}\) of
+heat and does \(100\ \mathrm{J}\) of work. (a) Find \(\Delta U\) for A \(\to\) B. (b) By route 2 the gas does
+\(250\ \mathrm{J}\) of work between the same states; how much heat does it absorb? (c) The gas is then returned
+from B to A by route 3, on which \(80\ \mathrm{J}\) of work is done on it. Find \(q\) for route 3, and the totals
+of \(q\), \(w\) and \(\Delta U\) for the cycle route 1 then route 3.
+
+\textbf{What we know.} Route 1: \(q_1 = +300\ \mathrm{J}\), \(w_1 = -100\ \mathrm{J}\). Route 2:
+\(w_2 = -250\ \mathrm{J}\). Route 3 (B \(\to\) A): \(w_3 = +80\ \mathrm{J}\).
+
+\textbf{What we want.} \(\Delta U_\mathrm{A\to B}\), \(q_2\), \(q_3\) and the cycle totals.
+
+\textbf{Plan.} \(U\) is a state function, so \(\Delta U_\mathrm{A\to B}\) is the same by every route and
+\(\Delta U_\mathrm{B\to A} = -\Delta U_\mathrm{A\to B}\). Use \(q = \Delta U - w\) on each route.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Route & \(q\)/J & \(w\)/J & \(\Delta U\)/J\\
+\midrule
+1 (A \(\to\) B) & \(+300\) & \(-100\) & \(+200\)\\
+2 (A \(\to\) B) & \(+450\) & \(-250\) & \(+200\)\\
+3 (B \(\to\) A) & \(-280\) & \(+80\) & \(-200\)\\
+\midrule
+cycle 1 then 3 & \(+20\) & \(-20\) & \(0\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} (a) \(\Delta U = 300 + (-100) = +200\ \mathrm{J}\). (b) The same \(+200\ \mathrm{J}\), so
+\(q_2 = 200 - (-250) = +450\ \mathrm{J}\). (c) \(\Delta U_\mathrm{B\to A} = -200\ \mathrm{J}\), so
+\(q_3 = -200 - 80 = -280\ \mathrm{J}\). Round the cycle: \(q = 300 - 280 = +20\ \mathrm{J}\),
+\(w = -100 + 80 = -20\ \mathrm{J}\), \(\Delta U = 0\).
+
+\textbf{Check.} The \(\Delta U\) column is the same for both forward routes and sums to zero round the cycle;
+the \(q\) and \(w\) columns change from route to route and do not sum to zero. Over the cycle the gas took in a
+net \(20\ \mathrm{J}\) of heat and gave out a net \(20\ \mathrm{J}\) of work: a tiny heat engine.
+\end{exbox}
+
 For an \textbf{isolated system} no heat or work crosses the boundary (\(q = 0\), \(w = 0\)), so the first
 law gives \(\Delta U = 0\): the internal energy of an isolated system is constant. Applied to the whole
 universe, this is the familiar statement that energy can be neither created nor destroyed, only moved from
 place to place and from form to form.
 
+The first law has one large limit, and it shapes the rest of the chapter: it says how much energy changes
+hands but never which way a change will go. A cup of tea warming itself by drawing heat from a cooler room
+would conserve energy perfectly, yet it never happens. Direction needs the second law, met in the second half
+of the chapter. Before that, we need a formula for the commonest kind of work in chemistry.
+
 \subsection{Pressure--volume work}\label{sec:thermo-pressure-volume-work}
+
+Reactions that make gases push their surroundings away: the carbon dioxide from a fizzing antacid tablet lifts
+the air above the glass, and the hot gases in a car cylinder drive the piston down. Pushing against a force
+over a distance is work in the Class~9 sense, so these reactions do work. How much?
 
 The most common work in chemistry is the \textbf{expansion work} (pressure--volume work) done when a gas
 produced by a reaction pushes back a piston or the atmosphere. Its formula follows from the definition of
-work as force times distance (Figure~\ref{fig:thermo-piston-work}).
+work as force times distance (Figure~\ref{fig:thermo-piston-work}), together with the definition of pressure as
+force per unit area, \(p = F/A\), so that \(F = pA\).
 
 \begin{figure}[htbp]
 \centering
@@ -319,14 +644,69 @@ Units: \(1\ \mathrm{L\,bar} = 100\ \mathrm{J}\) and \(1\ \mathrm{L\,atm} = 101.3
 \(p\) in pascals and \(V\) in \(\mathrm{m^3}\), \(w\) comes out directly in joules.
 \end{keybox}
 
+\inwords{When a gas grows by \(\Delta V\) against an outside pressure \(p_\mathrm{ext}\), it hands
+\(p_\mathrm{ext}\Delta V\) of energy to the surroundings, so its own energy account shows \(-p_\mathrm{ext}\Delta
+V\). Squeeze it, and the account shows a gain.}
+
+Where does the minus sign come from, physically? Think of a compressed spring. Let it push something away and
+it loses energy; push it back in and it gains energy. A gas is a spring made of molecules: expansion
+(\(\Delta V\) positive) spends its energy, so \(w\) must be negative, and the minus sign in front of
+\(p_\mathrm{ext}\Delta V\) is what makes it so. Pressure is usually measured in bar and volume in litres, which
+makes the unit of \(p\Delta V\) look strange; the next toolkit shows that it is an energy.
+
+\begin{methodbox}{Maths toolkit: pressure times volume is energy}
+\begin{enumerate}
+\tightlist
+\item Pressure is force per area: \(1\ \mathrm{Pa} = 1\ \mathrm{N\,m^{-2}}\). Volume is in \(\mathrm{m^3}\). So
+  \(\mathrm{Pa \times m^3 = N\,m^{-2} \times m^3 = N\,m = J}\): pressure times volume is an energy.
+\item Convert the laboratory units: \(1\ \mathrm{bar} = 10^5\ \mathrm{Pa}\) and
+  \(1\ \mathrm{L} = 1\ \mathrm{dm^3} = 10^{-3}\ \mathrm{m^3}\). Hence
+  \(1\ \mathrm{L\,bar} = 10^5 \times 10^{-3}\ \mathrm{J} = 100\ \mathrm{J}\).
+\item \(1\ \mathrm{atm} = 1.01325\ \mathrm{bar}\), so \(1\ \mathrm{L\,atm} = 101.3\ \mathrm{J}\).
+\item The gas constant comes in matching forms: \(R = 0.0831\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}}\) gives \(nRT\) in
+  \(\mathrm{L\,bar}\); multiplying by \(100\) gives \(8.31\ \mathrm{J\,K^{-1}\,mol^{-1}}\), the same constant in
+  joules.
+\item Do the arithmetic in L\,bar, then multiply by \(100\) to get joules, and divide by \(1000\) for kJ.
+\end{enumerate}
+\end{methodbox}
+
 \begin{exbox}{Expansion against a constant pressure}\label{ex:thermo-constant-pressure-work}
 \textbf{Question.} A gas expands from \(1.0\ \mathrm{L}\) to \(3.0\ \mathrm{L}\) against a constant external
 pressure of \(2.0\ \mathrm{bar}\). Find \(w\) in joules.
 
-\textbf{Solution.} \(\Delta V = 3.0 - 1.0 = 2.0\ \mathrm{L}\), so
+\textbf{What we know.} \(V_\mathrm{initial} = 1.0\ \mathrm{L}\), \(V_\mathrm{final} = 3.0\ \mathrm{L}\),
+\(p_\mathrm{ext} = 2.0\ \mathrm{bar}\), constant.
+
+\textbf{What we want.} \(w\), the work done on the gas, in joules.
+
+\textbf{Plan.} \(w = -p_\mathrm{ext}\Delta V\) in L\,bar, then \(\times 100\) for joules.
+
+\textbf{Solve.} \(\Delta V = 3.0 - 1.0 = 2.0\ \mathrm{L}\), so
 \(w = -p_\mathrm{ext}\Delta V = -(2.0\ \mathrm{bar})(2.0\ \mathrm{L}) = -4.0\ \mathrm{L\,bar}
 = -4.0 \times 100\ \mathrm{J} = -400\ \mathrm{J}\). The negative sign says the gas did \(400\ \mathrm{J}\) of work
 on its surroundings.
+
+\textbf{Check.} Expansion, so \(w\) must be negative: it is.
+\end{exbox}
+
+\begin{exbox}{Compression: work done on the gas}\label{ex:thermo-compression-work}
+\textbf{Question.} The atmosphere, at a constant \(1.00\ \mathrm{bar}\), pushes a piston in until a gas shrinks
+from \(5.0\ \mathrm{L}\) to \(2.0\ \mathrm{L}\). Find \(w\). If the cylinder is insulated, what is \(\Delta U\),
+and what happens to the gas's temperature?
+
+\textbf{What we know.} \(p_\mathrm{ext} = 1.00\ \mathrm{bar}\), \(\Delta V = 2.0 - 5.0 = -3.0\ \mathrm{L}\);
+insulated means \(q = 0\).
+
+\textbf{What we want.} \(w\), then \(\Delta U\).
+
+\textbf{Plan.} \(w = -p_\mathrm{ext}\Delta V\), then \(\Delta U = q + w\).
+
+\textbf{Solve.} \(w = -(1.00)(-3.0) = +3.0\ \mathrm{L\,bar} = +300\ \mathrm{J}\). With \(q = 0\),
+\(\Delta U = +300\ \mathrm{J}\): the gas's internal energy rises, and since for an ideal gas \(U\) depends only on
+\(T\), the gas warms up.
+
+\textbf{Check.} Two minus signs (one in the formula, one in \(\Delta V\)) make \(w\) positive, as it must be for
+energy pushed into the gas.
 \end{exbox}
 
 \begin{misconception}
@@ -338,10 +718,75 @@ pressure be used.
 
 \subsubsection{Reversible isothermal expansion of an ideal gas}
 
-Now let the gas expand \emph{reversibly}: the external pressure is lowered step by step so that at every
-instant it is only infinitesimally below the gas pressure, \(p_\mathrm{ext} = p = nRT/V\). Because
-\(p_\mathrm{ext}\) now changes as the gas expands, \(w = -p_\mathrm{ext}\Delta V\) can be used only for each
-tiny step.
+The formula \(w = -p_\mathrm{ext}\Delta V\) shows that the work depends on how hard the surroundings push back.
+To get as much work as possible from an expanding gas, the surroundings should push back as hard as they can
+while still letting the gas expand. The next example shows what happens as we approach that limit, by splitting
+one expansion into stages.
+
+\begin{exbox}{One stage or two: the work changes}\label{ex:thermo-two-step-expansion}
+\textbf{Question.} \(1.00\ \mathrm{mol}\) of ideal gas at \(298\ \mathrm{K}\) expands isothermally from
+\(10.0\ \mathrm{L}\) to \(20.0\ \mathrm{L}\). Find the work done by the gas (a) in one stage, against a constant
+external pressure equal to the final gas pressure; (b) in two stages, first to \(15.0\ \mathrm{L}\) against the
+gas pressure at \(15.0\ \mathrm{L}\), then to \(20.0\ \mathrm{L}\) against the final pressure.
+
+\textbf{What we know.} \(n = 1.00\ \mathrm{mol}\), \(T = 298\ \mathrm{K}\),
+\(R = 0.0831\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}}\). The gas can expand against a pressure only if its own pressure
+is at least as large; the largest external pressure that still lets it reach volume \(V\) is its own pressure at
+\(V\), \(p = nRT/V\).
+
+\textbf{What we want.} The work done by the gas, \(-w\), for each route.
+
+\textbf{Plan.} Find the gas pressure at \(15.0\) and \(20.0\ \mathrm{L}\); apply \(-w = p_\mathrm{ext}\Delta V\) to
+each stage and add.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Stage & \(p_\mathrm{ext}\)/bar & \(\Delta V\)/L & work by gas/L\,bar\\
+\midrule
+(a) \(10.0 \to 20.0\) & \(1.24\) & \(10.0\) & \(12.4\)\\
+\midrule
+(b) \(10.0 \to 15.0\) & \(1.65\) & \(5.0\) & \(8.25\)\\
+\phantom{(b)} \(15.0 \to 20.0\) & \(1.24\) & \(5.0\) & \(6.19\)\\
+\phantom{(b)} total & & & \(14.4\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} \(p(15.0\ \mathrm{L}) = (1.00)(0.0831)(298)/15.0 = 1.65\ \mathrm{bar}\);
+\(p(20.0\ \mathrm{L}) = (1.00)(0.0831)(298)/20.0 = 1.24\ \mathrm{bar}\). (a) Work by the gas
+\(= 12.4\ \mathrm{L\,bar} = 1.24\ \mathrm{kJ}\), so \(w = -1.24\ \mathrm{kJ}\). (b) Work by the gas
+\(= 8.25 + 6.19 = 14.4\ \mathrm{L\,bar} = 1.44\ \mathrm{kJ}\), so \(w = -1.44\ \mathrm{kJ}\).
+
+\textbf{Check.} Same start, same finish, so the same \(\Delta U\) (zero, isothermal), yet the two-stage route
+gives about \(17\%\) more work, because during the first stage the gas pushed against a larger pressure. More
+stages would give more still.
+\end{exbox}
+
+Carry the idea to its limit: an infinite number of stages, the external pressure lowered step by step so that at
+every instant it is only infinitesimally below the gas pressure, \(p_\mathrm{ext} = p = nRT/V\). That is the
+\emph{reversible} expansion. Because \(p_\mathrm{ext}\) now changes as the gas expands,
+\(w = -p_\mathrm{ext}\Delta V\) can be used only for each tiny step, and adding infinitely many tiny steps needs
+one new mathematical idea.
+
+\begin{methodbox}{Maths toolkit: area under a curve and the natural logarithm}
+\begin{enumerate}
+\tightlist
+\item \textbf{Work is an area.} On a graph of \(p\) against \(V\), \(p\,\Delta V\) for one stage is the area of
+  a rectangle of height \(p\) and width \(\Delta V\). The work of many stages is the sum of the rectangles; with
+  infinitely many thin strips, it is the area under the curve. Adding up infinitely many thin strips is called
+  \emph{integration}, written \(\int\); you need only the picture of strips under a curve, not the technique.
+\item \textbf{One result, stated without proof} (it needs calculus, met in Class~12 mathematics): the area under the
+  curve \(y = 1/x\) between \(x = a\) and \(x = b\) is \(\ln(b/a)\), the \emph{natural logarithm} of the ratio.
+\item \textbf{Using \(\ln\).} It is a key on a scientific calculator: \(\ln 2 = 0.693\), \(\ln 1 = 0\), and
+  \(\ln x\) is positive for \(x > 1\), negative for \(x < 1\). Doubling the volume always gives \(\ln 2\), whatever
+  the starting volume, because only the ratio matters.
+\item \textbf{Rules} you may meet: \(\ln(ab) = \ln a + \ln b\); \(\ln(a^k) = k\ln a\); \(\ln(1/x) = -\ln x\).
+  Older tables use logarithms to base ten, related by \(\ln x = 2.303\log x\). Logarithms are explained fully in
+  \chref{ch:equilibrium}, where pH needs them (Section~\ref{sec:eqm-ph-scale}).
+\end{enumerate}
+\end{methodbox}
 
 \begin{derivbox}{Reversible isothermal work}
 \begin{enumerate}
@@ -356,7 +801,8 @@ tiny step.
 w_\mathrm{rev} = -\int_{V_1}^{V_2}\frac{nRT}{V}\,\mathrm{d}V = -nRT\ln\frac{V_2}{V_1}.
 \]
   If you have not yet met integration, take the area formula on trust for now; the picture of strips under a
-  curve is the part to keep.
+  curve is the part to keep. (\(nRT\) is constant and comes outside; what remains is the area under \(1/V\),
+  which the toolkit gives as \(\ln(V_2/V_1)\).)
 \item At constant \(T\), Boyle's law \(p_1V_1 = p_2V_2\) gives \(V_2/V_1 = p_1/p_2\), so equally
   \(w_\mathrm{rev} = -nRT\ln(p_1/p_2)\). For calculations, \(\ln x = 2.303\log x\).
 \end{enumerate}
@@ -369,6 +815,10 @@ w_\mathrm{rev} = -nRT\ln\frac{V_2}{V_1} = -2.303\,nRT\log\frac{p_1}{p_2}
 Because \(\Delta U = 0\) for an isothermal change of an ideal gas, the heat absorbed is
 \(q_\mathrm{rev} = -w_\mathrm{rev} = nRT\ln(V_2/V_1)\).
 \end{keybox}
+
+\inwords{Expanding slowly at constant temperature, a gas does work equal to \(nRT\) times the natural logarithm of
+how many times bigger it gets. It takes in exactly that much heat from the bath, so its internal energy is
+unchanged.}
 
 Compare the two kinds of expansion between the same two states on a \(p\)--\(V\) (indicator) diagram
 (Figure~\ref{fig:thermo-pressure-volume-work}). In the one-step irreversible expansion the external pressure
@@ -388,7 +838,15 @@ the rectangle and more.
 \(10.0\ \mathrm{L}\) to \(20.0\ \mathrm{L}\), (a) reversibly, (b) in one step against a constant external
 pressure equal to the final pressure. Find \(w\), \(q\) and \(\Delta U\) for each.
 
-\textbf{Solution.} (a) \(w_\mathrm{rev} = -nRT\ln(V_2/V_1) = -(1.00)(8.314)(298)\ln 2 = -1717\ \mathrm{J}
+\textbf{What we know.} \(n = 1.00\ \mathrm{mol}\), \(T = 298\ \mathrm{K}\), \(V_2/V_1 = 2\); ideal gas, isothermal,
+so \(\Delta U = 0\).
+
+\textbf{What we want.} \(w\), \(q\), \(\Delta U\) for both routes.
+
+\textbf{Plan.} (a) \(w_\mathrm{rev} = -nRT\ln(V_2/V_1)\) with \(R\) in joules. (b) \(p_2 = nRT/V_2\), then
+\(w = -p_2\Delta V\). Then \(q = -w\) for both.
+
+\textbf{Solve.} (a) \(w_\mathrm{rev} = -nRT\ln(V_2/V_1) = -(1.00)(8.314)(298)\ln 2 = -1717\ \mathrm{J}
 \approx -1.72\ \mathrm{kJ}\).
 (b) The final pressure is \(p_2 = nRT/V_2 = (1.00)(0.0831)(298)/20.0 = 1.24\ \mathrm{bar}\), so
 \(w_\mathrm{irr} = -p_2\Delta V = -(1.24\ \mathrm{bar})(10.0\ \mathrm{L}) = -12.4\ \mathrm{L\,bar}
@@ -396,6 +854,10 @@ pressure equal to the final pressure. Find \(w\), \(q\) and \(\Delta U\) for eac
 In both cases the temperature is unchanged, so \(\Delta U = 0\) and \(q = -w\): \(q = +1.72\ \mathrm{kJ}\) and
 \(+1.24\ \mathrm{kJ}\). Same change of state, same \(\Delta U\), different \(q\) and \(w\): heat and work are
 path functions.
+
+\textbf{Check.} The three routes between these states give work by the gas of \(1.24\) (one stage), \(1.44\)
+(two stages, Example~\ref{ex:thermo-two-step-expansion}) and \(1.72\ \mathrm{kJ}\) (reversible): the more gently
+the gas expands, the more work it does, and the reversible value is the ceiling.
 \end{exbox}
 
 \begin{keybox}{Reversible work is the extreme}
@@ -404,6 +866,18 @@ instant the gas pushes against the largest opposing pressure it can still overco
 \(|w_\mathrm{rev}| > |w_\mathrm{irr}|\). Run backwards, a reversible compression needs the \emph{minimum} work.
 \(\Delta U\), a state function, is the same for every path.
 \end{keybox}
+
+\begin{misconception}
+``Maximum work'' applies to the work the gas \emph{does} in an expansion. For a compression the reversible path
+is the one that \emph{needs} the least work: a sudden shove with a large external pressure squeezes the gas to the
+same final state but spends more energy, the excess leaving as extra heat. In both directions the reversible path
+is the most economical one.
+\end{misconception}
+
+The formula \(w_\mathrm{rev} = -nRT\ln(V_2/V_1)\) has its own limits: it holds only for an ideal gas, only at
+constant temperature, and only along the reversible path; for any real, finite-speed expansion it is an upper
+bound, not a prediction. With the general formula and its reversible limit in hand, a few special cases follow
+at once.
 
 \subsection{Free expansion and special cases}\label{sec:thermo-free-expansion-special}
 
@@ -426,14 +900,68 @@ Three special cases follow at once from \(\Delta U = q + w\) and \(w = -p_\mathr
   expansion step of a refrigerator cools the refrigerant.
 \end{itemize}
 
+Table~\ref{tab:thermo-special-processes} collects these with the other cases met so far, so that each can be
+read off from the first law by setting one quantity to zero.
+
+\begin{tablebox}{The first law in special processes}
+\centering
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Process & What is zero & First law becomes & Example\\
+\midrule
+isolated system & \(q = 0\), \(w = 0\) & \(\Delta U = 0\) & sealed vacuum flask\\
+cyclic & \(\Delta U = 0\) & \(q = -w\) & an engine, once round\\
+constant volume & \(w = 0\) & \(\Delta U = q_V\) & bomb calorimeter\\
+isothermal, ideal gas & \(\Delta U = 0\) & \(q = -w\) & gas in a water bath\\
+adiabatic & \(q = 0\) & \(\Delta U = w\) & bicycle pump\\
+free expansion & \(w = 0\) & \(\Delta U = q\) & gas into a vacuum\\
+\bottomrule
+\end{tabular}
+\label{tab:thermo-special-processes}
+\end{tablebox}
+
+\begin{exbox}{The warm bicycle pump}\label{ex:thermo-adiabatic-pump}
+\textbf{Question.} One fast stroke of a bicycle pump does \(30\ \mathrm{J}\) of work on the air inside, too
+quickly for any heat to leave. Find \(q\), \(w\) and \(\Delta U\) for the air, and say what happens to its
+temperature. Why does the pump barrel then slowly cool?
+
+\textbf{What we know.} \(w = +30\ \mathrm{J}\) (work done on the air); the stroke is adiabatic, so \(q = 0\).
+
+\textbf{What we want.} \(\Delta U\), and the direction of the temperature change.
+
+\textbf{Plan.} \(\Delta U = q + w\); for a nearly ideal gas, \(U\) rises only if \(T\) rises.
+
+\textbf{Solve.} \(\Delta U = 0 + 30 = +30\ \mathrm{J}\). All the work is stored as internal energy, so the air
+warms. Afterwards the warm air and barrel lose heat to the cooler room (\(q < 0\)), and the temperature falls
+back.
+
+\textbf{Check.} The opposite process, a gas expanding quickly and doing work, should cool: it does, which is why
+the nozzle of a carbon dioxide fire extinguisher frosts over.
+\end{exbox}
+
 The adiabatic case is taken further, with the equation for the reversible adiabatic path, once heat
 capacities are in hand (Section~\ref{sec:thermo-adiabatic}).
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item A gas absorbs \(40\ \mathrm{J}\) of heat while \(60\ \mathrm{J}\) of work is done on it. Find \(\Delta U\).
+  (\(+100\ \mathrm{J}\).)
+\item Express \(2.0\ \mathrm{L\,bar}\) in joules. (\(200\ \mathrm{J}\), since \(1\ \mathrm{L\,bar} = 100\ \mathrm{J}\).)
+\item Why does a gas expanding into a vacuum do no work, however much its volume grows? (Nothing pushes back:
+  \(p_\mathrm{ext} = 0\), so \(w = -p_\mathrm{ext}\Delta V = 0\).)
+\item Between the same two states, why does a reversible expansion do more work than a one-step expansion?
+  (At every instant it pushes against the largest pressure it can still overcome, so the area under its path
+  on a \(p\)--\(V\) graph is the largest.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Enthalpy}\label{sec:thermo-part-enthalpy}
 
 The first law is complete, but it is awkward for the chemist. Heat measured in an open beaker is not equal to
 \(\Delta U\), because the system can also do work on the atmosphere. This part builds a new state function,
-enthalpy, that removes the awkwardness.
+enthalpy, that removes the awkwardness, finds how far it differs from \(U\), and uses it to make the Class~10
+words ``exothermic'' and ``endothermic'' precise.
 
 \subsection{Why we need enthalpy}\label{sec:thermo-we-need-enthalpy}
 
@@ -444,6 +972,14 @@ law gives \(q_V = \Delta U\) directly; at constant pressure it does not. We want
 \emph{equals} the heat at constant pressure, so that a reaction heat measured in an open vessel can be tabulated
 and reused. That function is the \textbf{enthalpy}.
 
+How large is the effect? Drop zinc into dilute hydrochloric acid in an open beaker. Each mole of hydrogen
+produced at \(298\ \mathrm{K}\) and \(1\ \mathrm{bar}\) takes up \(V = nRT/p = (1)(8.314)(298)/10^5 =
+0.0248\ \mathrm{m^3}\), about \(24.8\ \mathrm{L}\), and to make that room it must push the atmosphere back,
+doing \(p\Delta V = nRT = 2.48\ \mathrm{kJ}\) of work. Run the same reaction in a sealed rigid flask and that
+\(2.48\ \mathrm{kJ}\) stays in the system and comes out as heat instead. The two heats differ by a few
+kilojoules per mole, enough to spoil any careful table. Rather than keep correcting, we define a quantity that
+includes the ``room-making'' energy from the start.
+
 \begin{defbox}{Enthalpy}
 \[
 H = U + pV
@@ -451,6 +987,16 @@ H = U + pV
 \(U\), \(p\) and \(V\) are all state functions, so \(H\) is one too. Like \(U\), it is extensive and has no
 measurable absolute value; only \(\Delta H\) matters.
 \end{defbox}
+
+\inwords{Enthalpy is the internal energy of a system plus the energy \(pV\) that was needed to push the
+surroundings aside and make room for it. It is the energy ``cost'' of a system that has to exist inside an
+atmosphere.}
+
+Here is a picture of the \(pV\) term. Suppose you could make a balloon full of gas appear out of nothing on a
+laboratory bench. You would have to supply its internal energy \(U\), but you would also have to shove the air
+out of the way to make a space of volume \(V\) against pressure \(p\), which costs \(pV\) more. Enthalpy is the
+total bill. (The analogy breaks only in that nothing is ever created from nothing; in a real reaction only the
+\emph{changes} in \(U\) and \(pV\) matter.)
 
 \begin{derivbox}{The heat at constant pressure is \texorpdfstring{$\Delta H$}{Delta H}}
 \begin{enumerate}
@@ -473,12 +1019,50 @@ q_p = \Delta H \qquad\text{and}\qquad q_V = \Delta U
 or ``constant volume'' the heat equals the change in a state function.
 \end{keybox}
 
+\inwords{Measure the heat of a reaction in an open vessel and you have measured \(\Delta H\). Measure it in a
+sealed rigid vessel and you have measured \(\Delta U\).}
+
 \begin{ideabox}{Enthalpy is the heat of an open-beaker reaction}
 Enthalpy is engineered so that \textbf{the heat absorbed or released by a reaction at constant pressure is
 exactly \(\Delta H\)}. This is why chemists quote reaction ``heats'' as enthalpy changes: it is the quantity a
 thermometer in an open beaker actually measures. In a sealed rigid vessel (a bomb calorimeter) the heat
 measured is instead \(\Delta U\).
 \end{ideabox}
+
+\begin{exbox}{Work done by a reaction in an open beaker}\label{ex:thermo-zinc-acid-work}
+\textbf{Question.} \(0.10\ \mathrm{mol}\) of zinc dissolves in excess dilute hydrochloric acid in an open beaker
+at \(298\ \mathrm{K}\) and \(1\ \mathrm{bar}\): \(\mathrm{Zn(s) + 2HCl(aq) \to ZnCl_2(aq) + H_2(g)}\). Find the work
+done on the system, and say how the heat released in the open beaker compares with the heat released if the
+reaction were run in a sealed rigid vessel.
+
+\textbf{What we know.} \(0.10\ \mathrm{mol}\) Zn gives \(0.10\ \mathrm{mol}\ \mathrm{H_2}\); the volumes of the
+solid and the solution hardly change; \(p_\mathrm{ext} = 1\ \mathrm{bar}\) constant.
+
+\textbf{What we want.} \(w\); and \(q_p\) compared with \(q_V\).
+
+\textbf{Plan.} \(p\Delta V\) for the gas is \(nRT\) (ideal gas), so \(w = -nRT\). Then \(q_p = \Delta H\) and
+\(q_V = \Delta U\), with \(\Delta H - \Delta U = p\Delta V\).
+
+\textbf{Solve.} \(w = -nRT = -(0.10)(8.314)(298) = -248\ \mathrm{J}\). So \(q_p - q_V = \Delta H - \Delta U =
++248\ \mathrm{J}\). Both heats are negative (the reaction is exothermic), and \(q_p\) is \(248\ \mathrm{J}\) less
+negative: the open beaker releases \(248\ \mathrm{J}\) \emph{less} heat, because that much energy went into pushing
+back the air.
+
+\textbf{Check.} The sign makes sense: expansion takes energy out of the system as work, leaving less to come out
+as heat.
+\end{exbox}
+
+\begin{misconception}
+\(\Delta H\) is not ``only defined at constant pressure''. \(H\) is a state function, so \(\Delta H\) has a definite
+value for any change between two states, by any route. What holds only at constant pressure is the statement
+that the \emph{heat} equals \(\Delta H\).
+\end{misconception}
+
+The result \(q_p = \Delta H\) has one condition hidden in it: the system does only expansion work. A reaction in
+a battery also does electrical work, driving a current through a wire; then the heat released at constant pressure
+is smaller than \(-\Delta H\) by the electrical work done, and \chref{ch:redox} shows how that work is measured as a
+cell potential. For reactions in beakers and flasks there is no electrical work, and the condition is met. The
+next question is how large the difference between \(\Delta H\) and \(\Delta U\) is for a typical reaction.
 
 \subsection{\texorpdfstring{The relation between $\Delta H$ and $\Delta U$}{The relation between Delta H and Delta U}}\label{sec:thermo-relation-between}
 
@@ -489,11 +1073,14 @@ only \(18\ \mathrm{cm^3}\), and \(p\Delta V\) for creating that much volume at \
 \((10^5\ \mathrm{Pa})(18\times10^{-6}\ \mathrm{m^3}) = 1.8\ \mathrm{J}\), negligible beside reaction enthalpies
 of tens or hundreds of kilojoules. So \(\Delta H \approx \Delta U\).
 
-For reactions that make or consume \textbf{gases} the difference matters, and the ideal gas equation gives it.
+For reactions that make or consume \textbf{gases} the difference matters, because a mole of gas occupies about
+a thousand times the volume of a mole of liquid, and the ideal gas equation gives it.
 
 \begin{derivbox}{\texorpdfstring{$\Delta H = \Delta U + \Delta n_\mathrm{g}RT$}{Delta H = Delta U + Delta n RT}}
 \begin{enumerate}
 \tightlist
+\item Start from the definition: \(\Delta H = \Delta U + \Delta(pV)\). At constant pressure \(\Delta(pV) =
+  p\Delta V\), so \(\Delta H = \Delta U + p\Delta V\). The whole task is to find \(p\Delta V\).
 \item Let the gaseous reactants contain \(n_\mathrm{A}\) mol and occupy \(V_\mathrm{A}\), and the gaseous
   products \(n_\mathrm{B}\) mol in \(V_\mathrm{B}\), at the same \(p\) and \(T\). Treating them as ideal gases,
   \(pV_\mathrm{A} = n_\mathrm{A}RT\) and \(pV_\mathrm{B} = n_\mathrm{B}RT\).
@@ -516,19 +1103,77 @@ For reactions that make or consume \textbf{gases} the difference matters, and th
 \(R = 8.314\times10^{-3}\ \mathrm{kJ\,K^{-1}\,mol^{-1}}\).
 \end{keybox}
 
+\inwords{The enthalpy change is the internal energy change plus the work of making room for any extra gas. More
+gas molecules after the reaction (\(\Delta n_\mathrm{g}\) positive): \(\Delta H\) is larger than \(\Delta U\). Fewer
+gas molecules: \(\Delta H\) is smaller. Same number: they are equal.}
+
+Read the sign physically. When \(\Delta n_\mathrm{g}\) is negative, the gas shrinks and the atmosphere pushes in,
+doing work \emph{on} the system; at constant pressure that extra energy leaves as extra heat, so an exothermic
+reaction releases more heat in an open vessel than in a sealed one (\(\Delta H\) more negative than \(\Delta U\)).
+When \(\Delta n_\mathrm{g}\) is positive the reverse holds, as Example~\ref{ex:thermo-zinc-acid-work} found.
+
+\begin{methodbox}{Converting between \texorpdfstring{$\Delta U$ and $\Delta H$}{Delta U and Delta H}}
+\begin{enumerate}
+\tightlist
+\item Write the balanced equation with state symbols, for the amount the \(\Delta\) value refers to.
+\item Count gas moles on each side, using the coefficients (fractions allowed); solids, liquids and solutions
+  count as zero. \(\Delta n_\mathrm{g}\) = gas moles of products \(-\) gas moles of reactants.
+\item Convert \(R\) to \(8.314\times10^{-3}\ \mathrm{kJ\,K^{-1}\,mol^{-1}}\) if the energies are in kJ.
+\item \(\Delta H = \Delta U + \Delta n_\mathrm{g}RT\), or \(\Delta U = \Delta H - \Delta n_\mathrm{g}RT\); watch the double
+  minus when \(\Delta n_\mathrm{g}\) is negative.
+\item Check: the correction is a few kJ per mole of gas at room temperature (\(RT = 2.48\ \mathrm{kJ\,mol^{-1}}\) at
+  \(298\ \mathrm{K}\)); if it comes out in thousands, \(R\) was left in joules.
+\end{enumerate}
+\end{methodbox}
+
 \begin{exbox}{\texorpdfstring{$\Delta H$ and $\Delta U$ for two combustions}{Delta H and Delta U for two combustions}}\label{ex:thermo-dh-du}
 \textbf{Question.} (a) For \(\mathrm{C(graphite) + \tfrac12 O_2(g) \to CO(g)}\) at \(298\ \mathrm{K}\), by how much
 does \(\Delta_\mathrm{r}H\) exceed \(\Delta_\mathrm{r}U\)? (b) For
 \(\mathrm{CH_4(g) + 2O_2(g) \to CO_2(g) + 2H_2O(l)}\), \(\Delta_\mathrm{r}H = -890.3\ \mathrm{kJ\,mol^{-1}}\) at
 \(298\ \mathrm{K}\). Find \(\Delta_\mathrm{r}U\).
 
-\textbf{Solution.} (a) Gas moles go from \(\tfrac12\) to \(1\) (graphite is a solid and does not count), so
+\textbf{What we know.} The balanced equations with state symbols; \(T = 298\ \mathrm{K}\); in (b)
+\(\Delta_\mathrm{r}H\).
+
+\textbf{What we want.} (a) \(\Delta_\mathrm{r}H - \Delta_\mathrm{r}U\); (b) \(\Delta_\mathrm{r}U\).
+
+\textbf{Plan.} Count \(\Delta n_\mathrm{g}\) from the gaseous species only, then use
+\(\Delta_\mathrm{r}H - \Delta_\mathrm{r}U = \Delta n_\mathrm{g}RT\).
+
+\textbf{Solve.} (a) Gas moles go from \(\tfrac12\) to \(1\) (graphite is a solid and does not count), so
 \(\Delta n_\mathrm{g} = +\tfrac12\) and \(\Delta n_\mathrm{g}RT = 0.5 \times 8.314 \times 298 = 1239\ \mathrm{J}\):
 \(\Delta_\mathrm{r}H\) is larger by about \(1.24\ \mathrm{kJ\,mol^{-1}}\). The system expands, and the extra
 enthalpy pays for pushing back the atmosphere.
 (b) Gas: \(1\) on the right (liquid water does not count), \(3\) on the left, so \(\Delta n_\mathrm{g} = -2\).
 \(\Delta_\mathrm{r}U = \Delta_\mathrm{r}H - \Delta n_\mathrm{g}RT = -890.3 - (-2)(8.314\times10^{-3})(298)
 = -890.3 + 5.0 = -885.3\ \mathrm{kJ\,mol^{-1}}\). The difference is under 1\%, but exam answers depend on it.
+
+\textbf{Check.} In (b) the gas shrinks, so \(\Delta H\) should be the more negative of the two: \(-890.3\) is
+below \(-885.3\). Each correction is a fraction of \(RT = 2.48\ \mathrm{kJ\,mol^{-1}}\) times a small whole number,
+as expected.
+\end{exbox}
+
+\begin{exbox}{\texorpdfstring{$\Delta U$}{Delta U} for the synthesis of ammonia}\label{ex:thermo-ammonia-dh-du}
+\textbf{Question.} For \(\mathrm{N_2(g) + 3H_2(g) \to 2NH_3(g)}\), \(\Delta_\mathrm{r}H^\circ =
+-92.2\ \mathrm{kJ\,mol^{-1}}\) at \(298\ \mathrm{K}\). Find \(\Delta_\mathrm{r}U\), and say in which vessel, open
+or sealed, more heat is released per mole of reaction.
+
+\textbf{What we know.} All species are gases; \(\Delta_\mathrm{r}H = -92.2\ \mathrm{kJ\,mol^{-1}}\);
+\(T = 298\ \mathrm{K}\).
+
+\textbf{What we want.} \(\Delta_\mathrm{r}U\), and a comparison of \(q_p\) with \(q_V\).
+
+\textbf{Plan.} \(\Delta n_\mathrm{g} = 2 - (1 + 3) = -2\); \(\Delta_\mathrm{r}U = \Delta_\mathrm{r}H -
+\Delta n_\mathrm{g}RT\).
+
+\textbf{Solve.} \(\Delta n_\mathrm{g}RT = (-2)(8.314\times10^{-3})(298) = -4.96\ \mathrm{kJ\,mol^{-1}}\), so
+\(\Delta_\mathrm{r}U = -92.2 - (-4.96) = -87.2\ \mathrm{kJ\,mol^{-1}}\). At constant pressure
+\(92.2\ \mathrm{kJ}\) of heat is released; in a sealed vessel only \(87.2\ \mathrm{kJ}\). The open vessel releases
+more, because the atmosphere does \(4.96\ \mathrm{kJ}\) of work on the shrinking gas and that energy leaves as
+heat too.
+
+\textbf{Check.} Four moles of gas become two, so the gas shrinks and \(\Delta H\) must be more negative than
+\(\Delta U\): it is.
 \end{exbox}
 
 \begin{misconception}
@@ -537,9 +1182,17 @@ enthalpy pays for pushing back the atmosphere.
 it does. Read the state symbols before counting.
 \end{misconception}
 
+The relation rests on three approximations, and they mark its limits: the gases behave ideally, the volumes of
+solids and liquids are negligible, and reactants and products are compared at the same temperature and pressure.
+At very high pressures, where gases are far from ideal (\chref{ch:gases}), the simple \(\Delta n_\mathrm{g}RT\) term
+is no longer exact. For the reactions in this book all three hold well. With \(\Delta H\) now pinned to a measurable
+heat, the Class~10 words for the direction of heat flow can be made exact.
+
 \subsection{Exothermic and endothermic processes}\label{sec:thermo-exothermic-endothermic-processes}
 
-With \(\Delta H\) defined as the heat at constant pressure, the everyday words become precise:
+Class~10 sorted reactions by touch: a beaker that grows hot holds an exothermic reaction, one that grows cold an
+endothermic one. The touch test is really a statement about which way heat crosses the boundary, and with
+\(\Delta H\) defined as the heat at constant pressure, the everyday words become precise:
 
 \begin{itemize}
 \tightlist
@@ -552,6 +1205,16 @@ With \(\Delta H\) defined as the heat at constant pressure, the everyday words b
   photosynthesis, the thermal decomposition of limestone, and dissolving ammonium nitrate in water.
 \end{itemize}
 
+\inwords{Exothermic: heat leaves the reacting system, the surroundings warm up, \(\Delta H\) is negative.
+Endothermic: heat enters the reacting system, the surroundings cool down, \(\Delta H\) is positive.}
+
+Why should a reaction release or absorb heat at all? \chref{ch:bonding} gave the answer: breaking a bond always
+costs energy and making one always releases energy. In burning methane, the C--H and O{=}O bonds broken cost
+less than the C{=}O and O--H bonds made return, and the balance appears as heat. In decomposing limestone,
+\(\mathrm{CaCO_3 \to CaO + CO_2}\), the bonds broken outweigh those made, and the furnace must make up the
+difference. Exothermic and endothermic are two sides of one ledger: the reverse of an exothermic reaction is
+endothermic by exactly the same amount, because \(H\) is a state function.
+
 An enthalpy level diagram shows this at a glance (Figure~\ref{fig:thermo-enthalpy-profiles-exothermic}). Only
 the two levels matter to thermodynamics; whatever barrier lies between them decides how \emph{fast} the
 reaction goes, which is a question for kinetics.
@@ -563,6 +1226,28 @@ reaction goes, which is a question for kinetics.
 \end{figure}
 
 \begin{misconception}
+In an endothermic reaction the reacting mixture does not get hot because it ``absorbs heat''; it gets
+\emph{cold}. The reaction draws heat from whatever is nearest (the water it is dissolved in, the beaker, your
+hand), so the thermometer falls. The heat absorbed by the reacting system is the heat lost by its surroundings.
+\end{misconception}
+
+\begin{exbox}{Reading the sign of \texorpdfstring{$\Delta H$}{Delta H} from an observation}\label{ex:thermo-exo-endo-signs}
+\textbf{Question.} Give the sign of \(\Delta H\) for the reacting system in each case: (a) quicklime added to
+water makes the beaker hot; (b) ammonium nitrate dissolving in water makes a cold pack cold; (c) water freezing
+in an ice tray; (d) \(\mathrm{CaCO_3(s) \to CaO(s) + CO_2(g)}\), which goes only while the kiln is heated.
+
+\textbf{What to look for.} Which way heat crosses the boundary of the reacting substances.
+
+\textbf{Reasoning and answer.} (a) The surroundings (water, beaker) warm, so heat left the reacting system:
+\(\Delta H < 0\). (b) The surroundings cool, so heat entered: \(\Delta H > 0\). (c) Freezing releases the heat that
+melting absorbed (the freezer must carry it away): \(\Delta H < 0\). (d) Heat must be supplied continuously:
+\(\Delta H > 0\).
+
+\textbf{Check.} (c) is the reverse of melting, which is endothermic, so it must be exothermic by the same amount;
+the answers are consistent.
+\end{exbox}
+
+\begin{misconception}
 A negative \(\Delta H\) does \textbf{not} guarantee that a reaction happens. Exothermicity favours a change but
 does not decide it: some endothermic changes are spontaneous (ice melting above \(273\ \mathrm{K}\), ammonium
 nitrate dissolving), and some exothermic ones do not occur at all at high temperature. The true arbiter is the
@@ -570,13 +1255,33 @@ Gibbs energy, which weighs enthalpy \emph{against} entropy (Section~\ref{sec:the
 ``exothermic means spontaneous'' is the single most common error in this chapter.
 \end{misconception}
 
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does a thermometer in an open beaker measure \(\Delta H\) and not \(\Delta U\)? (The pressure is constant,
+  and \(q_p = \Delta H\); part of \(\Delta U\) is exchanged as work with the atmosphere.)
+\item Find \(\Delta n_\mathrm{g}\) for \(\mathrm{2H_2(g) + O_2(g) \to 2H_2O(l)}\). (\(0 - 3 = -3\).)
+\item For that reaction, is more heat released at constant pressure or at constant volume? (At constant pressure:
+  \(\Delta H = \Delta U - 3RT\) is the more negative, since the atmosphere does work on the shrinking gas.)
+\item Dissolving a salt makes the water colder. What is the sign of \(\Delta H\) for dissolving? (Positive: heat is
+  drawn from the water into the dissolving salt.)
+\end{enumerate}
+\end{remarkbox}
+
+Every \(\Delta H\) so far has been given. The last part of this half of the chapter shows how one is measured.
+
 \section{Heat Capacity and Calorimetry}\label{sec:thermo-part-heat-capacity-calorimetry}
 
 Enthalpy and internal energy changes are measured as heat, and heat is measured by the temperature change it
 causes. To turn a temperature change into joules we need to know how much heat a substance takes per kelvin:
-its heat capacity.
+its heat capacity. This part defines it, uses it to explain why a gas needs more heat at constant pressure than
+at constant volume, follows a gas that expands with no heat at all, and ends with the two instruments that
+measure \(\Delta H\) and \(\Delta U\).
 
 \subsection{Heat capacity, specific and molar}\label{sec:thermo-heat-capacity-specific}
+
+Put a pan of water and an empty iron pan of the same mass on identical burners: the empty pan is too hot to
+touch within a minute, while the water is barely warm. The same heat produces very different temperature rises,
+so heat and temperature are not the same thing, and we need a number that links them for each substance.
 
 The heat \(q\) needed to warm a body is proportional to the temperature rise, \(q = C\,\Delta T\). The constant
 \(C\) is the \textbf{heat capacity}: the heat required to raise the temperature of the body by one kelvin, in
@@ -595,6 +1300,64 @@ used in practice:
   \(q = nC_\mathrm{m}\Delta T\). For water (\(M = 18.02\ \mathrm{g\,mol^{-1}}\)), \(C_\mathrm{m} = 18.02 \times 4.18 = 75.3\ \mathrm{J\,K^{-1}\,mol^{-1}}\).
 \end{itemize}
 
+\inwords{Heat needed = mass \(\times\) specific heat capacity \(\times\) temperature rise. A substance with a
+large \(c\) soaks up a lot of heat for each degree it warms.}
+
+A picture helps. Think of heat as water poured into a tank and temperature as the depth of water in it. A tank
+with a wide base (large heat capacity) takes a lot of water to raise the level by one centimetre; a narrow tank
+fills quickly. Water has a wide tank, iron a narrow one. (The analogy breaks if pushed too far: heat is not a
+substance stored in the body, as the misconception of Section~\ref{sec:thermo-state-functions-path} warned; the
+tank stands for the internal energy, and the poured water for the heat that crossed the boundary.)
+
+\begin{misconception}
+Heat capacity \(C\) and specific heat capacity \(c\) are not the same. \(C\) (in \(\mathrm{J\,K^{-1}}\)) belongs to
+a whole object, a calorimeter or a pan, and depends on its size; \(c\) (in \(\mathrm{J\,g^{-1}\,K^{-1}}\)) belongs to
+a substance. Checking the units of every term in \(q = mc\Delta T\) or \(q = C\Delta T\) catches the mix-up at once.
+\end{misconception}
+
+\begin{exbox}{Heat to warm water}\label{ex:thermo-warm-water}
+\textbf{Question.} How much heat is needed to warm \(250\ \mathrm{g}\) of water from \(298\ \mathrm{K}\) to
+\(348\ \mathrm{K}\)?
+
+\textbf{What we know.} \(m = 250\ \mathrm{g}\), \(c = 4.18\ \mathrm{J\,g^{-1}\,K^{-1}}\),
+\(\Delta T = 348 - 298 = 50\ \mathrm{K}\).
+
+\textbf{What we want.} \(q\).
+
+\textbf{Plan.} \(q = m\,c\,\Delta T\); the units g and K cancel, leaving J.
+
+\textbf{Solve.} \(q = m\,c\,\Delta T = (250)(4.18)(50) = 52\,250\ \mathrm{J} \approx 52.3\ \mathrm{kJ}\). A
+temperature change in kelvin equals the same change in degrees Celsius, so \(\Delta T = 50\ \mathrm{K}\) whichever
+scale the thermometer reads.
+
+\textbf{Check.} About \(4\ \mathrm{J}\) per gram per kelvin, times \(250\ \mathrm{g}\), times \(50\ \mathrm{K}\), is
+about \(50\ \mathrm{kJ}\): the answer is the right size.
+\end{exbox}
+
+The same idea, applied to two bodies exchanging heat inside an insulated container, is the whole of calorimetry:
+the heat lost by one is the heat gained by the other.
+
+\begin{exbox}{Mixing hot and cold water}\label{ex:thermo-mixing-water}
+\textbf{Question.} \(100\ \mathrm{g}\) of water at \(353\ \mathrm{K}\) is poured into \(200\ \mathrm{g}\) of water at
+\(293\ \mathrm{K}\) in an insulated flask. Find the final temperature, neglecting the flask.
+
+\textbf{What we know.} \(m_\mathrm{hot} = 100\ \mathrm{g}\) at \(353\ \mathrm{K}\); \(m_\mathrm{cold} =
+200\ \mathrm{g}\) at \(293\ \mathrm{K}\); the same \(c\) for both; the flask is insulated, so no heat leaves the
+mixture.
+
+\textbf{What we want.} The final common temperature \(T_\mathrm{f}\).
+
+\textbf{Plan.} The first law for the whole insulated mixture: \(q_\mathrm{hot} + q_\mathrm{cold} = 0\), each
+\(q = mc(T_\mathrm{f} - T_\mathrm{initial})\). Solve for \(T_\mathrm{f}\).
+
+\textbf{Solve.} \(100c(T_\mathrm{f} - 353) + 200c(T_\mathrm{f} - 293) = 0\). Divide by \(c\):
+\(300\,T_\mathrm{f} = 35\,300 + 58\,600 = 93\,900\), so \(T_\mathrm{f} = 313\ \mathrm{K}\).
+
+\textbf{Check.} The answer lies between the two starting temperatures, nearer the larger (colder) portion, as it
+should. The hot water lost \(100 \times 4.18 \times 40 = 16.7\ \mathrm{kJ}\); the cold gained
+\(200 \times 4.18 \times 20 = 16.7\ \mathrm{kJ}\).
+\end{exbox}
+
 Because heat is a path function, the heat capacity depends on the conditions of heating: \(C_p\) at constant
 pressure and \(C_V\) at constant volume differ. From the previous part, \(q_V = \Delta U\) and
 \(q_p = \Delta H\), so for \(n\) moles warmed by \(\Delta T\) (molar heat capacities, taken as constant):
@@ -604,20 +1367,22 @@ pressure and \(C_V\) at constant volume differ. From the previous part, \(q_V = 
 For an ideal gas these hold for \emph{any} change of temperature, not only at constant volume or pressure,
 because \(U\) and \(H\) of an ideal gas depend only on \(T\).
 
-\begin{exbox}{Heat to warm water}\label{ex:thermo-warm-water}
-\textbf{Question.} How much heat is needed to warm \(250\ \mathrm{g}\) of water from \(298\ \mathrm{K}\) to
-\(348\ \mathrm{K}\)?
+\inwords{Heat a gas in a sealed rigid box and the heat goes into \(U\); heat it under a free piston and the heat
+goes into \(H\). The two heat capacities measure how fast each grows with temperature.}
 
-\textbf{Solution.} \(q = m\,c\,\Delta T = (250)(4.18)(50) = 52\,250\ \mathrm{J} \approx 52.3\ \mathrm{kJ}\). A
-temperature change in kelvin equals the same change in degrees Celsius, so \(\Delta T = 50\ \mathrm{K}\) whichever
-scale the thermometer reads.
-\end{exbox}
+For liquids and solids, which barely expand, \(C_p\) and \(C_V\) are nearly equal, and the single value \(c\) of
+water is used without saying which. For gases the two differ markedly, and the difference has a simple size.
 
 \subsection{\texorpdfstring{The relation $C_p - C_V = R$}{The relation Cp - CV = R}}\label{sec:thermo-relation}
 
 For an ideal gas, \(C_p\) exceeds \(C_V\) by exactly the gas constant. The reason is physical: at constant
 volume all the heat supplied goes into internal energy, raising \(T\); at constant pressure the gas also
 \emph{expands and does work} on its surroundings, so extra heat is needed for the same temperature rise.
+
+Picture two identical cylinders of gas on two identical burners. One has its piston clamped; the other's
+piston is free to rise. In the clamped one every joule of heat speeds up the molecules. In the free one some of
+each joule lifts the piston and the air above it, so the molecules speed up less, and the gas must be given more
+heat to reach the same temperature.
 
 \begin{derivbox}{\texorpdfstring{$C_p - C_V = R$ for an ideal gas}{Cp - CV = R for an ideal gas}}
 \begin{enumerate}
@@ -632,6 +1397,10 @@ C_p - C_V = R \qquad\text{(molar heat capacities, ideal gas).}
 \]
 \end{derivbox}
 
+\inwords{To warm one mole of ideal gas by one kelvin at constant pressure takes \(R = 8.314\ \mathrm{J}\) more heat
+than at constant volume: that \(8.314\ \mathrm{J}\) is the work the gas does pushing back the surroundings as it
+expands.}
+
 \begin{keybox}{Molar heat capacities of ideal gases}
 \(C_p - C_V = R\). The ratio \(\gamma = C_p/C_V\) is always greater than \(1\). For a monatomic gas (He, Ar),
 whose molecules have only translational kinetic energy, \(C_V = \tfrac32R\), \(C_p = \tfrac52R\),
@@ -643,11 +1412,45 @@ values come from the kinetic theory of \chref{ch:gases} and are stated here with
 The extra heat capacity at constant pressure is precisely the energy diverted into expansion work: per mole and
 per kelvin, the work done is \(p\Delta V = R\Delta T\), so \(R\) is, at heart, a work term.
 
+\begin{exbox}{Heating nitrogen two ways}\label{ex:thermo-n2-heating}
+\textbf{Question.} \(2.00\ \mathrm{mol}\) of nitrogen (ideal, diatomic) is warmed by \(10.0\ \mathrm{K}\), (a) at
+constant volume, (b) at constant pressure. Find the heat needed in each case, and show that the difference is the
+work done by the gas in (b).
+
+\textbf{What we know.} \(n = 2.00\ \mathrm{mol}\), \(\Delta T = 10.0\ \mathrm{K}\), \(C_V = \tfrac52R\),
+\(C_p = \tfrac72R\), \(R = 8.314\ \mathrm{J\,K^{-1}\,mol^{-1}}\).
+
+\textbf{What we want.} \(q_V\), \(q_p\), and \(q_p - q_V\) compared with the work.
+
+\textbf{Plan.} \(q_V = nC_V\Delta T\), \(q_p = nC_p\Delta T\); the work done by the gas at constant pressure is
+\(p\Delta V = nR\Delta T\).
+
+\textbf{Solve.} (a) \(q_V = (2.00)(2.5)(8.314)(10.0) = 416\ \mathrm{J}\). (b) \(q_p = (2.00)(3.5)(8.314)(10.0) =
+582\ \mathrm{J}\). Difference \(= 166\ \mathrm{J}\); work done by the gas \(= nR\Delta T = (2.00)(8.314)(10.0) =
+166\ \mathrm{J}\).
+
+\textbf{Check.} \(\Delta U\) is the same in both cases (\(416\ \mathrm{J}\)), since the temperature change is the
+same and \(U\) of an ideal gas depends only on \(T\); in (b) the extra \(166\ \mathrm{J}\) of heat passes straight out
+again as work.
+\end{exbox}
+
+\begin{misconception}
+\(C_p - C_V = R\) is a result for \emph{molar} heat capacities of an \emph{ideal gas}. It does not hold for specific
+heat capacities per gram (there the difference is \(R/M\)), and it does not hold for liquids and solids, for which
+\(C_p\) and \(C_V\) are almost equal because they hardly expand.
+\end{misconception}
+
+Heating at constant volume and at constant pressure are two extreme ways of supplying heat. The opposite
+extreme is to supply none at all, and let a gas expand at the expense of its own internal energy.
+
 \subsection{Reversible adiabatic change of an ideal gas}\label{sec:thermo-adiabatic}
 
 In an adiabatic change no heat flows, so all the work done by the gas comes out of its internal energy and the
 temperature falls. A reversible adiabatic expansion therefore ends at a lower temperature, and lower pressure,
 than a reversible isothermal expansion to the same volume.
+
+The derivation below uses the area-and-logarithm toolkit of Section~\ref{sec:thermo-pressure-volume-work}; its
+results can be used without following every step, but each step is one line.
 
 \begin{derivbox}{The reversible adiabatic equations}
 \begin{enumerate}
@@ -670,6 +1473,13 @@ w = \Delta U = nC_V(T_2 - T_1).
 \]
 \end{keybox}
 
+\inwords{With no heat coming in, a gas that expands pays for its work out of its own internal energy and cools;
+one that is compressed stores the work and warms. The bigger the volume change, the bigger the temperature
+change.}
+
+Step 3 used the power rule of the toolkit: \(\ln(T_2/T_1) = (R/C_V)\ln(V_1/V_2) = \ln\bigl[(V_1/V_2)^{R/C_V}\bigr]\), and
+two numbers with the same logarithm are equal.
+
 Because \(\gamma > 1\), the adiabat falls more steeply than the isotherm (\(pV = \) constant) through the same
 starting point, so between the same two volumes it encloses less area
 (Figure~\ref{fig:thermo-reversible-expansion-between}): a gas does less work expanding adiabatically than
@@ -681,11 +1491,50 @@ isothermally, because no heat flows in to make up for the energy it gives away.
 \figcaption{fig:thermo-reversible-expansion-between}{Reversible expansion from the same start $(V_1,p_1)$ to the same final volume $V_2$. The adiabat ($pV^\gamma=$ const, drawn for $\gamma=\tfrac53$) falls more steeply and lies below the isotherm ($pV=$ const), so its area (dark) is smaller than the isotherm's (dark + light): the isothermal expansion does more work.}
 \end{figure}
 
+\begin{exbox}{Adiabatic against isothermal expansion}\label{ex:thermo-adiabatic-expansion}
+\textbf{Question.} \(1.00\ \mathrm{mol}\) of a monatomic ideal gas at \(298\ \mathrm{K}\) expands reversibly and
+adiabatically until its volume has doubled. Find the final temperature and the work, and compare with the
+reversible isothermal expansion of Example~\ref{ex:thermo-rev-irr}.
+
+\textbf{What we know.} \(n = 1.00\ \mathrm{mol}\), \(T_1 = 298\ \mathrm{K}\), \(V_2/V_1 = 2\); monatomic, so
+\(C_V = \tfrac32R\) and \(\gamma - 1 = \tfrac23\).
+
+\textbf{What we want.} \(T_2\) and \(w\).
+
+\textbf{Plan.} \(T_2 = T_1(V_1/V_2)^{\gamma-1}\), then \(w = nC_V(T_2 - T_1)\).
+
+\textbf{Solve.} \((V_1/V_2)^{2/3} = (\tfrac12)^{2/3}\). A power of \(\tfrac23\) means ``square, then take the cube
+root'': \((\tfrac12)^2 = 0.25\), and the cube root of \(0.25\) is \(0.630\) (check: \(0.630^3 = 0.250\)). So
+\(T_2 = 298 \times 0.630 = 187.7\ \mathrm{K} \approx 188\ \mathrm{K}\), and
+\(w = (1.00)(1.5)(8.314)(187.7 - 298) = -1375\ \mathrm{J} \approx -1.38\ \mathrm{kJ}\).
+
+\textbf{Check.} The isothermal expansion over the same doubling did \(1.72\ \mathrm{kJ}\) of work; the adiabatic
+one does less, \(1.38\ \mathrm{kJ}\), as Figure~\ref{fig:thermo-reversible-expansion-between} shows, and the gas
+cools by \(110\ \mathrm{K}\) because no heat replaces the energy it spends.
+\end{exbox}
+
+The adiabatic equations carry the usual limits (ideal gas, reversible path, constant \(C_V\)), and a fast real
+expansion is neither reversible nor perfectly adiabatic. They are, however, a good description of a sound wave,
+of air rising in the atmosphere, and of the compression stroke of a diesel engine, where air squeezed quickly
+becomes hot enough to ignite the fuel. With heat capacities understood, we can turn to the instruments that use
+them.
+
 \subsection{Calorimetry}\label{sec:thermo-calorimetry}
+
+Every enthalpy in a data table was measured, directly or indirectly, by calorimetry. The idea is the mixing
+problem of Example~\ref{ex:thermo-mixing-water}, with a reaction in place of the hot water.
 
 A \textbf{calorimeter} measures the heat of a reaction by letting the heat flow into (or out of) a medium of
 known heat capacity, usually water, and reading the temperature change. Heat gained by the calorimeter is heat
 lost by the reaction, so \(q_\mathrm{reaction} = -C_\mathrm{cal}\Delta T\).
+
+\inwords{Insulate the reaction, let its heat go into a known amount of water, and read the thermometer. A rise
+of temperature means the reaction gave heat out; the size of the rise, times the heat capacity, says how much.}
+
+The minus sign follows from drawing the boundary round the reaction alone. The calorimeter and the reaction
+together form an (approximately) isolated system, so the heat lost by one is the heat gained by the other:
+\(q_\mathrm{reaction} + q_\mathrm{calorimeter} = 0\). A temperature rise means \(q_\mathrm{calorimeter} > 0\), so
+\(q_\mathrm{reaction} < 0\): an exothermic reaction.
 
 \begin{itemize}
 \tightlist
@@ -701,24 +1550,103 @@ lost by the reaction, so \(q_\mathrm{reaction} = -C_\mathrm{cal}\Delta T\).
   \(\Delta H = \Delta U + \Delta n_\mathrm{g}RT\).
 \end{itemize}
 
+The constant-pressure version is often called a coffee-cup calorimeter, because two nested foam cups are all it
+needs (Figure~\ref{fig:thermo-coffee-cup-calorimeter}). The foam stops most of the heat from escaping during
+the minute or two the reaction takes, and the loose lid keeps the pressure atmospheric.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_coffee_cup_calorimeter}
+\figcaption{fig:thermo-coffee-cup-calorimeter}{A constant-pressure (coffee-cup) calorimeter. The reaction happens in the solution itself, so the solution is both the reacting system's surroundings and the measuring medium. The loose lid keeps the pressure atmospheric, so the heat measured is $q_p = \Delta H$; the foam keeps heat losses small during the measurement.}
+\end{figure}
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{thermo_bomb_calorimeter_sample}
 \figcaption{fig:thermo-bomb-calorimeter-sample}{A bomb calorimeter. The sample is ignited electrically and burns in excess oxygen inside a sealed, rigid steel bomb, so no expansion work is done; the heat released passes into the stirred water, and $C_\mathrm{cal}\,\Delta T$ measures $\Delta U$ of the combustion. The insulated jacket stops heat escaping to the room.}
 \end{figure}
 
+The heat capacity of a bomb calorimeter (the steel, the water, the stirrer and thermometer together) is not
+calculated but measured, by \emph{calibration}: a known amount of heat is put in and the temperature rise read.
+The simplest way uses the electricity of Class~10: a heater of power \(P = VI\) running for time \(t\) delivers
+\(VIt\) joules.
+
+\begin{exbox}{Calibrating a calorimeter electrically}\label{ex:thermo-calibration}
+\textbf{Question.} A heater coil inside a bomb calorimeter carries \(2.00\ \mathrm{A}\) at \(12.0\ \mathrm{V}\) for
+\(100\ \mathrm{s}\), and the temperature rises by \(0.960\ \mathrm{K}\). Find the heat capacity of the calorimeter.
+
+\textbf{What we know.} \(I = 2.00\ \mathrm{A}\), \(V = 12.0\ \mathrm{V}\), \(t = 100\ \mathrm{s}\),
+\(\Delta T = 0.960\ \mathrm{K}\).
+
+\textbf{What we want.} \(C_\mathrm{cal}\) in \(\mathrm{kJ\,K^{-1}}\).
+
+\textbf{Plan.} Heat supplied \(= VIt\) (Class~10: power \(VI\) in watts, \(1\ \mathrm{W} = 1\ \mathrm{J\,s^{-1}}\));
+then \(C_\mathrm{cal} = q/\Delta T\).
+
+\textbf{Solve.} \(q = (12.0)(2.00)(100) = 2400\ \mathrm{J}\); \(C_\mathrm{cal} = 2400/0.960 = 2500\ \mathrm{J\,K^{-1}}
+= 2.50\ \mathrm{kJ\,K^{-1}}\).
+
+\textbf{Check.} This is the calorimeter of Example~\ref{ex:thermo-bomb}, which is how its heat capacity is known.
+(Laboratories also calibrate by burning a known mass of a standard substance, usually benzoic acid, whose heat of
+combustion is accurately known.)
+\end{exbox}
+
+\begin{methodbox}{A calorimetry calculation}
+\begin{enumerate}
+\tightlist
+\item Identify the calorimeter: constant pressure (open cup, measures \(\Delta H\)) or constant volume (bomb,
+  measures \(\Delta U\)).
+\item Heat taken up by the calorimeter: \(C_\mathrm{cal}\Delta T\), or \(mc\Delta T\) for the solution (and add
+  \(C\Delta T\) for the cup if it is not negligible).
+\item Heat of the reaction: \(q_\mathrm{reaction} = -(\text{heat taken up})\). A temperature rise gives a negative
+  \(q_\mathrm{reaction}\).
+\item Moles of the substance the answer is ``per mole'' of (from mass and molar mass, or from volume and
+  concentration; the limiting reagent if the amounts differ).
+\item Divide: \(q_\mathrm{reaction}/n\) gives \(\Delta U\) or \(\Delta H\) in \(\mathrm{kJ\,mol^{-1}}\). From a bomb,
+  convert with \(\Delta H = \Delta U + \Delta n_\mathrm{g}RT\).
+\end{enumerate}
+\end{methodbox}
+
 \begin{exbox}{A bomb calorimeter: \texorpdfstring{$\Delta_\mathrm{c}U$ and $\Delta_\mathrm{c}H$}{Delta U and Delta H} of glucose}\label{ex:thermo-bomb}
 \textbf{Question.} Burning \(0.50\ \mathrm{g}\) of glucose, \(\mathrm{C_6H_{12}O_6(s)}\)
 (\(M = 180.2\ \mathrm{g\,mol^{-1}}\)), in a bomb calorimeter of heat capacity \(2.50\ \mathrm{kJ\,K^{-1}}\) raises
 the temperature by \(3.12\ \mathrm{K}\). Find \(\Delta_\mathrm{c}U\) and \(\Delta_\mathrm{c}H\) per mole of glucose.
 
-\textbf{Solution.} Heat taken up by the calorimeter: \(C\Delta T = 2.50 \times 3.12 = 7.80\ \mathrm{kJ}\). This
+\textbf{What we know.} \(m = 0.50\ \mathrm{g}\), \(M = 180.2\ \mathrm{g\,mol^{-1}}\), \(C_\mathrm{cal} =
+2.50\ \mathrm{kJ\,K^{-1}}\), \(\Delta T = +3.12\ \mathrm{K}\); constant volume.
+
+\textbf{What we want.} \(\Delta_\mathrm{c}U\), then \(\Delta_\mathrm{c}H\), both per mole.
+
+\textbf{Plan.} Follow the method box: heat taken up, sign reversed, divided by moles of glucose gives
+\(\Delta_\mathrm{c}U\); then \(\Delta n_\mathrm{g}\) from the balanced equation gives \(\Delta_\mathrm{c}H\).
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Step & Result\\
+\midrule
+heat taken up by calorimeter, \(C_\mathrm{cal}\Delta T\) & \(+7.80\ \mathrm{kJ}\)\\
+heat of reaction, \(q_V\) & \(-7.80\ \mathrm{kJ}\)\\
+moles of glucose, \(0.50/180.2\) & \(2.775\times10^{-3}\ \mathrm{mol}\)\\
+\(\Delta_\mathrm{c}U = q_V/n\) & \(-2810\ \mathrm{kJ\,mol^{-1}}\)\\
+\(\Delta n_\mathrm{g}\) & \(0\)\\
+\(\Delta_\mathrm{c}H\) & \(-2810\ \mathrm{kJ\,mol^{-1}}\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} Heat taken up by the calorimeter: \(C\Delta T = 2.50 \times 3.12 = 7.80\ \mathrm{kJ}\). This
 heat came from the reaction, at constant volume, so \(q_V = -7.80\ \mathrm{kJ}\) for
 \(0.50/180.2 = 2.775\times10^{-3}\ \mathrm{mol}\). Per mole:
 \(\Delta_\mathrm{c}U = -7.80/(2.775\times10^{-3}) = -2810\ \mathrm{kJ\,mol^{-1}}\).
 For \(\mathrm{C_6H_{12}O_6(s) + 6O_2(g) \to 6CO_2(g) + 6H_2O(l)}\), \(\Delta n_\mathrm{g} = 6 - 6 = 0\), so
 \(\Delta_\mathrm{c}H = \Delta_\mathrm{c}U = -2810\ \mathrm{kJ\,mol^{-1}}\): about \(15.6\ \mathrm{kJ}\) per gram, the
 energy value of sugar in food.
+
+\textbf{Check.} The sign is negative, as it must be for a temperature rise. The glucose and the liquid water do
+not count in \(\Delta n_\mathrm{g}\); six molecules of oxygen gas become six of carbon dioxide gas, so here, and only
+because of that coincidence, the bomb measures \(\Delta H\) as well as \(\Delta U\).
 \end{exbox}
 
 \begin{exbox}{A constant-pressure calorimeter: neutralisation}\label{ex:thermo-coffee-cup}
@@ -727,22 +1655,100 @@ energy value of sugar in food.
 rises to \(304.8\ \mathrm{K}\). Find the enthalpy of neutralisation. Take the solution's mass as
 \(100\ \mathrm{g}\) and \(c = 4.18\ \mathrm{J\,g^{-1}\,K^{-1}}\); neglect the cup's heat capacity.
 
-\textbf{Solution.} Heat gained by the solution: \(m\,c\,\Delta T = (100)(4.18)(6.8) = 2842\ \mathrm{J}\). Moles of
+\textbf{What we know.} Total mass \(100\ \mathrm{g}\) (both solutions, density about \(1\ \mathrm{g\,mL^{-1}}\)),
+\(c = 4.18\ \mathrm{J\,g^{-1}\,K^{-1}}\), \(\Delta T = 304.8 - 298.0 = 6.8\ \mathrm{K}\); amounts
+\(n = cV = (1.00)(0.0500) = 0.0500\ \mathrm{mol}\) of each.
+
+\textbf{What we want.} \(\Delta H\) per mole of water formed, \(\mathrm{H^+(aq) + OH^-(aq) \to H_2O(l)}\).
+
+\textbf{Plan.} Heat gained by the solution \(mc\Delta T\); reverse the sign for the reaction; divide by the moles
+of water formed. The cup is open, so the result is \(\Delta H\).
+
+\textbf{Solve.} Heat gained by the solution: \(m\,c\,\Delta T = (100)(4.18)(6.8) = 2842\ \mathrm{J}\). Moles of
 water formed: \(0.0500\ \mathrm{mol}\) (each solution holds \(0.0500\ \mathrm{mol}\)). So
 \(\Delta H = -2842/0.0500 = -56.8\ \mathrm{kJ\,mol^{-1}}\), close to the accepted
 \(-57.1\ \mathrm{kJ\,mol^{-1}}\) (the small difference is heat lost to the cup).
+
+\textbf{Check.} The temperature rose, so \(\Delta H\) is negative. The mass is that of \emph{all} the solution, acid
+and alkali together, because all of it warmed. And the measured value comes out slightly less negative than the
+accepted one, as it must if some heat escaped: a calorimeter can lose heat but never create it.
 \end{exbox}
+
+The same cup works for an endothermic process, with the temperature now falling.
+
+\begin{exbox}{An endothermic dissolution}\label{ex:thermo-dissolution-calorimetry}
+\textbf{Question.} \(8.00\ \mathrm{g}\) of ammonium nitrate, \(\mathrm{NH_4NO_3}\) (\(M = 80.05\ \mathrm{g\,mol^{-1}}\)),
+is dissolved in \(100.0\ \mathrm{g}\) of water in a coffee-cup calorimeter. The temperature falls from
+\(298.0\ \mathrm{K}\) to \(292.3\ \mathrm{K}\). Find the enthalpy of solution per mole, taking
+\(c = 4.18\ \mathrm{J\,g^{-1}\,K^{-1}}\) for the solution and neglecting the cup.
+
+\textbf{What we know.} Mass of solution \(100.0 + 8.00 = 108.0\ \mathrm{g}\); \(\Delta T = 292.3 - 298.0 =
+-5.7\ \mathrm{K}\); \(n = 8.00/80.05 = 0.09994\ \mathrm{mol}\).
+
+\textbf{What we want.} \(\Delta_\mathrm{sol}H\) per mole of \(\mathrm{NH_4NO_3}\).
+
+\textbf{Plan.} Heat gained by the solution is \(mc\Delta T\), now negative; the dissolving salt gained the opposite.
+
+\textbf{Solve.} Heat gained by the solution \(= (108.0)(4.18)(-5.7) = -2573\ \mathrm{J}\): the solution lost
+\(2573\ \mathrm{J}\). The dissolving salt took it in, \(q_p = +2573\ \mathrm{J}\), so
+\(\Delta_\mathrm{sol}H = +2573/0.09994 = +25.7\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{Check.} A falling temperature gives a positive \(\Delta H\): endothermic, the principle of an instant cold
+pack. And yet the salt dissolved by itself, which is the puzzle the second half of this chapter resolves.
+\end{exbox}
+
+\begin{misconception}
+A bomb calorimeter gives \(\Delta U\), not \(\Delta H\). Quoting the bomb result as \(\Delta_\mathrm{c}H\) without the
+\(\Delta n_\mathrm{g}RT\) correction is right only when \(\Delta n_\mathrm{g} = 0\), as it happened to be for glucose;
+for most fuels it is not.
+\end{misconception}
+
+Calorimetry has honest limits. No cup is perfectly insulated, so a slow reaction loses heat while it runs and the
+measured \(|\Delta H|\) comes out too small; the heat capacity of the cup and thermometer is often neglected; and
+taking a solution's density as \(1\ \mathrm{g\,mL^{-1}}\) and its specific heat capacity as that of pure water is an
+approximation good to a few per cent for dilute solutions. Careful work corrects for each, but the principle,
+heat lost equals heat gained, is exact.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item How much heat warms \(100\ \mathrm{g}\) of water by \(10\ \mathrm{K}\)? (\(100 \times 4.18 \times 10 =
+  4180\ \mathrm{J} = 4.18\ \mathrm{kJ}\).)
+\item Why is \(C_p\) larger than \(C_V\) for a gas? (At constant pressure some of the heat goes into the work of
+  expansion, so more heat is needed for the same rise in temperature; for an ideal gas the extra is \(R\) per
+  mole.)
+\item A reaction in a coffee-cup calorimeter makes the temperature rise. Is \(\Delta H\) positive or negative?
+  (Negative: heat left the reaction and warmed the solution.)
+\item A bomb calorimeter gives \(\Delta_\mathrm{c}U\) for a combustion with \(\Delta n_\mathrm{g} = -1\). Is
+  \(\Delta_\mathrm{c}H\) larger or smaller than \(\Delta_\mathrm{c}U\)? (Smaller, that is more negative, by
+  \(RT = 2.48\ \mathrm{kJ\,mol^{-1}}\) at \(298\ \mathrm{K}\).)
+\end{enumerate}
+\end{remarkbox}
+
+One calorimeter run gives the enthalpy change of one reaction. The next part shows how a handful of such
+measurements, organised by the fact that \(H\) is a state function, can give the enthalpy change of almost any
+reaction without running it.
 
 \section{Thermochemistry}\label{sec:thermo-part-thermochemistry}
 
+Class 10 sorted reactions into two kinds: \emph{exothermic} ones that give out heat (burning, respiration,
+neutralisation) and \emph{endothermic} ones that take it in (the decomposition of calcium carbonate, the
+electrolysis of water). It did not ask \emph{how much} heat, or how one could predict the amount without
+doing the experiment. That is the question of this part.
+
 Calorimetry gives the enthalpy change of one reaction at a time. There are millions of reactions, and many
 cannot be run cleanly in a calorimeter. Because \(H\) is a state function, a short table of standard values is
-enough to work out the rest. This part sets up the conventions that make such tables possible.
+enough to work out the rest. This part sets up the conventions that make such tables possible: a fixed
+reference state, a way of writing equations with their heat, one number per compound (its enthalpy of
+formation), and a rougher but more revealing alternative built from bond enthalpies.
 
 \subsection{Standard states and thermochemical equations}\label{sec:thermo-standard-states-thermochemical}
 
 The enthalpy change of a reaction depends on the pressure, the temperature and the physical states of the
-substances. To compare and tabulate values we fix a reference.
+substances. Burning a mole of hydrogen to liquid water releases more heat than burning it to steam, because
+steam still holds the energy that was needed to boil it; a gas compressed to a high pressure behaves a little
+differently from the same gas at atmospheric pressure. Two laboratories quoting ``the heat of this reaction''
+must therefore agree on conditions first, just as two shops comparing prices must quote them in the same
+currency. To compare and tabulate values we fix a reference.
 
 \begin{defbox}{Standard state}
 The \textbf{standard state} of a substance is its pure form at a pressure of \(1\ \mathrm{bar}\) (for a gas,
@@ -751,6 +1757,14 @@ definition, but tables are almost always for \(298\ \mathrm{K}\). A quantity ref
 the superscript \(^\circ\): \(\Delta_\mathrm{r}H^\circ\) is the \textbf{standard reaction enthalpy}. (Older books
 used \(1\ \mathrm{atm}\); the difference is negligible here.)
 \end{defbox}
+
+\inwords{``Standard'' means: every substance pure, every gas at \(1\ \mathrm{bar}\), every solute at
+\(1\ \mathrm{mol\,L^{-1}}\). The temperature must be stated separately; when it is not, assume
+\(298\ \mathrm{K}\) (\(25\,^\circ\mathrm{C}\)).}
+
+The standard state of a gas is slightly idealised: no real gas is perfectly ideal at \(1\ \mathrm{bar}\). The
+correction is far smaller than the uncertainty of an ordinary measurement, so for this book a real gas at
+\(1\ \mathrm{bar}\) is in its standard state.
 
 A \textbf{thermochemical equation} is a balanced equation with state symbols and its \(\Delta_\mathrm{r}H\):
 \[
@@ -772,10 +1786,57 @@ Three conventions govern it:
   vaporisation of water at \(298\ \mathrm{K}\).
 \end{itemize}
 
+Each rule follows from \(H\) being an extensive state function. Twice the reaction means twice as much
+substance changing state, so twice the enthalpy change (\(H\) is extensive). Running the reaction backwards
+starts where the forward reaction ended and ends where it started, so the change in a state function must
+reverse exactly. And liquid water and steam are different states with different enthalpies, so the end point,
+and therefore \(\Delta H\), depends on which one is made.
+
+\inwords{A thermochemical equation is a recipe with its energy bill attached. Make twice the recipe and the
+bill doubles; run it backwards and the bill becomes a refund of the same size; change an ingredient's state
+and the bill changes.}
+
 Fractional coefficients such as \(\tfrac12\mathrm{O_2}\) are allowed in thermochemical equations, because they
-count moles, not molecules.
+count moles, not molecules. Half a molecule of oxygen cannot exist, but half a mole of oxygen certainly can.
+
+\begin{exbox}{Scaling and reversing a thermochemical equation}\label{ex:thermo-scaling-equation}
+\textbf{Question.} Using \(\mathrm{H_2(g) + \tfrac12 O_2(g) \to H_2O(l)}\), \(\Delta_\mathrm{r}H^\circ =
+-285.8\ \mathrm{kJ\,mol^{-1}}\), find (a) \(\Delta_\mathrm{r}H^\circ\) for \(\mathrm{2H_2O(l) \to 2H_2(g) +
+O_2(g)}\); (b) the heat released when \(9.0\ \mathrm{g}\) of liquid water is formed from its elements.
+
+\textbf{What we know.} The equation as written, per mole of reaction; \(M(\mathrm{H_2O}) = 18.02\
+\mathrm{g\,mol^{-1}}\).
+
+\textbf{What we want.} (a) \(\Delta H\) for the reversed, doubled equation; (b) the heat for a given mass.
+
+\textbf{Plan.} (a) Reverse (change the sign), then double. (b) Convert mass to moles; one mole of water is one
+mole of reaction.
+
+\textbf{Solve.} (a) Reversed: \(+285.8\); doubled: \(\Delta_\mathrm{r}H^\circ = +571.6\ \mathrm{kJ\,mol^{-1}}\).
+(b) \(n = 9.0/18.02 = 0.499\ \mathrm{mol}\); heat released \(= 0.499 \times 285.8 = 143\ \mathrm{kJ}\)
+(\(q_p = \Delta H = -143\ \mathrm{kJ}\) for the system).
+
+\textbf{Check.} Splitting water needs energy (positive), and twice as much water needs twice as much. Half a
+mole of water should give about half of \(285.8\), and \(143\) is half of \(286\).
+\end{exbox}
+
+\begin{misconception}
+``\(-285.8\ \mathrm{kJ\,mol^{-1}}\) means per mole of every substance in the equation'' is wrong. The
+\(\mathrm{mol^{-1}}\) is per mole of the reaction \emph{as written}. In \(\mathrm{2H_2(g) + O_2(g) \to
+2H_2O(l)}\), \(\Delta_\mathrm{r}H^\circ = -571.6\ \mathrm{kJ\,mol^{-1}}\): that is per mole of \(\mathrm{O_2}\)
+consumed, but per \emph{two} moles of water formed. Never quote a \(\Delta_\mathrm{r}H\) without its equation.
+\end{misconception}
+
+With a common reference fixed, the next step is to make the table short: one number per compound instead of one
+per reaction.
 
 \subsection{Standard enthalpy of formation}\label{sec:thermo-standard-enthalpy-formation}
+
+Ideally we would tabulate the absolute enthalpy \(H\) of every substance and subtract. That is impossible:
+\(H = U + pV\), and the internal energy \(U\) includes the energy of every nucleus and electron, which no
+experiment measures in full. Only \emph{changes} of \(H\) can be measured. The way out is to choose a common
+starting point for all compounds, the elements they are made from, and to tabulate how far each compound lies
+above or below it.
 
 \begin{defbox}{Standard enthalpy of formation}
 The \textbf{standard enthalpy of formation} \(\Delta_\mathrm{f}H^\circ\) of a compound is the enthalpy change
@@ -785,12 +1846,21 @@ at \(1\ \mathrm{bar}\) and the stated temperature: \(\mathrm{O_2(g)}\), \(\mathr
 reference state is \textbf{zero}.
 \end{defbox}
 
+\inwords{The enthalpy of formation is the height of a compound measured from the ``ground floor'' of its
+elements. Negative: the compound lies below its elements, and making it releases heat. Positive: it lies above
+them, and making it costs heat.}
+
 Setting the elements to zero is a choice of baseline, like measuring altitude from sea level: we cannot know
 absolute enthalpies, but every compound's enthalpy relative to its elements is measurable. A negative
 \(\Delta_\mathrm{f}H^\circ\) (water, carbon dioxide, sodium chloride) means the compound lies below its elements;
 a positive one (ethyne, nitrogen monoxide) means it lies above them and releases energy when it decomposes.
 Note that \(\mathrm{C(diamond)}\) is not the reference form of carbon, so its \(\Delta_\mathrm{f}H^\circ\) is not
 zero (Table~\ref{tab:thermo-formation}).
+
+The altitude picture has one limit worth noticing. Sea level is a single surface for every mountain; the
+``ground floor'' here is different for each compound, because each is measured from its \emph{own} elements.
+That causes no trouble, because in any balanced reaction the same atoms appear on both sides, so the elements'
+contributions cancel when we subtract (the next subsection shows how).
 
 \begin{tablebox}{Standard enthalpies of formation at 298 K}
 \centering
@@ -809,12 +1879,44 @@ Substance & \(\Delta_\mathrm{f}H^\circ/\mathrm{kJ\,mol^{-1}}\) & Substance & \(\
 \label{tab:thermo-formation}
 \end{tablebox}
 
+\begin{exbox}{Which equations are formation reactions?}\label{ex:thermo-formation-reactions}
+\textbf{Question.} Which of these has \(\Delta_\mathrm{r}H^\circ = \Delta_\mathrm{f}H^\circ\) of the product?
+(a) \(\mathrm{C(graphite) + O_2(g) \to CO_2(g)}\); (b) \(\mathrm{C(diamond) + O_2(g) \to CO_2(g)}\);
+(c) \(\mathrm{2H_2(g) + O_2(g) \to 2H_2O(l)}\); (d) \(\mathrm{CO(g) + \tfrac12 O_2(g) \to CO_2(g)}\);
+(e) \(\mathrm{Na(s) + \tfrac12 Cl_2(g) \to NaCl(s)}\); (f) \(\mathrm{H_2(g) + \tfrac12 O_2(g) \to H_2O(g)}\).
+
+\textbf{What to look for.} Three tests from the definition: exactly one mole of product; made only from
+elements; each element in its reference state.
+
+\textbf{Reasoning.} (a) passes all three. (b) fails: diamond is not the reference form of carbon. (c) fails:
+two moles of water (its \(\Delta H\) is \(2\Delta_\mathrm{f}H^\circ\)). (d) fails: CO is a compound, not an
+element. (e) passes: sodium is a solid and chlorine a gas at \(298\ \mathrm{K}\) and \(1\ \mathrm{bar}\).
+(f) passes: it is the formation of water \emph{vapour}, \(-241.8\ \mathrm{kJ\,mol^{-1}}\); the product's state
+may be anything, as long as it is stated.
+
+\textbf{Answer.} (a), (e) and (f).
+
+\textbf{Check.} Table~\ref{tab:thermo-formation} lists \(\mathrm{CO_2(g)}\), \(\mathrm{NaCl(s)}\) and
+\(\mathrm{H_2O(g)}\) separately, each with its own value, as it should if (a), (e) and (f) define them.
+\end{exbox}
+
+\begin{misconception}
+``The enthalpy of formation of every element is zero'' is true only of an element in its \emph{reference
+state}. \(\Delta_\mathrm{f}H^\circ\) is \(+1.9\ \mathrm{kJ\,mol^{-1}}\) for diamond, positive for ozone and for
+bromine vapour \(\mathrm{Br_2(g)}\) (bromine's reference state is the liquid), and large and positive for free atoms such as \(\mathrm{H(g)}\)
+(\(+218\ \mathrm{kJ\,mol^{-1}}\), half the H--H bond enthalpy).
+\end{misconception}
+
+A table of one number per compound is only useful if reaction enthalpies can be rebuilt from it. They can, and
+the reason is again that \(H\) is a state function.
+
 \subsection{Reaction enthalpy from formation enthalpies}\label{sec:thermo-reaction-enthalpy-formation}
 
 Because enthalpy is a state function, any reaction may be imagined as going by a detour through the elements:
 first take the reactants apart into their elements, then build the products from those same elements. The
 detour starts and ends at the same states as the real reaction, so it has the same \(\Delta H\)
-(Figure~\ref{fig:thermo-reaction-enthalpy-routed}).
+(Figure~\ref{fig:thermo-reaction-enthalpy-routed}). The detour does not have to be possible in the laboratory;
+it only has to connect the same two states, because a state function does not care how the change was made.
 
 \begin{derivbox}{Reaction enthalpy from formation enthalpies}
 \begin{enumerate}
@@ -833,6 +1935,10 @@ detour starts and ends at the same states as the real reaction, so it has the sa
 \]
 \end{keybox}
 
+\inwords{Add up the heights of the products above their elements, subtract the heights of the reactants, and
+count each substance as many times as its coefficient says. The difference in height is the reaction
+enthalpy.}
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{thermo_reaction_enthalpy_routed}
@@ -843,13 +1949,35 @@ detour starts and ends at the same states as the real reaction, so it has the sa
 \textbf{Question.} Use Table~\ref{tab:thermo-formation} to find \(\Delta_\mathrm{r}H^\circ\) for
 \(\mathrm{CH_4(g) + 2O_2(g) \to CO_2(g) + 2H_2O(l)}\).
 
-\textbf{Solution.}
+\textbf{What we know.} \(\Delta_\mathrm{f}H^\circ\): \(\mathrm{CH_4(g)}\) \(-74.8\), \(\mathrm{CO_2(g)}\)
+\(-393.5\), \(\mathrm{H_2O(l)}\) \(-285.8\), \(\mathrm{O_2(g)}\) \(0\) (an element in its reference state).
+
+\textbf{What we want.} \(\Delta_\mathrm{r}H^\circ\) per mole of methane burned.
+
+\textbf{Plan.} Products minus reactants, each multiplied by its coefficient.
+
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+Side & Substance & \(\nu\) & \(\nu\,\Delta_\mathrm{f}H^\circ/\mathrm{kJ}\)\\
+\hline
+products & \(\mathrm{CO_2(g)}\) & 1 & \(-393.5\)\\
+ & \(\mathrm{H_2O(l)}\) & 2 & \(-571.6\)\\
+reactants & \(\mathrm{CH_4(g)}\) & 1 & \(-74.8\)\\
+ & \(\mathrm{O_2(g)}\) & 2 & \(0\)\\
+\end{tabular}
+\end{center}
+
+\textbf{Solve.}
 \[
 \Delta_\mathrm{r}H^\circ = [(-393.5) + 2(-285.8)] - [(-74.8) + 2(0)] = -965.1 + 74.8 = -890.3\ \mathrm{kJ\,mol^{-1}}.
 \]
 Each \(\Delta_\mathrm{f}H^\circ\) is multiplied by its coefficient (two moles of water), and oxygen, an element in
 its reference state, contributes zero. This is the standard enthalpy of combustion of methane, the heat released
 by natural gas.
+
+\textbf{Check.} Burning a fuel must be strongly exothermic, and it is. On the ladder of
+Figure~\ref{fig:thermo-reaction-enthalpy-routed}, the products sit \(965.1\ \mathrm{kJ}\) below the elements and
+methane only \(74.8\ \mathrm{kJ}\) below them, so the fall from methane to products is the difference.
 \end{exbox}
 
 \begin{misconception}
@@ -859,21 +1987,47 @@ enthalpies, below, it is the other way round, because bond enthalpies measure bo
 formed.)
 \end{misconception}
 
+The method is exact, within the accuracy of the table, but it needs a \(\Delta_\mathrm{f}H^\circ\) for every
+substance. For a compound nobody has measured, or for a quick feel of \emph{why} a reaction releases heat, we
+turn to the bonds themselves.
+
 \subsection{Bond enthalpies and reaction enthalpy}\label{sec:thermo-bond-enthalpies-reaction}
 
-When formation data are not available, a reaction enthalpy can be estimated from bonds. \chref{ch:bonding}
-defined the \textbf{bond enthalpy} as the enthalpy needed to break one mole of a given bond in the gas phase,
-and showed that a polyatomic molecule's bonds of one kind are described by a \textbf{mean bond enthalpy},
-averaged over many compounds (Table~\ref{tab:thermo-bond-enthalpies}).
+Class 10 described a covalent bond as a shared pair of electrons holding two atoms together. A chemical
+reaction rearranges which atoms are bonded to which, so its energy change should be the energy of the old bonds
+broken against the energy of the new bonds made. When formation data are not available, a reaction enthalpy
+can be estimated in exactly this way. \chref{ch:bonding} defined the \textbf{bond enthalpy} as the enthalpy
+needed to break one mole of a given bond in the gas phase, and showed that a polyatomic molecule's bonds of one
+kind are described by a \textbf{mean bond enthalpy}, averaged over many compounds
+(Table~\ref{tab:thermo-bond-enthalpies}). In water, for example, the first O--H bond needs
+\(502\ \mathrm{kJ\,mol^{-1}}\) and the second \(427\); the table gives their mean, \(464.5\).
 
 Think of a gas-phase reaction as two steps: break every bond in the reactants, making separate atoms (costing
-the sum of their bond enthalpies), then form every bond in the products (releasing the sum of theirs). So:
+the sum of their bond enthalpies), then form every bond in the products (releasing the sum of theirs). Draw it as
+a ladder (Figure~\ref{fig:thermo-bond-ladder-hcl}): the separate atoms are the top rung, every bond enthalpy is
+measured \emph{downwards} from that rung, and the reaction enthalpy is the difference between how far we climbed
+and how far we fell. So:
 
 \begin{keybox}{Reaction enthalpy from bond enthalpies (gases only)}
 \[
 \Delta_\mathrm{r}H^\circ \approx \sum (\text{bond enthalpies of bonds broken}) - \sum (\text{bond enthalpies of bonds formed})
 \]
 \end{keybox}
+
+\inwords{Pay to break every bond in the reactants; get paid back for every bond in the products. If the new
+bonds are, in total, stronger than the old ones, you are paid more than you spent, and the reaction is
+exothermic.}
+
+This is why the order is ``reactants minus products'' here but ``products minus reactants'' for formation
+enthalpies. A formation enthalpy measures a compound's height above the elements (bottom rung); a bond
+enthalpy measures how far a molecule lies \emph{below} its separate atoms (top rung). Measuring from the top
+reverses the sign, and so reverses the order of subtraction.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_bond_ladder_hcl}
+\figcaption{fig:thermo-bond-ladder-hcl}{A bond-enthalpy ladder for $\mathrm{H_2(g)+Cl_2(g)\to 2HCl(g)}$, drawn to scale. Breaking the Cl--Cl and H--H bonds climbs 678\,kJ to separate atoms (blue); forming two H--Cl bonds falls 862\,kJ (red). The net change (orange) is $-184$\,kJ: the reaction is exothermic because the two bonds made are stronger, in total, than the two broken.}
+\end{figure}
 
 \begin{tablebox}{Mean bond enthalpies at 298 K}
 \centering
@@ -888,23 +2042,70 @@ N\(\equiv\)N & \(946\) & Cl--Cl & \(242\) & H--Cl & \(431\)\\
 \label{tab:thermo-bond-enthalpies}
 \end{tablebox}
 
+\begin{exbox}{Hydrogen chloride from bond enthalpies}\label{ex:thermo-bond-hcl}
+\textbf{Question.} Estimate \(\Delta_\mathrm{r}H^\circ\) for \(\mathrm{H_2(g) + Cl_2(g) \to 2HCl(g)}\) from
+Table~\ref{tab:thermo-bond-enthalpies}, and compare with the value from Table~\ref{tab:thermo-formation}.
+
+\textbf{What we know.} H--H \(436\), Cl--Cl \(242\), H--Cl \(431\ \mathrm{kJ\,mol^{-1}}\);
+\(\Delta_\mathrm{f}H^\circ(\mathrm{HCl, g}) = -92.3\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{What we want.} \(\Delta_\mathrm{r}H^\circ\) for the equation as written (two moles of HCl).
+
+\textbf{Plan.} Count bonds broken and formed; broken minus formed.
+
+\textbf{Solve.} Broken: one H--H and one Cl--Cl, \(436 + 242 = 678\ \mathrm{kJ}\). Formed: two H--Cl,
+\(2 \times 431 = 862\ \mathrm{kJ}\). So \(\Delta_\mathrm{r}H^\circ \approx 678 - 862 = -184\ \mathrm{kJ\,mol^{-1}}\).
+From formation enthalpies, \(2(-92.3) = -184.6\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{Check.} The two agree closely because every molecule here is diatomic: its bond enthalpy is a measured
+value for that very molecule, not an average over many compounds. Figure~\ref{fig:thermo-bond-ladder-hcl} shows
+the climb and the fall.
+\end{exbox}
+
 \begin{exbox}{The enthalpy of hydrogenation of ethene from bond enthalpies}\label{ex:thermo-bond-ethene}
 \textbf{Question.} Estimate \(\Delta_\mathrm{r}H^\circ\) for
 \(\mathrm{CH_2{=}CH_2(g) + H_2(g) \to CH_3{-}CH_3(g)}\) from Table~\ref{tab:thermo-bond-enthalpies}.
 
-\textbf{Solution.} Only the bonds that change need counting: the four C--H bonds of ethene survive into
-ethane. Broken: one C\(=\)C and one H--H, \(614 + 436 = 1050\ \mathrm{kJ}\). Formed: one C--C and two new C--H,
-\(348 + 2(414) = 1176\ \mathrm{kJ}\). So \(\Delta_\mathrm{r}H^\circ \approx 1050 - 1176 = -126\ \mathrm{kJ\,mol^{-1}}\).
-The measured value is \(-137\ \mathrm{kJ\,mol^{-1}}\): good agreement for an estimate built from averages. The
-reaction is exothermic because a C\(=\)C double bond is weaker than two single bonds (its \(\pi\) part is weak),
-so trading it for a C--C and a C--H pays.
+\textbf{What we know.} Ethene has one C\(=\)C and four C--H bonds; ethane has one C--C and six C--H bonds.
+
+\textbf{Plan.} Only the bonds that change need counting: the four C--H bonds of ethene survive into ethane.
+
+\textbf{Solve.} Broken: one C\(=\)C and one H--H, \(614 + 436 = 1050\ \mathrm{kJ}\). Formed: one C--C and two new
+C--H, \(348 + 2(414) = 1176\ \mathrm{kJ}\). So \(\Delta_\mathrm{r}H^\circ \approx 1050 - 1176 = -126\
+\mathrm{kJ\,mol^{-1}}\).
+
+\textbf{Check.} The measured value is \(-137\ \mathrm{kJ\,mol^{-1}}\): good agreement for an estimate built from
+averages. The reaction is exothermic because a C\(=\)C double bond is weaker than two single bonds (its \(\pi\)
+part is weak), so trading it for a C--C and a C--H pays.
 \end{exbox}
 
 The method is an estimate, for three reasons: mean bond enthalpies are averages, and a C--H bond in one molecule
 is not exactly the same as in another; they apply to gases only, so a reaction involving liquids or solids also
-needs the enthalpies of vaporisation or sublimation; and they ignore extra stabilisation such as resonance.
+needs the enthalpies of vaporisation or sublimation; and they ignore extra stabilisation such as resonance
+(Section~\ref{sec:bond-resonance}), so a molecule like benzene is more stable than its bonds predict.
 Its strength is that it makes the energetics transparent: a reaction is exothermic when the bonds formed are,
 in total, stronger than the bonds broken.
+
+\begin{exbox}{Burning methane from bond enthalpies: where the method needs help}\label{ex:thermo-bond-methane}
+\textbf{Question.} Estimate \(\Delta_\mathrm{r}H^\circ\) for \(\mathrm{CH_4(g) + 2O_2(g) \to CO_2(g) +
+2H_2O(g)}\) from bond enthalpies. Then correct it to liquid water and compare with
+Example~\ref{ex:thermo-methane}.
+
+\textbf{What we know.} C--H \(414\), O\(=\)O \(498\), C\(=\)O (in \(\mathrm{CO_2}\)) \(799\), O--H \(464.5\);
+\(\Delta_\mathrm{vap}H(\mathrm{H_2O}) = 44.0\ \mathrm{kJ\,mol^{-1}}\) at \(298\ \mathrm{K}\).
+
+\textbf{Plan.} Every molecule is torn apart and rebuilt, so count all bonds. Then condense the two moles of
+steam.
+
+\textbf{Solve.} Broken: \(4(414) + 2(498) = 1656 + 996 = 2652\ \mathrm{kJ}\). Formed: \(2(799) + 4(464.5) =
+1598 + 1858 = 3456\ \mathrm{kJ}\). So \(\Delta_\mathrm{r}H^\circ \approx 2652 - 3456 = -804\ \mathrm{kJ\,mol^{-1}}\)
+with water vapour. Condensing two moles of steam releases \(2 \times 44.0 = 88\ \mathrm{kJ}\) more:
+\(-804 - 88 = -892\ \mathrm{kJ\,mol^{-1}}\) with liquid water.
+
+\textbf{Check.} Formation enthalpies give \(-802.3\) (vapour) and \(-890.3\) (liquid). The bond method works
+only for gases; forgetting the condensation step would have left an error of \(88\ \mathrm{kJ}\), ten times
+larger than the error of the averages themselves.
+\end{exbox}
 
 \begin{misconception}
 Bond \emph{breaking} is endothermic and bond \emph{forming} is exothermic, never the reverse. Students often
@@ -914,57 +2115,121 @@ Energy is released only when new bonds form. The energy ``stored in'' a fuel is 
 its products are stronger than the bonds in the fuel and oxygen.
 \end{misconception}
 
+Formation enthalpies and bond enthalpies are two members of a larger family. Each named enthalpy is the
+\(\Delta H\) of one particular kind of step, and the next subsection collects them, because cycles are built
+from exactly these steps.
+
 \subsection{The family of enthalpy changes}\label{sec:thermo-family-enthalpy-changes}
 
 Many named enthalpies are simply \(\Delta H\) for a particular kind of process, usually per mole of the substance
-named. Knowing them lets you assemble cycles.
+named. Knowing them lets you assemble cycles. For each one below, the defining equation says exactly which
+mole is meant; most errors with these quantities come from not writing it down.
 
-\begin{itemize}
-\tightlist
-\item
-  \textbf{Combustion} \(\Delta_\mathrm{c}H^\circ\): one mole of substance burned completely in oxygen
-  (carbon to \(\mathrm{CO_2(g)}\), hydrogen to \(\mathrm{H_2O(l)}\)). Always negative. The combustion of graphite
-  is also the formation of \(\mathrm{CO_2}\), so \(\Delta_\mathrm{c}H^\circ(\mathrm{C}) =
-  \Delta_\mathrm{f}H^\circ(\mathrm{CO_2})\).
-\item
-  \textbf{Atomisation} \(\Delta_\mathrm{a}H^\circ\): a substance broken completely into gaseous atoms. Always note
-  per mole of what: NCERT quotes it per mole of the substance, so for \(\mathrm{H_2(g) \to 2H(g)}\) it equals the H--H
-  bond enthalpy, about \(436\ \mathrm{kJ}\) per mole of \(\mathrm{H_2}\), which is \(218\ \mathrm{kJ}\) per mole of H atoms formed. For a solid
-  element such as carbon, atomisation is the same as sublimation to gaseous atoms.
-\item
-  \textbf{Phase changes}: fusion \(\Delta_\mathrm{fus}H\) (solid \(\to\) liquid), vaporisation
-  \(\Delta_\mathrm{vap}H\) (liquid \(\to\) gas), sublimation \(\Delta_\mathrm{sub}H\) (solid \(\to\) gas). Each is
-  positive, because intermolecular attractions must be overcome; and, by Hess's law,
-  \(\Delta_\mathrm{sub}H = \Delta_\mathrm{fus}H + \Delta_\mathrm{vap}H\) at the same temperature.
-\item
-  \textbf{Ionisation enthalpy} and \textbf{electron-gain enthalpy}: forming gaseous ions from gaseous atoms
-  (\chref{ch:periodic}).
-\item
-  \textbf{Lattice enthalpy} \(\Delta_\mathrm{lattice}H^\circ\): following NCERT, the enthalpy needed to separate
-  one mole of an ionic solid into its gaseous ions, so it is positive (\(+788\ \mathrm{kJ\,mol^{-1}}\) for NaCl).
-  \chref{ch:bonding} also uses the opposite direction (forming the solid, \(-788\)) in the Born--Haber cycle;
-  always check which direction is meant. The Born--Haber cycle is itself a Hess's-law cycle.
-\item
-  \textbf{Enthalpy of solution} \(\Delta_\mathrm{sol}H\) (one mole of solute dissolved in a large amount of solvent)
-  and \textbf{of hydration} \(\Delta_\mathrm{hyd}H\) (one mole of gaseous ions surrounded by water). Dissolving an
-  ionic solid can be pictured as breaking up the lattice and then hydrating the ions, so
-  \(\Delta_\mathrm{sol}H = \Delta_\mathrm{lattice}H + \Delta_\mathrm{hyd}H\): a contest between an endothermic and
-  an exothermic step. For NaCl the two nearly cancel (\(+788\) and \(-784\)), and \(\Delta_\mathrm{sol}H\) is only
-  \(+4\ \mathrm{kJ\,mol^{-1}}\).
-\item
-  \textbf{Neutralisation} \(\Delta_\mathrm{neut}H\): one mole of water formed from an acid and a base in dilute
-  solution. For any strong acid with any strong base it is about \(-57.1\ \mathrm{kJ\,mol^{-1}}\), because the
-  reaction is always the same, \(\mathrm{H^+(aq) + OH^-(aq) \to H_2O(l)}\) (the other ions are spectators). With
-  a weak acid or base the value is less negative, because some energy is first spent ionising it.
-\end{itemize}
+\subsubsection{Combustion}\label{sec:thermo-family-combustion}
+\textbf{Combustion} \(\Delta_\mathrm{c}H^\circ\): one mole of substance burned completely in oxygen (carbon to
+\(\mathrm{CO_2(g)}\), hydrogen to \(\mathrm{H_2O(l)}\)). Always negative. For ethanol,
+\[
+\mathrm{C_2H_5OH(l) + 3O_2(g) \to 2CO_2(g) + 3H_2O(l)},
+\]
+and from Table~\ref{tab:thermo-formation}, products minus reactants,
+\[
+\Delta_\mathrm{c}H^\circ = 2(-393.5) + 3(-285.8) - (-277.7) = -1366.7\ \mathrm{kJ\,mol^{-1}}.
+\]
+The combustion of graphite is also the formation of \(\mathrm{CO_2}\), so \(\Delta_\mathrm{c}H^\circ(\mathrm{C})
+= \Delta_\mathrm{f}H^\circ(\mathrm{CO_2})\). Fuels are compared per gram, the \textbf{calorific value}: methane
+gives \(890.3/16.04 = 55.5\ \mathrm{kJ\,g^{-1}}\), ethanol \(1366.7/46.07 = 29.7\ \mathrm{kJ\,g^{-1}}\). Ethanol
+gives less because it is already partly oxidised: its oxygen atom has done some of the burning in advance.
+
+\subsubsection{Atomisation}\label{sec:thermo-family-atomisation}
+\textbf{Atomisation} \(\Delta_\mathrm{a}H^\circ\): a substance broken completely into gaseous atoms. Always note
+per mole of what: NCERT quotes it per mole of the substance, so for \(\mathrm{H_2(g) \to 2H(g)}\) it equals the H--H
+bond enthalpy, about \(436\ \mathrm{kJ}\) per mole of \(\mathrm{H_2}\), which is \(218\ \mathrm{kJ}\) per mole of H
+atoms formed. For methane, \(\mathrm{CH_4(g) \to C(g) + 4H(g)}\) breaks four C--H bonds, about \(4 \times 414 =
+1656\ \mathrm{kJ\,mol^{-1}}\); dividing an atomisation enthalpy by the number of equal bonds is exactly how a mean
+bond enthalpy is obtained. For a solid element such as carbon, atomisation is the same as sublimation to gaseous
+atoms.
+
+\subsubsection{Phase changes}\label{sec:thermo-family-phase}
+\textbf{Phase changes}: fusion \(\Delta_\mathrm{fus}H\) (solid \(\to\) liquid), vaporisation
+\(\Delta_\mathrm{vap}H\) (liquid \(\to\) gas), sublimation \(\Delta_\mathrm{sub}H\) (solid \(\to\) gas). For water,
+\begin{align*}
+\mathrm{H_2O(s) \to H_2O(l)}&\qquad \Delta_\mathrm{fus}H = +6.01\ \mathrm{kJ\,mol^{-1}}\ \text{at } 273\ \mathrm{K},\\
+\mathrm{H_2O(l) \to H_2O(g)}&\qquad \Delta_\mathrm{vap}H = +40.7\ \mathrm{kJ\,mol^{-1}}\ \text{at } 373\ \mathrm{K}.
+\end{align*}
+Each is positive, because intermolecular attractions must be overcome; vaporisation costs far more than fusion
+because it separates the molecules completely, while melting only loosens them. By Hess's law,
+\(\Delta_\mathrm{sub}H = \Delta_\mathrm{fus}H + \Delta_\mathrm{vap}H\) at the same temperature: going straight from
+solid to gas ends in the same state as melting and then boiling. Sodium, \(\mathrm{Na(s) \to Na(g)}\),
+\(\Delta_\mathrm{sub}H = +108\ \mathrm{kJ\,mol^{-1}}\), is the first step of the Born--Haber cycle of
+\chref{ch:bonding}.
+
+\subsubsection{Ionisation and electron gain}\label{sec:thermo-family-ions}
+\textbf{Ionisation enthalpy} and \textbf{electron-gain enthalpy}: forming gaseous ions from gaseous atoms
+(\chref{ch:periodic}). For example \(\mathrm{Na(g) \to Na^+(g) + e^-}\), \(\Delta_\mathrm{i}H = +496\
+\mathrm{kJ\,mol^{-1}}\), and \(\mathrm{Cl(g) + e^- \to Cl^-(g)}\), \(\Delta_\mathrm{eg}H = -349\
+\mathrm{kJ\,mol^{-1}}\).
+
+\subsubsection{Lattice enthalpy}\label{sec:thermo-family-lattice}
+\textbf{Lattice enthalpy} \(\Delta_\mathrm{lattice}H^\circ\): following NCERT, the enthalpy needed to separate
+one mole of an ionic solid into its gaseous ions, \(\mathrm{NaCl(s) \to Na^+(g) + Cl^-(g)}\), so it is positive
+(\(+788\ \mathrm{kJ\,mol^{-1}}\) for NaCl). \chref{ch:bonding} also uses the opposite direction (forming the
+solid, \(-788\)) in the Born--Haber cycle; always check which direction is meant. The Born--Haber cycle is itself
+a Hess's-law cycle.
+
+\subsubsection{Solution and hydration}\label{sec:thermo-family-solution}
+\textbf{Enthalpy of solution} \(\Delta_\mathrm{sol}H\) (one mole of solute dissolved in a large amount of
+solvent) and \textbf{of hydration} \(\Delta_\mathrm{hyd}H\) (one mole of gaseous ions surrounded by water):
+\[
+\mathrm{NaCl(s) \to Na^+(aq) + Cl^-(aq)}\ \ (\Delta_\mathrm{sol}H), \qquad
+\mathrm{Na^+(g) + Cl^-(g) \to Na^+(aq) + Cl^-(aq)}\ \ (\Delta_\mathrm{hyd}H).
+\]
+Dissolving an ionic solid can be pictured as breaking up
+the lattice and then hydrating the ions, so \(\Delta_\mathrm{sol}H = \Delta_\mathrm{lattice}H +
+\Delta_\mathrm{hyd}H\): a contest between an endothermic and an exothermic step. For NaCl the two nearly cancel
+(\(+788\) and \(-784\)), and \(\Delta_\mathrm{sol}H\) is only \(+4\ \mathrm{kJ\,mol^{-1}}\). Small, highly charged
+ions attract water strongly and have very negative hydration enthalpies; when hydration wins clearly, the
+solution warms (anhydrous calcium chloride), and when the lattice wins, it cools (ammonium nitrate in a cold
+pack).
+
+\subsubsection{Neutralisation}\label{sec:thermo-family-neutralisation}
+\textbf{Neutralisation} \(\Delta_\mathrm{neut}H\): one mole of water formed from an acid and a base in dilute
+solution. For any strong acid with any strong base it is about \(-57.1\ \mathrm{kJ\,mol^{-1}}\), because the
+reaction is always the same, \(\mathrm{H^+(aq) + OH^-(aq) \to H_2O(l)}\) (the other ions are spectators). With
+a weak acid or base the value is less negative, because some energy is first spent ionising it. Class 10 called
+neutralisation exothermic; this is the number behind that word.
+
+\begin{misconception}
+``The atomisation enthalpy of hydrogen is \(218\ \mathrm{kJ\,mol^{-1}}\)'' and ``\ldots is
+\(436\ \mathrm{kJ\,mol^{-1}}\)'' are both right, per different moles: per mole of H atoms formed, or per mole of
+\(\mathrm{H_2}\) broken. The same trap waits in lattice enthalpy (separating or forming) and in combustion
+(per mole of fuel, or per mole of the equation with fractional coefficients cleared). Write the defining
+equation before using the number.
+\end{misconception}
+
+All the values so far are for \(298\ \mathrm{K}\). The last question of this part is how far they can be trusted
+at other temperatures.
 
 \subsection{\texorpdfstring{How $\Delta_\mathrm{r}H$ changes with temperature}{How Delta H changes with temperature}}\label{sec:thermo-kirchhoff}
 
-Tables give \(\Delta_\mathrm{r}H^\circ\) at \(298\ \mathrm{K}\); industrial reactions run hotter. Because \(H\) is a
-state function, the value at another temperature follows from a cycle: instead of reacting at \(T_2\), cool the
-reactants to \(T_1\), react there, and warm the products back to \(T_2\). The warming and cooling steps cost
-\(\sum C_p\,\Delta T\) for each side, so, with \(\Delta C_p = \sum C_p(\text{products}) - \sum C_p(\text{reactants})\)
-taken as constant:
+Tables give \(\Delta_\mathrm{r}H^\circ\) at \(298\ \mathrm{K}\); industrial reactions run hotter. The Haber process
+makes ammonia at about \(700\ \mathrm{K}\), a lime kiln runs above \(1100\ \mathrm{K}\). Do we need a new table for
+every temperature? No: because \(H\) is a state function, the value at another temperature follows from a cycle.
+
+\begin{derivbox}{Kirchhoff's equation from a cycle}
+\begin{enumerate}
+\tightlist
+\item We want \(\Delta_\mathrm{r}H(T_2)\), the reaction run at \(T_2\). Instead, take a detour with the same start
+  and end: cool the reactants from \(T_2\) to \(T_1\), react at \(T_1\), and warm the products from \(T_1\) back
+  to \(T_2\).
+\item Cooling the reactants: heat \(= \sum C_p(\text{reactants})\,(T_1 - T_2)\), using \(q_p = C_p\,\Delta T\) for
+  each substance (with its coefficient).
+\item Reacting at \(T_1\): \(\Delta_\mathrm{r}H(T_1)\), from the table.
+\item Warming the products: \(\sum C_p(\text{products})\,(T_2 - T_1)\).
+\item The detour and the direct route have the same \(\Delta H\). Adding steps 2--4, and writing
+  \(\Delta C_p = \sum C_p(\text{products}) - \sum C_p(\text{reactants})\) taken as constant:
+  \(\Delta_\mathrm{r}H(T_2) = \Delta_\mathrm{r}H(T_1) + \Delta C_p\,(T_2 - T_1)\).
+\end{enumerate}
+\end{derivbox}
 
 \begin{keybox}{Kirchhoff's equation}
 \[
@@ -972,16 +2237,51 @@ taken as constant:
 \]
 \end{keybox}
 
-For \(\mathrm{N_2(g) + 3H_2(g) \to 2NH_3(g)}\), with \(C_p\) of \(29.1\), \(28.8\) and \(35.1\
-\mathrm{J\,K^{-1}\,mol^{-1}}\), \(\Delta C_p = 2(35.1) - 29.1 - 3(28.8) = -45.3\ \mathrm{J\,K^{-1}\,mol^{-1}}\);
-raising the temperature by \(100\ \mathrm{K}\) changes \(\Delta_\mathrm{r}H\) by only \(-4.5\ \mathrm{kJ\,mol^{-1}}\),
-from \(-92.2\) to \(-96.7\). Reaction enthalpies change slowly with temperature, which is why \(298\ \mathrm{K}\)
-values serve well over a wide range.
+\inwords{If the products soak up more heat per kelvin than the reactants (\(\Delta C_p > 0\)), warming the
+reaction makes \(\Delta_\mathrm{r}H\) more positive; if they soak up less, more negative. The size of the change is
+\(\Delta C_p\) times the temperature change.}
+
+\begin{exbox}{Ammonia synthesis \texorpdfstring{$100\ \mathrm{K}$}{100 K} hotter}\label{ex:thermo-kirchhoff-ammonia}
+\textbf{Question.} For \(\mathrm{N_2(g) + 3H_2(g) \to 2NH_3(g)}\), \(\Delta_\mathrm{r}H^\circ = -92.2\
+\mathrm{kJ\,mol^{-1}}\) at \(298\ \mathrm{K}\). Molar heat capacities \(C_p\) of \(\mathrm{N_2}\), \(\mathrm{H_2}\) and
+\(\mathrm{NH_3}\) are \(29.1\), \(28.8\) and \(35.1\ \mathrm{J\,K^{-1}\,mol^{-1}}\). Estimate
+\(\Delta_\mathrm{r}H\) at \(398\ \mathrm{K}\).
+
+\textbf{Plan.} Find \(\Delta C_p\) with coefficients, convert J to kJ, apply Kirchhoff.
+
+\textbf{Solve.} \(\Delta C_p = 2(35.1) - 29.1 - 3(28.8) = -45.3\ \mathrm{J\,K^{-1}\,mol^{-1}}\); raising the
+temperature by \(100\ \mathrm{K}\) changes \(\Delta_\mathrm{r}H\) by only \(-45.3 \times 100 = -4530\ \mathrm{J}
+= -4.5\ \mathrm{kJ\,mol^{-1}}\), from \(-92.2\) to \(-96.7\).
+
+\textbf{Check.} Four moles of gas become two, so the products have the smaller total heat capacity and
+\(\Delta C_p < 0\); the reaction becomes slightly more exothermic when hot, as found.
+\end{exbox}
+
+Reaction enthalpies change slowly with temperature, which is why \(298\ \mathrm{K}\) values serve well over a
+wide range. The equation has two limits: \(\Delta C_p\) itself drifts with temperature, so over many hundreds
+of kelvin the estimate is only approximate; and the cycle fails if any substance changes phase between \(T_1\)
+and \(T_2\), unless the phase change is added as a step of its own.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \(\Delta_\mathrm{r}H^\circ\) for \(\mathrm{N_2(g) + 3H_2(g) \to 2NH_3(g)}\) is \(-92.2\
+  \mathrm{kJ\,mol^{-1}}\). What is \(\Delta_\mathrm{f}H^\circ(\mathrm{NH_3})\)? (\(-46.1\ \mathrm{kJ\,mol^{-1}}\):
+  formation is per \emph{one} mole of ammonia, so halve it.)
+\item Why is \(\Delta_\mathrm{f}H^\circ\) of \(\mathrm{O_2(g)}\) zero but that of \(\mathrm{O_3(g)}\) not? (Only the
+  reference state, the most stable form, is the zero; ozone lies above it.)
+\item Using bond enthalpies, is \(\mathrm{H_2(g) + Cl_2(g) \to 2HCl(g)}\) exothermic? (Yes: \(678\) broken,
+  \(862\) formed, \(\Delta H \approx -184\ \mathrm{kJ\,mol^{-1}}\).)
+\item Why is the enthalpy of neutralisation the same for HCl with NaOH as for \(\mathrm{HNO_3}\) with KOH? (Both
+  are the single reaction \(\mathrm{H^+(aq) + OH^-(aq) \to H_2O(l)}\); the other ions are spectators.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Hess's Law}\label{sec:thermo-part-hess-s-law}
 
 The detour through the elements used above is one example of a general rule. This part states it, shows why it
-must hold, and turns it into a method for finding enthalpies that no calorimeter can measure directly.
+must hold, and turns it into a method for finding enthalpies that no calorimeter can measure directly. Germain
+Hess found the rule by experiment in 1840, before the first law had been stated; we can now see that it could
+not have come out any other way.
 
 \subsection{The law and why it must be true}\label{sec:thermo-law-must-true}
 
@@ -991,12 +2291,40 @@ only on the initial and final states. If a reaction is the sum of several steps,
 sum of their \(\Delta H\) values.
 \end{keybox}
 
+\inwords{The heat of a reaction depends only on where it starts and where it ends, not on the route between.
+Add the steps, and you add their heats.}
+
+Picture enthalpy as height on a ladder (Figure~\ref{fig:thermo-hess-s-law}). Every substance, or mixture of
+substances in stated states, sits on its own rung. A reaction is a move from one rung to another, and its
+\(\Delta H\) is the difference in height. Whether you go down in one jump or stop at an intermediate rung on the
+way, the total drop between the top and bottom rungs is the same. The rungs are fixed because \(H\) is a state
+function: each state has one value of \(H\), whatever its history.
+
 This is not a new postulate: it is a direct consequence of \(H\) being a \textbf{state function}
 (Section~\ref{sec:thermo-state-functions-path}). Suppose it failed, and route 1 from A to B released more heat
 than route 2. Then we could go from A to B by route 1 and return by route 2 reversed, ending exactly where we
 began with heat left over, every cycle, for ever: a perpetual-motion machine, forbidden by the first law. Hess's
 law is conservation of energy wearing a chemist's coat. Practically, it lets us obtain \(\Delta H\) for reactions
 that cannot be measured directly (too slow, or giving side-products) by adding steps that can.
+
+\begin{derivbox}{Hess's law from the state function}
+\begin{enumerate}
+\tightlist
+\item Let the reaction take the system from state A (reactants) to state B (products). \(H\) is a state function,
+  so \(\Delta H = H_\mathrm{B} - H_\mathrm{A}\) by any route.
+\item Split the route at an intermediate state I: step 1 is A \(\to\) I, step 2 is I \(\to\) B.
+\item \(\Delta H_1 + \Delta H_2 = (H_\mathrm{I} - H_\mathrm{A}) + (H_\mathrm{B} - H_\mathrm{I}) = H_\mathrm{B} -
+  H_\mathrm{A}\): the unknown \(H_\mathrm{I}\) cancels.
+\item The same cancellation works for any number of intermediate states, so the sum of the steps' \(\Delta H\)
+  values always equals the direct \(\Delta H\).
+\end{enumerate}
+\end{derivbox}
+
+Step 3 is the heart of it: we never need to know any absolute enthalpy, because every intermediate value cancels.
+The law therefore holds for any state function: in the next part it will be used, unchanged, for entropy and for
+Gibbs energy. Its limits are those of the bookkeeping: every equation must refer to the same temperature, and the
+states (s, l, g, aq) must match where substances cancel; liquid water on one side does not cancel steam on the
+other.
 
 \begin{methodbox}{Using Hess's law}
 \begin{enumerate}
@@ -1011,6 +2339,9 @@ that cannot be measured directly (too slow, or giving side-products) by adding s
 \end{enumerate}
 \end{methodbox}
 
+Treat the given equations like algebraic equations: you may reverse them, multiply them, and add them, and
+whatever you do to an equation you do to its \(\Delta H\). With that rule the method is mechanical.
+
 \subsection{Worked examples}\label{sec:thermo-worked-example}
 
 \begin{exbox}{The enthalpy of formation of carbon monoxide}\label{ex:thermo-hess-co}
@@ -1019,7 +2350,12 @@ cannot be measured cleanly (burning carbon in limited oxygen always gives some \
 (1) \(\mathrm{C(graphite) + O_2(g) \to CO_2(g)}\), \(\Delta H_1 = -393.5\ \mathrm{kJ\,mol^{-1}}\);
 (2) \(\mathrm{CO(g) + \tfrac12 O_2(g) \to CO_2(g)}\), \(\Delta H_2 = -283.0\ \mathrm{kJ\,mol^{-1}}\).
 
-\textbf{Solution.} Graphite appears only in (1), on the left as required: keep (1). CO must be a product, but it is
+\textbf{What we want.} \(\Delta H\) for the target, \(\mathrm{C(graphite) + \tfrac12 O_2(g) \to CO(g)}\).
+
+\textbf{Plan.} Graphite appears only in (1); CO appears only in (2). Arrange each so that substance is on the
+correct side.
+
+\textbf{Solve.} Graphite appears only in (1), on the left as required: keep (1). CO must be a product, but it is
 a reactant in (2): reverse (2), giving \(\mathrm{CO_2(g) \to CO(g) + \tfrac12 O_2(g)}\), \(+283.0\). Adding,
 \(\mathrm{CO_2}\) cancels and \(\tfrac12\mathrm{O_2}\) is left on the left:
 \[
@@ -1027,6 +2363,10 @@ a reactant in (2): reverse (2), giving \(\mathrm{CO_2(g) \to CO(g) + \tfrac12 O_
 \]
 This is \(\Delta_\mathrm{f}H^\circ(\mathrm{CO})\): a value no experiment measures directly, recovered exactly from
 two that can be measured (Figure~\ref{fig:thermo-hess-s-law}).
+
+\textbf{Check.} Adding the arranged equations: \(\mathrm{C + O_2 + CO_2 \to CO_2 + CO + \tfrac12 O_2}\); cancelling
+\(\mathrm{CO_2}\) and \(\tfrac12\mathrm{O_2}\) leaves the target. The value agrees with
+Table~\ref{tab:thermo-formation}.
 \end{exbox}
 
 \begin{figure}[htbp]
@@ -1040,11 +2380,43 @@ two that can be measured (Figure~\ref{fig:thermo-hess-s-law}).
 cleanly: \(\Delta_\mathrm{c}H^\circ\) of \(\mathrm{C(graphite)}\), \(\mathrm{H_2(g)}\) and \(\mathrm{CH_4(g)}\) are
 \(-393.5\), \(-285.8\) and \(-890.3\ \mathrm{kJ\,mol^{-1}}\). Find \(\Delta_\mathrm{f}H^\circ(\mathrm{CH_4})\).
 
-\textbf{Solution.} Target: \(\mathrm{C(graphite) + 2H_2(g) \to CH_4(g)}\). Take the combustion of C once, the
-combustion of \(\mathrm{H_2}\) twice, and the combustion of \(\mathrm{CH_4}\) reversed:
-\(\Delta_\mathrm{f}H^\circ = -393.5 + 2(-285.8) - (-890.3) = -74.8\ \mathrm{kJ\,mol^{-1}}\). The \(\mathrm{CO_2}\), water
-and oxygen all cancel. In general, for a compound burned to the same products as its elements,
+\textbf{Plan.} Target: \(\mathrm{C(graphite) + 2H_2(g) \to CH_4(g)}\). Carbon and hydrogen must be reactants, so
+keep their combustions (hydrogen twice, because the target has \(\mathrm{2H_2}\)); methane must be a product, so
+reverse its combustion.
+
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+Arranged equation & \(\Delta H/\mathrm{kJ\,mol^{-1}}\)\\
+\hline
+\(\mathrm{C(graphite) + O_2(g) \to CO_2(g)}\) & \(-393.5\)\\
+\(\mathrm{2H_2(g) + O_2(g) \to 2H_2O(l)}\) & \(2(-285.8) = -571.6\)\\
+\(\mathrm{CO_2(g) + 2H_2O(l) \to CH_4(g) + 2O_2(g)}\) & \(+890.3\)\\
+\hline
+\(\mathrm{C(graphite) + 2H_2(g) \to CH_4(g)}\) & \(-74.8\)\\
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} \(\Delta_\mathrm{f}H^\circ = -393.5 + 2(-285.8) - (-890.3) = -74.8\ \mathrm{kJ\,mol^{-1}}\). The
+\(\mathrm{CO_2}\), water and oxygen all cancel. In general, for a compound burned to the same products as its
+elements,
 \(\Delta_\mathrm{f}H^\circ = \sum\Delta_\mathrm{c}H^\circ(\text{elements}) - \Delta_\mathrm{c}H^\circ(\text{compound})\).
+
+\textbf{Check.} Two moles of \(\mathrm{O_2}\) on the left (one plus one) cancel the two on the right; the answer
+matches Table~\ref{tab:thermo-formation}.
+\end{exbox}
+
+\begin{exbox}{Graphite to diamond}\label{ex:thermo-hess-diamond}
+\textbf{Question.} \(\Delta_\mathrm{c}H^\circ\) is \(-393.5\ \mathrm{kJ\,mol^{-1}}\) for graphite and
+\(-395.4\ \mathrm{kJ\,mol^{-1}}\) for diamond. Find \(\Delta H\) for \(\mathrm{C(graphite) \to C(diamond)}\).
+
+\textbf{Plan.} Both burn to the same \(\mathrm{CO_2(g)}\). Keep the graphite combustion; reverse the diamond one.
+
+\textbf{Solve.} \(\Delta H = -393.5 - (-395.4) = +1.9\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{Check.} Diamond releases more heat on burning, so it starts higher on the ladder: turning graphite into
+diamond must cost energy, and \(+1.9\) is the \(\Delta_\mathrm{f}H^\circ(\text{diamond})\) of
+Table~\ref{tab:thermo-formation}. Such a conversion is far too slow to measure directly; Hess's law finds its
+enthalpy from two fast reactions.
 \end{exbox}
 
 \begin{misconception}
@@ -1053,20 +2425,44 @@ reversed, its sign must change. Forgetting either step, usually the doubling, is
 Write each arranged equation with its adjusted \(\Delta H\) beside it before adding anything.
 \end{misconception}
 
+Hess's law, formation enthalpies and bond enthalpies together let us find \(\Delta H\) for almost any reaction.
+But knowing \(\Delta H\) does not tell us whether a reaction will happen. That needs a new idea.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does Hess's law follow from the first law? (If two routes between the same states gave different
+  heats, a cycle out by one and back by the other would create energy.)
+\item An equation is reversed and multiplied by 3. What happens to its \(\Delta H\)? (Its sign changes and it is
+  multiplied by 3.)
+\item Can the steps in a Hess's-law cycle be reactions that never actually happen? (Yes: only the start and end
+  states matter, as in decomposing a compound to its elements on paper.)
+\item Why does \(\mathrm{H_2O(l)}\) on one side not cancel \(\mathrm{H_2O(g)}\) on the other? (They are different
+  states with different enthalpies, \(44.0\ \mathrm{kJ\,mol^{-1}}\) apart at \(298\ \mathrm{K}\).)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Entropy and the Second Law}\label{sec:thermo-part-entropy-second-law}
 
 The first law is an accountant: it balances the books but forbids nothing. It is perfectly happy for heat to flow
 from cold to hot, for mixed gases to unmix, for a rusted nail to un-rust; none of these ever happens. Something
 beyond energy conservation decides the \emph{direction} of natural change, and finding that something is the
-deepest business of this chapter.
+deepest business of this chapter. The answer turns out to need no new force and no new kind of energy, only
+careful counting.
 
 \subsection{Spontaneity: the question thermodynamics answers}\label{sec:thermo-spontaneity-question-thermodynamics}
+
+Everyday experience is full of changes that go one way only. A drop of ink spreads through a glass of water and
+never gathers itself back into a drop; a hot cup of tea cools to room temperature and never warms itself up
+again. We need a word for ``goes by itself'', and then a reason.
 
 \begin{defbox}{Spontaneous process}
 A \textbf{spontaneous} process is one that, once started, proceeds by itself without continuous help from
 outside. Its reverse is non-spontaneous: it can be made to happen only by continually doing work on the system
 (a refrigerator pumps heat from cold to hot, but only while it is plugged in).
 \end{defbox}
+
+\inwords{Spontaneous means ``would go on its own if nothing stopped it''. It does not mean fast, and it does not
+mean the change has already started.}
 
 Heat flows from hot to cold; gases mix; iron rusts; a ball rolls downhill and stops
 (Figure~\ref{fig:thermo-spontaneous-processes-have}). ``Spontaneous'' says nothing about \emph{speed}: diamond
@@ -1085,18 +2481,55 @@ exothermic. But the gases in the middle panel mix with no change in energy at al
 ice melts spontaneously above \(273\ \mathrm{K}\) while \emph{absorbing} heat, and ammonium nitrate dissolves while
 cooling its solution. A fall in enthalpy is neither necessary nor sufficient. A second principle is needed.
 
+Look closely at the ball, too. Its energy is not destroyed when it stops: it has become heat, the random jiggling
+of the atoms of the ball, the ground and the air. The total energy is the same before and after, as the first law
+insists. What has changed is how the energy is \emph{spread}: at the start it was concentrated in the ordered
+motion of one ball; at the end it is shared out among countless atoms. The reverse, a ball at rest suddenly
+leaping up because the atoms beneath it all happened to push upwards together, breaks no law of energy. It
+simply never happens. ``Energy falls'' is really ``energy spreads out'', and the next subsection makes that idea
+precise.
+
+\begin{misconception}
+``A spontaneous reaction happens quickly'' confuses two different questions. Spontaneity is about direction;
+speed is about the path. Petrol and air are spontaneous partners, yet a tank of petrol sits safely for months:
+the reaction needs a spark to begin. Conversely, some fast changes, such as an explosion set off by a detonator,
+are fast because they are spontaneous \emph{and} have an easy path.
+\end{misconception}
+
 \subsection{Entropy as a measure of dispersal}\label{sec:thermo-entropy-measure-dispersal}
 
 Look again at the gases. Nothing pushes them to mix. They mix because there are vastly more ways of being mixed
 than of being separated, and molecules in random motion end up, overwhelmingly, in the arrangements that are most
-numerous.
+numerous. To see how ``vastly'', we count.
+
+\begin{methodbox}{Maths toolkit: counting arrangements}
+\begin{enumerate}
+\tightlist
+\item If each of \(N\) particles independently has 2 choices (left or right), the number of arrangements is
+  \(2 \times 2 \times \cdots = 2^N\): \(16\) for \(4\) particles, \(1024\) for \(10\).
+\item The number of those arrangements with exactly \(k\) particles on the left is read from Pascal's triangle,
+  in which each entry is the sum of the two above it:
+  \begin{center}
+  \(1\)\\ \(1\quad 1\)\\ \(1\quad 2\quad 1\)\\ \(1\quad 3\quad 3\quad 1\)\\ \(1\quad 4\quad 6\quad 4\quad 1\)
+  \end{center}
+  The row for \(4\) particles, \(1, 4, 6, 4, 1\), gives the number of ways of having \(4, 3, 2, 1, 0\) on the
+  left; the row adds up to \(2^4 = 16\).
+\item The probability of one particular split is its number of ways divided by the total: \(6/16\) for
+  \(2\!:\!2\), \(1/16\) for all on the left.
+\end{enumerate}
+\end{methodbox}
 
 You can see this by counting. Put four labelled particles in a box divided into two halves; each particle is free
 to be on the left or the right, giving \(2^4 = 16\) equally likely arrangements (\textbf{microstates}). Sort them
 by \emph{how many} are on the left (each such description is a \textbf{macrostate}): ``all four left'' can be
 achieved in only one way, ``three left'' in four ways, and the even \(2\!:\!2\) split in six
 (Figure~\ref{fig:thermo-matter-spreads-out}). The spread-out macrostate is favoured not by any force but by
-sheer counting. With \(100\) particles, the chance that all are found in the left half is \((\tfrac12)^{100}
+sheer counting.
+
+Now watch what happens as the number of particles grows. With \(10\) particles there are \(1024\)
+arrangements; the even \(5\!:\!5\) split can be made in \(252\) of them, and the splits from \(6\!:\!4\) to
+\(4\!:\!6\) in \(210 + 252 + 210 = 672\), about two-thirds of all; ``all ten on the left'' in only one, a chance
+of \(1\) in \(1024\). With \(100\) particles, the chance that all are found in the left half is \((\tfrac12)^{100}
 \approx 10^{-30}\); with a mole (\(6\times10^{23}\)) it is so small that ``more ways'' becomes ``certain''. A gas
 fills its container because the alternative is astronomically improbable, not because it is forbidden.
 
@@ -1106,6 +2539,60 @@ fills its container because the alternative is astronomically improbable, not be
 \figcaption{fig:thermo-matter-spreads-out}{Why matter spreads out. The 16 equally likely arrangements of four particles between two halves, sorted by how many sit on the left: the even $2\!:\!2$ split can be made in $W=6$ ways, the all-on-one-side cases in only $W=1$. Entropy, $S = k_\mathrm{B}\ln W$, counts these arrangements; for a mole of particles the even spread is a certainty.}
 \end{figure}
 
+Energy, too, spreads out, and it can be counted the same way. Picture a tiny crystal whose atoms can each hold
+whole packets (\emph{quanta}) of vibrational energy. The number of ways of sharing a given number of quanta among
+the atoms grows rapidly with both, and heat flows in whichever direction makes that number larger.
+
+\begin{exbox}{Why heat flows from hot to cold: counting quanta}\label{ex:thermo-quanta}
+\textbf{Question.} Two tiny blocks, A and B, each have \(3\) atoms that can hold quanta of energy. Between them
+they share \(6\) quanta. Block A starts with all \(6\) (``hot'') and B with none (``cold''). Count the ways for
+each possible sharing, and explain why energy flows from A to B.
+
+\textbf{What we know.} Three atoms can hold \(0\) quanta in \(1\) way, \(1\) quantum in \(3\) ways (any one atom
+has it), \(2\) quanta in \(6\) ways (both on one atom: \(3\) ways; on two different atoms: \(3\) ways). Listing in
+the same way gives \(10, 15, 21, 28\) ways for \(3, 4, 5, 6\) quanta.
+
+\textbf{Plan.} For each split (A has \(q\), B has \(6 - q\)), the total number of ways is (ways for A) \(\times\)
+(ways for B), because any arrangement of A can go with any arrangement of B.
+
+\begin{center}
+\begin{tabular}{@{}lccccccc@{}}
+Quanta in A, B & 6, 0 & 5, 1 & 4, 2 & 3, 3 & 2, 4 & 1, 5 & 0, 6\\
+\hline
+Ways for A & 28 & 21 & 15 & 10 & 6 & 3 & 1\\
+Ways for B & 1 & 3 & 6 & 10 & 15 & 21 & 28\\
+Total \(W\) & 28 & 63 & 90 & \textbf{100} & 90 & 63 & 28\\
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} The starting split (\(6, 0\)) has \(28\) ways out of a total of \(462\); the even split
+(\(3, 3\)) has \(100\), the most of any. As the atoms jostle and pass quanta at random, the blocks drift towards
+the splits with most ways: energy flows from A to B until it is shared about equally. Nothing pushes it; the
+shared states simply outnumber the unshared ones.
+
+\textbf{Check.} The totals add to \(28 + 63 + 90 + 100 + 90 + 63 + 28 = 462\), the number of ways of putting
+\(6\) quanta among \(6\) atoms. With real blocks of \(10^{23}\) atoms the peak becomes so sharp that the flow from
+hot to cold is certain.
+\end{exbox}
+
+We now need a quantity that measures ``number of ways''. The number \(W\) itself is unmanageable (for a mole of gas
+\(W\) is a number with roughly \(10^{25}\) digits), and it has the wrong behaviour: put two systems side by side
+and their numbers of ways \emph{multiply}, \(W = W_1 W_2\), whereas a property like energy or mass simply
+\emph{adds}. The function that turns multiplying into adding is the logarithm.
+
+\begin{methodbox}{Maths toolkit: the logarithm turns products into sums}
+The natural logarithm was met as an area in Section~\ref{sec:thermo-pressure-volume-work}. Two more facts are
+needed here.
+\begin{enumerate}
+\tightlist
+\item \(\ln x\) is the power to which the number \(e = 2.718\ldots\) must be raised to give \(x\): \(\ln x = y\)
+  means \(e^y = x\). The calculator's \(\ln\) key finds it and the \(e^x\) key undoes it; \(\ln 10 = 2.303\).
+\item Products become sums: \(\ln(ab) = \ln a + \ln b\). Ratios become differences: \(\ln(a/b) = \ln a - \ln b\).
+  Powers come down in front: \(\ln(a^n) = n\ln a\). The first rule is the reason the logarithm appears in
+  entropy.
+\end{enumerate}
+\end{methodbox}
+
 \begin{defbox}{Entropy}
 \textbf{Entropy} \(S\) is a measure of the number of microscopic ways \(W\) in which a system's energy and matter
 can be arranged while it remains in the same macroscopic state. Boltzmann's equation makes this exact:
@@ -1114,10 +2601,26 @@ Boltzmann constant. More accessible arrangements means higher entropy. Entropy i
 extensive; molar entropies are in \(\mathrm{J\,K^{-1}\,mol^{-1}}\).
 \end{defbox}
 
-Energy, too, spreads out. A crystal's energy can be shared among its atoms' vibrations in a certain number of
-ways; warm it, and there are more quanta of energy to share and more ways to share them. Heat flowing from a hot
-body to a cold one increases the total number of arrangements, which is why it happens. The qualitative rules
-follow from counting:
+\inwords{Count the ways the particles and their energy can be arranged without changing anything you could
+measure from outside. Entropy is that count, taken through a logarithm so that it adds up like any other
+amount of stuff.}
+
+With the logarithm, two systems side by side have \(S = k_\mathrm{B}\ln(W_1W_2) = k_\mathrm{B}\ln W_1 +
+k_\mathrm{B}\ln W_2 = S_1 + S_2\): entropy adds, as an extensive property must. The tiny constant
+\(k_\mathrm{B}\) converts a pure count into the units of heat divided by temperature; for the six ways of the
+\(2\!:\!2\) split, \(S = k_\mathrm{B}\ln 6 = 2.47\times10^{-23}\ \mathrm{J\,K^{-1}}\), a minute amount, because
+four particles are a minute system.
+
+Counting gives a real, measurable number when applied to a mole. Let one mole of an ideal gas expand into twice
+its volume. Each molecule now has twice as many places to be, so \(W\) is multiplied by \(2\) for every molecule,
+by \(2^{N_\mathrm{A}}\) in all. The entropy rises by
+\[
+\Delta S = k_\mathrm{B}\ln 2^{N_\mathrm{A}} = N_\mathrm{A}k_\mathrm{B}\ln 2 = R\ln 2 = 5.76\ \mathrm{J\,K^{-1}\,mol^{-1}},
+\]
+using \(\ln(a^n) = n\ln a\) and \(N_\mathrm{A}k_\mathrm{B} = R\). The next subsection obtains exactly this value
+from measurements of heat, with no counting at all.
+
+The qualitative rules follow from counting:
 
 \begin{itemize}
 \tightlist
@@ -1144,6 +2647,10 @@ salts dissolve the water molecules become locked into ordered shells around smal
 energy, not on tidiness.
 \end{misconception}
 
+The counting picture has its own limit: \(S = k_\mathrm{B}\ln W\) assumes every microstate is equally likely,
+which holds for a system left alone at equilibrium. It is a way of understanding entropy, not a practical way of
+measuring it; for a beaker of reagents nobody can count \(W\).
+
 \subsection{\texorpdfstring{Measuring entropy change: $\Delta S = q_\mathrm{rev}/T$}{Measuring entropy change: Delta S = qrev/T}}\label{sec:thermo-entropy-qrev}
 
 Counting microstates is not practical for a beaker of reagents. Thermodynamics measures entropy change through
@@ -1165,7 +2672,22 @@ For a process that does not happen reversibly, find a reversible path between th
 \(\Delta S\) along it: \(S\) is a state function, so the answer applies to the real process too.
 \end{keybox}
 
-Three common cases follow.
+\inwords{Entropy gained equals heat taken in (gently, reversibly) divided by the temperature at which it is taken
+in. A joule of heat is worth more entropy to a cold object than to a hot one.}
+
+The equation is stated, not derived: it is the thermodynamic definition of entropy change, chosen so that it
+agrees with the counting picture. The agreement is tested below, where it reproduces \(R\ln 2\) for a gas that
+doubles its volume. Three common cases follow; the third needs one more piece of mathematics.
+
+\begin{methodbox}{Maths toolkit: adding up many small steps of \texorpdfstring{$\Delta T/T$}{dT/T}}
+When the temperature changes during heating, \(T\) in \(q_\mathrm{rev}/T\) does not stay fixed. Split the heating
+into many small steps, each so small that \(T\) is nearly constant within it, and add the pieces \(\Delta T/T\).
+For example, from \(300\) to \(600\ \mathrm{K}\) in \(100\) steps of \(3\ \mathrm{K}\), the sum
+\(3/300 + 3/303 + 3/306 + \cdots\) comes to \(0.696\); with smaller and smaller steps it settles at
+\(0.693 = \ln 2 = \ln(600/300)\). In general (stated without proof, because the proof needs calculus) the sum of
+\(\Delta T/T\) from \(T_1\) to \(T_2\) is \(\ln(T_2/T_1)\); the same is true for \(\Delta V/V\) and \(\Delta p/p\).
+Written with the calculus symbol, \(\int_{T_1}^{T_2}\mathrm{d}T/T = \ln(T_2/T_1)\).
+\end{methodbox}
 
 \begin{derivbox}{Entropy changes for three standard processes}
 \begin{enumerate}
@@ -1185,6 +2707,11 @@ Three common cases follow.
 \end{enumerate}
 \end{derivbox}
 
+Case 2 is the test promised above. For one mole doubling its volume, \(\Delta S = (1)(8.314)\ln 2 =
+5.76\ \mathrm{J\,K^{-1}\,mol^{-1}}\), exactly the value obtained by counting molecules' positions. Two very
+different routes, one through heat and one through counting, give the same number: that is the evidence that
+the thermodynamic and the statistical entropy are the same quantity.
+
 \begin{keybox}{Entropy changes to carry forward}
 \[
 \Delta_\mathrm{trs}S = \frac{\Delta_\mathrm{trs}H}{T_\mathrm{trs}}, \qquad
@@ -1200,10 +2727,28 @@ say) is handled by chaining these along any convenient path.
 \(\Delta_\mathrm{vap}H = 40.7\ \mathrm{kJ\,mol^{-1}}\) at \(373\ \mathrm{K}\). Find the two molar entropy changes and
 explain why one is so much larger.
 
-\textbf{Solution.} \(\Delta_\mathrm{fus}S = 6010/273 = 22.0\ \mathrm{J\,K^{-1}\,mol^{-1}}\) and
+\textbf{Plan.} Each is a reversible phase change at its transition temperature: \(\Delta S = \Delta H/T\), with
+\(\Delta H\) in joules.
+
+\textbf{Solve.} \(\Delta_\mathrm{fus}S = 6010/273 = 22.0\ \mathrm{J\,K^{-1}\,mol^{-1}}\) and
 \(\Delta_\mathrm{vap}S = 40\,700/373 = 109\ \mathrm{J\,K^{-1}\,mol^{-1}}\). (Convert kJ to J first: entropies are
 quoted in joules.) Melting frees the molecules to move past one another but keeps them in almost the same volume;
 boiling releases them into a volume about \(1600\) times larger, and the number of arrangements rises enormously.
+
+\textbf{Check.} Both are positive (heat absorbed, more arrangements), and the gas-forming change is the larger,
+as the rule gas \(\gg\) liquid \(>\) solid requires.
+\end{exbox}
+
+\begin{exbox}{Warming water}\label{ex:thermo-heating-water}
+\textbf{Question.} Find \(\Delta S\) when \(1.00\ \mathrm{mol}\) of liquid water is heated from \(298\) to
+\(373\ \mathrm{K}\) at constant pressure (\(C_p = 75.3\ \mathrm{J\,K^{-1}\,mol^{-1}}\)).
+
+\textbf{Plan.} Heating at constant heat capacity: \(\Delta S = nC_p\ln(T_2/T_1)\).
+
+\textbf{Solve.} \(\Delta S = (1.00)(75.3)\ln(373/298) = 75.3 \times 0.2245 = 16.9\ \mathrm{J\,K^{-1}}\).
+
+\textbf{Check.} Positive, since the water is warmer. It is much smaller than the \(109\ \mathrm{J\,K^{-1}}\) gained on
+boiling: warming by \(75\ \mathrm{K}\) adds far fewer arrangements than turning the liquid into a gas.
 \end{exbox}
 
 These rules can be seen together by following the molar entropy of water as it is heated from solid to gas
@@ -1217,6 +2762,9 @@ then \emph{jumps} at each phase change, by \(22\ \mathrm{J\,K^{-1}\,mol^{-1}}\) 
 \figcaption{fig:thermo-molar-entropy-water}{Molar entropy of water against temperature at 1 bar (the solid branch is schematic). Entropy climbs within each phase and jumps at melting and boiling; the boiling jump is about five times the melting jump, matching the rule gas $\gg$ liquid $>$ solid.}
 \end{figure}
 
+The formula \(\Delta S = q_\mathrm{rev}/T\) gives \emph{changes} of entropy. Whether entropy, unlike enthalpy, has a
+natural zero is the subject of the next subsection.
+
 \subsection{The third law and absolute entropies}\label{sec:thermo-third-law}
 
 The curve in Figure~\ref{fig:thermo-molar-entropy-water} starts from zero. That is not a convention, as the zero
@@ -1226,12 +2774,19 @@ of \(\Delta_\mathrm{f}H^\circ\) is, but a law of nature.
 The entropy of a perfectly crystalline substance at \(0\ \mathrm{K}\) is zero.
 \end{keybox}
 
+\inwords{Cool a perfect crystal all the way to absolute zero and there is only one way left to arrange it, so its
+entropy is zero. Every other entropy can be measured upwards from there.}
+
 In a perfect crystal at absolute zero every particle sits on its lattice site in its lowest energy state: there
 is exactly one arrangement, \(W = 1\), and \(S = k_\mathrm{B}\ln 1 = 0\). Starting from this zero and adding up
 \(C_p\,\mathrm{d}T/T\) and the phase-change jumps gives the \textbf{absolute} (third-law) entropy of a substance at
 any temperature. Unlike \(H\), entropy has a true zero, so tables list \(S^\circ\) itself (the standard molar
 entropy at \(298\ \mathrm{K}\)) rather than an entropy of formation, and the \(S^\circ\) of an element is
 \emph{not} zero (Table~\ref{tab:thermo-entropies}).
+
+The law applies to a \emph{perfect} crystal. A real crystal frozen with some disorder locked in (molecules of
+carbon monoxide pointing CO and OC at random, for example) keeps a small ``residual'' entropy at
+\(0\ \mathrm{K}\), because it still has more than one arrangement.
 
 \begin{tablebox}{Standard molar entropies at 298 K}
 \centering
@@ -1256,15 +2811,35 @@ graphite.
 \]
 \end{keybox}
 
+\inwords{The same ``products minus reactants'' as for formation enthalpies, but with the absolute entropies
+themselves, because entropy has a true zero.}
+
 \begin{exbox}{Reaction entropies}\label{ex:thermo-reaction-entropy}
 \textbf{Question.} Find \(\Delta_\mathrm{r}S^\circ\) at \(298\ \mathrm{K}\) for (a)
 \(\mathrm{N_2(g) + 3H_2(g) \to 2NH_3(g)}\) and (b) \(\mathrm{CaCO_3(s) \to CaO(s) + CO_2(g)}\). Do the signs agree with
 the rules?
 
-\textbf{Solution.} (a) \(2(192.5) - [191.6 + 3(130.7)] = 385.0 - 583.7 = -198.7\ \mathrm{J\,K^{-1}\,mol^{-1}}\):
+\textbf{Plan.} First predict the sign by counting moles of gas; then compute, products minus reactants, each
+\(S^\circ\) times its coefficient.
+
+\textbf{Solve.} (a) \(2(192.5) - [191.6 + 3(130.7)] = 385.0 - 583.7 = -198.7\ \mathrm{J\,K^{-1}\,mol^{-1}}\):
 four moles of gas become two, so the entropy falls. (b) \((39.8 + 213.7) - 92.9 = +160.6\
-\mathrm{J\,K^{-1}\,mol^{-1}}\): a solid releases a gas, so the entropy rises. Both agree.
+\mathrm{J\,K^{-1}\,mol^{-1}}\): a solid releases a gas, so the entropy rises.
+
+\textbf{Check.} Both agree with the predicted signs. Each is of the size typical of one or two moles of gas
+appearing or disappearing, roughly \(100\)--\(200\ \mathrm{J\,K^{-1}}\) per mole of gas, because a gas's
+\(S^\circ\) is of that size and a solid's far smaller.
 \end{exbox}
+
+\begin{misconception}
+Do not set \(S^\circ\) of an element to zero, as you would set \(\Delta_\mathrm{f}H^\circ\). Entropy has an absolute
+zero only for a perfect crystal at \(0\ \mathrm{K}\); at \(298\ \mathrm{K}\) every substance, element or compound,
+has a positive \(S^\circ\) (\(205.1\ \mathrm{J\,K^{-1}\,mol^{-1}}\) for \(\mathrm{O_2}\)). Leaving out the
+\(3 \times 130.7\) of hydrogen in Example~\ref{ex:thermo-reaction-entropy}(a) would give the wrong sign.
+\end{misconception}
+
+We can now compute the entropy change of a reacting system. But ammonia forms spontaneously even though its
+entropy falls by \(198.7\ \mathrm{J\,K^{-1}\,mol^{-1}}\). The system's entropy cannot be the whole story.
 
 \subsection{The second law of thermodynamics}\label{sec:thermo-entropy-change-second}
 
@@ -1280,6 +2855,15 @@ In any spontaneous change the entropy of the universe (an isolated system) incre
 \(\Delta S_\mathrm{univ} = 0\); a change with \(\Delta S_\mathrm{univ} < 0\) does not occur by itself.
 \end{keybox}
 
+\inwords{Add the entropy change of the system to the entropy change of everything around it. If the total goes
+up, the change can happen by itself; if the total would go down, it cannot; if the total stays the same, the
+system is at equilibrium.}
+
+The second law is a law of large numbers, which is both its strength and its limit. For a mole of molecules a
+decrease of \(\Delta S_\mathrm{univ}\) is so improbable that it never happens; for a handful of molecules, as
+in the four-particle box, brief ``backward'' fluctuations happen all the time. Chemistry deals with moles, so
+for us the law is exact.
+
 To use it we need \(\Delta S_\mathrm{surr}\). The surroundings are so large that heat entering them changes their
 temperature by a negligible amount and leaves them in equilibrium, so for them every heat transfer is effectively
 reversible. At constant pressure the heat they receive is the heat the system loses, \(-q_p = -\Delta H_\mathrm{sys}\).
@@ -1287,21 +2871,45 @@ Therefore
 \[
 \Delta S_\mathrm{surr} = -\frac{\Delta H_\mathrm{sys}}{T}.
 \]
+\inwords{Every joule the system gives out as heat becomes \(1/T\) units of entropy in the surroundings. An
+exothermic reaction warms, and so ``spreads energy into'', its surroundings.}
+
 An exothermic reaction (\(\Delta H_\mathrm{sys} < 0\)) increases the entropy of the surroundings; an endothermic one
 decreases it, and more so the lower the temperature. Hence the \emph{system's} entropy may \textbf{decrease} (water
 freezing, a cell building proteins) provided enough heat is released to the surroundings to raise their entropy by
-more.
+more. This is the full answer to the puzzle at the start of the part: exothermic reactions are often spontaneous
+not because ``energy falls'' but because the heat they release spreads into the surroundings and raises
+\emph{their} entropy.
 
 \begin{exbox}{Why water freezes below 273 K but not above}\label{ex:thermo-freezing}
 \textbf{Question.} For \(\mathrm{H_2O(l) \to H_2O(s)}\), take \(\Delta H = -6.01\ \mathrm{kJ\,mol^{-1}}\) and
 \(\Delta S_\mathrm{sys} = -22.0\ \mathrm{J\,K^{-1}\,mol^{-1}}\) at all temperatures near \(273\ \mathrm{K}\). Find
 \(\Delta S_\mathrm{univ}\) at \(263\ \mathrm{K}\) and at \(283\ \mathrm{K}\).
 
-\textbf{Solution.} At \(263\ \mathrm{K}\): \(\Delta S_\mathrm{surr} = +6010/263 = +22.9\ \mathrm{J\,K^{-1}\,mol^{-1}}\),
+\textbf{What we know.} The heat released to the surroundings is \(6010\ \mathrm{J\,mol^{-1}}\) at every temperature;
+the system's entropy change is fixed.
+
+\textbf{Plan.} \(\Delta S_\mathrm{surr} = -\Delta H/T\) at each temperature; add \(\Delta S_\mathrm{sys}\).
+
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\(T/\mathrm{K}\) & \(\Delta S_\mathrm{sys}\) & \(\Delta S_\mathrm{surr} = 6010/T\) & \(\Delta S_\mathrm{univ}\)\\
+\hline
+263 & \(-22.0\) & \(+22.9\) & \(+0.9\)\\
+273 & \(-22.0\) & \(+22.0\) & \(0\)\\
+283 & \(-22.0\) & \(+21.2\) & \(-0.8\)\\
+\end{tabular}
+\end{center}
+(all in \(\mathrm{J\,K^{-1}\,mol^{-1}}\)).
+
+\textbf{Solve.} At \(263\ \mathrm{K}\): \(\Delta S_\mathrm{surr} = +6010/263 = +22.9\ \mathrm{J\,K^{-1}\,mol^{-1}}\),
 so \(\Delta S_\mathrm{univ} = -22.0 + 22.9 = +0.9\ \mathrm{J\,K^{-1}\,mol^{-1}} > 0\): water freezes.
 At \(283\ \mathrm{K}\): \(\Delta S_\mathrm{surr} = +6010/283 = +21.2\), so \(\Delta S_\mathrm{univ} = -0.8 < 0\): it does
 not; ice melts instead. At \(273\ \mathrm{K}\) the two terms cancel and ice and water coexist at equilibrium. The
 same heat is worth more entropy to colder surroundings, and that decides the direction.
+
+\textbf{Check.} The sign changes exactly at the normal freezing point, \(273\ \mathrm{K}\), as experience says it
+must.
 \end{exbox}
 
 \begin{misconception}
@@ -1310,14 +2918,37 @@ and every living cell, lower their own entropy spontaneously. The second law con
 \(\Delta S_\mathrm{sys}\) may be negative as long as \(\Delta S_\mathrm{surr}\) is more positive.
 \end{misconception}
 
+The criterion works, but it makes us calculate two entropy changes, one of them for the whole of the
+surroundings. The next part folds both into a single property of the system.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Two ideal gases mix with \(\Delta H = 0\). Why is the mixing spontaneous? (The mixed state has vastly more
+  arrangements, so \(\Delta S_\mathrm{sys} > 0\); with no heat exchanged, \(\Delta S_\mathrm{surr} = 0\), and
+  \(\Delta S_\mathrm{univ} > 0\).)
+\item Predict the sign of \(\Delta S\) for \(\mathrm{2SO_2(g) + O_2(g) \to 2SO_3(g)}\). (Negative: three moles of gas
+  become two.)
+\item Why is \(\Delta_\mathrm{vap}S\) of water about five times \(\Delta_\mathrm{fus}S\)? (Boiling releases the
+  molecules into a volume about \(1600\) times larger; melting barely changes the volume.)
+\item Why does the same \(6.01\ \mathrm{kJ}\) of heat give more entropy to the surroundings at \(263\ \mathrm{K}\)
+  than at \(283\ \mathrm{K}\)? (\(\Delta S_\mathrm{surr} = q/T\): colder surroundings gain more entropy per joule.)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Gibbs Energy}\label{sec:thermo-part-gibbs-energy}
 
 The entropy criterion works, but it has an awkward reach: it needs \(\Delta S\) of the surroundings as well as of
 the system. Gibbs's idea was to repackage the same criterion, for the commonest laboratory conditions (constant
 temperature and pressure), into a single quantity built entirely from the system's own properties: measurable,
-tabulated, and the most used function in chemical thermodynamics.
+tabulated, and the most used function in chemical thermodynamics. Nothing new is assumed; the second law is
+simply rewritten in the system's own terms.
 
 \subsection{\texorpdfstring{Defining $G$ and deriving $\Delta G = \Delta H - T\Delta S$}{Defining G and deriving Delta G = Delta H - TDelta S}}\label{sec:thermo-defining-deriving}
+
+At constant temperature and pressure, the surroundings' entropy change is fixed by the system's own
+\(\Delta H\), as the last part showed: \(\Delta S_\mathrm{surr} = -\Delta H_\mathrm{sys}/T\). So everything the
+second law needs is already a property of the system: its \(\Delta H\), its \(\Delta S\), and the temperature. We
+only have to combine them into one function.
 
 \begin{defbox}{Gibbs energy}
 \[
@@ -1329,6 +2960,9 @@ For a change at constant temperature,
 \Delta G = \Delta H - T\Delta S .
 \]
 \end{defbox}
+
+\inwords{Gibbs energy is enthalpy with an entropy ``discount'' subtracted: \(T\) times the entropy. A change at
+constant temperature lowers \(G\) if it releases heat, if it raises the system's entropy, or both, by enough.}
 
 \begin{derivbox}{\texorpdfstring{$\Delta G$ as the system's measure of $\Delta S_\mathrm{univ}$}{Delta G as the system's measure of the entropy of the universe}}
 \begin{enumerate}
@@ -1347,6 +2981,11 @@ For a change at constant temperature,
 \end{enumerate}
 \end{derivbox}
 
+Why multiply by \(-T\) in step 3? Multiplying by \(T\) turns entropy (J K\(^{-1}\)) into energy (J), the units of
+\(\Delta H\), so the criterion can be written in the familiar units of enthalpy tables. The minus sign is a
+convenience: it makes spontaneous changes run ``downhill'' in \(G\), like a ball rolling down a slope, instead of
+uphill in entropy.
+
 \begin{keybox}{Gibbs energy and spontaneity (constant \texorpdfstring{$T$}{T} and \texorpdfstring{$p$}{p})}
 \[
 \Delta G = \Delta H - T\Delta S
@@ -1359,6 +2998,13 @@ For a change at constant temperature,
 \end{itemize}
 \end{keybox}
 
+\inwords{At constant temperature and pressure, a change can happen by itself if it lowers the Gibbs energy of the
+system. That single test replaces adding up the entropy of the system and of the whole of its surroundings.}
+
+The test holds only at constant temperature and pressure, because only then is \(\Delta S_\mathrm{surr}\) equal to
+\(-\Delta H/T\). That covers an open beaker on a bench and most industrial reactors, which is why \(G\), not \(S\),
+is the working tool of chemistry. For an isolated system the original form, \(\Delta S > 0\), must be used.
+
 Why ``energy''? Of the energy released by a reaction at constant \(T\) and \(p\), the part \(T\Delta S\) is tied up in
 the entropy bookkeeping and cannot be turned into work; the rest is free to be used. It can be shown (stated here
 without proof, because it needs the reversible-path argument of the second law in full) that
@@ -1366,6 +3012,27 @@ without proof, because it needs the reversible-path argument of the second law i
 fuel cell, which turns a reaction's \(\Delta G\) directly into electricity, can therefore at best convert the
 fraction \(\Delta G/\Delta H\) of the reaction enthalpy into work (the idea behind \(\Delta G^\circ = -nFE^\circ\)
 in \chref{ch:redox}).
+
+\begin{exbox}{The best a hydrogen fuel cell can do}\label{ex:thermo-fuel-cell}
+\textbf{Question.} For \(\mathrm{H_2(g) + \tfrac12 O_2(g) \to H_2O(l)}\) at \(298\ \mathrm{K}\),
+\(\Delta_\mathrm{r}H^\circ = -285.8\) and \(\Delta_\mathrm{r}G^\circ = -237.1\ \mathrm{kJ\,mol^{-1}}\). What is the most
+electrical work a fuel cell can deliver per mole of hydrogen, and what fraction of the reaction enthalpy is that?
+What is \(T\Delta_\mathrm{r}S^\circ\)?
+
+\textbf{Plan.} Maximum non-expansion work \(= -\Delta G\); fraction \(= \Delta G/\Delta H\); and
+\(T\Delta S = \Delta H - \Delta G\).
+
+\textbf{Solve.} At most \(237.1\ \mathrm{kJ}\) per mole of \(\mathrm{H_2}\); the fraction is
+\(237.1/285.8 = 0.83\). The remaining \(T\Delta_\mathrm{r}S^\circ = -285.8 - (-237.1) = -48.7\ \mathrm{kJ\,mol^{-1}}\)
+must leave as heat.
+
+\textbf{Check.} \(\Delta_\mathrm{r}S^\circ\) is negative (one and a half moles of gas become a liquid), so some heat
+must be given to the surroundings to pay for the system's entropy loss: that heat cannot be work. Burning the
+hydrogen in a flame turns all \(285.8\ \mathrm{kJ}\) into heat; a heat engine using that heat recovers far less
+than \(83\%\).
+\end{exbox}
+
+The definition is general; its power shows when we look at the signs of the two terms.
 
 \subsection{The spontaneity criterion and the four cases}\label{sec:thermo-spontaneity-criterion-four}
 
@@ -1391,6 +3058,12 @@ synthesis of ammonia (row 3); melting of ice, decomposition of limestone (row 4)
 \label{tab:thermo-four-cases}
 \end{tablebox}
 
+Each row can be read off the equation. In row 1 both terms are negative (\(\Delta H < 0\), and \(-T\Delta S < 0\)
+because \(\Delta S > 0\)), so \(\Delta G\) is negative at every temperature. Row 2 is the mirror image: both terms
+positive, \(\Delta G > 0\) always. In rows 3 and 4 the terms have opposite signs, and which one is larger depends on
+\(T\), because only the entropy term is multiplied by \(T\). Small \(T\) shrinks the entropy term and lets
+\(\Delta H\) decide; large \(T\) magnifies it and lets \(\Delta S\) decide.
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{thermo_four_spontaneity_regimes}
@@ -1404,16 +3077,47 @@ term is multiplied by \(T\). At low temperature the sign of \(\Delta H\) usually
 sign of \(\Delta S\) does. That is why some reactions reverse direction as the temperature changes.
 \end{ideabox}
 
+\begin{exbox}{Placing reactions in the four cases}\label{ex:thermo-four-cases-classify}
+\textbf{Question.} Without numbers, place each reaction in its row of Table~\ref{tab:thermo-four-cases}:
+(a) \(\mathrm{2H_2O_2(l) \to 2H_2O(l) + O_2(g)}\), exothermic; (b) \(\mathrm{3O_2(g) \to 2O_3(g)}\), endothermic;
+(c) \(\mathrm{H_2O(s) \to H_2O(l)}\).
+
+\textbf{What to look for.} The sign of \(\Delta H\) (given, or from bonds and phase changes) and the sign of
+\(\Delta S\) (from moles of gas, or from the change of phase).
+
+\textbf{Reasoning.} (a) \(\Delta H < 0\); a gas appears from liquids, so \(\Delta S > 0\): row 1, spontaneous at all
+temperatures (only slow without a catalyst). (b) \(\Delta H > 0\); three moles of gas become two, so \(\Delta S < 0\):
+row 2, never spontaneous; ozone is made by supplying energy (an electric discharge or ultraviolet light). (c)
+Melting absorbs heat (\(\Delta H > 0\)) and frees the molecules (\(\Delta S > 0\)): row 4, spontaneous only above
+the crossover, \(273\ \mathrm{K}\).
+
+\textbf{Check.} Hydrogen peroxide does decompose on standing, ozone does revert to oxygen, and ice melts only
+above \(0\,^\circ\mathrm{C}\).
+\end{exbox}
+
 \begin{exbox}{Is ammonia synthesis spontaneous at 298 K?}\label{ex:thermo-ammonia-dg}
 \textbf{Question.} For \(\mathrm{N_2(g) + 3H_2(g) \to 2NH_3(g)}\), \(\Delta_\mathrm{r}H^\circ = -92.2\ \mathrm{kJ\,mol^{-1}}\)
 and \(\Delta_\mathrm{r}S^\circ = -198.7\ \mathrm{J\,K^{-1}\,mol^{-1}}\) (Example~\ref{ex:thermo-reaction-entropy}).
 Find \(\Delta_\mathrm{r}G^\circ\) at \(298\ \mathrm{K}\).
 
-\textbf{Solution.} Put both in kJ: \(\Delta_\mathrm{r}S^\circ = -0.1987\ \mathrm{kJ\,K^{-1}\,mol^{-1}}\). Then
+\textbf{Plan.} Row 3 of the table: the answer depends on whether \(298\ \mathrm{K}\) is ``low''. Compute
+\(\Delta G = \Delta H - T\Delta S\) with both terms in kJ.
+
+\textbf{Solve.} Put both in kJ: \(\Delta_\mathrm{r}S^\circ = -0.1987\ \mathrm{kJ\,K^{-1}\,mol^{-1}}\). Then
 \(\Delta_\mathrm{r}G^\circ = -92.2 - 298(-0.1987) = -92.2 + 59.2 = -33.0\ \mathrm{kJ\,mol^{-1}}\). Spontaneous:
 the entropy loss is outweighed by the heat released at this temperature. (It is also extremely slow at
 \(298\ \mathrm{K}\), which is why the Haber process needs a catalyst and a higher temperature.)
+
+\textbf{Check.} The entropy term (\(+59.2\)) opposes the change, as it must for a loss of gas, but is smaller than
+the enthalpy term at this temperature.
 \end{exbox}
+
+\begin{misconception}
+``Exothermic reactions are spontaneous and endothermic ones are not'' is only a rule of thumb for low
+temperatures. Ice melting and limestone decomposing are endothermic and spontaneous when hot enough; ammonia
+synthesis is exothermic and stops being spontaneous under standard conditions above about \(464\ \mathrm{K}\)
+(Example~\ref{ex:thermo-ammonia-crossover}). Always weigh \(T\Delta S\) against \(\Delta H\).
+\end{misconception}
 
 \begin{remarkbox}{Gibbs energy in living cells and in industry}
 The sign of \(\Delta G\) governs the living and industrial world. A cell drives the uphill (\(\Delta G > 0\))
@@ -1425,12 +3129,15 @@ positive \(\Delta S\). And an instant cold pack, in which ammonium nitrate disso
 is an endothermic change (\(\Delta H > 0\)) made spontaneous by its entropy gain (\(\Delta S > 0\)).
 \end{remarkbox}
 
+Rows 3 and 4 switch sign at some temperature. Finding that temperature is the most common calculation with
+\(\Delta G\).
+
 \subsection{Temperature dependence and the crossover temperature}\label{sec:thermo-temperature-dependence-crossover}
 
 For the two temperature-dependent cases, the reaction switches between spontaneous and non-spontaneous at the
 temperature where \(\Delta G = 0\). Taking \(\Delta H\) and \(\Delta S\) as roughly independent of temperature
 (Section~\ref{sec:thermo-kirchhoff} showed that \(\Delta H\) changes slowly; \(\Delta S\) does too), setting
-\(\Delta H - T\Delta S = 0\) gives
+\(\Delta H - T\Delta S = 0\) gives \(T\Delta S = \Delta H\), and dividing both sides by \(\Delta S\),
 
 \begin{keybox}{Crossover temperature}
 \[
@@ -1438,8 +3145,14 @@ T_\mathrm{c} = \frac{\Delta H}{\Delta S} \qquad (\Delta H \text{ and } \Delta S 
 \]
 \end{keybox}
 
-On a graph of \(\Delta G\) against \(T\) each reaction is a straight line with intercept \(\Delta H\) and slope
-\(-\Delta S\); the crossover is where the line cuts the axis (Figure~\ref{fig:thermo-gibbs-energy-versus}).
+\inwords{The crossover is the temperature at which the enthalpy term and the entropy term are exactly equal, so
+neither wins. Divide \(\Delta H\) (in joules) by \(\Delta S\) (in joules per kelvin) and you get kelvins.}
+
+If \(\Delta H\) and \(\Delta S\) have opposite signs, \(\Delta H/\Delta S\) is negative, and there is no crossover:
+those are rows 1 and 2, whose sign never changes. On a graph of \(\Delta G\) against \(T\) each reaction is a
+straight line with intercept \(\Delta H\) and slope \(-\Delta S\); the crossover is where the line cuts the axis
+(Figure~\ref{fig:thermo-gibbs-energy-versus}). This is the straight line \(y = c + mx\) of coordinate geometry,
+with \(y = \Delta G\), \(x = T\), intercept \(c = \Delta H\) and slope \(m = -\Delta S\).
 
 \begin{figure}[htbp]
 \centering
@@ -1452,16 +3165,45 @@ On a graph of \(\Delta G\) against \(T\) each reaction is a straight line with i
 and \(\Delta_\mathrm{r}S^\circ = +161\ \mathrm{J\,K^{-1}\,mol^{-1}}\). Is the decomposition spontaneous at
 \(298\ \mathrm{K}\)? Above what temperature does it become spontaneous under standard conditions?
 
-\textbf{Solution.} At \(298\ \mathrm{K}\): \(\Delta_\mathrm{r}G^\circ = 178 - 298(0.161) = +130\ \mathrm{kJ\,mol^{-1}}\);
+\textbf{What we know.} Both values come from the tables: \(\Delta_\mathrm{r}H^\circ = -635.1 - 393.5 + 1206.9 =
++178.3\) and \(\Delta_\mathrm{r}S^\circ = +160.6\) (Example~\ref{ex:thermo-reaction-entropy}). Row 4: endothermic,
+entropy rising.
+
+\textbf{Plan.} \(\Delta G\) at \(298\ \mathrm{K}\) with both terms in kJ; then \(T_\mathrm{c} = \Delta H/\Delta S\)
+with both in J.
+
+\textbf{Solve.} At \(298\ \mathrm{K}\): \(\Delta_\mathrm{r}G^\circ = 178 - 298(0.161) = +130\ \mathrm{kJ\,mol^{-1}}\);
 limestone is stable. The crossover is
 \[
 T_\mathrm{c} = \frac{178\,000\ \mathrm{J\,mol^{-1}}}{161\ \mathrm{J\,K^{-1}\,mol^{-1}}} = 1106\ \mathrm{K}\ (\text{about } 832\,^\circ\mathrm{C}).
 \]
 Above it, the entropy gained by releasing \(\mathrm{CO_2}\) gas outweighs the enthalpy cost, which is why lime kilns
-run red-hot. The measured temperature at which the \(\mathrm{CO_2}\) pressure over limestone reaches 1 bar is about
-\(1170\ \mathrm{K}\). The estimate falls short because it uses \(\Delta_\mathrm{r}H^\circ\) and \(\Delta_\mathrm{r}S^\circ\)
-measured at \(298\ \mathrm{K}\) as if they did not change with temperature; both do change (the heat capacities of
-products and reactant differ), so an estimate made 800 K away from the data is good only to a few per cent.
+run red-hot.
+
+\textbf{Check.} At \(1200\ \mathrm{K}\), \(\Delta G = 178 - 1200(0.161) = -15\ \mathrm{kJ\,mol^{-1}}\): negative, as
+it should be above the crossover. The measured temperature at which the \(\mathrm{CO_2}\) pressure over limestone
+reaches 1 bar is about \(1170\ \mathrm{K}\). The estimate falls short because it uses \(\Delta_\mathrm{r}H^\circ\) and
+\(\Delta_\mathrm{r}S^\circ\) measured at \(298\ \mathrm{K}\) as if they did not change with temperature; both do
+change (the heat capacities of products and reactant differ), so an estimate made 800 K away from the data is good
+only to a few per cent.
+\end{exbox}
+
+\begin{exbox}{Above what temperature does ammonia stop forming?}\label{ex:thermo-ammonia-crossover}
+\textbf{Question.} Using \(\Delta_\mathrm{r}H^\circ = -92.2\ \mathrm{kJ\,mol^{-1}}\) and \(\Delta_\mathrm{r}S^\circ =
+-198.7\ \mathrm{J\,K^{-1}\,mol^{-1}}\) for \(\mathrm{N_2(g) + 3H_2(g) \to 2NH_3(g)}\), find the crossover
+temperature, and \(\Delta_\mathrm{r}G^\circ\) at \(700\ \mathrm{K}\), the temperature of the Haber process.
+
+\textbf{Plan.} Row 3: spontaneous below \(T_\mathrm{c}\). \(T_\mathrm{c} = \Delta H/\Delta S\) in consistent units;
+then \(\Delta G = \Delta H - T\Delta S\).
+
+\textbf{Solve.} \(T_\mathrm{c} = (-92\,200)/(-198.7) = 464\ \mathrm{K}\). At \(700\ \mathrm{K}\):
+\(\Delta_\mathrm{r}G^\circ \approx -92.2 + 700(0.1987) = +46.9\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{Check.} The two negative signs cancel to give a positive temperature, as they must for row 3. Above
+\(464\ \mathrm{K}\), a mixture with every gas at \(1\ \mathrm{bar}\) does not form ammonia. Yet industry works at
+\(700\ \mathrm{K}\), because the reaction is too slow when cool. It compensates by working at very high pressure and
+removing ammonia as it forms, so that the actual mixture is far from standard; \chref{ch:equilibrium} explains why
+that works (Section~\ref{sec:eqm-part-le-chatelier-s}).
 \end{exbox}
 
 \begin{misconception}
@@ -1469,6 +3211,8 @@ products and reactant differ), so an estimate made 800 K away from the data is g
 \(1.1\ \mathrm{K}\), and subtracting \(T\Delta S\) in joules from \(\Delta H\) in kilojoules gives nonsense. Convert
 one of them first, every time.
 \end{misconception}
+
+Like enthalpy, Gibbs energy can be tabulated once per compound, and the next subsection shows how.
 
 \subsection{\texorpdfstring{Standard Gibbs energy of formation}{Standard Gibbs energy of formation}}\label{sec:thermo-formation-gibbs}
 
@@ -1478,9 +3222,34 @@ energy change when one mole of a compound forms from its elements in their refer
 \[
 \Delta_\mathrm{r}G^\circ = \sum\nu\,\Delta_\mathrm{f}G^\circ(\text{products}) - \sum\nu\,\Delta_\mathrm{f}G^\circ(\text{reactants}).
 \]
+\inwords{The same products-minus-reactants bookkeeping as for enthalpy, now with Gibbs energies. Hess's law works
+for \(G\) because \(G\) is a state function.}
+
 A compound with negative \(\Delta_\mathrm{f}G^\circ\) (water, \(-237.1\ \mathrm{kJ\,mol^{-1}}\)) is stable with respect to
 its elements; one with positive \(\Delta_\mathrm{f}G^\circ\) (diamond, \(+2.9\); ethyne, \(+209\)) could in principle
-decompose spontaneously into them, though it may do so immeasurably slowly.
+decompose spontaneously into them, though it may do so immeasurably slowly. ``Stable'' here is a thermodynamic
+word: it says which way a change \emph{could} go, not that it does. Diamonds are thermodynamically unstable and
+practically permanent.
+
+\begin{exbox}{\texorpdfstring{$\Delta_\mathrm{f}G^\circ$ of ammonia from the tables}{Delta fG of ammonia from the tables}}\label{ex:thermo-formation-gibbs-nh3}
+\textbf{Question.} Find \(\Delta_\mathrm{f}G^\circ(\mathrm{NH_3, g})\) at \(298\ \mathrm{K}\) from
+Tables~\ref{tab:thermo-formation} and~\ref{tab:thermo-entropies}.
+
+\textbf{Plan.} The formation reaction is \(\mathrm{\tfrac12 N_2(g) + \tfrac32 H_2(g) \to NH_3(g)}\). Find
+\(\Delta_\mathrm{f}H^\circ\) and \(\Delta_\mathrm{f}S^\circ\) for it; then \(\Delta G = \Delta H - T\Delta S\).
+
+\textbf{Solve.} \(\Delta_\mathrm{f}H^\circ = -46.1\ \mathrm{kJ\,mol^{-1}}\). \(\Delta_\mathrm{f}S^\circ = 192.5 -
+\tfrac12(191.6) - \tfrac32(130.7) = -99.4\ \mathrm{J\,K^{-1}\,mol^{-1}}\). So \(\Delta_\mathrm{f}G^\circ = -46.1 -
+298(-0.0994) = -16.5\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{Check.} The elements' \(S^\circ\) values are not zero and must be included. The result is half the
+\(-33.0\ \mathrm{kJ\,mol^{-1}}\) of Example~\ref{ex:thermo-ammonia-dg}, as it must be: that equation makes two
+moles of ammonia.
+\end{exbox}
+
+A negative \(\Delta_\mathrm{r}G^\circ\) says products are favoured. But favoured how much? A reaction does not
+simply ``go'' or ``not go''; it stops at an equilibrium mixture. The last step is to connect \(\Delta G^\circ\) to
+the composition of that mixture.
 
 \subsection{Gibbs energy and equilibrium}\label{sec:thermo-gibbs-energy-equilibrium}
 
@@ -1494,6 +3263,15 @@ for a gas reaction \(a\mathrm{A} + b\mathrm{B} \rightleftharpoons c\mathrm{C} + 
 Q = \frac{p_\mathrm{C}^{\,c}\,p_\mathrm{D}^{\,d}}{p_\mathrm{A}^{\,a}\,p_\mathrm{B}^{\,b}},
 \]
 whose value at equilibrium is the \textbf{equilibrium constant} \(K\).
+
+\inwords{\(Q\) is ``products over reactants'', each partial pressure raised to the power of its coefficient. Little
+product means a small \(Q\); mostly product means a large \(Q\). When the mixture stops changing, \(Q\) has
+reached its equilibrium value, \(K\).}
+
+The plan of the derivation below is simple, though its first step uses calculus notation. Squeezing a gas
+raises its Gibbs energy (its molecules have fewer places to be, so less entropy). A reaction mixture rich in
+reactants therefore has reactants at high Gibbs energy and products at low, which drives it forward; as products
+build up, the push weakens, until at one particular composition it vanishes. That composition is equilibrium.
 
 \begin{derivbox}{\texorpdfstring{$\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q$ and $\Delta_\mathrm{r}G^\circ = -RT\ln K$}{Delta G = Delta G0 + RT ln Q and Delta G0 = -RT ln K}}
 \begin{enumerate}
@@ -1521,6 +3299,12 @@ For reactions in solution the same result holds with concentrations in \(\mathrm
 pressures in bar (stated without proof; \chref{ch:equilibrium}).
 \end{derivbox}
 
+Step 1 is the only one that needs calculus; its result, \(\mathrm{d}G = V\,\mathrm{d}p\) at constant \(T\), says in
+words ``squeezing a gas raises its Gibbs energy by its volume times the pressure increase''. Step 2 adds up those
+small rises using the Maths toolkit on adding small steps (with \(\Delta p/p\) in place of \(\Delta T/T\)). Step 3
+uses only the logarithm rules: \(c\ln p_\mathrm{C} = \ln p_\mathrm{C}^{\,c}\), and a sum of logarithms is the
+logarithm of a product.
+
 \begin{keybox}{Gibbs energy and the equilibrium constant}
 \[
 \Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q, \qquad
@@ -1528,19 +3312,24 @@ pressures in bar (stated without proof; \chref{ch:equilibrium}).
 \]
 \end{keybox}
 
+\inwords{The standard Gibbs energy change fixes the equilibrium constant. Negative \(\Delta_\mathrm{r}G^\circ\):
+\(K\) greater than 1, products favoured. Positive: \(K\) less than 1, reactants favoured. And in any actual mixture,
+the reaction runs in whichever direction makes \(\Delta_\mathrm{r}G\) negative.}
+
 Because \(K\) depends exponentially on \(\Delta_\mathrm{r}G^\circ\), a modest change in \(\Delta_\mathrm{r}G^\circ\)
 moves \(K\) enormously (Table~\ref{tab:thermo-dg-k}). A strongly negative \(\Delta_\mathrm{r}G^\circ\) gives a large
 \(K\) (products favoured); a positive one gives \(K < 1\) (reactants favoured); \(\Delta_\mathrm{r}G^\circ = 0\) gives
 \(K = 1\). Roughly, a reaction with \(\Delta_\mathrm{r}G^\circ\) more negative than about \(-50\ \mathrm{kJ\,mol^{-1}}\)
 goes practically to completion at room temperature, and one more positive than \(+50\ \mathrm{kJ\,mol^{-1}}\)
-practically does not go.
+practically does not go. At \(298\ \mathrm{K}\), \(RT = 2.48\ \mathrm{kJ\,mol^{-1}}\), and every
+\(2.303RT = 5.7\ \mathrm{kJ\,mol^{-1}}\) of \(\Delta_\mathrm{r}G^\circ\) changes \(K\) tenfold.
 
 \begin{tablebox}{\texorpdfstring{$\Delta_\mathrm{r}G^\circ$ and $K$ at 298 K}{Delta G0 and K at 298 K}}
 \centering
 \begin{tabular}{@{}lccccc@{}}
 \(\Delta_\mathrm{r}G^\circ/\mathrm{kJ\,mol^{-1}}\) & \(-50\) & \(-10\) & \(0\) & \(+10\) & \(+50\)\\
 \hline
-\(K\) & \(5.8\times10^{8}\) & \(56\) & \(1\) & \(0.018\) & \(1.7\times10^{-9}\)\\
+\(K\) & \(5.8\times10^{8}\) & \(57\) & \(1\) & \(0.018\) & \(1.7\times10^{-9}\)\\
 \end{tabular}
 \label{tab:thermo-dg-k}
 \end{tablebox}
@@ -1550,9 +3339,15 @@ practically does not go.
 \(\mathrm{N_2(g) + 3H_2(g) \rightleftharpoons 2NH_3(g)}\) at \(298\ \mathrm{K}\) (Example~\ref{ex:thermo-ammonia-dg}),
 find \(K\).
 
-\textbf{Solution.} \(\ln K = -\Delta_\mathrm{r}G^\circ/RT = 33\,000/(8.314 \times 298) = 13.32\), so
+\textbf{Plan.} \(\ln K = -\Delta_\mathrm{r}G^\circ/RT\), with \(\Delta_\mathrm{r}G^\circ\) in joules because \(R\) is
+in joules; then undo the logarithm with the \(e^x\) key.
+
+\textbf{Solve.} \(\ln K = -\Delta_\mathrm{r}G^\circ/RT = 33\,000/(8.314 \times 298) = 13.32\), so
 \(K = e^{13.32} = 6.1\times10^{5}\). Products are strongly favoured at equilibrium at \(298\ \mathrm{K}\): an
 equilibrium constant predicted from tables of enthalpies and entropies alone, without ever running the reaction.
+
+\textbf{Check.} A negative \(\Delta_\mathrm{r}G^\circ\) must give \(K > 1\). Table~\ref{tab:thermo-dg-k} gives
+\(K = 57\) at \(-10\) and \(5.8\times10^{8}\) at \(-50\); \(-33\) lies between, and so does \(6.1\times10^{5}\).
 \end{exbox}
 
 \begin{misconception}
@@ -1561,6 +3356,11 @@ products are present, though reactants predominate. The sign that decides whethe
 is that of \(\Delta_\mathrm{r}G\) (with \(Q\)), not of \(\Delta_\mathrm{r}G^\circ\). And neither says anything about
 how fast equilibrium is reached.
 \end{misconception}
+
+\chref{ch:equilibrium} takes this bridge further (Section~\ref{sec:eqm-linking-thermodynamics}): it uses
+\(\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q\) to predict the direction of a reaction from any starting
+mixture, and shows, with a graph of the Gibbs energy of a reacting mixture (Figure~\ref{fig:eqm-gibbs-extent}),
+why the minimum of \(G\), and so the equilibrium, lies part-way between pure reactants and pure products.
 
 \begin{connection}
 This bridge is why thermodynamic tables matter so much in industry. Before building a plant, an engineer computes
@@ -1575,6 +3375,18 @@ Thermodynamics has limits, and they are worth stating. It deals with large colle
 states, not with individual molecules or with time: it says whether a change can happen and how far it can go, but
 not how fast, and not by what mechanism. It also assumes the system is at (or between) equilibrium states. Rates and
 mechanisms are the business of chemical kinetics.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item A reaction has \(\Delta H = +40\ \mathrm{kJ\,mol^{-1}}\) and \(\Delta S = +100\ \mathrm{J\,K^{-1}\,mol^{-1}}\).
+  Above what temperature is it spontaneous? (\(T_\mathrm{c} = 40\,000/100 = 400\ \mathrm{K}\).)
+\item Can a reaction with \(\Delta H > 0\) and \(\Delta S < 0\) be made spontaneous by heating? (No: both terms of
+  \(\Delta G\) are positive at every temperature; it needs a supply of work, as ozone does.)
+\item What is \(K\) for a reaction with \(\Delta_\mathrm{r}G^\circ = 0\)? (\(K = e^0 = 1\).)
+\item Why is \(\Delta_\mathrm{f}G^\circ\) of diamond positive, although diamonds last for ever? (Diamond lies above
+  graphite in Gibbs energy, so the change to graphite is spontaneous; it is immeasurably slow.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Summary}\label{sec:thermo-summary}
 

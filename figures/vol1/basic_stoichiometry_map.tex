@@ -1,0 +1,33 @@
+% fig:basic-stoichiometry-map: two mole maps joined by the mole-ratio bridge; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,lab/.style={font=\footnotesize,fill=white,inner sep=1pt},
+  qb/.style={bx,fill=cInk!8,minimum width=27mm,minimum height=10mm,font=\footnotesize},
+  mb/.style={bx,fill=hlblue!16,minimum width=24mm,minimum height=14mm}]
+ % given substance A
+ \node[qb] (mA) at (0, 2.4) {mass of A, $m$ (g)};
+ \node[qb] (NA) at (0, 0.8) {particles of A, $N$};
+ \node[qb] (VA) at (0,-0.8) {gas volume of A,\\$V$ (L, at STP)};
+ \node[qb] (sA) at (0,-2.4) {solution of A,\\$V$ (L) of molarity $c$};
+ \node[mb] (nA) at (4.1,0) {\textbf{moles}\\\textbf{of A}, $n_\mathrm{A}$};
+ % wanted substance B
+ \node[mb] (nB) at (8.8,0) {\textbf{moles}\\\textbf{of B}, $n_\mathrm{B}$};
+ \node[qb] (mB) at (12.9, 2.4) {mass of B (g)};
+ \node[qb] (NB) at (12.9, 0.8) {particles of B};
+ \node[qb] (VB) at (12.9,-0.8) {gas volume of B\\(L, at STP)};
+ \node[qb] (sB) at (12.9,-2.4) {volume of solution\\of B (L)};
+ % into moles of A
+ \draw[->,thick] (mA.east) -- (nA.west) node[pos=0.45,lab]{$\div M_\mathrm{A}$};
+ \draw[->,thick] (NA.east) -- (nA.west) node[pos=0.45,lab]{$\div N_A$};
+ \draw[->,thick] (VA.east) -- (nA.west) node[pos=0.45,lab]{$\div 22.7$};
+ \draw[->,thick] (sA.east) -- (nA.west) node[pos=0.45,lab]{$\times c$};
+ % bridge
+ \draw[->,very thick,cCrim] (nA.east) -- (nB.west) node[midway,above,font=\footnotesize,text=cCrim]{$\times\,\dfrac{b}{a}$}
+   node[midway,below,font=\scriptsize,text=cCrim,align=center]{from the\\balanced equation};
+ % out of moles of B
+ \draw[->,thick] (nB.east) -- (mB.west) node[pos=0.55,lab]{$\times M_\mathrm{B}$};
+ \draw[->,thick] (nB.east) -- (NB.west) node[pos=0.55,lab]{$\times N_A$};
+ \draw[->,thick] (nB.east) -- (VB.west) node[pos=0.55,lab]{$\times 22.7$};
+ \draw[->,thick] (nB.east) -- (sB.west) node[pos=0.55,lab]{$\div c_\mathrm{B}$};
+ \node[font=\footnotesize,text=hlgrey] at (2.0,-3.45) {measured quantity $\to$ moles};
+ \node[font=\footnotesize,text=hlgrey] at (11.0,-3.45) {moles $\to$ quantity asked for};
+ \node[font=\footnotesize,text=hlgrey,align=center] at (6.45,2.3) {$a\mathrm{A} + \cdots \to b\mathrm{B} + \cdots$};
+\end{tikzpicture}

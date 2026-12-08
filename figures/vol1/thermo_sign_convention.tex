@@ -1,0 +1,21 @@
+% fig:thermo-sign-convention: the IUPAC sign convention for heat and work; cached by \tikzfig
+\begin{tikzpicture}[font=\small,>=bookhead]
+% surroundings and system
+\draw[outline,fill=cPrim!10,rounded corners=4pt] (-1.5,-1.0) rectangle (1.5,1.0);
+\node[align=center] at (0,0.1){\textbf{system}\\[1pt]internal energy $U$};
+\node[cSteel,font=\footnotesize] at (0,-1.35){boundary};
+\node[cSteel] at (0,1.45){surroundings};
+% energy entering: positive
+\draw[->,cAcc,line width=1.1pt] (-4.0,0.5)--(-1.6,0.5);
+\node[above,cAcc] at (-2.8,0.5){heat in: $q>0$};
+\draw[->,cPrim,line width=1.1pt] (-4.0,-0.5)--(-1.6,-0.5);
+\node[below,cPrim,align=center] at (-2.8,-0.55){work done \emph{on} it:\\$w>0$ (compression)};
+% energy leaving: negative
+\draw[->,cAcc,line width=1.1pt] (1.6,0.5)--(4.0,0.5);
+\node[above,cAcc] at (2.8,0.5){heat out: $q<0$};
+\draw[->,cPrim,line width=1.1pt] (1.6,-0.5)--(4.0,-0.5);
+\node[below,cPrim,align=center] at (2.8,-0.55){work done \emph{by} it:\\$w<0$ (expansion)};
+% headings
+\node[font=\footnotesize\bfseries] at (-2.8,1.45){energy in: $U$ rises};
+\node[font=\footnotesize\bfseries] at (2.8,1.45){energy out: $U$ falls};
+\end{tikzpicture}

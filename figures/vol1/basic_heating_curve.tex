@@ -1,0 +1,24 @@
+% fig:basic-heating-curve: heating curve of water at 1 bar (temperature against heat supplied); cached by \tikzfig
+% Added 2026-12-08 (Class-10-ready pass). Plateau lengths are schematic, not to scale.
+\begin{tikzpicture}[font=\footnotesize,y=0.025cm]
+% axes
+\draw[ink,->] (0,-30)--(10.2,-30) node[below left=1pt,font=\scriptsize]{heat supplied (at a steady rate) $\rightarrow$};
+\draw[ink,->] (0,-30)--(0,140);
+\node[rotate=90,font=\scriptsize] at (-1.05,55){temperature / $^\circ$C};
+\foreach \t in {-20,0,100}{\draw[ink] (-0.08,\t)--(0.08,\t) node[left=4pt,font=\scriptsize]{$\t$};}
+\draw[cGrey,dashed] (0,0)--(1.2,0); \draw[cGrey,dashed] (0,100)--(4.8,100);
+% curve
+\draw[cPrim,very thick] (0.3,-20)--(1.2,0);
+\draw[cCrim,very thick] (1.2,0)--(2.9,0);
+\draw[cPrim,very thick] (2.9,0)--(4.8,100);
+\draw[cCrim,very thick] (4.8,100)--(8.6,100);
+\draw[cPrim,very thick] (8.6,100)--(9.4,125);
+\foreach \p in {(1.2,0),(2.9,0),(4.8,100),(8.6,100)}{\fill[ink] \p circle(1.6pt);}
+% segment labels
+\node[font=\scriptsize,anchor=north west] at (0.85,-12){ice warms};
+\node[font=\scriptsize,align=center] at (2.05,22){ice melts\\(solid + liquid)};
+\node[font=\scriptsize,align=left,anchor=west] at (3.95,42){water\\warms};
+\node[font=\scriptsize,align=center] at (6.7,120){water boils (liquid + gas)};
+\node[font=\scriptsize,align=center] at (6.7,74){temperature constant:\\heat breaks attractions};
+\node[font=\scriptsize,align=left,anchor=north west] at (8.95,96){steam\\warms};
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+% fig:thermo-coffee-cup-calorimeter: a constant-pressure (coffee-cup) calorimeter; cached by \tikzfig
+\begin{tikzpicture}[font=\small,>=bookhead]
+% outer and inner foam cups (tapered)
+\draw[outline,fill=cMoon] (-1.45,2.4)--(-1.15,0)--(1.15,0)--(1.45,2.4);
+\draw[outline,fill=white] (-1.25,2.4)--(-0.98,0.18)--(0.98,0.18)--(1.25,2.4);
+% solution
+\fill[cPrim!18] (-1.12,1.55)--(-0.99,0.2)--(0.99,0.2)--(1.12,1.55)--cycle;
+\draw[thin line,cPrim] (-1.12,1.55)--(1.12,1.55);
+% loose lid (not sealed: open to the atmosphere)
+\draw[outline,fill=cSteel!40] (-1.6,2.4) rectangle (1.6,2.6);
+% thermometer
+\draw[outline,fill=white] (0.35,0.45) rectangle (0.5,3.6);
+\fill[cCrim] (0.425,0.42) circle(0.09); \fill[cCrim] (0.39,0.45) rectangle (0.46,2.0);
+% stirrer
+\draw[outline] (-0.45,0.35)--(-0.45,3.6); \draw[outline] (-0.75,0.35)--(-0.15,0.35);
+% labels
+\draw[leader] (0.5,3.3)--(2.2,3.3) node[right]{thermometer (reads $\Delta T$)};
+\draw[leader] (1.6,2.5)--(2.2,2.5) node[right,align=left]{loose lid: pressure stays\\atmospheric};
+\draw[leader] (1.05,1.0)--(2.2,1.3) node[right,align=left]{reaction mixture\\(dilute aqueous solution)};
+\draw[leader] (1.3,0.3)--(2.2,0.3) node[right]{two nested foam cups (insulation)};
+\draw[leader] (-0.45,3.3)--(-1.9,3.3) node[left]{stirrer};
+\end{tikzpicture}

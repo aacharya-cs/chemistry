@@ -117,3 +117,18 @@ Every figure rendered at 150 dpi and inspected after each change.
 | 6 | Practice problems | 10, one broken (No. 7), mostly qualitative | 14, graded, with four new numerical ones (reversible compression, bomb calorimeter for graphite, CaCO₃ T_c = 1110 K from tables, K from ΔG°); all answers recomputed | fixed |
 | 7 | Problem 8.2 | Rounded ΔfH data (−400, −300, −1300) presented as real | Marked "rounded values" | fixed |
 | 8 | Problem 26.2 (MgO + C) | 2480 K treated literally although Mg boils at 1363 K | Note that the estimate gives only the order of magnitude | fixed |
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as ch01 (see there). Two writers (foundations to calorimetry; thermochemistry to Gibbs energy). All
+existing content, labels and numbers kept; every new number recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| T1 | foundations, first law | State versus path analogies, Δ toolkit, examples on choosing and classifying systems; U pictured molecularly; sign-convention Figure thermo-sign-convention; two-routes, compression, two-stage expansion and pump examples; pV-is-energy and area/ln toolkits; Table thermo-special-processes | fixed |
+| T2 | enthalpy, calorimetry | Why enthalpy is invented (zinc and acid), ΔH = ΔU + Δn_g RT in steps, ammonia example; heat-capacity examples (mixing, N2, adiabatic); coffee-cup Figure thermo-coffee-cup-calorimeter, calibration, calorimetry method, NH4NO3 dissolution example | fixed |
+| T3 | thermochemistry, Hess | Seven enthalpy families as labelled topics; bond-enthalpy ladder Figure thermo-bond-ladder-hcl, HCl and methane examples (gases-only limit); Hess derivation and graphite-to-diamond example | fixed |
+| T4 | entropy, Gibbs | Counting toolkit with 10 particles, energy-quanta example (why heat flows hot to cold), why S uses ln W, R ln 2 by counting and by q/T; fuel cell, four-case sorting, ammonia crossover (464 K), ΔfG°(NH3) examples | fixed |
+| T5 | correctness | Table thermo-dg-k: K at ΔG° = -10 kJ/mol is 57 (56.6), not 56; now matches ch06 | fixed |
+| T6 | integration | Two natural-log toolkits overlapped; the second trimmed to the products-into-sums rule with a pointer to the first | fixed |
+| T7 | every section | Check-your-understanding box (4 items) | fixed |

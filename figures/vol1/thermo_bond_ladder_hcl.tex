@@ -1,0 +1,25 @@
+% fig:thermo-bond-ladder-hcl: bond-enthalpy ladder for H2 + Cl2 -> 2HCl (to scale); cached by \tikzfig
+\begin{tikzpicture}[font=\small,y=0.0052cm,>=bookhead]
+% enthalpy axis
+\draw[->,outline] (-0.4,-260)--(-0.4,760) node[above]{$H/\mathrm{kJ\,mol^{-1}}$};
+\foreach \v in {-200,0,200,400,600}{\draw[outline] (-0.47,\v)--(-0.4,\v) node[left,font=\footnotesize]{$\v$};}
+% levels
+\draw[curve,cInk] (0.3,0)--(2.9,0);
+\node[right] at (7.0,0){$\mathrm{H_2(g)+Cl_2(g)}$\quad $0$};
+\draw[guide] (2.9,0)--(7.0,0);
+\draw[curve,cInk] (0.3,242)--(2.9,242);
+\node[right] at (7.0,242){$\mathrm{H_2(g)+2Cl(g)}$\quad $+242$};
+\draw[guide] (2.9,242)--(7.0,242);
+\draw[curve,cInk] (0.3,678)--(6.6,678);
+\node[right] at (7.0,678){$\mathrm{2H(g)+2Cl(g)}$\quad $+678$ (separate atoms)};
+\draw[curve,cInk] (4.2,-184)--(6.6,-184);
+\node[right] at (7.0,-184){$\mathrm{2HCl(g)}$\quad $-184$};
+% breaking (up)
+\draw[->,cPrim,very thick] (0.9,6)--(0.9,236) node[midway,right,align=left,font=\footnotesize]{break Cl--Cl\\$+242$};
+\draw[->,cPrim,very thick] (0.9,248)--(0.9,672) node[midway,right,align=left,font=\footnotesize]{break H--H\\$+436$};
+% forming (down)
+\draw[->,cCrim,very thick] (5.6,672)--(5.6,-178) node[pos=0.25,left,align=right,font=\footnotesize]{form\\$2\times$H--Cl\\$-862$};
+% net
+\draw[->,cAcc,very thick] (3.3,-4)--(4.5,-180);
+\node[cAcc,align=left,font=\footnotesize] at (3.0,-120){net\\$-184$};
+\end{tikzpicture}

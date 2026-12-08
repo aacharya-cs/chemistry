@@ -123,3 +123,20 @@ stylecheck 0 issues. All numbers recomputed in Python (standard library).
 | 10 | Practice problems | 10 problems, all routine; answer 1 had a broken nested list (item (a) inside a sub-enumerate) | 16 graded problems covering classification, s.f., units, STP volume, formulae, limiting reactant, mole fraction/molality, normality, n-factor trap, volume strength; answers same count and order, all recomputed | fixed |
 
 No `owner` items.
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Owner's request: the same enhancement as Vol I ch06-ch08 (why-first openings from Class 9-10, `\inwords` glosses,
+small-step derivations, "Maths toolkit" boxes, plan/table/check worked examples, misconceptions, limits, a
+check-your-understanding box per section). Two writers (sections up to Dalton; masses to titration), one brief.
+All existing content, labels and numbers kept; every new number recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| B1 | matter, measurement | Class 9 links; states with heating curve (Figure basic-heating-curve), classification by particle size, physical versus chemical change; toolkits for scientific notation (index laws derived), dimensional analysis and significant figures (rules explained); 9 new examples | fixed |
+| B2 | laws, Dalton | Each law with a particle picture (Figure basic-laws-particle-picture), example and limits; multiple-proportions method; Avogadro's diatomic argument; derivation of the laws from Dalton's postulates (Table basic-laws-postulates); Example basic-dalton-oxygen | fixed |
+| B3 | masses, mole | Weighted average toolkit; counting by weighing (Figure basic-counting-by-weighing) and where analogies break; mole ladder of six conversions; why gases share a molar volume (22.7 L at STP) | fixed |
+| B4 | formulae, stoichiometry | Decimal-ratio toolkit, magnetite and vapour-density examples; stoichiometry map (Figure basic-stoichiometry-map); limiting reactant with a before-change-after table; 13 new examples | fixed |
+| B5 | concentration, titration | Why each concentration measure exists, comparison Table basic-concentration-units; millimole toolkit; standard solution, mixing, direct titration and 20-volume H2O2 examples | fixed |
+| B6 | correctness | Rice-grain analogy: a mole of grains covers the land about 80 m deep, not "about a kilometre" | fixed |
+| B7 | every section | Check-your-understanding box (4 items) | fixed |
