@@ -196,6 +196,8 @@
 % \volumetocline{numeral}{title}{page}: the top level of the contents
 \newcommand{\volumetocline}[3]{\par\addvspace{20pt}\noindent
   {\Large\scshape Volume #1\quad\bfseries\upshape #2\hfill\normalsize\mdseries #3}\par\addvspace{2pt}}
+% Four-digit page numbers (the book passed 1000 pages) need a wider page-number box in the contents.
+\makeatletter\renewcommand{\@pnumwidth}{2.2em}\renewcommand{\@tocrmarg}{2.9em}\makeatother
 \titlecontents{part}[0pt]
   {\addvspace{14pt}\large\bfseries}{}{}{}[\addvspace{4pt}]
 \titlecontents{chapter}[1.6em]
