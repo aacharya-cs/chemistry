@@ -1,0 +1,25 @@
+% fig:alc-williamson-sn2-e2: the two Williamson disconnections of 2-ethoxy-2-methylpropane.
+% Top: tert-butoxide + bromoethane, SN2 at the open primary carbon (ether).  Bottom: ethoxide +
+% 2-bromo-2-methylpropane; the tertiary carbon is blocked, ethoxide removes a beta-H (E2) and
+% 2-methylpropene forms.  Drawn inline by \figinput (chemfig, \chemmove).
+{\setchemfig{atom sep=2.0em}%
+\renewcommand{\arraystretch}{1.1}%
+\begin{tabular}{@{}l@{}}
+\small\textbf{Right:} sodium \emph{tert}-butoxide + bromoethane \quad (S$_\mathrm{N}$2 at a primary carbon)\\[10pt]
+\chemfig{H_3C-C(-[2]CH_3)(-[6]CH_3)-@{wa}O^{-}}\hspace{1.6em}%
+\chemfig{@{wb}C(-[:90]CH_3)(<[:220]H)(<:[:310]H)-[@{wbx}]@{wx}Br}%
+\chemmove{\draw[curly](wa.east)..controls +(35:6mm) and +(150:6mm)..(wb.west);
+          \draw[curly](wbx)..controls +(-90:5mm) and +(-120:5mm)..(wx.south);}%
+\ \ \raisebox{-0.2em}{$\xrightarrow{\ \text{S}_\text{N}2\ }$}\ \
+\chemfig{H_3C-C(-[2]CH_3)(-[6]CH_3)-O-CH_2CH_3}\ \ $+$\ \ \chemfig{Br^{-}}\\[2pt]
+\hspace*{7.4em}{\scriptsize\color{cSteel}back of the CH$_2$ carbon is open}\hspace{6.0em}{\scriptsize\color{cSteel}2-ethoxy-2-methylpropane}\\[16pt]
+\small\textbf{Wrong:} sodium ethoxide + 2-bromo-2-methylpropane \quad (E2 at a tertiary carbon)\\[16pt]
+\chemfig{CH_3CH_2-[,1.3]@{ea}O^{-}}\hspace{1.4em}%
+\chemfig{@{eh}H-[@{ehc}]CH_2-[@{ecc}]C(-[:90]CH_3)(-[:-90]CH_3)-[@{ecx}]@{ex}Br}%
+\chemmove{\draw[curly](ea.east)..controls +(-40:6mm) and +(-140:6mm)..(eh.south west);
+          \draw[curly](ehc)..controls +(90:6mm) and +(90:6mm)..(ecc);
+          \draw[curly](ecx)..controls +(-80:6mm) and +(-110:5mm)..(ex.south);}%
+\ \ \raisebox{-0.2em}{$\xrightarrow{\ \text{E2}\ }$}\ \
+\chemfig{H_2C=C(-[:30]CH_3)(-[:-30]CH_3)}\ \ $+$\ \ \chemfig{CH_3CH_2OH}\ \ $+$\ \ \chemfig{Br^{-}}\\[10pt]
+\hspace*{3.8em}{\scriptsize\color{cSteel}back of the tertiary carbon blocked: a $\beta$-H is attacked instead}\hspace{1.2em}{\scriptsize\color{cSteel}2-methylpropene}
+\end{tabular}}

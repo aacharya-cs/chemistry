@@ -102,3 +102,15 @@ No content was deleted. One block was moved: the haloform reaction went from the
 None. The chapter cites section labels in other chapters (sec:bond-pi-bond, sec:bond-bond-polarity,
 sec:elec-makes-acid-strong, sec:alc-grignard-reagents-building, sec:hydro-directive-influence-substituents).
 If those labels are renamed in their own passes, these references must follow.
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01. Two writers. All existing content, labels and numbers kept; every new number recomputed.
+
+| # | where | change | status |
+|---|---|---|---|
+| K1 | structure, preparation | Planarity and polarity from MOs (Figure carbonyl-pi-mo-levels), dipole estimate; naming reasons; oxidation ladder and why PCC stops | fixed |
+| K2 | nucleophilic addition | Arrow reasons; acid-catalysed mechanism; nucleophile-family table and ideabox; aldehyde vs ketone with energy profile (Figure carbonyl-addition-energy-profile); bisulphite and acetal mechanisms; free-hydroxylamine toolkit and pH example | fixed |
+| K3 | reduction, oxidation, α-H | Hydride strength; reducing-agent choice table; Tollens/Fehling half-equations; enolate acidity (Figure carbonyl-enolate-orbitals); haloform logic; crossed-aldol count (4 aldols, 12 stereoisomers); Cannizzaro hydride transfer | fixed |
+| K4 | correctness | Hydration-constants caption "factors between about 7 and 2000" (was "ten to a thousand"), label overlap fixed; boiling-point caption ranges corrected; HCN excess-base reason made precise; aldol α-H "doubly activated" corrected; "an aldolase"; Cannizzaro explanation rewritten | fixed |
+| K5 | every section | Check-your-understanding box | fixed |

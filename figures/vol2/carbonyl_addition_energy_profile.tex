@@ -1,0 +1,30 @@
+% fig:carbonyl-addition-energy-profile: schematic energy profiles for the first (slow) step of nucleophilic
+% addition to an aldehyde and to a ketone, drawn from a common starting level. The ketone has the higher
+% transition state and the less stable tetrahedral product. Half-cosine segments, so maxima and minima
+% have zero slope where labelled.  Cached by \tikzfig.
+\begin{tikzpicture}
+\begin{axis}[width=10.5cm,height=6.4cm,xmin=0,xmax=10,ymin=0,ymax=11,xtick=\empty,ytick=\empty,
+  axis lines=left,xlabel={reaction coordinate},ylabel={energy},label style={font=\small},clip=false]
+% aldehyde
+\addplot[cPrim,very thick,domain=0.3:1.5]{4};
+\addplot[cPrim,very thick,domain=1.5:4.8,samples=60]{4+3.6*(1-cos(180*(x-1.5)/3.3))/2};
+\addplot[cPrim,very thick,domain=4.8:8.0,samples=60]{7.6-4.6*(1-cos(180*(x-4.8)/3.2))/2};
+\addplot[cPrim,very thick,domain=8.0:9.8]{3.0};
+% ketone
+\addplot[cCrim,very thick,dashed,domain=1.5:4.8,samples=60]{4+5.6*(1-cos(180*(x-1.5)/3.3))/2};
+\addplot[cCrim,very thick,dashed,domain=4.8:8.0,samples=60]{9.6-4.6*(1-cos(180*(x-4.8)/3.2))/2};
+\addplot[cCrim,very thick,dashed,domain=8.0:9.8]{5.0};
+% barriers
+\draw[densely dotted,cGrey] (axis cs:1.5,4)--(axis cs:4.8,4);
+\draw[<->,thick,cPrim] (axis cs:4.55,4.1)--(axis cs:4.55,7.5);
+\node[font=\scriptsize,text=cPrim,anchor=east] at (axis cs:4.45,4.6){$E_a$};
+\draw[<->,thick,cCrim] (axis cs:5.05,4.1)--(axis cs:5.05,9.5);
+\node[font=\scriptsize,text=cCrim,anchor=west] at (axis cs:5.15,4.4){$E_a$};
+% labels
+\node[font=\scriptsize,anchor=north,align=center] at (axis cs:0.9,3.8){C=O + Nu$^-$};
+\node[font=\scriptsize,anchor=south,align=center,text=cCrim] at (axis cs:4.8,9.75){ketone TS: more crowded};
+\node[font=\scriptsize,anchor=west,align=left,text=cCrim] at (axis cs:8.1,6.1){ketone alkoxide:\\two R groups crowded};
+\node[font=\scriptsize,anchor=north west,align=left,text=cPrim] at (axis cs:8.1,2.8){aldehyde alkoxide};
+\node[font=\scriptsize,anchor=north west,align=left] at (axis cs:0.3,10.8){\textcolor{cPrim}{solid: aldehyde}\\\textcolor{cCrim}{dashed: ketone}};
+\end{axis}
+\end{tikzpicture}

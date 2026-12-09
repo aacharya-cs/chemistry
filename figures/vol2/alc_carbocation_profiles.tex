@@ -1,0 +1,31 @@
+% fig:alc-carbocation-profiles: schematic energy profiles for loss of water from a protonated
+% tertiary, secondary and primary alcohol (the slow step of S_N1, E1 and the Lucas test); cached by \tikzfig.
+% Half-cosine segments, as in hydro_markovnikov_profile.
+\begin{tikzpicture}
+\begin{axis}[width=11.5cm,height=7.0cm,xmin=0,xmax=10,ymin=0,ymax=13,xtick=\empty,ytick=\empty,
+  axis lines=left,xlabel={reaction coordinate},ylabel={energy},label style={font=\small},clip=false]
+\addplot[cInk,curve,domain=0.2:1.4]{3};
+% primary: not formed
+\addplot[cGrey,curve,dash pattern=on 5pt off 2pt,domain=1.4:3.6,samples=50]{3+9.0*(1-cos(180*(x-1.4)/2.2))/2};
+\addplot[cGrey,curve,dash pattern=on 5pt off 2pt,domain=3.6:5.0,samples=50]{12-1.2*(1-cos(180*(x-3.6)/1.4))/2};
+\addplot[cGrey,curve,dash pattern=on 5pt off 2pt,domain=5.0:5.8]{10.8};
+% secondary
+\addplot[cPrim,curve,domain=1.4:3.6,samples=50]{3+5.6*(1-cos(180*(x-1.4)/2.2))/2};
+\addplot[cPrim,curve,domain=3.6:5.0,samples=50]{8.6-1.6*(1-cos(180*(x-3.6)/1.4))/2};
+\addplot[cPrim,curve,domain=5.0:5.8]{7.0};
+% tertiary
+\addplot[cTeal,curve,domain=1.4:3.6,samples=50]{3+3.0*(1-cos(180*(x-1.4)/2.2))/2};
+\addplot[cTeal,curve,domain=3.6:5.0,samples=50]{6.0-1.6*(1-cos(180*(x-3.6)/1.4))/2};
+\addplot[cTeal,curve,domain=5.0:5.8]{4.4};
+\node[font=\small,anchor=north,align=center] at (axis cs:0.9,2.8){$\mathrm{R{-}\overset{+}{O}H_2}$};
+\node[font=\small,anchor=west,text=cGrey!60!cInk,align=left] at (axis cs:5.9,10.8){1° cation: not formed\\(1° alcohols react by S$_\mathrm{N}$2 or E2)};
+\node[font=\small,anchor=west,text=cPrim,align=left] at (axis cs:5.9,7.0){2° cation + $\mathrm{H_2O}$\\Lucas: cloudy in about 5 min};
+\node[font=\small,anchor=west,text=cTeal,align=left] at (axis cs:5.9,4.4){3° cation + $\mathrm{H_2O}$\\Lucas: cloudy at once};
+\draw[guide] (axis cs:1.4,3)--(axis cs:3.6,3);
+\draw[{smallhead}-{smallhead},thin line,cTeal] (axis cs:3.6,3)--(axis cs:3.6,5.95);
+\node[font=\footnotesize,text=cTeal,anchor=west] at (axis cs:3.65,4.1){$E_a$ (3°)};
+\draw[guide] (axis cs:3.6,8.6)--(axis cs:0.8,8.6);
+\draw[{smallhead}-{smallhead},thin line,cPrim] (axis cs:1.0,3)--(axis cs:1.0,8.6);
+\node[font=\footnotesize,text=cPrim,anchor=west] at (axis cs:1.05,7.6){$E_a$ (2°)};
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,32 @@
+% fig:halo-mechanism-flowchart: decision chart for SN1, SN2, E1, E2; cached by \tikzfig
+% One row per kind of carbon (first question); boxes to the right answer the second
+% question (what is the reagent?).
+\begin{tikzpicture}[font=\small,
+  q/.style={draw=cInk,thin line,rounded corners=2pt,fill=cMoon,align=center,text width=2.3cm,inner sep=3pt,minimum height=1.3cm},
+  a/.style={draw=cTeal,line width=0.7pt,rounded corners=2pt,fill=cTeal!10,align=center,text width=2.95cm,inner sep=2.5pt,minimum height=1.3cm,font=\footnotesize},
+  arr/.style={-smallhead,thin line,cInk}]
+\node[draw=cInk,thin line,rounded corners=2pt,align=center,inner sep=3pt] (s) at (0,0.2)
+  {1. Which carbon carries X?};
+\node[font=\small\bfseries,text=cSteel] at (7.15,0.2) {2. What is the reagent?};
+\node[q] (r1) at (0,-1.5) {methyl or 1\textdegree};
+\node[q] (r2) at (0,-3.3) {2\textdegree};
+\node[q] (r3) at (0,-5.1) {3\textdegree};
+\node[q] (r4) at (0,-6.9) {vinyl or aryl (sp$^2$)};
+\draw[thin line,cInk] (s.south)--++(0,-0.15)-|(-1.65,-6.9);
+\foreach \r in {r1,r2,r3,r4}{\draw[arr] (-1.65,0|-\r.west)--(\r.west);}
+% methyl / primary
+\node[a] (a11) at (3.85,-1.5) {good nucleophile\\(also $\mathrm{OH^-}$, $\mathrm{RO^-}$):\\\textbf{S$_\mathrm{N}$2}};
+\node[a] (a12) at (7.15,-1.5) {bulky base\\$\mathrm{(CH_3)_3CO^-}$:\\\textbf{E2}};
+\node[a] (a13) at (10.45,-1.5) {water, alcohol:\\too slow\\(no reaction)};
+% secondary
+\node[a] (a21) at (3.85,-3.3) {good nucleophile,\\weak base ($\mathrm{I^-}$, $\mathrm{CN^-}$):\\\textbf{S$_\mathrm{N}$2}};
+\node[a] (a22) at (7.15,-3.3) {strong base: \textbf{E2}\\(hot, alcoholic); some\\S$_\mathrm{N}$2 if cool, aqueous};
+\node[a] (a23) at (10.45,-3.3) {water, alcohol:\\slow \textbf{S$_\mathrm{N}$1 + E1}};
+% tertiary
+\node[a] (a31) at (3.85,-5.1) {no S$_\mathrm{N}$2\\(back is blocked)};
+\node[a] (a32) at (7.15,-5.1) {any strong base:\\\textbf{E2}};
+\node[a] (a33) at (10.45,-5.1) {water, alcohol:\\\textbf{S$_\mathrm{N}$1 + E1}\\(heat favours E1)};
+% sp2
+\node[a,text width=9.45cm] (a41) at (7.15,-6.9) {none of the four: no backside, no stable cation\\(S$_\mathrm{N}$Ar only with \emph{ortho}/\emph{para} nitro groups)};
+\foreach \r/\b in {r1/a11,r2/a21,r3/a31,r4/a41}{\draw[arr] (\r.east)--(\b.west);}
+\end{tikzpicture}

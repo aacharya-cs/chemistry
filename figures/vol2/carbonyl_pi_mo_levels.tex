@@ -1,0 +1,52 @@
+% fig:carbonyl-pi-mo-levels: the pi molecular orbitals of C=O from a carbon 2p and a lower-lying oxygen 2p
+% orbital. The bonding pi lies nearer O 2p and is larger on O; the empty pi* lies nearer C 2p and is larger
+% on C. The oxygen lone pair (n) is the highest filled level. Schematic energies.  Cached by \tikzfig.
+\begin{tikzpicture}[font=\footnotesize]
+% energy axis
+\draw[-bookhead,thin line,cInk] (-2.1,-2.4) -- (-2.1,3.9) node[above] {energy};
+% atomic levels
+\draw[line width=1.1pt,cPrim] (0,1.1) -- (1.1,1.1);
+\node[anchor=east] at (-0.05,1.1) {C $2p$};
+\draw[-bookhead,thin line,cInk] (0.55,0.88) -- (0.55,1.32);
+\node[cSteel,align=center,anchor=north] at (-0.2,0.80) {higher: carbon holds\\its electrons loosely\\($\Delta_\mathrm{i}H$ 1086 kJ\,mol$^{-1}$)};
+\draw[line width=1.1pt,cCrim] (7.2,-0.35) -- (8.3,-0.35);
+\node[anchor=west] at (8.35,-0.35) {O $2p$};
+\draw[-bookhead,thin line,cInk] (7.75,-0.57) -- (7.75,-0.13);
+\node[cSteel,align=center,anchor=north] at (8.0,-0.70) {lower: oxygen holds\\its electrons tightly\\($\Delta_\mathrm{i}H$ 1314 kJ\,mol$^{-1}$)};
+% molecular levels
+\draw[line width=1.1pt,cInk] (2.8,2.75) -- (4.0,2.75);
+\draw[line width=1.1pt,cInk] (2.8,-1.65) -- (4.0,-1.65);
+\draw[line width=1.1pt,cTeal] (2.8,0.15) -- (4.0,0.15);
+% electrons
+\draw[-bookhead,thin line,cInk] (3.25,-1.87) -- (3.25,-1.43);
+\draw[-bookhead,thin line,cInk] (3.55,-1.43) -- (3.55,-1.87);
+\draw[-bookhead,thin line,cInk] (3.25,-0.07) -- (3.25,0.37);
+\draw[-bookhead,thin line,cInk] (3.55,0.37) -- (3.55,-0.07);
+% correlation lines
+\draw[guide] (1.1,1.1) -- (2.8,2.75) (1.1,1.1) -- (2.8,-1.65);
+\draw[guide] (7.2,-0.35) -- (4.0,2.75) (7.2,-0.35) -- (4.0,-1.65);
+% level labels
+\node[anchor=east] at (2.75,2.75) {$\pi^*$};
+\node[anchor=east] at (2.75,-1.65) {$\pi$};
+\node[anchor=west,cTeal] at (4.05,0.15) {$n$: O lone pair};
+% pi* sketch (above its level): large lobe on C, small on O, phases opposite across the bond
+\begin{scope}[shift={(3.4,3.55)}]
+\draw[thin line,cInk] (-0.35,0) -- (0.35,0);
+\fill[cPrim!35,draw=cPrim,thin line] (-0.35,0.30) ellipse (0.13 and 0.30);
+\fill[cCrim!30,draw=cCrim,thin line] (-0.35,-0.30) ellipse (0.13 and 0.30);
+\fill[cCrim!30,draw=cCrim,thin line] (0.35,0.13) ellipse (0.07 and 0.13);
+\fill[cPrim!35,draw=cPrim,thin line] (0.35,-0.13) ellipse (0.07 and 0.13);
+\end{scope}
+\node[anchor=west,align=left] at (4.3,3.55) {$\pi^*$ (empty): larger lobe on \textbf{C};\\the orbital a nucleophile fills};
+% pi sketch (below its level): small lobe on C, large on O, same phase across the bond
+\begin{scope}[shift={(3.4,-2.6)}]
+\fill[cPrim!35,draw=cPrim,thin line] (-0.35,0.13) ellipse (0.07 and 0.13);
+\fill[cCrim!30,draw=cCrim,thin line] (-0.35,-0.13) ellipse (0.07 and 0.13);
+\fill[cPrim!35,draw=cPrim,thin line] (0.35,0.30) ellipse (0.13 and 0.30);
+\fill[cCrim!30,draw=cCrim,thin line] (0.35,-0.30) ellipse (0.13 and 0.30);
+\draw[thin line,cInk] (-0.35,0) -- (0.35,0);
+\end{scope}
+\node[anchor=west,align=left] at (4.3,-2.6) {$\pi$ (filled): larger lobe on \textbf{O};\\the pair spends more time on oxygen};
+\node[cSteel,font=\scriptsize] at (2.80,3.55) {C};\node[cSteel,font=\scriptsize] at (3.98,3.55) {O};
+\node[cSteel,font=\scriptsize] at (2.84,-2.6) {C};\node[cSteel,font=\scriptsize] at (4.07,-2.6) {O};
+\end{tikzpicture}

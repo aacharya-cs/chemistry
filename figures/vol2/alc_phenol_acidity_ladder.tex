@@ -1,0 +1,35 @@
+% fig:alc-phenol-acidity-ladder: pKa ladder of phenol, nitrophenols, cresols, water and ethanol, with the
+% carbonic-acid line (6.4) that decides the NaHCO3 test; cached by \tikzfig.  y = pKa (0.5 cm per unit).
+\begin{tikzpicture}[x=1cm,y=0.5cm,font=\footnotesize]
+\draw[cInk,thick] (0,-0.3) -- (0,16.6);
+\foreach \p in {0,2,4,6,8,10,12,14,16} {\draw[cInk] (-0.1,\p) -- (0.1,\p); \node[anchor=east,cInk] at (-0.15,\p) {\p};}
+\node[rotate=90,cInk] at (-0.85,8) {p$K_a$ in water at 298 K};
+\draw[-{Stealth[length=5pt]},cSteel,thick] (-1.45,12.5) -- (-1.45,3.5);
+\node[rotate=90,cSteel] at (-1.75,8) {stronger acid};
+% carbonic acid line
+\draw[cAcc,thick,dashed] (-0.1,6.4) -- (7.0,6.4);
+\node[anchor=west,align=left,cAcc] at (7.05,6.4) {carbonic acid 6.4\\[-1pt]{\scriptsize\color{cSteel}acids below this line}\\[-1pt]{\scriptsize\color{cSteel}liberate CO$_2$ from NaHCO$_3$}};
+% points
+\foreach \p in {0.71,4.09,7.15,7.23,8.3} {\fill[cCrim] (0,\p) circle (2.2pt);}
+\fill[cInk] (0,10.0) circle (2.2pt);
+\foreach \p in {10.09,10.26,10.29} {\fill[cTeal] (0,\p) circle (1.8pt);}
+\foreach \p in {15.7,15.9} {\fill[cSteel] (0,\p) circle (2.2pt);}
+% leaders and labels
+\draw[cGrey] (0.1,0.71) -- (0.45,0.71);
+\node[anchor=west,cCrim] at (0.5,0.71) {picric acid (2,4,6-trinitrophenol) 0.71};
+\draw[cGrey] (0.1,4.09) -- (0.45,4.09);
+\node[anchor=west,cCrim] at (0.5,4.09) {2,4-dinitrophenol 4.09};
+\draw[cGrey] (0.1,7.19) -- (0.45,7.6);
+\node[anchor=west,cCrim] at (0.5,7.6) {\emph{p}-nitrophenol 7.15, \emph{o}-nitrophenol 7.23};
+\draw[cGrey] (0.1,8.3) -- (0.45,8.75);
+\node[anchor=west,cCrim] at (0.5,8.75) {\emph{m}-nitrophenol 8.3};
+\draw[cGrey] (0.1,10.0) -- (0.45,9.85);
+\node[anchor=west,cInk] at (0.5,9.85) {phenol 10.0};
+\draw[cGrey] (0.1,10.2) -- (0.45,11.0);
+\node[anchor=west,cTeal] at (0.5,11.0) {cresols: \emph{m} 10.09, \emph{p} 10.26, \emph{o} 10.29};
+\draw[cGrey] (0.1,15.8) -- (0.45,15.8);
+\node[anchor=west,cSteel] at (0.5,15.8) {water 15.7, ethanol 15.9};
+% bracket for nitro groups
+\draw[cCrim!70] (5.9,0.71) -- (6.05,0.71) -- (6.05,8.3) -- (5.9,8.3);
+\node[anchor=west,align=left,cCrim] at (6.1,2.6) {each \emph{ortho} or \emph{para} NO$_2$\\[-1pt]lowers p$K_a$ by about 3};
+\end{tikzpicture}

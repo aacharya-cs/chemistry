@@ -109,3 +109,15 @@ were renumbered.
 | # | where | problem | fix | status |
 |---|---|---|---|---|
 | 1 | Picric acid pKa (this chapter, and ch03) | The book uses 0.4 (ch03, so here too, for consistency). NCERT gives 0.71. The book's policy is the NCERT value in exam-facing text with the measured value in a note | Table tab:alc-acidity has a note giving NCERT's 0.71 and the 0.3--0.7 range. Recommendation: change ch03 and this chapter together to 0.71 in the text, keeping 0.4 as the measured value in a note; the conclusions (stronger than carbonic acid, liberates CO2) do not change | owner |
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01. Two writers (alcohols; phenols and ethers). All existing content, labels and numbers kept;
+every new number recomputed.
+
+| # | where | change | status |
+|---|---|---|---|
+| O1 | alcohols | Class 10 ethanol subsection with question table; hydration and hydride-reduction mechanisms; hydrogen-bonding method and examples; pKa comparison toolkit; O–H versus C–O cleavage as the organising idea (Figure alc-bond-cleavage-map, 18O example); Lucas test by carbocation profiles (Figure alc-carbocation-profiles); dehydration and Saytzeff; oxidation-level table | fixed |
+| O2 | phenols | Cumene process and mass balance; phenoxide stabilisation in four steps, resonance method, substituent table and acidity ladder (Figure alc-phenol-acidity-ladder); why –OH activates; bromination conditions; Kolbe and Reimer–Tiemann electrophiles (comparison table) | fixed |
+| O3 | ethers | C4H10O boiling-point puzzle; Williamson halide choice (Figure alc-williamson-sn2-e2) and planning method; HI cleavage prediction method | fixed |
+| O4 | every section | Check-your-understanding box | fixed |

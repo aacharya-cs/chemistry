@@ -1,0 +1,26 @@
+% fig:halo-saytzeff-profile: two competing E2 paths from 2-bromobutane; cached by \tikzfig
+% Half-cosine segments between stationary points, as in halo_sn2_sn1_profiles.
+\begin{tikzpicture}
+\begin{axis}[width=11cm,height=7cm,xmin=0,xmax=10,ymin=0,ymax=12,xtick=\empty,ytick=\empty,
+  axis lines=left,xlabel={reaction coordinate},ylabel={energy},label style={font=\small},clip=false]
+\addplot[cInk,curve,domain=0.2:1.6]{3};
+% path to but-1-ene (higher barrier, higher product)
+\addplot[cAcc,curve,domain=1.6:5,samples=60]{3+7*(1-cos(180*(x-1.6)/3.4))/2};
+\addplot[cAcc,curve,domain=5:8.2,samples=60]{10-8.4*(1-cos(180*(x-5)/3.2))/2};
+\addplot[cAcc,curve,domain=8.2:9.6]{1.6};
+% path to but-2-ene (lower barrier, lower product)
+\addplot[cTeal,curve,domain=1.6:5,samples=60]{3+5.6*(1-cos(180*(x-1.6)/3.4))/2};
+\addplot[cTeal,curve,domain=5:8.2,samples=60]{8.6-8.0*(1-cos(180*(x-5)/3.2))/2};
+\addplot[cTeal,curve,domain=8.2:9.6]{0.6};
+\draw[guide] (axis cs:1.6,3)--(axis cs:5.6,3);
+\draw[{smallhead}-{smallhead},thin line,cAcc] (axis cs:5.45,3)--(axis cs:5.45,10);
+\draw[{smallhead}-{smallhead},thin line,cTeal] (axis cs:4.55,3)--(axis cs:4.55,8.6);
+\node[font=\small,text=cAcc,anchor=south] at (axis cs:5,10.1){TS to but-1-ene (higher)};
+\node[font=\small,text=cTeal,anchor=west,align=left] at (axis cs:0.2,9.4){TS to but-2-ene\\(lower)};
+\node[font=\small,anchor=north west,align=left] at (axis cs:0.25,2.8){2-bromobutane\\$\mathrm{+\ C_2H_5O^-}$};
+\node[font=\small,text=cAcc,anchor=west] at (axis cs:9.65,1.75){but-1-ene (minor)};
+\node[font=\small,text=cTeal,anchor=west] at (axis cs:9.65,0.55){but-2-ene (major)};
+\draw[guide] (axis cs:9.6,1.6)--(axis cs:9.6,0.6);
+\node[font=\footnotesize,text=cSteel,anchor=north west,align=left] at (axis cs:9.65,0.1){alkenes differ by about\\7--11 $\mathrm{kJ\,mol^{-1}}$};
+\end{axis}
+\end{tikzpicture}

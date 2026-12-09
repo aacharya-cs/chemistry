@@ -1,0 +1,47 @@
+% fig:alc-bond-cleavage-map: the three ways an alcohol reacts, sorted by the bond that breaks
+% (C-O, O-H, or O-H together with the carbinol C-H); cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+% the alcohol, drawn with a hydrogen on the carbinol carbon
+\node (C)  at (0,0)     {C};
+\node (O)  at (1.7,0)   {O};
+\node (H)  at (3.1,0)   {H};
+\node (R1) at (0,1.15)  {R};
+\node (R2) at (-1.25,0) {R$'$};
+\node (Hc) at (0,-1.15) {H};
+\draw[thin line,cInk] (C)--(R1);
+\draw[thin line,cInk] (C)--(R2);
+\draw[line width=2pt,cCrim] (C)--(O);
+\draw[line width=2pt,cPrim] (O)--(H);
+\draw[line width=2pt,cAcc] (C)--(Hc);
+% two lone pairs on oxygen
+\fill[cInk] (1.60,0.30) circle (0.035) (1.80,0.30) circle (0.035);
+\fill[cInk] (1.60,-0.30) circle (0.035) (1.80,-0.30) circle (0.035);
+\node[text=cCrim] at (0.85,0.32) {C--O};
+\node[text=cPrim] at (2.4,0.32) {O--H};
+\node[text=cAcc,anchor=west] at (0.12,-0.62) {C--H};
+% C-O box (left)
+\node[draw=cCrim,thin line,rounded corners=2pt,text width=4.6cm,align=left,anchor=east] (L) at (-1.8,0.6)
+ {\textcolor{cCrim}{\textbf{C--O breaks}}\\
+  --OH leaves as $\mathrm{H_2O}$ after $\mathrm{H^+}$ (or $\mathrm{ZnCl_2}$) bonds to O\\[2pt]
+  $\mathrm{ROH + HX \to RX + H_2O}$\\
+  dehydration $\to$ alkene\\
+  $\mathrm{2ROH \to ROR + H_2O}$\\(at 413 K, 1° alcohols)\\
+  $\mathrm{PCl_5}$, $\mathrm{SOCl_2}$ $\to$ RCl\\[2pt]
+  ease: $3^\circ > 2^\circ > 1^\circ$\\(carbocation stability)};
+% O-H box (right)
+\node[draw=cPrim,thin line,rounded corners=2pt,text width=4.6cm,align=left,anchor=west] (Rt) at (3.6,0.6)
+ {\textcolor{cPrim}{\textbf{O--H breaks}}\\
+  the R--O unit stays whole\\[2pt]
+  $\mathrm{ROH + Na \to RONa + \tfrac12H_2}$\\
+  $\mathrm{ROH + R''COOH \rightleftharpoons}$ ester\\
+  ceric ammonium nitrate: red\\[2pt]
+  ease: $1^\circ > 2^\circ > 3^\circ$\\(alkoxide stability, crowding)};
+% oxidation box (below)
+\node[draw=cAcc,thin line,rounded corners=2pt,text width=6.4cm,align=left,anchor=north] (B) at (0.9,-1.7)
+ {\textcolor{cAcc}{\textbf{O--H and C--H break together: oxidation}}\\
+  C=O forms on the carbinol carbon\\
+  $1^\circ \to$ aldehyde $\to$ acid;\quad $2^\circ \to$ ketone;\quad $3^\circ$: no C--H, no reaction};
+\draw[-smallhead,thin line,cCrim] (0.85,0.55) to[out=90,in=0] (L.east|-0,1.75);
+\draw[-smallhead,thin line,cPrim] (2.4,0.55) to[out=90,in=180] (Rt.west|-0,1.75);
+\draw[-smallhead,thin line,cAcc] (0.0,-1.4) -- (0.0,-1.7);
+\end{tikzpicture}

@@ -74,3 +74,16 @@ After: exbox 9, ideabox 3, mechbox 4, tablebox 4, derivbox 1, methodbox 1, figur
 | 38 | Problem type 6 (substitution vs elimination) | Method was a list | Method now classifies substrate and reagent and reads Table tab:halo-mechanism-map | fixed |
 | 39 | Summary | No item for elimination mechanisms or for choosing the mechanism | Two items added (11 in total) | fixed |
 | 40 | All problem types | Checked: Tell/Method/Trap present, at least two problems each, levels in order, every solution final; practice answers recomputed | none needed | fixed |
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01. One writer. All existing content, labels and numbers kept; every new number recomputed.
+
+| # | where | change | status |
+|---|---|---|---|
+| X1 | C–X bond, preparation | Polarity and length pictures; leaving-group reasoning; why each preparation order holds; SOCl2 yield example | fixed |
+| X2 | SN2 and SN1 | Rate-order toolkit and rate-data example (data labelled illustrative); arrows justified; SN1 in three steps; inversion and racemisation (rotation example); log-scale toolkit; nucleophile ranking | fixed |
+| X3 | elimination, decision | E1 mechanism box; Saytzeff from TS energy and alkene stability (Figure halo-saytzeff-profile); decision flowchart (Figure halo-mechanism-flowchart) with fifth step and worked secondary-halide case | fixed |
+| X4 | Grignard, haloarenes, polyhalogens | Polarity reversal; four reasons haloarenes resist; SNAr with arrows; EAS on chlorobenzene; benzyne and freon-number beyond boxes | fixed |
+| X5 | figures | E2 arrow now starts on ethoxide oxygen lone pair (was mid-label); SN1 capture step and SNAr steps given curly arrows | fixed |
+| X6 | every section | Check-your-understanding box | fixed |

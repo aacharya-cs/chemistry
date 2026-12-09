@@ -1,0 +1,61 @@
+% fig:carbonyl-enolate-orbitals: why an alpha-hydrogen is acidic and the aldehydic hydrogen is not.
+% Left: in the enolate of propanone the pair left on the alpha-carbon sits in a p orbital parallel to the
+% p orbitals of the C=O pi bond, so the three overlap into one delocalised pi system.  Right: removing the
+% aldehydic H would leave the pair in an sp2 orbital in the molecular plane, at 90 degrees to the pi
+% system, so it cannot spread onto oxygen.  Cached by \tikzfig.
+\begin{tikzpicture}[font=\footnotesize]
+% ---------- left panel: enolate ----------
+\begin{scope}
+\fill[cSlope] (-1.9,-0.5) -- (3.3,-0.5) -- (3.9,0.5) -- (-1.3,0.5) -- cycle;
+\draw[hair line,cGrey] (-1.9,-0.5) -- (3.3,-0.5) -- (3.9,0.5) -- (-1.3,0.5) -- cycle;
+\coordinate (A) at (0,0); \coordinate (C) at (1.3,0); \coordinate (O) at (2.6,0);
+% lower lobes (behind the plane)
+\foreach \x/\c in {0/cCrim,1.3/cPrim,2.6/cPrim}{
+  \fill[\c!25,draw=\c,thin line] (\x,0) .. controls (\x-0.40,-0.55) and (\x-0.28,-1.05) .. (\x,-1.05)
+     .. controls (\x+0.28,-1.05) and (\x+0.40,-0.55) .. (\x,0);}
+% sigma bonds in the plane
+\draw[line width=1pt,cInk] (A) -- (C) -- (O);
+\draw[line width=1pt,cInk] (A) -- (-0.75,0.32) (A) -- (-0.60,-0.36) (C) -- (0.86,-0.50);
+\node[left,inner sep=1pt] at (-0.75,0.32) {H};
+\node[left,inner sep=1pt] at (-0.60,-0.36) {H};
+\node[inner sep=1pt,fill=white,anchor=north] at (0.70,-0.52) {CH$_3$};
+% upper lobes
+\foreach \x/\c in {0/cCrim,1.3/cPrim,2.6/cPrim}{
+  \fill[\c!25,draw=\c,thin line] (\x,0) .. controls (\x-0.40,0.55) and (\x-0.28,1.05) .. (\x,1.05)
+     .. controls (\x+0.28,1.05) and (\x+0.40,0.55) .. (\x,0);}
+% one delocalised pi cloud over all three atoms
+\draw[cSteel,thin line,dash pattern=on 2pt off 1.5pt] (0,1.05) .. controls (0.6,1.25) and (2.0,1.25) .. (2.6,1.05);
+\draw[cSteel,thin line,dash pattern=on 2pt off 1.5pt] (0,-1.05) .. controls (0.6,-1.25) and (2.0,-1.25) .. (2.6,-1.05);
+\fill[cInk] (A) circle (1.5pt) (C) circle (1.5pt) (O) circle (1.5pt);
+\node[font=\small,fill=cSlope,inner sep=0.5pt] at (0.22,-0.2) {C$_\alpha$};
+\node[font=\small,fill=cSlope,inner sep=0.5pt] at (1.52,0.2) {C};
+\node[font=\small,fill=cSlope,inner sep=0.5pt] at (2.86,-0.2) {O};
+\node[align=center] at (1.0,2.05) {\textbf{enolate of propanone}\\pair on C$_\alpha$ in a $p$ orbital (red),};
+\node[align=center] at (1.0,1.5) {parallel to the C=O $p$ orbitals};
+\node[align=center] at (1.0,-1.75) {three $p$ orbitals overlap: one $\pi$ system,\\charge spread onto oxygen};
+\end{scope}
+% ---------- right panel: removing the aldehydic H ----------
+\begin{scope}[xshift=7.4cm]
+\fill[cSlope] (-1.7,-0.5) -- (2.8,-0.5) -- (3.4,0.5) -- (-1.1,0.5) -- cycle;
+\draw[hair line,cGrey] (-1.7,-0.5) -- (2.8,-0.5) -- (3.4,0.5) -- (-1.1,0.5) -- cycle;
+\coordinate (C) at (0.6,0); \coordinate (O) at (1.9,0);
+\foreach \x in {0.6,1.9}{
+  \fill[cPrim!25,draw=cPrim,thin line] (\x,0) .. controls (\x-0.40,-0.55) and (\x-0.28,-1.05) .. (\x,-1.05)
+     .. controls (\x+0.28,-1.05) and (\x+0.40,-0.55) .. (\x,0);}
+\draw[line width=1pt,cInk] (C) -- (O) (C) -- (-0.1,0.34);
+\node[left,inner sep=1pt] at (-0.1,0.34) {R};
+% in-plane sp2 lobe on carbon, where the H was
+\fill[cTeal!30,draw=cTeal,thin line] (C) .. controls (0.45,-0.12) and (0.05,-0.40) .. (-0.18,-0.34)
+   .. controls (-0.32,-0.24) and (0.20,-0.02) .. (C);
+\fill[cInk] (-0.02,-0.27) circle (0.8pt) (0.06,-0.21) circle (0.8pt);
+\foreach \x in {0.6,1.9}{
+  \fill[cPrim!25,draw=cPrim,thin line] (\x,0) .. controls (\x-0.40,0.55) and (\x-0.28,1.05) .. (\x,1.05)
+     .. controls (\x+0.28,1.05) and (\x+0.40,0.55) .. (\x,0);}
+\fill[cInk] (C) circle (1.5pt) (O) circle (1.5pt);
+\node[font=\small,fill=cSlope,inner sep=0.5pt] at (0.82,0.2) {C};
+\node[font=\small,fill=cSlope,inner sep=0.5pt] at (2.16,-0.2) {O};
+\node[align=center] at (0.9,2.05) {\textbf{if the aldehydic H were removed}\\pair in an sp$^2$ orbital (teal)};
+\node[align=center] at (0.9,1.5) {lying in the plane};
+\node[align=center] at (0.9,-1.75) {at $90^\circ$ to the $\pi$ system: no overlap,\\charge stuck on carbon; not acidic};
+\end{scope}
+\end{tikzpicture}
