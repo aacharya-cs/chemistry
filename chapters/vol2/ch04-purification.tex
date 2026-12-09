@@ -14,6 +14,14 @@ pharmaceutical quality control, forensic laboratories and the food industry. In 
 unit on the basic principles and techniques of organic chemistry; JEE Main lists them as the purification
 and characterisation of organic compounds.
 
+Much of this will sound familiar. Class~9 science (``Is matter around us pure?'') separated mixtures by
+evaporation, crystallisation, sublimation, distillation, fractional distillation, a separating funnel and
+paper chromatography, and Class~10 tested for carbon dioxide with lime water. What those chapters gave was a
+list of recipes: which method for which mixture. What they did not say is \emph{why} each method works, and
+so when it will fail. With the vapour pressure, solubility and equilibrium of Volume~I in hand, every recipe
+can now be explained from one or two physical ideas, and the same ideas then tell us how to choose a method
+for a mixture we have never met.
+
 \begin{motivbox}{What this chapter does, and what it builds on}
 The first part purifies. Every method in it is a piece of physical chemistry from Volume~I put to work:
 crystallisation uses the solid--solution equilibrium and solubility of \chref{ch:equilibrium}; sublimation
@@ -23,13 +31,14 @@ differential extraction is an equilibrium constant (the distribution coefficient
 and chromatography rests on the polarity and hydrogen bonding of \chref{ch:bonding} and \chref{ch:electronic}.
 The second part asks which elements a pure compound contains, by Lassaigne's sodium fusion and the colour
 tests that follow it; the precipitation reactions there are judged by the solubility products of
-\chref{ch:equilibrium}. The third part measures how much of each element is present (Liebig, Dumas,
-Kjeldahl, Carius), which is the stoichiometry, gas-law corrections and back-titration of \chref{ch:basic}
-and \chref{ch:gases}, and it ends where \chref{ch:basic} left off: from percentages to the empirical and
-molecular formula, and from the formula to the degree of unsaturation of \chref{ch:orgfound}. Later chapters
-use all of it. Fractional distillation separates crude oil in \chref{ch:hydrocarbons}; steam distillation
-separates \emph{o}- and \emph{p}-nitrophenol in \chref{ch:alcohols} and purifies aniline in \chref{ch:amines};
-chromatography and the Kjeldahl method return with amino acids and proteins in \chref{ch:biomolecules}.
+\chref{ch:equilibrium}, and the fusion itself is a redox reaction of \chref{ch:redox}. The third part
+measures how much of each element is present (Liebig, Dumas, Kjeldahl, Carius), which is the stoichiometry,
+gas-law corrections and back-titration of \chref{ch:basic}, \chref{ch:gases} and \chref{ch:redox}, and it
+ends where \chref{ch:basic} left off: from percentages to the empirical and molecular formula, and from the
+formula to the degree of unsaturation of \chref{ch:orgfound}. Later chapters use all of it. Fractional
+distillation separates crude oil in \chref{ch:hydrocarbons}; steam distillation separates \emph{o}- and
+\emph{p}-nitrophenol in \chref{ch:alcohols} and purifies aniline in \chref{ch:amines}; chromatography and the
+Kjeldahl method return with amino acids and proteins in \chref{ch:biomolecules}.
 \end{motivbox}
 
 \section{Purification}\label{sec:purif-part-purification}
@@ -40,6 +49,12 @@ from these. This part first shows how to choose a method and how to know when th
 the methods one at a time, each from the physical property it exploits.
 
 \subsection{Choosing a method, and knowing when a compound is pure}\label{sec:purif-choosing-method}
+
+Two different molecules always differ in \emph{some} physical property, because they differ in size, shape
+and the forces between them (\chref{ch:gases} ranked those forces: London forces, dipole--dipole attractions
+and hydrogen bonds). A separation is simply a way of turning one such difference into a difference of
+\emph{place}: one compound ends up in the receiver and the other stays in the flask, one in the crystals and
+the other in the solution, one at the top of a paper strip and the other near the bottom.
 
 Every purification method separates substances by a difference in one physical property: volatility,
 solubility, or the strength with which a molecule is held by a surface. Choosing the right method is
@@ -53,7 +68,9 @@ is explained in the sections that follow.
 \figcaption{fig:purif-decision-tree-choosing}{Choosing a purification method. First ask what state the compound is in, then which property separates it from its impurities. Extraction and chromatography (amber) work whatever the compound's state; the decisive questions in green are each explained from vapour pressure or solubility in this part of the chapter.}
 \end{figure}
 
-How do we know a compound is pure? A pure substance has fixed physical constants; a mixture does not.
+How do we know a compound is pure? A pure substance has fixed physical constants; a mixture does not. Class~9
+used the same idea to tell a pure substance from a mixture: pure water boils at 100\,$^\circ$C at sea level,
+salt water above it.
 
 \begin{defbox}{Criteria of purity}
 A pure \textbf{solid} melts sharply (within about 1\,$^\circ$C) at a fixed temperature, and its melting point
@@ -62,6 +79,9 @@ range. A pure \textbf{liquid} boils at a constant temperature at a given pressur
 distils at that temperature. On a thin-layer chromatography plate (Section~\ref{sec:purif-chromatography}) a
 pure compound gives a single spot.
 \end{defbox}
+
+\inwords{Purify, measure the melting point, purify again. While the melting point keeps rising and narrowing,
+impurity is still being removed; when it stops changing, the sample is as pure as this test can tell.}
 
 The melting-point criterion has a simple physical reason. An impurity dissolved in the liquid melt lowers the
 tendency of molecules to leave the liquid and rejoin the crystal (the same effect that makes salty water
@@ -72,6 +92,38 @@ an authentic sample of the compound it is suspected to be and the mixture still 
 temperature, the two are identical; if they are different, each acts as an impurity in the other and the
 mixture melts low and over a range.
 
+A picture helps. In a crystal every molecule sits in a site shaped for it, held by its neighbours on all sides.
+A foreign molecule does not fit: around it the neighbours are held less well, so the crystal there comes apart
+at a lower temperature. A few per cent of impurity can lower a melting point by several degrees, which is why
+the test is so sensitive.
+
+\begin{exbox}{Is the unknown benzoic acid?}\label{ex:purif-mixed-mp}
+\textbf{A white solid melts at 121--122\,$^\circ$C; benzoic acid melts at 122\,$^\circ$C. A 1:1 mixture of the
+solid with authentic benzoic acid melts at 104--112\,$^\circ$C. Is the solid benzoic acid?}
+
+\emph{What to look for.} Whether the mixture behaves like one pure substance or like two.
+
+\emph{Reasoning.} If the unknown were benzoic acid, the mixture would be benzoic acid and would melt sharply at
+122\,$^\circ$C. Instead it melts well below either component and over 8\,$^\circ$C: each substance is acting as
+an impurity in the other.
+
+\emph{Answer.} No. The solid is a different compound that happens to melt at nearly the same temperature, and
+its sharp melting point (121--122\,$^\circ$C) shows that it is itself pure.
+
+\emph{Check.} Two different pure compounds can share a melting point; a mixture of them cannot keep it. That is
+the whole logic of the test.
+\end{exbox}
+
+\begin{misconception}
+\emph{``A sharp melting point proves that a compound is pure.''} Almost always, but not quite: a mixture of two
+compounds in one particular proportion (a \emph{eutectic}) also melts sharply, at a temperature below that of
+either. The mixed melting point and a single spot on a chromatography plate are the safeguards; agreement of
+several criteria, not one, is what a chemist trusts.
+\end{misconception}
+
+The criteria tell us when to stop. The methods themselves begin with the solids, and the first is the one
+that uses the rarest property, a solid that turns straight into vapour.
+
 \subsection{Sublimation}\label{sec:purif-sublimation}
 
 Every solid has a vapour pressure, just as every liquid has (\chref{ch:gases}): molecules at the surface of
@@ -81,12 +133,22 @@ crystal only by weak forces between compact, non-polar molecules, have an unusua
 \emph{below} their melting point. Camphor, naphthalene, anthracene and benzoic acid are the standard
 examples; the smell of a mothball (naphthalene) is the vapour of a solid at room temperature.
 
+Why these compounds? A molecule leaves a crystal only if it has enough energy to break free of all its
+neighbours. Compact, roughly spherical or flat molecules without O--H or N--H groups touch their neighbours
+over a small area and are held only by London forces, so the energy needed is small and many molecules escape
+even from the solid. (Benzoic acid, which does have an O--H group, sublimes because its molecules pair into
+hydrogen-bonded dimers that leave the crystal as a unit, and between the dimers there are only weak forces.)
+Salts and sugars, held by ions or by many hydrogen bonds, have negligible vapour pressures and never sublime.
+
 \textbf{Sublimation} uses this. The impure solid is heated gently, below its melting point, in a china dish
 covered with a perforated filter paper and an inverted funnel whose stem is plugged with cotton
 (Figure~\ref{fig:purif-sublimation-apparatus}). The volatile compound passes into the vapour and deposits as
 crystals on the cooler funnel; non-volatile impurities stay in the dish. Because the vapour is continually
 removed by condensation on the funnel, its partial pressure over the dish never builds up to the vapour
 pressure of the solid, and the solid keeps subliming without ever having to melt.
+
+\inwords{Sublimation works when the compound can escape as vapour and the impurities cannot. The cold funnel
+keeps catching the vapour, so the escape never stops.}
 
 \begin{figure}[htbp]
 \centering
@@ -102,7 +164,15 @@ its triple-point pressure is above 1 atm, as for solid carbon dioxide; organic s
 are not of this kind.)
 \end{misconception}
 
+The method's limit is plain from its principle: it separates a volatile solid from \emph{non}-volatile
+impurities, and fails if an impurity sublimes too. Few compounds qualify, so for most solids a different
+property is needed: how well they dissolve.
+
 \subsection{Crystallisation}\label{sec:purif-crystallisation}
+
+Class~9 obtained pure copper(II) sulphate crystals from an impure sample by dissolving it in hot water,
+filtering, and letting the solution cool. The question left open was why the crystals come out purer than the
+starting solid, and why it matters how much water is used. Both answers lie in solubility.
 
 Crystallisation is the most common method for purifying solids. It rests on the solid--solution equilibrium
 of \chref{ch:equilibrium}: a solution in contact with undissolved solid is \emph{saturated}, and the
@@ -110,9 +180,15 @@ concentration at saturation (the solubility) depends on temperature. For most or
 steeply with temperature, because dissolving is endothermic (Le Chatelier's principle) and favoured by the
 entropy of mixing.
 
+\inwords{A saturated solution is a dynamic equilibrium: molecules leave the crystal and rejoin it at equal
+rates. Cool it, and the balance shifts towards the solid, so some of the dissolved compound must come out.}
+
 The method needs a solvent in which the compound is \emph{very soluble hot} and \emph{only slightly
 soluble cold}, while each impurity is either very soluble at both temperatures (it stays in solution) or
-nearly insoluble at both (it can be filtered off). The steps, each with its reason, are:
+nearly insoluble at both (it can be filtered off). The usual guide to a solvent is ``like dissolves like'': a
+polar compound with O--H or N--H groups is tried in water or ethanol, a non-polar one in hexane or toluene,
+and a solvent that dissolves the compound well even when cold is rejected, because nothing would crystallise.
+The steps, each with its reason, are:
 
 \begin{methodbox}{Crystallisation}
 \begin{enumerate}[itemsep=1pt]
@@ -128,18 +204,52 @@ impurities stay in the filtrate, the \textbf{mother liquor}.
 \end{enumerate}
 \end{methodbox}
 
+Why are the crystals purer than the solid we started with? Two reasons work together. First, the impurity is
+present in small amount, so even in the cold solution it stays below \emph{its own} solubility and has no
+reason to come out. Second, a growing crystal is selective: a molecule joins only where it fits the pattern of
+its neighbours, and a molecule of a different shape fits badly and is pushed back into the solution. Slow
+growth gives the crystal time to make that choice; fast growth buries whatever happens to be nearby.
+
+Recovery calculations use solubilities written as grams of solute per 100 g of solvent, and all of them are
+one kind of proportion.
+
+\begin{methodbox}{Maths toolkit: solubility and proportion}
+\begin{enumerate}
+\tightlist
+\item A solubility \(s\) in g per 100 g of solvent means that a mass \(m_\mathrm{solv}\) of solvent can hold
+  at most \(m_\mathrm{solv} \times s/100\) of solute: 22.5 g of solvent at 4.0 g per 100 g holds
+  \(22.5 \times 4.0/100 = 0.90\) g.
+\item Turned round, the solvent needed to dissolve a mass \(m\) of solute is \(m \times 100/s\): 9.0 g at
+  40 g per 100 g needs \(9.0 \times 100/40 = 22.5\) g.
+\item Mass that crystallises \(=\) mass present \(-\) mass the cold solvent can still hold. Recovery (\%)
+  \(=\) mass crystallised \(\div\) mass present \(\times 100\).
+\item Check the units: (g of solvent) \(\times\) (g of solute per 100 g of solvent) gives g of solute.
+\end{enumerate}
+\end{methodbox}
+
 \begin{exbox}{How much is recovered, and why the minimum of solvent}\label{ex:purif-crystallisation-yield}
 \textbf{A sample of 10.0 g contains 9.0 g of a compound X and 1.0 g of an impurity Y. The solubility of X in
 ethanol is 40 g per 100 g at 78\,$^\circ$C and 4.0 g per 100 g at 0\,$^\circ$C. How much pure X is
 recovered by crystallising from the minimum of hot ethanol and cooling to 0\,$^\circ$C? What if 50 g of
 ethanol were used instead?}
 
-Minimum ethanol to dissolve 9.0 g of X at 78\,$^\circ$C: \(9.0 \times 100/40 = 22.5\) g. At 0\,$^\circ$C this
-much ethanol holds \(22.5 \times 4.0/100 = 0.90\) g of X, so \(9.0 - 0.90 = 8.1\) g crystallises: a recovery of
-90\%. With 50 g of ethanol, \(50 \times 4.0/100 = 2.0\) g stays dissolved and only 7.0 g (78\%) is recovered.
-The impurity stays in the mother liquor provided its own solubility at 0\,$^\circ$C exceeds
+\textbf{What we know.} 9.0 g of X; solubility 40 g per 100 g hot and 4.0 g per 100 g cold; 1.0 g of Y.
+
+\textbf{What we want.} The mass of X that crystallises, for the minimum of solvent and for 50 g.
+
+\textbf{Plan.} Find the solvent needed hot; find how much X that solvent still holds cold; subtract (toolkit
+above).
+
+\textbf{Solve.} Minimum ethanol to dissolve 9.0 g of X at 78\,$^\circ$C: \(9.0 \times 100/40 = 22.5\) g. At
+0\,$^\circ$C this much ethanol holds \(22.5 \times 4.0/100 = 0.90\) g of X, so \(9.0 - 0.90 = 8.1\) g
+crystallises: a recovery of 90\%. With 50 g of ethanol, \(50 \times 4.0/100 = 2.0\) g stays dissolved and only
+7.0 g (78\%) is recovered.
+
+\textbf{Interpret.} The impurity stays in the mother liquor provided its own solubility at 0\,$^\circ$C exceeds
 \(1.0 \times 100/22.5 = 4.4\) g per 100 g; otherwise some of it crystallises too, and a second
 crystallisation is needed.
+
+\textbf{Check.} Crystals plus dissolved X must give back 9.0 g: \(8.1 + 0.90 = 9.0\) and \(7.0 + 2.0 = 9.0\).
 \end{exbox}
 
 When two compounds have similar solubilities, a single crystallisation enriches the crystals only slightly
@@ -155,9 +265,18 @@ gained in purity. Likewise, chilling the hot solution in ice at once gives a fin
 mother liquor; slow cooling gives purer crystals.
 \end{misconception}
 
+Crystallisation has its limits. It cannot purify a liquid, it loses a little compound in every mother liquor
+(so repeated recrystallisation costs yield), and some compounds separate from a cooling solution as an oil
+instead of crystals. For liquids, and for solids that melt low, the property to exploit is volatility, and
+that needs a closer look at vapour pressure.
+
 \subsection{Vapour pressure, boiling, and Raoult's law}\label{sec:purif-vapour-pressure-raoult}
 
-The four kinds of distillation all follow from two ideas about vapour pressure, so we set them out first.
+Class~9 separated acetone from water by distillation and said only that ``the liquid with the lower boiling
+point evaporates first''. That is not quite true, and the correction is the key to every kind of distillation:
+in a boiling mixture \emph{both} liquids evaporate, and what decides the result is how much of each is in the
+vapour. The four kinds of distillation all follow from two ideas about vapour pressure, so we set them out
+first.
 
 \textbf{Boiling.} The vapour pressure of a liquid is the pressure of its vapour in equilibrium with the
 liquid at a given temperature; it rises steeply with temperature (\chref{ch:gases}). A liquid
@@ -165,11 +284,35 @@ liquid at a given temperature; it rises steeply with temperature (\chref{ch:gase
 form inside the liquid against the pressure pushing on it. The normal boiling point is the temperature at
 which the vapour pressure reaches 1 atm (760 mm Hg). Lower the external pressure and the boiling point falls.
 
+\inwords{A bubble inside a liquid is a small pocket of vapour. It survives only if the vapour pushes outwards as
+hard as the atmosphere pushes in, through the liquid; the temperature at which that first happens is the
+boiling point.}
+
 \textbf{Mixtures of liquids that dissolve in each other.} In a solution of two volatile liquids A and B, each
 molecule at the surface is as likely to be A or B as the composition says, so each liquid's contribution to
 the vapour is reduced in proportion to its mole fraction. For an \emph{ideal} solution (one in which A--B
 attractions are the same as A--A and B--B, nearly true for chemically similar liquids such as benzene and
-toluene) this is \textbf{Raoult's law}:
+toluene) this is \textbf{Raoult's law}.
+
+The quantity that measures composition here is the mole fraction, met in \chref{ch:basic}
+(Section~\ref{sec:basic-percentage-ppm-mole}). It counts molecules, not grams, because it is molecules at the
+surface that escape.
+
+\begin{methodbox}{Maths toolkit: mole fractions in liquid and vapour}
+\begin{enumerate}
+\tightlist
+\item The mole fraction of A in a mixture is \(x_\mathrm{A} = n_\mathrm{A}/(n_\mathrm{A} + n_\mathrm{B})\); it
+  has no unit, lies between 0 and 1, and \(x_\mathrm{A} + x_\mathrm{B} = 1\). An equimolar mixture has
+  \(x_\mathrm{A} = x_\mathrm{B} = 0.50\).
+\item The same idea applies to the vapour, where it is written \(y\). By Dalton's law each gas in a mixture
+  contributes a share of the total pressure equal to its share of the molecules, so
+  \(y_\mathrm{A} = p_\mathrm{A}/p_\mathrm{total}\).
+\item To go from masses to mole fractions, divide each mass by its molar mass first: 39 g of benzene
+  (\(M = 78\)) and 46 g of toluene (\(M = 92\)) are 0.50 mol each, so \(x = 0.50\) for both, although the
+  masses differ.
+\item Check: the mole fractions of a mixture must add up to 1, in the liquid and in the vapour separately.
+\end{enumerate}
+\end{methodbox}
 
 \begin{keybox}{Raoult's and Dalton's laws for a liquid mixture}
 \[
@@ -186,16 +329,47 @@ Raoult's law is stated here without derivation, because it rests on the thermody
 studied in detail with the chemistry of solutions in Class~12. Its consequence for us is the key to
 fractional distillation: \emph{the vapour is richer than the liquid in the more volatile component}.
 
+\inwords{Each liquid escapes from the mixture as readily as it would alone, but only from the fraction of the
+surface it occupies. The liquid that escapes more easily on its own therefore takes a larger share of the vapour
+than of the liquid.}
+
+To see why the vapour must be enriched, compare the two shares. Benzene, the more volatile liquid, has the
+larger \(p^\circ\); with equal mole fractions in the liquid, its partial pressure is the larger in the same
+ratio as the \(p^\circ\) values, so its share of the vapour is more than half. The more different the two
+\(p^\circ\) values, the greater the enrichment, which is why liquids with widely separated boiling points are
+easy to separate and close ones are hard.
+
 \begin{exbox}{The vapour over a boiling mixture}\label{ex:purif-raoult-vapour}
 \textbf{An equimolar mixture of benzene (b.p.\ 80.1\,$^\circ$C) and toluene (b.p.\ 110.6\,$^\circ$C) boils
 at 92.1\,$^\circ$C under 760 mm Hg. At this temperature the vapour pressures of the pure liquids are 1085 and
 435 mm Hg. Find the composition of the vapour.}
 
-\(p_\mathrm{benzene} = 0.50 \times 1085 = 542.5\) mm Hg and \(p_\mathrm{toluene} = 0.50 \times 435 =
-217.5\) mm Hg; the total, 760 mm Hg, confirms that the mixture boils at this temperature. The mole fraction
-of benzene in the vapour is \(542.5/760 = 0.714\). The liquid was half benzene; the vapour, and the liquid
-obtained by condensing it, is 71\% benzene.
+\textbf{What we know.} \(x_\mathrm{benzene} = x_\mathrm{toluene} = 0.50\); \(p^\circ = 1085\) and 435 mm Hg.
+
+\textbf{What we want.} \(y_\mathrm{benzene}\), the mole fraction of benzene in the vapour.
+
+\textbf{Plan.} Raoult's law for each partial pressure, then Dalton's law for the vapour composition.
+
+\textbf{Solve.} \(p_\mathrm{benzene} = 0.50 \times 1085 = 542.5\) mm Hg and \(p_\mathrm{toluene} = 0.50 \times
+435 = 217.5\) mm Hg; the total, 760 mm Hg, confirms that the mixture boils at this temperature. The mole
+fraction of benzene in the vapour is \(542.5/760 = 0.714\). The liquid was half benzene; the vapour, and the
+liquid obtained by condensing it, is 71\% benzene.
+
+\textbf{Check.} \(y_\mathrm{toluene} = 217.5/760 = 0.286\), and \(0.714 + 0.286 = 1\). The boiling point,
+92.1\,$^\circ$C, lies between those of the pure liquids, as it must.
 \end{exbox}
+
+\begin{misconception}
+\emph{``In a mixture, the lower-boiling liquid boils off first and the other stays behind.''} Both liquids are
+in the vapour at every moment; the vapour is only \emph{enriched} in the more volatile one (71\% benzene from a
+50\% liquid in Example~\ref{ex:purif-raoult-vapour}). The mixture boils at a single temperature between the two
+boiling points, and that temperature creeps upwards as the more volatile liquid is used up.
+\end{misconception}
+
+Raoult's law is an idealisation. It holds well for pairs of similar molecules (benzene and toluene, hexane and
+heptane) and badly for pairs whose attractions differ, such as ethanol and water, where hydrogen bonds between
+unlike molecules are not the same as those between like ones. We shall meet the consequence, the azeotrope,
+at the end of the next subsection. First, the two simplest uses of the law.
 
 \subsection{Simple and fractional distillation}\label{sec:purif-distillation-four-forms}
 
@@ -229,6 +403,11 @@ the flask.
 \figcaption{fig:purif-fractional-column}{Fractional distillation. Vapour and liquid pass each other in opposite directions in the packed column; at every bead some vapour condenses and some liquid re-evaporates, so the vapour grows steadily richer in the more volatile liquid as it rises and reaches the still head almost pure.}
 \end{figure}
 
+Why does a packed column help, when an empty tube would not? The packing gives a large surface on which rising
+vapour and falling liquid meet and come to equilibrium again and again. Each time, the vapour leaving a bead is
+richer in benzene than the liquid on it, by Raoult's law, exactly as in Example~\ref{ex:purif-raoult-vapour}.
+The column is a stack of small distillations that run themselves, heated by the vapour coming up from below.
+
 The boiling point--composition diagram of Figure~\ref{fig:purif-boiling-point-composition} shows why this
 works. A liquid of composition \(x_\mathrm{B} = 0.50\) boils at 92.1\,$^\circ$C (the liquid curve) and
 gives vapour of composition \(0.71\) (read across to the vapour curve). Condensed and reboiled, that liquid
@@ -244,6 +423,42 @@ high, and liquid air into nitrogen (b.p.\ \(-196\,^\circ\mathrm{C}\)) and oxygen
 \figcaption{fig:purif-boiling-point-composition}{Boiling point against composition for benzene--toluene at 760 mm Hg, calculated from Raoult's law. At any temperature the vapour (red curve) is richer in benzene than the liquid it is in equilibrium with (blue curve). Each horizontal step is one boiling, each vertical drop one condensation: three steps take an equimolar liquid to vapour that is 94\% benzene.}
 \end{figure}
 
+\begin{exbox}{Climbing the column, one plate at a time}\label{ex:purif-plates}
+\textbf{The vapour of Example~\ref{ex:purif-raoult-vapour} (71.4\% benzene by moles) is condensed and the liquid
+boiled again under 760 mm Hg. It boils at 86.4\,$^\circ$C, where \(p^\circ_\mathrm{benzene} = 920\) mm Hg and
+\(p^\circ_\mathrm{toluene} = 362\) mm Hg. The vapour from it is condensed and boiled once more; that liquid boils
+at 83.0\,$^\circ$C, where the vapour pressures are 829 and 322 mm Hg. Find the vapour composition after each
+step.}
+
+\textbf{What we know.} The liquid composition at each step and the two vapour pressures at its boiling point.
+
+\textbf{What we want.} \(y_\mathrm{benzene}\) after the second and third boilings.
+
+\textbf{Plan.} The same two lines as before, repeated: Raoult for the partial pressures, Dalton for \(y\). The
+\(y\) of one step is the \(x\) of the next.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}cccccc@{}}
+\toprule
+Step & \(x_\mathrm{benzene}\) & \(T\) / \(^\circ\)C & \(p_\mathrm{benzene}\) / mm Hg & \(p_\mathrm{toluene}\) / mm Hg & \(y_\mathrm{benzene}\) \\
+\midrule
+1 & 0.500 & 92.1 & \(0.500 \times 1085 = 542.5\) & \(0.500 \times 435 = 217.5\) & 0.714 \\
+2 & 0.714 & 86.4 & \(0.714 \times 920 = 656.9\) & \(0.286 \times 362 = 103.5\) & 0.864 \\
+3 & 0.864 & 83.0 & \(0.864 \times 829 = 716.3\) & \(0.136 \times 322 = 43.8\) & 0.942 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} \(y = p_\mathrm{benzene}/760\): \(656.9/760 = 0.864\) after the second boiling and
+\(716.3/760 = 0.942\) after the third.
+
+\textbf{Check.} In each row the two partial pressures add up to 760 mm Hg (to within rounding: 760.4 and
+760.1), which confirms the boiling temperature, and the boiling point falls towards 80.1\,$^\circ$C as the
+liquid approaches pure benzene. These are the three steps drawn in
+Figure~\ref{fig:purif-boiling-point-composition}.
+\end{exbox}
+
 \begin{misconception}
 \emph{``Fractional distillation can always give both liquids pure.''} Only if the solution is close to ideal.
 Mixtures that deviate strongly from Raoult's law form \textbf{azeotropes}, which boil at a constant
@@ -251,6 +466,10 @@ temperature with a vapour of the same composition as the liquid, so no amount of
 Ethanol and water form one at 95.6\% ethanol by mass (b.p.\ 78.2\,$^\circ$C): fractional distillation of
 dilute ethanol stops there, and absolute alcohol has to be made by other means.
 \end{misconception}
+
+Both forms of distillation so far assume that the liquid survives being heated to its boiling point. Many
+organic compounds do not: they darken, decompose or polymerise first. For them the boiling point itself has to
+be lowered, and the definition of boiling shows how.
 
 \subsection{Distillation under reduced pressure}\label{sec:purif-vacuum-distillation}
 
@@ -263,6 +482,25 @@ through the receiver, and the liquid distils far below its normal boiling point.
 290\,$^\circ$C, where it decomposes) is recovered from the spent lye of soap factories in this way: at about
 20 mm Hg it distils below 200\,$^\circ$C without decomposing.
 
+\inwords{Pumping air out does not change the liquid; it lowers the pressure the liquid has to beat. The liquid
+then boils at the lower temperature at which its own vapour pressure matches that smaller pressure.}
+
+The same effect is met on a mountain: at the top of a high peak the air pressure is so low that water boils
+well below 100\,$^\circ$C and food cooks slowly, the reverse of a pressure cooker, which raises the pressure
+and so the boiling point. Glycerol is a natural candidate because its three O--H groups hold the molecules
+together by many hydrogen bonds; it needs a high temperature to boil at 1 atm, and before it reaches it, the
+molecule begins to lose water and break down.
+
+\begin{misconception}
+\emph{``The pump lowers the vapour pressure of the liquid.''} The vapour pressure at a given temperature is a
+property of the liquid and is unchanged; the pump lowers the \emph{external} pressure. Boiling begins when the
+(unchanged) vapour pressure curve reaches this lower pressure, which it does at a lower temperature.
+\end{misconception}
+
+Vacuum distillation needs a pump and an apparatus that stays airtight while hot. For a compound that does not
+mix with water there is a simpler way to lower the distilling temperature, at ordinary pressure, which uses
+water itself.
+
 \subsection{Steam distillation}\label{sec:purif-steam-distillation}
 
 Steam distillation purifies compounds that are immiscible with water, volatile in steam, and stable at
@@ -270,6 +508,10 @@ Steam distillation purifies compounds that are immiscible with water, volatile i
 \emph{o}-nitrophenol, and essential oils such as eucalyptus and clove oil. Steam is blown through the hot
 mixture of the compound and water (Figure~\ref{fig:purif-steam-distillation-apparatus}), and the compound
 distils with the steam at a temperature below 100\,$^\circ$C.
+
+This looks impossible at first sight: how can aniline, which boils at 184\,$^\circ$C, come over at a
+temperature below the boiling point of water? The answer is that a mixture of two liquids that do not mix
+behaves quite differently from a solution.
 
 The reason is a different consequence of vapour pressure from the one in Raoult's law. Two liquids that
 \emph{do not mix} do not dilute each other: each surface is pure, so each liquid exerts its full vapour
@@ -287,6 +529,16 @@ p_\mathrm{water}^\circ + p_\mathrm{compound}^\circ = p_\mathrm{atm}
 \frac{m_\mathrm{compound}}{m_\mathrm{water}} = \frac{p_\mathrm{compound}^\circ\,M_\mathrm{compound}}{p_\mathrm{water}^\circ\,M_\mathrm{water}}
 \]
 \end{keybox}
+
+\inwords{Water and the compound each push with their own full vapour pressure, and the two pushes add. Together
+they reach atmospheric pressure before water alone could, so the mixture boils below 100\,$^\circ$C, and both
+come over in the vapour.}
+
+Compare this with Raoult's law. In a solution, each liquid occupies only part of the surface, so each partial
+pressure is \emph{reduced} by its mole fraction, and the total lies between the two \(p^\circ\) values. In an
+immiscible pair, each liquid has a surface of its own somewhere in the flask (the steam bubbling through keeps
+both well stirred), so nothing is reduced, and the total is \emph{larger} than either \(p^\circ\). That is why
+the mixture boils below the boiling point of either liquid.
 
 \begin{derivbox}{The composition of a steam distillate}
 In the vapour, the mole fraction of each gas equals its partial pressure divided by the total
@@ -316,12 +568,40 @@ mole of it carries several times the mass of a mole of water (18 g).
 98.4\,$^\circ$C the vapour pressure of water is 718 mm Hg and that of aniline 42 mm Hg. Show that the mixture
 boils at this temperature under 760 mm Hg, and find the mass of aniline that distils with each gram of water.}
 
-\(718 + 42 = 760\) mm Hg, which is atmospheric pressure, so the mixture boils at 98.4\,$^\circ$C
+\textbf{What we know.} \(p^\circ_\mathrm{water} = 718\) mm Hg, \(p^\circ_\mathrm{aniline} = 42\) mm Hg at
+98.4\,$^\circ$C; \(M = 93\) and 18 g\,mol\(^{-1}\); the liquids are immiscible.
+
+\textbf{What we want.} Whether the total reaches 760 mm Hg, and \(m_\mathrm{aniline}/m_\mathrm{water}\).
+
+\textbf{Plan.} Add the full vapour pressures (no mole fractions, because the liquids do not mix); then use the
+mass ratio of the keybox.
+
+\textbf{Solve.} \(718 + 42 = 760\) mm Hg, which is atmospheric pressure, so the mixture boils at 98.4\,$^\circ$C
 (Figure~\ref{fig:purif-steam-vapour-pressure}), far below the temperature at which aniline begins to darken
 and decompose. The mass ratio is
 \(m_\mathrm{aniline}/m_\mathrm{water} = (42 \times 93)/(718 \times 18) = 0.30\): about 0.30 g of aniline
 distils with each gram of water, so the distillate is about 23\% aniline by mass, even though aniline supplies
 only 6\% of the vapour pressure.
+
+\textbf{Check.} The mass fraction is \(0.30/(1 + 0.30) = 0.23\). Aniline is 1 molecule in about 18
+(\(42/760 = 0.055\)), but each of its molecules is five times as heavy as a water molecule (\(93/18 = 5.2\)),
+which is what lifts its share of the mass to nearly a quarter.
+\end{exbox}
+
+\begin{exbox}{How much steam is needed?}\label{ex:purif-steam-amount}
+\textbf{Using the data of Example~\ref{ex:purif-steam-aniline}, what mass of water must distil over to carry
+10 g of aniline into the receiver?}
+
+\textbf{What we know.} 0.302 g of aniline distils per gram of water (keeping one more figure than before).
+
+\textbf{What we want.} The mass of water that accompanies 10 g of aniline.
+
+\textbf{Plan.} The ratio is fixed while both liquids remain in the flask, so it is a direct proportion.
+
+\textbf{Solve.} \(m_\mathrm{water} = 10/0.302 = 33\) g.
+
+\textbf{Check.} Total distillate \(10 + 33 = 43\) g, of which aniline is \(10/43 = 23\%\), the mass fraction
+found before.
 \end{exbox}
 
 \begin{misconception}
@@ -331,12 +611,22 @@ vapour pressure there is usually small (aniline: 45 mm Hg). What matters is that
 and that its molar mass is large, so even a small mole fraction in the vapour carries a large mass.
 \end{misconception}
 
+The limits follow from the derivation. The compound must not dissolve in water (if it did, Raoult's law would
+reduce its partial pressure), must not react with hot water, and must have at least a few mm Hg of vapour
+pressure near 100\,$^\circ$C; a solid with negligible vapour pressure, such as a sugar, does not steam-distil at
+all. This is why \emph{o}-nitrophenol steam-distils and \emph{p}-nitrophenol does not: the \emph{ortho} isomer
+holds its own O--H by an internal hydrogen bond, so it is more volatile and less soluble in water, while the
+\emph{para} isomer hydrogen-bonds to its neighbours and to water (\chref{ch:alcohols}).
+
 \begin{connection}
 Perfume and aromatherapy oils are steam-distilled from petals, leaves and bark: rose oil, sandalwood oil and
 the eucalyptus oil in cold remedies are all obtained this way, because their delicate molecules would
 decompose at their own boiling points. Kannauj in Uttar Pradesh has distilled \emph{attar} by a traditional
 version of the same process for centuries.
 \end{connection}
+
+All the methods so far rest on volatility. When a compound will not evaporate usefully at all, or must be
+pulled out of a water solution without heating, the difference to exploit is solubility in two liquids.
 
 \subsection{Differential extraction}\label{sec:purif-differential-extraction}
 
@@ -346,6 +636,12 @@ the solution with an immiscible organic solvent (diethyl ether, dichloromethane,
 soluble. In a \textbf{separating funnel} the two liquids settle into layers, the denser below
 (Figure~\ref{fig:purif-separating-funnel-denser}). The organic layer, now holding most of the compound, is run
 off, and the volatile solvent is evaporated to leave the compound.
+
+Class~9 used a separating funnel to part kerosene from water; here the funnel moves a dissolved substance from
+one liquid into the other. The physical picture is ``like dissolves like'' again. A molecule with a large
+hydrocarbon part and few polar groups is surrounded more comfortably by an organic solvent, with which it has
+London forces all over, than by water, whose molecules would rather hydrogen-bond to each other. Shaking
+creates a huge area of contact between the layers, so that molecules can cross quickly.
 
 \begin{figure}[htbp]
 \centering
@@ -370,6 +666,21 @@ the organic and aqueous layers. The law holds for dilute solutions and only when
 \emph{same molecular species} in both solvents: benzoic acid, which pairs into hydrogen-bonded dimers in
 benzene but stays as single molecules in water, does not give a constant ratio of total concentrations.
 
+\inwords{However much compound there is, it always shares itself between the two layers in the same ratio of
+concentrations. \(K_\mathrm{D} = 4\) means the organic layer ends up four times as concentrated as the water.}
+
+\begin{methodbox}{Maths toolkit: a fraction applied again and again}
+\begin{enumerate}
+\tightlist
+\item If one step leaves a fraction \(f\) of something behind, two identical steps leave \(f \times f = f^2\),
+  and \(n\) steps leave \(f^n\). With \(f = 1/3\): one step leaves \(0.333\), two leave \(0.111\), three leave
+  \(0.037\).
+\item The fraction removed is \(1 - f^n\), not \(n(1 - f)\): two steps that each remove two-thirds remove
+  \(1 - 1/9 = 89\%\), not 133\%.
+\item On a calculator, \(f^n\) is the \(x^y\) key; for small whole \(n\) simply multiply.
+\end{enumerate}
+\end{methodbox}
+
 \begin{derivbox}{Several small extractions beat one large one}
 Let an amount \(m_0\) of compound be dissolved in a volume \(V_\mathrm{aq}\) of water and shaken with a volume
 \(V_\mathrm{org}\) of solvent, leaving \(m_1\) in the water. Then
@@ -378,6 +689,9 @@ K_\mathrm{D} = \frac{(m_0 - m_1)/V_\mathrm{org}}{m_1/V_\mathrm{aq}}
 \quad\Rightarrow\quad
 \frac{m_1}{m_0} = \frac{V_\mathrm{aq}}{V_\mathrm{aq} + K_\mathrm{D} V_\mathrm{org}}.
 \]
+(To reach the second form, multiply both sides by \(m_1/V_\mathrm{aq}\) and by \(V_\mathrm{org}\), giving
+\(K_\mathrm{D} V_\mathrm{org} m_1/V_\mathrm{aq} = m_0 - m_1\); collect the \(m_1\) terms,
+\(m_1(1 + K_\mathrm{D} V_\mathrm{org}/V_\mathrm{aq}) = m_0\); and multiply top and bottom by \(V_\mathrm{aq}\).)
 A second extraction with fresh solvent removes the same \emph{fraction} of what is left, so after \(n\)
 extractions with volume \(V_\mathrm{org}\) each, the fraction remaining in the water is
 \[
@@ -390,9 +704,21 @@ extractions with volume \(V_\mathrm{org}\) each, the fraction remaining in the w
 extracted with 100 mL of ether, either in one portion or in two portions of 50 mL. What fraction is
 recovered each way?}
 
-One 100 mL portion leaves \(100/(100 + 4 \times 100) = 0.20\) in the water: 80\% is recovered. Each 50 mL
-portion leaves \(100/(100 + 4 \times 50) = 1/3\), so two leave \((1/3)^2 = 0.11\): 89\% is recovered. The
-same total volume of solvent recovers more when it is used in several portions.
+\textbf{What we know.} \(K_\mathrm{D} = 4\), \(V_\mathrm{aq} = 100\) mL; either \(V_\mathrm{org} = 100\) mL once
+or 50 mL twice.
+
+\textbf{What we want.} The fraction recovered, \(1 - m_n/m_0\), in each case.
+
+\textbf{Plan.} The fraction left after one extraction, then the toolkit rule for repeated steps.
+
+\textbf{Solve.} One 100 mL portion leaves \(100/(100 + 4 \times 100) = 0.20\) in the water: 80\% is recovered.
+Each 50 mL portion leaves \(100/(100 + 4 \times 50) = 1/3\), so two leave \((1/3)^2 = 0.11\): 89\% is
+recovered. The same total volume of solvent recovers more when it is used in several portions.
+
+\textbf{Check.} After the single extraction the ether holds 0.80 of the compound in 100 mL and the water 0.20
+in 100 mL: the concentration ratio is \(0.80/0.20 = 4 = K_\mathrm{D}\), as it must be. Pushing the idea
+further, three portions of 33.3 mL leave \((100/233.3)^3 = 0.079\), so 92\% is recovered; the gain shrinks with
+each further division.
 \end{exbox}
 
 Extraction becomes much more selective when the compound can be switched between a neutral form and an ion.
@@ -401,11 +727,20 @@ A carboxylic acid dissolves in ether as RCOOH but is pulled into aqueous sodium 
 way an amine is extracted into dilute hydrochloric acid as \(\mathrm{RNH_3^+}\). The acidity and basicity
 that make this work are those of \chref{ch:electronic}.
 
+The reason ions stay in water is the same reason salt dissolves in water and not in petrol: an ion is held
+strongly by the dipoles of the water molecules around it, and an organic solvent offers nothing comparable. So
+turning a molecule into an ion switches its \(K_\mathrm{D}\) from large to almost zero, and turning it back
+switches it again: a chemical tap on an equilibrium.
+
 \begin{trapbox}{Which layer is which?}
 The organic layer is not always on top. Diethyl ether and hexane are less dense than water and float;
 dichloromethane and chloroform are denser and sink. If in doubt, add a drop of water and see which layer it
 joins; discarding the wrong layer is the commonest way to lose a product.
 \end{trapbox}
+
+An extraction is one equilibrium between two liquids. If the compound could be passed through that
+equilibrium thousands of times in a row, even two very similar compounds would separate; doing exactly that is
+the idea of chromatography.
 
 \subsection{Chromatography}\label{sec:purif-chromatography}
 
@@ -417,6 +752,15 @@ distributing them between a \textbf{stationary phase} (a solid, or a liquid held
 phase; a component that spends a larger fraction of its time held by the stationary phase moves more slowly,
 so the mixture spreads into separate bands or spots. It is an extraction repeated thousands of times along the
 length of the stationary phase.
+
+Class~9 separated the dyes in black ink on a strip of filter paper and saw that each dye travels its own
+distance. A picture explains why. Imagine two groups of shoppers walking down a street lined with shops, all
+walking at the same speed when they are on the pavement. One group stops in nearly every shop; the other
+hardly stops at all. After an hour the second group is far down the street and the first is still near the
+start, although both walk at the same speed. The pavement is the mobile phase, the shops are the stationary
+phase, and the fraction of time spent in shops decides how far each group gets. (The analogy breaks in one
+way: molecules do not choose. Each one is captured and released at random, millions of times, and only the
+average fraction of time held is fixed by the strength of its attraction to the surface.)
 
 \textbf{Adsorption chromatography.} The stationary phase is a polar solid, silica gel (whose surface is
 covered with Si--OH groups) or alumina. Molecules are held on its surface by adsorption: dipole--dipole
@@ -442,11 +786,20 @@ dissolve away. The solvent rises by capillary action and carries the components 
 rates (Figure~\ref{fig:purif-developed-tlc-plate}). The plate is removed before the solvent reaches the top,
 and the solvent front is marked.
 
+The small practical rules have reasons. The baseline is drawn in pencil because graphite does not dissolve
+and run, as ink would (ink is itself a mixture of dyes). The jar is closed so that its air is saturated with
+solvent vapour, otherwise solvent evaporates from the face of the plate and the front moves unevenly. And the
+front is marked at once, because it is invisible once the solvent dries.
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{purif_developed_tlc_plate}
 \figcaption{fig:purif-developed-tlc-plate}{Thin-layer chromatography. (a) The plate stands in a closed jar with the baseline above the solvent. (b) After development, the mixture (centre lane) has given two spots, at the same heights as authentic samples of A and B run beside it: the less polar A has travelled further. Each $R_f$ is a spot's distance from the baseline divided by the solvent's. Colourless spots are made visible under ultraviolet light, in iodine vapour, or with a spray reagent such as ninhydrin for amino acids.}
 \end{figure}
+
+Spots travel different distances on different plates, depending on how long the plate was left in the jar.
+The ratio of a spot's distance to the solvent's distance does not depend on that, and so it is the number that
+is recorded.
 
 \begin{defbox}{Retardation factor}
 \[
@@ -454,6 +807,9 @@ R_f = \frac{\text{distance moved by the compound from the baseline}}{\text{dista
 \]
 Since no compound can outrun the solvent that carries it, \(0 \le R_f \le 1\).
 \end{defbox}
+
+\inwords{\(R_f\) is the fraction of the solvent's journey that the compound keeps up with. A compound never held
+by the surface would have \(R_f = 1\); one held all the time would stay on the baseline, \(R_f = 0\).}
 
 \begin{ideabox}{Polarity decides the order}
 On silica or alumina, which are polar, the more polar a compound is, the more strongly it is adsorbed, the
@@ -468,9 +824,17 @@ unknown.
 baseline and the two spots of the mixture 2.3 cm and 0.9 cm. Find their \(R_f\) values. If one of the
 components is benzyl alcohol and the other toluene, which is which?}
 
-\(R_f = 2.3/3.1 = 0.74\) and \(0.9/3.1 = 0.29\). Toluene has no polar group and is barely adsorbed: it is the
-spot with \(R_f = 0.74\). Benzyl alcohol, \(\mathrm{C_6H_5CH_2OH}\), hydrogen-bonds to the silica through its
-O--H group and moves less: \(R_f = 0.29\).
+\emph{What to look for.} The distances, all measured from the baseline (not from the bottom of the plate), and
+which molecule has a group that can hydrogen-bond to silica.
+
+\emph{Reasoning.} \(R_f = 2.3/3.1 = 0.74\) and \(0.9/3.1 = 0.29\). Toluene has no polar group and is barely
+adsorbed. Benzyl alcohol, \(\mathrm{C_6H_5CH_2OH}\), hydrogen-bonds to the silica through its O--H group and is
+held back.
+
+\emph{Answer.} Toluene is the spot with \(R_f = 0.74\); benzyl alcohol is the spot with \(R_f = 0.29\).
+
+\emph{Check.} Both values lie between 0 and 1, and the more polar compound has the smaller \(R_f\), as the
+ideabox requires.
 \end{exbox}
 
 \textbf{Partition chromatography.} In \textbf{paper chromatography} the stationary phase is not the paper but
@@ -487,9 +851,36 @@ own: it changes with the solvent, the adsorbent and the temperature, which is wh
 authentic sample must be run side by side on one plate.
 \end{misconception}
 
+Chromatography has limits too. Two compounds with the same \(R_f\) in one solvent may separate in another, so
+one spot in one solvent is good evidence of purity but not proof; colourless spots must be made visible; and
+TLC handles milligrams, while columns, which handle grams, are slow and use much solvent. In industry and in
+modern laboratories the same principle runs in instruments: gas chromatography, with a gas as the mobile
+phase, and high-performance liquid chromatography, which pumps the solvent through a fine column under
+pressure.
+
 With the compound pure, the next question is what it contains.
 
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item A sample melts at 118--124\,$^\circ$C. After recrystallisation it melts at 121.5--122\,$^\circ$C, and a
+  second recrystallisation does not change this. What do you conclude? (The first sample was impure; the
+  recrystallised one is pure as far as the melting point can tell.)
+\item Why does a mixture of benzene and toluene boil between 80.1 and 110.6\,$^\circ$C, while a mixture of
+  aniline and water boils below 100\,$^\circ$C? (Benzene and toluene mix, so Raoult's law reduces each
+  partial pressure and the total lies between the two \(p^\circ\) values; aniline and water do not mix, so
+  their full vapour pressures add.)
+\item An aqueous solution is extracted with dichloromethane. Which layer holds the product? (The lower one,
+  because dichloromethane, 1.33 g\,mL\(^{-1}\), is denser than water.)
+\item On silica, which has the larger \(R_f\): hexane or ethanoic acid? (Hexane: it cannot hydrogen-bond to
+  the surface, so it is barely held.)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Qualitative Analysis: Which Elements Are Present?}\label{sec:purif-part-qualitative-analysis-which}
+
+Class~10 identified ions in solution: chloride by a white precipitate with silver nitrate, carbonate by the
+carbon dioxide it gives with acid. Those tests work because the ions are already there, free in the water. An
+organic compound offers no such ions, and this part shows how to make them.
 
 \subsection{Carbon and hydrogen}\label{sec:purif-carbon-hydrogen}
 
@@ -497,6 +888,9 @@ Organic compounds are covalent, so their elements do not give the simple ionic t
 a solution of chlorobenzene gives no precipitate with silver nitrate, because there are no chloride ions in it
 to precipitate. The strategy is therefore always the same: \textbf{destroy the molecule and convert each
 element into an inorganic ion or molecule that can be detected.}
+
+\inwords{An atom locked in a covalent molecule cannot be tested for directly. Break the molecule, turn each
+element into a simple ion or gas whose test we already know, and test for that.}
 
 Carbon and hydrogen are detected by heating the compound with dry copper(II) oxide, which oxidises them.
 Carbon becomes carbon dioxide, which turns lime water milky; hydrogen becomes water, which turns white
@@ -507,6 +901,14 @@ anhydrous copper(II) sulphate blue:
 \[
 \mathrm{CO_2 + Ca(OH)_2 \to CaCO_3\!\downarrow + H_2O}, \qquad \mathrm{CuSO_4\ (white) + 5H_2O \to CuSO_4{\cdot}5H_2O\ (blue)}
 \]
+In the language of \chref{ch:redox}, copper(II) oxide is the oxidising agent: it supplies oxygen and is
+reduced to copper metal (\(+2 \to 0\)), seen as a reddish-brown film, while carbon is oxidised to \(+4\) in
+\(\mathrm{CO_2}\). Both reagents must be dry, or the copper sulphate would turn blue whether or not the
+compound contained hydrogen. The test confirms that a substance is organic, but says nothing about how much
+carbon or hydrogen it holds; that is the job of Liebig's method later in the chapter.
+
+The other common elements need a stronger treatment, because they must be turned into ions that stay in
+solution.
 
 \subsection{Lassaigne's test for nitrogen, sulphur and halogens}\label{sec:purif-lassaigne-s-test}
 
@@ -526,6 +928,32 @@ The filtrate, the \textbf{sodium fusion extract} or Lassaigne's extract, is alka
 reacted with the water to give NaOH). It is then tested for each ion
 (Figure~\ref{fig:purif-tests-lassaigne-s}).
 
+Why sodium, and why these products? Sodium is the most willing electron donor on the bench (its single outer
+electron is lost very easily, \chref{ch:periodic}), so in the fusion it is oxidised to \(\mathrm{Na^+}\) and the
+compound must take its electrons: the compound is \emph{reduced}. In a C--Cl bond the chlorine already owns the
+shared pair for oxidation-number bookkeeping (it is \(-1\), \chref{ch:redox}); sodium's electron turns that
+bookkeeping charge into a real one, so chlorine leaves as a genuine \(\mathrm{Cl^-}\) ion, and it is the carbon
+left behind that is reduced. In the same way sulphur ends as \(\mathrm{S^{2-}}\) (\(-2\)) and nitrogen at \(-3\) in
+cyanide, \(\mathrm{[C{\equiv}N]^-}\), where carbon is \(+2\); in a nitro compound the nitrogen itself is reduced, from
+\(+3\) to \(-3\). Each product is an ionic sodium salt, so it dissolves in water, and each anion has a colour test
+that we can run. Nitrogen needs carbon because a lone \(\mathrm{N^{3-}}\) ion is far too unstable to form in this
+way; the cyanide ion, with its strong triple bond, is the form in which nitrogen can hold the extra electrons.
+
+\begin{methodbox}{Preparing the sodium fusion extract, step by step}
+\begin{enumerate}[itemsep=1pt]
+\item \emph{Use a small, freshly cut piece of sodium.} The fresh surface is free of the oxide and hydroxide
+  coat that would not react; the piece is small because the reaction with water later is violent.
+\item \emph{Heat the compound and sodium gently, then strongly, until the tube is red-hot.} Gentle heating
+  melts the sodium (melting point 98\,$^\circ$C) without blowing the compound away; strong heating then drives
+  the fusion to completion.
+\item \emph{Plunge the red-hot tube into distilled water in a china dish.} The thermal shock shatters the glass
+  and releases the melt; the leftover sodium reacts with the water, giving NaOH and hydrogen. Distilled water
+  is essential: tap water contains chloride, which would give a false test for chlorine.
+\item \emph{Boil, and filter.} Boiling dissolves the salts completely; filtering removes the broken glass and
+  the charred carbon. The clear, alkaline filtrate is the extract.
+\end{enumerate}
+\end{methodbox}
+
 \begin{figure}[htbp]
 \centering
 \figinput{purif_tests_lassaigne_s}
@@ -541,15 +969,28 @@ The chemistry behind each colour:
   iron(III) during the heating, and iron(III) with hexacyanidoferrate(II) gives the deep blue precipitate
   \textbf{Prussian blue}, iron(III) hexacyanidoferrate(II):
   \[\mathrm{6CN^- + Fe^{2+} \to [Fe(CN)_6]^{4-}}, \qquad \mathrm{3[Fe(CN)_6]^{4-} + 4Fe^{3+} \xrightarrow{x\,H_2O} Fe_4[Fe(CN)_6]_3{\cdot}xH_2O}\]
+  Read the formula with oxidation numbers: four iron(III) ions outside the brackets (\(4 \times (+3) = +12\))
+  balance three \(\mathrm{[Fe(CN)_6]^{4-}}\) ions (\(3 \times (-4) = -12\)). The intense colour comes from
+  iron in two different oxidation states side by side, between which an electron can jump on absorbing red
+  light. The extract is alkaline because NaOH is present, and iron(II) added to it first forms green
+  iron(II) hydroxide; heating lets the cyanide pull the iron into the complex and lets air oxidise part of
+  it.
 \item \textbf{Sulphur.} Sulphide ions give a violet complex with sodium nitroprusside,
   \(\mathrm{Na_2[Fe(CN)_5NO]}\), by adding to its nitrosyl (NO) ligand (the same reagent detects methyl ketones,
   \chref{ch:carbonyl}); or, after acidifying with acetic acid, a black precipitate of lead sulphide with lead
   acetate:
   \[\mathrm{S^{2-} + [Fe(CN)_5NO]^{2-} \to [Fe(CN)_5NOS]^{4-}\ (violet)}, \qquad \mathrm{S^{2-} + Pb^{2+} \to PbS\!\downarrow\ (black)}\]
-\item \textbf{Nitrogen and sulphur together.} Thiocyanate gives a blood-red colour with iron(III),
-  \(\mathrm{Fe^{3+} + SCN^-}\) \(\mathrm{{}\to [Fe(SCN)]^{2+}}\), and no Prussian blue, because there is no free cyanide. If
-  excess sodium is used, the thiocyanate is decomposed and the separate tests for N and S then both work:
+  The lead acetate test uses acetic acid rather than a strong acid because it must remove the hydroxide
+  (which would precipitate white lead hydroxide) without driving off the sulphide as \(\mathrm{H_2S}\); PbS
+  is so insoluble (\chref{ch:equilibrium}) that even the little sulphide left in weak acid precipitates it.
+\item \textbf{Nitrogen and sulphur together.} Thiocyanate gives a blood-red colour with iron(III), and no
+  Prussian blue, because there is no free cyanide:
+  \[\mathrm{Fe^{3+} + SCN^- \to [Fe(SCN)]^{2+}\ (blood\ red)}\]
+  If excess sodium is used, the thiocyanate is decomposed and the separate tests for N and S then both work:
   \[\mathrm{NaSCN + 2Na \to NaCN + Na_2S}\]
+  This last equation is itself a redox step: the extra sodium supplies two more electrons, which reduce the
+  carbon from \(+4\) in thiocyanate to \(+2\) in cyanide, while sulphur, already at \(-2\), is set free as
+  \(\mathrm{S^{2-}}\).
 \item \textbf{Halogens.} The extract is first boiled with dilute nitric acid, then silver nitrate is added. The
   boiling is essential: it decomposes any cyanide and sulphide, which would otherwise precipitate AgCN (white)
   and \(\mathrm{Ag_2S}\) (black) and be mistaken for halides:
@@ -561,15 +1002,51 @@ The chemistry behind each colour:
   bind it as \(\mathrm{[Ag(NH_3)_2]^+}\).
 \end{itemize}
 
+Two details in the halogen test deserve their reasons. Nitric acid is chosen, and not hydrochloric or
+sulphuric acid, because it adds no anion that silver would precipitate (silver nitrate is soluble; silver
+chloride and silver sulphate are not). And HCN and \(\mathrm{H_2S}\) leave on boiling because both are weak
+acids and volatile gases: the strong acid converts their anions into the molecules, and heat drives the
+molecules out of the solution. The ammonia test is a competition between two equilibria. Ammonia removes free
+\(\mathrm{Ag^+}\) into the complex, and the precipitate dissolves only if its solubility equilibrium can
+supply \(\mathrm{Ag^+}\) fast enough to make up the loss. The \(K_\mathrm{sp}\) values of
+\chref{ch:equilibrium} (AgCl \(1.8\times10^{-10}\), AgBr \(5.0\times10^{-13}\), AgI \(8.3\times10^{-17}\))
+fall by a factor of about 360 and then 6000, which is why the three precipitates respond so differently.
+
 \begin{exbox}{Interpreting the tests}\label{ex:purif-lassaigne}
 \textbf{The sodium fusion extract of a compound gives a blood-red colour with iron(III) chloride. A second
 fusion with excess sodium gives an extract that turns violet with sodium nitroprusside and, after boiling with
 nitric acid, a white precipitate with silver nitrate that dissolves in ammonia. Which elements are present?}
 
-The blood-red colour is \([\mathrm{Fe(SCN)}]^{2+}\): nitrogen and sulphur are both present. The violet colour
-confirms sulphur (sulphide, from the thiocyanate broken down by the excess sodium). The precipitate, formed
-after cyanide and sulphide were destroyed by the nitric acid, is AgCl: chlorine is present. The compound
-contains N, S and Cl, besides the carbon and hydrogen found by the copper(II) oxide test.
+\emph{What to look for.} Which ion each observation proves, and whether the order of the tests could have
+produced a false result.
+
+\emph{Reasoning.} The blood-red colour is \([\mathrm{Fe(SCN)}]^{2+}\): nitrogen and sulphur are both present.
+The violet colour confirms sulphur (sulphide, from the thiocyanate broken down by the excess sodium). The
+precipitate, formed after cyanide and sulphide were destroyed by the nitric acid, is AgCl: chlorine is present.
+
+\emph{Answer.} The compound contains N, S and Cl, besides the carbon and hydrogen found by the copper(II) oxide
+test.
+
+\emph{Check.} The white precipitate cannot be AgCN, because the nitric acid had removed the cyanide, and its
+solubility in ammonia rules out AgBr and AgI.
+\end{exbox}
+
+\begin{exbox}{A blue precipitate and a yellow one}\label{ex:purif-lassaigne-iodine}
+\textbf{The sodium fusion extract of a compound gives a Prussian blue colour with iron(II) sulphate and
+sulphuric acid, no colour with sodium nitroprusside, and, after boiling with dilute nitric acid, a yellow
+precipitate with silver nitrate that does not dissolve in concentrated ammonia. Which elements are present?
+Which of 4-iodoaniline, 4-iodophenol and 4-chloroaniline fits?}
+
+\emph{What to look for.} One test for each of N, S and halogen; the colour and solubility of the silver halide.
+
+\emph{Reasoning.} Prussian blue means cyanide was formed: nitrogen is present. No violet colour: no sulphur. A
+yellow silver halide insoluble in ammonia is AgI: iodine is present. 4-Iodophenol has no nitrogen, and
+4-chloroaniline would give white AgCl, soluble in ammonia.
+
+\emph{Answer.} N and I (with C and H): 4-iodoaniline, \(\mathrm{IC_6H_4NH_2}\).
+
+\emph{Check.} 4-Iodoaniline contains carbon as well as nitrogen, so cyanide can form in the fusion and the
+Prussian blue test is valid.
 \end{exbox}
 
 \begin{misconception}
@@ -579,6 +1056,11 @@ diazonium salts lose their nitrogen as \(\mathrm{N_2}\) on gentle heating, befor
 Both contain nitrogen and give a negative test. The test also cannot detect fluorine with silver nitrate,
 because AgF is soluble in water.
 \end{misconception}
+
+The limits of Lassaigne's test are those of any yes-or-no test: it tells us which elements are present but not
+how much, a very small amount of an element may be missed, and a compound so volatile that it boils away before
+the sodium melts gives no result at all. Two further elements, phosphorus and (as a quick check) the halogens,
+have tests of their own.
 
 \subsection{Phosphorus, and Beilstein's test}\label{sec:purif-phosphorus-beilstein}
 
@@ -591,6 +1073,9 @@ canary-yellow precipitate of ammonium phosphomolybdate shows phosphorus:
 \[
 \mathrm{H_3PO_4 + 12(NH_4)_2MoO_4 + 21HNO_3 \to (NH_4)_3PO_4{\cdot}12MoO_3\!\downarrow + 21NH_4NO_3 + 12H_2O}
 \]
+Here the treatment is the reverse of sodium fusion: phosphorus is \emph{oxidised}, to \(+5\) in phosphate,
+because that is the form with a good precipitation test, whereas Lassaigne's test uses a reducing agent and
+releases N, S and the halogens as anions. Either way the aim is the same: one simple ion per element.
 
 \textbf{Beilstein's test} is a quick preliminary check for halogens: a copper wire, cleaned by heating in a
 flame until the flame is no longer coloured, is dipped in the compound and returned to the flame. A green or
@@ -598,9 +1083,31 @@ blue-green flame (from volatile copper halides) indicates Cl, Br or I. The test 
 nitrogen compounds such as urea and thiourea also give a green flame (from volatile copper cyanide), and it
 does not detect fluorine. A positive result must be confirmed with Lassaigne's extract.
 
+The green colour is the same kind of light as the flame tests of Class~10 and \chref{ch:atom}: copper atoms in
+the hot vapour are excited and emit light of their own characteristic wavelengths. The halogen's only part is
+to carry copper into the flame as a volatile halide.
+
 Knowing which elements are present, we can now ask how much of each there is.
 
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does a solution of chlorobenzene in ethanol give no precipitate with silver nitrate? (The chlorine is
+  covalently bonded to carbon; there are no free \(\mathrm{Cl^-}\) ions until the molecule is broken.)
+\item Why must the fusion extract be boiled with nitric acid before silver nitrate is added? (To remove
+  cyanide and sulphide as HCN and \(\mathrm{H_2S}\), which would otherwise give silver precipitates mistaken for
+  halides.)
+\item Hydrazine contains nitrogen but gives no Prussian blue. Why? (It has no carbon, so no cyanide forms in the
+  fusion.)
+\item In Lassaigne's test is the organic compound oxidised or reduced? (Reduced: sodium is oxidised to
+  \(\mathrm{Na^+}\), so the compound takes its electrons, and N, S and X leave as anions.)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Quantitative Analysis: How Much of Each Element?}\label{sec:purif-part-quantitative-analysis-much}
+
+Knowing that a compound contains C, H and N is not enough to write its formula; we need the proportions. The
+methods of this part answer that, and every one of them is a weighing or a measurement of volume followed by a
+calculation that a Class~10 student could do with a little care.
 
 Every method in this part follows one pattern, the stoichiometry of \chref{ch:basic}: convert \emph{all} of
 one element in a weighed sample into a compound of known formula, weigh or measure that compound, and
@@ -612,7 +1119,28 @@ calculate back. If \(m\) is the mass of the sample and the element E ends up in 
 where \(A_\mathrm{E}\) is the atomic mass of E and \(M_\mathrm{P}\) the molar mass of P: the first factor is the
 mass fraction of E in P. Every formula below is this one equation with a particular product.
 
+\inwords{Find what fraction of the product's mass is the element, multiply by the mass of product to get the mass
+of the element, and divide by the mass of sample. Nothing of the element is lost or gained on the way, so its mass
+in the product is its mass in the sample.}
+
+\begin{methodbox}{Maths toolkit: the mass fraction of an element in a compound}
+\begin{enumerate}
+\tightlist
+\item Mass fraction of E in P \(=\) (number of E atoms \(\times\) atomic mass of E) \(\div\) molar mass of P. For
+  carbon in \(\mathrm{CO_2}\): \(12/44 = 0.273\); for hydrogen in \(\mathrm{H_2O}\): \(2/18 = 0.111\) (two H
+  atoms, so \(k = 2\)).
+\item Mass of E \(=\) mass fraction \(\times\) mass of P. From 0.440 g of \(\mathrm{CO_2}\):
+  \(0.273 \times 0.440 = 0.120\) g of carbon.
+\item Percentage of E in the sample \(=\) mass of E \(\div\) mass of sample \(\times 100\).
+\item Keep the fraction as a fraction (12/44) until the last step and round only the final percentage; rounding
+  12/44 to 0.27 early changes the third figure of the answer.
+\end{enumerate}
+\end{methodbox}
+
 \subsection{Carbon and hydrogen: Liebig's method}\label{sec:purif-carbon-hydrogen-liebig}
+
+The qualitative test of the last part already burnt the compound with copper(II) oxide; Liebig's idea (1831) was
+to catch the products and weigh them.
 
 In \textbf{Liebig's combustion method}, a weighed sample is burned in a stream of dry oxygen over hot
 copper(II) oxide, which makes sure the oxidation is complete. All the carbon becomes \(\mathrm{CO_2}\) and all
@@ -624,6 +1152,13 @@ The gases pass through a weighed U-tube of anhydrous calcium chloride, which abs
 through a weighed U-tube of concentrated potassium hydroxide, which absorbs the carbon dioxide
 (\(\mathrm{2KOH + CO_2 \to K_2CO_3 + H_2O}\)). The gains in mass are the masses of \(\mathrm{H_2O}\) and
 \(\mathrm{CO_2}\) (Figure~\ref{fig:purif-liebig-s-combustion}).
+
+Each choice has a reason. Calcium chloride is a drying agent that takes up water but not carbon dioxide, a
+neutral gas towards it; potassium hydroxide is a strong base that reacts with the acidic oxide
+\(\mathrm{CO_2}\) (Class~10: non-metal oxides are acidic). The oxygen must be dry and free of carbon dioxide,
+or the tubes would gain mass that did not come from the sample. And the copper(II) oxide turns any carbon
+monoxide formed by incomplete burning into \(\mathrm{CO_2}\), which KOH can catch; CO would pass straight
+through.
 
 \begin{figure}[htbp]
 \centering
@@ -641,16 +1176,80 @@ Here \(m\) is the mass of the sample; 12/44 is the mass fraction of carbon in \(
 12 g\,mol\(^{-1}\) in 44 g\,mol\(^{-1}\)), and 2/18 the mass fraction of hydrogen in water (two H in
 18 g\,mol\(^{-1}\)).
 
+\inwords{About 27\% of the mass of carbon dioxide is carbon and about 11\% of the mass of water is hydrogen;
+apply those fractions to the masses caught, and compare with the mass burnt.}
+
 \begin{exbox}{Carbon and hydrogen from combustion}\label{ex:purif-liebig}
 \textbf{0.246 g of an organic compound gave 0.198 g of \(\mathrm{CO_2}\) and 0.1014 g of \(\mathrm{H_2O}\) on
 combustion. Find the percentages of carbon and hydrogen.}
 
-\(\%\mathrm{C} = (12/44)(0.198/0.246)(100) = 21.95\%\);
-\(\%\mathrm{H} = (2/18)(0.1014/0.246)(100) = 4.58\%\). The two add up to only 26.5\%, so the compound must
-contain other elements, which the qualitative tests would identify.
+\textbf{What we know.} \(m = 0.246\) g, \(m_\mathrm{CO_2} = 0.198\) g, \(m_\mathrm{H_2O} = 0.1014\) g.
+
+\textbf{What we want.} \%C and \%H.
+
+\textbf{Plan.} Apply the keybox: mass fraction, times mass of product, divided by mass of sample.
+
+\textbf{Solve.} \(\%\mathrm{C} = (12/44)(0.198/0.246)(100) = 21.95\%\);
+\(\%\mathrm{H} = (2/18)(0.1014/0.246)(100) = 4.58\%\).
+
+\textbf{Interpret and check.} In grams, the sample held \(0.198 \times 12/44 = 0.0540\) g of C and
+\(0.1014 \times 2/18 = 0.01127\) g of H, which together are well under 0.246 g, as they must be. The two add up to
+only 26.5\%, so the compound must contain other elements, which the qualitative tests would identify.
 \end{exbox}
 
+\begin{exbox}{From combustion data to a molecular formula}\label{ex:purif-combustion-formula}
+\textbf{0.220 g of a compound containing only C, H and O gave 0.440 g of \(\mathrm{CO_2}\) and 0.180 g of
+\(\mathrm{H_2O}\) on combustion. Its molar mass is 88 g\,mol\(^{-1}\). Find its percentage composition and its
+molecular formula.}
+
+\textbf{What we know.} \(m = 0.220\) g, \(m_\mathrm{CO_2} = 0.440\) g, \(m_\mathrm{H_2O} = 0.180\) g; only C, H, O
+present; \(M = 88\) g\,mol\(^{-1}\).
+
+\textbf{What we want.} \%C, \%H, \%O, then the molecular formula.
+
+\textbf{Plan.} Liebig's formulae for C and H; oxygen by difference (it cannot be found from the products, see
+the misconception below); then the empirical-formula method of Section~\ref{sec:purif-percentages-formulae}.
+
+\textbf{Solve.} \(\%\mathrm{C} = (12/44)(0.440/0.220)(100) = 54.5\%\);
+\(\%\mathrm{H} = (2/18)(0.180/0.220)(100) = 9.09\%\); \(\%\mathrm{O} = 100 - 54.5 - 9.09 = 36.4\%\).
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Element & mass in 100 g / g & atomic mass & moles of atoms & \(\div\) smallest \\
+\midrule
+C & 54.5 & 12 & 4.55 & 2.00 \\
+H & 9.09 & 1 & 9.09 & 4.00 \\
+O & 36.4 & 16 & 2.27 & 1.00 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The empirical formula is \(\mathrm{C_2H_4O}\) (mass \(24 + 4 + 16 = 44\)); \(n = 88/44 = 2\), so the molecular
+formula is \(\mathrm{C_4H_8O_2}\), the formula of ethyl ethanoate and of butanoic acid, among others.
+
+\textbf{Check.} Work backwards: 0.220 g of \(\mathrm{C_4H_8O_2}\) is \(0.220/88 = 0.00250\) mol, which gives
+\(4 \times 0.00250 = 0.0100\) mol of \(\mathrm{CO_2}\) (0.440 g) and \(4 \times 0.00250 = 0.0100\) mol of water
+(0.180 g), exactly the data.
+\end{exbox}
+
+\begin{misconception}
+\emph{``The oxygen in the compound can be found from the oxygen in the \(\mathrm{CO_2}\) and water.''} Most of
+that oxygen came from the oxygen gas and the copper(II) oxide, not from the sample, so it tells us nothing about
+the sample's oxygen. Liebig's method measures only C and H; oxygen is found by difference or by its own method
+(at the end of this part).
+\end{misconception}
+
+Liebig's method needs a compound that burns cleanly to \(\mathrm{CO_2}\) and water. If nitrogen, sulphur or a
+halogen is present, their oxides or acids would be caught by the absorbers too, so extra absorbers (hot copper
+for oxides of nitrogen, silver for halogens and sulphur) are placed before them. The other elements need methods
+of their own, beginning with nitrogen.
+
 \subsection{Nitrogen: the Dumas method}\label{sec:purif-nitrogen-dumas-kjeldahl}
+
+Nitrogen leaves a burning compound as nitrogen gas, which no absorber catches. It is easier to measure its
+volume than its mass, and the gas laws of \chref{ch:gases} turn the volume into an amount.
 
 \textbf{Dumas method.} The compound is mixed with copper(II) oxide and heated in a tube from which all air has
 been swept out by carbon dioxide (Figure~\ref{fig:purif-dumas-apparatus}). Carbon and hydrogen become
@@ -662,6 +1261,11 @@ to \(\mathrm{N_2}\) over a hot copper gauze:
 The gases pass into a graduated tube (a nitrometer) filled with 50\% potassium hydroxide solution, which
 absorbs all the \(\mathrm{CO_2}\); water condenses, and the nitrogen collects at the top, where its volume,
 temperature and pressure are measured.
+
+Why sweep out the air with carbon dioxide? Air is four-fifths nitrogen; any left in the tube would be collected
+and counted as nitrogen from the sample. Carbon dioxide is chosen because the potassium hydroxide in the
+nitrometer absorbs it completely, so it carries the sample's gases forward and then vanishes, leaving only the
+nitrogen.
 
 \begin{figure}[htbp]
 \centering
@@ -675,6 +1279,11 @@ temperature (the \emph{aqueous tension}). Its volume is then converted to STP wi
 \chref{ch:gases}. This book follows NCERT and IUPAC: \textbf{STP is 273.15 K and 1 bar} (= 750 mm Hg), at
 which one mole of an ideal gas occupies 22.7 L, so 22\,700 mL of \(\mathrm{N_2}\) has a mass of 28 g.
 
+The conversion to STP is the combined gas law, \(p_1V_1/T_1 = p_2V_2/T_2\), solved for \(V_2\): the volume is
+multiplied by a pressure ratio and a temperature ratio. The way to set up such ratios (``the volume shrinks if
+the pressure rises, so the larger pressure goes underneath'') is the combining-proportionalities toolkit of
+\chref{ch:gases} (Section~\ref{sec:gas-ideal-gas-equation}).
+
 \begin{keybox}{Percentage of nitrogen (Dumas)}
 \[
 V_\mathrm{STP} = V \times \frac{p - p_\mathrm{aq}}{750\ \mathrm{mm\ Hg}} \times \frac{273\ \mathrm{K}}{T},
@@ -686,16 +1295,38 @@ V_\mathrm{STP} = V \times \frac{p - p_\mathrm{aq}}{750\ \mathrm{mm\ Hg}} \times 
 Here \(V\) is the measured volume at temperature \(T\) and pressure \(p\), \(p_\mathrm{aq}\) the aqueous tension,
 and \(m\) the mass of the sample in grams.
 
+\inwords{Remove the water vapour's share of the pressure, correct the volume to standard conditions, and use
+the fact that 22\,700 mL of nitrogen at STP weighs 28 g to turn the volume into a mass.}
+
 \begin{exbox}{Nitrogen by the Dumas method}\label{ex:purif-dumas}
 \textbf{0.30 g of a compound gave 50 mL of \(\mathrm{N_2}\) collected at 300 K and 715 mm Hg. The aqueous
 tension at 300 K is 15 mm Hg. Find the percentage of nitrogen.}
 
-Pressure of dry \(\mathrm{N_2}\) \(= 715 - 15 = 700\) mm Hg. Volume at STP
+\textbf{What we know.} \(m = 0.30\) g; \(V = 50\) mL, \(T = 300\) K, \(p = 715\) mm Hg (moist gas),
+\(p_\mathrm{aq} = 15\) mm Hg.
+
+\textbf{What we want.} \%N.
+
+\textbf{Plan.} Dry-gas pressure by Dalton's law; volume at STP (750 mm Hg, 273 K); mass of nitrogen from
+22\,700 mL per 28 g; percentage.
+
+\textbf{Solve.} Pressure of dry \(\mathrm{N_2}\) \(= 715 - 15 = 700\) mm Hg. Volume at STP
 \(= 50 \times (700/750) \times (273/300) = 42.5\) mL. Then
-\(\%\mathrm{N} = (28/22\,700)(42.5/0.30)(100) = 17.5\%\) (17.46\% before rounding). The same answer comes
-straight from the ideal gas equation: \(n = pV/RT = (0.933\ \mathrm{bar})(0.050\ \mathrm{L})/
-(0.0831 \times 300) = 1.87\times10^{-3}\) mol, mass \(= 28n = 0.0524\) g, and \(0.0524/0.30 = 17.5\%\).
+\(\%\mathrm{N} = (28/22\,700)(42.5/0.30)(100) = 17.5\%\) (17.46\% before rounding).
+
+\textbf{Check.} The same answer comes straight from the ideal gas equation: \(n = pV/RT = (0.933\ \mathrm{bar})
+(0.050\ \mathrm{L})/(0.0831 \times 300) = 1.87\times10^{-3}\) mol, mass \(= 28n = 0.0524\) g, and
+\(0.0524/0.30 = 17.5\%\). The STP volume is smaller than 50 mL because the gas was both at a lower pressure than
+750 mm Hg and warmer than 273 K; cooling and compressing it must shrink it.
 \end{exbox}
+
+\begin{notepanel}
+The aqueous tension of 15 mm Hg at 300 K in Example~\ref{ex:purif-dumas} is the value used in the NCERT
+example and is kept for that reason. The measured vapour pressure of water at 300 K (27\,$^\circ$C) is about
+27 mm Hg (Table~\ref{tab:gas-aqueous-tension} gives 23.8 mm Hg at 25\,$^\circ$C and 31.8 mm Hg at
+30\,$^\circ$C); with it the same data give 41.8 mL at STP and 17.2\% nitrogen. In an examination, use the
+aqueous tension the question states.
+\end{notepanel}
 
 \begin{remarkbox}{Older books: 760 mm Hg and 22\,400 mL}
 Many older books and papers take STP as 1 atm (760 mm Hg) and 273 K, with a molar volume of 22.4 L, and write
@@ -704,6 +1335,16 @@ Used consistently, this gives the same percentage, because both molar volumes ar
 divided by their own reference pressure: in Example~\ref{ex:purif-dumas} it gives 41.9 mL and again
 17.46\%. What must never be done is to mix the two, correcting to 760 mm Hg and then dividing by 22\,700.
 \end{remarkbox}
+
+\begin{misconception}
+\emph{``Use the measured pressure as it is.''} The gas in the nitrometer is moist; the measured pressure is
+nitrogen plus water vapour. Forgetting to subtract the aqueous tension overestimates the nitrogen (in
+Example~\ref{ex:purif-dumas}, 715 instead of 700 mm Hg gives 17.8\% instead of 17.5\%).
+\end{misconception}
+
+The Dumas method works for every kind of nitrogen compound, because burning over copper(II) oxide and hot
+copper brings all nitrogen, whatever its oxidation state, to \(\mathrm{N_2}\). Its drawback is the apparatus:
+a combustion train for each sample. A cheaper method, built from a flask and a burette, follows.
 
 \subsection{Nitrogen: the Kjeldahl method}\label{sec:purif-nitrogen-kjeldahl}
 
@@ -725,11 +1366,25 @@ alkali, and the difference gives the acid neutralised by the ammonia: this is th
 \mathrm{2NH_3 + H_2SO_4 \to (NH_4)_2SO_4}
 \]
 
+The method is a sequence of acid--base switches, each with a purpose. In the hot, concentrated acid the carbon
+is oxidised to \(\mathrm{CO_2}\) (the sulphuric acid being reduced to \(\mathrm{SO_2}\)) and the hydrogen to
+water, but nitrogen at \(-3\) is not oxidised: it is caught by the acid as the ammonium ion,
+\(\mathrm{NH_4^+}\), which is not volatile and stays in the flask. Adding excess alkali then removes the
+proton, \(\mathrm{NH_4^+ + OH^- \to NH_3 + H_2O}\), and ammonia, a volatile gas, can be distilled out. Finally
+the ammonia meets acid again and is trapped as \(\mathrm{NH_4^+}\) in the receiver, where its amount shows up as
+acid used up.
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{purif_kjeldahl_apparatus}
 \figcaption{fig:purif-kjeldahl-apparatus}{The Kjeldahl method, in two stages. (a) Digestion in a long-necked Kjeldahl flask converts the nitrogen to ammonium sulphate. (b) Excess alkali releases ammonia, which is distilled into a measured excess of standard acid; titrating the acid that is left shows how much the ammonia neutralised. (In practice a condenser cools the ammonia line; it is omitted here.)}
 \end{figure}
+
+Why a back-titration rather than titrating the ammonia directly? Ammonia distils out over several minutes and
+would escape from an open flask; collecting it in excess acid traps every molecule at once. The acid that
+remains is then measured at leisure. The arithmetic uses millimoles and milliequivalents, for which the toolkit
+of \chref{ch:redox} (Section~\ref{sec:redox-n-factor-equivalent}) gives the rule: molarity times volume in mL is
+millimoles.
 
 \begin{derivbox}{The Kjeldahl formula}
 Each mole of N in the sample gives one mole of \(\mathrm{NH_3}\), which neutralises one mole of
@@ -753,12 +1408,45 @@ In the language of \chref{ch:basic}, meq \(=\) normality \(\times\) volume in mL
 \]
 \end{keybox}
 
+\inwords{Count the hydrogen ions the ammonia used up, in milli-units. Each one stands for one nitrogen atom, that
+is 14 mg of nitrogen; the factor 1.4 is just 14 mg turned into grams and multiplied by 100 for the percentage.}
+
 \begin{exbox}{Nitrogen by back-titration}\label{ex:purif-kjeldahl}
 \textbf{The ammonia from 0.80 g of a compound was absorbed in 50.0 mL of 0.25 M \(\mathrm{H_2SO_4}\). The
 excess acid needed 30.0 mL of 0.50 M NaOH. Find the percentage of nitrogen.}
 
-Acid taken: \(0.25 \times 2 \times 50.0 = 25.0\) meq. Excess, titrated: \(0.50 \times 1 \times 30.0 = 15.0\) meq.
-Used by \(\mathrm{NH_3}\): \(10.0\) meq. \(\%\mathrm{N} = 1.4 \times 10.0/0.80 = 17.5\%\).
+\textbf{What we know.} \(m = 0.80\) g; acid: 50.0 mL, 0.25 M, \(b = 2\); alkali: 30.0 mL, 0.50 M, one
+\(\mathrm{OH^-}\) per formula.
+
+\textbf{What we want.} \%N.
+
+\textbf{Plan.} meq of acid taken \(-\) meq of NaOH \(=\) meq used by \(\mathrm{NH_3}\) \(=\) mmol of N; then the
+keybox.
+
+\textbf{Solve.} Acid taken: \(0.25 \times 2 \times 50.0 = 25.0\) meq. Excess, titrated: \(0.50 \times 1 \times
+30.0 = 15.0\) meq. Used by \(\mathrm{NH_3}\): \(10.0\) meq. \(\%\mathrm{N} = 1.4 \times 10.0/0.80 = 17.5\%\).
+
+\textbf{Check.} 10.0 mmol of N is \(10.0 \times 14 = 140\) mg \(= 0.140\) g, and \(0.140/0.80 = 0.175\), that is,
+17.5\%. The answer is less than 100\% and of a sensible size for an amine or amide.
+\end{exbox}
+
+\begin{exbox}{Kjeldahl without back-titration}\label{ex:purif-kjeldahl-direct}
+\textbf{In a Kjeldahl estimation, the ammonia evolved from 0.50 g of a compound exactly neutralised 10 mL of
+1 M \(\mathrm{H_2SO_4}\). Find the percentage of nitrogen.}
+
+\textbf{What we know.} \(m = 0.50\) g; 10 mL of 1 M \(\mathrm{H_2SO_4}\) was used up completely by the ammonia.
+
+\textbf{What we want.} \%N.
+
+\textbf{Plan.} Work in moles this time, through the balanced equation \(\mathrm{2NH_3 + H_2SO_4 \to
+(NH_4)_2SO_4}\), and compare with the meq shortcut.
+
+\textbf{Solve.} \(\mathrm{H_2SO_4}\) used \(= 1 \times 10 = 10\) mmol, so \(\mathrm{NH_3} = 2 \times 10 = 20\) mmol
+\(=\) 20 mmol of N \(= 20 \times 14 = 280\) mg \(= 0.280\) g. \(\%\mathrm{N} = 0.280/0.50 \times 100 = 56\%\).
+
+\textbf{Check.} By the keybox: meq \(= 1 \times 2 \times 10 = 20\), and \(1.4 \times 20/0.50 = 56\%\). The two routes
+agree because the basicity 2 in the meq is the factor 2 in the balanced equation. (56\% is a very high nitrogen
+content: urea, \(\mathrm{CO(NH_2)_2}\), is \(28/60 = 46.7\%\) nitrogen.)
 \end{exbox}
 
 \begin{misconception}
@@ -780,6 +1468,9 @@ scandal led food laboratories worldwide to add tests that identify the \emph{mol
 the elements.
 \end{connection}
 
+Nitrogen is now measured two ways. The remaining heteroatoms, the halogens, sulphur and phosphorus, are all
+measured by one method, which turns each into a precipitate that can be weighed.
+
 \subsection{Halogens, sulphur and phosphorus: the Carius method}\label{sec:purif-halogens-sulphur-phosphorus}
 
 In the \textbf{Carius method}, a weighed sample is heated with fuming nitric acid in a sealed tube of hard
@@ -796,6 +1487,13 @@ and weighed:
   magnesia mixture (\(\mathrm{MgCl_2 + NH_4Cl + NH_3}\)), as \(\mathrm{MgNH_4PO_4}\), which is ignited to
   magnesium pyrophosphate: \(\mathrm{2MgNH_4PO_4 }\xrightarrow{\Delta}\mathrm{ Mg_2P_2O_7 + 2NH_3 + H_2O}\).
 \end{itemize}
+
+Why a \emph{sealed} tube? Many organic halides are volatile, and in an open vessel they would boil away
+before the acid destroyed them; sealed in, they cannot escape, and the pressure that builds up also raises the
+temperature the acid can reach without boiling, which makes the oxidation fast and complete. Silver nitrate is
+put in from the start so that each halide ion is caught as AgX the moment it forms. All the precipitates chosen
+(AgX, \(\mathrm{BaSO_4}\), \(\mathrm{Mg_2P_2O_7}\)) have very small solubility and a fixed, known formula after
+drying or ignition, the two things a weighing method needs.
 
 \begin{figure}[htbp]
 \centering
@@ -814,12 +1512,46 @@ molar mass of the silver halide (AgCl 143.5, AgBr 188, AgI 235). For phosphorus 
 one formula unit of \(\mathrm{Mg_2P_2O_7}\) (222 g\,mol\(^{-1}\)) contains \emph{two} phosphorus atoms
 (\(2 \times 31 = 62\)); forgetting the 2 halves the answer.
 
+\inwords{Each formula is the mass-fraction toolkit with a different precipitate: about a quarter of AgCl is
+chlorine (35.5/143.5 = 0.247), under a seventh of \(\mathrm{BaSO_4}\) is sulphur (32/233 = 0.137), and just over a
+quarter of \(\mathrm{Mg_2P_2O_7}\) is phosphorus (62/222 = 0.279).}
+
 \begin{exbox}{Chlorine and phosphorus by the Carius method}\label{ex:purif-carius}
 \textbf{(a) 0.40 g of a compound gave 0.574 g of AgCl. (b) 0.20 g of another gave 0.111 g of
 \(\mathrm{Mg_2P_2O_7}\). Find \%Cl and \%P.}
 
-(a) \(\%\mathrm{Cl} = (35.5/143.5)(0.574/0.40)(100) = 35.5\%\).
+\textbf{What we know.} (a) \(m = 0.40\) g, \(m_\mathrm{AgCl} = 0.574\) g. (b) \(m = 0.20\) g,
+\(m_\mathrm{Mg_2P_2O_7} = 0.111\) g.
+
+\textbf{What we want.} \%Cl and \%P.
+
+\textbf{Plan.} Mass fraction of the element in the precipitate (remembering \(k = 2\) for P), times mass of
+precipitate, over mass of sample.
+
+\textbf{Solve.} (a) \(\%\mathrm{Cl} = (35.5/143.5)(0.574/0.40)(100) = 35.5\%\).
 (b) \(\%\mathrm{P} = (62/222)(0.111/0.20)(100) = 15.5\%\).
+
+\textbf{Check.} In (a), 0.574 g of AgCl is \(0.574/143.5 = 0.00400\) mol, so 0.00400 mol of Cl
+\(= 0.142\) g, and \(0.142/0.40 = 35.5\%\). In (b), using 31/222 by mistake would give 7.75\%, half the right
+answer.
+\end{exbox}
+
+\begin{exbox}{Bromine and sulphur by the Carius method}\label{ex:purif-carius-br-s}
+\textbf{(a) In a Carius estimation, 0.15 g of an organic compound gave 0.12 g of silver bromide. (b) 0.32 g of
+another compound gave 0.233 g of barium sulphate. Find \%Br and \%S.}
+
+\textbf{What we know.} (a) \(m = 0.15\) g, \(m_\mathrm{AgBr} = 0.12\) g, \(M_\mathrm{AgBr} = 108 + 80 = 188\).
+(b) \(m = 0.32\) g, \(m_\mathrm{BaSO_4} = 0.233\) g, \(M_\mathrm{BaSO_4} = 137 + 32 + 64 = 233\).
+
+\textbf{What we want.} \%Br and \%S.
+
+\textbf{Plan.} The same pattern with the fractions 80/188 and 32/233.
+
+\textbf{Solve.} (a) \(\%\mathrm{Br} = (80/188)(0.12/0.15)(100) = 34.04\%\), that is, 34.0\%.
+(b) \(\%\mathrm{S} = (32/233)(0.233/0.32)(100) = 10.0\%\).
+
+\textbf{Check.} In (b) 0.233 g of \(\mathrm{BaSO_4}\) is exactly 0.00100 mol, so the sample held 0.00100 mol of
+S, 0.032 g, which is a tenth of 0.32 g.
 \end{exbox}
 
 \textbf{Oxygen} is usually found by difference:
@@ -834,6 +1566,11 @@ pentoxide, which oxidises it to \(\mathrm{CO_2}\) (and releases iodine, which ca
 The factor 32/88 holds because each \(\mathrm{O_2}\) (32 g) of the compound gives two CO and so two
 \(\mathrm{CO_2}\) (88 g).
 
+Notice why the oxygen in the final \(\mathrm{CO_2}\) can be used here, when it could not in Liebig's method: each
+CO carries one oxygen atom from the sample, and iodine pentoxide adds one more of its own, so the mass of
+\(\mathrm{CO_2}\) still counts the sample's oxygen atoms one for one. The factor 32/88 is the same as 16/44, one
+sample oxygen atom per molecule of \(\mathrm{CO_2}\).
+
 \begin{beyondbox}{Analysis today}
 Modern laboratories do the Liebig, Dumas and oxygen determinations in one automatic CHN analyser that burns a
 milligram sample and measures the gases by thermal conductivity. Most structural work, however, now relies on
@@ -843,6 +1580,9 @@ The classical methods of this chapter remain the basis of the calculations, and 
 \end{beyondbox}
 
 \subsection{From percentages to formulae}\label{sec:purif-percentages-formulae}
+
+The analyses give percentages; chemists want formulae. The bridge was built in \chref{ch:basic}
+(Section~\ref{sec:basic-empirical-molecular-formulae}) and is repeated here because every analysis ends with it.
 
 Percentages lead to the \textbf{empirical formula} (the simplest whole-number ratio of atoms) by the method
 of \chref{ch:basic}: in 100 g of compound the mass of each element in grams equals its percentage; dividing by
@@ -854,15 +1594,47 @@ may be given directly or as a vapour density (molar mass \(= 2 \times\) vapour d
 n = \frac{\text{molar mass}}{\text{empirical formula mass}}, \qquad \text{molecular formula} = (\text{empirical formula})_n
 \]
 
+\inwords{Percentages compare masses; formulae count atoms. Dividing each mass by the mass of one mole of that
+atom turns the mass comparison into an atom count, and the molar mass then says how many of these simplest units
+make one molecule.}
+
 \begin{exbox}{From percentages to glucose}\label{ex:purif-formula}
 \textbf{A compound contains 40.0\% C and 6.67\% H; the rest is oxygen. Its molar mass is 180
 \(\mathrm{g\,mol^{-1}}\). Find its molecular formula.}
 
-O \(= 100 - 40.0 - 6.67 = 53.33\%\). Moles in 100 g: C \(40.0/12 = 3.33\); H \(6.67/1 = 6.67\); O
+\textbf{What we know.} \%C \(= 40.0\), \%H \(= 6.67\), O by difference; \(M = 180\) g\,mol\(^{-1}\).
+
+\textbf{What we want.} The molecular formula.
+
+\textbf{Plan.} Percentages to moles of atoms in 100 g, divide by the smallest, then scale by molar mass.
+
+\textbf{Solve.} O \(= 100 - 40.0 - 6.67 = 53.33\%\). Moles in 100 g: C \(40.0/12 = 3.33\); H \(6.67/1 = 6.67\); O
 \(53.33/16 = 3.33\). Ratio \(1:2:1\), empirical formula \(\mathrm{CH_2O}\) (mass 30). \(n = 180/30 = 6\):
 \(\mathrm{C_6H_{12}O_6}\), the formula of glucose. Its degree of unsaturation (\chref{ch:orgfound}) is
 \((2 \times 6 + 2 - 12)/2 = 1\): one ring or one double bond, which in glucose is the C=O of the open chain or the
 ring of the cyclic form (\chref{ch:biomolecules}).
+
+\textbf{Check.} \(6 \times 12 + 12 \times 1 + 6 \times 16 = 180\), the given molar mass.
+\end{exbox}
+
+\begin{exbox}{When a ratio is not a whole number}\label{ex:purif-formula-thirds}
+\textbf{A hydrocarbon contains 90.0\% carbon and 10.0\% hydrogen. Its vapour density is 60. Find its molecular
+formula and its degree of unsaturation.}
+
+\textbf{What we know.} \%C \(= 90.0\), \%H \(= 10.0\); vapour density 60, so \(M = 2 \times 60 = 120\)
+g\,mol\(^{-1}\).
+
+\textbf{What we want.} The molecular formula and the number of rings plus \(\pi\) bonds.
+
+\textbf{Plan.} As before, but watch for a ratio that is not close to a whole number.
+
+\textbf{Solve.} Moles in 100 g: C \(90.0/12 = 7.50\); H \(10.0/1 = 10.0\). Dividing by the smaller gives
+C : H \(= 1 : 1.333\). This is not 1 : 1; multiplying by 3 gives 3 : 4, so the empirical formula is
+\(\mathrm{C_3H_4}\) (mass 40). \(n = 120/40 = 3\): \(\mathrm{C_9H_{12}}\). Degree of unsaturation
+\(= (2 \times 9 + 2 - 12)/2 = 4\), which is exactly a benzene ring (one ring and three C=C bonds); trimethylbenzenes
+and propylbenzene have this formula.
+
+\textbf{Check.} \(9 \times 12 + 12 = 120\); and \(108/120 = 90.0\%\) carbon, as given.
 \end{exbox}
 
 The last step of the example is how analysis turns into structure: the molecular formula gives the degree of
@@ -875,6 +1647,27 @@ ratios within about 0.1 of a whole number; otherwise multiply all of them by 2, 
 Rounding the moles too early (to one significant figure) causes the same error, so keep three figures until
 the final step.
 \end{misconception}
+
+A formula from analysis is only as good as the analysis. Errors of a few tenths of a per cent are normal, so a
+formula is accepted when it reproduces every measured percentage to within about 0.3\%; and a molecular formula
+can never say how the atoms are joined. Glucose and fructose share \(\mathrm{C_6H_{12}O_6}\), and the
+\(\mathrm{C_4H_8O_2}\) of Example~\ref{ex:purif-combustion-formula} fits an ester and an acid that behave quite
+differently. Telling such isomers apart is the work of \chref{ch:isomerism} and of the chapters on functional
+groups.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item In Liebig's method, what goes wrong if the KOH tube is placed before the \(\mathrm{CaCl_2}\) tube? (KOH
+  absorbs the water as well, so the carbon dioxide appears too heavy and no water is recorded.)
+\item Why is the air in the Dumas tube swept out with carbon dioxide rather than with nitrogen or air? (Air and
+  nitrogen would add to the nitrogen collected; carbon dioxide is absorbed completely by the KOH in the
+  nitrometer.)
+\item Why does the Kjeldahl method fail for nitrobenzene? (Its nitrogen is at \(+3\), and the digestion does not
+  reduce it to ammonium; the Dumas method must be used.)
+\item 0.233 g of \(\mathrm{BaSO_4}\) came from 0.466 g of a compound. What is \%S? (\(0.00100\) mol of S is
+  0.032 g, so 6.87\%.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Summary}\label{sec:purif-summary}
 

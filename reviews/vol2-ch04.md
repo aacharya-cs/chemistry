@@ -88,3 +88,17 @@ practice problems 8 -> 12. Build: 0 errors, no overfull box over 1 pt; qualityga
 | P1 | All 7 problem types | No \tell or \trap | Tell, Method, Trap written for each | fixed |
 | P2 | Practice | 8 problems (< 10), no Dumas, extraction or steam-distillation calculation | Four added (Dumas with aqueous tension 18.0%; extraction one vs two portions 1.29 g vs 1.45 g; nitrobenzene steam distillate 19 g per 100 g water; combustion -> C2H4O2), all recomputed | fixed |
 | P3 | Solutions | Several gave the letter without the reason (1-1, 1-2, 1-3, 4-2) | Reasons added | fixed |
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01 (see reviews/vol1-ch01.md). One writer. All existing content, labels and numbers kept;
+every new number recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| U1 | purification | Physical principle of each method linked to Vol I (solubility, vapour pressure, partial pressures); mixed melting point, plate-by-plate fractional distillation and steam-distillation examples; extraction algebra in small steps; toolkits on proportion, mole fractions and repeated fractions | fixed |
+| U2 | detection | Lassaigne extract method box; redox reading of the fusion; reason for every reagent (FeSO4 then H2SO4, acetic acid for lead, HNO3 for halides, the Ksp competition in the ammonia test); N-and-I example | fixed |
+| U3 | estimation | Combustion to C4H8O2, Kjeldahl in moles, Carius for Br and S, a 1:1.33 ratio to C9H12; misconceptions on aqueous tension and oxygen by difference | fixed |
+| U4 | data | Dumas example keeps NCERT's aqueous tension (15 mmHg at 300 K); notepanel gives the measured 27 mmHg (41.8 mL, 17.2%) | fixed |
+| U5 | every section | Check-your-understanding box | fixed |
+| U6 | figure | Liebig combustion figure: U-tube labels close together; worth a later touch-up | owner |
