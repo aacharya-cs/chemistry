@@ -283,7 +283,12 @@ Never declare a chapter finished while its build has errors, the gate fails, or 
 
 ## Status
 
-See the git log and `reviews/`. All 21 chapters have had the full review pass and the book-wide
+See the git log and `reviews/`. 2026-12-07 to 2026-12-09: every chapter's main text had a **Class-10-ready
+enrichment** (why-first openings from Class 9-10, `\inwords` glosses, small-step derivations, "Maths toolkit"
+method boxes, worked examples laid out as know/want/plan/solve/check, misconceptions, limits, and a
+`remarkbox{Check your understanding}` with an `enumerate` at the end of every section); the book is about 1030
+pages, 0 errors, every chapter PASS. Keep that manner in new text, and cross-reference an existing toolkit
+(grep "Maths toolkit") rather than writing a second one. All 21 chapters have had the full review pass and the book-wide
 consistency pass (`reviews/book-consistency.md`), 2026-12-06: 596 pages, 0 errors, 0 undefined
 references, every chapter PASS. Pilot upgrades (2026-12-06, under the earlier, lighter brief): Vol I
 ch07, Vol II ch06; both get the full review pass too. Owner's decisions (2026-12-06): STP molar volume
