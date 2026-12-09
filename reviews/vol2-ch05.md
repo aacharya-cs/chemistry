@@ -105,3 +105,17 @@ remarkbox 0->1, motivbox 0->1, figures 8->12, words 6030->14470.
 | 5 | numbers | verify every number | recomputed: 56/44%, 96.5%, 36%, 99.4%, r = 3.857 -> 3.9, 2-methylbutane distribution, 10 L, n = 4, C3H6 (60 + 30 = 90 mL check), K = 10^13 and 5×10^-10, 55.5/47.9 kJ/g, step enthalpies, 98.2% | fixed |
 
 No `owner` items.
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01. Two writers (alkanes and alkenes; alkynes and aromatics). All existing content, labels and
+numbers kept; every new number recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| H1 | alkanes | Conformations subsection with Newman reading method (Figure hydro-propane-newman, 14 kJ/mol barrier); why hydrogenation needs a metal; photon-energy toolkit and example; radical selectivity by counting, shares toolkit, 2-methylpropane example; combustion and soot by %C | fixed |
+| H2 | alkenes | π cloud and electrophiles (Figure hydro-pi-cloud-electrophile); HBr mechanism arrow by arrow; Markovnikov from hyperconjugation with method box; peroxide effect by radical stability; find-the-alkene method and examples | fixed |
+| H3 | alkynes | Linearity and bond energies; carbide example; acidity by s-character (Table hydro-ch-acidity); why additions are slower; keto–enol energy example | fixed |
+| H4 | aromatics | Resonance energy derivation; Hückel conditions explained; add-or-substitute estimate (Figure hydro-add-or-substitute); how each electrophile is made; directing effects from arenium ions (Figure hydro-methyl-directs-ortho), method box, rate ranking | fixed |
+| H5 | correctness | HBr mechanism and Figure hydro-addition-bromine-through: arrows now start at a drawn lone pair, not at a Br⁻ label; Figure hydro-markovnikov-profile label overlaps fixed; benzo[a]pyrene history; δ moved outside \mathrm | fixed |
+| H6 | every section | Check-your-understanding box | fixed |

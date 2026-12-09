@@ -1,0 +1,26 @@
+% fig:hydro-pi-cloud-electrophile: ethene seen side-on, sigma framework in the plane, the pi electron cloud
+% above and below it; the delta+ end of H-Br approaches the top face; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+% pi cloud (two sausage-shaped halves above and below the C=C axis)
+\fill[cTeal!18,draw=cTeal,thick] (-0.2,0.2) .. controls (-0.4,1.05) and (1.9,1.05) .. (1.7,0.2) .. controls (1.2,0.12) and (0.3,0.12) .. cycle;
+\fill[cTeal!18,draw=cTeal,thick] (-0.2,-0.2) .. controls (-0.4,-1.05) and (1.9,-1.05) .. (1.7,-0.2) .. controls (1.2,-0.12) and (0.3,-0.12) .. cycle;
+% sigma framework (in the plane, seen edge-on)
+\draw[very thick] (0,0)--(1.5,0);
+\draw[thick] (0,0)--(-0.8,0.32) node[left,inner sep=1pt]{H}; \draw[thick] (0,0)--(-0.8,-0.32) node[left,inner sep=1pt]{H};
+\draw[thick] (1.5,0)--(2.3,0.32) node[right,inner sep=1pt]{H}; \draw[thick] (1.5,0)--(2.3,-0.32) node[right,inner sep=1pt]{H};
+\fill (0,0) circle (1.6pt); \fill (1.5,0) circle (1.6pt);
+\node[font=\footnotesize,text=cTeal] at (0.75,0.55) {$\delta-$};
+% H-Br approaching from above
+\node[inner sep=1pt] (h) at (0.75,1.55) {H};
+\node[inner sep=1pt] (br) at (0.75,2.55) {Br};
+\draw[thick] (h)--(br);
+\node[font=\footnotesize,anchor=east] at (0.58,1.55) {$\delta+$};
+\node[font=\footnotesize,anchor=east] at (0.5,2.55) {$\delta-$};
+% annotations
+\draw[-smallhead,thin line,cGrey] (3.4,0.75)--(1.55,0.55);
+\node[align=left,anchor=west,font=\footnotesize,text=cGrey] at (3.45,0.85) {π electrons: above and below the plane,\\far from the nuclei, loosely held};
+\draw[-smallhead,thin line,cGrey] (3.4,-0.75) .. controls (2.6,-0.75) .. (1.82,-0.15);
+\node[align=left,anchor=west,font=\footnotesize,text=cGrey] at (3.45,-0.8) {σ framework: in the plane,\\electrons held between the nuclei};
+\draw[-smallhead,thin line,cGrey] (3.4,1.85)--(1.0,1.6);
+\node[align=left,anchor=west,font=\footnotesize,text=cGrey] at (3.45,1.95) {electrophile: its electron-poor end\\is drawn to the exposed π cloud};
+\end{tikzpicture}

@@ -1,0 +1,27 @@
+% fig:hydro-add-or-substitute: estimated enthalpy levels for Br2 + alkene (addition) and Br2 + benzene
+% (addition versus substitution); cached by \tikzfig.  Values (kJ/mol, bond-enthalpy estimates from
+% ex:hydro-add-or-substitute): alkene addition -127; benzene addition -127 + 144 = +17; substitution -52.
+\begin{tikzpicture}[x=1cm,y=0.03cm,font=\footnotesize]
+\draw[->,thick,cInk] (-0.5,-150)--(-0.5,45) node[above]{enthalpy};
+% alkene column
+\draw[very thick,cInk] (0,0)--(1.6,0);
+\node[anchor=south] at (0.8,0){alkene $+$ Br$_2$};
+\draw[dashed,cSteel] (1.6,0)--(2.2,-127);
+\draw[very thick,cPrim] (2.2,-127)--(3.8,-127);
+\node[anchor=north,align=center,text=cPrim] at (3.0,-127){dibromoalkane\\$\Delta H\approx-127$};
+% benzene: reactants
+\draw[very thick,cInk] (4.8,0)--(6.4,0);
+\node[anchor=south] at (5.6,0){benzene $+$ Br$_2$};
+% substitution
+\draw[dashed,cSteel] (6.4,0)--(7.0,-52);
+\draw[very thick,cFor] (7.0,-52)--(8.6,-52);
+\node[anchor=north,align=center,text=cFor] at (7.8,-52){C$_6$H$_5$Br $+$ HBr\\substitution,\\ring kept\\$\Delta H\approx-52$};
+% addition
+\draw[dashed,cSteel] (6.4,0)--(9.6,17);
+\draw[very thick,cCrim] (9.6,17)--(11.2,17);
+\node[anchor=south,align=center,text=cCrim] at (10.4,17){addition product\\$\Delta H\approx+17$};
+\draw[very thick,dashed,cGrey] (9.6,-127)--(11.2,-127);
+\node[anchor=north,align=center,text=cSteel] at (10.4,-127){if benzene added\\like an alkene: $-127$};
+\draw[<->,thick,cPlum] (10.4,-124)--(10.4,14);
+\node[anchor=west,align=left,text=cPlum] at (10.5,-55){$+144$:\\aromatic\\stabilisation\\lost};
+\end{tikzpicture}

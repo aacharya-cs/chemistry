@@ -31,7 +31,8 @@
 \fill[wedge] ($(b2)!0.3!(s3)$) -- ($($(b2)!0.72!(s3)$)!2.6pt!90:(b2)$) -- ($($(b2)!0.72!(s3)$)!2.6pt!-90:(b2)$) -- cycle;
 \draw[hash] ($(b2)!0.3!(s4)$)--($(b2)!0.72!(s4)$);
 \node[atom] (bm) at (-0.15,-1.25) {Br$^-$};
-\draw[curly] (bm.north) .. controls (-0.12,-0.75) and (-0.05,-0.45) .. (b1.south);
+\fill (bm.north)+(-0.13,-0.03) circle (0.7pt); \fill (bm.north)+(-0.04,-0.03) circle (0.7pt);
+\draw[curly] ($(bm.north)+(-0.085,0.02)$) .. controls (-0.2,-0.75) and (-0.05,-0.45) .. (b1.south);
 \draw[curly] (0.2,0.45) .. controls (-0.1,0.6) and (-0.05,0.95) .. (bp.west);
 \node[font=\scriptsize,text=cGrey] at (0.45,1.35) {bromonium ion};
 \node[font=\scriptsize,text=cGrey,align=left,anchor=west] at (0.3,-1.25) {attacks the face\\opposite the bridge};

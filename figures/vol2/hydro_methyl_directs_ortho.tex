@@ -1,0 +1,23 @@
+% fig:hydro-methyl-directs-ortho: arenium ions for ortho and meta attack of E+ on toluene; drawn
+% inline by \figinput (chemfig).  Ring [:-120]*6(...): C1 top (bears CH3), C2 upper left,
+% C3 lower left, C4 bottom, C5 lower right, C6 upper right.  Ortho attack: sp3 carbon C2
+% (H and E on it, no double bond to it); + on C3, C1, C5.  Meta attack: sp3 carbon C3;
+% + on C2, C4, C6, never on C1.
+{\setchemfig{atom sep=1.45em}%
+\renewcommand{\arraystretch}{1.1}%
+\begin{tabular}{@{}l@{}}
+\small\emph{ortho} attack: one of the three structures has the charge on the carbon bearing CH$_3$\\[2pt]
+\chemfig{[:-120]*6((-[:90]CH_3)-(-[:120]H)(-[:180]E)-\charge{-150:2pt=$\scriptstyle+$}{}-=-=)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6(\charge{0:3pt=\textcolor{cCrim}{$\scriptstyle+$}}{}(-[:90]CH_3)-(-[:120]H)(-[:180]E)-=-=-)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((-[:90]CH_3)-(-[:120]H)(-[:180]E)-=-\charge{-30:2pt=$\scriptstyle+$}{}-=)}%
+\quad\raisebox{-1.3em}{\parbox{11em}{\raggedright\scriptsize\textcolor{cCrim}{middle structure: tertiary-like cation, eased by +I and hyperconjugation}}}\\[16pt]
+\small\emph{meta} attack: three structures, none with the charge on the carbon bearing CH$_3$\\[2pt]
+\chemfig{[:-120]*6((-[:90]CH_3)-\charge{150:2pt=$\scriptstyle+$}{}-(-[:180]E)(-[:240]H)-=-=)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((-[:90]CH_3)=-(-[:180]E)(-[:240]H)-\charge{-90:2pt=$\scriptstyle+$}{}-=-)}%
+\ \raisebox{-1.3em}{$\leftrightarrow$}\ %
+\chemfig{[:-120]*6((-[:90]CH_3)=-(-[:180]E)(-[:240]H)-=-\charge{30:2pt=$\scriptstyle+$}{}-)}%
+\quad\raisebox{-1.3em}{\parbox{11em}{\raggedright\scriptsize every positive carbon carries H: secondary-like only}}
+\end{tabular}}

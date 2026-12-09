@@ -1,0 +1,33 @@
+% fig:hydro-propane-newman: Newman projections of propane viewed along C1-C2 (C1 in front, black bonds;
+% C2 behind, blue bonds; the C3 methyl group in crimson); staggered and eclipsed; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+\tikzset{rear/.style={thick,cPrim},front/.style={thick,cInk},lab/.style={inner sep=0pt}}
+% ---------------- staggered
+\begin{scope}
+\draw[rear] (30:0.55)--(30:1.0);   \node[lab,text=cPrim] at (30:1.25) {H};
+\draw[rear] (150:0.55)--(150:1.0); \node[lab,text=cPrim] at (150:1.25) {H};
+\draw[rear] (270:0.55)--(270:1.0); \node[lab,text=cCrim] at (270:1.33) {CH$_3$};
+\draw[thick,fill=white] (0,0) circle (0.55);
+\draw[front] (0,0)--(90:1.0);  \node[lab] at (90:1.25) {H};
+\draw[front] (0,0)--(210:1.0); \node[lab] at (210:1.25) {H};
+\draw[front] (0,0)--(330:1.0); \node[lab] at (330:1.25) {H};
+\fill (0,0) circle (1.3pt);
+\node[font=\small\bfseries] at (0,2.0) {staggered};
+\node[align=center,font=\footnotesize] at (0,-2.15) {every rear bond lies between\\two front bonds: lowest energy};
+\end{scope}
+% ---------------- eclipsed
+\begin{scope}[xshift=5.4cm]
+\draw[rear] (106:0.55)--(106:1.0); \node[lab,text=cCrim,anchor=south east] at (112:1.02) {CH$_3$};
+\draw[rear] (226:0.55)--(226:1.0); \node[lab,text=cPrim] at (236:1.3) {H};
+\draw[rear] (346:0.55)--(346:1.0); \node[lab,text=cPrim] at (356:1.3) {H};
+\draw[thick,fill=white] (0,0) circle (0.55);
+\draw[front] (0,0)--(90:1.0);  \node[lab,anchor=south west] at (82:1.02) {H};
+\draw[front] (0,0)--(210:1.0); \node[lab] at (198:1.3) {H};
+\draw[front] (0,0)--(330:1.0); \node[lab] at (318:1.3) {H};
+\fill (0,0) circle (1.3pt);
+\node[font=\small\bfseries] at (0,2.0) {eclipsed};
+\node[align=center,font=\footnotesize] at (0,-2.15) {each rear bond hides behind a front bond:\\$4 + 4 + 6 = 14\ \mathrm{kJ\,mol^{-1}}$ higher};
+\end{scope}
+\node[align=left,anchor=west,font=\footnotesize,text=cInk] at (7.3,0.35) {C1 in front: the dot\\and black bonds};
+\node[align=left,anchor=west,font=\footnotesize,text=cPrim] at (7.3,-0.45) {C2 behind: the circle\\and blue bonds};
+\end{tikzpicture}
