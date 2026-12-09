@@ -101,4 +101,4 @@ every new number recomputed in Python.
 | U3 | estimation | Combustion to C4H8O2, Kjeldahl in moles, Carius for Br and S, a 1:1.33 ratio to C9H12; misconceptions on aqueous tension and oxygen by difference | fixed |
 | U4 | data | Dumas example keeps NCERT's aqueous tension (15 mmHg at 300 K); notepanel gives the measured 27 mmHg (41.8 mL, 17.2%) | fixed |
 | U5 | every section | Check-your-understanding box | fixed |
-| U6 | figure | Liebig combustion figure: U-tube labels close together; worth a later touch-up | owner |
+| U6 | figure | Liebig combustion figure: U-tubes redrawn as tubes with the gas entering one arm and leaving the other; tubes spaced apart and labels set as two clear lines each (2026-12-09) | fixed |

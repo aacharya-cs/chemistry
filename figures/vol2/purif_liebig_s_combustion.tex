@@ -1,4 +1,4 @@
-% fig:purif-liebig-s-combustion: Liebig's combustion train (revised 2026-12-06); cached by \tikzfig
+% fig:purif-liebig-s-combustion: Liebig's combustion train (revised 2026-12-09: U-tubes drawn as tubes, labels spaced); cached by \tikzfig
 \begin{tikzpicture}[font=\small,line width=0.7pt]
 % oxygen supply
 \draw[->,hlblue,line width=0.9pt] (-1.6,0)--(-0.05,0) node[midway,above]{dry \ce{O2}};
@@ -15,16 +15,15 @@
 \foreach \x in {0.3,0.9,...,4.5}{\draw[hlred,decorate,decoration={snake,amplitude=1.2pt,segment length=4pt}] (\x,-0.85)--(\x,-0.5);}
 \draw[cGrey,line width=0.5pt,fill=hlredbg] (-0.1,-1.2) rectangle (4.7,-0.92);
 \node[anchor=north] at (2.3,-1.25) {furnace};
-% connecting tube
-\draw (4.6,0)--(5.3,0);
-% U-tube 1: calcium chloride
-\draw[fill=hltealbg] (5.3,0) -- (5.3,-1.1) arc (180:360:0.35) -- (6.0,0);
-\node[align=center,anchor=north] at (5.65,-1.55) {anhydrous\\\ce{CaCl2}:\\absorbs \ce{H2O}};
-% connecting tube
-\draw (6.0,0)--(7.1,0);
+% connecting tube from the combustion tube up to the first U-tube
+\draw (4.6,0)--(5.0,0)--(5.0,0.45)--(5.5,0.45);
+% U-tube 1: calcium chloride (gas in at the left arm, out at the right arm)
+\draw[double=hltealbg,double distance=6pt,line width=0.6pt] (5.5,0.45)--(5.5,-0.9) arc (180:360:0.35)--(6.2,0.45);
+\draw (6.2,0.45)--(7.9,0.45);
 % U-tube 2: potassium hydroxide
-\draw[fill=hlgreenbg] (7.1,0) -- (7.1,-1.1) arc (180:360:0.35) -- (7.8,0);
-\node[align=center,anchor=north] at (7.45,-1.55) {conc.\ KOH:\\absorbs \ce{CO2}};
-\draw[->] (7.8,0)--(8.6,0) node[anchor=west]{to air};
-\node[anchor=south,align=center] at (6.55,0.1) {both U-tubes weighed\\before and after};
+\draw[double=hlgreenbg,double distance=6pt,line width=0.6pt] (7.9,0.45)--(7.9,-0.9) arc (180:360:0.35)--(8.6,0.45);
+\draw[->] (8.6,0.45)--(9.4,0.45) node[anchor=west]{to air};
+\node[align=center,anchor=north,text width=2.9cm] at (5.85,-1.45) {anhydrous \ce{CaCl2}:\\absorbs \ce{H2O}};
+\node[align=center,anchor=north,text width=2.0cm] at (8.5,-1.45) {conc.\ KOH:\\absorbs \ce{CO2}};
+\node[anchor=south,align=center] at (7.05,0.55) {both U-tubes weighed\\before and after};
 \end{tikzpicture}
