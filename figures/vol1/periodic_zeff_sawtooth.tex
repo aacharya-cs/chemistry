@@ -1,0 +1,36 @@
+% fig:periodic-zeff-sawtooth: Slater effective nuclear charge on the outermost electron, Z = 1 to 20; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=11.5cm,height=6.0cm,xlabel={atomic number $Z$},ylabel={$Z_\mathrm{eff}$ on the outermost electron},
+  xmin=0,xmax=21,ymin=0,ymax=7.8,xtick={2,4,...,20},ytick={0,1,...,7},
+  ylabel style={font=\small},xlabel style={font=\small},tick label style={font=\footnotesize}]
+\addplot[hlblue,thick,mark=*,mark size=1.4pt] coordinates {(1,1.00)(2,1.70)};
+\addplot[hlblue,thick,mark=*,mark size=1.4pt] coordinates {(3,1.30)(4,1.95)(5,2.60)(6,3.25)(7,3.90)(8,4.55)(9,5.20)(10,5.85)};
+\addplot[hlblue,thick,mark=*,mark size=1.4pt] coordinates {(11,2.20)(12,2.85)(13,3.50)(14,4.15)(15,4.80)(16,5.45)(17,6.10)(18,6.75)};
+\addplot[hlblue,thick,mark=*,mark size=1.4pt] coordinates {(19,2.20)(20,2.85)};
+\draw[cGrey,dashed] (axis cs:2,1.70)--(axis cs:3,1.30);
+\draw[cGrey,dashed] (axis cs:10,5.85)--(axis cs:11,2.20);
+\draw[cGrey,dashed] (axis cs:18,6.75)--(axis cs:19,2.20);
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:1,1.00){H};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:3,1.30){Li};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:4,1.95){Be};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:5,2.60){B};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:6,3.25){C};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:7,3.90){N};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:8,4.55){O};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:9,5.20){F};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:11,2.20){Na};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:12,2.85){Mg};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:13,3.50){Al};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:14,4.15){Si};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:15,4.80){P};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:16,5.45){S};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:17,6.10){Cl};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:19,2.20){K};
+\node[font=\scriptsize,anchor=south east,inner sep=1.5pt] at (axis cs:20,2.85){Ca};
+\node[font=\scriptsize,text=hlred,anchor=south,inner sep=2pt] at (axis cs:2,1.70){He};
+\node[font=\scriptsize,text=hlred,anchor=south,inner sep=2pt] at (axis cs:10,5.85){Ne};
+\node[font=\scriptsize,text=hlred,anchor=south,inner sep=2pt] at (axis cs:18,6.75){Ar};
+\node[font=\scriptsize,text=cSteel,align=left,anchor=west] at (axis cs:3.6,6.6){each step right: $+1$ proton, $+0.35$ screening,\\so $Z_\mathrm{eff}$ rises by $0.65$};
+\node[font=\scriptsize,text=cSteel,align=center] at (axis cs:14.6,1.0){new shell: whole core now screens,\\$Z_\mathrm{eff}$ falls back to about 2};
+\end{axis}
+\end{tikzpicture}

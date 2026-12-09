@@ -1,0 +1,43 @@
+% fig:periodic-ie-dips-boxes: orbital boxes for Be, B, N, O with the electron removed on ionisation marked; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize]
+ \tikzset{orb/.style={draw=cInk,minimum width=6mm,minimum height=6mm,inner sep=0pt}}
+ % helper coordinates: 2s box at x=1.2, 2p boxes at x=2.4,3.0,3.6
+ % ---- panel (a)
+ \node[font=\small\bfseries,anchor=west] at (-0.3,4.3){(a) beryllium against boron};
+ \foreach \yy/\el/\val in {3.3/Be/899,2.2/B/801}{
+   \node[anchor=east] at (0.6,\yy){\el};
+   \node[orb] at (1.2,\yy){};
+   \foreach \xx in {2.4,3.0,3.6}{\node[orb] at (\xx,\yy){};}
+   \node[anchor=west,text=cSteel] at (7.5,\yy){$\Delta_\mathrm{i}H_1=\val$};
+ }
+ \node[text=cSteel] at (1.2,3.95){$2s$}; \node[text=cSteel] at (3.0,3.95){$2p$};
+ % Be: 2s up (black), 2s down (removed, crimson)
+ \node at (1.08,3.3){$\uparrow$}; \node[text=cCrim] at (1.32,3.3){$\downarrow$};
+ \draw[cCrim,thick] (1.32,3.3) circle (0.19);
+ \node[anchor=west,text=cCrim,align=left,font=\scriptsize] at (4.05,3.3){removed from $2s$:\\penetrates the core};
+ % B: 2s pair, 2p1 removed
+ \node at (1.08,2.2){$\uparrow$}; \node at (1.32,2.2){$\downarrow$};
+ \node[text=cCrim] at (2.4,2.2){$\uparrow$};
+ \draw[cCrim,thick] (2.4,2.2) circle (0.22);
+ \node[anchor=west,text=cCrim,align=left,font=\scriptsize] at (4.05,2.2){removed from $2p$:\\higher, screened by $2s^2$};
+ % ---- panel (b)
+ \node[font=\small\bfseries,anchor=west] at (-0.3,1.0){(b) nitrogen against oxygen};
+ \foreach \yy/\el/\val in {0.0/N/1402,-1.1/O/1314}{
+   \node[anchor=east] at (0.6,\yy){\el};
+   \node[orb] at (1.2,\yy){};
+   \foreach \xx in {2.4,3.0,3.6}{\node[orb] at (\xx,\yy){};}
+   \node at (1.08,\yy){$\uparrow$}; \node at (1.32,\yy){$\downarrow$};
+   \node[anchor=west,text=cSteel] at (7.5,\yy){$\Delta_\mathrm{i}H_1=\val$};
+ }
+ \node[text=cSteel] at (1.2,0.65){$2s$}; \node[text=cSteel] at (3.0,0.65){$2p$};
+ % N: three parallel, one removed
+ \node at (2.4,0.0){$\uparrow$}; \node at (3.0,0.0){$\uparrow$}; \node[text=cCrim] at (3.6,0.0){$\uparrow$};
+ \draw[cCrim,thick] (3.6,0.0) circle (0.22);
+ \node[anchor=west,text=cCrim,align=left,font=\scriptsize] at (4.05,0.0){unpaired; exchange pairs\\fall from 3 to 1};
+ % O: paired first box
+ \node at (2.28,-1.1){$\uparrow$}; \node[text=cCrim] at (2.52,-1.1){$\downarrow$};
+ \node at (3.0,-1.1){$\uparrow$}; \node at (3.6,-1.1){$\uparrow$};
+ \draw[cCrim,thick] (2.52,-1.1) circle (0.19);
+ \node[anchor=west,text=cCrim,align=left,font=\scriptsize] at (4.05,-1.1){paired: repelled by partner;\\exchange pairs stay at 3};
+ \node[anchor=west,text=cSteel,font=\scriptsize] at (7.5,-1.6){(kJ mol$^{-1}$)};
+\end{tikzpicture}

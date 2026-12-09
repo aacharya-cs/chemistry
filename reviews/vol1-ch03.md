@@ -120,3 +120,17 @@ No electronegativity, radius or ionisation value elsewhere in the book conflicts
 | P3 | types 3, 11, 16 and others | Levels out of difficulty order | Reordered NEET, JEE Main, JEE Advanced; `prob:` labels renumbered (no references elsewhere in the book) | fixed |
 | P4 | type 4 trap | Clarified the 0.85 rule for 3d electrons screening a 4s electron | Trap states the correct rule | fixed |
 | P5 | Practice problems | 10 routine items, no numerical or Slater item | 16 graded items (added: systematic name of 119, Mg vs Al, Slater Z_eff for O = 4.55, identify Be from IE data, Mulliken for Cl data = 2.96, Tl vs In and inert pair); answers same count and order, all recomputed | fixed |
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as ch01 (see reviews/vol1-ch01.md). One writer. All existing content, labels and numbers kept; every new
+number recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| P1 | history, table | Class 10 openings; triads tested numerically (Example periodic-triad-test); Moseley's √ν law derived and used (Example periodic-moseley); locating tricky elements | fixed |
+| P2 | Z_eff first | Coulomb-law toolkit, shell picture with analogy and its limits, penetration, why each Slater number has its value; Figure periodic-zeff-sawtooth; Fe 4s/3d and isoelectronic examples | fixed |
+| P3 | trends and anomalies | N/O dip by exchange pairs and Be/B dip by penetration (Figure periodic-ie-dips-boxes), put in proportion; F versus Cl electron gain (attraction favours F, crowding outweighs it); Mulliken example; diagonal relationship by charge-to-radius; oxide acidity by the E–O–H picture; inert-pair balance sheet | fixed |
+| P4 | toolkits | Averages and percentage difference, straight line through two points, inverse laws, undoing a square, spotting jumps with ratios | fixed |
+| P5 | correctness | Old text said fluorine's valence electrons "feel the larger Z_eff"; false by Slater's rules (F 5.20, Cl 6.10). Rewritten | fixed |
+| P6 | every section | Check-your-understanding box | fixed |

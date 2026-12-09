@@ -13,19 +13,25 @@ every trend in it can be reasoned out from two competing quantities, the pull of
 of the outer electrons from it. Finding that logic, and learning where it breaks, is the goal of this chapter.
 
 \begin{motivbox}{What this chapter does, and what it builds on}
+Class~10 science told the story of classification (Döbereiner, Newlands, Mendeleev, the modern table) and stated
+the trends: atoms shrink across a period and grow down a group, metallic character falls across and rises down,
+valency goes \(1, 2, 3, 4, 3, 2, 1\) across period 3. What it could not do was say \emph{why}, because it had no
+picture of how electrons sit in an atom. You now have that picture from \chref{ch:atom}, and this chapter uses it.
 It begins with the history: how chemists, using only atomic masses (\chref{ch:basic}), found the repetition and
 how Moseley's atomic numbers fixed the order. It then reads the table as a map of electronic configurations
 (\chref{ch:atom}): the period from the highest shell, the block from the subshell being filled, the group from the
 valence electrons. The central new idea is the \textbf{effective nuclear charge} \(Z_\mathrm{eff}\), the net pull an
 outer electron feels once the inner electrons have screened the nucleus; Slater's rules put a number on it. With
 \(Z_\mathrm{eff}\) and the shell number in hand, the chapter explains the periodic trends one by one (atomic and
-ionic radius, ionisation enthalpy, electron-gain enthalpy, electronegativity), including every exception the
-examinations ask about, and then turns them into chemistry: valency, metallic character, the acidic or basic
-character of oxides, first-member anomalies, diagonal relationships and the inert-pair effect.
+ionic radius, ionisation enthalpy \(\Delta_\mathrm{i}H\), electron-gain enthalpy \(\Delta_\mathrm{eg}H\),
+electronegativity \(\chi\)), including every exception the examinations ask about, and then turns them into
+chemistry: valency, metallic character, the acidic or basic character of oxides, first-member anomalies, diagonal
+relationships and the inert-pair effect.
 Ionisation and electron-gain enthalpies are the energy terms of the Born--Haber cycle and electronegativity
 decides bond polarity in \chref{ch:bonding}; electronegativity is also the origin of the inductive effect and of
 the polar bonds whose reactions fill Volume~II (\chref{ch:electronic}, \chref{ch:halo}), and of the oxidation
-numbers of \chref{ch:redox}.
+numbers of \chref{ch:redox}. The only mathematics needed is Class~10 arithmetic and algebra: averages, squares and
+square roots, ratios and a straight line. Short toolkit boxes revise each when it is first used.
 \end{motivbox}
 
 \section{The Road to the Periodic Table}\label{sec:periodic-part-road-periodic-table}
@@ -33,9 +39,18 @@ numbers of \chref{ch:redox}.
 A classification has to start from some measurable property. In the nineteenth century the only number chemists
 could attach to every element was its atomic mass, so the first attempts arranged elements by mass and looked for
 repetition. This part follows that search to Mendeleev's table, then shows why Moseley's atomic number replaced
-mass and why the repetition happens at all.
+mass and why the repetition happens at all. Class~10 told this story as history; here we look at each attempt as a
+scientist would, asking what evidence it rested on, what it predicted, and exactly where it failed, because each
+failure pointed to the next idea.
 
 \subsection{Early attempts at classification}\label{sec:periodic-early-attempts-classification}
+
+By 1860 about sixty elements were known, and chemists had noticed that some of them came in families: lithium,
+sodium and potassium are all soft metals that react with water to give alkaline solutions and form chlorides of
+formula MCl; chlorine, bromine and iodine are all coloured, poisonous non-metals that form salts with metals and
+acids with hydrogen. The question was whether these families were coincidences or signs of a single hidden order.
+The only number available for every element was its atomic mass (\chref{ch:basic}), so each attempt tried to find
+the order in the masses.
 
 \textbf{Döbereiner's triads} (1817--1829) were the first pattern. He found groups of three chemically similar
 elements in which the atomic mass of the middle one is close to the average of the other two: lithium (7), sodium
@@ -43,10 +58,61 @@ elements in which the atomic mass of the middle one is close to the average of t
 is 81; calcium (40), strontium (88) and barium (137), average 88.5. The pattern was real but covered only a few
 elements.
 
+\inwords{In a triad the middle element is ``halfway'' between the other two, both in its mass and in its
+properties: bromine is a liquid between gaseous chlorine and solid iodine, and its mass is close to their average.}
+
+Why did the triads work at all, and why did they stop? Looking ahead, members of a triad are three consecutive
+members of one group, and in the upper part of the table consecutive members of a group differ by a fixed number of
+elements (8 or 18), so their masses often step by similar amounts. The rule was a shadow of the real periodicity,
+not the periodicity itself, and as soon as the steps were unequal it failed.
+
+\begin{methodbox}{Maths toolkit: averages and percentage difference}
+\begin{enumerate}
+\tightlist
+\item The \emph{mean} (average) of a set of numbers is their sum divided by how many there are:
+  the mean of 7 and 39 is \((7 + 39)/2 = 23\); the mean of four numbers is their sum over 4.
+\item To judge how close a prediction \(P\) is to a measured value \(M\), use the \emph{percentage difference}
+  \(\dfrac{P - M}{M} \times 100\%\). A positive answer means the prediction is too high.
+\item Round only at the end: carry one more figure than the data through the working.
+\end{enumerate}
+\end{methodbox}
+
+\begin{exbox}{Testing whether three elements form a triad}\label{ex:periodic-triad-test}
+\textbf{Question.} Nitrogen (14.0), phosphorus (31.0) and arsenic (74.9) are chemically similar (all form hydrides
+\(\mathrm{EH_3}\) and oxides \(\mathrm{E_2O_5}\)). Do they form a Döbereiner triad? Compare chlorine, bromine and
+iodine.
+
+\textbf{What we know.} The three masses of each set; the triad rule: middle mass \(\approx\) mean of the outer two.
+
+\textbf{What we want.} The mean of the outer pair and how far the middle mass lies from it.
+
+\textbf{Plan.} Average the first and third masses, then find the percentage difference from the middle mass
+(toolkit above).
+
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}\toprule
+Set & Mean of outer two & Middle element & Difference \\ \midrule
+Cl, Br, I & \((35.5 + 127)/2 = 81.25\) & Br, 80 & \(+1.6\%\) \\
+N, P, As & \((14.0 + 74.9)/2 = 44.45\) & P, 31.0 & \(+43\%\) \\ \bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} The halogens pass easily. Nitrogen, phosphorus and arsenic fail badly: the ``middle'' mass is far
+below the average, although the chemistry says the three belong together.
+
+\textbf{Check.} The reason for the failure is visible in a modern table: from N to P is one step of 8 elements, but
+from P to As is a step of 18 elements (the \(3d\) series lies between), so the masses cannot step evenly. A rule
+that ignores the different lengths of the periods was bound to break.
+\end{exbox}
+
 \textbf{Newlands' law of octaves} (1865) arranged all the known elements by increasing mass and noticed that every
-eighth element resembled the first, like the eighth note of a musical scale. It worked for the light elements and
+eighth element resembled the first, like the eighth note of a musical scale. Starting from lithium, the eighth
+element was sodium and the fifteenth potassium, exactly as the chemistry required. It worked for the light elements and
 broke down beyond calcium, partly because the noble gases had not yet been discovered and partly because the
-longer periods (18 elements) do not fit an octave.
+longer periods (18 elements) do not fit an octave. To keep his pattern going Newlands had to put cobalt and nickel
+in the same column as fluorine, chlorine and bromine, and iron alongside oxygen and sulphur, pairings that no
+chemist could accept. His idea was ridiculed at the time; it was honoured later, once it was seen that the
+``octave'' was simply the eight elements of periods 2 and 3.
 
 \textbf{Lothar Meyer} (1869) plotted atomic volume against atomic mass and obtained a curve that rose and fell
 periodically, with the alkali metals at the peaks. \textbf{Mendeleev} (1869), working independently, stated the
@@ -58,6 +124,17 @@ order contradicted chemistry he trusted chemistry: tellurium (127.6) was placed 
 iodine clearly belongs with chlorine and bromine. Similar inversions are cobalt (58.9) before nickel (58.7) and,
 once the noble gases were found, argon (39.9) before potassium (39.1). These pairs were the one thing a mass-based
 law could not explain.
+
+\inwords{``Periodic function'' means a property that repeats at regular intervals as you go along the list, like
+the hours on a clock face. Mendeleev's claim was that if you walk through the elements in order, the same kinds of
+behaviour keep coming round again.}
+
+Mendeleev's table also had weaknesses, which Class~10 listed and which we can now name properly. Hydrogen fitted
+nowhere cleanly: it forms \(\mathrm{H^+}\) like the alkali metals but also \(\mathrm{H_2}\) molecules and hydrides
+\(\mathrm{H^-}\) like the halogens. Isotopes, discovered later, have different masses but identical chemistry, so a
+mass-based law would have to give the isotopes of one element different places. And the inverted pairs had to be
+explained away rather than explained. All three problems have the same cure, which the next subsection supplies:
+the right ordering number is not mass at all.
 
 \begin{tablebox}{Mendeleev's predictions for two gaps, and what was found}
 \centering\small
@@ -80,11 +157,29 @@ Formula of chloride & \(\mathrm{ECl_3}\) & \(\mathrm{GaCl_3}\) & \(\mathrm{ECl_4
 on its left and arsenic (74.9) on its right. Estimate the atomic mass of the missing element as Mendeleev did,
 by averaging its four neighbours.
 
+\textbf{What we know.} The masses of the four neighbours: above, below, left and right.
+
+\textbf{What we want.} The mean of the four, as the predicted mass of eka-silicon.
+
+\textbf{Plan.} Add the four masses and divide by 4; compare with germanium's measured mass.
+
 \textbf{Solution.} \((28.1 + 118.7 + 69.7 + 74.9)/4 = 291.4/4 = 72.85 \approx 73\). Germanium, discovered in
 1886, has atomic mass 72.6. (Mendeleev's own figure was 72, Table~\ref{tab:periodic-mendeleev-predictions}.)
 The method works because properties change smoothly both along a row and down a column, so an element is
 close to the average of its surroundings: this is what ``periodic'' buys a chemist.
+
+\textbf{Check.} The percentage difference is \((72.85 - 72.6)/72.6 \times 100\% = +0.3\%\). The same
+average for the gallium gap (aluminium 27.0 above, indium 114.8 below, zinc 65.4 and germanium 72.6 on either side)
+gives \(279.8/4 = 69.95\), against 69.7 measured. Both predictions land within half a per cent, which is why
+chemists began to take the gaps seriously.
 \end{exbox}
+
+\begin{misconception}
+``Mendeleev arranged the elements strictly by atomic mass.'' He did not, and that is precisely why his table
+worked. He arranged them by mass \emph{unless} the chemistry disagreed, and where it did (Te and I, Co and Ni) he
+let the chemistry win and suspected the masses. Newlands, who kept strictly to mass order, was forced into absurd
+pairings.
+\end{misconception}
 
 \begin{beyondbox}{The table as a prediction engine}
 Mendeleev's gaps show that the periodic law is more than a filing system. Knowing an element's address lets a
@@ -95,6 +190,11 @@ pair has, on average, the four valence electrons of silicon.
 \end{beyondbox}
 
 \subsection{The modern periodic law and the origin of periodicity}\label{sec:periodic-modern-periodic-law}
+
+Mendeleev's law left two questions open: why are tellurium and iodine (and cobalt and nickel, argon and potassium)
+out of mass order, and why should properties repeat at all? The answer to the first came from physics, and it
+answered the second as well. Class~10 stated the modern law (properties are periodic in atomic number); here is the
+experiment behind it.
 
 In 1913 Moseley bombarded different metals with electrons and measured the frequency \(\nu\) of the X-rays they
 emitted. He found that \(\sqrt{\nu}\) plotted against an integer \(Z\) gives a straight line,
@@ -110,12 +210,69 @@ tellurium is \(Z = 52\) and iodine \(Z = 53\), cobalt 27 and nickel 28, argon 18
 atomic-number order differ for these pairs only because their isotope mixtures happen to make the lighter-numbered
 element heavier.
 
+Why should the square root of the frequency be the quantity that comes out straight? The Bohr model of
+\chref{ch:atom} gives the energy of an electron in a hydrogen-like atom as proportional to \(Z^2\). In a heavy atom
+the electron that falls into the innermost shell sees the nucleus partly screened by the one electron left in that
+shell, so it sees a charge of about \(Z - b\) with \(b \approx 1\). The energy of the X-ray photon, and so its
+frequency (\(E = h\nu\)), is therefore proportional to \((Z - b)^2\):
+\[
+\nu \propto (Z - b)^2 \quad\Longrightarrow\quad \sqrt{\nu} \propto Z - b .
+\]
+Taking the square root turns a square law into a straight line, which is why Moseley plotted \(\sqrt\nu\). (The
+constant \(b\) is our first meeting with \emph{screening}, the idea on which this whole chapter rests.)
+
+\inwords{Every element sends out its own X-ray ``signature'', and the signature depends only on how many protons
+are in the nucleus. Counting protons, not weighing atoms, puts the elements in their true order.}
+
+\begin{methodbox}{Maths toolkit: a straight line through two points}
+\begin{enumerate}
+\tightlist
+\item A straight line \(y = mx + c\) is fixed by any two of its points \((x_1, y_1)\) and \((x_2, y_2)\).
+\item Its slope is \(m = \dfrac{y_2 - y_1}{x_2 - x_1}\): the change in \(y\) for each unit step in \(x\).
+\item For a third point on the same line with known \(y\), the unknown \(x\) is
+  \(x = x_1 + \dfrac{y - y_1}{m}\).
+\item Check by putting the answer back: the point should lie between or beyond the first two in the right order.
+\end{enumerate}
+\end{methodbox}
+
+\begin{exbox}{Moseley settles the cobalt--nickel order}\label{ex:periodic-moseley}
+\textbf{Question.} On a Moseley plot, calcium (\(Z = 20\)) and zinc (\(Z = 30\)) give \(\sqrt{\nu} = 9.44\) and
+\(14.41\) (in units of \(10^{8}\ \mathrm{Hz^{1/2}}\)). Cobalt gives \(12.92\) and nickel \(13.41\). Find the atomic
+numbers of cobalt and nickel, and say whether they should be placed in mass order (Ni 58.7 before Co 58.9).
+
+\textbf{What we know.} Two points on the straight line \(\sqrt\nu\) against \(Z\): \((20, 9.44)\) and
+\((30, 14.41)\); the \(\sqrt\nu\) values of Co and Ni.
+
+\textbf{What we want.} \(Z\) for Co and Ni.
+
+\textbf{Plan.} Find the slope, then read off \(Z\) for each metal (toolkit above).
+
+\textbf{Solve.} Slope \(m = (14.41 - 9.44)/(30 - 20) = 0.497\) per unit of \(Z\).
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}\toprule
+Metal & \(\sqrt{\nu}\) & \(Z = 20 + (\sqrt\nu - 9.44)/0.497\) & \(Z\) \\ \midrule
+cobalt & 12.92 & \(20 + 3.48/0.497 = 27.0\) & 27 \\
+nickel & 13.41 & \(20 + 3.97/0.497 = 28.0\) & 28 \\ \bottomrule
+\end{tabular}
+\end{center}
+Cobalt is element 27 and nickel 28, so cobalt comes first, exactly where Mendeleev had put it on chemical grounds,
+and against the mass order.
+
+\textbf{Check.} Both answers come out as whole numbers, as atomic numbers must, and both lie between 20 and 30.
+\end{exbox}
+
 \begin{ideabox}{Periodicity is the repetition of outer electronic configuration}
 Elements in the same group have the same number of valence electrons in the same kind of outer subshell
 (lithium \(2s^1\), sodium \(3s^1\), potassium \(4s^1\)), and chemistry is decided by the outer electrons, so they
 behave alike. The periodic table is a map of electron configurations: each period is the filling of a new outer
 shell.
 \end{ideabox}
+
+Why should chemistry be decided by the outer electrons alone? When two atoms meet, they meet at their outer
+surfaces; the inner electrons are buried deep inside, held so tightly that no ordinary reaction disturbs them
+(you will see just how tightly in the successive ionisation enthalpies of
+Section~\ref{sec:periodic-successive-ionisation-enthalpies}). So two atoms with the same outer arrangement present
+the same ``face'' to the world, and differ mainly in size.
 
 The clearest evidence is the \emph{lengths} of the periods. They run \(2, 8, 8, 18, 18, 32, 32\). These are not
 arbitrary numbers but exactly the capacities of the subshells that are filled in each period, in the order of
@@ -139,12 +296,31 @@ than \(4s\) and is filled only in period 4. A period is not a shell; it is the s
 gas and the next.
 \end{misconception}
 
+The modern law has a limit worth stating: it says properties \emph{repeat}, not that they repeat \emph{exactly}.
+Lithium and potassium are alike but not identical, and the first member of each group is often the odd one out
+(Section~\ref{sec:periodic-part-anomalies-diagonal-relationships}). The repetition is in the outer configuration;
+the size of the atom changes all the way down. With the principle in hand, the next part reads the table itself.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Beryllium (9.0), magnesium (24.3) and calcium (40.1) are chemically similar. Do they form a triad? (The mean
+  of the outer two is \((9.0 + 40.1)/2 = 24.55\), about 1\% above 24.3: yes.)
+\item Why did Mendeleev place tellurium before iodine although tellurium is heavier? (Iodine's chemistry matches
+  chlorine and bromine, so it must sit in their column; Moseley later showed Te is 52 and I is 53.)
+\item Why did Moseley plot \(\sqrt\nu\) rather than \(\nu\) against \(Z\)? (The X-ray energy grows as
+  \((Z - b)^2\), so its square root is a straight line in \(Z\).)
+\item Why does period 4 contain 18 elements, not 8? (It fills \(4s\), \(3d\) and \(4p\): \(2 + 10 + 6 = 18\).)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Anatomy of the Periodic Table}\label{sec:periodic-part-anatomy-periodic-table}
 
 With the principle established, we can read the table itself: how its rows and columns are numbered, how an
 element's position follows from its configuration, and how the elements divide into metals and non-metals. The
 broad division into metals and non-metals is stated here and explained in
-Section~\ref{sec:periodic-part-valency-chemical-character}, once ionisation enthalpy is available.
+Section~\ref{sec:periodic-part-valency-chemical-character}, once ionisation enthalpy is available. Class~10 taught
+you to find an element's place from its shells (for example sodium, 2,8,1: period 3, group 1). That works for the
+first twenty elements; this part replaces it with a rule that works for all 118.
 
 \subsection{Periods, groups, and the metal/non-metal divide}\label{sec:periodic-periods-groups-metal}
 
@@ -152,6 +328,19 @@ The long form of the table has \textbf{7 periods} (horizontal rows) and \textbf{
 numbered 1 to 18 as recommended by IUPAC. Down a group the valence configuration is the same and only the shell
 number changes; across a period one electron is added at each step to the same outer shell (or to an inner
 \(d\) or \(f\) subshell).
+
+Several groups have family names that you will meet constantly: group 1 the \textbf{alkali metals}, group 2 the
+\textbf{alkaline earth metals}, group 16 the \textbf{chalcogens}, group 17 the \textbf{halogens} and group 18 the
+\textbf{noble gases}. The elements of groups 1, 2 and 13 to 17 are together called the \textbf{representative} or
+main-group elements, because each group shows a clear family pattern; groups 3 to 12 are the \textbf{transition
+elements}; the lanthanoids and actinoids are the \textbf{inner-transition elements}. (Older books number the
+groups IA to VIIIA and IB to VIIIB; IUPAC's 1 to 18 removes the ambiguity, and this book uses it throughout.)
+
+\textbf{Hydrogen} (\(1s^1\)) is placed at the top of group 1 because it has one valence electron, but it is not an
+alkali metal: it is a gas of diatomic molecules, its ionisation enthalpy (\(1312\ \mathrm{kJ\,mol^{-1}}\)) is more
+than twice lithium's, and like the halogens it can gain one electron to form the hydride ion \(\mathrm{H^-}\) (in
+NaH). It resembles both groups 1 and 17 and belongs fully to neither, which is why some tables float it above the
+middle.
 
 About three-quarters of the elements are \textbf{metals}: lustrous solids (mercury is a liquid) that conduct
 heat and electricity, are malleable and ductile, and tend to \emph{lose} electrons to form cations. They occupy the
@@ -161,11 +350,24 @@ solids, poor conductors, and tend to \emph{gain} or share electrons. Along the z
 silicon has a metallic lustre but is a semiconductor and forms an acidic oxide. Metallic character increases down
 a group and towards the left; non-metallic character increases up a group and towards the right.
 
+Why should the metals crowd into the lower left? Being a metal means letting go of outer electrons easily, both to
+form cations and to share a ``sea'' of mobile electrons that carries the current. An atom with few valence electrons,
+far from its nucleus, lets go most easily, and those atoms are found to the left and towards the bottom. That
+sentence is a preview: the rest of the chapter turns ``lets go easily'' into a measured quantity, the ionisation
+enthalpy, and explains its trends. The divide is not a sharp line but a gradual change, which is why the border
+elements are intermediate.
+
 \subsection{Position from electronic configuration; the four blocks}\label{sec:periodic-position-electronic-configuration}
 
-Coloured by the subshell that receives the last electron in the Aufbau order, the table falls into four
+Class~10 placed an element by counting electrons in K, L, M shells. That method stops working at potassium,
+because from period 4 onwards electrons enter an inner \(3d\) subshell while an outer \(4s\) subshell is already
+occupied (\chref{ch:atom}). The subshell picture fixes this. Coloured by the subshell that receives the last electron
+in the Aufbau order, the table falls into four
 rectangular \textbf{blocks} whose widths are the subshell capacities: 2 columns for \(s\), 6 for \(p\), 10 for
-\(d\) and 14 for \(f\) (Figure~\ref{fig:periodic-block-structure-periodic}). An element's address therefore follows
+\(d\) and 14 for \(f\) (Figure~\ref{fig:periodic-block-structure-periodic}). The widths are not a coincidence: an
+\(s\) subshell has one orbital and holds 2 electrons, so two elements fill it; a \(p\) subshell has three orbitals
+(6 electrons), a \(d\) subshell five (10) and an \(f\) subshell seven (14). Each column of a block corresponds to one
+more electron in that subshell. An element's address therefore follows
 from its configuration:
 
 \begin{itemize}
@@ -182,6 +384,16 @@ from its configuration:
   \(np\) electrons), the 10 counting the columns of the \(d\)-block that lie in between.
 \end{itemize}
 
+\inwords{Biggest shell number gives the row; the kind of subshell the last electron went into gives the block; the
+number of electrons outside the last noble-gas core (counting \(d\) electrons too) gives the column, adding 10 for a
+\(p\)-block element because the ten \(d\)-block columns sit in between.}
+
+The ``\(+10\)'' for the \(p\)-block applies even in periods 2 and 3, which have no \(d\)-block elements of their own:
+the group numbers are fixed by the long periods, and the short periods simply have a gap in the middle. Chlorine is
+in group 17 because bromine and iodine, directly below it, are. The \(f\)-block elements belong to group 3 because
+the \(4f\) and \(5f\) subshells are filled between the first and second \(d\) electrons of periods 6 and 7; the
+table is drawn with them pulled out underneath only so that it fits on a page.
+
 \begin{tablebox}{General outer configurations of the four blocks}
 \centering\small
 \begin{tabular}{@{}llll@{}}\toprule
@@ -196,6 +408,12 @@ Block & Groups & Outer configuration & Typical behaviour \\
 \label{tab:periodic-blocks}
 \end{tablebox}
 
+Table~\ref{tab:periodic-blocks} also hints at why each block has its own chemistry. In the \(s\)-block the one or two
+valence electrons are lost easily and nothing else is available, so the oxidation state is fixed. In the
+\(d\)-block the \((n-1)d\) and \(ns\) electrons have similar energies, so different numbers of them can be used,
+giving variable oxidation states. The \(p\)-block spans the whole range from metal to non-metal because across it
+the outer electrons are held more and more tightly, the trend this chapter will explain.
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{periodic_block_structure_periodic}
@@ -205,6 +423,13 @@ Block & Groups & Outer configuration & Typical behaviour \\
 \begin{exbox}{Locating elements from their configurations}\label{ex:periodic-locate}
 \textbf{Question.} Give the period, block and group of the elements with \(Z = 17\), \(26\) and \(56\).
 
+\textbf{What we know.} The atomic numbers; the Aufbau order of \chref{ch:atom}.
+
+\textbf{What we want.} Period, block and group of each.
+
+\textbf{Plan.} Write each configuration; read the period from the largest \(n\), the block from the last subshell
+filled, and the group by the rule for that block.
+
 \textbf{Solution.} \(Z = 17\): \([\mathrm{Ne}]\,3s^2\,3p^5\). Highest \(n = 3\), so period 3; last electron in
 \(3p\), so \(p\)-block; group \(10 + (2 + 5) = 17\). This is chlorine.
 
@@ -212,12 +437,45 @@ Block & Groups & Outer configuration & Typical behaviour \\
 this); last electron in \(3d\), so \(d\)-block; group \(6 + 2 = 8\). This is iron.
 
 \(Z = 56\): \([\mathrm{Xe}]\,6s^2\). Period 6, \(s\)-block, group 2. This is barium.
+
+\textbf{Check.} Counting columns along a printed table gives the same three addresses. The electron counts also
+add up: \(10 + 7 = 17\), \(18 + 8 = 26\), \(54 + 2 = 56\).
 \end{exbox}
+
+\begin{exbox}{Two configurations that look tricky}\label{ex:periodic-locate-tricky}
+\textbf{Question.} Locate (a) chromium, \(Z = 24\), configuration \([\mathrm{Ar}]\,3d^5\,4s^1\); (b) bromine,
+\(Z = 35\), configuration \([\mathrm{Ar}]\,3d^{10}\,4s^2\,4p^5\).
+
+\textbf{What to look for.} Chromium's configuration is one of the exceptions of \chref{ch:atom}; bromine has a
+filled \(3d\) subshell that might tempt you to count it.
+
+\textbf{Reasoning.} (a) Highest \(n = 4\): period 4. Last subshell being built is \(3d\): \(d\)-block. Group
+\(= 5 + 1 = 6\); the exceptional configuration changes how the six electrons are shared between \(3d\) and \(4s\),
+not how many there are. (b) Highest \(n = 4\): period 4. Last electron in \(4p\): \(p\)-block. For the \(p\)-block
+count only the \(ns\) and \(np\) electrons: group \(= 10 + (2 + 5) = 17\). The filled \(3d^{10}\) belongs to the core
+of a \(p\)-block element and is not counted again (the ``10'' already stands for the \(d\) columns).
+
+\textbf{Answer.} Chromium: period 4, \(d\)-block, group 6. Bromine: period 4, \(p\)-block, group 17.
+
+\textbf{Check.} Bromine lies under chlorine (group 17, Example~\ref{ex:periodic-locate}), as its chemistry requires.
+\end{exbox}
+
+\begin{misconception}
+Two slips are common. First, counting \emph{all} electrons outside the noble-gas core for a \(p\)-block element of
+period 4 or below: bromine would then be ``group 27''. For the \(p\)-block use \(10 + (ns + np)\) only. Second,
+putting helium in the \(p\)-block because it sits above neon: helium is \(1s^2\), an \(s\)-block element that is
+placed in group 18 for its chemistry (a filled shell, like the other noble gases).
+\end{misconception}
 
 \begin{ideabox}{Configuration first, position second}
 You never need to memorise where an element sits; you can derive it. Write the configuration: the largest \(n\)
 gives the period, the last subshell filled gives the block, and the count of valence electrons gives the group.
 \end{ideabox}
+
+The rule works in reverse too: an address gives the outer configuration. Group 15, period 4 means a \(p\)-block
+element with \(15 - 10 = 5\) electrons in \(4s\) and \(4p\), that is \(4s^2\,4p^3\): arsenic. The one place where the
+rule needs care is the exceptional \(d\)-block configurations (Cr, Cu and a few heavier ones), where the group is
+still the total of \((n-1)d\) and \(ns\) electrons even though their split is unusual.
 
 \subsection{Nomenclature of super-heavy elements}\label{sec:periodic-nomenclature-super-heavy}
 
@@ -242,22 +500,67 @@ nil & un & bi & tri & quad & pent & hex & sept & oct & enn \\
 \begin{exbox}{Systematic names}\label{ex:periodic-names}
 \textbf{Question.} Write the systematic names and symbols for \(Z = 107\), \(119\) and \(120\).
 
+\textbf{Plan.} Replace each digit by its root (Table~\ref{tab:periodic-roots}), apply the two spelling rules, add
+\emph{-ium}; take the first letter of each root for the symbol, capitalising only the first.
+
 \textbf{Solution.} \(107\): un-nil-sept-ium, \textbf{unnilseptium}, Uns (now bohrium, Bh). \(119\): un-un-enn-ium,
 \textbf{ununennium}, Uue. \(120\): un-bi-nil-ium, \textbf{unbinilium}, Ubn. Elements 119 and 120 have not yet been
 made; their position is still predictable: 119 would start period 8 in group 1 (\(8s^1\)) and 120 would sit in
 group 2.
+
+\textbf{Check.} Read the names back digit by digit: un (1), nil (0), sept (7) gives 107. For 120 the spelling rule
+on \emph{bi} does not apply, because \emph{bi} is followed by \emph{nil}, not by \emph{-ium}.
 \end{exbox}
 
 The system is a placeholder, not deep chemistry, but it appears in examinations. All 118 elements up to
-oganesson (Og) now have permanent names, so period 7 is complete.
+oganesson (Og) now have permanent names, so period 7 is complete. Its value is that it lets an element be discussed,
+and its position predicted from its configuration, before anyone has agreed on a name: the table is complete in
+principle even where it is not yet filled in practice.
+
+Position, then, comes from configuration. But a position is only useful if neighbouring positions mean similar
+properties and steady changes in between. To explain those changes we need to know how strongly each atom holds its
+outer electrons, which is the subject of the next part.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Locate the element with configuration \([\mathrm{Kr}]\,4d^{10}\,5s^2\,5p^2\). (Period 5, \(p\)-block, group
+  \(10 + 4 = 14\): tin.)
+\item Why does the \(d\)-block have ten columns? (A \(d\) subshell has five orbitals holding 10 electrons, one
+  column per electron.)
+\item Copper is \([\mathrm{Ar}]\,3d^{10}\,4s^1\). What is its group? (\(10 + 1 = 11\); it is a \(d\)-block element.)
+\item Give the systematic name and symbol of element 113. (un-un-tri-ium, ununtrium, Uut; now nihonium, Nh.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Effective Nuclear Charge}\label{sec:periodic-part-effective-nuclear-charge}
 
 Every trend in the rest of this chapter (size, ionisation enthalpy, electron-gain enthalpy, electronegativity)
 depends on how strongly the nucleus holds an outer electron. This part introduces the one quantity that measures
-that hold, and a recipe for estimating it.
+that hold, and a recipe for estimating it. Class~10 explained the shrinking of atoms across a period by saying that
+``the nuclear charge increases and pulls the electrons closer''. That is half right, and it raises an obvious
+question it never answered: the nuclear charge increases \emph{down} a group too, by 8, 18 or 32 protons at a time,
+so why do atoms grow down a group? The answer is that an outer electron never feels the whole nuclear charge.
 
 \subsection{Shielding, penetration, and the effective nuclear charge}\label{sec:periodic-shielding-penetration-effective}
+
+First, the force involved. A nucleus of charge \(+Z\) and an electron attract each other electrically, and the
+energy that holds them together grows with the charge and falls with the distance. This is the Coulomb law that the
+Bohr model of \chref{ch:atom} rests on; for us only its shape matters.
+
+\begin{methodbox}{Maths toolkit: how an inverse law behaves}
+\begin{enumerate}
+\tightlist
+\item The attraction energy between a charge \(+q\) and an electron at distance \(r\) is proportional to \(q/r\):
+  written \(E \propto q/r\). ``Proportional to'' means that \(E\) equals \(q/r\) times a fixed constant.
+\item Doubling \(q\) doubles the attraction. Doubling \(r\) \emph{halves} it: \(r\) is in the denominator, so \(E\)
+  is inversely proportional to \(r\).
+\item To compare two cases, take a ratio and the constant cancels:
+  \(\dfrac{E_2}{E_1} = \dfrac{q_2}{q_1}\times\dfrac{r_1}{r_2}\). Raising \(q\) by half (\(\times 1.5\)) and also
+  doubling \(r\) gives \(1.5 \times \tfrac12 = 0.75\): the attraction falls.
+\item So two changes can work against each other, and the one with the larger factor wins. Almost every trend in
+  this chapter is a contest of this kind.
+\end{enumerate}
+\end{methodbox}
 
 \textbf{Why we need it.} For the hydrogen atom, \chref{ch:atom} gave the energy of an electron in shell \(n\) as
 \(-13.6\,Z^2/n^2\ \mathrm{eV}\), with \(Z = 1\). Try the same formula on the \(2s\) electron of lithium with the full
@@ -272,6 +575,16 @@ centre (a result from electrostatics), so the outer electron feels roughly \(+3 
 \(2s\) electron's orbital has a small inner lobe that \textbf{penetrates} inside the \(1s\) cloud, where it feels
 more of the nucleus. The net charge an electron actually feels is the \textbf{effective nuclear charge}.
 
+The electrostatic result has a second half that matters just as much. An electron \emph{outside} a spherical cloud
+of charge feels that cloud as if it were concentrated at the centre; an electron \emph{inside} the cloud feels no
+net push from the part of the cloud that lies outside it, because the pushes from all sides cancel. So an inner
+electron is not screened at all by electrons farther out, and an outer electron is screened almost fully by electrons
+farther in. Electrons in the \emph{same} shell are neither wholly inside nor wholly outside one another, and they
+screen only partly. An imperfect but useful picture is a person at the back of a crowd at a concert: the people in
+front block most of the view of the stage, the people behind block none of it, and those standing alongside block
+some, depending on how they move. The analogy breaks in one place: an electron is not at one spot but spread out,
+and the part of it that slips in close to the nucleus (penetration) sees the stage clearly.
+
 \begin{defbox}{Effective nuclear charge and screening constant}
 The \textbf{effective nuclear charge} \(Z_\mathrm{eff}\) on an electron is the nuclear charge \(Z\) reduced by the
 \textbf{screening} (shielding) \textbf{constant} \(\sigma\), which measures how much the other electrons cancel the
@@ -281,6 +594,10 @@ Z_\mathrm{eff} = Z - \sigma .
 \]
 \end{defbox}
 
+\inwords{The nucleus pulls with its full charge \(Z\), but the other electrons, mostly the ones nearer the nucleus,
+push the other way. \(\sigma\) is the size of that push, counted in units of the electron's charge, and
+\(Z_\mathrm{eff}\) is what is left: the charge the electron ``thinks'' it is orbiting.}
+
 Two rules of thumb come from the picture. \emph{Inner electrons shield well}, because they lie almost entirely
 between the nucleus and the outer electron. \emph{Electrons in the same shell shield poorly}, because they are
 as often on the far side of the nucleus as between it and the electron considered. And \textbf{penetration}
@@ -288,6 +605,12 @@ differs between subshells: an \(s\) electron penetrates the inner shells more th
 penetrates more than a \(d\), so within one shell an \(s\) electron feels the largest \(Z_\mathrm{eff}\) and lies
 lowest in energy. This is the origin of the order \(ns < np < nd\) in many-electron atoms (\chref{ch:atom}).
 Figure~\ref{fig:periodic-shielding-effective-nuclear} shows the picture for sodium.
+
+Why does an \(s\) orbital penetrate more than a \(p\)? Recall from \chref{ch:atom} that an \(s\) orbital has a
+non-zero electron density right at the nucleus, while every \(p\) orbital has a node through the nucleus and a
+\(d\) orbital has two nodal planes there. An \(s\) electron therefore spends some of its time very close in, inside
+the inner shells, where the screening is weak and the pull is strong; a \(p\) electron spends less, and a \(d\)
+electron less still.
 
 \begin{figure}[htbp]
 \centering
@@ -302,6 +625,11 @@ electrons in and the \textbf{shell number} (distance) holding them out. Across a
 Down a group \(Z_\mathrm{eff}\) on the outer electron changes little while a whole new shell is added, so distance
 dominates. Hold these two factors in mind and you can reconstruct every trend rather than memorise it.
 \end{ideabox}
+
+The Class~10 puzzle is now solved in words. Going from lithium to sodium adds eight protons, but it also adds eight
+electrons, and all eight go into shells \emph{inside} sodium's new outer electron, where they screen almost
+perfectly. The extra pull is nearly cancelled, while the outer electron now sits in shell 3 instead of shell 2.
+The next subsection turns these words into numbers.
 
 \subsection{Putting a number on the shielding: Slater's rules}\label{sec:periodic-slater}
 
@@ -324,8 +652,21 @@ and add up, for the electron of interest, the contributions of all the \emph{oth
 \end{enumerate}
 \end{methodbox}
 
+Each number in the recipe matches the picture of the last subsection. Electrons outside contribute 0: an electron
+feels no net push from a cloud that surrounds it. Electrons deep inside contribute 1.00: they screen perfectly, one
+proton's worth each. The shell just below contributes 0.85, a little less than perfect, because the outer \(s\) and
+\(p\) electrons penetrate into it. Electrons in the same group contribute only 0.35, because they are as often beside
+or beyond the electron as between it and the nucleus. And a \(d\) or \(f\) electron, which hardly penetrates at all,
+is screened perfectly by everything to its left.
+
+\inwords{To find \(\sigma\), go through every other electron and ask where it is relative to yours: outside (0),
+alongside (0.35), one shell in (0.85) or deeper (1.00). Add up, and subtract from \(Z\).}
+
 \begin{exbox}{\texorpdfstring{$Z_\mathrm{eff}$}{Zeff} for a valence electron of chlorine}\label{ex:periodic-slater-cl}
 \textbf{Question.} Find \(Z_\mathrm{eff}\) on a \(3p\) electron of chlorine (\(Z = 17\)).
+
+\textbf{Plan.} Group the configuration, count the electrons in each group (excluding the one of interest), multiply
+by Slater's contribution and add.
 
 \textbf{Solution.} Configuration \((1s^2)(2s^2\,2p^6)(3s^2\,3p^5)\). Same group \((3s,3p)\): \(6\) other electrons
 \(\times 0.35 = 2.10\). Shell below \((2s,2p)\): \(8 \times 0.85 = 6.80\). Two shells below \((1s)\):
@@ -336,6 +677,8 @@ Z_\mathrm{eff} = 17 - 10.90 = 6.10 .
 A valence electron of chlorine feels only about 6 of the 17 nuclear charges; most of the pull is screened away,
 yet enough remains to make chlorine strongly electronegative.
 Figure~\ref{fig:periodic-slater-s-grouping} lays out the same sum.
+
+\textbf{Check.} The electron count is \(2 + 8 + 6 = 16\) other electrons, one fewer than \(Z\), as it must be.
 \end{exbox}
 
 \begin{figure}[htbp]
@@ -347,6 +690,9 @@ Figure~\ref{fig:periodic-slater-s-grouping} lays out the same sum.
 \begin{exbox}{Why the across-period and down-group trends differ}\label{ex:periodic-slater-trends}
 \textbf{Question.} Use Slater's rules to find \(Z_\mathrm{eff}\) on the outermost electron across period 3 (Na to
 Cl) and down group 1 (Li to Rb). What do the two sets of numbers show?
+
+\textbf{Plan.} Across the period the core is the same, so compute it once and add the same-group term; down the
+group recompute the core each time.
 
 \textbf{Solution.} Across period 3 every atom has the core \((1s^2)(2s^2\,2p^6)\), which contributes
 \(2 \times 1.00 + 8 \times 0.85 = 8.80\). Each step adds one proton and one same-group electron, which screens
@@ -361,6 +707,52 @@ Down group 1 the outer \(s\) electron is alone in its group. Li: \(3 - 2 \times 
 \(11 - (8 \times 0.85 + 2 \times 1.00) = 2.20\). K: \(19 - (8 \times 0.85 + 10 \times 1.00) = 2.20\). Rb:
 \(37 - (8 \times 0.85 + 28 \times 1.00) = 2.20\). So across a period \(Z_\mathrm{eff}\) climbs steeply with the same
 shell; down a group it hardly changes while the shell number rises. That is the two-factor rule in numbers.
+
+\textbf{Check.} Chlorine's value, 6.10, agrees with Example~\ref{ex:periodic-slater-cl}. For rubidium the screening
+electrons are 28 deep ones (\(n = 1, 2, 3\)) and 8 in \(n = 4\): \(28 + 8 = 36 = Z - 1\).
+\end{exbox}
+
+Plotting the same calculation for every element from hydrogen to calcium gives
+Figure~\ref{fig:periodic-zeff-sawtooth}. It is the single most useful picture in the chapter. Within each period
+\(Z_\mathrm{eff}\) climbs in equal steps of 0.65; at the start of each new period it falls back to about 2, because
+the new outer electron is screened by the whole of the previous shell. Every saw-tooth you meet later, in radius,
+ionisation enthalpy and electronegativity, is this one seen through a different lens.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{periodic_zeff_sawtooth}
+\figcaption{fig:periodic-zeff-sawtooth}{Slater's effective nuclear charge on the outermost electron for \(Z = 1\) to 20. It rises by 0.65 at each step across a period and collapses at each alkali metal, where a new shell begins and the whole previous shell screens. Notice that Na and K have the same value, 2.20: down a group \(Z_\mathrm{eff}\) hardly changes, so the shell number decides.}
+\end{figure}
+
+Slater's rules also answer a puzzle left over from \chref{ch:atom}: \(4s\) fills before \(3d\), so why is the
+\(4s\) electron the first to leave when a transition metal forms an ion?
+
+\begin{exbox}{Which electron leaves first from iron?}\label{ex:periodic-fe-4s-3d}
+\textbf{Question.} Iron is \([\mathrm{Ar}]\,3d^6\,4s^2\). Use Slater's rules to compare \(Z_\mathrm{eff}\) on a
+\(4s\) electron and on a \(3d\) electron, and decide which is lost first when \(\mathrm{Fe^{2+}}\) forms.
+
+\textbf{What we know.} Groups \((1s^2)(2s^2\,2p^6)(3s^2\,3p^6)(3d^6)(4s^2)\); \(Z = 26\).
+
+\textbf{What we want.} \(Z_\mathrm{eff}\) for each kind of electron.
+
+\textbf{Plan.} For the \(4s\) electron use the \(s,p\) rule (\(0.85\) for all of \(n = 3\), including \(3d\));
+for the \(3d\) electron use the \(d\) rule (\(1.00\) for everything to the left, nothing from \(4s\)).
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}\toprule
+Electron & Screening sum \(\sigma\) & \(Z_\mathrm{eff}\) \\ \midrule
+\(4s\) & \(1 \times 0.35 + 14 \times 0.85 + 10 \times 1.00 = 22.25\) & \(26 - 22.25 = 3.75\) \\
+\(3d\) & \(5 \times 0.35 + 18 \times 1.00 = 19.75\) & \(26 - 19.75 = 6.25\) \\ \bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} The \(3d\) electrons feel a much larger effective charge and lie closer in; the \(4s\) electrons,
+farther out and feeling only 3.75, are the loosest. So \(\mathrm{Fe^{2+}}\) is \([\mathrm{Ar}]\,3d^6\), formed by
+losing both \(4s\) electrons, as \chref{ch:atom} stated.
+
+\textbf{Check.} The \(4s\) sum counts \(1 + 14 + 10 = 25\) other electrons; the \(3d\) sum counts \(5 + 18 = 23\)
+(the two \(4s\) electrons lie outside and are not counted). The filling order and the leaving order differ because
+once the \(3d\) subshell holds electrons, it drops below \(4s\) in energy.
 \end{exbox}
 
 \begin{exbox}{Testing \texorpdfstring{$Z_\mathrm{eff}$}{Zeff} against a measurement}\label{ex:periodic-zeff-lithium}
@@ -368,10 +760,27 @@ shell; down a group it hardly changes while the shell number rises. That is the 
 hydrogen-like with charge \(Z_\mathrm{eff}\), find the \(Z_\mathrm{eff}\) this implies and compare it with Slater's
 value.
 
+\textbf{Plan.} Put the measured energy into \(13.6\,Z_\mathrm{eff}^2/n^2\) with \(n = 2\) and solve for
+\(Z_\mathrm{eff}\) (toolkit below).
+
 \textbf{Solution.} Set \(13.6\,Z_\mathrm{eff}^2/2^2 = 5.39\): \(Z_\mathrm{eff} = 2\sqrt{5.39/13.6} = 1.26\). Slater
 gives \(3 - 2 \times 0.85 = 1.30\). The agreement within 3\% shows that the screening picture captures the physics:
 the \(2s\) electron feels a little more than the \(+1\) of perfect screening, because it penetrates the \(1s\) core.
+
+\textbf{Check.} Put \(1.26\) back: \(13.6 \times 1.26^2/4 = 5.40\ \mathrm{eV}\), matching the data.
 \end{exbox}
+
+\begin{methodbox}{Maths toolkit: undoing a square}
+\begin{enumerate}
+\tightlist
+\item To solve \(A\,x^2/B = C\) for \(x\): multiply both sides by \(B\) and divide by \(A\), giving
+  \(x^2 = CB/A\); then take the square root, \(x = \sqrt{CB/A}\) (only the positive root is meaningful for a charge).
+\item A square root of a product splits: \(\sqrt{4 \times 0.396} = \sqrt4 \times \sqrt{0.396} = 2 \times 0.629\).
+  That is how \(2\sqrt{5.39/13.6}\) arises above.
+\item Squares magnify ratios: if \(Z_\mathrm{eff}\) is 1.5 times larger, \(Z_\mathrm{eff}^2\) is \(2.25\) times
+  larger. Square roots shrink them in the same way.
+\end{enumerate}
+\end{methodbox}
 
 \begin{misconception}
 Students often say that \(Z_\mathrm{eff}\) ``increases down a group because \(Z\) increases'', and then cannot see
@@ -384,12 +793,33 @@ the distance, one more shell each time.
 so they cannot tell a \(2s\) from a \(2p\) electron and by themselves cannot explain why boron's first ionisation
 enthalpy is below beryllium's (Section~\ref{sec:periodic-beryllium-boron-nitrogen}). They also ignore the
 difference between paired and unpaired electrons. For those finer effects we need penetration and
-electron--electron repulsion explicitly, as the later sections do.
+electron--electron repulsion explicitly, as the later sections do. (More refined calculations give somewhat
+higher values than Slater's for the heavier atoms, so that \(Z_\mathrm{eff}\) creeps up slowly down a group; the
+conclusion that the shell number dominates is unchanged.)
+
+With \(Z_\mathrm{eff}\) in hand, the plan for the rest of the chapter is simple: for each property, ask what
+\(Z_\mathrm{eff}\) and the shell number do to it, then look for the special cases where the subshell or the pairing
+of the electron overrides them. Size comes first, because size feeds into all the energy trends.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Find Slater's \(Z_\mathrm{eff}\) on a \(2p\) electron of oxygen. (\((1s^2)(2s^2\,2p^4)\): \(\sigma = 5 \times
+  0.35 + 2 \times 0.85 = 3.45\), so \(Z_\mathrm{eff} = 8 - 3.45 = 4.55\).)
+\item Why does a \(4s\) electron of potassium contribute nothing to the screening of a \(3p\) electron? (It lies
+  outside; an electron feels no net push from charge that surrounds it.)
+\item Na and K have the same Slater \(Z_\mathrm{eff}\). Which holds its outer electron more weakly, and why? (K: the
+  same pull acts over a larger distance, shell 4 instead of shell 3.)
+\item Why do \(s\) electrons screen better than \(d\) electrons of the same shell? (They penetrate closer to the
+  nucleus, so more of their charge lies between the nucleus and the outer electron.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Atomic and Ionic Radii}\label{sec:periodic-part-atomic-ionic-radii}
 
 The first consequence of \(Z_\mathrm{eff}\) is size. Size in turn controls how easily electrons are removed or
-added, so radius comes before the energy trends.
+added, so radius comes before the energy trends. Class~10 gave the trends (smaller across a period, larger down a
+group) and quoted radii in picometres; this part asks first what such a number can mean, then derives both trends
+from Figure~\ref{fig:periodic-zeff-sawtooth}, and finally explains the places where the trends stall.
 
 \subsection{What is the radius of an atom?}\label{sec:periodic-radius-definitions}
 
@@ -403,11 +833,38 @@ nuclei of \emph{non-bonded} atoms in touch in a solid; it is the only radius a n
 larger than a covalent radius because non-bonded clouds do not overlap. Following NCERT, ``atomic radius'' below
 means the covalent radius for non-metals and the metallic radius for metals.
 
+Why measure between nuclei rather than to the edge of the cloud? Because nuclei are points whose positions X-ray
+diffraction and spectroscopy can fix to a fraction of a picometre, whereas the ``edge'' of a cloud depends on where
+you decide it has become thin enough to ignore. The price is that an atom's radius depends on its company: bonded
+atoms overlap, so their radius is smaller than when they merely touch.
+
+\inwords{A radius is not a ruler laid across a lone atom. It is half the distance between two nuclei that are as
+close as they choose to sit, bonded (covalent), in a metal (metallic) or merely touching (van der Waals).}
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{periodic_radius_definitions}
 \figcaption{fig:periodic-radius-definitions}{Radii are half of measured internuclear distances. (a) In \(\mathrm{Cl_2}\) the bonded clouds overlap and the covalent radius is \(198/2 = 99\) pm. (b) In sodium metal neighbouring atoms touch and the metallic radius is \(372/2 = 186\) pm.}
 \end{figure}
+
+\begin{exbox}{Covalent radii add up to bond lengths}\label{ex:periodic-radius-additivity}
+\textbf{Question.} The \(\mathrm{Br{-}Br}\) bond length is 228 pm and the \(\mathrm{Cl{-}Cl}\) bond length 198 pm.
+Predict the bond length in BrCl.
+
+\textbf{What we know.} Both bond lengths; a covalent radius is half the bond length between identical atoms.
+
+\textbf{What we want.} The \(\mathrm{Br{-}Cl}\) distance.
+
+\textbf{Plan.} Find each covalent radius, then add them, on the assumption that each atom brings the same size to
+any single bond.
+
+\textbf{Solve.} \(r_\mathrm{Br} = 228/2 = 114\) pm; \(r_\mathrm{Cl} = 99\) pm. Predicted \(\mathrm{Br{-}Cl} = 114 + 99 =
+213\) pm.
+
+\textbf{Check.} The measured value is about 214 pm, so the additivity works well here. It works less well when the
+two atoms differ a lot in electronegativity: the bond becomes polar, the atoms are pulled together a little, and the
+real bond is shorter than the sum. Covalent radii are a good first estimate, not an exact law.
+\end{exbox}
 
 \subsection{Atomic radius and its trends}\label{sec:periodic-atomic-radius-trends}
 
@@ -417,6 +874,26 @@ pulled in: from lithium (152 pm) to fluorine (64 pm), and from sodium (186 pm) t
 group} the radius \emph{increases}, because each period adds a whole new shell while \(Z_\mathrm{eff}\) on the
 outer electron stays nearly constant: lithium 152, sodium 186, potassium 231, rubidium 244, caesium 262 pm.
 Figure~\ref{fig:periodic-atomic-radius-against} shows the resulting saw-tooth.
+
+How big should the effect be? The Bohr model of \chref{ch:atom} gave the radius of a hydrogen-like orbit as
+\(r_n = 52.9\,n^2/Z\) pm. Replacing \(Z\) by \(Z_\mathrm{eff}\) gives a rough rule for the size of an outer
+electron's orbit,
+\[
+r \propto \frac{n^2}{Z_\mathrm{eff}} .
+\]
+Across a period \(n\) is fixed, so \(r \propto 1/Z_\mathrm{eff}\): radius falls as \(Z_\mathrm{eff}\) climbs. Down a
+group \(Z_\mathrm{eff}\) is nearly fixed and \(n^2\) grows (4, 9, 16, \dots), so radius rises.
+
+\inwords{The outer electron sits farther out when its shell number is bigger and closer in when it feels a bigger
+effective charge. Across a period only the second changes; down a group mainly the first.}
+
+The rule also explains the \emph{shape} of each period's fall, steep at first and flattening towards the halogen.
+Equal steps in \(Z_\mathrm{eff}\) (\(1.30, 1.95, 2.60, \dots, 5.20\) across period 2) give \emph{shrinking} steps in
+\(1/Z_\mathrm{eff}\) (\(0.769, 0.513, 0.385, 0.308, 0.256, 0.220, 0.192\)): the first step removes a third of the
+size, the last only an eighth. The measured radii fall 152, 111, 88, 77, 74, 66, 64 pm, steeply at first and
+gently at the end, as the rule predicts. The rule is only a guide to shape: it predicts that lithium should be
+\(5.20/1.30 = 4.0\) times the size of fluorine, whereas the measured ratio is \(152/64 = 2.4\), partly because
+lithium's value is a metallic radius and fluorine's a covalent one, and partly because Slater's numbers are rough.
 
 \begin{figure}[htbp]
 \centering
@@ -428,6 +905,13 @@ Figure~\ref{fig:periodic-atomic-radius-against} shows the resulting saw-tooth.
 Neon's radius (about 154 pm, van der Waals) is quoted as much larger than fluorine's (64 pm, covalent), and
 students conclude that the across-period contraction ``reverses'' at the noble gas. It does not: the two numbers
 measure different things. Compare like with like; noble gases are left out of same-period radius comparisons.
+\end{misconception}
+
+\begin{misconception}
+``Adding electrons makes an atom bigger, so atoms grow across a period.'' Adding electrons to the \emph{same} shell
+does not push the cloud outwards, because those electrons screen one another poorly (0.35 each) while each brings a
+whole extra proton with it. The cloud is pulled in, not pushed out. Only an electron that starts a \emph{new} shell
+makes the atom jump in size.
 \end{misconception}
 
 \subsubsection{Irregularities in groups 13 and 14: the \texorpdfstring{$d$}{d}-block contraction}
@@ -442,6 +926,12 @@ the ten extra protons, more ``leak through'' than the steady trend expects, \(Z_
 electrons is higher than it would otherwise be, and the extra shell is almost exactly offset. This is the
 \textbf{\(d\)-block contraction}.
 
+Notice that Slater's simple rules, which give every \(n = 3\) electron the same 0.85, cannot show this: they are
+too coarse to tell a \(3d\) electron's screening from a \(3s\) one's. The effect is real, measured in the radii and
+(below) in the ionisation enthalpies, and it is one of the places where the full picture of penetration is needed.
+Compare the two steps down group 13: from boron to aluminium (no \(d\) subshell in between) the radius grows from 88
+to 143 pm; from aluminium to gallium (ten \(3d\) electrons in between) it falls slightly, to 135 pm.
+
 The same effect, larger still, follows the fourteen \(4f\) electrons of the lanthanoids, which shield even more
 poorly than \(d\) electrons. The steady shrinking across the lanthanoids is the \textbf{lanthanoid contraction},
 and it cancels the expected increase from the fifth to the sixth period in the \(d\)-block: zirconium (160 pm) and
@@ -455,7 +945,10 @@ hafnium (159 pm) are almost the same size, and so are almost inseparable chemica
 
 \subsection{Ionic radii}\label{sec:periodic-ionic-radii}
 
-Forming an ion changes the number of electrons but not the nuclear charge, so the size changes predictably.
+Class~10 showed sodium becoming \(\mathrm{Na^+}\) and chlorine becoming \(\mathrm{Cl^-}\) when common salt forms, but
+said nothing about their sizes. Size matters: it decides how closely ions pack in a crystal, and so (in
+\chref{ch:bonding}) how strongly they hold together. Forming an ion changes the number of electrons but not the
+nuclear charge, so the size changes predictably.
 
 \begin{itemize}
 \tightlist
@@ -476,21 +969,67 @@ Forming an ion changes the number of electrons but not the nuclear charge, so th
   (Figure~\ref{fig:periodic-isoelectronic-series-all}).
 \end{itemize}
 
+Part of the large jump from 64 pm to 136 pm for fluorine is a change of measuring stick: the atom's 64 pm is a
+covalent radius, measured inside an overlapping bond, while the ion's 136 pm is an ionic radius, measured between
+ions that only touch in a crystal. The direction of the change (anion larger) is real; its full size should not be
+read as the effect of one electron alone.
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{periodic_isoelectronic_series_all}
 \figcaption{fig:periodic-isoelectronic-series-all}{An isoelectronic series, drawn to scale (Pauling's ionic radii). All six species have the neon configuration; as \(Z\) rises from 7 to 13 the same ten electrons are held more tightly and the radius falls from 171 to 50 pm.}
 \end{figure}
 
+\begin{exbox}{The isoelectronic series through Slater's eyes}\label{ex:periodic-isoelectronic-zeff}
+\textbf{Question.} For the ten-electron species \(\mathrm{N^{3-}}\) to \(\mathrm{Al^{3+}}\), find Slater's
+\(Z_\mathrm{eff}\) on a \(2p\) electron and show that it explains the order of radii.
+
+\textbf{What we know.} All six have the configuration \((1s^2)(2s^2\,2p^6)\); only \(Z\) differs.
+
+\textbf{What we want.} \(Z_\mathrm{eff}\) for each, and its link to the radius.
+
+\textbf{Plan.} The screening is the same for all six, so compute \(\sigma\) once: 7 other electrons in the
+\((2s,2p)\) group and 2 in \(1s\).
+
+\textbf{Solve.} \(\sigma = 7 \times 0.35 + 2 \times 0.85 = 4.15\), so \(Z_\mathrm{eff} = Z - 4.15\).
+\begin{center}\small
+\begin{tabular}{@{}lcccccc@{}}\toprule
+Species & \(\mathrm{N^{3-}}\) & \(\mathrm{O^{2-}}\) & \(\mathrm{F^-}\) & \(\mathrm{Na^+}\) & \(\mathrm{Mg^{2+}}\) & \(\mathrm{Al^{3+}}\) \\ \midrule
+\(Z\) & 7 & 8 & 9 & 11 & 12 & 13 \\
+\(Z_\mathrm{eff}\) & 2.85 & 3.85 & 4.85 & 6.85 & 7.85 & 8.85 \\
+radius / pm & 171 & 140 & 136 & 95 & 65 & 50 \\ \bottomrule
+\end{tabular}
+\end{center}
+With identical screening, \(Z_\mathrm{eff}\) rises one unit per proton, and the radius falls as it rises: the same
+cloud is held by a stronger pull.
+
+\textbf{Check.} The aluminium ion's \(2p\) electrons feel about three times the pull felt by the nitride ion's
+(\(8.85/2.85 = 3.1\)), and its radius is about a third (\(50/171 = 0.29\)), roughly what \(r \propto 1/Z_\mathrm{eff}\)
+predicts. The match in the middle of the series is looser, a reminder that Slater's numbers are estimates.
+\end{exbox}
+
 \begin{exbox}{Ordering atoms and ions by size}\label{ex:periodic-size-order}
 \textbf{Question.} Arrange \(\mathrm{Mg}\), \(\mathrm{Mg^{2+}}\), \(\mathrm{Al}\) and \(\mathrm{Al^{3+}}\) in
 order of increasing radius.
+
+\textbf{Plan.} Separate atoms from ions; atoms against their own cations (shell lost?); atoms against each other
+(same period); cations against each other (isoelectronic?).
 
 \textbf{Solution.} The atoms are larger than their cations, which have lost the whole third shell. Between the
 atoms, Al is to the right of Mg in period 3, so smaller (Al 143, Mg 160 pm). The cations are isoelectronic (10
 electrons) and \(\mathrm{Al^{3+}}\) has more protons (13 against 12), so it is smaller. Order:
 \(\mathrm{Al^{3+} < Mg^{2+} < Al < Mg}\).
+
+\textbf{Check.} The data agree: 50, 65, 143, 160 pm.
 \end{exbox}
+
+\begin{misconception}
+``An anion is bigger simply because it has more electrons.'' The number of electrons alone does not decide size:
+\(\mathrm{Na^+}\) has ten electrons and sodium eleven, yet the drop from 186 to 95 pm is mostly the loss of a whole
+shell, not of one electron. For ions with the same shells, size is set by how strongly each electron is held, that
+is by \(Z_\mathrm{eff}\): extra electrons screen one another and lower it (anions grow), lost electrons raise it
+(cations shrink).
+\end{misconception}
 
 \begin{beyondbox}{Ionic size in living cells}
 Ionic size is not academic: nerves fire because of it. Cell membranes carry channel proteins that tell
@@ -501,11 +1040,29 @@ which is why radioactive strontium-90 from fallout is dangerous, and why ion-exc
 swap ions according to size and charge.
 \end{beyondbox}
 
+Radius is the distance at which the outer electron is held. The natural next question is the energy: how much work
+does it take to pull that electron right away? That energy is the ionisation enthalpy, and every argument of this
+part will reappear in it.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item The C--C bond length in diamond is 154 pm. What is the covalent radius of carbon? (\(154/2 = 77\) pm.)
+\item Why is potassium (231 pm) larger than sodium (186 pm) although it has eight more protons? (The eight extra
+  electrons go into inner shells and screen them almost completely, while the outer electron moves to shell 4.)
+\item Arrange \(\mathrm{S^{2-}}\), \(\mathrm{Cl^-}\), \(\mathrm{K^+}\) and \(\mathrm{Ca^{2+}}\) by size. (All have
+  18 electrons; \(Z\) is 16, 17, 19, 20, so \(\mathrm{S^{2-} > Cl^- > K^+ > Ca^{2+}}\).)
+\item Why is gallium smaller than aluminium? (The ten \(3d\) electrons added between them screen poorly, so the ten
+  extra protons raise \(Z_\mathrm{eff}\) enough to offset the new shell.)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Ionisation Enthalpy}\label{sec:periodic-part-ionisation-enthalpy}
 
 Size tells us how far the outer electron is from the nucleus; the next question is how much energy it takes to
 pull it away. That energy measures the tendency to form cations, and with it metallic character and reducing
-power.
+power. Class~10 described metals as elements that ``lose electrons easily'' and ranked them in a reactivity series,
+but never said how easily, or why sodium loses its electron more readily than magnesium. Ionisation enthalpy puts a
+number on ``easily'', and \(Z_\mathrm{eff}\) explains the number.
 
 \subsection{Definition and factors}\label{sec:periodic-definition-factors}
 
@@ -520,19 +1077,35 @@ In comparisons we often write \(\mathrm{IE_1}, \mathrm{IE_2}, \dots\) for short.
 \(\mathrm{kJ\,mol^{-1}}\), or in eV per atom (\(1\ \mathrm{eV}\) per atom \(= 96.5\ \mathrm{kJ\,mol^{-1}}\)).
 \end{defbox}
 
+\inwords{\(\Delta_\mathrm{i}H_1\) is the energy bill for pulling one electron off each atom in a mole of free,
+gaseous atoms. A large bill means the atom holds its outer electron tightly; a small one means it lets go easily.}
+
 The atoms must be gaseous and isolated so that only the atom's own hold on the electron is measured, with no
 neighbours to help or hinder. Ionisation enthalpy is always positive: energy must be supplied to pull a negative
 electron away from a positive nucleus. (Strictly, the \emph{ionisation energy} is measured at 0 K and the
 enthalpy at 298 K is larger by \(\tfrac52 RT \approx 6\ \mathrm{kJ\,mol^{-1}}\); tables of ``ionisation enthalpy''
-usually ignore the difference, as we shall.)
+usually ignore the difference, as we shall.) Enthalpy is the heat change at constant pressure, made precise in
+\chref{ch:thermo}; for now read \(\Delta_\mathrm{i}H\) simply as ``energy needed per mole''.
+
+\textbf{How it is measured.} Ionisation energies come from the spectra of \chref{ch:atom}. The lines of an atom's
+spectrum crowd together towards a limit, the frequency at which the electron is not raised to a higher level but
+removed altogether; \(h\nu\) at that limit is the ionisation energy of one atom. For hydrogen the limit of the Lyman
+series gives \(13.6\ \mathrm{eV}\), the value the Bohr model predicts.
 
 \begin{exbox}{From electronvolts to kilojoules per mole}\label{ex:periodic-ev}
 \textbf{Question.} The first ionisation energy of sodium is \(5.14\ \mathrm{eV}\) per atom. Express it in
 \(\mathrm{kJ\,mol^{-1}}\).
 
+\textbf{What we know.} \(1\ \mathrm{eV} = 1.602 \times 10^{-19}\ \mathrm{J}\); \(N_\mathrm{A} = 6.022 \times 10^{23}\ \mathrm{mol^{-1}}\).
+
+\textbf{Plan.} Convert eV per atom into joules per atom, then multiply by the number of atoms in a mole.
+
 \textbf{Solution.} \(1\ \mathrm{eV} = 1.602 \times 10^{-19}\ \mathrm{J}\); per mole,
 \(1.602 \times 10^{-19} \times 6.022 \times 10^{23} = 9.65 \times 10^{4}\ \mathrm{J} = 96.5\ \mathrm{kJ}\). So
 \(5.14 \times 96.5 = 496\ \mathrm{kJ\,mol^{-1}}\), the value used in the Born--Haber cycle of \chref{ch:bonding}.
+
+\textbf{Check.} Going back, \(496/96.5 = 5.14\) eV. A few hundred \(\mathrm{kJ\,mol^{-1}}\) is the right size: it is
+comparable with the energy of a chemical bond, which is why ordinary reactions can remove valence electrons.
 \end{exbox}
 
 \textbf{Why it depends on the factors it does.} The outer electron is held by a Coulomb attraction whose energy
@@ -542,6 +1115,10 @@ effective nuclear charge and \emph{falls} with atomic size and with the screenin
 smaller factor is \textbf{which subshell} the electron leaves (an \(s\) electron penetrates and is held more
 tightly than a \(p\) electron of the same shell), and whether it is \textbf{paired} (an electron sharing an orbital
 is pushed by its partner and is easier to remove). These two smaller factors produce every exception below.
+
+Notice that the two main factors reinforce each other across a period: \(Z_\mathrm{eff}\) rises \emph{and}, as a
+direct result, \(r\) shrinks, so \(Z_\mathrm{eff}/r\) grows on both counts. That is why ionisation enthalpy rises so
+steeply across a period (it roughly quadruples from lithium to neon) while radius falls by a smaller factor.
 
 \begin{derivbox}{A rough formula for ionisation energy from \texorpdfstring{$Z_\mathrm{eff}$}{Zeff}}
 For a one-electron atom the Bohr model of \chref{ch:atom} gives the energy of shell \(n\) as
@@ -559,6 +1136,9 @@ matter, not as a calculator: Slater's \(Z_\mathrm{eff}\) is itself approximate, 
 Bohr orbit.
 \end{derivbox}
 
+\inwords{Ionisation energy grows as the square of the effective charge and falls as the square of the shell number.
+Both are squared, which is why a modest change in either makes a large change in the energy.}
+
 \subsection{Trends across and down}\label{sec:periodic-trends-across-down}
 
 \textbf{Across a period} ionisation enthalpy generally \emph{increases}: \(Z_\mathrm{eff}\) rises and the atom
@@ -573,16 +1153,32 @@ noble gases have the highest values of their periods because their outer electro
 \(Z_\mathrm{eff}\) of the period in a closed shell; the alkali metals have the lowest because their single outer
 electron starts a new shell and is screened by the whole core.
 
+Lay Figure~\ref{fig:periodic-first-ionisation-enthalpy} beside Figure~\ref{fig:periodic-zeff-sawtooth} and the
+resemblance is striking: the same climbs, the same collapses at Li, Na and K. Ionisation enthalpy is, to a first
+approximation, \(Z_\mathrm{eff}\) made visible. The differences between the two graphs are exactly the points
+Slater's rules cannot see, the small dips at boron, oxygen, aluminium and sulphur, and they are the subject of the
+next subsection.
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{periodic_first_ionisation_enthalpy}
 \figcaption{fig:periodic-first-ionisation-enthalpy}{First ionisation enthalpy for \(Z = 1\)--20. Noble gases (red labels) sit at the peaks and alkali metals (green labels) in the troughs. The four red segments are the dips explained in Section~\ref{sec:periodic-beryllium-boron-nitrogen}: Be to B and Mg to Al (an electron now leaves a \(p\) orbital), N to O and P to S (an electron now leaves a doubly occupied orbital).}
 \end{figure}
 
+\begin{misconception}
+``Noble gases have high ionisation enthalpies because they have a stable octet.'' This names the result instead of
+explaining it. The cause is the same as for every other element: a noble gas's outer electrons feel the largest
+\(Z_\mathrm{eff}\) of its period (5.85 for neon against 1.30 for lithium) in the smallest atom of the period. The
+``stability'' of a filled shell is this tight hold, not something extra.
+\end{misconception}
+
 \subsection{The beryllium--boron and nitrogen--oxygen exceptions}\label{sec:periodic-beryllium-boron-nitrogen}
 
-Two dips break the rise across period 2, and both repeat in period 3
-(Figure~\ref{fig:periodic-first-ionisation-enthalpy-9}).
+If \(Z_\mathrm{eff}\) were the whole story, \(\Delta_\mathrm{i}H_1\) would rise at every step across a period, as
+Slater's numbers do. It does not. Two dips break the rise across period 2, and both repeat in period 3
+(Figure~\ref{fig:periodic-first-ionisation-enthalpy-9}). Each has a definite cause, which shows up as soon as we
+ask the right question: \emph{which electron is being removed, from which orbital, and does it have a partner?}
+Figure~\ref{fig:periodic-ie-dips-boxes} draws the answer in orbital boxes.
 
 \textbf{Beryllium \(>\) boron} (899 against 801 \(\mathrm{kJ\,mol^{-1}}\)). Beryllium (\(1s^2\,2s^2\)) loses a \(2s\)
 electron; boron (\(1s^2\,2s^2\,2p^1\)) loses its \(2p\) electron. The \(2s\) orbital penetrates the \(1s\) core and
@@ -590,6 +1186,14 @@ the \(2p\) orbital does not, so a \(2p\) electron is held less tightly. Boron's 
 screened by its own \(2s^2\) pair, which spends part of its time inside it. The extra proton of boron does not
 make up for this, and boron's electron comes off more easily. The same happens from magnesium (\(3s^2\), 738) to
 aluminium (\(3s^2\,3p^1\), 577).
+
+Think of it as a comparison of two different electrons, not two atoms. Beryllium's last electron is a \(2s\)
+electron, which dips inside the \(1s\) core and feels nearly the full \(+4\) there; boron's last electron is a
+\(2p\) electron, which has a node at the nucleus, rarely gets inside even the \(2s\) cloud, and so is screened by
+both the \(1s^2\) and the \(2s^2\) pairs. One extra proton (boron has \(Z = 5\)) is not enough to make up for the
+change of orbital, and the electron in the higher-energy \(2p\) orbital needs less energy to remove. Once boron's
+\(2p\) electron is in place, carbon and nitrogen add their \(2p\) electrons to the same subshell, so the steady rise
+resumes from boron onwards.
 
 \textbf{Nitrogen \(>\) oxygen} (1402 against 1314 \(\mathrm{kJ\,mol^{-1}}\)). Nitrogen's three \(2p\) electrons
 occupy the three \(2p\) orbitals singly, with parallel spins (Hund's rule, \chref{ch:atom}). Oxygen's fourth \(2p\)
@@ -599,11 +1203,42 @@ parallel spins enjoy. That extra repulsion pushes the paired electron up in ener
 than any of nitrogen's, despite oxygen's extra proton. Removing it leaves \(\mathrm{O^+}\) as \(2p^3\), the
 half-filled arrangement. The same happens from phosphorus (\(3p^3\), 1012) to sulphur (\(3p^4\), 1000).
 
+The exchange part of the argument can be counted, using the rule of \chref{ch:atom} that \(k\) electrons with
+parallel spins in one subshell make \(k(k-1)/2\) exchange pairs, each of which lowers the energy:
+\begin{center}\small
+\begin{tabular}{@{}lllcc@{}}\toprule
+Ionisation & Before & After & Exchange pairs before \(\to\) after & Change \\ \midrule
+\(\mathrm{N \to N^+}\) & \(2p^3\) (\(\uparrow\,\uparrow\,\uparrow\)) & \(2p^2\) (\(\uparrow\,\uparrow\)) & \(3 \to 1\) & 2 pairs lost \\
+\(\mathrm{O \to O^+}\) & \(2p^4\) (\(\uparrow\downarrow\,\uparrow\,\uparrow\)) & \(2p^3\) (\(\uparrow\,\uparrow\,\uparrow\)) & \(3 \to 3\) & none lost \\ \bottomrule
+\end{tabular}
+\end{center}
+Ionising nitrogen destroys two exchange pairs, which costs extra energy; ionising oxygen removes the lone
+down-spin electron, which had no parallel partner, so it destroys none and also relieves the pairing repulsion.
+Both effects make oxygen's electron the easier one to remove.
+
+\inwords{Boron's electron is easy to remove because it sits in a higher, less penetrating orbital. Oxygen's
+electron is easy to remove because it is crowded into an orbital with a partner that repels it, and taking it away
+costs none of the exchange stabilisation that nitrogen would lose.}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{periodic_ie_dips_boxes}
+\figcaption{fig:periodic-ie-dips-boxes}{The two dips in orbital boxes; the circled electron is the one removed on ionisation (\(\Delta_\mathrm{i}H_1\) in \(\mathrm{kJ\,mol^{-1}}\)). (a) Beryllium loses a penetrating \(2s\) electron, boron a \(2p\) electron that lies higher and is screened by the \(2s^2\) pair. (b) Nitrogen loses one of three parallel-spin electrons and two exchange pairs with it; oxygen loses the paired electron, relieving its repulsion and keeping all three exchange pairs.}
+\end{figure}
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{periodic_first_ionisation_enthalpy_9}
 \figcaption{fig:periodic-first-ionisation-enthalpy-9}{First ionisation enthalpy across period 2 (\(\mathrm{kJ\,mol^{-1}}\)). The overall rise follows \(Z_\mathrm{eff}\); the two red segments are the dips at boron (first electron in the less penetrating \(2p\)) and at oxygen (first paired \(2p\) electron, pushed by its partner).}
 \end{figure}
+
+Keep the sizes in proportion. The dips are 98 \(\mathrm{kJ\,mol^{-1}}\) (Be to B) and 88 \(\mathrm{kJ\,mol^{-1}}\)
+(N to O), against a rise of more than \(1500\ \mathrm{kJ\,mol^{-1}}\) across the whole period. They are small
+corrections laid on top of the \(Z_\mathrm{eff}\) trend, which is why the rise resumes immediately afterwards: from
+oxygen to fluorine to neon, each step again adds a proton and a poorly screening electron to the same shell. In
+period 3 the corresponding dips are 161 \(\mathrm{kJ\,mol^{-1}}\) (Mg to Al) but only 12 \(\mathrm{kJ\,mol^{-1}}\)
+(P to S): the larger \(3p\) orbitals keep a paired electron farther from its partner, so pairing repulsion matters
+less in period 3.
 
 \begin{misconception}
 ``Boron's value is low because beryllium's filled \(2s^2\) is extra stable'' and ``oxygen's value is low because
@@ -616,10 +1251,16 @@ whether it is paired.
 \begin{exbox}{Ranking ionisation enthalpies across period 3}\label{ex:periodic-ie-period3}
 \textbf{Question.} Arrange the period-3 elements Na to Ar in order of increasing first ionisation enthalpy.
 
+\textbf{What to look for.} The general rise with \(Z_\mathrm{eff}\); then, for each element, which orbital the
+electron leaves and whether it is paired.
+
 \textbf{Solution.} The general rise from Na to Ar has two breaks. Aluminium loses a \(3p\) electron and falls
 below magnesium (\(3s\)); sulphur loses a paired \(3p\) electron and falls below phosphorus. Order:
 \(\mathrm{Na < Al < Mg < Si < S < P < Cl < Ar}\). The data (\(\mathrm{kJ\,mol^{-1}}\)) confirm it:
 \(496 < 577 < 738 < 786 < 1000 < 1012 < 1256 < 1521\).
+
+\textbf{Check.} Aluminium is still above sodium (577 against 496): the dip pulls it below magnesium but not
+below the alkali metal, because its \(Z_\mathrm{eff}\) is much larger (3.50 against 2.20).
 \end{exbox}
 
 The down-group trend also has exceptions, in groups 13 and 14 (Figure~\ref{fig:periodic-group13-14-irregularities}b).
@@ -630,12 +1271,20 @@ the \(3d\) (and, for thallium and lead, the \(4f\) and \(5d\)) subshells fill, t
 
 \subsection{Successive ionisation enthalpies}\label{sec:periodic-successive-ionisation-enthalpies}
 
+So far we have removed only the first electron. Removing the second, third and later electrons one at a time tests
+the shell picture directly: if electrons really sit in shells, the energy should jump whenever we break into a new,
+inner shell.
+
 Each successive electron is harder to remove: \(\Delta_\mathrm{i}H_1 < \Delta_\mathrm{i}H_2 < \Delta_\mathrm{i}H_3 <
 \dots\). After one electron has gone, the same nuclear charge holds fewer electrons, which repel each other less,
 so each remaining electron feels a larger \(Z_\mathrm{eff}\) and the ion is smaller. This gradual rise is steady.
 A \textbf{sudden jump} is different: it appears when the next electron must come from the noble-gas core, a
 shell nearer the nucleus and far less screened. Successive ionisation enthalpies are therefore direct evidence of
 shell structure (Table~\ref{tab:periodic-successive}, Figure~\ref{fig:periodic-successive-ionisation}).
+
+There is also a simple electrical reason for the steady rise. The first electron leaves a neutral atom; the second
+leaves a \(+1\) ion, so it must be pulled away against the attraction of a positive charge; the third leaves a
+\(+2\) ion. Each removal makes the leftover ion more positive and the next electron harder to free.
 
 \begin{tablebox}{Successive ionisation enthalpies of sodium, magnesium and aluminium}
 \centering\small
@@ -661,6 +1310,44 @@ comes after the second electron, and for aluminium (4.2) after the third. Counti
 the big jump gives the number of valence electrons, and so the group: this is why sodium forms \(\mathrm{Na^+}\)
 and never \(\mathrm{Na^{2+}}\).
 
+\begin{methodbox}{Maths toolkit: spotting a jump with ratios}
+\begin{enumerate}
+\tightlist
+\item A list of steadily growing numbers can hide a jump. Divide each value by the one before it:
+  \(\Delta_\mathrm{i}H_2/\Delta_\mathrm{i}H_1\), \(\Delta_\mathrm{i}H_3/\Delta_\mathrm{i}H_2\), and so on.
+\item Steady growth gives ratios from about 1.3 up to about 3; a break into a new shell gives a ratio several times larger
+  (4 to 10 for the first core electron).
+\item The jump lies between the two values with the largest ratio. The number of electrons removed \emph{before}
+  it is the number of valence electrons.
+\item Differences (subtracting) are less reliable than ratios, because later values are all large and their
+  differences grow even without a change of shell.
+\end{enumerate}
+\end{methodbox}
+
+\begin{exbox}{Identifying an element from its successive ionisation enthalpies}\label{ex:periodic-be-successive}
+\textbf{Question.} A period-2 element has \(\Delta_\mathrm{i}H_1\) to \(\Delta_\mathrm{i}H_4\) of 899, 1757, 14849
+and 21007 \(\mathrm{kJ\,mol^{-1}}\). Identify it.
+
+\textbf{What we know.} Four successive values; the element is in period 2.
+
+\textbf{What we want.} The number of valence electrons, hence the group and the element.
+
+\textbf{Plan.} Take successive ratios and find the largest (toolkit above).
+
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}\toprule
+Ratio & \(\Delta_\mathrm{i}H_2/\Delta_\mathrm{i}H_1\) & \(\Delta_\mathrm{i}H_3/\Delta_\mathrm{i}H_2\) & \(\Delta_\mathrm{i}H_4/\Delta_\mathrm{i}H_3\) \\ \midrule
+Value & \(1757/899 = 1.95\) & \(14849/1757 = 8.45\) & \(21007/14849 = 1.41\) \\ \bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} The jump comes after the second electron, so the element has two valence electrons: group 2. In
+period 2 that is beryllium, \(1s^2\,2s^2\); the third electron would have to come from the \(1s\) core.
+
+\textbf{Check.} The first value, 899, matches beryllium in Figure~\ref{fig:periodic-first-ionisation-enthalpy-9}.
+After the jump the ratio falls back to a steady 1.4, as expected once we are inside the \(1s\) shell.
+\end{exbox}
+
 \begin{remarkbox}{Why does magnesium form \texorpdfstring{$\mathrm{Mg^{2+}}$}{Mg2+} at all?}
 If \(\Delta_\mathrm{i}H_2\) of magnesium (1451) is twice \(\Delta_\mathrm{i}H_1\) (738), why is magnesium always
 \(\mathrm{Mg^{2+}}\) in its compounds, never \(\mathrm{Mg^+}\)? Because ionisation is only one step. A doubly charged
@@ -668,6 +1355,14 @@ ion attracts its neighbours in a crystal (or water molecules in solution) far mo
 or hydration enthalpy more than repays the second ionisation (\chref{ch:bonding}). The third electron would come
 from the neon core (7733), and nothing can repay that.
 \end{remarkbox}
+
+\begin{misconception}
+``A low ionisation enthalpy means the element forms ions easily in water or in a crystal.'' Ionisation enthalpy
+describes isolated gaseous atoms only. Whether a metal actually reacts depends also on the energy released when its
+ions are surrounded by water or by other ions. That is why lithium, with the highest \(\Delta_\mathrm{i}H_1\) of the
+alkali metals, is nonetheless the strongest reducing agent among them in water (its tiny ion is very strongly
+hydrated), a point taken up in \chref{ch:redox}.
+\end{misconception}
 
 \begin{beyondbox}{Low ionisation enthalpies at work}
 The ease of removing the single outer electron makes the alkali metals fiercely reactive (caesium catches fire in
@@ -677,10 +1372,26 @@ firework-makers use these colours to identify metals by eye. Caesium's very low 
 coats the cathodes of photocells, which must release electrons when light falls on them.
 \end{beyondbox}
 
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why is \(\Delta_\mathrm{i}H_1\) of potassium (419) less than that of sodium (496)? (Same \(Z_\mathrm{eff}\),
+  2.20, but the \(4s\) electron is a whole shell farther out.)
+\item Why is \(\Delta_\mathrm{i}H_1\) of aluminium (577) below that of magnesium (738)? (Aluminium loses a \(3p\)
+  electron, which penetrates less and lies higher than magnesium's \(3s\).)
+\item Which is larger, \(\Delta_\mathrm{i}H_2\) of sodium or of magnesium, and why? (Sodium's, by far: its second
+  electron comes from the neon core; magnesium's second electron is still a \(3s\) valence electron.)
+\item An element has \(\Delta_\mathrm{i}H\) values 577, 1817, 2745, 11577 \(\mathrm{kJ\,mol^{-1}}\). How many valence
+  electrons does it have? (Three: the ratio \(11577/2745 = 4.2\) is the largest; it is aluminium.)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Electron-Gain Enthalpy}\label{sec:periodic-part-electron-gain-enthalpy}
 
 Ionisation enthalpy measures how tightly an atom holds its own electrons. The mirror-image question is how much an
 atom wants an \emph{extra} electron, which measures its tendency to form anions and its non-metallic character.
+Class~10 said that non-metals ``gain electrons'' to complete an octet, as chlorine does in sodium chloride. It did
+not ask whether gaining an electron releases energy or costs it, nor why chlorine gains one more readily than
+oxygen. Those are the questions of this part.
 
 \subsection{Definition and trends}\label{sec:periodic-definition-trends}
 
@@ -694,6 +1405,18 @@ It is negative when energy is released. The older term \textbf{electron affinity
 released, so it has the opposite sign: \(A_\mathrm{e} \approx -\Delta_\mathrm{eg}H\).
 \end{defbox}
 
+\inwords{\(\Delta_\mathrm{eg}H\) is the energy change when free atoms each catch one extra electron. A negative
+value means energy comes out: the atom ``likes'' the extra electron. A positive value means energy has to be
+forced in: the atom accepts the electron only under protest.}
+
+\begin{misconception}
+Sign language trips students. ``Chlorine has a higher electron-gain enthalpy than fluorine'' is ambiguous, because
+\(-349\) is numerically \emph{lower} than \(-328\). Say what you mean: chlorine's \(\Delta_\mathrm{eg}H\) is
+\emph{more negative}, or chlorine releases \emph{more} energy on gaining an electron, or chlorine's electron
+affinity \(A_\mathrm{e}\) is \emph{larger}. When a question speaks of the ``magnitude'' of \(\Delta_\mathrm{eg}H\),
+it means the size without the sign.
+\end{misconception}
+
 Why should adding an electron release energy at all? An incoming electron that enters the outer shell of a
 neutral atom is not fully screened from the nucleus by the electrons already in that shell (they screen only
 \(0.35\) each), so it feels a real attraction. For fluorine, Slater's rules give the incoming \(2p\) electron
@@ -701,6 +1424,12 @@ neutral atom is not fully screened from the nucleus by the electrons already in 
 For neon the incoming electron must start the \(3s\) shell, outside a closed shell that screens it almost
 completely: \(Z_\mathrm{eff} = 10 - (8 \times 0.85 + 2 \times 1.00) = 1.20\) at a much larger distance. The attraction
 cannot pay for squeezing in, and \(\Delta_\mathrm{eg}H\) of neon is \emph{positive} (\(+116\)).
+
+So two things compete whenever an electron arrives: the \emph{attraction} of the partly screened nucleus, which
+releases energy, and the \emph{repulsion} of the electrons already there, which costs energy. A neutral atom has no
+overall charge, so from far away the arriving electron feels nothing; only when it gets inside the outer cloud does
+it begin to feel the nucleus through the gaps in the screening. Whether \(\Delta_\mathrm{eg}H\) comes out negative,
+and by how much, depends on which of the two wins at close range.
 
 The trends follow (Figure~\ref{fig:periodic-magnitude-electron-gain}). \textbf{Across a period}
 \(\Delta_\mathrm{eg}H\) generally becomes \emph{more negative}, because \(Z_\mathrm{eff}\) rises and the atom shrinks.
@@ -713,21 +1442,70 @@ magnesium (\(ns^2\)) the incoming electron must enter the higher-energy \(np\) s
 (\(2p^3\)) it must pair up in an occupied orbital; their \(\Delta_\mathrm{eg}H\) values are close to zero or
 slightly positive, far less negative than their neighbours'.
 
+Notice how neatly these mirror the ionisation enthalpy exceptions. Boron's electron is easy to \emph{remove}
+because it is the first in \(2p\); beryllium's extra electron is hard to \emph{add} for the same reason, since it
+would be the first in \(2p\). Oxygen's electron is easy to remove because it is paired; nitrogen resists an extra
+electron because that electron would have to pair, which would add a pairing repulsion and no new exchange pair
+(the three parallel spins already make three pairs; carbon's extra electron, by contrast, raises its count from one
+to three). The same two questions (which orbital? paired or not?) settle both properties.
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{periodic_magnitude_electron_gain}
 \figcaption{fig:periodic-magnitude-electron-gain}{Electron-gain enthalpies (\(\mathrm{kJ\,mol^{-1}}\), NCERT values) down groups 1, 16, 17 and 18. The halogens are the most negative and the noble gases positive. In groups 16 and 17 the second member is the most negative: sulphur beats oxygen and chlorine beats fluorine, because the first member's small \(2p\) shell repels the incoming electron.}
 \end{figure}
 
+\begin{exbox}{Energy released when chlorine atoms gain electrons}\label{ex:periodic-eg-moles}
+\textbf{Question.} How much energy is released when \(3.55\ \mathrm{g}\) of gaseous chlorine \emph{atoms} each gain
+an electron? (\(\Delta_\mathrm{eg}H = -349\ \mathrm{kJ\,mol^{-1}}\); \(M(\mathrm{Cl}) = 35.5\ \mathrm{g\,mol^{-1}}\).)
+
+\textbf{What we know.} Mass of atoms, molar mass, and the energy per mole.
+
+\textbf{What we want.} The energy released by this sample.
+
+\textbf{Plan.} Convert mass to amount, \(n = m/M\) (\chref{ch:basic}), then multiply by the energy per mole.
+
+\textbf{Solve.} \(n = 3.55/35.5 = 0.100\ \mathrm{mol}\); energy released \(= 0.100 \times 349 = 34.9\ \mathrm{kJ}\),
+that is, \(\Delta H = -34.9\ \mathrm{kJ}\).
+
+\textbf{Check.} The question says atoms, not \(\mathrm{Cl_2}\) molecules: starting from 3.55 g of \(\mathrm{Cl_2}\)
+gas the bonds would first have to be broken, which costs energy, so the overall figure would be smaller. Electron-gain
+enthalpy is defined for atoms precisely so that bond breaking does not muddle it.
+\end{exbox}
+
 \subsection{The chlorine--fluorine anomaly and the second electron-gain enthalpy}\label{sec:periodic-chlorine-fluorine-anomaly}
 
+The down-group rule says fluorine, at the top of group 17, should release the most energy when it gains an
+electron. Measurement says otherwise, and the reason teaches something about electrons in small spaces.
+
 Counter-intuitively, \textbf{chlorine} has a \emph{more} negative \(\Delta_\mathrm{eg}H\) (\(-349\)) than
-\textbf{fluorine} (\(-328\ \mathrm{kJ\,mol^{-1}}\)), although fluorine is higher in the group and its valence electrons feel
-the larger \(Z_\mathrm{eff}\). The reason is electron--electron repulsion. Fluorine's seven valence electrons
+\textbf{fluorine} (\(-328\ \mathrm{kJ\,mol^{-1}}\)), although fluorine is higher in the group and its much smaller
+size should let its nucleus pull harder on an incoming electron. The reason is electron--electron repulsion. Fluorine's seven valence electrons
 are packed into the small \(n = 2\) shell (radius 64 pm); an eighth electron arriving there is very close to the
 others and is repelled strongly, which cancels part of the attraction. Chlorine's \(n = 3\) shell (radius 99 pm)
 has more room, so the same addition costs less repulsion. The same comparison makes sulphur (\(-200\)) more
 negative than oxygen (\(-141\)). From chlorine downwards the normal trend resumes: Br \(-325\), I \(-295\).
+
+It helps to put rough numbers on the two competing terms. Slater's rules give the incoming electron
+\(Z_\mathrm{eff} = 4.85\) in fluorine and \(17 - (7 \times 0.35 + 8 \times 0.85 + 2 \times 1.00) = 5.75\) in
+chlorine; the attraction goes as \(Z_\mathrm{eff}/r\), which is \(4.85/64 = 0.076\) for fluorine against
+\(5.75/99 = 0.058\) for chlorine (in units of charge per pm). On attraction alone, then, fluorine should win by about
+30\%. It loses. The extra repulsion inside the crowded \(2p\) shell must therefore be large enough to outweigh that
+advantage, and Slater's rules, which give every same-shell electron the same 0.35 whatever the size of the shell,
+cannot see it. The volume available to the \(n = 2\) shell is roughly \((99/64)^3 \approx 3.7\) times smaller than
+to the \(n = 3\) shell, so eight electrons there are far more crowded.
+
+\inwords{Fluorine pulls harder, but its outer shell is so small that the newcomer is jammed against seven
+neighbours. Chlorine pulls a little less hard but has room to spare, so on balance more energy comes out when
+chlorine takes the electron.}
+
+\begin{connection}
+The anomaly does not make chlorine the stronger oxidising agent. Fluorine is the strongest oxidant of all, because
+in a real reaction three further energy terms join in: breaking the \(\mathrm{F{-}F}\) bond costs unusually little
+(the same crowding of small atoms weakens it), and the small \(\mathrm{F^-}\) ion is very strongly attracted to
+neighbouring ions in a crystal or to water molecules in solution. Gas-phase electron gain is one step in a longer
+cycle (\chref{ch:bonding}, \chref{ch:redox}).
+\end{connection}
 
 The \textbf{second} electron-gain enthalpy is always \emph{positive}. Adding an electron to an ion that is already
 negative means pushing it against the repulsion of the whole ion:
@@ -739,14 +1517,24 @@ Making a gaseous \(\mathrm{O^{2-}}\) ion therefore costs \(-141 + 780 = +639\ \m
 exists in solids such as MgO only because the very large lattice enthalpy of a \(2{+}/2{-}\) crystal repays that cost
 (\chref{ch:bonding}).
 
+Unlike a neutral atom, \(\mathrm{O^-}\) carries a net negative charge, so a second electron is repelled by the whole
+ion from the moment it approaches, long before it can feel the nucleus through the gaps in the screening. That
+long-range repulsion is why every second electron-gain enthalpy is positive, not just oxygen's.
+
 \begin{exbox}{Ordering electron-gain enthalpies}\label{ex:periodic-eg-order}
 \textbf{Question.} Arrange F, Cl, O and S in order of increasingly negative electron-gain enthalpy.
+
+\textbf{What to look for.} Group 16 against group 17 (same period); then the second-period crowding in each group.
 
 \textbf{Solution.} Halogens are more negative than the group-16 elements of the same period (higher
 \(Z_\mathrm{eff}\), and the added electron completes the octet). Within each group the second-period member is
 less negative than the third because of the crowding in the small \(n = 2\) shell. So
 \(\mathrm{O\ (-141) > S\ (-200) > F\ (-328) > Cl\ (-349)}\) in \(\Delta_\mathrm{eg}H\), that is, the order of increasingly
 negative values is \(\mathrm{O, S, F, Cl}\).
+
+\textbf{Check.} Note where the crowding stops mattering: fluorine, though crowded, is still more negative than
+sulphur, because the group-17 advantage (one more unit of \(Z_\mathrm{eff}\), octet completed) is larger than the
+crowding penalty.
 \end{exbox}
 
 \begin{misconception}
@@ -756,11 +1544,31 @@ the small \(2p\) shell matters; electronegativity (next section) describes an at
 size is an advantage. The two quantities usually run together, but not always.
 \end{misconception}
 
+\textbf{Limits.} Electron-gain enthalpies are hard to measure, and tables differ by tens of \(\mathrm{kJ\,mol^{-1}}\)
+for some elements; for elements with positive values (the noble gases, beryllium, nitrogen) the anion does not even
+survive long enough to be studied directly, and the numbers are estimates. Use the NCERT values for comparisons, and
+trust the trends and the F/Cl and O/S reversals rather than the last digit.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why is \(\Delta_\mathrm{eg}H\) of neon positive? (The extra electron must start the \(3s\) shell outside a
+  closed shell that screens it almost completely: \(Z_\mathrm{eff} \approx 1.2\) at a large distance.)
+\item Why does sulphur release more energy than oxygen on gaining an electron? (Oxygen's small \(2p\) shell crowds
+  the newcomer; sulphur's larger \(3p\) shell has room.)
+\item Is the formation of \(\mathrm{O^{2-}(g)}\) from \(\mathrm{O(g)}\) exothermic or endothermic overall?
+  (Endothermic: \(-141 + 780 = +639\ \mathrm{kJ\,mol^{-1}}\).)
+\item Why is nitrogen's \(\Delta_\mathrm{eg}H\) close to zero although carbon's and oxygen's are clearly negative?
+  (The extra electron would have to pair in a half-filled \(2p^3\) subshell, where its partner repels it.)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Electronegativity}\label{sec:periodic-part-electronegativity}
 
 Ionisation enthalpy and electron-gain enthalpy describe isolated atoms. Most atoms in chemistry are bonded, and in
 a bond the question becomes: which of the two atoms pulls the shared pair harder? That is electronegativity, and it
-is the bridge from this chapter to bonding.
+is the bridge from this chapter to bonding. Class~10 drew the covalent bonds of methane, water and ammonia as shared
+pairs, shared equally as far as the drawings showed. They are not shared equally, and the inequality decides a great
+deal of chemistry, from why water dissolves salt to why vinegar is acidic.
 
 \subsection{Definition, trends, and importance}\label{sec:periodic-definition-trends-importance}
 
@@ -768,6 +1576,10 @@ is the bridge from this chapter to bonding.
 \textbf{Electronegativity} \(\chi\) is the ability of an atom \emph{in a chemical compound} to attract the
 shared electron pair of a bond towards itself.
 \end{defbox}
+
+\inwords{Picture a bond as a tug of war over two shared electrons. Electronegativity is a number for how hard each
+atom pulls. The atom with the larger \(\chi\) wins a bigger share and becomes slightly negative; its partner becomes
+slightly positive.}
 
 Unlike ionisation and electron-gain enthalpies it cannot be measured directly; it is a relative number, put on a
 scale. Pauling's scale, the one NCERT uses, was built from bond enthalpies: a bond between unlike atoms is stronger
@@ -781,12 +1593,46 @@ pulls hard on a bonding pair must both hold its own electron firmly (high ionisa
 \]
 and dividing \(\chi_\mathrm{M}\) by about \(2.8\) gives a number close to Pauling's.
 
+The idea behind Pauling's scale can be put in words without the formula. If two atoms pull equally, the H--Cl bond,
+say, would be just the average of an H--H bond and a Cl--Cl bond. In fact it is stronger, because the unequal sharing
+adds an electrical attraction between the slightly positive H end and the slightly negative Cl end. The size of
+that ``extra'' bond strength measures how unequally the pair is shared, and so measures the difference in
+electronegativity.
+
+\inwords{Mulliken's recipe says: an atom that hangs on tightly to its own electrons (large IE) and also welcomes an
+extra one (large \(A_\mathrm{e}\)) will pull hard on a shared pair. Average the two and you have a measure of that
+pull.}
+
 \begin{exbox}{Mulliken electronegativity of fluorine}\label{ex:periodic-mulliken}
 \textbf{Question.} Fluorine has \(\mathrm{IE} = 17.42\ \mathrm{eV}\) and \(A_\mathrm{e} = 3.40\ \mathrm{eV}\). Find its
 Mulliken electronegativity and convert it to the Pauling scale.
 
+\textbf{Plan.} Average the two energies, then divide by 2.8.
+
 \textbf{Solution.} \(\chi_\mathrm{M} = (17.42 + 3.40)/2 = 10.41\ \mathrm{eV}\), and \(10.41/2.8 = 3.7\), close to Pauling's
 \(4.0\). The conversion is rough, but the two scales rank the elements in nearly the same order.
+
+\textbf{Check.} The data are fluorine's values in other units: \(1681\ \mathrm{kJ\,mol^{-1}}/96.5 = 17.42\ \mathrm{eV}\)
+and \(328/96.5 = 3.40\ \mathrm{eV}\).
+\end{exbox}
+
+\begin{exbox}{Mulliken electronegativity of chlorine from the chapter's data}\label{ex:periodic-mulliken-cl}
+\textbf{Question.} Using \(\Delta_\mathrm{i}H_1 = 1256\ \mathrm{kJ\,mol^{-1}}\) and \(\Delta_\mathrm{eg}H =
+-349\ \mathrm{kJ\,mol^{-1}}\) for chlorine, estimate its electronegativity on the Pauling scale.
+
+\textbf{What we know.} Both energies in \(\mathrm{kJ\,mol^{-1}}\); \(1\ \mathrm{eV}\) per atom \(= 96.5\ \mathrm{kJ\,mol^{-1}}\);
+\(A_\mathrm{e} = -\Delta_\mathrm{eg}H\).
+
+\textbf{What we want.} \(\chi_\mathrm{M}\), then the Pauling-scale estimate.
+
+\textbf{Plan.} Convert to eV, average, divide by 2.8.
+
+\textbf{Solve.} \(\mathrm{IE} = 1256/96.5 = 13.02\ \mathrm{eV}\); \(A_\mathrm{e} = 349/96.5 = 3.62\ \mathrm{eV}\).
+\(\chi_\mathrm{M} = (13.02 + 3.62)/2 = 8.32\ \mathrm{eV}\), and \(8.32/2.8 = 2.97 \approx 3.0\).
+
+\textbf{Check.} Pauling's value for chlorine is \(3.0\). Notice that chlorine's larger electron affinity (3.62
+against fluorine's 3.40 eV) does not make it more electronegative: fluorine's much larger ionisation energy
+dominates the average.
 \end{exbox}
 
 \textbf{Trends.} Electronegativity \textbf{increases across a period} and \textbf{decreases down a group}, for the
@@ -806,14 +1652,33 @@ the \emph{difference} in electronegativity between two bonded atoms decides how 
 ionic or covalent, which is where \chref{ch:bonding} begins. A large difference (Na 0.9, Cl 3.0) means electron
 transfer and an ionic solid; a small one (C 2.5, H 2.1) a nearly non-polar covalent bond.
 
+Why does fluorine, which loses to chlorine in electron-gain enthalpy, win in electronegativity? In a bond the
+shared pair is not squeezed into fluorine's outer shell as an eighth electron; it sits \emph{between} the two nuclei,
+and what counts is how close fluorine's nucleus can get to it and how little it is screened. Fluorine's small size
+now works in its favour: the bonding pair is close to a nucleus with \(Z_\mathrm{eff} = 5.20\) at a covalent radius
+of only 64 pm.
+
 \begin{exbox}{Polarity from electronegativity differences}\label{ex:periodic-polarity}
 \textbf{Question.} Rank the bonds \(\mathrm{H{-}F}\), \(\mathrm{H{-}Cl}\), \(\mathrm{H{-}Br}\) and \(\mathrm{H{-}I}\)
 by polarity.
 
+\textbf{Plan.} Subtract hydrogen's \(\chi\) from each halogen's; the larger the difference, the more polar the bond.
+
 \textbf{Solution.} With H at 2.1, the differences are \(4.0-2.1 = 1.9\), \(3.0 - 2.1 = 0.9\), \(2.8 - 2.1 = 0.7\) and
 \(2.5 - 2.1 = 0.4\). Polarity falls in the same order: \(\mathrm{H{-}F > H{-}Cl > H{-}Br > H{-}I}\), with the
 halogen the negative end each time.
+
+\textbf{Check.} The order follows the halogens' own order down group 17, as it must when the partner (H) is the same.
+Only HF, with a difference of 1.9, approaches the region (above about 1.7) where \chref{ch:bonding} treats a bond as
+predominantly ionic, and yet HF is a covalent gas: the difference is a guide, not a sharp boundary.
 \end{exbox}
+
+\begin{misconception}
+``Electronegativity is an energy, measured in \(\mathrm{kJ\,mol^{-1}}\).'' Pauling electronegativity has no unit: it
+is a relative number on a scale fixed by setting fluorine at 4.0. Ionisation and electron-gain enthalpies are
+energies of isolated atoms; electronegativity is a tendency of a bonded atom, deduced from energies but not itself
+one.
+\end{misconception}
 
 \textbf{Limits.} Electronegativity is not a fixed property of an element. It depends on the atom's oxidation state
 and hybridisation: an sp-hybridised carbon (50\% \(s\) character, its electrons held closer to the nucleus) is more
@@ -828,11 +1693,29 @@ Volume~II, the inductive effect and the reactivity of the \(\mathrm{C{-}X}\) and
 differences on this one scale (\chref{ch:electronic}).
 \end{beyondbox}
 
+We now have the four atomic properties (size, ionisation enthalpy, electron-gain enthalpy, electronegativity) and
+the one idea behind all of them. The next part cashes them in for the chemistry Class~10 described: valency,
+metallic character and the nature of oxides.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Which is more polar, the O--H bond or the N--H bond? (O--H: \(3.5 - 2.1 = 1.4\) against \(3.0 - 2.1 = 0.9\).)
+\item Why does electronegativity show no dip at oxygen, when ionisation enthalpy does? (The dip comes from pairing in
+  the isolated atom; in a bond the shared pair is what is pulled, and pairing in the free atom no longer matters.)
+\item Why is fluorine more electronegative than chlorine although chlorine has the more negative
+  \(\Delta_\mathrm{eg}H\)? (In a bond the pair sits between the nuclei, where fluorine's small size lets its nucleus
+  pull hard; the crowding that hurts it in the free atom does not apply.)
+\item Which pair of atoms forms the most ionic bond: Na and Cl, C and H, or H and Cl? (Na and Cl, \(\Delta\chi = 2.1\).)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Valency and Chemical Character}\label{sec:periodic-part-valency-chemical-character}
 
 The atomic trends now turn into chemistry. An element's valency, whether it behaves as a metal, and whether its
 oxide dissolves in acid or in alkali can all be read from its position, using the ionisation and electron-gain
-enthalpies and electronegativities of the last three parts.
+enthalpies and electronegativities of the last three parts. Everything in this part was \emph{described} in
+Class~10: you made magnesium oxide and tested it with litmus, you saw sulphur dioxide turn blue litmus red. The new
+step is to \emph{predict} these behaviours from the atomic properties, and to see why they change where they do.
 
 \subsection{Valency and metallic/non-metallic character}\label{sec:periodic-valency-metallic-non}
 
@@ -841,6 +1724,18 @@ equals the number of valence electrons (for metals, which lose them) or eight mi
 which gain or share electrons to complete an octet). Towards hydrogen, valency rises from 1 to 4 and falls back to 1
 across a period; towards oxygen, the highest oxidation state rises from \(+1\) to \(+7\)
 (Table~\ref{tab:periodic-valency}).
+
+\inwords{An atom combines until its outer shell looks like a noble gas's. Metals do it by giving away their few
+valence electrons (valency = that number); non-metals by taking or sharing as many as they lack (valency = 8 minus
+the number they have).}
+
+Why does valency towards hydrogen rise to 4 and then fall? Each hydrogen atom shares one pair with the central atom.
+Silicon, with four valence electrons, can pair each of them with a hydrogen: \(\mathrm{SiH_4}\). Phosphorus has five
+valence electrons but needs only three more to reach eight, so it bonds to three hydrogens and keeps one lone pair:
+\(\mathrm{PH_3}\). Sulphur needs two (\(\mathrm{H_2S}\)), chlorine one (HCl). On the left, sodium and magnesium simply
+have only one or two electrons to offer. Towards oxygen the story is different: oxygen is so electronegative that it
+can pull on \emph{all} the valence electrons of the other element, so the highest oxidation state climbs all the way to
+the group's full count of valence electrons, \(+7\) for chlorine in \(\mathrm{Cl_2O_7}\).
 
 \begin{tablebox}{Hydrides and highest oxides of the period-3 elements}
 \centering\small
@@ -858,6 +1753,22 @@ Oxidation state in oxide & \(+1\) & \(+2\) & \(+3\) & \(+4\) & \(+5\) & \(+6\) &
 \label{tab:periodic-valency}
 \end{tablebox}
 
+\begin{exbox}{Predicting formulae from position}\label{ex:periodic-formulae}
+\textbf{Question.} Predict the formula of (a) the hydride of germanium (group 14); (b) the compound of aluminium
+with chlorine; (c) the highest oxide of selenium (group 16).
+
+\textbf{What to look for.} The number of valence electrons from the group number; whether the element loses,
+shares or gains them; the valency of the partner.
+
+\textbf{Reasoning.} (a) Germanium has four valence electrons and shares all four with hydrogen: \(\mathrm{GeH_4}\),
+like \(\mathrm{SiH_4}\). (b) Aluminium (group 13) uses three electrons, chlorine has valency 1, so three chlorines:
+\(\mathrm{AlCl_3}\). (c) Selenium has six valence electrons; oxygen can draw on all six, oxidation state \(+6\), and
+with oxygen at \(-2\) the formula is \(\mathrm{SeO_3}\), like \(\mathrm{SO_3}\).
+
+\textbf{Check.} Each answer matches the member of the same group in period 3 (\(\mathrm{SiH_4}\),
+\(\mathrm{SO_3}\)), which is what ``same group, same valence configuration'' predicts.
+\end{exbox}
+
 \textbf{Metallic character} is the tendency to lose electrons and form cations, so it follows low ionisation
 enthalpy: it increases down a group and decreases across a period. \textbf{Non-metallic character}, the tendency to
 gain electrons, follows electronegativity and runs the opposite way. Both are the earlier trends restated. The same
@@ -865,6 +1776,18 @@ reasoning explains \textbf{reactivity}: it is highest at the two ends of a perio
 electron and the halogens gain one most readily, and lowest in the middle. Down group 1 reactivity rises (caesium
 reacts explosively with water) because the electron is lost more easily; down group 17 it falls (fluorine is the
 strongest oxidising agent) because the electron is gained less readily.
+
+Group 14 shows the whole change from non-metal to metal inside a single group: carbon is a non-metal, silicon and
+germanium are metalloids, and tin and lead are metals. Going down, \(\Delta_\mathrm{i}H_1\) falls and the outer
+electrons are given up more easily, until they are free enough to form a metallic ``sea''. The same column that
+begins with diamond, an insulator, ends with lead, a conductor.
+
+\begin{misconception}
+``A reactive element is a metal; an unreactive one is a non-metal.'' Reactivity and metallic character are different
+things. Fluorine and chlorine are among the most reactive elements known and are non-metals; gold and platinum are
+very unreactive and are metals. Reactivity measures how readily an element changes its electron count in either
+direction; metallic character measures only the tendency to \emph{lose} electrons.
+\end{misconception}
 
 \subsubsection{Hydrides down a group}
 
@@ -875,7 +1798,17 @@ The hydrides of a group show the same logic. Down group 17 the halogen atom grow
 hydrides less stable to heat (\(\mathrm{NH_3 > PH_3 > AsH_3}\)) and stronger reducing agents, because a weak
 \(\mathrm{E{-}H}\) bond gives up its hydrogen easily.
 
+\begin{misconception}
+``HF should be the strongest acid of the four, because its bond is the most polar.'' Polarity makes the H end more
+positive, but to release \(\mathrm{H^+}\) the bond must actually break, and the H--F bond is by far the strongest
+(565 against 299 \(\mathrm{kJ\,mol^{-1}}\) for H--I). Down the group bond strength falls much faster than polarity
+matters, so bond strength decides: HI is the strongest acid, HF a weak one.
+\end{misconception}
+
 \subsection{Acidic and basic oxides}\label{sec:periodic-acidic-basic-oxides}
+
+Class~10 sorted oxides by experiment: metal oxides turned red litmus blue, non-metal oxides turned blue litmus red,
+and aluminium and zinc oxides reacted with both acids and bases. Now we can say why.
 
 Oxide character tracks metallic character, and the reason lies in the bonding. A metal with low ionisation
 enthalpy forms an \textbf{ionic} oxide containing \(\mathrm{O^{2-}}\), a very strong base that takes a proton from
@@ -900,6 +1833,22 @@ ZnO, BeO, PbO and \(\mathrm{SnO_2}\) are also amphoteric. A few non-metal oxides
 (\(\mathrm{Al_2O_3}\)) to strongly acidic (\(\mathrm{Cl_2O_7}\)), a clean mirror of the metal-to-non-metal
 transition (Figure~\ref{fig:periodic-oxides-period-3}).
 
+\textbf{One picture for all of them.} When an oxide meets water, the product contains an E--O--H unit, where E is the
+element. Which bond breaks decides the character. If E has a low electronegativity (sodium, 0.9), the E--O bond is
+the weak, ionic link: it breaks, releasing \(\mathrm{OH^-}\), and the substance is a base (NaOH). If E has a high
+electronegativity (chlorine, 3.0, with a high oxidation state pulling still harder), E holds the O--E pair firmly and
+draws electron density away from the O--H bond, which weakens and breaks, releasing \(\mathrm{H^+}\): an acid (the
+Cl--O--H unit in \(\mathrm{HClO_4}\)). If E is in between (aluminium, 1.5), the two bonds are comparable and either can
+break depending on the partner: an amphoteric hydroxide.
+\[
+\underbrace{\mathrm{E}\,\big|\,\mathrm{O{-}H}}_{\text{low }\chi\text{: gives } \mathrm{OH^-}}
+\qquad\qquad
+\underbrace{\mathrm{E{-}O}\,\big|\,\mathrm{H}}_{\text{high }\chi\text{: gives } \mathrm{H^+}}
+\]
+
+\inwords{In E--O--H, whichever bond is weaker breaks. An electropositive E lets go of the OH group (base); an
+electronegative E hangs on to the O and lets the H go (acid); an E in the middle can do either (amphoteric).}
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{periodic_oxides_period_3}
@@ -910,16 +1859,55 @@ transition (Figure~\ref{fig:periodic-oxides-period-3}).
 \textbf{Question.} Three period-3 elements X, Y and Z form a basic, an amphoteric and an acidic oxide respectively.
 Arrange them by atomic number and suggest identities.
 
+\textbf{What to look for.} Oxide character follows metallic character, which falls across the period.
+
 \textbf{Solution.} Oxide character moves from basic to acidic as metallic character falls, that is, with rising
 \(Z\) across the period. So \(Z_\mathrm{X} < Z_\mathrm{Y} < Z_\mathrm{Z}\): X could be Na or Mg, Y is Al, and Z is one
 of Si, P, S, Cl.
+
+\textbf{Check.} The electronegativities rise in the same order (Na 0.9, Mg 1.2, Al 1.5, then Si 1.8 to Cl 3.0),
+matching the E--O--H picture.
 \end{exbox}
+
+\begin{exbox}{Oxides of one element in two oxidation states}\label{ex:periodic-oxide-oxidation-state}
+\textbf{Question.} Sulphur forms \(\mathrm{SO_2}\) and \(\mathrm{SO_3}\). Which gives the stronger acid with water,
+and why?
+
+\textbf{What to look for.} The oxidation state of S in each oxide, and its effect on the S--O--H unit.
+
+\textbf{Reasoning.} In \(\mathrm{SO_2}\) sulphur is \(+4\) and gives sulphurous acid \(\mathrm{H_2SO_3}\); in
+\(\mathrm{SO_3}\) it is \(+6\) and gives sulphuric acid \(\mathrm{H_2SO_4}\). The higher oxidation state means a
+sulphur atom stripped of more electron density, pulling harder on its oxygens and so on the O--H bonds.
+
+\textbf{Answer.} \(\mathrm{SO_3}\) (sulphuric acid is a strong acid; sulphurous acid is weak).
+
+\textbf{Check.} The same rule runs through chlorine's oxoacids: HOCl (\(+1\)) is weak and \(\mathrm{HClO_4}\)
+(\(+7\)) one of the strongest acids known. For one element, acidity of the oxide rises with oxidation state.
+\end{exbox}
+
+\textbf{Limits.} Position predicts the trend, not every detail. Some oxides do not react with water at all although
+they have the expected character: \(\mathrm{SiO_2}\) is acidic (it dissolves in hot concentrated alkali) but
+insoluble in water, because its network of strong Si--O bonds does not break up. And the ``neutral'' oxides CO, NO
+and \(\mathrm{N_2O}\) are exceptions that position alone does not predict.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item What is the formula of the hydride of arsenic (group 15)? (\(\mathrm{AsH_3}\): five valence electrons, three
+  short of eight.)
+\item Classify CaO, \(\mathrm{P_4O_{10}}\) and ZnO. (Basic, acidic, amphoteric.)
+\item Why is HI a stronger acid than HCl, although the H--Cl bond is more polar? (The H--I bond is much weaker, 299
+  against 431 \(\mathrm{kJ\,mol^{-1}}\), so it releases \(\mathrm{H^+}\) more easily.)
+\item In the E--O--H picture, why is NaOH a base and HOCl an acid? (Sodium, \(\chi = 0.9\), lets go of the OH group;
+  chlorine, \(\chi = 3.0\), holds the O and the O--H bond breaks instead.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Anomalies and Diagonal Relationships}\label{sec:periodic-part-anomalies-diagonal-relationships}
 
 The trends work best in the middle of the table. At its edges, in the first member of each group and at the
 bottom of groups 13 to 16, they need refining. This part explains three such refinements from the same ideas of
-size, \(Z_\mathrm{eff}\) and shielding.
+size, \(Z_\mathrm{eff}\) and shielding. None of them is a new law: each is what the familiar factors predict when one
+of them becomes unusually large.
 
 \subsection{First-member anomalies and diagonal relationships}\label{sec:periodic-first-member-anomalies}
 
@@ -930,6 +1918,24 @@ The last point caps its covalency at four: boron forms \(\mathrm{[BF_4]^-}\) but
 \(\mathrm{[AlF_6]^{3-}}\). Small size and high charge density make its compounds more covalent (\(\mathrm{BeCl_2}\)
 is covalent, \(\mathrm{MgCl_2}\) ionic) and let it form \(p\pi{-}p\pi\) multiple bonds
 (\(\mathrm{C{=}C}\), \(\mathrm{N{\equiv}N}\), \(\mathrm{O{=}O}\)) that its heavier group-mates rarely form.
+
+Why should the first member be so different, when the second and third members of a group resemble each other
+closely? Look at the radii. Going from period 2 to period 3 is the biggest proportional jump in size anywhere in a
+group: lithium 152 pm to sodium 186 pm, but beryllium 111 pm to magnesium 160 pm, boron 88 pm to aluminium 143 pm.
+Later steps are proportionally smaller. Every property that depends on size (charge density, polarising power,
+electronegativity) therefore changes most between the first and second members.
+
+\textbf{Charge density.} A small ion with a high charge concentrates that charge in a small volume. Placed next to
+an anion, it pulls the anion's electron cloud towards itself, distorting it (``polarising'' it) until the bond is
+partly shared: partly covalent. The tiny \(\mathrm{Be^{2+}}\) does this so strongly that beryllium chloride is
+covalent; the larger \(\mathrm{Mg^{2+}}\) does it much less, and magnesium chloride is ionic. A useful number for
+charge density is the ratio of charge to ionic radius (\(z/r\)), here in units of \(\mathrm{pm^{-1}}\).
+
+\textbf{Multiple bonds.} A \(\pi\) bond needs the \(p\) orbitals of two neighbouring atoms to overlap sideways. Small
+atoms sit close together, so their \(2p\) orbitals overlap well; large atoms are farther apart and the sideways
+overlap of their \(3p\) orbitals is poor. That is why nitrogen is \(\mathrm{N{\equiv}N}\) while phosphorus is
+\(\mathrm{P_4}\), with only single bonds, and why oxygen is \(\mathrm{O_2}\) while sulphur forms rings of
+\(\mathrm{S_8}\).
 
 A related effect is the \textbf{diagonal relationship}: some second-period elements resemble the element
 diagonally below and to the right more than the one directly below (Li--Mg, Be--Al, B--Si). Moving one step right
@@ -942,11 +1948,59 @@ nitrides (\(\mathrm{Li_3N}\), \(\mathrm{Mg_3N_2}\)) and have carbonates that dec
 aluminium both have amphoteric oxides and covalent chlorides; boron and silicon both have acidic oxides and are
 semiconductors.
 
+Why do the two steps cancel, in terms of \(Z_\mathrm{eff}\)? One step to the right adds a proton and a poorly
+screening electron to the same shell: \(Z_\mathrm{eff}\) rises by 0.65 and the atom shrinks, so electronegativity
+rises. One step down adds a whole shell with \(Z_\mathrm{eff}\) nearly unchanged: the atom grows and electronegativity
+falls. In the upper left of the table the two changes happen to be of similar size, so a diagonal move lands on an
+atom whose outer electrons are held about as firmly as before. Chemistry depends on that hold, not on the group
+number, so the diagonal partners behave alike.
+
+\inwords{Right makes an atom grip harder; down makes it grip less hard. Go one step each way and the grip is about
+the same, so the chemistry is about the same.}
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{periodic_diagonal_relationships_lithium}
 \figcaption{fig:periodic-diagonal-relationships-lithium}{Diagonal relationships. One step right raises electronegativity and one step down lowers it, so the diagonal partners Li--Mg, Be--Al and B--Si have similar \(\chi\) (shown in each box) and similar charge density, and so similar chemistry.}
 \end{figure}
+
+\begin{exbox}{Testing the diagonal relationship with numbers}\label{ex:periodic-diagonal}
+\textbf{Question.} Using ionic radii \(\mathrm{Li^+}\) 60, \(\mathrm{Na^+}\) 95, \(\mathrm{Mg^{2+}}\) 65,
+\(\mathrm{Be^{2+}}\) 31 and \(\mathrm{Al^{3+}}\) 50 pm, compare charge-to-radius ratios for the pairs Be/Al and
+Li/Mg, and for lithium with its group-mate sodium. Which diagonal pair matches better?
+
+\textbf{What we know.} Charges and radii of the ions.
+
+\textbf{What we want.} \(z/r\) for each ion, and how close each pair is.
+
+\textbf{Plan.} Divide charge by radius; compare the ratios within each pair.
+
+\begin{center}\small
+\begin{tabular}{@{}lccccc@{}}\toprule
+Ion & \(\mathrm{Be^{2+}}\) & \(\mathrm{Al^{3+}}\) & \(\mathrm{Li^+}\) & \(\mathrm{Mg^{2+}}\) & \(\mathrm{Na^+}\) \\ \midrule
+\(z/r\) / \(\mathrm{pm^{-1}}\) & 0.065 & 0.060 & 0.017 & 0.031 & 0.011 \\ \bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} Beryllium and aluminium agree within 8\%: the closest of the diagonal pairs, and indeed their
+chemistry is the most alike (amphoteric oxides, covalent chlorides that act as electron-pair acceptors, carbides
+that give methane with water). For lithium the charge densities match less well (0.017 against 0.031), though
+lithium is still closer to magnesium than to sodium in the properties that depend on a small, polarising cation,
+and its electronegativity (1.0) is close to magnesium's (1.2).
+
+\textbf{Check.} Lithium's resemblances to magnesium are real but partial: \(\mathrm{Li_2CO_3}\) and
+\(\mathrm{MgCO_3}\) both decompose on heating to the oxide and \(\mathrm{CO_2}\), and both metals form nitrides, but
+lithium remains a typical group-1 metal in forming only a \(+1\) ion. The relationship is a resemblance, not an
+identity.
+\end{exbox}
+
+\begin{misconception}
+``Diagonal partners are alike because they have the same number of valence electrons.'' They do not: lithium has
+one, magnesium two; beryllium two, aluminium three. The resemblance comes from similar size, charge density and
+electronegativity, which control how strongly the atom holds and polarises electrons. That is why the diagonal
+relationship fades further right (C and P, N and S are not alike): there, covalent chemistry is decided by the
+number of valence electrons, which differs.
+\end{misconception}
 
 \subsection{The inert-pair effect}\label{sec:periodic-inert-pair}
 
@@ -963,7 +2017,46 @@ released by forming two extra bonds is too small to repay the cost of using the 
 \(\mathrm{Pb^{4+}}\) and \(\mathrm{Tl^{3+}}\) are strong oxidising agents: they readily take two electrons to reach
 the more stable \(\mathrm{Pb^{2+}}\) and \(\mathrm{Tl^+}\).
 
+Think of it as a balance sheet. Using the \(ns^2\) pair costs ionisation energy, which for the heavy elements is
+larger than the smooth trend expects. Using it pays back through two extra bonds (or a more highly charged ion with
+stronger attractions to its neighbours). For carbon and silicon the payback wins easily, and \(+4\) is normal. For
+lead the cost has risen and the payback has fallen, so the account no longer balances, and \(+2\) wins.
+
+\inwords{At the bottom of groups 13 to 15 the two \(s\) electrons are held so tightly, and the bonds they could form
+are so weak, that it is not worth using them. The element shows an oxidation state two lower than its group maximum.}
+
+\begin{exbox}{Which is the better oxidising agent?}\label{ex:periodic-inert-pair}
+\textbf{Question.} Which is the stronger oxidising agent, \(\mathrm{SnO_2}\) or \(\mathrm{PbO_2}\)? Which is the
+stronger reducing agent, \(\mathrm{Sn^{2+}}\) or \(\mathrm{Pb^{2+}}\)?
+
+\textbf{What to look for.} Both metals are in group 14; the inert-pair effect grows down the group.
+
+\textbf{Reasoning.} For lead, \(+2\) is the more stable state, so lead(IV) in \(\mathrm{PbO_2}\) readily gains two
+electrons to become lead(II): it is a strong oxidising agent. For tin, \(+4\) is the more stable state, so
+\(\mathrm{SnO_2}\) has little tendency to be reduced, while \(\mathrm{Sn^{2+}}\) readily loses two electrons to reach
+\(+4\): it is a reducing agent.
+
+\textbf{Answer.} \(\mathrm{PbO_2}\) is the stronger oxidant; \(\mathrm{Sn^{2+}}\) is the stronger reductant.
+
+\textbf{Check.} The same reasoning makes \(\mathrm{Tl^{3+}}\) an oxidant and \(\mathrm{Tl^+}\) stable, which is the
+behaviour stated above.
+\end{exbox}
+
+\begin{beyondbox}{Why the heaviest elements hold their \texorpdfstring{$s$}{s} electrons so tightly}
+In the heaviest atoms the inner \(s\) electrons move so fast near a nucleus of charge \(+80\) or more that Einstein's
+relativity becomes important: their effective mass increases and their orbitals contract, pulling the outer \(6s\)
+electrons in as well. This relativistic contraction adds to the poor shielding by \(4f\) and \(5d\) electrons, and it
+is also why gold is yellow rather than silvery and why mercury is a liquid at room temperature.
+\end{beyondbox}
+
+\textbf{Limits.} The inert pair is not truly inert: lead(IV) compounds such as \(\mathrm{PbO_2}\) and
+\(\mathrm{PbCl_4}\) exist, and lead(IV) oxide is the positive plate of a car battery. The effect describes which
+state is \emph{more stable}, not which states are possible.
+
 \subsection{A unified method for trend questions}\label{sec:periodic-unified-method-trend}
+
+Every trend in this chapter has come from the same few questions. Collected in order, they make a method that
+handles almost any comparison an examination can set.
 
 \begin{methodbox}{Answering any periodic-trend question}
 \begin{enumerate}
@@ -990,10 +2083,15 @@ Figure~\ref{fig:periodic-master-periodic-trends} summarises the directions.
 \textbf{Question.} Which has the larger first ionisation enthalpy in each pair: (a) Na or K; (b) P or S;
 (c) Al or Ga?
 
+\textbf{What to look for.} Step 1 of the method for each pair (period or group), then step 3 (an exception?).
+
 \textbf{Solution.} (a) Same group: K has one more shell, so Na is larger (496 against 419). (b) Same period, but
 sulphur's electron leaves a doubly occupied \(3p\) orbital: P is larger (1012 against 1000). (c) Same group, but
 the poorly screening \(3d^{10}\) lies between them: the values are almost equal, Ga very slightly larger (579
 against 577), not smaller as the simple rule predicts.
+
+\textbf{Check.} Only (a) follows the bare trend; (b) and (c) are exactly the two kinds of exception that step 3 of
+the method tells you to look for.
 \end{exbox}
 
 \begin{connection}
@@ -1003,6 +2101,18 @@ in, shell distance holding out), with the orbital and pairing of the electron co
 Mendeleev's gaps, elements predicted before they were found, are the most dramatic proof that the pattern is real and
 not imposed.
 \end{connection}
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does boron form at most four bonds while aluminium can form six? (Boron's valence shell, \(n = 2\), has only
+  four orbitals; aluminium's \(n = 3\) shell is larger and can accommodate more neighbours.)
+\item Why is \(\mathrm{BeCl_2}\) covalent while \(\mathrm{MgCl_2}\) is ionic? (The tiny, highly charged
+  \(\mathrm{Be^{2+}}\) polarises the chloride clouds into shared bonds; \(\mathrm{Mg^{2+}}\) is larger.)
+\item Which pair shows a diagonal relationship: Li and Mg, or Li and Be? (Li and Mg: one step right and one step down.)
+\item Which oxidation state of thallium is more stable, and why? (\(+1\): the \(6s^2\) pair is held tightly and the
+  bonds it could form are weak, the inert-pair effect.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Summary}\label{sec:periodic-summary}
 
