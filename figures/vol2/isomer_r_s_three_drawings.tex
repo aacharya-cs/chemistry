@@ -1,0 +1,14 @@
+% fig:isomer-r-s-three-drawings: bromochlorofluoromethane, three wedge-dash drawings, reading R/S with the lowest group away, towards, or in the plane; drawn inline by \figinput (chemfig)
+% priorities Br (1) > Cl (2) > F (3) > H (4); checked by signed volume: (a) R, (b) S, (c) R, (c) after swapping H and F: S
+\setchemfig{atom sep=2.4em}
+\begin{tikzpicture}
+\node at (0,0) {\chemfig{C(-[:90]Br)(-[:-30]Cl)(<[:200]F)(<:[:250]H)}};
+\node at (5.2,0) {\chemfig{C(-[:90]Br)(-[:-30]Cl)(<:[:250]F)(<[:200]H)}};
+\node at (10.4,0) {\chemfig{C(-[:90]\textcolor{cCrim}{H})(-[:-30]Cl)(<[:200]Br)(<:[:250]\textcolor{cCrim}{F})}};
+\node[font=\small] at (-1.6,1.15) {(a)};
+\node[font=\small] at (3.6,1.15) {(b)};
+\node[font=\small] at (8.8,1.15) {(c)};
+\node[font=\footnotesize,align=center,anchor=north] at (0,-1.25){H (4) on the hashed wedge,\\pointing away: read directly.\\Br $\to$ Cl $\to$ F is clockwise:\\\textbf{\emph{R}}};
+\node[font=\footnotesize,align=center,anchor=north] at (5.2,-1.25){H (4) on the solid wedge,\\pointing towards you.\\Br $\to$ Cl $\to$ F is clockwise;\\reverse: \textbf{\emph{S}}};
+\node[font=\footnotesize,align=center,anchor=north] at (10.4,-1.25){H (4) in the plane: swap H and F.\\The new drawing (H away) reads\\Br $\to$ Cl $\to$ F anticlockwise, \emph{S};\\one swap inverts, so this is \textbf{\emph{R}}};
+\end{tikzpicture}

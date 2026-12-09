@@ -1,0 +1,26 @@
+% fig:isomer-decision-flowchart: a yes/no flow chart for classifying a pair of structures; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,
+  q/.style={draw=cInk,fill=hlbluebg,rounded corners=2pt,align=center,inner sep=4pt,text width=56mm},
+  res/.style={draw,rounded corners=2pt,align=center,inner sep=4pt,text width=48mm},
+  arr/.style={-{Stealth[length=5pt,width=4pt]},thick,cInk!70},
+  lab/.style={font=\scriptsize\itshape,text=cInk,fill=white,inner sep=1pt}]
+\node[res,draw=cSteel,fill=hlgreybg,text width=40mm] (start) at (0,1.25) {two structures to compare};
+\node[q] (q1) at (0,0) {Same molecular formula?};
+\node[q] (q2) at (0,-1.6) {Same connectivity?\\(same name, ignoring \emph{cis}/\emph{trans}, \emph{E}/\emph{Z}, \emph{R}/\emph{S})};
+\node[q] (q3) at (0,-3.45) {Can one be laid exactly on the other by turning the whole molecule and rotating about single bonds?};
+\node[q] (q4) at (0,-5.2) {Are they mirror images of each other?};
+\node[res,draw=cGrey,fill=white] (o1) at (7.1,0) {not isomers: different compounds};
+\node[res,draw=hlteal,fill=hltealbg] (o2) at (7.1,-1.6) {\textbf{structural isomers}: chain, position, functional group, metamers, tautomers};
+\node[res,draw=hlgreen,fill=hlgreenbg] (o3) at (7.1,-3.45) {\textbf{the same compound} (at most two conformations of it)};
+\node[res,draw=hlred,fill=hlredbg] (o4) at (7.1,-5.2) {\textbf{enantiomers} (optical isomers)};
+\node[res,draw=hlamb,fill=hlambbg,text width=56mm] (o5) at (0,-6.9) {\textbf{diastereomers}: \emph{cis}--\emph{trans} (\emph{E}/\emph{Z}) isomers, and stereoisomers with two or more stereocentres that are not mirror images};
+\draw[arr] (start)--(q1);
+\draw[arr] (q1)--node[lab,right]{yes}(q2);
+\draw[arr] (q2)--node[lab,right]{yes}(q3);
+\draw[arr] (q3)--node[lab,right]{no: they are stereoisomers}(q4);
+\draw[arr] (q4)--node[lab,right]{no}(o5);
+\draw[arr] (q1)--node[lab,above]{no}(o1);
+\draw[arr] (q2)--node[lab,above]{no}(o2);
+\draw[arr] (q3)--node[lab,above]{yes}(o3);
+\draw[arr] (q4)--node[lab,above]{yes}(o4);
+\end{tikzpicture}

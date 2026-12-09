@@ -98,3 +98,17 @@ After: see the end of this file.
 After the final build: keybox 3, ideabox 2, methodbox 3, tablebox 4, derivbox 2, exbox 9, archetypes 12,
 misconception 4, beyondbox 2, figures 16 (15 floats + 1 figbox; 4 new), words 10677.
 `tools/qualitygate.py`: PASS. No open entries; no `owner` items.
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01. One writer. All existing content, labels and numbers kept; every new number and isomer
+count recomputed (counts by brute-force enumeration).
+
+| # | where | change | status |
+|---|---|---|---|
+| S1 | classification | Decision flow chart (Figure isomer-decision-flowchart) with method box; classification examples | fixed |
+| S2 | structural | Counting toolkit and skeleton-generation method; worked counts C7H16 (9), C4H8Cl2 (9; 13 with stereo), C5H10O carbonyls (4+3), C5H10 (5+5), C3H9N (4), aromatic C7H7Cl (4) | fixed |
+| S3 | geometrical | Restricted rotation from π overlap and Boltzmann factors; CIP ranking method and examples; product-rule toolkit and geometric-isomer counts; limits | fixed |
+| S4 | optical | Mirror test; derivation of exactly two arrangements; hands analogy and where it breaks; polarisation picture; R/S three ways (Figure isomer-r-s-three-drawings); Fischer swaps; meso test | fixed |
+| S5 | correctness | Enol fraction of propanone 5.8e-9; π estimate 266 kJ/mol; racemate needs no chiral influence; meso "halves cancel" labelled an image. All stereo labels in figures verified by signed volume | fixed |
+| S6 | every section | Check-your-understanding box | fixed |
