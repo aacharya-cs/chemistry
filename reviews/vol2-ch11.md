@@ -88,3 +88,15 @@ Gate: `python3 tools/qualitygate.py chapters/vol2/ch11-biomolecules.tex` PASS af
 | P4 | Practice problems | Only 8 (gate minimum 10) | 12 problems with answers in the same order (new: Haworth of β-glucose, rotation of 80:20 mixture = +93.3°, pI of alanine 6.02, egg denaturation vs hydrolysis, vitamin solubility) | fixed |
 
 No `owner` items.
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01. One writer. All existing content, labels and numbers kept; every new number recomputed.
+
+| # | where | change | status |
+|---|---|---|---|
+| I1 | carbohydrates | Glucose evidence clue by clue, formula and acetyl-count examples; ring-closure mechanism (Figure bio-ring-closure), why six-membered, Fischer-to-Haworth rules, anomers; galactose Haworth example; fructose enediol; reducing sugars by Le Chatelier; disaccharide mass and amylose examples | fixed |
+| I2 | proteins | Zwitterion extent derived (K about 2e7), pI derivation and lysine example, glycine percentage table; planar peptide in four steps; hydrophobic effect by entropy; denaturation versus hydrolysis; enzyme optima | fixed |
+| I3 | nucleic acids, vitamins, hormones | N-glycosidic and phosphate links; base-pair donor/acceptor patterns, complementary-strand example; codon count; vitamin solubility | fixed |
+| I4 | correctness | Hydrogen-bond energy 10–40 kJ/mol (matches Vol I ch04, was 5–30); amide C–N harmonised to 133 pm across ch03, ch09 and ch11 (ch03's check that 136 pm is "nearer the single bond" was also arithmetically wrong; rewritten) | fixed |
+| I5 | every section | Check-your-understanding box | fixed |
