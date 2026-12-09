@@ -131,3 +131,17 @@ Gate: `qualitygate.py` FAIL (about 90 reasons) → PASS. Stylecheck: 210 issues 
 | O2 | Vol II ch05, "C–H about 413" | This chapter and ch05 use 414 | Harmless ("about"); align to 414 when ch05 of Vol II is next edited | owner |
 | O3 | MO labels | Figures write σ2p_z on one line (NCERT style) to keep text ≥ 6.5 pt; the text uses σ_{2p_z} subscripts | Keep both; it is the same notation at two sizes | owner |
 | O4 | London forces | Now defined in `sec:bond-van-der-waals` | Vol II ch01, ch02 and ch07 (and Vol I ch08) can cite it with `\chref{ch:bonding}, Section~\ref{sec:bond-van-der-waals}` | owner |
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as ch01 (see reviews/vol1-ch01.md). Three writers (foundations and ionic; covalent and bond
+parameters; VSEPR to intermolecular forces). All existing content, labels and numbers kept; every new number
+recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| D1 | foundations, ionic | Coulomb energy toolkit; Figure bond-h2-four-interactions; energy-curve walk-through; Lewis symbols and why core electrons stay out; gas-phase transfer always uphill; Born–Haber step by step with method box (MgO run backwards, why not NaCl2); +788 convention glossed; Madelung beyond box; Figure bond-nacl-layer-cleave; Fajans' rules from charge/radius | fixed |
+| D2 | covalent, bond parameters | Lewis method with every step justified, gallery Figure bond-lewis-gallery; formal charge (N2O skeleton); resonance with three arguments against "flipping"; octet exceptions subsection (Figure bond-octet-exception-lewis); each bond parameter with a why and an example; component-vector toolkit for dipoles | fixed |
+| D3 | VSEPR to forces | Why lone pairs push harder; 109.47° from a cube (Figure bond-tetrahedral-cube); overlap meaning (Figure bond-overlap-distance); why hybridisation was invented and its limits; MO reading and bond-order method boxes, s–p mixing in four steps, NO family; hydrogen-bond consequences; CO2 described by every model | fixed |
+| D4 | correctness | VSEPR method box contradicted itself on terminal O and S; replaced by a rule tested on 28 species. MO diagram figure wrote italic N_b, N_a; now upright as in the text | fixed |
+| D5 | every section | Check-your-understanding box | fixed |

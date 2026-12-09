@@ -1,0 +1,32 @@
+% fig:bond-h2-four-interactions: the four Coulomb interactions between two hydrogen atoms; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+  % electron clouds
+  \fill[cPrim!10] (0,0) circle (1.25);
+  \fill[cPrim!10] (3.6,0) circle (1.25);
+  \draw[guide] (0,0) circle (1.25);
+  \draw[guide] (3.6,0) circle (1.25);
+  % nuclei
+  \node[circle,draw=cAcc,fill=cAcc!35,thin line,inner sep=1.2pt,font=\scriptsize] (A) at (0,0) {$+$};
+  \node[circle,draw=cAcc,fill=cAcc!35,thin line,inner sep=1.2pt,font=\scriptsize] (B) at (3.6,0) {$+$};
+  % electrons (one per atom, drawn on the far side)
+  \node[circle,draw=cPrim,fill=cPrim!45,thin line,inner sep=1.4pt,font=\scriptsize] (a) at (0.6,0.9) {$-$};
+  \node[circle,draw=cPrim,fill=cPrim!45,thin line,inner sep=1.4pt,font=\scriptsize] (b) at (3.0,-0.9) {$-$};
+  % labels of particles
+  \node[anchor=north,font=\scriptsize] at (0,-0.22) {nucleus A};
+  \node[anchor=south,font=\scriptsize] at (3.6,0.22) {nucleus B};
+  \node[anchor=south,font=\scriptsize] at (0.6,1.3) {electron of A};
+  \node[anchor=north,font=\scriptsize] at (3.0,-1.3) {electron of B};
+  % attractions (blue, solid)
+  \draw[cTeal,line width=0.9pt] (a) -- (B);
+  \draw[cTeal,line width=0.9pt] (b) -- (A);
+  % repulsions (crimson, dashed)
+  \draw[cCrim,line width=0.9pt,dash pattern=on 3pt off 2pt] (A) -- (B);
+  \draw[cCrim,line width=0.9pt,dash pattern=on 3pt off 2pt] (a) -- (b);
+  % legend
+  \begin{scope}[shift={(5.5,0.6)}]
+    \draw[cTeal,line width=0.9pt] (0,0) -- (0.7,0);
+    \node[anchor=west,font=\scriptsize,align=left] at (0.8,0) {attraction (lowers energy):\\electron of A to nucleus B,\\electron of B to nucleus A};
+    \draw[cCrim,line width=0.9pt,dash pattern=on 3pt off 2pt] (0,-1.3) -- (0.7,-1.3);
+    \node[anchor=west,font=\scriptsize,align=left] at (0.8,-1.3) {repulsion (raises energy):\\nucleus to nucleus,\\electron to electron};
+  \end{scope}
+\end{tikzpicture}

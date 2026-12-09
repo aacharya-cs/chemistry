@@ -1,0 +1,62 @@
+% fig:bond-nacl-layer-cleave: one layer of the NaCl lattice, and the same layer after a shift of one ion spacing (brittleness); cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize]
+  \def\spc{0.62}
+  % ---------- left: one layer of the lattice ----------
+  \foreach \i in {0,...,5} {
+    \foreach \j in {0,...,4} {
+      \pgfmathtruncatemacro{\pr}{mod(\i+\j,2)}
+      \ifnum\pr=0
+        \fill[cFor!30,draw=cFor,thin line] (\i*\spc,\j*\spc) circle (0.27);
+        \node at (\i*\spc,\j*\spc) {Cl$^-$};
+      \else
+        \fill[cAmber!35,draw=cAmber!80!cInk,thin line] (\i*\spc,\j*\spc) circle (0.16);
+        \node[font=\scriptsize] at (\i*\spc,\j*\spc) {$+$};
+      \fi
+    }
+  }
+  % highlight one Na+ and its four in-plane neighbours
+  \draw[cCrim,line width=0.9pt] (2*\spc,1*\spc) circle (0.21);
+  \draw[cCrim,thin line] (2*\spc,1*\spc+0.21) -- (2*\spc,2*\spc-0.27);
+  \draw[cCrim,thin line] (2*\spc,1*\spc-0.21) -- (2*\spc,0.27);
+  \draw[cCrim,thin line] (2*\spc-0.21,1*\spc) -- (1*\spc+0.27,1*\spc);
+  \draw[cCrim,thin line] (2*\spc+0.21,1*\spc) -- (3*\spc-0.27,1*\spc);
+  \node[align=center,anchor=north] at (2.5*\spc,-0.45) {(a) one layer: each Na$^+$ (small, $+$)\\has 4 Cl$^-$ neighbours in the layer,\\1 above and 1 below: 6 in all};
+  % ---------- right: after a shift ----------
+  \begin{scope}[xshift=5.6cm]
+    % lower two rows, unshifted
+    \foreach \i in {0,...,5} {
+      \foreach \j in {0,1} {
+        \pgfmathtruncatemacro{\pr}{mod(\i+\j,2)}
+        \ifnum\pr=0
+          \fill[cFor!30,draw=cFor,thin line] (\i*\spc,\j*\spc) circle (0.27);
+          \node at (\i*\spc,\j*\spc) {Cl$^-$};
+        \else
+          \fill[cAmber!35,draw=cAmber!80!cInk,thin line] (\i*\spc,\j*\spc) circle (0.16);
+          \node[font=\scriptsize] at (\i*\spc,\j*\spc) {$+$};
+        \fi
+      }
+    }
+    % upper three rows, shifted right by one spacing
+    \foreach \i in {0,...,5} {
+      \foreach \j in {2,3,4} {
+        \pgfmathtruncatemacro{\pr}{mod(\i+\j,2)}
+        \ifnum\pr=0
+          \fill[cFor!30,draw=cFor,thin line] (\i*\spc+\spc,\j*\spc+0.32) circle (0.27);
+          \node at (\i*\spc+\spc,\j*\spc+0.32) {Cl$^-$};
+        \else
+          \fill[cAmber!35,draw=cAmber!80!cInk,thin line] (\i*\spc+\spc,\j*\spc+0.32) circle (0.16);
+          \node[font=\scriptsize] at (\i*\spc+\spc,\j*\spc+0.32) {$+$};
+        \fi
+      }
+    }
+    % slip plane
+    \draw[guide] (-0.4,1.5*\spc+0.16) -- (6*\spc+0.4,1.5*\spc+0.16);
+    % repulsion marks between like ions across the plane
+    \foreach \i in {1,...,5} {
+      \draw[cCrim,{smallhead}-{smallhead},thin line] (\i*\spc,1*\spc+0.29) -- (\i*\spc,2*\spc+0.03);
+    }
+    \draw[vector,cInk] (1.2,4*\spc+0.75) -- (2.6,4*\spc+0.75);
+    \node[anchor=south] at (1.9,4*\spc+0.8) {shift by one ion spacing};
+    \node[align=center,anchor=north] at (3*\spc,-0.45) {(b) after the shift, like charges\\face each other across the plane:\\they repel and the crystal splits};
+  \end{scope}
+\end{tikzpicture}

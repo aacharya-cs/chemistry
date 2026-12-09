@@ -1,0 +1,38 @@
+% fig:bond-overlap-distance: what overlap means; two H 1s orbitals far apart (no overlap), at the bond length (overlap region shaded), and too close (nuclei repel)
+\begin{tikzpicture}[font=\scriptsize,
+  orb/.style={fill=cPrim!22,draw=cPrim,thin line},
+  ovl/.style={fill=cCrim!45}]
+% ---------------- (a) far apart
+\begin{scope}
+  \path[orb] (0,0) circle (0.62); \path[orb] (1.75,0) circle (0.62);
+  \node[dot,cInk] at (0,0) {}; \node[dot,cInk] at (1.75,0) {};
+  \node[below=1pt] at (0,0) {H}; \node[below=1pt] at (1.75,0) {H};
+  \node[font=\footnotesize,align=center] at (0.875,1.15) {(a) far apart};
+  \node[align=center] at (0.875,-1.0) {no shared region:\\no overlap, no attraction};
+  \node[align=center,text=cSteel] at (0.875,-1.65) {energy $0$};
+\end{scope}
+% ---------------- (b) bond length
+\begin{scope}[xshift=4.3cm]
+  \path[orb] (0,0) circle (0.62); \path[orb] (0.85,0) circle (0.62);
+  \begin{scope}\clip (0,0) circle (0.62); \path[ovl] (0.85,0) circle (0.62); \end{scope}
+  \draw[cPrim,thin line] (0,0) circle (0.62) (0.85,0) circle (0.62);
+  \node[dot,cInk] at (0,0) {}; \node[dot,cInk] at (0.85,0) {};
+  \node[below=1pt] at (0,0) {H}; \node[below=1pt] at (0.85,0) {H};
+  \draw[dim] (0,0.78)--(0.85,0.78) node[midway,above] {74 pm};
+  \node[font=\footnotesize,align=center] at (0.425,1.35) {(b) at the bond length};
+  \node[align=center] at (0.425,-1.12) {\textcolor{cCrim}{shaded overlap region}:\\an electron here is\\pulled by both nuclei};
+  \node[align=center,text=cSteel] at (0.425,-1.98) {energy lowest:\\$436\ \mathrm{kJ\,mol^{-1}}$ below (a)};
+\end{scope}
+% ---------------- (c) too close
+\begin{scope}[xshift=8.6cm]
+  \path[orb] (0,0) circle (0.62); \path[orb] (0.3,0) circle (0.62);
+  \begin{scope}\clip (0,0) circle (0.62); \path[ovl] (0.3,0) circle (0.62); \end{scope}
+  \draw[cPrim,thin line] (0,0) circle (0.62) (0.3,0) circle (0.62);
+  \node[dot,cInk] at (0,0) {}; \node[dot,cInk] at (0.3,0) {};
+  \draw[-smallhead,thin line,cInk] (-0.05,0.12)--(-0.42,0.12);
+  \draw[-smallhead,thin line,cInk] (0.35,0.12)--(0.72,0.12);
+  \node[font=\footnotesize,align=center] at (0.15,1.15) {(c) too close};
+  \node[align=center] at (0.15,-1.0) {overlap almost complete,\\but the nuclei repel};
+  \node[align=center,text=cSteel] at (0.15,-1.65) {energy rises again};
+\end{scope}
+\end{tikzpicture}
