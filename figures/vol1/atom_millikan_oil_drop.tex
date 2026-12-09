@@ -1,0 +1,29 @@
+% fig:atom-millikan-oil-drop: Millikan's oil-drop apparatus and the two forces on a balanced drop;
+% cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+% plates
+\fill[cCrim!80] (0,2.6) rectangle (5,2.75); \node[text=cCrim,anchor=south east] at (5,2.78){$+$ plate};
+\fill[cPrim!80] (0,0) rectangle (5,0.15); \node[text=cPrim,anchor=north east] at (5,-0.03){$-$ plate};
+% pinhole in top plate
+\fill[white] (2.4,2.6) rectangle (2.6,2.75);
+% atomiser and spray
+\draw[outline,fill=cMoon] (1.1,3.45) rectangle (3.9,3.9); \node at (2.5,3.65){oil spray (atomiser)};
+\foreach \x/\y in {2.3/3.2,2.6/3.05,2.45/2.9,2.7/3.3,2.2/3.0} \fill[cAmber!90!cInk] (\x,\y) circle(0.035);
+% dimension d
+\draw[dim] (5.5,0.15)--(5.5,2.6); \node[text=cSteel,anchor=west] at (5.55,1.375){$d$};
+% battery label
+\draw[thin line,cInk] (5,2.68)--(6.9,2.68)--(6.9,1.6); \draw[thin line,cInk] (5,0.08)--(6.9,0.08)--(6.9,1.2);
+\draw[line width=0.8pt] (6.65,1.6)--(7.15,1.6); \draw[line width=1.6pt] (6.77,1.2)--(7.03,1.2);
+\node[anchor=west] at (7.25,1.4){$V$ (adjustable)};
+% X-rays
+\draw[photon,thick] (-1.6,1.0)--(0.6,1.2); \node[text=cAcc,anchor=north] at (-1.0,0.75){X-rays ionise the air};
+% the drop and forces
+\fill[cAmber!90!cInk] (2.5,1.4) circle(0.09);
+\draw[force] (2.5,1.5)--(2.5,2.3); \node[text=cCrim,anchor=west] at (2.58,2.05){$qE = qV/d$};
+\draw[force] (2.5,1.3)--(2.5,0.5); \node[text=cCrim,anchor=west] at (2.58,0.65){$mg$};
+\node[anchor=east,align=right] at (2.35,1.4){charged drop\\held still};
+% microscope
+\draw[outline,fill=cMoon] (3.9,1.25) rectangle (4.9,1.55); \draw[outline,fill=cMoon] (4.9,1.2) rectangle (5.2,1.6);
+\node[anchor=north] at (4.45,1.15){microscope};
+\draw[guide] (2.65,1.4)--(3.9,1.4);
+\end{tikzpicture}

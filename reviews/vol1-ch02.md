@@ -106,3 +106,19 @@ figure 23 (+1 figbox) -> 25, tikz 20 -> 21, words 8419 -> 15009`.
 | P2 | levels | 16 problems at bare "JEE"; levels out of order in types 2, 3, 5, 6, 7, 9, 11, 12, 13, 14, 15, 18, 19, 20, 21. | Each decided (mostly JEE Main; tennis-ball and 1 kg-ball items NEET), reordered NEET -> JEE Main -> JEE Advanced, prob: labels renumbered (no external references existed). | fixed |
 | P3 | type 22 | 22-1 duplicated 21-2 (Mn2+). | Replaced by Ti3+ (3d1). | fixed |
 | P4 | Practice | 10 routine items, no isotones, photoelectric, uncertainty, magnetic moment or hydrogen-like identification. | 16 graded problems with answers in the same order, all recomputed. | fixed |
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as ch01 (see reviews/vol1-ch01.md). Two writers (particles to light; spectra to configurations). All
+existing content, labels and numbers kept; every new number recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| A1 | particles, models | Class 9 opening; Thomson e/m derived (Example atom-thomson-em), Millikan in steps (Figure atom-millikan-oil-drop), canal rays and Chadwick's reasoning; Rutherford observation/conclusion table; force, reciprocal and electronvolt toolkits | fixed |
+| A2 | light | Interference as evidence for waves; ultraviolet catastrophe in words; photoelectric apparatus (Figure atom-photoelectric-apparatus), classical-delay example, two-point determination of h | fixed |
+| A3 | spectra, Bohr | Rydberg toolkit; physics toolkit (circular motion, Coulomb, KE and PE); Bohr derived in six steps (Figure atom-bohr-force-diagram), a0 and v1 from constants; guided reading of the series | fixed |
+| A4 | quantum model, configurations | Orbit versus orbital (Figure atom-orbit-versus-orbital, Table atom-orbit-vs-orbital); meaning of each quantum number; reading orbital drawings; filling rules with reasons and limits (Mo, W, Nb, Pd); 15 new examples | fixed |
+| A5 | correctness | Rutherford analogy rescaled (mustard seed in a 150 m stadium); closest approach "at least about 3200 times"; m_e division shown with the precise e/m | fixed |
+| A6 | correctness | Cold hydrogen absorbs only Lyman (UV) lines, not the visible Balmer lines; text and Figure atom-visible-balmer-lines caption corrected | fixed |
+| A7 | note | v1 = 2.188e6 m/s; the exam value 2.18e6 kept in the keybox, Summary and problems (NCERT policy), precise value given in a note | owner |
+| A8 | every section | Check-your-understanding box | fixed |

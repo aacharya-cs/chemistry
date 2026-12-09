@@ -1,0 +1,18 @@
+% fig:atom-bohr-force-diagram: the two conditions of Bohr's derivation on one picture. Electron (-e) on a
+% circular orbit of radius r round a nucleus (+Ze); velocity tangent to the circle, Coulomb attraction
+% towards the centre supplying the centripetal force. Cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+\draw[cGrey,dashed] (0,0) circle(1.8);
+\fill[cCrim] (0,0) circle(0.12);
+\node[cCrim,below=3pt] at (0,0) {nucleus, $+Ze$};
+\coordinate (E) at (40:1.8);
+\draw[cInk] (0,0) -- (E) node[pos=0.3,below right=0pt]{$r$};
+\draw[-{Stealth[length=5pt]},cCrim,very thick] (E) -- ($(E)!0.55!(0,0)$)
+  node[pos=0.6,above left=1pt]{$F=kZe^2/r^2$};
+\draw[-{Stealth[length=5pt]},cPrim,very thick] (E) -- ++(130:1.2) node[above]{$v$};
+\fill[cPrim] (E) circle(0.09);
+\node[cPrim,right=3pt] at (E) {electron, $-e$, mass $m_\mathrm{e}$};
+\node[align=left,anchor=west,text width=5.2cm] at (2.7,-0.9) {%
+\textbf{classical:} the pull $kZe^2/r^2$ is exactly the force $m_\mathrm{e}v^2/r$ needed to bend the path into a circle\\[3pt]
+\textbf{quantum:} only orbits with \mbox{$m_\mathrm{e}vr = nh/2\pi$} are allowed};
+\end{tikzpicture}

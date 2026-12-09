@@ -24,20 +24,49 @@ by filling those orbitals to give electronic configurations. Everything that fol
 trends of \chref{ch:periodic}, the bonds, hybrid orbitals and molecular shapes of \chref{ch:bonding}, and,
 in Volume~II, the hybridisation and electronic effects of organic molecules (\chref{ch:orgfound},
 \chref{ch:electronic}).
+
+Much of the first half will sound familiar from the Class~9 chapter ``Structure of the atom'', which named the
+electron, proton and neutron, described the models of Thomson, Rutherford and Bohr, and filled shells
+\(2, 8, 8\). That chapter told you \emph{what} was found. This one shows \emph{how} it was found and why each
+conclusion was forced, because a reason you understand is one you can apply to a question you have never seen.
+The physics needed is Class~9 motion and force, Class~9 waves (from the chapter on sound) and Class~10 light;
+anything beyond that is stated, explained in words, and marked as stated without proof.
 \end{motivbox}
 
 \section{Discovering the Subatomic Particles}\label{sec:atom-part-discovering-subatomic-particles}
 
-The first question is the plainest one: if atoms are not indivisible, what are the pieces? The answer came
-from passing electricity through gases, an experiment that could be done with nineteenth-century glassware.
+The first question is the plainest one: if atoms are not indivisible, what are the pieces? Class~9 gave the
+answer (electrons, protons and neutrons) but not the evidence, and it left open three questions that a careful
+reader should ask. How could anyone weigh a particle two thousand times lighter than the lightest atom? How do
+we know every electron carries exactly the same charge? And how was the neutron, which has no charge to push or
+pull on, found at all? Hints that electric charge lives inside matter had been accumulating for decades:
+rubbing a glass rod charges it, and in electrolysis (Faraday, 1833) a fixed quantity of electricity always
+deposits a fixed amount of an element, as if charge came attached to atoms in definite lumps. The decisive
+experiments came from passing electricity through gases, which could be done with nineteenth-century glassware.
 
 \subsection{The electron}\label{sec:atom-electron}
 
-Seal two metal electrodes into a glass tube, pump out most of the air, and apply a few thousand volts. The
-tube glows, and a beam travels in straight lines from the negative electrode (the \textbf{cathode}) towards
-the positive one (the \textbf{anode}): a beam of \textbf{cathode rays}. If a hole is drilled in the anode,
-the rays pass through and make a spot of light where they strike a fluorescent screen at the far end
-(Figure~\ref{fig:atom-thomson-s-cathode}).
+Air at ordinary pressure is an excellent insulator: that is why the wires on an electric pole can be bare. But
+seal two metal electrodes into a glass tube, pump out most of the air (to a pressure of about a
+ten-thousandth of an atmosphere), and apply a few thousand volts, and a current flows. With so few gas
+molecules left, a charged particle can travel a long way before it hits one, and so it can pick up speed from
+the voltage. The tube glows, and a beam travels in straight lines from the negative electrode (the
+\textbf{cathode}) towards the positive one (the \textbf{anode}): a beam of \textbf{cathode rays}. If a hole is
+drilled in the anode, the rays pass through and make a spot of light where they strike a fluorescent screen at
+the far end (Figure~\ref{fig:atom-thomson-s-cathode}).
+
+Step by step, the early experimenters established what the rays do, and each observation says something about
+what they are.
+\begin{enumerate}
+\tightlist
+\item \emph{They travel in straight lines}: an object in their path casts a sharp shadow on the screen. So they
+  move like a stream of projectiles or a beam of light, not like a diffusing gas.
+\item \emph{They can push things}: a light paddle wheel placed in their path turns. So whatever they are
+  carries momentum, which is easiest to understand if they are particles with mass.
+\item \emph{They are bent by electric and magnetic fields}, as no ray of light is. So they carry charge.
+\item \emph{Their behaviour is the same whatever metal the cathode is made of and whatever gas is left in the
+  tube.} So they are not a property of one element.
+\end{enumerate}
 
 \textbf{Thomson} (1897) placed two charged plates on either side of the beam. The spot moved towards the
 positive plate. Opposite charges attract, so the rays carry \emph{negative} charge; and because they are bent
@@ -45,8 +74,9 @@ by electric and magnetic fields, they are made of particles with mass, not light
 \textbf{electrons}. Thomson then applied a magnetic field that pushed the beam the other way and adjusted it
 until the spot returned to the centre. Balancing the two forces gave the speed of the particles, and the size
 of the electric deflection alone then gave the \textbf{charge-to-mass ratio},
-\(e/m_\mathrm{e} = 1.76\times10^{11}\ \mathrm{C\,kg^{-1}}\). (The algebra belongs to physics; the idea is
-that a heavier particle, or one carrying less charge, is deflected less.)
+\(e/m_\mathrm{e} = 1.76\times10^{11}\ \mathrm{C\,kg^{-1}}\). The idea behind the measurement is that a
+heavier particle, or one carrying less charge, is deflected less; the algebra is short enough to follow, and it
+needs only the Class~9 laws of motion.
 
 \begin{figure}[htbp]
 \centering
@@ -54,40 +84,223 @@ that a heavier particle, or one carrying less charge, is deflected less.)
 \figcaption{fig:atom-thomson-s-cathode}{Thomson's cathode-ray tube. Rays leave the cathode, pass through the slit in the anode, and are bent towards the positive plate, so they carry negative charge; after the plates they travel straight on to the screen. A magnetic field across the same region (not drawn) bends them the other way; balancing the two deflections gave $e/m_\mathrm{e}$.}
 \end{figure}
 
+\begin{methodbox}{Maths toolkit: force, acceleration and distance}
+Four facts from Class~9 motion and force do all the work.
+\begin{enumerate}
+\tightlist
+\item Newton's second law: a force \(F\) on a mass \(m\) gives an acceleration \(a = F/m\).
+\item At constant speed \(v\), the time to cover a distance \(L\) is \(t = L/v\).
+\item Starting from rest with constant acceleration \(a\), the distance covered in time \(t\) is
+  \(s = \tfrac12 at^2\) (the Class~9 equation \(s = ut + \tfrac12at^2\) with \(u = 0\)).
+\item Motions at right angles do not affect each other. A ball rolled off a table keeps its forward speed while
+  it falls; a sideways force changes only the sideways motion.
+\end{enumerate}
+To make a symbol the subject of a formula, do the same operation to both sides until it stands alone: from
+\(s = \tfrac12 at^2\), multiply by \(2\) and divide by \(t^2\) to get \(a = 2s/t^2\).
+\end{methodbox}
+
+\begin{derivbox}{The charge-to-mass ratio from crossed fields}
+Two facts from Class~12 physics are stated without proof, because they need the idea of a field, which Class~10
+does not develop: a particle of charge \(e\) between plates where the electric field is \(E\) feels a force
+\(eE\) towards one plate; and the same particle moving at speed \(v\) at right angles to a magnetic field \(B\)
+feels a force \(evB\) at right angles to both (the rule behind the Class~10 motor, applied to a single moving
+charge). Let the beam enter plates of length \(L\).
+\begin{enumerate}
+\tightlist
+\item \emph{Speed, from balancing.} Thomson set \(B\) so that the spot did not move: the two sideways forces
+  were equal and opposite, \(eE = evB\). The charge cancels, so \(v = E/B\), found from two dial readings.
+\item \emph{Time between the plates.} No force acts along the beam, so the forward speed stays \(v\) and the
+  electron spends \(t = L/v\) between the plates.
+\item \emph{Sideways acceleration.} With the magnetic field off, the only sideways force is \(eE\), so
+  \(a = eE/m_\mathrm{e}\), the same throughout the plates.
+\item \emph{Sideways deflection.} Starting with no sideways speed, the electron is pushed aside by
+  \(y = \tfrac12 at^2 = \tfrac12\,\dfrac{eE}{m_\mathrm{e}}\left(\dfrac{L}{v}\right)^2\).
+\item \emph{Rearrange} for the unknown ratio and replace \(v\) by \(E/B\):
+\[
+\frac{e}{m_\mathrm{e}} = \frac{2yv^2}{EL^2} = \frac{2yE}{B^2L^2}.
+\]
+\end{enumerate}
+Every quantity on the right is measured, so \(e/m_\mathrm{e}\) is found, though neither \(e\) nor \(m_\mathrm{e}\)
+separately. (Thomson measured the spot on the distant screen rather than \(y\) at the end of the plates; that adds
+a geometric factor but changes nothing in the reasoning.)
+\end{derivbox}
+
+\inwords{Balancing the electric push against the magnetic push tells you how fast the electrons go. Switching off
+the magnet and seeing how far the electric push alone bends them then tells you how much charge each one carries
+for every kilogram of its mass.}
+
+\begin{exbox}{Measuring \texorpdfstring{$e/m_\mathrm{e}$}{e/m} in Thomson's tube}\label{ex:atom-thomson-em}
+\textbf{Question.} Between plates \(5.0\ \mathrm{cm}\) long the electric field is
+\(1.0\times10^{4}\ \mathrm{V\,m^{-1}}\). A magnetic field of \(5.0\times10^{-4}\ \mathrm{T}\) exactly cancels
+the deflection. With the magnetic field switched off, the beam is displaced by \(5.5\ \mathrm{mm}\) at the end of
+the plates. Find the speed of the electrons and \(e/m_\mathrm{e}\).
+
+\textbf{What we know.} \(L = 0.050\ \mathrm{m}\), \(E = 1.0\times10^{4}\ \mathrm{V\,m^{-1}}\),
+\(B = 5.0\times10^{-4}\ \mathrm{T}\), \(y = 5.5\times10^{-3}\ \mathrm{m}\) (lengths converted to metres first).
+
+\textbf{What we want.} \(v\) and \(e/m_\mathrm{e}\).
+
+\textbf{Plan.} The derivation above: \(v = E/B\), then \(e/m_\mathrm{e} = 2yv^2/(EL^2)\).
+
+\textbf{Solve.} \(v = (1.0\times10^{4})/(5.0\times10^{-4}) = 2.0\times10^{7}\ \mathrm{m\,s^{-1}}\), so each
+electron spends \(t = 0.050/(2.0\times10^{7}) = 2.5\times10^{-9}\ \mathrm{s}\) between the plates. Then
+\[
+\frac{e}{m_\mathrm{e}} = \frac{2(5.5\times10^{-3})(2.0\times10^{7})^2}{(1.0\times10^{4})(0.050)^2}
+= 1.76\times10^{11}\ \mathrm{C\,kg^{-1}}.
+\]
+
+\textbf{Check.} Units: a field in \(\mathrm{V\,m^{-1}}\) is the same as \(\mathrm{N\,C^{-1}}\), and
+\(\mathrm{N} = \mathrm{kg\,m\,s^{-2}}\), so \(\mathrm{m\,(m\,s^{-1})^2/(N\,C^{-1}\,m^2)} = \mathrm{C\,kg^{-1}}\), as
+it should be. The speed, about \(7\%\) of the speed of light, is large but believable for electrons accelerated
+through a few thousand volts.
+\end{exbox}
+
 \begin{ideabox}{Electrons are in every atom}
 The value of \(e/m_\mathrm{e}\) came out the same whatever metal the cathode was made of and whatever gas
 filled the tube. Electrons are therefore a \emph{universal} constituent of matter, not a property of one
 element. This is the moment the atom stopped being indivisible.
 \end{ideabox}
 
-\textbf{Millikan} (1909) measured the charge itself. He sprayed tiny oil drops between two horizontal
-charged plates, let them pick up electrons from X-ray-ionised air, and adjusted the voltage until a drop hung
-still, electric force upward balancing weight downward. The charge on every drop was a whole-number multiple
+\begin{misconception}
+Thomson did not measure the charge of the electron, or its mass. His tube gives only their \emph{ratio}: a
+particle with twice the charge and twice the mass would bend exactly as much. A second, independent experiment
+was needed to split the ratio into its two parts.
+\end{misconception}
+
+\textbf{Millikan} (1909) measured the charge itself. The idea is to hold a single charged object still in an
+electric field, so that the electric force on it can be compared with something easy to calculate, its weight
+(Figure~\ref{fig:atom-millikan-oil-drop}). Step by step:
+\begin{enumerate}
+\tightlist
+\item An atomiser sprays a mist of tiny oil drops above two horizontal metal plates a distance \(d\) apart. Oil
+  is used rather than water because it hardly evaporates, so a drop's mass stays constant while it is watched.
+\item A few drops fall through a pinhole in the top plate. X-rays passed through the gap knock electrons out of
+  air molecules, and the drops pick up (or lose) a few electrons, becoming charged.
+\item A drop is watched through a microscope. With the plates uncharged it falls at a small, steady speed;
+  from that speed its radius, and so its mass \(m\), can be worked out (the drag of air on a small sphere
+  follows a known law, Stokes' law, stated here without proof as it belongs to Class~11 physics).
+\item A voltage \(V\) is applied, top plate positive, and adjusted until the drop hangs still. The upward
+  electric force then balances the weight: \(qE = mg\), and for parallel plates \(E = V/d\), so
+  \(q = mgd/V\).
+\end{enumerate}
+The charge on every drop was a whole-number multiple
 of one smallest charge, \(e = 1.602\times10^{-19}\ \mathrm{C}\): charge itself comes in indivisible units,
 and the electron carries one of them (as a negative charge, \(-e\)). Combining the two measurements gives
-the electron's mass, \(m_\mathrm{e} = e/(e/m_\mathrm{e}) = 9.11\times10^{-31}\ \mathrm{kg}\), about
-\(1/1836\) of the mass of a hydrogen atom.
+the electron's mass, \(m_\mathrm{e} = e/(e/m_\mathrm{e}) = (1.602\times10^{-19})/(1.759\times10^{11})
+= 9.11\times10^{-31}\ \mathrm{kg}\), about \(1/1836\) of the mass of a hydrogen atom.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{atom_millikan_oil_drop}
+\figcaption{fig:atom-millikan-oil-drop}{Millikan's oil-drop experiment. A drop charged by X-ray-ionised air hangs still between the plates when the upward electric force $qE = qV/d$ exactly balances its weight $mg$; watching through the microscope, Millikan adjusted $V$ until the drop stopped. Every drop's charge turned out to be a whole-number multiple of $e$.}
+\end{figure}
+
+\inwords{Hold a charged drop still by adjusting the voltage; then electric force equals weight, and the charge is
+weight divided by field. Do it for many drops and every charge is \(1, 2, 3, \ldots\) times the same small amount:
+the charge of one electron.}
+
+\begin{exbox}{A balanced oil drop}\label{ex:atom-millikan-drop}
+\textbf{Question.} (a) An oil drop of mass \(1.63\times10^{-15}\ \mathrm{kg}\) is held still between plates
+\(1.00\ \mathrm{cm}\) apart by a voltage of \(500\ \mathrm{V}\). Find its charge, and the number of electrons it
+carries (\(g = 9.81\ \mathrm{m\,s^{-2}}\)). (b) Four other drops carry \(3.204\), \(4.806\), \(6.408\) and
+\(8.010\), all \(\times10^{-19}\ \mathrm{C}\). What unit of charge do they suggest?
+
+\textbf{What we know.} \(m\), \(d = 1.00\times10^{-2}\ \mathrm{m}\), \(V\), \(g\); the balance condition
+\(qV/d = mg\).
+
+\textbf{What we want.} \(q\) and \(q/e\); a common unit for the four charges.
+
+\textbf{Plan.} (a) \(E = V/d\), then \(q = mg/E\). (b) Take differences between the charges: if all charges are
+whole multiples of one unit, so are all their differences.
+
+\textbf{Solve.} (a) \(E = 500/0.0100 = 5.00\times10^{4}\ \mathrm{V\,m^{-1}}\), so
+\(q = (1.63\times10^{-15})(9.81)/(5.00\times10^{4}) = 3.20\times10^{-19}\ \mathrm{C}\), and
+\(q/e = 3.20/1.602 = 2.00\): the drop carries two extra electrons.
+(b) The successive differences are \(4.806 - 3.204 = 1.602\), \(6.408 - 4.806 = 1.602\) and
+\(8.010 - 6.408 = 1.602\) (\(\times10^{-19}\ \mathrm{C}\)). Each charge is then \(2\), \(3\), \(4\) and \(5\) times
+\(1.602\times10^{-19}\ \mathrm{C}\).
+
+\textbf{Check.} Could the true unit be smaller, half of \(1.602\times10^{-19}\ \mathrm{C}\), say? That unit would
+also divide all four numbers, but then no drop would ever carry an odd number of half-units, which would be a
+strange coincidence. Millikan watched thousands of drops pick up and lose charge one step at a time and never saw
+a change smaller than \(1.602\times10^{-19}\ \mathrm{C}\), so the largest common unit is the real one.
+\end{exbox}
+
+The two experiments together are a pattern worth noticing: one measurement gave a ratio, a second gave one part
+of it, and the third quantity followed by division. Their limits are as instructive as their results. Neither
+experiment says where electrons sit in an atom or how many each atom has; and charge quantisation, as far as any
+free particle goes, has never been broken (the quarks inside protons and neutrons carry thirds of \(e\), but they
+are never found alone). With the negative particle in hand, the next question is obvious: an atom is neutral, so
+where is the positive charge, and what carries it?
 
 \subsection{The proton and neutron}\label{sec:atom-proton-neutron}
 
 An atom is electrically neutral, so if it contains negative electrons it must contain an equal positive
 charge. Running the discharge tube with a perforated cathode revealed rays travelling the other way, the
-\textbf{positive rays} (anode rays): positive ions formed when electrons knock electrons out of the gas.
-Unlike cathode rays, their charge-to-mass ratio depends on the gas, because each is a different ion. The
-lightest, and the one with the largest \(e/m\), comes from hydrogen; it is the hydrogen atom stripped of its
+\textbf{positive rays} (anode rays, or canal rays as Goldstein named them in 1886): positive ions formed when
+cathode-ray electrons, speeding towards the anode, knock electrons out of the gas atoms they hit. The ions are
+pulled the opposite way, towards the cathode, and some shoot through the holes (the ``canals'') into the space
+behind it. Unlike cathode rays, their charge-to-mass ratio depends on the gas, because each is a different ion.
+The lightest, and the one with the largest \(e/m\), comes from hydrogen; it is the hydrogen atom stripped of its
 electron, the \textbf{proton}, with charge \(+e\) and mass \(1.673\times10^{-27}\ \mathrm{kg}\), about
-\(1836\) times the electron's.
+\(1836\) times the electron's. The modern \emph{mass spectrometer}, which sorts positive ions by mass and
+measures the isotopic abundances of \chref{ch:basic} (Section~\ref{sec:basic-atomic-mass-unit}), is a refined
+descendant of this positive-ray tube.
+
+\begin{exbox}{Why the proton is the lightest positive particle}\label{ex:atom-positive-ray-em}
+\textbf{Question.} Find \(e/m\) for the positive rays from hydrogen (\(\mathrm{H^+}\),
+\(m = 1.673\times10^{-27}\ \mathrm{kg}\)) and from helium (\(\mathrm{He^+}\), \(m = 6.646\times10^{-27}\ \mathrm{kg}\)),
+and compare them with the electron's \(1.76\times10^{11}\ \mathrm{C\,kg^{-1}}\).
+
+\textbf{What we know.} Each ion carries charge \(+e = 1.602\times10^{-19}\ \mathrm{C}\); the masses.
+
+\textbf{What we want.} Two values of \(e/m\) and the ratios to the electron's.
+
+\textbf{Plan.} Divide charge by mass; then divide the electron's ratio by each.
+
+\textbf{Solve.} \(\mathrm{H^+}\): \(1.602\times10^{-19}/1.673\times10^{-27} = 9.58\times10^{7}\ \mathrm{C\,kg^{-1}}\),
+about \(1.76\times10^{11}/9.58\times10^{7} \approx 1840\) times smaller than the electron's.
+\(\mathrm{He^+}\): \(1.602\times10^{-19}/6.646\times10^{-27} = 2.41\times10^{7}\ \mathrm{C\,kg^{-1}}\), four
+times smaller again.
+
+\textbf{Check.} For the same charge, \(e/m\) is inversely proportional to mass, so the ion with the largest \(e/m\)
+is the lightest. No positive ray ever showed a larger \(e/m\) than \(\mathrm{H^+}\), so nothing lighter than a
+proton carries the positive charge. (With four-figure masses the ratio is \(1836\); the \(1840\) here reflects the
+rounded \(1.76\times10^{11}\).)
+\end{exbox}
 
 The masses of atoms then posed a puzzle. A helium atom has two protons but about four times the mass of a
-hydrogen atom; most atoms weigh roughly twice what their protons alone account for. \textbf{Chadwick}
-(1932) found the missing mass. Bombarding beryllium with \(\alpha\)-particles produced a very penetrating,
-uncharged radiation that knocked protons out of paraffin wax with the momentum of a particle of about the
-proton's mass:
+hydrogen atom; most atoms weigh roughly twice what their protons alone account for. Rutherford suggested in 1920
+that the nucleus also holds a neutral particle of about the proton's mass. Such a particle is very hard to find,
+precisely because it is neutral: it is not bent by electric or magnetic fields, and it does not knock electrons
+off the atoms it passes, so it leaves no track in a detector and makes no flash on a screen. It can be detected
+only through what it hits.
+
+\textbf{Chadwick} (1932) found it that way. Bombarding beryllium with \(\alpha\)-particles produced a very
+penetrating, uncharged radiation that knocked protons out of paraffin wax with the momentum of a particle of about
+the proton's mass:
 \[
 \mathrm{{}^{9}_{4}Be + {}^{4}_{2}He \longrightarrow {}^{12}_{6}C + {}^{1}_{0}n}.
 \]
-The new particle is the \textbf{neutron}: no charge, mass very slightly greater than the proton's. It lives
-in the nucleus beside the protons. Table~\ref{tab:atom-particles} collects the three particles.
+The reasoning uses a fact you can see on a carrom board. When a striker hits a coin of equal mass head-on, the
+striker stops and the coin moves off with the striker's speed; a much lighter striker would bounce back and give
+the coin only a little speed. The protons leaving the wax were fast. If the radiation had been light (a kind of
+\(\gamma\)-ray, the other suggestion at the time), it would have needed far more energy than any known nuclear
+radiation to throw protons out so fast; a neutral particle about as heavy as the proton does it naturally.
+Comparing how hard it threw out hydrogen nuclei and nitrogen nuclei, Chadwick found its mass to be close to the
+proton's. The new particle is the \textbf{neutron}: no charge, mass very slightly greater than the proton's. It
+lives in the nucleus beside the protons. Table~\ref{tab:atom-particles} collects the three particles.
+
+\inwords{In a nuclear equation the top numbers (mass numbers) add up to the same total on both sides,
+\(9 + 4 = 12 + 1\), and so do the bottom numbers (charges), \(4 + 2 = 6 + 0\). The neutron, \({}^{1}_{0}\mathrm{n}\),
+carries mass number \(1\) and charge \(0\).}
+
+\begin{misconception}
+A neutron is not a proton and an electron stuck together. It is a particle in its own right, with its own mass
+(greater than the proton's by about \(2.5\) electron masses, not one) and no electron inside it. A free neutron
+does decay within minutes into a proton and an electron, but the electron is created at that moment, as a
+photon is created when a lamp emits light; it was not hiding in the neutron beforehand.
+\end{misconception}
 
 \begin{tablebox}{The three subatomic particles}
 \centering
@@ -106,7 +319,24 @@ On the relative scale the charges are \(-1\), \(+1\) and \(0\), and the masses a
 neutrons. With the particles identified, two questions follow: how do we label an atom by its particle
 counts, and how are the particles arranged? The first is quick; the second fills the rest of the chapter.
 
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why did Thomson need both an electric and a magnetic field? (Balancing the two gives the speed
+  \(v = E/B\); without the speed, the deflection alone cannot be turned into \(e/m_\mathrm{e}\).)
+\item A drop is balanced by \(250\ \mathrm{V}\) and another, of the same mass in the same apparatus, by
+  \(500\ \mathrm{V}\). Compare their charges. (\(q = mgd/V\), so the first carries twice the charge of the second.)
+\item Why do positive rays, unlike cathode rays, give different \(e/m\) for different gases? (They are the ions of
+  the gas itself, with different masses; cathode rays are electrons, the same in every gas.)
+\item Why was the neutron discovered thirty-five years after the electron? (Being uncharged, it is not deflected
+  by fields and leaves no track; it can be detected only by the particles it knocks on.)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Atomic Notation and Nuclear Families}\label{sec:atom-part-atomic-notation-nuclear}
+
+Three particles and their counts are enough to label any atom or ion, and Class~9 already used the labels:
+atomic number, mass number, isotopes and isobars. This short section makes the labels precise, shows why two
+numbers are enough, and explains why isotopes behave alike chemically while isobars do not.
 
 \subsection{Atomic number, mass number, and notation}\label{sec:atom-atomic-number-mass}
 
@@ -128,9 +358,38 @@ electrons (if neutral) and \(23-11=12\) neutrons. The mass number is a count, al
 atomic mass of \chref{ch:basic} is a measured mass in u, close to \(A\) for a single isotope but not equal
 to it.
 
+\inwords{The bottom number counts protons and names the element; the top number counts everything in the
+nucleus. Top minus bottom gives the neutrons. For an ion, a positive charge means that many electrons have been
+removed, a negative charge that many added.}
+
+Why is \(Z\), and not the mass, the identity of an element? Because chemistry is done by electrons, and a neutral
+atom has exactly \(Z\) of them. The protons fix the electron count, and the electron count fixes how the atom
+bonds. (Moseley showed in 1913, from the X-rays that elements emit, that \(Z\) rises by exactly one from each
+element to the next, which is why the modern periodic table of \chref{ch:periodic} is ordered by \(Z\) rather
+than by atomic mass.) The symbol \(\mathrm{X}\) and the number \(Z\) say the same thing, so \(Z\) is often
+dropped: \(^{23}\mathrm{Na}\), or sodium-23.
+
 \begin{exbox}{Counting the particles in an ion}\label{ex:atom-count-particles}
-How many protons, neutrons and electrons are there in \(^{35}_{17}\mathrm{Cl^-}\) and in
+\textbf{Question.} How many protons, neutrons and electrons are there in \(^{35}_{17}\mathrm{Cl^-}\) and in
 \(^{27}_{13}\mathrm{Al^{3+}}\)?
+
+\textbf{What we know.} \(Z\) (bottom), \(A\) (top) and the charge of each ion.
+
+\textbf{What we want.} The three particle counts.
+
+\textbf{Plan.} Protons \(= Z\); neutrons \(= A - Z\); electrons \(= Z - \text{charge}\).
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Species & Protons \(Z\) & Neutrons \(A - Z\) & Electrons \(Z - \text{charge}\)\\
+\midrule
+\(^{35}_{17}\mathrm{Cl^-}\) & \(17\) & \(35 - 17 = 18\) & \(17 - (-1) = 18\)\\
+\(^{27}_{13}\mathrm{Al^{3+}}\) & \(13\) & \(27 - 13 = 14\) & \(13 - 3 = 10\)\\
+\bottomrule
+\end{tabular}
+\end{center}
 
 \textbf{Chlorine.} \(Z = 17\) gives 17 protons; neutrons \(= 35 - 17 = 18\); the charge \(-1\) means one
 electron \emph{more} than the protons, so \(17 + 1 = 18\) electrons.
@@ -138,6 +397,9 @@ electron \emph{more} than the protons, so \(17 + 1 = 18\) electrons.
 \textbf{Aluminium.} 13 protons; \(27 - 13 = 14\) neutrons; the charge \(+3\) means three electrons
 fewer, so \(13 - 3 = 10\) electrons. The charge changes only the electron count; the nucleus is untouched by
 chemistry.
+
+\textbf{Check.} Protons plus neutrons must give \(A\): \(17 + 18 = 35\) and \(13 + 14 = 27\). Protons minus
+electrons must give the charge: \(17 - 18 = -1\) and \(13 - 10 = +3\).
 \end{exbox}
 
 \begin{misconception}
@@ -145,6 +407,12 @@ It is the \emph{number of protons} (\(Z\)), not the mass number, that makes an a
 Change \(Z\) and you change the element; change only the neutron count and you have the same element, just a
 different isotope. Carbon is carbon because \(Z = 6\), whether it has 6, 7 or 8 neutrons.
 \end{misconception}
+
+The notation counts particles; it says nothing about how they are arranged, and nothing about the exact mass. That
+the mass of an atom is not quite \(A\) atomic mass units (a \(^{35}\mathrm{Cl}\) atom is \(34.97\ \mathrm{u}\),
+not \(35\)) is a nuclear effect that chemistry can ignore. What chemistry cannot ignore is that atoms of one
+element come with different neutron counts, and that different elements can share a count. The next subsection
+names these families.
 
 \subsection{Isotopes, isobars, isotones, and isoelectronic species}\label{sec:atom-isotopes-isobars-isotones}
 
@@ -167,6 +435,9 @@ Four ``iso-'' families are easily confused; the name tells you what is held cons
   \(\mathrm{F^-}\) and \(\mathrm{Ne}\) all have 10.
 \end{itemize}
 
+A memory hook: isot\emph{o}pes share the number of pr\emph{o}tons, isoto\emph{n}es the number of
+\emph{n}eutrons, and isob\emph{a}rs (from the Greek \emph{barys}, heavy) the mass number, \(A\).
+
 Chemistry is done by electrons, and the electron count is fixed by \(Z\), so isotopes of an element have
 essentially the same chemistry; they differ in mass, and so in properties that depend on mass (density,
 rate of diffusion, and slightly the rates of reactions that break bonds to the atom). This is also why the
@@ -174,13 +445,51 @@ atomic masses in \chref{ch:basic} are not whole numbers: they average the isotop
 abundances (chlorine, \(75.8\%\) \(^{35}\mathrm{Cl}\) and \(24.2\%\) \(^{37}\mathrm{Cl}\), averages
 \(35.5\)). The isotopes of hydrogen show the first family most simply
 (Figure~\ref{fig:atom-three-isotopes-hydrogen}): the same single proton, so the same element and the same
-chemistry, carrying zero, one or two neutrons.
+chemistry, carrying zero, one or two neutrons. They are the only isotopes with names of their own, protium,
+deuterium (D) and tritium (T), because doubling or tripling the mass of so light an atom changes its physical
+properties noticeably: heavy water, \(\mathrm{D_2O}\), boils at \(374.6\ \mathrm{K}\) against \(373.2\ \mathrm{K}\)
+for ordinary water. Isobars, by contrast, are different elements with different chemistry: argon is an inert
+gas and calcium a reactive metal, although their atoms weigh almost the same.
 
 \begin{figure}[htbp]
 \centering
 \figinput{atom_three_isotopes_hydrogen}
 \figcaption{fig:atom-three-isotopes-hydrogen}{The three isotopes of hydrogen. Each has one proton and one electron, so all react alike; they differ only in the number of neutrons, and hence in mass (about 1, 2 and 3 u). The nucleus is drawn hugely enlarged.}
 \end{figure}
+
+\begin{exbox}{Sorting pairs into families}\label{ex:atom-iso-families}
+\textbf{Question.} Name the family each pair belongs to: (a) \(^{35}_{17}\mathrm{Cl}\) and \(^{37}_{17}\mathrm{Cl}\);
+(b) \(^{14}_{6}\mathrm{C}\) and \(^{14}_{7}\mathrm{N}\); (c) \(^{39}_{19}\mathrm{K}\) and \(^{40}_{20}\mathrm{Ca}\);
+(d) \(\mathrm{S^{2-}}\) (\(Z = 16\)) and \(\mathrm{K^+}\) (\(Z = 19\)).
+
+\textbf{What to look for.} Which one of \(Z\), \(A\), \(A - Z\) or the electron count is the same for both.
+
+\textbf{Plan.} Tabulate all four numbers for each species and find the column that matches.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lccccl@{}}
+\toprule
+Pair & \(Z\) & \(A\) & \(A - Z\) & electrons & Family\\
+\midrule
+(a) & \(17,\ 17\) & \(35,\ 37\) & \(18,\ 20\) & \(17,\ 17\) & isotopes\\
+(b) & \(6,\ 7\) & \(14,\ 14\) & \(8,\ 7\) & \(6,\ 7\) & isobars\\
+(c) & \(19,\ 20\) & \(39,\ 40\) & \(20,\ 20\) & \(19,\ 20\) & isotones\\
+(d) & \(16,\ 19\) & & & \(18,\ 18\) & isoelectronic\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Check.} In each row exactly one quantity matches, so each pair belongs to one family. In (d) the mass
+numbers are not needed: \(16 + 2 = 18\) and \(19 - 1 = 18\), the same count as an argon atom.
+\end{exbox}
+
+\begin{misconception}
+Isoelectronic species are not alike in size or chemistry just because their electron counts match. In
+\(\mathrm{F^-}\), Ne, \(\mathrm{Na^+}\) and \(\mathrm{Mg^{2+}}\) the same ten electrons are held by \(9\), \(10\),
+\(11\) and \(12\) protons, so they are pulled in progressively tighter; the radii shrink along the series, as
+\chref{ch:periodic} shows.
+\end{misconception}
 
 \begin{beyondbox}{Isotopes at work}
 Isotopes date the past and treat disease. Living things take up radioactive \(^{14}\mathrm{C}\) while
@@ -191,23 +500,54 @@ hospitals, \(^{131}\mathrm{I}\) targets the thyroid, \(^{60}\mathrm{Co}\) irradi
 (same electrons, same reactions) and differs only in the unstable nucleus that makes it traceable.
 \end{beyondbox}
 
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item How many neutrons and electrons are there in \(^{56}_{26}\mathrm{Fe^{3+}}\)? (Neutrons \(56 - 26 = 30\);
+  electrons \(26 - 3 = 23\).)
+\item Why do \(^{12}\mathrm{C}\) and \(^{14}\mathrm{C}\) burn to carbon dioxide in exactly the same way? (Both
+  have \(Z = 6\), so six electrons; chemistry depends on the electrons, not the neutrons.)
+\item Are \(^{40}_{18}\mathrm{Ar}\) and \(^{40}_{19}\mathrm{K}\) isotopes, isobars or isotones? (Isobars: same
+  \(A\), different \(Z\).)
+\item Which of \(\mathrm{O^{2-}}\), \(\mathrm{Cl^-}\), \(\mathrm{Al^{3+}}\) is isoelectronic with Ne? (\(\mathrm{O^{2-}}\)
+  and \(\mathrm{Al^{3+}}\), with \(10\) electrons each; \(\mathrm{Cl^-}\) has \(18\).)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Early Atomic Models}\label{sec:atom-part-early-atomic-models}
 
 We know what an atom contains. The next question is how the pieces are arranged, and the first two answers
-were decided by a single experiment.
+were decided by a single experiment. Class~9 described both models and stated the result; here we follow the
+reasoning, because the way Rutherford turned three counts of flashes into a picture of the atom is the best
+example in the whole chapter of how a model is tested.
 
 \subsection{Thomson's model and Rutherford's experiment}\label{sec:atom-thomson-s-model}
 
 \textbf{Thomson's} ``plum-pudding'' model (1898) pictured the positive charge spread uniformly through a
 sphere the size of the atom, with the electrons embedded in it like plums in a pudding (left of
-Figure~\ref{fig:atom-two-models-rutherford}). It explained neutrality and made a clear prediction: because
+Figure~\ref{fig:atom-two-models-rutherford}). (A watermelon, with the seeds as electrons, is the analogy NCERT
+uses.) It was a sensible first guess: electrons were known to be tiny and light, no positive particle of
+comparable smallness had yet been found, and a uniform positive sphere with electrons in it is neutral and
+stable. It explained neutrality and made a clear prediction: because
 the positive charge is diffuse, nowhere in the atom is the electric field strong enough to deflect a fast,
 heavy charged particle by more than a fraction of a degree.
+
+The prediction follows in two steps. First, the electrons cannot deflect a heavy projectile much: a bowling ball
+rolling through a crowd of table-tennis balls scatters them and barely changes its own path. Second, the positive
+charge, spread thinly through the whole atom, pushes on a passing particle from all sides at once, so its pushes
+largely cancel; the net force is never large. Each atom can turn the projectile only a tiny amount, and even after
+passing through hundreds of atoms, with their small nudges partly cancelling, the projectile should leave the foil
+deviated by at most a degree or so.
 
 \textbf{Rutherford} (with Geiger and Marsden, 1909--1911) tested this by firing \(\alpha\)-particles
 (helium nuclei, \(\mathrm{He^{2+}}\), about 7000 times heavier than an electron and moving at about
 \(1.5\times10^{7}\ \mathrm{m\,s^{-1}}\)) at a gold foil only a few hundred atoms thick, and counting the flashes
-they made on a zinc sulphide screen around the foil. The observations (Figure~\ref{fig:atom-rutherford-s-scattering}):
+they made on a zinc sulphide screen around the foil. Each part of the set-up had a purpose. A radioactive source
+in a lead block with a narrow channel gave a thin, straight beam of \(\alpha\)-particles. Gold was chosen because
+it can be beaten into foil about \(100\ \mathrm{nm}\) thick, so that most particles meet only a few hundred atoms.
+The screen could be swung to any angle round the foil, and every \(\alpha\)-particle that struck it made a tiny
+flash of light, counted by eye through a microscope in a darkened room. The whole apparatus was evacuated,
+because \(\alpha\)-particles are stopped by a few centimetres of air. The observations
+(Figure~\ref{fig:atom-rutherford-s-scattering}):
 
 \begin{enumerate}
 \tightlist
@@ -231,8 +571,28 @@ do this, and an electron is far too light. Since so few are turned back, that co
 the \textbf{nuclear model} (right of Figure~\ref{fig:atom-two-models-rutherford}): all the positive charge and
 nearly all the mass sit in a minute central \textbf{nucleus}, of radius about \(10^{-15}\ \mathrm{m}\),
 inside an atom of radius about \(10^{-10}\ \mathrm{m}\); the electrons move around the nucleus in the
-surrounding space, held by electrostatic attraction. If the atom were a cricket stadium, the nucleus would be
-a pea at the centre spot.
+surrounding space, held by electrostatic attraction. If the atom were a cricket stadium \(150\ \mathrm{m}\)
+across, the nucleus would be a mustard seed, about \(1.5\ \mathrm{mm}\) across, at the centre spot.
+
+Why must the charge be concentrated to turn a particle back? The electric push between two charges grows rapidly
+as they approach (it goes as one over the square of the distance, Coulomb's law, met in Class~12 physics and used
+here without proof). Spread the gold atom's \(+79e\) through the whole atom and an \(\alpha\)-particle can never
+get close to all of it at once; pack it into a nucleus a hundred thousand times smaller and a particle aimed
+almost straight at it meets a push strong enough to stop it and send it back. The ratio of the two radii,
+\(10^{-10}/10^{-15} = 10^{5}\), makes the nucleus \(10^{15}\) times smaller than the atom in volume, which is why
+a direct hit is so rare. In short:
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\toprule
+Observation & Conclusion & Why\\
+\midrule
+most pass straight through & the atom is mostly empty space & nothing in their path pushes hard\\
+some bend through small angles & these passed near, not at, the concentrated charge & the push weakens quickly with distance, so a near miss gives a small bend\\
+about 1 in 20\,000 bounce back & the concentration is tiny and massive & only a near-direct hit on a heavy centre reverses it; such hits are rare\\
+\bottomrule
+\end{tabular}
+\end{center}
 
 \begin{figure}[htbp]
 \centering
@@ -240,20 +600,41 @@ a pea at the centre spot.
 \figcaption{fig:atom-two-models-rutherford}{The two models Rutherford's experiment decided between. Only a concentrated positive nucleus can turn an $\alpha$-particle straight back. (The nucleus is drawn far too large: at true scale it would be a speck about $10^{-5}$ of the atom's diameter.)}
 \end{figure}
 
-\begin{exbox}{How small is the nucleus?}\label{ex:atom-closest-approach}
-An \(\alpha\)-particle of kinetic energy \(5.0\ \mathrm{MeV}\) is aimed straight at a gold nucleus
-(\(Z = 79\)). How close can it get?
+\begin{misconception}
+The \(\alpha\)-particles that bounce back do not bounce off electrons. An \(\alpha\)-particle is about \(7300\)
+times heavier than an electron, so meeting one is like a cricket ball meeting a grain of sand: the electron is
+knocked aside and the ball flies on. Only something far heavier than the \(\alpha\)-particle, the gold nucleus,
+can turn it round.
+\end{misconception}
 
-The particle slows as it climbs the electrostatic hill and stops when all its kinetic energy has become
-potential energy, \(K = \dfrac{1}{4\pi\varepsilon_0}\dfrac{(2e)(79e)}{r_0}\). With
-\(\dfrac{e^2}{4\pi\varepsilon_0} = 1.44\ \mathrm{MeV\,fm}\) (\(1\ \mathrm{fm} = 10^{-15}\ \mathrm{m}\)),
+\begin{exbox}{How small is the nucleus?}\label{ex:atom-closest-approach}
+\textbf{Question.} An \(\alpha\)-particle of kinetic energy \(5.0\ \mathrm{MeV}\) is aimed straight at a gold
+nucleus (\(Z = 79\)). How close can it get?
+
+\textbf{What we know.} Kinetic energy \(K = 5.0\ \mathrm{MeV}\) (\(1\ \mathrm{MeV} = 10^{6}\ \mathrm{eV}\), and
+the electronvolt is a small energy unit, defined in Section~\ref{sec:atom-planck-s-quantum}); charges \(2e\) and \(79e\); the
+combination \(\dfrac{e^2}{4\pi\varepsilon_0} = 1.44\ \mathrm{MeV\,fm}\), where \(1\ \mathrm{fm} = 10^{-15}\ \mathrm{m}\)
+(the femtometre) and \(\varepsilon_0\) is a constant of electrostatics.
+
+\textbf{What we want.} The distance of closest approach \(r_0\).
+
+\textbf{Plan.} Energy conservation, as for a ball rolled up a hill (Class~9): the particle slows as it climbs the
+electrostatic hill and stops when all its kinetic energy has become potential energy. The potential energy of two
+charges a distance \(r\) apart is \(\dfrac{1}{4\pi\varepsilon_0}\dfrac{q_1q_2}{r}\) (stated without proof, from
+Class~12 physics).
+
+\textbf{Solve.} At the turning point \(K = \dfrac{1}{4\pi\varepsilon_0}\dfrac{(2e)(79e)}{r_0}\), so
 \[
 r_0 = \frac{2\times79\times1.44\ \mathrm{MeV\,fm}}{5.0\ \mathrm{MeV}} = 45.5\ \mathrm{fm}
 \approx 4.6\times10^{-14}\ \mathrm{m}.
 \]
-The particle turns back without touching the nucleus, so the gold nucleus is smaller than this: some
-\(3000\) times smaller than the gold atom (radius \(144\ \mathrm{pm}\)). This is the calculation that
-convinced Rutherford.
+The particle turns back without touching the nucleus, so the gold nucleus is smaller than this, and the gold
+atom (radius \(144\ \mathrm{pm}\)) is at least \(144\times10^{-12}/45.5\times10^{-15} \approx 3200\) times larger
+than the nucleus. This is the calculation that convinced Rutherford.
+
+\textbf{Check.} The MeV cancel and fm remain, a length. A faster particle (larger \(K\)) gets closer, as the
+formula says (\(r_0 \propto 1/K\)). Modern measurements put the radius of the gold nucleus near \(7\ \mathrm{fm}\),
+comfortably inside \(45.5\ \mathrm{fm}\).
 \end{exbox}
 
 \subsection{Why the nuclear atom needed something new}\label{sec:atom-rutherford-limits}
@@ -271,8 +652,36 @@ would change smoothly, so a glowing gas should emit a continuous rainbow. Instea
 lines of a few particular colours (Section~\ref{sec:atom-emission-absorption-spectra}).
 \end{itemize}
 
+Why is an orbiting electron accelerating when its speed need not change? Class~9 called uniform circular
+motion accelerated motion for exactly this reason: velocity has a direction, and in a circle the direction
+changes all the time. A satellite in a low orbit, brushing the top of the atmosphere, loses energy to air drag and
+spirals down; the electron would lose energy to the light it radiates and spiral down far faster. The model also
+had a third, quieter gap: it said nothing about how the electrons are arranged, so it could not explain the
+shells \(2, 8, 8\) of Class~9, the valency of an element, or why the elements repeat their properties along the
+periodic table.
+
+\begin{misconception}
+The nuclear model is not ``the planetary model'' in the sense that electrons follow planet-like paths. Rutherford
+proposed orbits as the natural guess, and their failure is the point of this subsection. What survives of his
+model is the nucleus: tiny, positive and heavy, with the electrons in the space around it. How the electrons
+occupy that space is the business of the rest of the chapter.
+\end{misconception}
+
 Neither failure can be fixed by adjusting the model, because both come from classical physics itself. The
 clue to what replaces it came from a different direction: the study of light.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item What would Thomson's model predict for the fraction of \(\alpha\)-particles turned back? (Essentially
+  none: a diffuse positive charge and light electrons can deflect a heavy, fast particle only slightly.)
+\item Which observation shows that the nucleus is tiny, and which that it is massive? (The rarity of back-scattering
+  shows it is tiny; the fact that it reverses an \(\alpha\)-particle without being knocked away shows it is massive.)
+\item By what factor does the closest approach change if the \(\alpha\)-particle's energy is doubled? (It halves,
+  since \(r_0 \propto 1/K\): \(22.8\ \mathrm{fm}\) at \(10\ \mathrm{MeV}\).)
+\item Why is the stability problem not solved by giving the electron a faster orbit? (Any orbit is accelerated
+  motion; classical physics says every accelerating charge radiates, whatever its speed.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Light: Waves and Particles}\label{sec:atom-part-light-waves-particles}
 
@@ -280,14 +689,24 @@ Atoms are too small to see, so almost everything we know about their interiors w
 \textbf{light} they absorb and emit: neon signs, sodium street lamps and firework colours are all atomic
 structure made visible. Before we can read those messages we need the language of light itself: first as a
 wave, the nineteenth-century picture, and then (the great surprise of this chapter) as a stream of particles.
+Class~10 treated light as rays that reflect and refract, and showed a prism spreading white light into the
+spectrum VIBGYOR; it did not say what light \emph{is}, or what makes red differ from violet. Class~9 described
+sound as a wave with a wavelength, a frequency and a speed. Those two pieces meet here.
 
 \subsection{Electromagnetic radiation and its wave quantities}\label{sec:atom-electromagnetic-radiation-wave}
 
+Why call light a wave at all? Because it does something only waves do. Shine light through two narrow slits close
+together and the screen beyond shows not two bright lines but a row of bright and dark bands (Young, 1801): where
+crest meets crest the waves add, and where crest meets trough they cancel. Particles fired through two slits could
+never cancel each other to make darkness. The same \emph{interference} colours a soap film or a film of oil on a
+wet road.
+
 Light is an \textbf{electromagnetic wave}: an electric field and a magnetic field, at right angles to each
 other and to the direction of travel, oscillating together and carrying energy through empty space
-(Maxwell, 1865). Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and \(\gamma\)-rays are
-all the same thing with different wavelengths, together making up the \textbf{electromagnetic spectrum}. A
-wave is described by:
+(Maxwell, 1865). Unlike sound, which needs air or another medium to travel through, light crosses the vacuum
+between the Sun and the Earth. Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and
+\(\gamma\)-rays are all the same thing with different wavelengths, together making up the
+\textbf{electromagnetic spectrum}. A wave is described by:
 
 \begin{itemize}
 \tightlist
@@ -300,6 +719,11 @@ energy, as we shall see;
 \item the \textbf{amplitude}, the height of a crest, which sets the intensity (brightness).
 \end{itemize}
 
+The time for one complete oscillation, the \textbf{period}, is \(1/\nu\): a wave of frequency
+\(5\times10^{14}\ \mathrm{Hz}\) oscillates once every \(2\times10^{-15}\ \mathrm{s}\). Chemists write the
+frequency of light with the Greek letter \(\nu\) (``nu''); physics books often use \(f\), as the Class~9 sound
+chapter did.
+
 All electromagnetic waves travel through a vacuum at the same speed \(c\) (in this chapter \(c\) is always the
 speed of light). In one second \(\nu\) crests go by, each \(\lambda\) apart, so the wave advances \(\nu\lambda\):
 
@@ -309,6 +733,11 @@ c = \nu\lambda, \qquad \bar\nu = \frac{1}{\lambda} = \frac{\nu}{c}, \qquad
 c = 3.0\times10^{8}\ \mathrm{m\,s^{-1}}
 \]
 \end{keybox}
+
+\inwords{Speed equals crests per second times the distance between crests, exactly the \(v = \nu\lambda\) of
+Class~9 sound. Because the speed of light is fixed, squeezing the crests closer together (shorter wavelength) means
+more of them pass each second (higher frequency). The wavenumber just counts how many wavelengths fit in one metre,
+or one centimetre.}
 
 Frequency and wavelength are therefore inversely related (Figure~\ref{fig:atom-wave-quantities-light}):
 high-frequency radiation (\(\gamma\)-rays, X-rays, ultraviolet) has short wavelengths; low-frequency
@@ -327,15 +756,76 @@ radiation (infrared, microwaves, radio) has long ones. Visible light is a thin b
 \figcaption{fig:atom-electromagnetic-spectrum-wavelength}{The electromagnetic spectrum (bands not to scale). Wavelength increases, and frequency and photon energy decrease, from $\gamma$-rays to radio waves; visible light, $400$--$700$\,nm, is only a thin band.}
 \end{figure}
 
-\begin{exbox}{Frequency and wavenumber of orange light}\label{ex:atom-wave-quantities}
-Find the frequency and wavenumber of light of wavelength \(600\ \mathrm{nm}\).
+Calculations with light involve very small lengths and very large frequencies, written in scientific notation and
+with the prefixes of \chref{ch:basic} (Sections~\ref{sec:basic-si-units-metric}
+and~\ref{sec:basic-scientific-notation-dimensional}). Two extra points come up again and again.
 
-\(\nu = c/\lambda = (3.0\times10^{8}\ \mathrm{m\,s^{-1}})/(600\times10^{-9}\ \mathrm{m})
+\begin{methodbox}{Maths toolkit: reciprocals and their units}
+\begin{enumerate}
+\tightlist
+\item \emph{Inverse proportion.} In \(c = \nu\lambda\) the product is fixed, so if \(\lambda\) is multiplied
+  by a number, \(\nu\) is divided by the same number: halve the wavelength, double the frequency.
+\item \emph{Convert to metres first.} \(1\ \mathrm{nm} = 10^{-9}\ \mathrm{m}\), \(1\ \mu\mathrm{m} =
+  10^{-6}\ \mathrm{m}\), \(1\ \mathrm{cm} = 10^{-2}\ \mathrm{m}\). Then \(c\) in \(\mathrm{m\,s^{-1}}\) gives
+  \(\nu\) in \(\mathrm{s^{-1}}\).
+\item \emph{Dividing by a power of ten flips its sign:} \(1/10^{-9} = 10^{9}\), so
+  \(1/(600\times10^{-9}\ \mathrm{m}) = (1/600)\times10^{9}\ \mathrm{m^{-1}}\).
+\item \emph{Reciprocal units convert the other way.} One metre holds \(100\) centimetres, so \(100\) waves
+  per metre is \(1\) wave per centimetre: \(1\ \mathrm{cm^{-1}} = 100\ \mathrm{m^{-1}}\). To go from
+  \(\mathrm{m^{-1}}\) to \(\mathrm{cm^{-1}}\), \emph{divide} by \(100\).
+\end{enumerate}
+\emph{Check} that the answer is the right size: visible light has \(\nu\) of a few times
+\(10^{14}\ \mathrm{Hz}\) and \(\bar\nu\) of roughly \(1.4\) to \(2.5\times10^{4}\ \mathrm{cm^{-1}}\).
+\end{methodbox}
+
+\begin{exbox}{Frequency and wavenumber of orange light}\label{ex:atom-wave-quantities}
+\textbf{Question.} Find the frequency and wavenumber of light of wavelength \(600\ \mathrm{nm}\).
+
+\textbf{What we know.} \(\lambda = 600\ \mathrm{nm} = 600\times10^{-9}\ \mathrm{m}\);
+\(c = 3.0\times10^{8}\ \mathrm{m\,s^{-1}}\).
+
+\textbf{What we want.} \(\nu\) in Hz and \(\bar\nu\) in \(\mathrm{m^{-1}}\) and \(\mathrm{cm^{-1}}\).
+
+\textbf{Plan.} \(\nu = c/\lambda\); \(\bar\nu = 1/\lambda\); divide by \(100\) for \(\mathrm{cm^{-1}}\).
+
+\textbf{Solve.} \(\nu = c/\lambda = (3.0\times10^{8}\ \mathrm{m\,s^{-1}})/(600\times10^{-9}\ \mathrm{m})
 = 5.0\times10^{14}\ \mathrm{Hz}\), and
 \(\bar\nu = 1/\lambda = 1/(600\times10^{-9}\ \mathrm{m}) = 1.67\times10^{6}\ \mathrm{m^{-1}}
 = 1.67\times10^{4}\ \mathrm{cm^{-1}}\). Convert nm to m before dividing; forgetting the \(10^{-9}\) is the
 commonest slip.
+
+\textbf{Check.} \(\nu\lambda = (5.0\times10^{14})(6.00\times10^{-7}) = 3.0\times10^{8}\ \mathrm{m\,s^{-1}}\), the
+speed of light; and \(1.67\times10^{4}\ \mathrm{cm^{-1}}\) lies in the visible range given in the toolkit.
 \end{exbox}
+
+\begin{exbox}{From radio waves to infrared}\label{ex:atom-radio-infrared}
+\textbf{Question.} (a) An FM radio station broadcasts at \(98.3\ \mathrm{MHz}\). What is its wavelength?
+(b) Ketones absorb infrared radiation strongly at \(1700\ \mathrm{cm^{-1}}\), a fact used to identify them in
+Volume~II. What are the wavelength and frequency of this radiation?
+
+\textbf{What we know.} (a) \(\nu = 98.3\times10^{6}\ \mathrm{Hz}\). (b) \(\bar\nu = 1700\ \mathrm{cm^{-1}}
+= 1.700\times10^{5}\ \mathrm{m^{-1}}\) (multiply by \(100\), since there are \(100\) times more waves in a metre
+than in a centimetre).
+
+\textbf{What we want.} (a) \(\lambda\). (b) \(\lambda\) and \(\nu\).
+
+\textbf{Plan.} (a) \(\lambda = c/\nu\). (b) \(\lambda = 1/\bar\nu\) and \(\nu = c\bar\nu\).
+
+\textbf{Solve.} (a) \(\lambda = (3.0\times10^{8})/(98.3\times10^{6}) = 3.05\ \mathrm{m}\), about the length of a
+car. (b) \(\lambda = 1/(1.700\times10^{5}\ \mathrm{m^{-1}}) = 5.88\times10^{-6}\ \mathrm{m} = 5.88\ \mu\mathrm{m}\);
+\(\nu = (3.0\times10^{8})(1.700\times10^{5}) = 5.1\times10^{13}\ \mathrm{Hz}\).
+
+\textbf{Check.} Radio wavelengths are metres and infrared wavelengths micrometres, as in
+Figure~\ref{fig:atom-electromagnetic-spectrum-wavelength}; and the infrared frequency is about ten times
+smaller than that of visible light, as its wavelength is about ten times longer.
+\end{exbox}
+
+\begin{misconception}
+Violet light does not travel faster than red light because it has a higher frequency. In a vacuum every colour,
+and every kind of electromagnetic radiation, travels at the same \(c\); a higher frequency is paid for with a
+shorter wavelength, not a higher speed. (In glass, light slows down, and slightly more for violet than for red;
+that small difference is what lets the Class~10 prism spread white light into colours.)
+\end{misconception}
 
 The wave picture explains diffraction and interference beautifully. But at the end of the nineteenth century
 three observations refused to fit it: the colour of hot objects, the photoelectric effect, and the line
@@ -349,12 +839,17 @@ falling on it and so emits the most a body at that temperature can) gives a spec
 temperature. Measuring the intensity at each wavelength gives the \textbf{black-body spectrum}
 (Figure~\ref{fig:atom-black-body-radiation}): it rises to a peak and then falls away at short wavelengths, and
 as the temperature rises the whole curve grows and its peak moves to shorter wavelength. That is why a
-heated poker goes from red to yellow to white.
+heated poker goes from red to yellow to white. A good practical black body is a small hole in the wall of a hot,
+closed furnace: light that enters the hole is almost never reflected back out, so the hole absorbs everything, and
+the light leaving it depends only on the temperature inside.
 
 Classical physics, which allowed a glowing body to emit energy in \emph{any} amount at \emph{any} frequency,
 predicted something quite different: an intensity that keeps climbing without limit towards the ultraviolet
 (the dashed curve). A body would pour out infinite energy at short wavelengths. This absurd prediction became
-known as the \textbf{ultraviolet catastrophe}.
+known as the \textbf{ultraviolet catastrophe}. The reason, in words: there are more and more ways for short waves
+to fit inside the hot body (just as more short pieces than long ones can be cut from one rope), and classical
+physics gives each way the same share of the heat energy. The shorter the wavelength, the more shares, and the
+total grows without end.
 
 \begin{figure}[htbp]
 \centering
@@ -372,6 +867,10 @@ E = h\nu = \frac{hc}{\lambda}, \qquad h = 6.626\times10^{-34}\ \mathrm{J\,s}
 \]
 \end{keybox}
 
+\inwords{Light of frequency \(\nu\) can be given out or taken in only in whole packets of size \(h\nu\). Higher
+frequency, bigger packet; shorter wavelength, bigger packet. The second form follows from the first by putting
+\(\nu = c/\lambda\).}
+
 Here \(h\) is \textbf{Planck's constant}. Why does this cure the catastrophe? A quantum of high-frequency
 light is a \emph{large} lump of energy. The thermal energy available to any one oscillator in a body at
 temperature \(T\) is only of order \(k_\mathrm{B}T\) (\(k_\mathrm{B}\) is Boltzmann's constant), so the body
@@ -380,31 +879,83 @@ the measured curves fall away. Planck's full formula, built on this idea, fits t
 temperature; we state it without derivation (it needs statistical physics), but the reason it works is the
 one just given.
 
-\begin{exbox}{The energy of a photon, and of a mole of photons}\label{ex:atom-photon-energy}
-Find the energy of one quantum of green light of wavelength \(500\ \mathrm{nm}\), and of one mole of such
-quanta.
+An analogy helps. Imagine a shop that sells only in whole packets, and the packet price rises with the
+frequency of the goods. A customer with a fixed budget (the thermal energy \(k_\mathrm{B}T\)) buys plenty of
+cheap low-frequency packets, a few middling ones and almost none of the expensive high-frequency ones; so the
+spending, plotted against frequency, rises, peaks and falls, just as the black-body curve does. Raise the budget
+(the temperature) and dearer packets come within reach, so the peak moves to higher frequency, that is, to
+shorter wavelength. The analogy breaks in one place: real oscillators do not choose; the chance that one holds a
+large quantum simply becomes very small.
 
-One quantum: \(E = \dfrac{hc}{\lambda} = \dfrac{(6.626\times10^{-34})(3.0\times10^{8})}{500\times10^{-9}}
+\begin{methodbox}{Maths toolkit: joules, electronvolts and the 1240 shortcut}
+The joule is far too large for one atom, so single quanta are often measured in \textbf{electronvolts}:
+\(1\ \mathrm{eV} = 1.602\times10^{-19}\ \mathrm{J}\), the energy an electron gains falling through one volt.
+\begin{enumerate}
+\tightlist
+\item J to eV: divide by \(1.602\times10^{-19}\). eV to J: multiply by it.
+\item One quantum to one mole of quanta: multiply by \(N_\mathrm{A} = 6.022\times10^{23}\ \mathrm{mol^{-1}}\)
+  (\chref{ch:basic}); divide by \(1000\) for \(\mathrm{kJ\,mol^{-1}}\).
+\item The shortcut: \(hc = (6.626\times10^{-34})(3.0\times10^{8})\ \mathrm{J\,m}\); dividing by
+  \(1.602\times10^{-19}\ \mathrm{J\,eV^{-1}}\) and by \(10^{-9}\ \mathrm{m\,nm^{-1}}\) gives
+  \(hc \approx 1240\ \mathrm{eV\,nm}\). So \(E(\mathrm{eV}) = 1240/\lambda(\mathrm{nm})\), and
+  \(\lambda(\mathrm{nm}) = 1240/E(\mathrm{eV})\).
+\end{enumerate}
+Visible photons carry \(1240/700 = 1.8\ \mathrm{eV}\) (red) to \(1240/400 = 3.1\ \mathrm{eV}\) (violet); an answer
+far outside this range for visible light signals a slip with a power of ten.
+\end{methodbox}
+
+\begin{exbox}{The energy of a photon, and of a mole of photons}\label{ex:atom-photon-energy}
+\textbf{Question.} Find the energy of one quantum of green light of wavelength \(500\ \mathrm{nm}\), and of one
+mole of such quanta.
+
+\textbf{What we know.} \(\lambda = 500\times10^{-9}\ \mathrm{m}\), \(h = 6.626\times10^{-34}\ \mathrm{J\,s}\),
+\(c = 3.0\times10^{8}\ \mathrm{m\,s^{-1}}\), \(N_\mathrm{A} = 6.022\times10^{23}\ \mathrm{mol^{-1}}\).
+
+\textbf{What we want.} \(E\) per quantum (J and eV) and per mole (\(\mathrm{kJ\,mol^{-1}}\)).
+
+\textbf{Plan.} \(E = hc/\lambda\); then multiply by \(N_\mathrm{A}\); then check with the 1240 shortcut.
+
+\textbf{Solve.} One quantum: \(E = \dfrac{hc}{\lambda} = \dfrac{(6.626\times10^{-34})(3.0\times10^{8})}{500\times10^{-9}}
 = 3.98\times10^{-19}\ \mathrm{J}\). One mole: multiply by \(N_\mathrm{A}\):
 \((3.98\times10^{-19})(6.022\times10^{23}) = 2.39\times10^{5}\ \mathrm{J\,mol^{-1}} = 239\ \mathrm{kJ\,mol^{-1}}\).
 That is comparable to the energy of a chemical bond, which is why visible and ultraviolet light can drive
 reactions (photosynthesis, the fading of dyes, the chlorination of methane in Volume~II).
 
-A useful shortcut: energies of single quanta are often quoted in electronvolts
-(\(1\ \mathrm{eV} = 1.602\times10^{-19}\ \mathrm{J}\), the energy an electron gains falling through one
-volt), and \(hc = 1240\ \mathrm{eV\,nm}\). Then \(E = 1240/500 = 2.48\ \mathrm{eV}\), the same answer.
+\textbf{Check.} With the electronvolt (\(1\ \mathrm{eV} = 1.602\times10^{-19}\ \mathrm{J}\)) and the shortcut
+\(hc = 1240\ \mathrm{eV\,nm}\) of the toolkit, \(E = 1240/500 = 2.48\ \mathrm{eV}\), the same answer, since
+\(2.48\times1.602\times10^{-19} = 3.97\times10^{-19}\ \mathrm{J}\); and \(2.48\ \mathrm{eV}\) lies between the
+red and violet limits of the toolkit.
 \end{exbox}
+
+\begin{misconception}
+A quantum is not a fixed amount of energy, the same for all light. Its size, \(h\nu\), depends on the
+frequency: a quantum of violet light carries almost twice the energy of a quantum of red light, and an X-ray
+quantum thousands of times more. Nor does ``quantised'' mean ``small'': it means ``in whole packets''.
+\end{misconception}
 
 \begin{ideabox}{Quantisation}
 At the atomic scale, energy comes in indivisible lumps, not a smooth continuum. Every later result in this
 chapter (line spectra, the Bohr model, orbitals) flows from this one break with classical physics.
 \end{ideabox}
 
+Planck himself regarded quantisation as a property of the way hot matter emits and absorbs, not of light: he
+still pictured the light, once emitted, as an ordinary continuous wave. Whether light itself comes in packets was
+decided by the next experiment.
+
 \subsection{The photoelectric effect}\label{sec:atom-photoelectric-effect}
 
 Planck had quantised only the exchange of energy between matter and light. Einstein went further, prompted by
 the \textbf{photoelectric effect}: when light shines on a clean metal surface in a vacuum, electrons are
-ejected. Four observations, all made with simple apparatus, defeat the wave picture:
+ejected. The apparatus is simple (Figure~\ref{fig:atom-photoelectric-apparatus}): a clean metal plate and a
+collecting electrode sealed in an evacuated tube (so that the electrons are not stopped by air), a window to let
+light in, a voltage that can be set in either direction, and an ammeter that counts the electrons reaching the
+collector as a current. Four observations, all made with this simple apparatus, defeat the wave picture:
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{atom_photoelectric_apparatus}
+\figcaption{fig:atom-photoelectric-apparatus}{The photoelectric experiment. Light falling on the metal plate ejects electrons, which cross the vacuum to the collector and register as a current on the ammeter. Making the collector negative and raising the voltage turns electrons back; the voltage that just stops the fastest ones, the stopping potential, measures their maximum kinetic energy.}
+\end{figure}
 
 \begin{enumerate}
 \tightlist
@@ -419,7 +970,46 @@ but no faster ones.
 
 On the wave picture, a brighter wave carries more energy, so it should eject faster electrons (contradicting
 3); dim light of any frequency should eventually build up enough energy to free an electron (contradicting 1
-and 2). \textbf{Einstein} (1905) explained all four at once by treating light itself as a stream of quanta,
+and 2). The wave picture is not wrong about energy: a wave does deliver energy in proportion to its intensity.
+The trouble is that it delivers it \emph{smoothly and spread out}, over the whole lit surface, like rain falling
+evenly on a field. Each electron would collect only the tiny share falling on its own small patch, filling up
+slowly like a cup in the rain, and would escape only when its cup was full. Set side by side:
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}@{}}
+\toprule
+Observation & Wave picture predicts & What is seen\\
+\midrule
+threshold & any frequency works if the light is bright or patient enough & nothing below \(\nu_0\), however bright\\
+delay & dim light needs time to fill an electron's ``cup'' & emission is instantaneous\\
+\(K_{\max}\) & rises with intensity & rises with frequency only\\
+current & rises with intensity & rises with intensity (the one agreement)\\
+\bottomrule
+\end{tabular}
+\end{center}
+How long would the ``cup'' take to fill? The next example puts in numbers.
+
+\begin{exbox}{How long would the wave picture make us wait?}\label{ex:atom-classical-delay}
+\textbf{Question.} Dim light of intensity \(1.0\times10^{-3}\ \mathrm{W\,m^{-2}}\) falls on sodium, whose work
+function (the energy needed to free one electron) is \(2.3\ \mathrm{eV}\). On the wave picture, an electron
+collects the energy falling on an area about the size of one atom, \(1.0\times10^{-19}\ \mathrm{m^2}\). How long
+must it wait to collect enough energy to escape?
+
+\textbf{What we know.} Intensity is power per unit area (\(1\ \mathrm{W} = 1\ \mathrm{J\,s^{-1}}\)); area;
+\(2.3\ \mathrm{eV} = 2.3\times1.602\times10^{-19} = 3.68\times10^{-19}\ \mathrm{J}\).
+
+\textbf{What we want.} The waiting time \(t\).
+
+\textbf{Plan.} Power collected \(=\) intensity \(\times\) area; time \(=\) energy needed \(\div\) power.
+
+\textbf{Solve.} Power \(= (1.0\times10^{-3})(1.0\times10^{-19}) = 1.0\times10^{-22}\ \mathrm{J\,s^{-1}}\);
+\(t = (3.68\times10^{-19})/(1.0\times10^{-22}) = 3.7\times10^{3}\ \mathrm{s}\), about an hour.
+
+\textbf{Check.} Experiments find electrons leaving within about \(10^{-9}\ \mathrm{s}\) of switching on, even in light
+this dim. The wave picture is wrong by a factor of more than a million million, not by a little.
+\end{exbox}
+
+\textbf{Einstein} (1905) explained all four at once by treating light itself as a stream of quanta,
 \textbf{photons}, each carrying energy \(h\nu\). An electron absorbs one whole photon or none. To escape it must
 be given at least the \textbf{work function} \(\phi\), the minimum energy binding an electron to that metal's
 surface; any excess becomes kinetic energy:
@@ -430,13 +1020,24 @@ h\nu = \phi + K_{\max}, \qquad K_{\max} = \tfrac12 m_\mathrm{e}v_{\max}^2, \qqua
 \]
 \end{keybox}
 
+\inwords{Each photon is a coin worth \(h\nu\). An electron can spend exactly one coin. Leaving the metal costs
+\(\phi\); whatever is left over is the electron's kinetic energy. A coin worth less than \(\phi\) buys nothing,
+however many such coins arrive.}
+
 Here \(m_\mathrm{e}\) is the electron's mass and \(v_{\max}\) the speed of the fastest ejected electrons
 (electrons from deeper inside the metal lose some energy on the way out). The threshold frequency \(\nu_0\) is
 the frequency whose photon just pays the work function, and \(\lambda_0\) is the corresponding threshold
 wavelength. Now each observation follows. Below \(\nu_0\) no single photon has enough energy and, because an
 electron cannot add up photons, \emph{no} number of them helps (1). One photon frees one electron at once
 (2). \(K_{\max} = h\nu - \phi\) depends on \(\nu\) only (3). More intensity means more photons per second, so
-more electrons, each with the same \(K_{\max}\) (4).
+more electrons, each with the same \(K_{\max}\) (4). In the rain analogy, the energy now falls as hailstones, not
+drizzle: an electron struck by a big enough hailstone is knocked out at once, and one struck only by small ones
+never is.
+
+The threshold \emph{wavelength} works the other way round from the threshold frequency: since \(\phi = hc/\lambda_0\),
+light \emph{shorter} than \(\lambda_0\) ejects electrons and longer light does not. For sodium,
+\(\lambda_0 = 1240/2.3 = 539\ \mathrm{nm}\): green, blue and violet light eject electrons from sodium, but yellow and
+red light do not.
 
 \(K_{\max}\) is measured by making the collector negative and raising the retarding voltage until even the
 fastest electrons are turned back; this \textbf{stopping potential} \(V_0\) satisfies \(eV_0 = K_{\max}\).
@@ -445,6 +1046,10 @@ the theory was tested (Millikan, 1916): zero below \(\nu_0\), then rising linear
 (Figure~\ref{fig:atom-photoelectric-effect-graph}). Every metal gives the \emph{same} slope, because \(h\)
 belongs to light, not to the metal; only the intercept, set by the work function, changes. Millikan's slope
 agreed with Planck's \(h\) from black-body radiation, two utterly different experiments giving one constant.
+In the language of Class~10 coordinate geometry, \(K_{\max} = h\nu - \phi\) is the straight line \(y = mx + c\)
+with \(y = K_{\max}\), \(x = \nu\), slope \(m = h\) and intercept \(c = -\phi\); it crosses the \(\nu\)-axis
+(\(K_{\max} = 0\)) at \(\nu = \phi/h = \nu_0\). The stopping potential in volts equals \(K_{\max}\) in
+electronvolts, which is why the electronvolt is so convenient here.
 
 \begin{figure}[htbp]
 \centering
@@ -453,13 +1058,48 @@ agreed with Planck's \(h\) from black-body radiation, two utterly different expe
 \end{figure}
 
 \begin{exbox}{Kinetic energy and speed of photoelectrons}\label{ex:atom-photoelectric}
-The threshold frequency of a metal is \(7.0\times10^{14}\ \mathrm{s^{-1}}\). Find the maximum kinetic energy
-and speed of the electrons ejected by radiation of frequency \(1.0\times10^{15}\ \mathrm{s^{-1}}\).
+\textbf{Question.} The threshold frequency of a metal is \(7.0\times10^{14}\ \mathrm{s^{-1}}\). Find the maximum
+kinetic energy and speed of the electrons ejected by radiation of frequency \(1.0\times10^{15}\ \mathrm{s^{-1}}\).
 
-\(K_{\max} = h(\nu - \nu_0) = (6.626\times10^{-34})(1.0\times10^{15} - 7.0\times10^{14})
+\textbf{What we know.} \(\nu_0 = 7.0\times10^{14}\ \mathrm{s^{-1}}\), \(\nu = 1.0\times10^{15}\ \mathrm{s^{-1}}\),
+\(h\), \(m_\mathrm{e} = 9.11\times10^{-31}\ \mathrm{kg}\).
+
+\textbf{What we want.} \(K_{\max}\), \(v_{\max}\) and the stopping potential.
+
+\textbf{Plan.} Since \(\phi = h\nu_0\), \(K_{\max} = h\nu - h\nu_0 = h(\nu - \nu_0)\); then rearrange
+\(K_{\max} = \tfrac12 m_\mathrm{e}v_{\max}^2\) for \(v_{\max}\): multiply by \(2\), divide by \(m_\mathrm{e}\), take
+the square root.
+
+\textbf{Solve.} \(K_{\max} = h(\nu - \nu_0) = (6.626\times10^{-34})(1.0\times10^{15} - 7.0\times10^{14})
 = 1.99\times10^{-19}\ \mathrm{J}\) (\(1.24\ \mathrm{eV}\)). Then
 \(v_{\max} = \sqrt{2K_{\max}/m_\mathrm{e}} = \sqrt{2(1.99\times10^{-19})/(9.11\times10^{-31})}
 = 6.6\times10^{5}\ \mathrm{m\,s^{-1}}\). The stopping potential would be \(1.24\ \mathrm{V}\).
+
+\textbf{Check.} Units under the root are \(\mathrm{J\,kg^{-1}} = \mathrm{m^2\,s^{-2}}\), so the root is a speed.
+Subtract the frequencies before multiplying by \(h\): \(1.0\times10^{15} - 7.0\times10^{14} = 3.0\times10^{14}\),
+not \(0.3\). The speed is about \(0.2\%\) of the speed of light, so the non-relativistic \(\tfrac12mv^2\) is safe.
+\end{exbox}
+
+\begin{exbox}{Planck's constant from two stopping potentials}\label{ex:atom-two-point-h}
+\textbf{Question.} Light of frequency \(7.5\times10^{14}\ \mathrm{Hz}\) gives a stopping potential of
+\(0.80\ \mathrm{V}\) on a metal; light of \(1.0\times10^{15}\ \mathrm{Hz}\) gives \(1.84\ \mathrm{V}\). Find \(h\),
+the work function and the threshold frequency.
+
+\textbf{What we know.} Two points on the line \(eV_0 = h\nu - \phi\).
+
+\textbf{What we want.} The slope (\(h\)), the intercept (\(-\phi\)) and the crossing point (\(\nu_0\)).
+
+\textbf{Plan.} Work in eV, so that \(K_{\max}\) is \(0.80\) and \(1.84\ \mathrm{eV}\). Slope \(= \Delta K/\Delta\nu\);
+then \(\phi = h\nu - K_{\max}\) from either point; then \(\nu_0 = \phi/h\).
+
+\textbf{Solve.} Slope \(= (1.84 - 0.80)/(1.0\times10^{15} - 7.5\times10^{14}) = 1.04/2.5\times10^{14}
+= 4.16\times10^{-15}\ \mathrm{eV\,s}\). In joules, \(h = 4.16\times10^{-15}\times1.602\times10^{-19}
+= 6.66\times10^{-34}\ \mathrm{J\,s}\). From the first point, \(\phi = (4.16\times10^{-15})(7.5\times10^{14}) - 0.80
+= 3.12 - 0.80 = 2.32\ \mathrm{eV}\), and \(\nu_0 = 2.32/4.16\times10^{-15} = 5.6\times10^{14}\ \mathrm{Hz}\).
+
+\textbf{Check.} The second point gives the same work function: \(4.16 - 1.84 = 2.32\ \mathrm{eV}\). The value of
+\(h\) is within \(0.6\%\) of \(6.626\times10^{-34}\ \mathrm{J\,s}\), as good as two voltmeter readings to two
+decimal places allow; and \(2.3\ \mathrm{eV}\) is the work function of sodium, so this is very likely a sodium plate.
 \end{exbox}
 
 \begin{misconception}
@@ -467,6 +1107,11 @@ and speed of the electrons ejected by radiation of frequency \(1.0\times10^{15}\
 the energy of each photon is \(h\nu\). Doubling the intensity doubles the photocurrent and leaves
 \(K_{\max}\) and the stopping potential unchanged; only raising the frequency raises \(K_{\max}\).
 \end{misconception}
+
+Einstein's equation has limits worth knowing. It gives the \emph{maximum} kinetic energy only; most electrons
+leave with less. Very intense laser light can occasionally let an electron absorb two photons at once, a rare
+exception that does not occur with ordinary lamps. And the photon picture does not replace the wave picture: it
+explains how light exchanges energy, while interference still needs waves.
 
 \begin{remarkbox}{Wave or particle?}
 Light is not ``really'' a wave that sometimes pretends to be a particle, nor the reverse. It shows wave
@@ -483,6 +1128,20 @@ camera and phone (each pixel counts photoelectrons), automatic doors, and the ph
 single photons in medical scanners. Einstein received the Nobel Prize for \emph{this}, not for relativity.
 \end{beyondbox}
 
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item What is the wavelength of radiation of frequency \(1.5\times10^{15}\ \mathrm{Hz}\), and in which region does
+  it lie? (\(\lambda = 3.0\times10^{8}/1.5\times10^{15} = 2.0\times10^{-7}\ \mathrm{m} = 200\ \mathrm{nm}\), ultraviolet.)
+\item How does the energy of a photon of \(400\ \mathrm{nm}\) compare with one of \(800\ \mathrm{nm}\)? (Twice as
+  large, since \(E = hc/\lambda\): \(3.1\ \mathrm{eV}\) against \(1.55\ \mathrm{eV}\).)
+\item A metal has work function \(3.1\ \mathrm{eV}\). Will red light of \(700\ \mathrm{nm}\) eject electrons if it is
+  made very bright? (No: each photon carries only \(1240/700 = 1.8\ \mathrm{eV}\), less than \(\phi\), and photons
+  do not add.)
+\item On the graph of \(K_{\max}\) against \(\nu\), what is the slope, and what changes from one metal to another?
+  (The slope is \(h\) for every metal; only the intercept \(-\phi\), and so \(\nu_0\), changes.)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Atomic Spectra and the Bohr Model}\label{sec:atom-part-atomic-spectra-bohr}
 
 Armed with the photon, we can now decode the light atoms emit, and return to the crisis left by Rutherford's
@@ -491,24 +1150,55 @@ unique to each element: the same fingerprint that lets astronomers identify hydr
 light-years away and lets a forensic laboratory identify a metal from its flame colour. Explaining that
 barcode is what forced the first quantum model of the atom.
 
+You met Bohr's model in Class~9 as a picture: electrons in shells K, L, M, N, each shell with a fixed energy,
+filled \(2, 8, 8\) for the first twenty elements. Class~9 stated the shells; it did not say why an electron
+should be confined to them, how big they are, or what their energies are, and it could not, because the reasons
+lie in the light atoms give out. This section supplies them. We start from the observation (the line spectrum),
+read off what it says about the atom's energies, then follow Bohr as he turns that reading into a model and
+calculates the shells from scratch.
+
 \subsection{Emission and absorption spectra; the Rydberg equation}\label{sec:atom-emission-absorption-spectra}
+
+Class~10 showed you that a glass prism spreads white light into the colours of the rainbow, because each colour
+(each wavelength) is bent by a slightly different amount. That makes a prism, or its modern cousin the
+diffraction grating, a wavelength-sorting machine: it lays light out so that each wavelength lands in its own
+place. Point it at different sources and you learn what wavelengths each one contains.
 
 Pass white light through a prism and it spreads into a \textbf{continuous spectrum}, every colour merging into
 the next. Pass the light from a hydrogen discharge tube (or a flame coloured by a sodium salt) through the same
 prism and you see instead a few bright lines on a dark background: an \textbf{emission spectrum}, or
-\textbf{line spectrum}. Shine white light through cool hydrogen gas and the continuous spectrum comes out with
-dark lines at exactly the same wavelengths: an \textbf{absorption spectrum}
+\textbf{line spectrum}. Shine white light through hydrogen gas and the continuous spectrum comes out with dark
+lines at wavelengths that coincide with emission lines: an \textbf{absorption spectrum}
 (Figure~\ref{fig:atom-visible-balmer-lines}). An atom emits and absorbs only certain wavelengths, the same ones
-in both directions, and each element has its own set.
+in both directions, and each element has its own set. (Which absorption lines appear depends on which levels the
+atoms start in, a point we return to once we have the energy-level picture.)
 
 \begin{figure}[htbp]
 \centering
 \figinput{atom_visible_balmer_lines}
-\figcaption{fig:atom-visible-balmer-lines}{The visible (Balmer) lines of hydrogen, drawn at their true wavelengths. Hot hydrogen emits only these four colours; cold hydrogen in front of a white source absorbs exactly the same wavelengths. The lines at 656, 486, 434 and 410 nm are the transitions $n_2 = 3, 4, 5, 6 \to n_1 = 2$.}
+\figcaption{fig:atom-visible-balmer-lines}{The visible (Balmer) lines of hydrogen, drawn at their true wavelengths. Hot hydrogen emits only these four colours; hydrogen gas in front of a white source absorbs exactly the same wavelengths (in the visible, only when the gas is hot enough for some atoms to sit in $n = 2$, as in the atmosphere of a star). The lines at 656, 486, 434 and 410 nm are the transitions $n_2 = 3, 4, 5, 6 \to n_1 = 2$.}
 \end{figure}
 
+\textbf{What a sharp line tells us.} Put this together with the photon of Section~\ref{sec:atom-planck-s-quantum}.
+Light of one wavelength \(\lambda\) is a stream of photons all carrying the same energy, \(E = hc/\lambda\). A
+sharp line at one wavelength therefore means that every photon in it has \emph{exactly} the same energy. Each
+photon is emitted by one atom, and energy is conserved, so the atom that emitted it must have dropped by exactly
+that energy. If the atom could hold any energy at all, it could drop by any amount and the light would be a
+smear of every wavelength. A handful of sharp lines means the atom can drop only by a handful of particular
+amounts, and the simplest reason is that the atom itself can exist only at particular energies. The barcode is a
+direct photograph of the atom's allowed energies; the rest of this section learns to read it.
+
+\begin{misconception}
+``Hydrogen shows many lines, so a hydrogen atom must have many electrons.'' A hydrogen atom has one electron. A
+glowing tube holds some \(10^{18}\) atoms, and at any instant different atoms are making different jumps; each
+line is one kind of jump, made by a great many atoms at once. One atom emits one photon per jump.
+\end{misconception}
+
 Hydrogen's lines fall into series, and in 1885--1890 Balmer and Rydberg found that every one of their
-wavenumbers fits a single empirical formula, the \textbf{Rydberg equation}:
+wavenumbers fits a single empirical formula, the \textbf{Rydberg equation}. (Recall from
+Section~\ref{sec:atom-electromagnetic-radiation-wave} that the \textbf{wavenumber} \(\bar\nu = 1/\lambda\) is the
+number of waves per metre; it is proportional to the photon's energy, \(E = hc\bar\nu\), which is why
+spectroscopists prefer it to the wavelength.)
 
 \begin{keybox}{The Rydberg equation (hydrogen)}
 \[
@@ -518,9 +1208,17 @@ R_\mathrm{H} = 1.097\times10^{7}\ \mathrm{m^{-1}} = 109\,700\ \mathrm{cm^{-1}},
 where \(n_1\) and \(n_2\) are whole numbers with \(n_2 > n_1\).
 \end{keybox}
 
+\inwords{Pick two whole numbers, the smaller \(n_1\) and the larger \(n_2\). Take \(1/n_1^2\), subtract
+\(1/n_2^2\), and multiply by the Rydberg constant: the result is the number of waves per metre of one of
+hydrogen's lines. Every line of hydrogen is some pair of whole numbers.}
+
 \(R_\mathrm{H}\) is the \textbf{Rydberg constant} (always with the subscript, never a bare \(R\), which is the
 gas constant). The formula fits hundreds of lines to better than one part in a thousand, yet in 1890 nobody
 knew why. The discreteness of the lines was the great puzzle: why should an atom emit only certain energies?
+Notice what the formula is already hinting. The wavenumber is a \emph{difference} of two terms, each of the form
+\(R_\mathrm{H}/n^2\). Since \(hc\bar\nu\) is a photon energy, the photon's energy is a difference of two
+quantities \(hcR_\mathrm{H}/n^2\), as if the atom had a ladder of energies proportional to \(-1/n^2\) and each
+line were a step down that ladder. Bohr's model will make that hint exact.
 
 \begin{beyondbox}{Reading starlight}
 Because each element's line pattern is a unique barcode, spectra are chemistry's fingerprint kit. A forensic
@@ -543,7 +1241,9 @@ term \(1/n_1^2\) first is exactly what keeps the wavenumber positive in either c
 The lower level \(n_1\) is \emph{fixed} by the spectral \textbf{series}, while \(n_2\) ranges over every higher
 level feeding into it (Table~\ref{tab:atom-series}). The first line of a series (\(n_2 = n_1 + 1\)) has the
 smallest wavenumber and so the longest wavelength; as \(n_2 \to \infty\) the lines crowd together towards the
-\textbf{series limit}, the shortest wavelength, \(\lambda = n_1^2/R_\mathrm{H}\).
+\textbf{series limit}, the shortest wavelength, \(\lambda = n_1^2/R_\mathrm{H}\). (As \(n_2\) grows,
+\(1/n_2^2\) shrinks towards zero: \(1/100\), \(1/10\,000\), \dots, so the bracket creeps up towards \(1/n_1^2\)
+and never passes it. Successive lines therefore differ less and less, which is the crowding.)
 
 \begin{tablebox}{The spectral series of hydrogen}
 \centering
@@ -561,24 +1261,90 @@ smallest wavenumber and so the longest wavelength; as \(n_2 \to \infty\) the lin
 
 For a hydrogen-like ion of nuclear charge \(Z\) (one electron only, such as \(\mathrm{He^+}\) or
 \(\mathrm{Li^{2+}}\)), the whole bracket is multiplied by \(Z^2\), because, as Section~\ref{sec:atom-energy-radius-hydrogen}
-shows, every energy level scales as \(Z^2\).
+shows, every energy level scales as \(Z^2\):
+\[
+\bar\nu = R_\mathrm{H}\,Z^2\left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right).
+\]
+
+Every Rydberg calculation is fraction arithmetic followed by a reciprocal, and the marks are lost in the
+arithmetic, not the physics. It is worth setting out once.
+
+\begin{methodbox}{Maths toolkit: the Rydberg bracket and the reciprocal}
+\begin{enumerate}
+\tightlist
+\item Square first: \(n_1 = 2\), \(n_2 = 3\) give \(\tfrac14\) and \(\tfrac19\).
+\item Subtract over a common denominator, the product of the two squares (or their lowest common multiple):
+  \(\tfrac14 - \tfrac19 = \tfrac{9}{36} - \tfrac{4}{36} = \tfrac{5}{36}\). In general
+  \(\dfrac{1}{n_1^2} - \dfrac{1}{n_2^2} = \dfrac{n_2^2 - n_1^2}{n_1^2\,n_2^2}\).
+\item Multiply by \(R_\mathrm{H}\) (times \(Z^2\) for an ion) to get \(\bar\nu\) in \(\mathrm{m^{-1}}\).
+\item Turn it upside down for the wavelength: \(\lambda = 1/\bar\nu\). With the fraction kept,
+  \(\lambda = \dfrac{n_1^2 n_2^2}{R_\mathrm{H}(n_2^2 - n_1^2)}\), which avoids rounding in the middle.
+\item Convert: \(1\ \mathrm{nm} = 10^{-9}\ \mathrm{m}\), so metres times \(10^{9}\) gives nanometres.
+\item Check the region: \(91\)--\(122\ \mathrm{nm}\) is Lyman (ultraviolet); \(365\)--\(656\ \mathrm{nm}\) is
+  Balmer (visible, \(400\)--\(700\ \mathrm{nm}\) for the eye, plus some near ultraviolet); beyond
+  \(820\ \mathrm{nm}\) is infrared.
+\end{enumerate}
+\end{methodbox}
 
 \begin{exbox}{One line, start to finish}\label{ex:atom-balmer-alpha}
 Find the wavelength of the first line of the Balmer series, where the electron falls from \(n_2 = 3\) to
 \(n_1 = 2\).
+
+\textbf{What we know.} \(n_1 = 2\), \(n_2 = 3\), \(R_\mathrm{H} = 1.097\times10^{7}\ \mathrm{m^{-1}}\), \(Z = 1\).
+
+\textbf{What we want.} \(\lambda\) in nanometres.
+
+\textbf{Plan.} Bracket, then multiply by \(R_\mathrm{H}\), then take the reciprocal (toolkit above).
+
+\textbf{Solve.}
 \[
 \frac{1}{\lambda} = R_\mathrm{H}\left(\frac{1}{2^2} - \frac{1}{3^2}\right) = (1.097\times10^{7}\ \mathrm{m^{-1}})\left(\frac{5}{36}\right) = 1.524\times10^{6}\ \mathrm{m^{-1}},
 \]
 so \(\lambda = 6.56\times10^{-7}\ \mathrm{m} = 656\ \mathrm{nm}\): the red H\(\alpha\) line that gives glowing
 hydrogen its characteristic colour.
+
+\textbf{Check.} Table~\ref{tab:atom-series} lists \(656.3\ \mathrm{nm}\) as the first Balmer line, and
+\(656\ \mathrm{nm}\) is red, inside the visible range, as a Balmer line should be.
 \end{exbox}
+
+\begin{exbox}{The series limit}\label{ex:atom-series-limit}
+Find the shortest wavelength in the Lyman series of hydrogen and the first line of the Lyman series of
+\(\mathrm{He^+}\).
+
+\textbf{What we know.} Lyman means \(n_1 = 1\); the shortest wavelength is the largest gap, \(n_2 \to \infty\).
+For \(\mathrm{He^+}\), \(Z = 2\).
+
+\textbf{What we want.} Two wavelengths.
+
+\textbf{Plan.} At the limit \(1/n_2^2 \to 0\), so \(\bar\nu = R_\mathrm{H}/n_1^2\). For the ion, multiply the
+bracket by \(Z^2\).
+
+\textbf{Solve.} Hydrogen: \(\bar\nu = R_\mathrm{H}(1 - 0) = 1.097\times10^{7}\ \mathrm{m^{-1}}\), so
+\(\lambda = 1/(1.097\times10^{7}) = 9.12\times10^{-8}\ \mathrm{m} = 91.2\ \mathrm{nm}\).
+\(\mathrm{He^+}\), \(2 \to 1\): \(\bar\nu = R_\mathrm{H}\times 4\times\left(1 - \tfrac14\right) = 3R_\mathrm{H}
+= 3.291\times10^{7}\ \mathrm{m^{-1}}\), so \(\lambda = 30.4\ \mathrm{nm}\).
+
+\textbf{Check.} \(91.2\ \mathrm{nm}\) matches Table~\ref{tab:atom-series}. The \(\mathrm{He^+}\) line is
+exactly a quarter of hydrogen's first Lyman line (\(121.5/4 = 30.4\)), as \(Z^2 = 4\) requires: the same jump,
+four times the energy, a quarter of the wavelength.
+\end{exbox}
+
+The Rydberg equation describes the barcode perfectly but explains nothing. The next step is to build an atom
+that \emph{produces} it.
 
 \subsection{Bohr's postulates}\label{sec:atom-bohr-s-postulates}
 
 Rutherford's atom faced two crises at once (Section~\ref{sec:atom-rutherford-limits}): classically, the orbiting
 electron should spiral into the nucleus within a fraction of a second, and there was no reason for atoms to
 emit only sharp spectral lines rather than a continuous smear. \textbf{Bohr} (1913) resolved both with three
-bold postulates, each aimed squarely at one failure:
+bold postulates, each aimed squarely at one failure.
+
+One quantity in them needs a word first. A body moving in a circle has \textbf{angular momentum}, the
+circular-motion version of the momentum \(p = mv\) you met in Class~9. For a mass \(m\) moving at speed \(v\) on
+a circle of radius \(r\), the angular momentum is \(L = mvr\): it is large for a heavy, fast body far from the
+centre, and it measures how hard the circling motion is to stop. Its unit is \(\mathrm{kg\,m^2\,s^{-1}}\),
+which is the same as \(\mathrm{J\,s}\), the unit of Planck's constant \(h\). That match is the first hint that
+\(h\) might set a natural size for angular momentum, and Bohr took the hint.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
@@ -605,6 +1371,23 @@ bold postulates, each aimed squarely at one failure:
   (Section~\ref{sec:atom-planck-s-quantum}) to the spectra (Section~\ref{sec:atom-emission-absorption-spectra}).
 \end{enumerate}
 
+\inwords{The electron may circle only on special orbits where it does not radiate; those orbits are the ones
+whose angular momentum is \(1, 2, 3, \dots\) times \(h/2\pi\); and light comes out (or goes in) only when the
+electron hops between two such orbits, one photon per hop, carrying exactly the energy difference.}
+
+Notice the mixture. Postulate~1 keeps the classical picture of a particle on a circle but switches off the
+radiation that classical physics demands. Postulate~2 is a pure quantum rule with no classical reason behind
+it. Postulate~3 is Planck and Einstein's photon. Bohr did not claim to understand why nature should behave so;
+his claim was that if it does, the spectrum of hydrogen follows. That is a fair way to do science, provided one
+checks the consequences, and the next subsection does.
+
+\begin{misconception}
+``In a quantum jump the electron travels across the gap between orbits.'' The model says nothing about the
+journey: the electron is in one stationary state and then in the other, and the photon carries away the
+difference. There is no in-between orbit and no in-between energy, which is exactly why the light has one sharp
+wavelength.
+\end{misconception}
+
 Together the three convert Rutherford's unstable atom into a stable one with a discrete ladder of energies,
 and, as the next section shows, that ladder can be calculated.
 
@@ -612,36 +1395,99 @@ and, as the next section shows, that ladder can be calculated.
 
 Bohr's postulates are not just a description; they are a calculating machine. Two conditions pin the orbit
 down completely: a \textbf{classical} one (the electrostatic attraction provides the centripetal force for a
-circular orbit) and a \textbf{quantum} one (postulate 2). The derivation uses only Class~11 physics.
+circular orbit) and a \textbf{quantum} one (postulate 2). The derivation uses four pieces of physics, two of
+which Class~10 did not cover. Here they are, briefly and with the reason for each.
+
+\begin{methodbox}{Physics toolkit: circular motion, Coulomb's law and energy}
+\begin{enumerate}
+\tightlist
+\item \emph{Circular motion needs a force towards the centre.} A body moving at steady speed \(v\) on a circle
+  of radius \(r\) is not moving in a straight line, so by Newton's first law (Class~9) some force must be
+  turning it. The force needed points to the centre and has size \(F = mv^2/r\), the \textbf{centripetal
+  force} (stated without proof; it is derived in Class~11 physics). A stone whirled on a string is an example:
+  the string's tension is the centripetal force, and if the string breaks the stone flies off in a straight
+  line. Faster, or a tighter circle, needs a stronger pull.
+\item \emph{Coulomb's law.} Two point charges \(q_1\) and \(q_2\) a distance \(r\) apart push or pull on each
+  other with a force \(F = k\,q_1q_2/r^2\), where \(k = 1/4\pi\varepsilon_0 = 8.99\times10^{9}\ \mathrm{N\,m^2\,C^{-2}}\).
+  Unlike charges attract. The force falls as \(1/r^2\): twice as far, a quarter of the pull (the same rule as
+  gravity). For a nucleus \(+Ze\) and an electron \(-e\), the attraction has size \(kZe^2/r^2\).
+\item \emph{Kinetic energy} is \(K = \tfrac12mv^2\) (Class~9), always positive.
+\item \emph{Electrostatic potential energy.} For the nucleus--electron pair at distance \(r\),
+  \(U = -kZe^2/r\) (stated without proof). The minus sign comes from a choice: we set \(U = 0\) when the two are
+  infinitely far apart. Because they attract, pulling them apart takes work, so at any finite distance they
+  have \emph{less} energy than when separated, that is, negative energy. Think of a ball at the bottom of a well
+  with ground level as zero: its height is negative, and the deeper it sits the more work it takes to lift it
+  out. The closer the electron, the deeper it sits in the nucleus's well.
+\end{enumerate}
+Units: with \(k\) in \(\mathrm{N\,m^2\,C^{-2}}\), \(e\) in coulombs and \(r\) in metres, forces come out in
+newtons and energies in joules.
+\end{methodbox}
+
+Figure~\ref{fig:atom-bohr-force-diagram} puts the two conditions on one picture: the electron's velocity points
+along the circle, and the Coulomb pull points to the nucleus, bending the path into the circle.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{atom_bohr_force_diagram}
+\figcaption{fig:atom-bohr-force-diagram}{The two conditions of Bohr's derivation. The electron's velocity $v$ is along the circle; the Coulomb attraction $kZe^2/r^2$ points at the nucleus and supplies exactly the centripetal force $m_\mathrm{e}v^2/r$. The classical condition links $v$ and $r$; the quantum condition picks the allowed pairs.}
+\end{figure}
 
 \begin{derivbox}{Bohr radius, speed and energy}
 Take a nucleus of charge \(+Ze\) and one electron of charge \(-e\) and mass \(m_\mathrm{e}\) moving at speed
 \(v\) in a circle of radius \(r\). Write \(k = 1/4\pi\varepsilon_0 = 8.99\times10^{9}\ \mathrm{N\,m^2\,C^{-2}}\)
 for the Coulomb constant.
 
-\emph{Classical condition.} The Coulomb attraction supplies the centripetal force:
+\emph{Step 1: classical condition.} The Coulomb attraction is the only force on the electron, so it must be the
+centripetal force (toolkit, items 1 and 2):
 \[
-\frac{kZe^2}{r^2} = \frac{m_\mathrm{e}v^2}{r} \quad\Longrightarrow\quad m_\mathrm{e}v^2 = \frac{kZe^2}{r}. \tag{i}
+\frac{kZe^2}{r^2} = \frac{m_\mathrm{e}v^2}{r}.
 \]
-\emph{Quantum condition.} \(m_\mathrm{e}vr = nh/2\pi\), so \(v = \dfrac{nh}{2\pi m_\mathrm{e} r}\). \hfill(ii)
+Multiply both sides by \(r\):
+\[
+m_\mathrm{e}v^2 = \frac{kZe^2}{r}. \tag{i}
+\]
+This alone allows \emph{every} radius: any orbit is possible classically, with a smaller orbit needing a faster
+electron.
 
-\emph{Radius.} Substitute (ii) into (i): \(m_\mathrm{e}\dfrac{n^2h^2}{4\pi^2m_\mathrm{e}^2r^2} = \dfrac{kZe^2}{r}\),
-which gives
+\emph{Step 2: quantum condition.} Postulate~2, \(m_\mathrm{e}vr = nh/2\pi\). Divide by \(m_\mathrm{e}r\) to
+express the speed:
+\[
+v = \frac{nh}{2\pi m_\mathrm{e} r}. \tag{ii}
+\]
+
+\emph{Step 3: radius.} We have two equations and two unknowns (\(v\) and \(r\)), so eliminate \(v\). Square
+(ii): \(v^2 = \dfrac{n^2h^2}{4\pi^2m_\mathrm{e}^2r^2}\). Put this into the left of (i):
+\[
+m_\mathrm{e}\,\frac{n^2h^2}{4\pi^2m_\mathrm{e}^2r^2} = \frac{kZe^2}{r}
+\quad\Longrightarrow\quad
+\frac{n^2h^2}{4\pi^2m_\mathrm{e}r^2} = \frac{kZe^2}{r}.
+\]
+Multiply both sides by \(r^2\) and divide by \(kZe^2\):
 \[
 r_n = \frac{n^2h^2}{4\pi^2 m_\mathrm{e}kZe^2} = a_0\,\frac{n^2}{Z}, \qquad
 a_0 = \frac{h^2}{4\pi^2 m_\mathrm{e}ke^2} = 52.9\ \mathrm{pm}.
 \]
-\emph{Speed.} Put \(r_n\) back into (ii): \(v_n = \dfrac{2\pi kZe^2}{nh} = 2.18\times10^{6}\,\dfrac{Z}{n}\ \mathrm{m\,s^{-1}}\).
+\(a_0\) collects all the constants; it is the radius of the smallest hydrogen orbit, the \textbf{Bohr radius}.
 
-\emph{Energy.} The total energy is kinetic plus potential. The kinetic energy is \(\tfrac12m_\mathrm{e}v^2 =
-\tfrac12 kZe^2/r\) by (i); the potential energy of the attracting pair is \(-kZe^2/r\). So
+\emph{Step 4: speed.} Put \(r_n\) back into (ii); the \(m_\mathrm{e}\), one \(n\) and one \(h\) cancel:
+\[
+v_n = \frac{nh}{2\pi m_\mathrm{e}}\cdot\frac{4\pi^2 m_\mathrm{e}kZe^2}{n^2h^2} = \frac{2\pi kZe^2}{nh}
+= 2.18\times10^{6}\,\frac{Z}{n}\ \mathrm{m\,s^{-1}}.
+\]
+
+\emph{Step 5: energy.} The total energy is kinetic plus potential (toolkit, items 3 and 4). The kinetic energy is
+\(\tfrac12m_\mathrm{e}v^2 = \tfrac12 kZe^2/r\) by (i); the potential energy of the attracting pair is
+\(-kZe^2/r\). So
 \[
 E = \tfrac12\frac{kZe^2}{r} - \frac{kZe^2}{r} = -\frac{kZe^2}{2r}.
 \]
 The total is \emph{minus} the kinetic energy, and the potential energy is twice the total (\(U = 2E\),
-\(K = -E\)), a result worth remembering. Substituting \(r_n\):
+\(K = -E\)), a result worth remembering.
+
+\emph{Step 6: substitute the radius.} Put \(r = r_n\) into \(E = -kZe^2/2r\):
 \[
-E_n = -\frac{2\pi^2 m_\mathrm{e}k^2e^4}{h^2}\,\frac{Z^2}{n^2} = -2.18\times10^{-18}\,\frac{Z^2}{n^2}\ \mathrm{J}
+E_n = -\frac{kZe^2}{2}\cdot\frac{4\pi^2 m_\mathrm{e}kZe^2}{n^2h^2}
+= -\frac{2\pi^2 m_\mathrm{e}k^2e^4}{h^2}\,\frac{Z^2}{n^2} = -2.18\times10^{-18}\,\frac{Z^2}{n^2}\ \mathrm{J}
 = -13.6\,\frac{Z^2}{n^2}\ \mathrm{eV}.
 \]
 \end{derivbox}
@@ -654,6 +1500,10 @@ v_n = 2.18\times10^{6}\,\frac{Z}{n}\ \mathrm{m\,s^{-1}}
 \end{gather*}
 \end{keybox}
 
+\inwords{Higher \(n\): a much bigger orbit (as \(n^2\)), a slower electron (as \(1/n\)), and an energy closer
+to zero (as \(-1/n^2\)), so the electron is less tightly held. Bigger nuclear charge \(Z\): a smaller orbit, a
+faster electron and a much deeper energy (as \(Z^2\)).}
+
 Here the \textbf{electronvolt} (\(1\ \mathrm{eV} = 1.602\times10^{-19}\ \mathrm{J}\)) is the natural energy unit
 at atomic scale, and the ångström (\(1\ \text{\AA} = 10^{-10}\ \mathrm{m} = 100\ \mathrm{pm}\)) is still common in
 examinations. The energy is \textbf{negative} because the zero of energy is chosen as the electron at rest
@@ -662,16 +1512,89 @@ infinitely far from the nucleus (\(n = \infty\)); a bound electron has less ener
 the \textbf{ground state}; higher levels are \textbf{excited states} (\(n = 2\) is the first excited state,
 \(n = 3\) the second, and so on).
 
+\textbf{Why \(Z^2\) and not \(Z\)?} A larger nuclear charge does two things at once. It pulls harder at any
+given distance (a factor \(Z\) in the energy \(-kZe^2/2r\)), and it drags the orbit in to a smaller radius (a
+factor \(1/Z\) in \(r_n\), hence another \(Z\) in \(1/r\)). The two effects multiply, giving \(Z^2\).
+
+The six steps above use only symbols; it is worth seeing once that real numbers produce the famous
+\(52.9\ \mathrm{pm}\) and \(13.6\ \mathrm{eV}\), because powers of ten in a long formula are a common source of
+slips.
+
+\begin{methodbox}{Maths toolkit: powers of ten in a long formula}
+\begin{enumerate}
+\tightlist
+\item Split every number into a plain part and a power of ten: \(6.626\times10^{-34}\) is
+  \(6.626\) and \(10^{-34}\).
+\item Multiply the plain parts on a calculator; handle the powers by rule: multiplying adds the indices
+  (\(10^{a}\times10^{b} = 10^{a+b}\)), dividing subtracts them (\(10^{a}/10^{b} = 10^{a-b}\)), and squaring
+  doubles them (\((10^{a})^2 = 10^{2a}\)).
+\item Recombine and tidy: \(43.9\times10^{-68}\) is \(4.39\times10^{-67}\).
+\item Check the unit by putting units through the same formula, and check the size against something known.
+\end{enumerate}
+\end{methodbox}
+
+\begin{exbox}{Bohr's numbers from the constants}\label{ex:atom-bohr-numbers}
+Using \(h = 6.626\times10^{-34}\ \mathrm{J\,s}\), \(m_\mathrm{e} = 9.109\times10^{-31}\ \mathrm{kg}\),
+\(e = 1.602\times10^{-19}\ \mathrm{C}\) and \(k = 8.99\times10^{9}\ \mathrm{N\,m^2\,C^{-2}}\), find \(a_0\) and the
+speed of the electron in the first orbit of hydrogen, and compare the speed with that of light.
+
+\textbf{What we know.} The constants; \(n = 1\), \(Z = 1\).
+
+\textbf{What we want.} \(a_0 = h^2/(4\pi^2m_\mathrm{e}ke^2)\) and \(v_1 = 2\pi ke^2/h\).
+
+\textbf{Plan.} Numerator and denominator separately, powers of ten by the toolkit.
+
+\textbf{Solve.}
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Quantity & Value\\
+\midrule
+\(h^2\) & \((6.626)^2\times10^{-68} = 4.390\times10^{-67}\)\\
+\(e^2\) & \((1.602)^2\times10^{-38} = 2.566\times10^{-38}\)\\
+\(ke^2\) & \(8.99\times10^{9}\times2.566\times10^{-38} = 2.307\times10^{-28}\)\\
+\(4\pi^2m_\mathrm{e}ke^2\) & \(39.48\times9.109\times10^{-31}\times2.307\times10^{-28} = 8.297\times10^{-57}\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+\(a_0 = 4.390\times10^{-67}/8.297\times10^{-57} = 5.29\times10^{-11}\ \mathrm{m} = 52.9\ \mathrm{pm}\).
+\(v_1 = 2\pi\times2.307\times10^{-28}/6.626\times10^{-34} = 2.19\times10^{6}\ \mathrm{m\,s^{-1}}\) (the
+precise value is \(2.188\times10^{6}\); the keybox and most examinations quote it as \(2.18\times10^{6}\)), about
+\(1/137\) of the speed of light (\(3.00\times10^{8}\ \mathrm{m\,s^{-1}}\)).
+
+\textbf{Check.} Units of \(a_0\): \(\mathrm{J^2s^2}/(\mathrm{kg\cdot N\,m^2\,C^{-2}\cdot C^2}) =
+\mathrm{J^2s^2}/(\mathrm{kg\cdot J\,m}) = \mathrm{J\,s^2/(kg\,m)} = \mathrm{m}\), since
+\(\mathrm{J} = \mathrm{kg\,m^2\,s^{-2}}\). The size, \(0.05\ \mathrm{nm}\), is the right order for an atom
+(about \(10^{-10}\ \mathrm{m}\) across). The speed is well below that of light, so ignoring relativity was
+safe for hydrogen.
+\end{exbox}
+
 \begin{exbox}{Ground state of the helium ion}\label{ex:atom-he-plus}
 Find the ground-state energy, the radius of the first orbit and the ionisation energy of \(\mathrm{He^+}\)
 (\(Z = 2\)).
 
-\(E_1 = -13.6\times2^2/1^2 = -54.4\ \mathrm{eV}\); \(r_1 = 52.9\times1^2/2 = 26.5\ \mathrm{pm}\). Removing the
+\textbf{What we know.} \(Z = 2\), \(n = 1\); one electron, so Bohr's formulae apply.
+
+\textbf{What we want.} \(E_1\), \(r_1\), and the energy to take the electron from \(n = 1\) to \(n = \infty\).
+
+\textbf{Plan.} Substitute into the keybox; ionisation is the climb from \(E_1\) to zero.
+
+\textbf{Solve.} \(E_1 = -13.6\times2^2/1^2 = -54.4\ \mathrm{eV}\); \(r_1 = 52.9\times1^2/2 = 26.5\ \mathrm{pm}\). Removing the
 electron means raising it from \(-54.4\ \mathrm{eV}\) to \(0\), so the ionisation energy is \(54.4\ \mathrm{eV}\).
-Doubling the nuclear charge pulls the orbit in to half the size and makes it four times as deep. (This
+
+\textbf{Check.} Doubling the nuclear charge pulls the orbit in to half the size and makes it four times as deep,
+as \(r \propto 1/Z\) and \(E \propto Z^2\) require. (This
 works only because \(\mathrm{He^+}\) has one electron; the neutral helium atom, with two, is outside Bohr's
 model.)
 \end{exbox}
+
+\begin{misconception}
+``An electron in a higher orbit moves faster, because it has more energy.'' It moves \emph{slower}
+(\(v_n \propto 1/n\)), and its kinetic energy is \emph{smaller}. Its total energy is higher (less negative) only
+because its potential energy has risen by twice as much as its kinetic energy has fallen (\(K = -E\),
+\(U = 2E\)). The same is true of satellites: a higher orbit is slower.
+\end{misconception}
 
 The two formulas pull in opposite directions as \(n\) grows: the radius grows as \(n^2\), so the orbits
 spread out rapidly, while the energy rises towards zero as \(-1/n^2\), so the levels crowd together near the
@@ -684,20 +1607,56 @@ top. Both trends are visible when the first three orbits are drawn to scale
 \figcaption{fig:atom-first-three-bohr}{The first three Bohr orbits of hydrogen drawn to scale ($r_n = 52.9\,n^2$\,pm, so the radii are in the ratio $1:4:9$). Radius grows quadratically with $n$ while the energy approaches zero, which is why higher levels lie close together.}
 \end{figure}
 
+\textbf{Limits of the calculation.} The derivation treats the nucleus as fixed (it is about \(1840\) times
+heavier than the electron, so it barely moves) and ignores relativity (safe, since \(v_1\) is about \(1/137\) of
+the speed of light, though for large \(Z\) the inner electron's speed \(Z\times 2.18\times10^{6}\ \mathrm{m\,s^{-1}}\)
+approaches that of light). Most important, it holds only for \textbf{one electron}: with two or more, the
+electrons repel each other and the simple force balance of Step~1 no longer holds. With the energy ladder in
+hand, we can now see the spectrum come out of it.
+
 \subsection{Spectral transitions and ionisation}\label{sec:atom-spectral-transitions-ionisation}
+
+We now have a ladder of energies, \(E_n = -13.6/n^2\ \mathrm{eV}\) for hydrogen: \(-13.6\), \(-3.40\),
+\(-1.51\), \(-0.85\), \(-0.54\ \mathrm{eV}\), \dots, rising towards zero. Postulate~3 says each line in the
+spectrum is one step on this ladder. The question this subsection answers is whether that ladder reproduces the
+barcode, series and all.
 
 An electron falling from level \(n_2\) to a lower level \(n_1\) emits a photon of energy
 \(\Delta E = E_{n_2} - E_{n_1}\); these jumps produce the spectral \textbf{series}, the Lyman series ending
 on \(n=1\), the Balmer series on \(n=2\), and so on (Figure~\ref{fig:atom-energy-levels-hydrogen}). The
 \textbf{ionisation energy} is the energy needed to remove the electron entirely from the ground state, from
 \(n = 1\) to \(n = \infty\): for hydrogen, \(0 - (-13.6) = 13.6\ \mathrm{eV}\) per atom, or
-\(1312\ \mathrm{kJ\,mol^{-1}}\).
+\(1312\ \mathrm{kJ\,mol^{-1}}\) (multiply by \(1.602\times10^{-19}\ \mathrm{J\,eV^{-1}}\) and by
+\(N_A = 6.022\times10^{23}\ \mathrm{mol^{-1}}\)).
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{atom_energy_levels_hydrogen}
 \figcaption{fig:atom-energy-levels-hydrogen}{Energy levels of the hydrogen atom drawn to scale, $E_n = -13.6/n^2$ eV. The levels crowd together towards $n=\infty$ (the labels of the upper levels are spread out with leader lines). Electrons falling to $n=1$, $2$ and $3$ give the Lyman, Balmer and Paschen series; the ionisation energy is the full $13.6$ eV from $n=1$ to $n=\infty$.}
 \end{figure}
+
+\textbf{Reading the energy-level diagram.} Figure~\ref{fig:atom-energy-levels-hydrogen} is the ladder drawn to
+scale, energy upwards. Each horizontal line is one allowed energy; each downward arrow is one emitted photon, and
+its length is the photon's energy. Three features of the picture explain the whole of
+Table~\ref{tab:atom-series}:
+\begin{itemize}
+\tightlist
+\item \emph{A series is all the arrows that land on one floor.} Every arrow ending on \(n = 1\) belongs to the
+  Lyman series, every arrow ending on \(n = 2\) to the Balmer series, and so on. That is why \(n_1\) is fixed
+  within a series and \(n_2\) runs over all higher levels.
+\item \emph{The gap to the floor sets the region.} The gap from \(n=1\) to \(n=2\) is huge (\(10.2\ \mathrm{eV}\))
+  because the ladder is so steep at the bottom, so even the shortest Lyman arrow carries \(10.2\) to
+  \(13.6\ \mathrm{eV}\): ultraviolet (\(122\) to \(91\ \mathrm{nm}\)). Arrows landing on \(n = 2\) carry \(1.89\)
+  to \(3.40\ \mathrm{eV}\): visible and near ultraviolet (\(656\) to \(365\ \mathrm{nm}\)). Arrows landing on
+  \(n = 3\) carry at most \(1.51\ \mathrm{eV}\): infrared. Higher floors give ever weaker, longer-wave series.
+\item \emph{Arrows bunch at the top.} Because the levels crowd together towards \(n = \infty\), the arrows
+  starting on \(n = 5, 6, 7, \dots\) and landing on the same floor have almost the same length, so the lines of
+  each series crowd towards its limit, the arrow from \(n = \infty\).
+\end{itemize}
+Absorption is the same picture with the arrows pointing up. At room temperature almost every hydrogen atom is in
+its ground state, so cool hydrogen absorbs only the lines that start on \(n = 1\), the Lyman lines in the
+ultraviolet. The visible Balmer lines are absorbed only by atoms already sitting in \(n = 2\), which needs gas at
+thousands of kelvin, such as the outer layers of a star; this is why stars show dark Balmer lines.
 
 Here is the payoff. Substituting the energy formula into \(\Delta E\):
 \[
@@ -711,6 +1670,10 @@ R_\mathrm{H} = \frac{2\pi^2 m_\mathrm{e}k^2e^4}{h^3c} = \frac{13.6\ \mathrm{eV}}
 the value Rydberg had measured decades earlier. A formula fitted to lamp spectra fell out of two physical
 postulates: Bohr's model reproduces the Rydberg equation exactly, its crowning success.
 
+\inwords{The energy of a hydrogen photon is \(13.6\ \mathrm{eV}\) times the Rydberg bracket. So in any problem
+you may work in energies (\(\Delta E = 13.6Z^2[\dots]\ \mathrm{eV}\), then \(\lambda = 1240/\Delta E\) in nm with
+\(\Delta E\) in eV) or in wavenumbers (\(\bar\nu = R_\mathrm{H}Z^2[\dots]\)); the two routes must agree.}
+
 \textbf{How many lines?} An electron excited to level \(n\) can come down in single jumps or in several steps,
 and each different pair of levels gives a different line. The number of pairs that can be chosen from the
 \(n\) levels \(1, 2, \dots, n\) is
@@ -720,14 +1683,67 @@ and each different pair of levels gives a different line. The number of pairs th
 so a sample of atoms excited to \(n = 4\) shows \(6\) lines (\(4\to3, 4\to2, 4\to1, 3\to2, 3\to1, 2\to1\)). A
 \emph{single} atom gives at most \(n-1\) photons on its way down, one per step.
 
+\begin{methodbox}{Maths toolkit: counting pairs}
+To count the lines, count the pairs of levels. Each of the \(n\) levels can be paired with each of the other
+\(n-1\), giving \(n(n-1)\) ordered pairings; but the pairing \((4, 2)\) and the pairing \((2, 4)\) are the same
+line, so every line has been counted twice. Hence \(n(n-1)/2\). If the electrons start at \(n_\mathrm{upper}\)
+and can fall no lower than \(n_\mathrm{lower}\) (for example, only Balmer and higher), the number of levels
+involved is \(\Delta n + 1\) with \(\Delta n = n_\mathrm{upper} - n_\mathrm{lower}\), and the count is
+\(\Delta n(\Delta n + 1)/2\). Check small cases by listing: \(n = 3\) gives \(3\to2, 3\to1, 2\to1\), three lines,
+and \(3\times2/2 = 3\).
+\end{methodbox}
+
 \begin{exbox}{Lines from a sample excited to n = 4}\label{ex:atom-lines-n4}
 Hydrogen atoms are excited to \(n = 4\). How many lines can appear in the emission spectrum, which has the
 longest wavelength, and to which series does it belong?
 
-Lines \(= 4\times3/2 = 6\). The longest wavelength is the smallest energy gap, \(4 \to 3\):
+\textbf{What we know.} Highest level \(n = 4\); the atoms may fall to any lower level.
+
+\textbf{What we want.} The number of lines, and the longest-wavelength line with its series.
+
+\textbf{Plan.} Count pairs; the longest wavelength is the smallest energy gap, the top step of the ladder.
+
+\textbf{Solve.} Lines \(= 4\times3/2 = 6\). The longest wavelength is the smallest energy gap, \(4 \to 3\):
 \(\bar\nu = R_\mathrm{H}(1/9 - 1/16) = R_\mathrm{H}\times7/144 = 5.33\times10^{5}\ \mathrm{m^{-1}}\),
 \(\lambda = 1875\ \mathrm{nm}\), the first line of the Paschen series (infrared). The shortest is \(4 \to 1\),
 \(\lambda = 16/(15R_\mathrm{H}) = 97.2\ \mathrm{nm}\), in the Lyman series.
+
+\textbf{Check.} \(1875\ \mathrm{nm}\) is the Paschen first line in Table~\ref{tab:atom-series}, and \(97.2\ \mathrm{nm}\)
+lies between the first Lyman line (\(121.5\)) and the Lyman limit (\(91.2\)), as it must.
+\end{exbox}
+
+\begin{exbox}{A helium-ion line that matches a hydrogen line}\label{ex:atom-he-plus-h-line}
+Which transition in \(\mathrm{He^+}\) has the same wavelength as the first Lyman line of hydrogen (\(2 \to 1\))?
+
+\textbf{What we know.} Hydrogen \(2\to1\): bracket \(Z^2(1 - \tfrac14) = \tfrac34\). For \(\mathrm{He^+}\),
+\(Z^2 = 4\).
+
+\textbf{What we want.} \(n_1\), \(n_2\) with \(4\left(\dfrac{1}{n_1^2} - \dfrac{1}{n_2^2}\right) = \dfrac34\).
+
+\textbf{Plan.} The factor \(4\) can be absorbed by doubling both levels: \(4/n^2 = 1/(n/2)^2\).
+
+\textbf{Solve.} \(\dfrac{4}{n_1^2} - \dfrac{4}{n_2^2} = \dfrac{1}{(n_1/2)^2} - \dfrac{1}{(n_2/2)^2}\), which equals
+\(1 - \tfrac14\) when \(n_1/2 = 1\) and \(n_2/2 = 2\): the \(\mathrm{He^+}\) transition \(4 \to 2\).
+
+\textbf{Check.} \(4\left(\tfrac14 - \tfrac1{16}\right) = 4\times\tfrac{3}{16} = \tfrac34\). Equal brackets mean
+equal wavenumbers, so the wavelength is the same, \(121.5\ \mathrm{nm}\).
+\end{exbox}
+
+\begin{exbox}{Ionising from an excited state}\label{ex:atom-ionise-excited}
+What is the longest wavelength of light that can ionise a hydrogen atom (a) in its ground state, (b) in its first
+excited state?
+
+\textbf{What we know.} \(E_1 = -13.6\ \mathrm{eV}\), \(E_2 = -3.40\ \mathrm{eV}\); \(hc = 1240\ \mathrm{eV\,nm}\).
+
+\textbf{What we want.} \(\lambda_\mathrm{max} = hc/E_\mathrm{needed}\).
+
+\textbf{Plan.} The energy needed is the climb to zero; the longest wavelength supplies exactly that energy.
+
+\textbf{Solve.} (a) \(13.6\ \mathrm{eV}\): \(\lambda = 1240/13.6 = 91.2\ \mathrm{nm}\). (b) \(3.40\ \mathrm{eV}\):
+\(\lambda = 1240/3.40 = 365\ \mathrm{nm}\).
+
+\textbf{Check.} These are exactly the Lyman and Balmer series limits of Table~\ref{tab:atom-series}: a series
+limit is the photon emitted when a free electron at rest drops into that floor, the reverse of ionisation from it.
 \end{exbox}
 
 \begin{misconception}
@@ -737,6 +1753,9 @@ and so a \emph{longer} wavelength, than one between low levels, because the leve
 \end{misconception}
 
 \subsection{Successes and failures of the Bohr model}\label{sec:atom-successes-failures-bohr}
+
+A model earns trust by its successes and teaches us most by its failures. Having watched Bohr's model produce the
+Rydberg equation, we should ask honestly how far it reaches.
 
 Bohr's model triumphantly explained the stability of the hydrogen atom, its line spectrum to four significant
 figures, the value of the Rydberg constant, the ionisation energy, and the spectra of every one-electron ion
@@ -759,8 +1778,27 @@ definite position and speed at every instant. The next section shows that this i
 forbids.
 \end{itemize}
 
+What survives is worth listing too, because it all reappears in the modern model: the idea of stationary states
+with fixed energies; the integer \(n\) labelling them; the energies \(-13.6Z^2/n^2\ \mathrm{eV}\) for one
+electron; the photon carrying the energy difference; and the size of the hydrogen atom, \(a_0 = 52.9\ \mathrm{pm}\),
+which returns as the most probable distance of the \(1s\) electron. What does not survive is the orbit.
+
 The model was a bridge: a classical orbit with quantum rules bolted on. To go further, the orbit itself had to
 go.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does a line spectrum, rather than a continuous one, imply that an atom has only certain energies?
+  (Each line is photons of one energy; by energy conservation the atom dropped by exactly that energy, so it can
+  drop only by particular amounts.)
+\item What is the energy of a hydrogen atom in \(n = 3\), and what is the radius of that orbit? (\(-13.6/9 =
+  -1.51\ \mathrm{eV}\); \(52.9\times9 = 476\ \mathrm{pm}\).)
+\item Why are all Lyman lines in the ultraviolet? (They all end on \(n = 1\); the smallest such gap, \(2\to1\), is
+  already \(10.2\ \mathrm{eV}\), so every Lyman photon has at least that energy, \(\lambda \le 122\ \mathrm{nm}\).)
+\item Why does cool hydrogen gas not absorb the red \(656\ \mathrm{nm}\) line? (That line is the \(2 \leftrightarrow 3\)
+  gap; absorbing it needs atoms already in \(n = 2\), and at room temperature nearly all are in \(n = 1\).)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Wave--Particle Duality and Uncertainty}\label{sec:atom-part-wave-particle-duality}
 
@@ -770,6 +1808,12 @@ particles behave as waves and that this wave nature puts a hard limit on what ca
 picture of an electron as a tiny planet and clear the ground for the modern model.
 
 \subsection{de Broglie's matter waves}\label{sec:atom-de-broglie-s}
+
+Class~10 treated light as a wave (it reflects, refracts and spreads into a spectrum), and
+Section~\ref{sec:atom-photoelectric-effect} showed that it also arrives in particle-like packets. Class~9 treated
+a moving body as a particle with \textbf{momentum} \(p = mv\), mass times velocity, the quantity that measures
+how hard the body is to stop. The question of this subsection is whether the traffic between the two pictures
+runs both ways: if a wave can act like a particle, can a particle act like a wave?
 
 For a photon, energy and momentum are linked by \(E = pc\) (a result of relativity, used without proof), and
 \(E = h\nu = hc/\lambda\); together these give \(p = h/\lambda\). \textbf{de Broglie} (1924) asked: if light,
@@ -788,6 +1832,32 @@ Section~\ref{sec:atom-planck-s-quantum}. For an electron accelerated from rest t
 \(V\), \(K = eV\), and putting in the numbers gives the handy form \(\lambda \approx \sqrt{150/V}\ \text{\AA}\)
 (\(V\) in volts).
 
+\inwords{Every moving body has a wavelength equal to Planck's constant divided by its momentum. The more
+momentum (heavier or faster), the shorter the wave. Because \(h\) is so tiny, only very light, slow bodies have
+a wavelength big enough to notice.}
+
+Two of those steps deserve a line each. Why \(p = \sqrt{2mK}\)? Square the momentum: \(p^2 = m^2v^2 =
+2m\times\tfrac12mv^2 = 2mK\), then take the square root. Where does \(\sqrt{150/V}\) come from? An electron that
+falls through a potential difference \(V\) gains kinetic energy \(eV\) (Class~10 electricity: the work done on a
+charge \(q\) moved through \(V\) is \(qV\)). So
+\[
+\lambda = \frac{h}{\sqrt{2m_\mathrm{e}eV}} = \frac{6.626\times10^{-34}}{\sqrt{2(9.109\times10^{-31})(1.602\times10^{-19})}}\,\frac{1}{\sqrt{V}}\ \mathrm{m}
+= \frac{1.227\times10^{-9}}{\sqrt{V}}\ \mathrm{m} = \frac{12.27}{\sqrt{V}}\ \text{\AA},
+\]
+and \(12.27^2 = 150.4\), so \(\lambda = \sqrt{150/V}\ \text{\AA}\) to three figures.
+
+\begin{methodbox}{Maths toolkit: square roots of powers of ten}
+\begin{enumerate}
+\tightlist
+\item \(\sqrt{10^{2a}} = 10^{a}\): halve an \emph{even} index. \(\sqrt{10^{-48}} = 10^{-24}\).
+\item If the index is odd, borrow a factor of ten first: \(\sqrt{2.92\times10^{-47}} = \sqrt{29.2\times10^{-48}}
+  = 5.40\times10^{-24}\).
+\item \(\sqrt{ab} = \sqrt a\,\sqrt b\), so square roots can be taken factor by factor, and
+  \(\sqrt{150/V}\) is \(\sqrt{150}/\sqrt{V}\).
+\item Check by squaring the answer: \((5.40\times10^{-24})^2 = 29.2\times10^{-48}\).
+\end{enumerate}
+\end{methodbox}
+
 This was a hypothesis, and it was tested. In 1927 Davisson and Germer in the USA, and G.\,P.\,Thomson in
 Britain, sent beams of electrons through crystals and thin metal foils and saw \textbf{diffraction patterns}
 (rings and spots of the kind only waves make), with exactly the spacings de Broglie's wavelength predicts.
@@ -798,24 +1868,55 @@ detail far smaller than light can.
 Find the de Broglie wavelength of (a) an electron accelerated through \(100\ \mathrm{V}\), and (b) a cricket
 ball of mass \(0.16\ \mathrm{kg}\) bowled at \(40\ \mathrm{m\,s^{-1}}\).
 
+\textbf{What we know.} (a) \(V = 100\ \mathrm{V}\), \(m_\mathrm{e} = 9.11\times10^{-31}\ \mathrm{kg}\);
+(b) \(m = 0.16\ \mathrm{kg}\), \(v = 40\ \mathrm{m\,s^{-1}}\); \(h = 6.626\times10^{-34}\ \mathrm{J\,s}\).
+
+\textbf{What we want.} \(\lambda\) in each case, and a comparison with sizes we know.
+
+\textbf{Plan.} (a) Energy is given, so use \(\lambda = h/\sqrt{2mK}\) with \(K = eV\). (b) Speed is given, so use
+\(\lambda = h/mv\).
+
+\textbf{Solve.}
 (a) \(K = eV = 100\ \mathrm{eV} = 1.602\times10^{-17}\ \mathrm{J}\);
 \(\lambda = \dfrac{h}{\sqrt{2m_\mathrm{e}K}} = \dfrac{6.626\times10^{-34}}{\sqrt{2(9.11\times10^{-31})(1.602\times10^{-17})}}
 = 1.23\times10^{-10}\ \mathrm{m} = 123\ \mathrm{pm}\), about the spacing of atoms in a crystal, which is why a
-crystal diffracts electrons. (The shortcut gives \(\sqrt{150/100} = 1.22\ \text{\AA}\).)
+crystal diffracts electrons.
 
 (b) \(\lambda = \dfrac{6.626\times10^{-34}}{(0.16)(40)} = 1.0\times10^{-34}\ \mathrm{m}\), some \(10^{19}\)
 times smaller than a nucleus. No slit could ever be made narrow enough to show it. Every object has a de
 Broglie wavelength, but only for electrons and atoms is it large enough to matter.
+
+\textbf{Check.} The shortcut gives \(\sqrt{150/100} = 1.22\ \text{\AA}\) for (a), agreeing with \(123\ \mathrm{pm}\).
+For (b), the ball's momentum (\(6.4\ \mathrm{kg\,m\,s^{-1}}\)) is about \(10^{24}\) times the electron's
+(\(5.4\times10^{-24}\ \mathrm{kg\,m\,s^{-1}}\)), and its wavelength is smaller by the same factor
+(\(1.23\times10^{-10}/1.2\times10^{24} \approx 1\times10^{-34}\ \mathrm{m}\)), as \(\lambda \propto 1/p\) requires.
 \end{exbox}
+
+\begin{misconception}
+``A matter wave means the electron travels along a wiggly path.'' The wave is not the shape of a path. As
+Section~\ref{sec:atom-orbit-orbital} will show, its intensity tells us how likely the electron is to be found at
+each place; the electron itself is always detected whole, at one spot. Nor is the wavelength the electron's
+size: a \(100\ \mathrm{V}\) electron has \(\lambda = 123\ \mathrm{pm}\), yet the electron shows no measurable size
+at all.
+\end{misconception}
 
 de Broglie's idea also answers a question Bohr had to leave hanging: \emph{why} should angular momentum come in
 multiples of \(h/2\pi\)? Picture the electron wave wrapped around the orbit
 (Figure~\ref{fig:atom-de-broglie-standing}). Unless a whole number of wavelengths fits the circumference, the
 wave meets itself out of step on each trip round and cancels out; a lasting orbit must be a \textbf{standing
-wave}, \(2\pi r = n\lambda\). Substituting \(\lambda = h/m_\mathrm{e}v\):
+wave}, \(2\pi r = n\lambda\). The step-by-step algebra is short:
+\begin{enumerate}
+\tightlist
+\item Fit condition: the circumference \(2\pi r\) holds a whole number \(n\) of wavelengths, \(2\pi r = n\lambda\).
+\item de Broglie: \(\lambda = h/m_\mathrm{e}v\). Substitute:
 \[
-2\pi r = n\,\frac{h}{m_\mathrm{e}v} \qquad\Longrightarrow\qquad m_\mathrm{e}vr = n\,\frac{h}{2\pi},
+2\pi r = n\,\frac{h}{m_\mathrm{e}v}.
 \]
+\item Multiply both sides by \(m_\mathrm{e}v\) and divide by \(2\pi\):
+\[
+m_\mathrm{e}vr = n\,\frac{h}{2\pi},
+\]
+\end{enumerate}
 which is precisely Bohr's quantisation postulate, no longer an assumption but a consequence of the electron's
 wave nature. The electron in the \(n\)th Bohr orbit fits exactly \(n\) wavelengths round its orbit.
 
@@ -825,7 +1926,35 @@ wave nature. The electron in the \(n\)th Bohr orbit fits exactly \(n\) wavelengt
 \figcaption{fig:atom-de-broglie-standing}{The de Broglie standing-wave picture of a Bohr orbit. A permitted orbit fits a whole number of matter waves around its circumference, $2\pi r = n\lambda$; the electron in the $n$th orbit carries exactly $n$ wavelengths (here $n=4$, four crests). A wave that did not fit would cancel itself out.}
 \end{figure}
 
+\begin{exbox}{The electron wave in the first Bohr orbit}\label{ex:atom-orbit-wavelength}
+Find the de Broglie wavelength of the electron in the first Bohr orbit of hydrogen and compare it with the
+orbit's circumference.
+
+\textbf{What we know.} \(v_1 = 2.188\times10^{6}\ \mathrm{m\,s^{-1}}\) (Example~\ref{ex:atom-bohr-numbers}),
+\(r_1 = 52.9\ \mathrm{pm}\), \(m_\mathrm{e} = 9.109\times10^{-31}\ \mathrm{kg}\).
+
+\textbf{What we want.} \(\lambda = h/m_\mathrm{e}v_1\) and \(2\pi r_1\).
+
+\textbf{Plan.} Compute both; the standing-wave condition predicts they are equal for \(n = 1\).
+
+\textbf{Solve.} \(\lambda = \dfrac{6.626\times10^{-34}}{(9.109\times10^{-31})(2.188\times10^{6})}
+= 3.32\times10^{-10}\ \mathrm{m} = 332\ \mathrm{pm}\). Circumference: \(2\pi\times52.9 = 332\ \mathrm{pm}\).
+
+\textbf{Check.} One wavelength exactly fills the first orbit, as \(2\pi r = n\lambda\) with \(n = 1\) requires.
+Notice also that the wavelength is \(2\pi\) (about six) times the orbit's radius: the ``wave'' is not a small ripple riding on a
+path but is as large as the atom itself, a first warning that a sharp orbit cannot be the right picture.
+\end{exbox}
+
+\textbf{Limits.} The standing-wave argument explains Bohr's rule, but it still pictures the wave strung along a
+circular line. A real electron wave fills three-dimensional space round the nucleus, and in the ground state it
+has no circulation at all (zero angular momentum, as Section~\ref{sec:atom-successes-failures-bohr} noted).
+The circle picture is a stepping stone, which the next idea removes.
+
 \subsection{Heisenberg's uncertainty principle}\label{sec:atom-heisenberg-s-uncertainty}
+
+If an electron is a wave as large as the atom, where exactly \emph{is} it, and how fast is it moving? For a
+cricket ball both questions have sharp answers. For a wave they cannot both have sharp answers, and this
+subsection says how unsharp they must be.
 
 Wave--particle duality has a profound consequence: a particle that is also a wave cannot have both a definite
 position and a definite momentum. \textbf{Heisenberg's uncertainty principle} (1927) quantifies the trade-off.
@@ -838,12 +1967,21 @@ Writing \(\Delta x\) for the uncertainty in position and \(\Delta p\) for the un
 \]
 \end{keybox}
 
+\inwords{The more precisely a particle's position is fixed, the less precisely its momentum (and so its speed)
+can be, and the other way round. Their uncertainties multiplied can never be smaller than \(h/4\pi\), about
+\(5\times10^{-35}\ \mathrm{J\,s}\).}
+
 The trade-off is a property of waves themselves (Figure~\ref{fig:atom-position-momentum-cannot}). A wave with
 one sharp wavelength has a definite momentum (\(p = h/\lambda\)), but it stretches on indefinitely: the
 particle could be anywhere. To confine a wave to a small region you must add together many wavelengths, so
 that they reinforce in one spot and cancel everywhere else; and then the momentum is no longer definite.
 Squeezing \(\Delta x\) necessarily spreads \(\Delta p\). The exact factor \(h/4\pi\) needs the mathematics of
 wave packets and is stated without proof.
+
+A musical analogy helps. A note held for a long time has a precise pitch; a very short click has no definite
+pitch at all, because a sound sharply located in time must be made of many frequencies. Position and
+wavelength are paired in the same way. (The analogy is about waves only; it says nothing about why \(h\) sets the
+scale, which is the quantum part.)
 
 \begin{figure}[htbp]
 \centering
@@ -855,6 +1993,14 @@ wave packets and is stated without proof.
 An electron is known to be somewhere within an atom, \(\Delta x = 0.1\ \mathrm{nm}\). What is the least
 uncertainty in its speed? Compare a \(0.1\ \mathrm{kg}\) ball located to within \(1\ \mu\mathrm{m}\).
 
+\textbf{What we know.} Electron: \(m_\mathrm{e} = 9.11\times10^{-31}\ \mathrm{kg}\), \(\Delta x = 1\times10^{-10}\ \mathrm{m}\).
+Ball: \(m = 0.1\ \mathrm{kg}\), \(\Delta x = 1\times10^{-6}\ \mathrm{m}\).
+
+\textbf{What we want.} The minimum \(\Delta v\) for each.
+
+\textbf{Plan.} Use the equality in \(\Delta v \ge h/(4\pi m\,\Delta x)\), since we want the least uncertainty.
+
+\textbf{Solve.}
 Electron: \(\Delta v \ge \dfrac{h}{4\pi m_\mathrm{e}\Delta x} =
 \dfrac{6.626\times10^{-34}}{4\pi(9.11\times10^{-31})(1\times10^{-10})} = 5.8\times10^{5}\ \mathrm{m\,s^{-1}}\).
 That is about a quarter of the Bohr speed in hydrogen (\(2.2\times10^{6}\ \mathrm{m\,s^{-1}}\)): the speed is
@@ -862,6 +2008,11 @@ genuinely unknown, so the electron cannot be said to follow a definite path.
 
 Ball: \(\Delta v \ge \dfrac{6.626\times10^{-34}}{4\pi(0.1)(1\times10^{-6})} = 5\times10^{-28}\ \mathrm{m\,s^{-1}}\),
 absurdly small. The principle holds for everything, but only matters for very light particles.
+
+\textbf{Check.} Units: \(\mathrm{J\,s}/(\mathrm{kg\,m}) = \mathrm{kg\,m^2\,s^{-1}}/(\mathrm{kg\,m}) = \mathrm{m\,s^{-1}}\).
+The ball is \(1.1\times10^{29}\) times heavier and its \(\Delta x\) \(10^{4}\) times larger, so its \(\Delta v\) is
+smaller by the product of the two factors: \(5.8\times10^{5}/(1.1\times10^{29}\times10^{4}) = 5.3\times10^{-28}\),
+the value computed (the masses differ by \(1.1\times10^{29}\)).
 \end{exbox}
 
 \begin{misconception}
@@ -870,6 +2021,11 @@ property of nature: a particle simply \emph{does not possess} a simultaneously e
 This is precisely why Bohr's sharp orbits are untenable, and why the quantum model speaks of probability
 clouds, not paths.
 \end{misconception}
+
+\textbf{What the principle does not say.} It does not forbid knowing the position precisely, or the momentum
+precisely; it forbids knowing both at once beyond the limit. Nor does it make every quantity fuzzy: the
+\emph{energy} of an electron in a stationary state can be perfectly sharp, which is why spectral lines are sharp.
+What is lost is the classical path, the list of positions and speeds at every instant.
 
 \begin{ideabox}{Why Bohr's model has to go}
 A Bohr orbit specifies the electron's distance from the nucleus \emph{and} its speed exactly, at every
@@ -892,6 +2048,21 @@ Two currencies run through this whole chapter: \textbf{energy} (\(E = h\nu = hc/
 Photoelectric, Bohr, spectral and de Broglie problems are all conversions between them, and the quantum numbers
 merely label the allowed states. Spot which currency a problem is quoting and the formula is already chosen.
 \end{connection}
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item An electron and a proton have the same speed. Which has the longer de Broglie wavelength? (The electron:
+  \(\lambda = h/mv\), and its mass is about \(1840\) times smaller, so its wavelength is about \(1840\) times
+  longer.)
+\item What is the wavelength of an electron accelerated through \(150\ \mathrm{V}\)? (\(\sqrt{150/150} =
+  1\ \text{\AA} = 100\ \mathrm{pm}\).)
+\item Why does the uncertainty principle not trouble a cricket umpire? (For a ball of \(0.16\ \mathrm{kg}\) the
+  product \(\Delta x\,\Delta v\) need only exceed about \(3\times10^{-34}\ \mathrm{m^2\,s^{-1}}\), far below any
+  measurement.)
+\item Does the uncertainty principle mean an electron's energy in an atom is uncertain? (No: a stationary state
+  has a sharp energy; it is the simultaneous position and momentum, the path, that is not defined.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{The Quantum-Mechanical Model}\label{sec:atom-part-quantum-mechanical-model}
 
@@ -918,11 +2089,37 @@ mean more momentum (\(p = h/\lambda = nh/2L\)) and so more kinetic energy, \(E =
 allowed energies are \emph{discrete}, \(E_n \propto n^2\), and the lowest is not zero. Quantisation is not an
 extra rule bolted on; it is simply what confinement does to a wave.
 
+The steps of that energy formula, one at a time: the fit condition \(L = n\lambda/2\) gives \(\lambda = 2L/n\);
+de Broglie gives \(p = h/\lambda = nh/2L\); the kinetic energy written with momentum is \(K = \tfrac12mv^2 =
+p^2/2m\) (since \(p^2 = m^2v^2\)); so \(E_n = \dfrac{1}{2m}\left(\dfrac{nh}{2L}\right)^2 = \dfrac{n^2h^2}{8mL^2}\).
+Inside the box there is no force, so this kinetic energy is the whole energy.
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{atom_electron_confined_one}
 \figcaption{fig:atom-electron-confined-one}{An electron confined to a one-dimensional box behaves like a vibrating string: only standing waves with a whole number of half-wavelengths survive. The $n$th pattern has $n-1$ interior nodes and energy $n^2E_1$. Confinement alone makes the allowed energies discrete, the origin of every quantum number.}
 \end{figure}
+
+\begin{exbox}{An electron in an atom-sized box}\label{ex:atom-box-energy}
+An electron is confined to a one-dimensional box of width \(L = 0.1\ \mathrm{nm}\), about the size of an atom.
+Find its three lowest energies in eV.
+
+\textbf{What we know.} \(L = 1\times10^{-10}\ \mathrm{m}\), \(m_\mathrm{e} = 9.109\times10^{-31}\ \mathrm{kg}\),
+\(h = 6.626\times10^{-34}\ \mathrm{J\,s}\).
+
+\textbf{What we want.} \(E_1\), \(E_2\), \(E_3\).
+
+\textbf{Plan.} \(E_n = n^2h^2/8m_\mathrm{e}L^2\); compute \(E_1\), then multiply by \(n^2\).
+
+\textbf{Solve.} \(E_1 = \dfrac{(6.626\times10^{-34})^2}{8(9.109\times10^{-31})(1\times10^{-10})^2}
+= \dfrac{4.390\times10^{-67}}{7.287\times10^{-50}} = 6.02\times10^{-18}\ \mathrm{J} = 37.6\ \mathrm{eV}\).
+So \(E_2 = 4E_1 = 150\ \mathrm{eV}\) and \(E_3 = 9E_1 = 338\ \mathrm{eV}\).
+
+\textbf{Check.} The energies are tens of electronvolts, the same scale as atomic energies
+(\(13.6\ \mathrm{eV}\) for hydrogen): confining an electron to an atom-sized region is, by itself, enough to give
+energies of the right size and spacing. The box is not an atom (its walls are not the nucleus's gentle pull), so
+the numbers differ in detail; the lesson is the scale.
+\end{exbox}
 
 \textbf{From box to atom.} A real electron is confined not by two walls but by the nucleus's three-dimensional
 electrostatic pull. The equation that finds its standing-wave patterns in that pull is the \textbf{Schrödinger
@@ -948,6 +2145,15 @@ density}: the probability per unit volume of finding the electron at a point (Bo
 the electron follows; an orbital is a cloud it \emph{is}.
 \end{defbox}
 
+\inwords{An orbital is the shape of the electron's standing wave round the nucleus. Square the wave at any
+point and you get how likely you are to find the electron in a tiny box at that point. Where the wave is large,
+the electron is often found; where the wave is zero, never.}
+
+\textbf{Why square the wave?} The wave \(\psi\) can be negative, but a probability cannot. Squaring removes the
+sign, and it matches what we already know about light: the brightness of a light wave goes as the square of its
+amplitude, and brightness counts photons. Born's proposal (1926) was that \(\psi^2\) counts electrons in the same
+way. Like the Schrödinger equation, it is a postulate justified by experiment.
+
 \textbf{What the cloud actually looks like.} Because \(\psi^2\) is a probability \emph{density}, the honest
 picture of an orbital is not a hard-edged shape but a \emph{fog}, thick where the electron is likely to be
 found and thin where it is not. Imagine photographing the electron a hundred thousand times and stacking the
@@ -968,6 +2174,45 @@ spheres and dumbbells) are just the \(90\%\) contour of the fog, the smallest su
 finding the electron. The electron is not confined to that surface; the surface is only a convenient way to
 draw an object that has no sharp edge.
 
+\textbf{Orbit and orbital side by side.} The two words differ by two letters and by everything else, and the
+difference is easiest to see on hydrogen's ground state, drawn both ways at the same scale in
+Figure~\ref{fig:atom-orbit-versus-orbital}. Bohr's electron is always exactly \(52.9\ \mathrm{pm}\) from the
+nucleus. The \(1s\) electron can be found at any distance; \(52.9\ \mathrm{pm}\) is merely its \emph{most
+probable} distance (Section~\ref{sec:atom-orbital-shapes-nodes} shows why), the chance of finding it closer
+than that is only about \(32\%\), and the \(90\%\) boundary sphere lies at \(2.66\,a_0 = 141\ \mathrm{pm}\).
+Table~\ref{tab:atom-orbit-vs-orbital} sets out the contrast.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{atom_orbit_versus_orbital}
+\figcaption{fig:atom-orbit-versus-orbital}{Hydrogen's ground state as a Bohr orbit (left) and as the $1s$ orbital (right), at the same scale. The orbit is a line at exactly $r = a_0 = 52.9$ pm. The orbital is a cloud (dots sampled from $\psi^2$ in a slice through the nucleus): densest at the centre, with no edge; the dashed circle marks $r = a_0$, and the orange circle the $90\%$ boundary surface at $2.66\,a_0$.}
+\end{figure}
+
+\begin{tablebox}{Orbit and orbital compared}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{0.2\textwidth}p{0.34\textwidth}p{0.36\textwidth}@{}}
+\toprule
+ & Bohr orbit & orbital\\
+\midrule
+what it is & a circular path the electron follows & a standing-wave pattern \(\psi\); \(\psi^2\) gives where the electron is likely to be\\
+position & exactly known at every instant & only a probability for each region\\
+shape & always a flat circle & sphere, dumbbell, cloverleaf, \dots, set by \(l\) and \(m_l\)\\
+labels & one integer, \(n\) & three integers, \(n\), \(l\), \(m_l\)\\
+ground state angular momentum & \(h/2\pi\) & zero (\(1s\)), as experiment shows\\
+consistent with uncertainty principle? & no & yes\\
+\bottomrule
+\end{tabular}
+\label{tab:atom-orbit-vs-orbital}
+\end{tablebox}
+
+\begin{misconception}
+``In a \(2p\) orbital the electron must keep crossing the nodal plane to get from one lobe to the other, so how
+does it pass through a place where it is never found?'' The question assumes a particle travelling along a path.
+The orbital is one standing wave occupying both lobes at once, as a vibrating string occupies both sides of a node
+without anything moving through the node. There is no journey to explain.
+\end{misconception}
+
 \begin{ideabox}{Features of the quantum-mechanical model}
 \begin{itemize}
 \tightlist
@@ -983,20 +2228,36 @@ pattern, one for each dimension it can ripple in: its size (\(n\)), its shape (\
 \end{itemize}
 \end{ideabox}
 
+\textbf{Limits of the orbital picture.} An orbital is exact only for a one-electron atom. In an atom with several
+electrons, each electron moves in the field of the nucleus \emph{and} of all the others, and the Schrödinger
+equation cannot be solved exactly. Chemists then use the \emph{orbital approximation}: each electron is given
+its own hydrogen-like orbital, distorted and shifted in energy by the average repulsion of the rest. That
+approximation is what makes electronic configurations possible (Section~\ref{sec:atom-part-electronic-configurations}),
+and it is excellent for most purposes, but it is an approximation. The orbitals need labels first.
+
 \subsection{The four quantum numbers}\label{sec:atom-four-quantum-numbers}
+
+The box needed one integer because it had one dimension. The atom has three, so we expect three integers, and
+the question is what each one controls. Class~9 knew only one, the shell number, written as K, L, M, N.
 
 Solving the Schrödinger equation for the atom does not hand back a single answer; it hands back a
 \emph{family} of allowed standing waves, and each member is tagged by three integers that emerge together, plus
 a fourth for the electron's own spin. Reading them as a four-part \emph{address} for every electron, from the
 widest region down to the finest, makes both their meaning and their permitted ranges natural rather than
-arbitrary. The ranges themselves come out of the mathematics and are stated here without proof.
+arbitrary. The ranges themselves come out of the mathematics and are stated here without proof. (An address is
+a good analogy for the nesting: a state allows only its own cities, a city only its own streets. It breaks down
+in that the ``streets'' allowed depend on the ``city'' by a fixed numerical rule, and that two electrons may share
+a ``house'', the orbital, provided their spins differ.)
 
 \textbf{Principal quantum number \(n\) (\(=1,2,3,\dots\)): the shell.} This is the box's integer promoted to
 the atom. It fixes the orbital's \emph{size} and the bulk of its \emph{energy}; larger \(n\) means a bigger,
 higher-energy, more loosely held orbital. The shells \(n = 1, 2, 3, 4\) are also called K, L, M, N. For
 one-electron species \(n\) alone sets the energy, \(E_n = -13.6Z^2/n^2\ \mathrm{eV}\)
 (Section~\ref{sec:atom-energy-radius-hydrogen}), so all the orbitals of a shell have the same energy (they
-are \textbf{degenerate}).
+are \textbf{degenerate}). Physically, \(n\) counts how many times in total the wave ripples: an orbital has
+\(n-1\) nodes in all, just as the \(n\)th pattern in the box has \(n-1\). More ripples mean shorter waves, and,
+as the box showed, the wave must also spread farther out to fit them, so the electron sits farther from the
+nucleus on average and is less tightly held.
 
 \textbf{Azimuthal quantum number \(l\) (\(=0\) to \(n-1\)): the subshell and shape.} Within a shell the wave
 can also ripple \emph{angularly}, and \(l\) counts how much: \(l=0,1,2,3\) are named \(s,p,d,f\) (from the old
@@ -1005,14 +2266,22 @@ the shell's \(n-1\) nodes (next section) can be shared between angular and radia
 \(l\) can be at most \(n-1\). Thus the first shell has only \(1s\); the second \(2s, 2p\); the third
 \(3s, 3p, 3d\). The subshell \(l\) fixes the orbital's \emph{shape}, its orbital angular momentum,
 \(\sqrt{l(l+1)}\,h/2\pi\) (zero for an \(s\) electron), and, in many-electron atoms, refines the energy
-(Section~\ref{sec:atom-orbital-energies-n}).
+(Section~\ref{sec:atom-orbital-energies-n}). Physically, \(l\) measures how much the electron circulates round
+the nucleus. An \(s\) electron does not circulate at all: its wave is the same in every direction, it has zero
+angular momentum, and it is the only kind with a non-zero chance of being found at the nucleus itself. This is
+exactly the ground state that Bohr's model got wrong. A \(p\) electron has angular momentum
+\(\sqrt2\,h/2\pi\), a \(d\) electron \(\sqrt6\,h/2\pi\).
 
 \textbf{Magnetic quantum number \(m_l\) (\(=-l,\dots,0,\dots,+l\)): the orientation.} A shape of given \(l\) can
 point in \(2l+1\) distinct directions in space; \(m_l\) labels which. So an \(s\) subshell has one orbital, a
 \(p\) subshell (\(l=1\)) three, a \(d\) subshell (\(l=2\)) five and an \(f\) subshell seven. The name comes from
 the fact that these orientations, degenerate in free space, have slightly different energies in a magnetic
 field, which splits spectral lines (the Zeeman effect): direct experimental proof that the orientations are
-real.
+real. Physically, a circulating charge is a tiny current loop, and so a tiny magnet; \(m_l\) gives how much of
+the orbital angular momentum points along a chosen axis (the field direction), in units of \(h/2\pi\). A magnet
+pointing with the field has a different energy from one pointing across or against it, hence the splitting.
+(Which value of \(m_l\) corresponds to \(p_x\), \(p_y\) or \(p_z\) is not a simple one-to-one match; for counting,
+all that matters is that there are \(2l+1\) of them.)
 
 \textbf{Spin quantum number \(m_s\) (\(=+\tfrac12\) or \(-\tfrac12\)): intrinsic spin.} The first three place the
 electron \emph{in space}; the fourth is a property the electron carries wherever it is. An electron behaves
@@ -1020,7 +2289,14 @@ like a tiny magnet with an intrinsic angular momentum, the \textbf{spin}, which 
 (``up'' \(\uparrow\) or ``down'' \(\downarrow\)). Spin was proposed by Uhlenbeck and Goudsmit (1925) to explain
 the fine structure of spectral lines, and it is seen directly when a beam of silver atoms passes through a
 non-uniform magnetic field and splits into exactly two beams (the Stern--Gerlach experiment). Its two states
-are what let a single orbital hold two electrons.
+are what let a single orbital hold two electrons. The name suggests a spinning ball, and that picture is useful
+for remembering that spin makes the electron a magnet; but it fails if pushed, since a point electron spinning
+fast enough to give the measured magnetism would have its surface moving faster than light. Spin is a built-in
+property, like charge, with no classical counterpart.
+
+\inwords{\(n\): how big and how high in energy (the shell). \(l\): what shape, and how much the electron
+circulates (the subshell, \(s\), \(p\), \(d\), \(f\)). \(m_l\): which way the shape points (the particular
+orbital). \(m_s\): which way the electron's own built-in magnet points (up or down).}
 
 The nesting, each \(n\) permitting its own set of \(l\) and each \(l\) its own set of \(m_l\), is the tree
 that generates the whole shell structure (Figure~\ref{fig:atom-quantum-number-tree},
@@ -1031,6 +2307,11 @@ Table~\ref{tab:atom-shells}).
 \tikzfig{atom_quantum_number_tree}
 \figcaption{fig:atom-quantum-number-tree}{The quantum-number tree for the third shell. Each \(n\) sets which \(l\) are allowed (\(0\) to \(n-1\)); each \(l\) sets which \(m_l\) are allowed (\(-l\) to \(+l\)). Counting the leaves gives \(n^2\) orbitals per shell (here \(1+3+5=9\)) and, with two spins each, \(2n^2\) electrons.}
 \end{figure}
+
+Why \(n^2\)? The subshells of shell \(n\) hold \(1, 3, 5, \dots, (2n-1)\) orbitals, the first \(n\) odd numbers,
+and the first \(n\) odd numbers always add up to \(n^2\): \(1 = 1\), \(1 + 3 = 4\), \(1 + 3 + 5 = 9\),
+\(1 + 3 + 5 + 7 = 16\). (Picture each odd number as an L-shaped strip added to a square of dots, making the next
+square.) Two spins per orbital give \(2n^2\) electrons: \(2, 8, 18, 32\).
 
 \begin{tablebox}{Subshells, orbitals and capacities of the first four shells}
 \centering
@@ -1048,13 +2329,42 @@ Table~\ref{tab:atom-shells}).
 \label{tab:atom-shells}
 \end{tablebox}
 
+The capacity \(2n^2\) answers a Class~9 puzzle: the third shell holds \(18\), not \(8\). Class~9 filled it with
+\(8\) and moved on to the fourth shell at potassium, without saying why the remaining ten places (the \(3d\)
+subshell) wait. Section~\ref{sec:atom-orbital-energies-n} supplies the reason.
+
 \begin{exbox}{Which sets of quantum numbers are allowed?}\label{ex:atom-allowed-sets}
 Which of these \((n, l, m_l, m_s)\) sets are possible? (a) \((3, 2, -2, +\tfrac12)\); (b) \((2, 2, 0, -\tfrac12)\);
 (c) \((4, 0, 1, +\tfrac12)\); (d) \((1, 0, 0, 0)\).
 
-(a) Allowed: \(l = 2 \le n-1\), \(|m_l| \le l\); it is a \(3d\) electron. (b) Not allowed: \(l\) must be
+\textbf{What to look for.} The four rules: \(n \ge 1\); \(0 \le l \le n-1\); \(-l \le m_l \le +l\);
+\(m_s = \pm\tfrac12\).
+
+\textbf{Reasoning.} Check the conditions in the order \(n \to l \to m_l \to m_s\), stopping at the first failure.
+
+\textbf{Answer.} (a) Allowed: \(l = 2 \le n-1\), \(|m_l| \le l\); it is a \(3d\) electron. (b) Not allowed: \(l\) must be
 less than \(n\), so there is no ``\(2d\)''. (c) Not allowed: for \(l = 0\) the only value is \(m_l = 0\).
-(d) Not allowed: \(m_s\) must be \(\pm\tfrac12\). Check the conditions in the order \(n \to l \to m_l \to m_s\).
+(d) Not allowed: \(m_s\) must be \(\pm\tfrac12\).
+
+\textbf{Check.} Name each allowed set as an orbital: only (a) gives a real one, \(3d\); (b) would be ``\(2d\)'' and
+(c) a ``\(4s\)'' with an orientation, neither of which exists.
+\end{exbox}
+
+\begin{exbox}{Counting electrons from quantum numbers}\label{ex:atom-count-quantum}
+How many electrons in an atom can have (a) \(n = 3\), \(l = 1\); (b) \(n = 4\), \(m_l = 0\); (c) \(n = 4\),
+\(m_l = 0\), \(m_s = +\tfrac12\); (d) \(n = 3\)?
+
+\textbf{What to look for.} Count orbitals first (each fixed by \(n\), \(l\), \(m_l\)), then allow two electrons
+per orbital unless \(m_s\) is also fixed.
+
+\textbf{Reasoning.} (a) \(3p\): \(m_l = -1, 0, +1\), three orbitals. (b) In \(n = 4\), \(l\) can be \(0, 1, 2, 3\),
+and each \(l\) has exactly one orbital with \(m_l = 0\): four orbitals. (c) The same four orbitals, one spin each.
+(d) \(n^2 = 9\) orbitals.
+
+\textbf{Answer.} (a) \(6\); (b) \(8\); (c) \(4\); (d) \(18\).
+
+\textbf{Check.} (d) agrees with \(2n^2 = 18\) and with Table~\ref{tab:atom-shells} (\(2 + 6 + 10\)); (a) is the
+\(3p\) capacity, \(6\).
 \end{exbox}
 
 \begin{misconception}
@@ -1063,7 +2373,14 @@ less than \(n\), so there is no ``\(2d\)''. (c) Not allowed: for \(l = 0\) the o
 \(m_l = 2\).
 \end{misconception}
 
+With the labels in place, the next step is to see what each label looks like: the shapes the orbitals take, and
+the nodes that distinguish them.
+
 \subsection{Orbital shapes and nodes}\label{sec:atom-orbital-shapes-nodes}
+
+Chemistry happens where orbitals of neighbouring atoms overlap, so the shape of each orbital, which way it points
+and where its wave changes sign, decides which bonds can form and at what angles (\chref{ch:bonding}). This
+subsection teaches you to read the standard drawings.
 
 The azimuthal number sets the shape (Figures~\ref{fig:atom-orbital-three-orbitals} and~\ref{fig:atom-d-orbitals}).
 \textbf{\(s\) orbitals} are spherical, the same in every direction. \textbf{\(p\) orbitals} are dumbbells of two
@@ -1086,6 +2403,51 @@ differ only in direction; so do the five \(d\) orbitals in a free atom, even tho
 \figcaption{fig:atom-d-orbitals}{The five $d$ orbitals, each drawn in the plane that contains its lobes (darker lobes: $\psi > 0$). $d_{xy}$, $d_{yz}$ and $d_{xz}$ have their lobes between the axes; $d_{x^2-y^2}$ has them along the $x$ and $y$ axes; $d_{z^2}$ has two lobes along $z$ and a ring in the $xy$ plane, seen here in cross-section. The lobes along the axes matter when bonds form along those axes.}
 \end{figure}
 
+The subscripts are not decoration; they tell you where the lobes are. \(p_x\) points along \(x\). \(d_{xy}\) lies
+in the \(xy\) plane with its lobes between the \(x\) and \(y\) axes (where the product \(xy\) is largest, at
+\(45^\circ\)); likewise \(d_{yz}\) and \(d_{xz}\). \(d_{x^2-y^2}\) lies in the \(xy\) plane with lobes
+\emph{on} the axes, positive along \(x\) (where \(x^2 - y^2 > 0\)) and negative along \(y\). \(d_{z^2}\) is
+concentrated along \(z\). The pictures in Figures~\ref{fig:atom-orbital-three-orbitals}
+and~\ref{fig:atom-d-orbitals} are of three kinds, and it pays to know which you are looking at.
+
+\begin{methodbox}{Reading an orbital drawing}
+\begin{enumerate}
+\tightlist
+\item \emph{Identify the kind of drawing.} A \textbf{boundary surface} (solid lobes,
+  Figures~\ref{fig:atom-orbital-three-orbitals} and~\ref{fig:atom-d-orbitals}) is the \(90\%\) contour: it shows
+  shape and orientation, not size detail or inner nodes. A \textbf{dot-density} picture
+  (Figure~\ref{fig:atom-probability-clouds-orbitals}) shows \(\psi^2\) directly in a slice. A \textbf{radial
+  plot} (Figure~\ref{fig:atom-radial-probability-distribution}) shows only how probability depends on distance,
+  with direction averaged away.
+\item \emph{Read the axes.} Find which axis the lobes lie on, or between; that names the orbital
+  (\(p_z\), \(d_{xy}\), \dots). In a perspective drawing the \(x\) axis comes out of the page.
+\item \emph{Read the shading as the sign of \(\psi\)}, not as charge and not as more electron: both lobes of a
+  \(p\) orbital hold the same amount of electron density.
+\item \emph{Count the nodal planes.} Each place where the shading changes across the nucleus is an angular node;
+  their number is \(l\) (none for \(s\), one for \(p\), two for \(d\)).
+\item \emph{Remember what is not shown.} A boundary surface of \(2s\) looks like \(1s\), only bigger: its
+  spherical node is hidden inside. Size grows with \(n\), so \(3p\) is drawn like \(2p\) but larger, with an
+  extra radial node inside each lobe.
+\end{enumerate}
+\end{methodbox}
+
+\begin{exbox}{Naming an orbital from its picture}\label{ex:atom-read-orbital}
+A boundary-surface drawing shows four lobes in the \(yz\) plane, lying between the \(y\) and \(z\) axes, with
+alternate lobes shaded dark and light. Name the orbital, give \(l\) and the number of angular nodes, and say
+whether it could belong to the second shell.
+
+\textbf{What to look for.} Number of lobes and their position relative to the axes; the plane they lie in.
+
+\textbf{Reasoning.} Four lobes means a \(d\) orbital (\(l = 2\)); lying between the axes of the \(yz\) plane
+makes it \(d_{yz}\). The sign changes from lobe to lobe across two perpendicular planes (the \(xy\) and \(xz\)
+planes), so there are two angular nodes. A \(d\) orbital needs \(l = 2 \le n - 1\), so \(n \ge 3\).
+
+\textbf{Answer.} \(d_{yz}\), \(l = 2\), two angular (nodal) planes; it cannot be in the second shell (there is no
+\(2d\)); the first possibility is \(3d_{yz}\).
+
+\textbf{Check.} Angular nodes \(= l = 2\), consistent with the two planes found.
+\end{exbox}
+
 \textbf{Anatomy of a wavefunction.} Every orbital splits cleanly into two independent parts, and seeing the
 split is the key to reading any orbital at a glance:
 \[
@@ -1100,6 +2462,22 @@ spherical); a \(p_z\) orbital's angular part is proportional to \(\cos\theta\), 
 and negative below (hence a dumbbell with lobes of opposite sign); \(d_{z^2}\)'s is proportional to
 \(3\cos^2\theta - 1\). Multiply the two parts together and you have the full orbital
 (Figure~\ref{fig:atom-every-orbital-radial}).
+
+\begin{methodbox}{Maths toolkit: describing a point by distance and direction}
+\begin{enumerate}
+\tightlist
+\item Instead of \((x, y, z)\), a point can be given by its distance \(r\) from the nucleus and two angles: \(\theta\),
+  measured down from the \(+z\) axis (\(0^\circ\) at the ``north pole'', \(90^\circ\) on the ``equator'', the
+  \(xy\) plane, \(180^\circ\) at the ``south pole''), and \(\phi\), measured round the equator from the \(x\) axis.
+\item The height above the \(xy\) plane is \(z = r\cos\theta\). Class~10 trigonometry gives the sign:
+  \(\cos\theta\) is positive for \(\theta < 90^\circ\), zero at \(90^\circ\) and negative beyond. So an angular part
+  \(\propto\cos\theta\) is positive above the \(xy\) plane, zero on it (the nodal plane of \(p_z\)) and negative
+  below.
+\item \(3\cos^2\theta - 1 = 0\) when \(\cos^2\theta = \tfrac13\), that is \(\theta \approx 54.7^\circ\) and
+  \(125.3^\circ\): two cones, the angular nodes of \(d_{z^2}\), with the lobes inside the cones and the ring between
+  them.
+\end{enumerate}
+\end{methodbox}
 
 \begin{figure}[htbp]
 \centering
@@ -1130,6 +2508,9 @@ The two always sum to \(n-1\), the string's rule intact:
 (Figure~\ref{fig:atom-number-orbitals-per}). This is why the \(2s\) orbital (\(n=2\), \(l=0\)) has one spherical
 node while \(2p\) (\(n=2\), \(l=1\)) has one planar node instead: same total, different type.
 
+\inwords{Total nodes \(= n - 1\). Of these, \(l\) are flat (or conical) and pass through the nucleus; the rest,
+\(n - l - 1\), are spheres round it.}
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{atom_number_orbitals_per}
@@ -1148,6 +2529,14 @@ radius has no volume) and peaks at \(r = a_0 = 52.9\ \mathrm{pm}\), exactly Bohr
 and has two humps, while \(2p\) has a single hump (Figure~\ref{fig:atom-radial-probability-distribution}).
 Problem type~\ref{arch:atom-17} drills reading these curves.
 
+Why is the thin shell's volume \(4\pi r^2\,\mathrm{d}r\)? Peel an onion: one thin layer, flattened out, is a sheet
+whose area is the sphere's surface area, \(4\pi r^2\) (a Class~10 mensuration formula), and whose thickness is
+\(\mathrm{d}r\); area times thickness is volume. The symbol \(\mathrm{d}r\) just means ``a very small
+thickness''. A useful picture is people in a city: the density of people (per square kilometre) may be highest
+in the centre, yet the \emph{number} of people living exactly \(5\ \mathrm{km}\) out can be larger than the
+number living within \(1\ \mathrm{km}\), because the ring at \(5\ \mathrm{km}\) is so much bigger. \(\psi^2\) is
+the density; \(P(r)\) is the head count by distance.
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{atom_radial_probability_distribution}
@@ -1158,11 +2547,24 @@ Problem type~\ref{arch:atom-17} drills reading these curves.
 Give the number of radial nodes, angular nodes and radial-distribution peaks for \(3p\) and \(4d\), and identify
 the orbital that has two radial nodes and one angular node.
 
+\textbf{What to look for.} \(n\) and \(l\) for each orbital; the three counting rules: angular \(= l\), radial
+\(= n - l - 1\), peaks \(= n - l\).
+
+\textbf{Reasoning and answer.}
 \(3p\): \(n=3\), \(l=1\): angular \(= 1\), radial \(= 3-1-1 = 1\), peaks \(= n - l = 2\).
 \(4d\): \(n = 4\), \(l = 2\): angular \(= 2\), radial \(= 4-2-1 = 1\), peaks \(= 2\).
-Two radial and one angular node: \(l = 1\), and \(n - 1 - 1 = 2\) gives \(n = 4\): a \(4p\) orbital (three
-nodes in all, \(= n-1\)).
+Two radial and one angular node: \(l = 1\), and \(n - 1 - 1 = 2\) gives \(n = 4\): a \(4p\) orbital.
+
+\textbf{Check.} Total nodes \(= n - 1\) each time: \(3p\), \(1 + 1 = 2\); \(4d\), \(2 + 1 = 3\); \(4p\),
+\(1 + 2 = 3\).
 \end{exbox}
+
+\begin{misconception}
+``The radial distribution peaks at \(a_0\), so the \(1s\) electron is at \(52.9\ \mathrm{pm}\), just as Bohr
+said.'' The peak is only the \emph{most probable} distance. The electron is found closer in about a third of the
+time and farther out the rest, with a \(10\%\) chance beyond \(141\ \mathrm{pm}\); its average distance is
+\(1.5\,a_0\). The agreement with Bohr's radius is real but is the only place where the two pictures coincide.
+\end{misconception}
 
 \begin{misconception}
 ``The \(+\) and \(-\) on orbital lobes are charges.'' They are the sign of the wavefunction \(\psi\), not
@@ -1170,6 +2572,24 @@ electric charge; the electron density \(\psi^2\) is positive in both lobes. The 
 different atoms overlap: lobes of the same sign reinforce (a bond can form), lobes of opposite sign cancel
 (\chref{ch:bonding}).
 \end{misconception}
+
+\textbf{Limits of the drawings.} Every orbital picture is a simplification of a fog with no edge. Boundary
+surfaces hide radial nodes; dot pictures show only one slice; and \(p_x\), \(p_y\), \(d_{xy}\) and the rest are
+convenient real combinations of the solutions labelled by \(m_l\), chosen because they point along axes that
+chemists care about. None of this changes the counts or the energies, which are what the next section needs.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item In one sentence, how does an orbital differ from an orbit? (An orbit is a definite path; an orbital is a
+  standing-wave pattern that gives only the probability of finding the electron in each region.)
+\item How many orbitals are there in the \(n = 4\) shell, and how many electrons can it hold? (\(n^2 = 16\);
+  \(2n^2 = 32\).)
+\item How many radial and angular nodes has a \(5f\) orbital? (Angular \(l = 3\); radial \(5 - 3 - 1 = 1\).)
+\item Why does an \(s\) electron have zero angular momentum while a \(p\) electron does not? (\(l = 0\) gives
+  \(\sqrt{l(l+1)}\,h/2\pi = 0\): an \(s\) wave is the same in every direction and does not circulate; for \(p\),
+  \(l = 1\) gives \(\sqrt2\,h/2\pi\).)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Electronic Configurations}\label{sec:atom-part-electronic-configurations}
 
@@ -1181,6 +2601,11 @@ with it the logic of the whole periodic table.
 
 \subsection{\texorpdfstring{Orbital energies and the $(n+l)$ rule}{Orbital energies and the (n+l) rule}}\label{sec:atom-orbital-energies-n}
 
+Class~9 wrote potassium as \(2, 8, 8, 1\) and calcium as \(2, 8, 8, 2\), putting the nineteenth and twentieth
+electrons in the fourth shell although the third shell, which can hold \(18\), had only \(8\). The rule was
+stated, not explained. The explanation is that in an atom with many electrons the subshells of one shell no longer
+share one energy, and the reason is the repulsion between electrons.
+
 In a one-electron atom the energy depends only on \(n\), so \(3s\), \(3p\) and \(3d\) are degenerate. In a
 \textbf{multi-electron} atom the electrons repel each other, and each electron feels the nucleus only partly:
 the electrons between it and the nucleus \textbf{shield} (screen) part of the nuclear charge. The charge it
@@ -1191,6 +2616,15 @@ Z_\mathrm{eff} = Z - \sigma,
 where \(\sigma\) is the \textbf{screening constant}, the part of the nuclear charge cancelled by the other
 electrons. The outer electron of sodium (\(Z = 11\)) is screened by the ten inner electrons and feels a
 \(Z_\mathrm{eff}\) of only about \(2.5\).
+
+\inwords{An outer electron does not feel the whole nucleus. The inner electrons, sitting between it and the
+nucleus, cancel part of the nuclear charge, so it feels a smaller, effective charge.}
+
+The physical picture is electrostatic. A charged sphere (the inner electrons, spread round the nucleus) acts on a
+charge outside it as if all its charge were at the centre; so an electron entirely outside a core of ten
+electrons would feel \(+11 - 10 = +1\). Sodium's outer electron feels more than \(+1\), about \(+2.5\), because
+it is not entirely outside: its wave reaches in among the core electrons, where less of the core lies between it
+and the nucleus. How far an electron reaches in is what distinguishes \(s\), \(p\) and \(d\).
 
 How much shielding an electron suffers depends on its orbital's shape. Look again at
 Figure~\ref{fig:atom-radial-probability-distribution}: the \(2s\) curve has a small inner hump close to the
@@ -1211,6 +2645,12 @@ above \(4s\) in potassium and calcium, where the next electron must choose betwe
 \figcaption{fig:atom-orbital-energies-hydrogen}{Orbital energies in hydrogen versus a many-electron atom (schematic, not to scale). In hydrogen all orbitals of a shell are degenerate. In a many-electron atom shielding and penetration split each shell ($s<p<d$); for the electron being added at potassium and calcium, $4s$ lies below $3d$, which is why the filling order runs $\dots3p,4s,3d,4p\dots$ rather than shell by shell.}
 \end{figure}
 
+\begin{misconception}
+``Shielding means the inner electrons block the outer electron's view of the nucleus, like a wall.'' Nothing is
+blocked; the nucleus's attraction reaches the outer electron in full. The inner electrons add a repulsion that
+partly cancels it. The net force is what \(Z_\mathrm{eff}\) describes.
+\end{misconception}
+
 The filling order that results is summarised by an empirical rule, the \textbf{\((n+l)\) rule} (also called
 the Madelung or Bohr--Bury rule), stated without proof:
 
@@ -1220,11 +2660,47 @@ lower \(n\) is filled first. This gives
 \(1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p < 5s < 4d < 5p < 6s < 4f < 5d < 6p < 7s < 5f < 6d < 7p\).
 \end{keybox}
 
+\inwords{Add \(n\) and \(l\) for each subshell; fill the smallest total first. On a tie, fill the subshell with
+the smaller shell number first.}
+
+Why should \(n + l\) be the right combination? Raising \(n\) raises the energy because the orbital is bigger;
+raising \(l\) raises it because the orbital penetrates less. The rule simply gives the two effects equal weight.
+That is a rough guess at a subtle balance, which is why it is an empirical summary and not a law.
+
 Thus \(4s\) (\(n+l = 4\)) fills before \(3d\) (\(n+l = 5\)), and \(4p\) (\(n+l = 5\), \(n = 4\)) comes after
 \(3d\) (\(n+l=5\), \(n=3\)). The rule is a summary of penetration and shielding, not a law: it fails for a
 number of elements (chromium and copper below, and several heavier ones), and it describes the order in which
 subshells fill as \(Z\) increases, not the order of energies inside a given atom or ion
 (Section~\ref{sec:atom-configurations-ions}).
+
+\begin{exbox}{Ordering subshells by the \texorpdfstring{$(n+l)$}{(n+l)} rule}\label{ex:atom-nplusl-order}
+Arrange \(4f\), \(5d\), \(6s\) and \(6p\) in the order in which they fill.
+
+\textbf{What to look for.} \(n\) and \(l\) for each (\(s, p, d, f\) are \(l = 0, 1, 2, 3\)).
+
+\textbf{Reasoning.}
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+subshell & \(n\) & \(l\) & \(n + l\)\\
+\midrule
+\(6s\) & 6 & 0 & 6\\
+\(4f\) & 4 & 3 & 7\\
+\(5d\) & 5 & 2 & 7\\
+\(6p\) & 6 & 1 & 7\\
+\bottomrule
+\end{tabular}
+\end{center}
+\(6s\) has the smallest sum. The other three tie at \(7\), and the tie is broken by lower \(n\) first.
+
+\textbf{Answer.} \(6s < 4f < 5d < 6p\).
+
+\textbf{Check.} This is the stretch \(6s, 4f, 5d, 6p\) of the keybox sequence: barium ends in \(6s^2\), the
+lanthanoids then fill \(4f\), and the sixth-period transition metals fill \(5d\).
+\end{exbox}
+
+The order is now settled; the remaining question is how many electrons each orbital takes and how they arrange
+themselves among orbitals of equal energy.
 
 \subsection{Aufbau, Pauli, and Hund}\label{sec:atom-aufbau-pauli-hund}
 
@@ -1236,6 +2712,14 @@ next electron in the cheapest way allowed.
 orbitals available before any higher ones, in the \((n+l)\) order of Section~\ref{sec:atom-orbital-energies-n}.
 Laid out as a grid of subshells, this order is the famous \emph{diagonal rule}: read the arrows in turn, each
 from tail to head (Figure~\ref{fig:atom-diagonal-n-l}).
+
+\emph{Why.} The \textbf{ground state} is, by definition, the arrangement of lowest total energy, and any system
+left to itself settles into its lowest-energy state by giving out the excess (as light or heat), just as water
+poured into a vessel fills it from the bottom. An atom with an electron in a higher orbital while a lower one has
+room is an excited atom; it will drop down and emit a photon. \emph{Limit.} The principle is about the
+\emph{total} energy of the atom, which includes the repulsions between electrons. Filling the lowest orbital
+energy first usually gives the lowest total, but not always, which is where chromium and copper come from
+(Section~\ref{sec:atom-chromium-copper-anomalies}).
 
 \begin{figure}[htbp]
 \centering
@@ -1250,6 +2734,11 @@ opposite spins (\(\uparrow\downarrow\), ``paired''). This is why each box in an 
 two arrows pointing opposite ways, and why a subshell holds \(2(2l+1)\) electrons and a shell \(2n^2\)
 (Table~\ref{tab:atom-shells}). The principle is a fundamental law, stated without proof.
 
+\emph{Why it matters.} Pauli's principle cannot be derived from anything in this course, but its consequences
+can be seen at once. Without it, every electron of every atom would crowd into \(1s\), the lowest orbital.
+There would be no shells and no valence electrons, every element would behave much like every other, and there
+would be no periodic table and no chemistry as we know it. The rich pattern of the elements is Pauli's principle at work.
+
 \textbf{Hund's rule of maximum multiplicity: spread out before pairing.} When several orbitals of a subshell
 have the \emph{same} energy (the three \(p\), the five \(d\)), electrons occupy them singly, all with parallel
 spins, before any orbital takes a second electron. The reason is electrostatic: two electrons in the
@@ -1258,6 +2747,24 @@ spins, before any orbital takes a second electron. The reason is electrostatic: 
 further quantum-mechanical stabilisation, the \textbf{exchange energy}, which grows with the number of pairs of
 parallel-spin electrons in the subshell. So pairing in \(p\) begins only with the fourth \(p\) electron, and in
 \(d\) with the sixth.
+
+An everyday analogy: passengers boarding a bus with double seats take an empty double seat each before anyone
+sits next to a stranger. The analogy captures the repulsion part of Hund's rule (strangers prefer distance); it
+says nothing about the exchange energy, which has no everyday counterpart and is the reason the singly placed
+electrons also line up with \emph{parallel} spins. Nor does the rule apply when the orbitals are not of equal
+energy: an electron does not go singly into \(2p\) while \(2s\) still has room.
+
+\begin{methodbox}{Drawing an orbital (box) diagram}
+\begin{enumerate}
+\tightlist
+\item Draw one box per orbital, grouped by subshell (one box for \(s\), three for \(p\), five for \(d\)), in
+  filling order.
+\item Place electrons as arrows, filling subshells in \((n+l)\) order (Aufbau).
+\item In a subshell, put one arrow up in each box first, then go back and add down arrows (Hund).
+\item Never more than two arrows in a box, and two arrows in one box always point opposite ways (Pauli).
+\item Count unpaired electrons: boxes with a single arrow.
+\end{enumerate}
+\end{methodbox}
 
 The three rules act at once. Nitrogen (\(Z=7\)) shows all three in a single diagram
 (Figure~\ref{fig:atom-three-rules-acting}): Aufbau sets the filling order \(1s\to2s\to2p\); Pauli fills \(1s\)
@@ -1269,7 +2776,42 @@ and \(2s\) with paired arrows; Hund spreads the three \(2p\) electrons one to a 
 \figcaption{fig:atom-three-rules-acting}{The three rules acting together to build nitrogen. Aufbau chooses which subshell fills next, Pauli caps each orbital at two opposed spins, and Hund keeps the \(2p\) electrons unpaired and parallel, the arrangement of lowest energy.}
 \end{figure}
 
+\begin{exbox}{Which rule does each diagram break?}\label{ex:atom-rule-violations}
+Four ground-state diagrams are proposed for carbon (\(Z = 6\)). Say which rule, if any, each breaks.
+\begin{center}
+\begin{tabular}{@{}llll@{}}
+ & \(1s\) & \(2s\) & \(2p\)\\
+(a) & \((\uparrow\downarrow)\) & \((\uparrow\downarrow)\) & \((\uparrow\downarrow)(\ \ )(\ \ )\)\\
+(b) & \((\uparrow\downarrow)\) & \((\uparrow\uparrow)\) & \((\uparrow)(\uparrow)(\ \ )\)\\
+(c) & \((\uparrow\downarrow)\) & \((\uparrow)\) & \((\uparrow)(\uparrow)(\uparrow)\)\\
+(d) & \((\uparrow\downarrow)\) & \((\uparrow\downarrow)\) & \((\uparrow)(\uparrow)(\ \ )\)\\
+\end{tabular}
+\end{center}
+
+\textbf{What to look for.} Six electrons; Aufbau (lower subshells full first), Pauli (at most two per box,
+opposite), Hund (singly and parallel within \(2p\) first).
+
+\textbf{Reasoning.} (a) The two \(2p\) electrons are paired while two \(2p\) boxes stand empty: Hund broken.
+(b) Two parallel arrows share the \(2s\) box: Pauli broken. (c) \(2s\) is only half full while electrons sit in
+the higher \(2p\): Aufbau broken (this arrangement is an excited state, and it reappears in the hybridisation of
+carbon in \chref{ch:bonding}). (d) Breaks nothing.
+
+\textbf{Answer.} (a) Hund; (b) Pauli; (c) Aufbau; (d) the correct ground state, \(1s^2\,2s^2\,2p^2\), with two
+unpaired electrons.
+
+\textbf{Check.} Each diagram has six arrows, so each is a diagram of neutral carbon; only the arrangement differs.
+\end{exbox}
+
+\begin{misconception}
+``Hund's rule says the electrons must all have spin up.'' It says the singly occupied orbitals have
+\emph{parallel} spins, all up or all down; by convention we draw them up. And it applies only within one set of
+equal-energy orbitals.
+\end{misconception}
+
 \subsection{Writing configurations; noble-gas notation}\label{sec:atom-writing-configurations-noble}
+
+The rules produce a box diagram; a configuration is the same information written in one line. It is the form
+used everywhere from here on, so it is worth writing it in a standard way.
 
 A configuration lists the occupied subshells with the number of electrons in each as a superscript, in order of
 increasing \(n\) (or in filling order; both are seen). Applying the rules gives, for example,
@@ -1279,10 +2821,36 @@ inner shells by the symbol of the preceding noble gas in brackets: \(\mathrm{Ca}
 outer (\textbf{valence}) electrons, the part written explicitly, are the ones that take part in chemistry; the
 core electrons are held too tightly to do so.
 
+The Class~9 shell numbers are recovered by adding the electrons with the same \(n\): calcium has \(2\) in
+\(n = 1\), \(2 + 6 = 8\) in \(n = 2\), \(2 + 6 = 8\) in \(n = 3\) and \(2\) in \(n = 4\): \(2, 8, 8, 2\). The
+configuration adds what the shell numbers hid: \emph{which} subshell each electron is in, and therefore why the
+third shell stops at \(8\) for a while (the \(3d\) subshell lies above \(4s\)).
+
+\begin{methodbox}{Writing a configuration}
+\begin{enumerate}
+\tightlist
+\item Find \(Z\) (the number of electrons for a neutral atom).
+\item Fill subshells in \((n+l)\) order, \(2\), \(6\), \(10\), \(14\) electrons for \(s\), \(p\), \(d\), \(f\),
+  until the electrons run out.
+\item Rewrite in order of \(n\) if wished (\(3d\) before \(4s\)), and abbreviate the inner part with the preceding
+  noble gas: He (2), Ne (10), Ar (18), Kr (36), Xe (54), Rn (86).
+\item Check: the superscripts add up to \(Z\); and for Cr, Cu (and some heavier elements) use the measured
+  configuration (Section~\ref{sec:atom-chromium-copper-anomalies}).
+\end{enumerate}
+\end{methodbox}
+
 \begin{exbox}{Configurations and orbital diagrams}\label{ex:atom-configurations}
 Write the configurations of S (\(Z = 16\)) and Fe (\(Z = 26\)), and find the number of unpaired electrons in
 each.
 
+\textbf{What we know.} \(Z = 16\) and \(26\); the filling order; Hund's rule for the last subshell.
+
+\textbf{What we want.} The configurations and the number of single arrows.
+
+\textbf{Plan.} Fill in \((n+l)\) order until the electrons run out, then draw boxes only for the partly filled
+subshell (the full ones have no unpaired electrons).
+
+\textbf{Solve.}
 \textbf{S:} \(1s^2\,2s^2\,2p^6\,3s^2\,3p^4 = [\mathrm{Ne}]\,3s^2\,3p^4\). Four electrons in three \(3p\) orbitals:
 by Hund's rule three go in singly and the fourth pairs, \((\uparrow\downarrow)(\uparrow)(\uparrow)\): \(2\)
 unpaired.
@@ -1290,6 +2858,27 @@ unpaired.
 \textbf{Fe:} 26 electrons in \((n+l)\) order: \(1s^2\,2s^2\,2p^6\,3s^2\,3p^6\,4s^2\,3d^6 = [\mathrm{Ar}]\,3d^6\,4s^2\)
 (written with \(3d\) before \(4s\), in order of \(n\)). Six electrons in five \(3d\) orbitals: five singly, the
 sixth pairs: \((\uparrow\downarrow)(\uparrow)(\uparrow)(\uparrow)(\uparrow)\): \(4\) unpaired.
+
+\textbf{Check.} Superscripts: \(2+2+6+2+4 = 16\) and \(2+2+6+2+6+6+2 = 26\). Sulphur's two unpaired electrons
+match its common valency of \(2\) in \(\mathrm{H_2S}\).
+\end{exbox}
+
+\begin{exbox}{Potassium: why 2, 8, 8, 1}\label{ex:atom-k-shells}
+Explain, using orbital energies, why the nineteenth electron of potassium enters the fourth shell, and write the
+configuration.
+
+\textbf{What to look for.} After argon (\(1s^2\,2s^2\,2p^6\,3s^2\,3p^6\), \(18\) electrons) the candidates are
+\(3d\) and \(4s\).
+
+\textbf{Reasoning.} \(4s\) has \(n + l = 4\), \(3d\) has \(5\), so \(4s\) is lower for this electron. Physically,
+the \(4s\) wave has inner humps that penetrate the argon core and feel a larger \(Z_\mathrm{eff}\); the \(3d\)
+wave has no inner humps, stays largely outside the core, feels a smaller \(Z_\mathrm{eff}\) and, at \(Z = 19\),
+lies higher.
+
+\textbf{Answer.} \(\mathrm{K} = [\mathrm{Ar}]\,4s^1\), shells \(2, 8, 8, 1\).
+
+\textbf{Check.} Potassium behaves like sodium (\([\mathrm{Ne}]\,3s^1\)): one \(s\) electron outside a noble-gas
+core, the configuration of an alkali metal, as its place in group 1 requires.
 \end{exbox}
 
 \begin{beyondbox}{Configuration at work}
@@ -1301,6 +2890,10 @@ and a relativistic shift of gold's \(6s\) and \(5d\) levels is why gold looks go
 \end{beyondbox}
 
 \subsection{The chromium and copper anomalies}\label{sec:atom-chromium-copper-anomalies}
+
+The rules work for the first twenty-three elements without exception. At chromium (\(Z = 24\)) and copper
+(\(Z = 29\)) they fail, and seeing why tells us what the rules really are: summaries of an energy balance, not
+laws.
 
 The \((n+l)\) rule predicts \(\mathrm{Cr} = [\mathrm{Ar}]\,3d^4\,4s^2\) and \(\mathrm{Cu} = [\mathrm{Ar}]\,3d^9\,4s^2\).
 Experiment (from spectra and magnetism) gives instead
@@ -1321,18 +2914,64 @@ pairs more than repays the small \(4s\to3d\) promotion.
 orbitals, which reduces repulsion and makes the arrangement especially stable.
 \end{itemize}
 
+\inwords{Moving one electron from \(4s\) to \(3d\) costs a little energy, because \(3d\) is slightly higher. In
+chromium and copper the move completes a half-filled or filled \(d\) set, and the extra exchange stabilisation
+gained is larger than the cost, so the atom makes the move.}
+
+The exchange pairs are counted with the pair-counting toolkit of
+Section~\ref{sec:atom-spectral-transitions-ionisation}: \(k\) parallel spins form \(k(k-1)/2\) pairs, and only
+electrons of the \emph{same} spin are counted.
+
 \begin{figure}[htbp]
 \centering
 \figinput{atom_chromium_moving_one}
 \figcaption{fig:atom-chromium-moving-one}{Why chromium is $3d^5\,4s^1$. Moving one electron from $4s$ to $3d$ raises the number of parallel-spin (exchange) pairs in $3d$ from 6 to 10, gives six unpaired electrons and a symmetric half-filled $d$ subshell; copper ($3d^{10}\,4s^1$) gains a completely filled $d$ subshell in the same way.}
 \end{figure}
 
+\begin{exbox}{Exchange pairs in copper}\label{ex:atom-cu-exchange}
+Count the \(3d\) exchange pairs in the predicted \(\mathrm{Cu}\), \([\mathrm{Ar}]\,3d^9\,4s^2\), and in the
+observed \([\mathrm{Ar}]\,3d^{10}\,4s^1\).
+
+\textbf{What we know.} \(d^9\): five spin-up and four spin-down electrons (Hund, then pairing). \(d^{10}\): five
+up and five down.
+
+\textbf{What we want.} The number of same-spin pairs in each.
+
+\textbf{Plan.} Count pairs separately among the up spins and among the down spins, \(k(k-1)/2\) each, and add.
+
+\textbf{Solve.} \(d^9\): \(\tfrac{5\times4}{2} + \tfrac{4\times3}{2} = 10 + 6 = 16\). \(d^{10}\):
+\(10 + 10 = 20\).
+
+\textbf{Check.} The move gains four pairs, the same gain as in chromium (\(6 \to 10\)), and in both cases a
+\(d\) set becomes symmetric. The \(4s\) electrons are not counted: exchange is counted within the degenerate set.
+\end{exbox}
+
+\textbf{How far the explanation goes.} The exchange-and-symmetry argument is a sound guide for the first
+transition series, and it is what examinations expect. It is honest to add that it is a rationalisation after
+the fact, not a prediction. The true ground state is whichever arrangement gives the lowest \emph{total} energy,
+and the differences involved here are small, a fraction of an electronvolt. In the heavier transition series the
+simple story stops working: molybdenum, below chromium, is \(4d^5\,5s^1\) as expected, but tungsten, below
+molybdenum, is \(5d^4\,6s^2\), obeying the \((n+l)\) rule; niobium is \(4d^4\,5s^1\), which completes nothing; and
+palladium is \(4d^{10}\,5s^0\), with no \(s\) electron at all. These configurations are measured, not deduced, and
+no short rule predicts them all. For CBSE, JEE and NEET, learn Cr and Cu (and their ions) as the exceptions of
+the first series, and treat any heavier exception as a fact to be quoted.
+
 The same stability shows up elsewhere: nitrogen (\(2p^3\), half-filled) has a higher ionisation enthalpy
 than oxygen (\(2p^4\)), a dip you will meet in \chref{ch:periodic}. Do not over-apply the idea, though: the
 neighbours of chromium and copper (V, Mn, Ni, Zn) follow the \((n+l)\) rule, and only Cr and Cu break it in the
 first transition series.
 
+\begin{misconception}
+``Half-filled subshells are so stable that atoms always rearrange to reach them.'' Vanadium (\(3d^3\,4s^2\)) does
+not move an electron to become \(3d^4\,4s^1\), and nickel (\(3d^8\,4s^2\)) does not become \(3d^{10}\). The
+rearrangement happens only when it actually completes \(d^5\) or \(d^{10}\) \emph{and} the gain exceeds the cost,
+which in the first series is true only for Cr and Cu.
+\end{misconception}
+
 \subsection{Configurations of ions}\label{sec:atom-configurations-ions}
+
+Most transition-metal chemistry is the chemistry of ions, and here the filling order gives a wrong answer if
+applied backwards. The rule for ions is simple once the reason is clear.
 
 To form a \textbf{cation}, remove electrons from the orbital with the \emph{highest \(n\)} first (and, within
 that shell, from \(p\) before \(s\)). For transition metals this means the \(4s\) electrons leave \emph{before}
@@ -1346,11 +2985,45 @@ penetrate the argon core poorly but are pulled in strongly by the growing nuclea
 \(4s\) in energy, and the \(4s\) electrons, farthest from the nucleus on average, are the easiest to remove.
 The half-filled \(d^5\) of \(\mathrm{Fe^{3+}}\) also explains why iron(III) is so common.
 
+\begin{exbox}{Configurations of transition-metal ions}\label{ex:atom-ion-configs}
+Write the configurations and unpaired-electron counts of \(\mathrm{Mn^{2+}}\) (\(Z_\mathrm{Mn} = 25\)),
+\(\mathrm{Cu^{+}}\), \(\mathrm{Cu^{2+}}\) (\(Z_\mathrm{Cu} = 29\)) and \(\mathrm{Zn^{2+}}\) (\(Z_\mathrm{Zn} = 30\)).
+
+\textbf{What we know.} \(\mathrm{Mn} = [\mathrm{Ar}]\,3d^5\,4s^2\); \(\mathrm{Cu} = [\mathrm{Ar}]\,3d^{10}\,4s^1\)
+(the exception); \(\mathrm{Zn} = [\mathrm{Ar}]\,3d^{10}\,4s^2\).
+
+\textbf{What we want.} Each ion's configuration and its number of single arrows.
+
+\textbf{Plan.} Remove \(4s\) electrons first, then \(3d\); then apply Hund's rule to the \(d\) set.
+
+\textbf{Solve.}
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}llc@{}}
+\toprule
+ion & configuration & unpaired\\
+\midrule
+\(\mathrm{Mn^{2+}}\) & \([\mathrm{Ar}]\,3d^5\) & 5\\
+\(\mathrm{Cu^{+}}\) & \([\mathrm{Ar}]\,3d^{10}\) & 0\\
+\(\mathrm{Cu^{2+}}\) & \([\mathrm{Ar}]\,3d^9\) & 1\\
+\(\mathrm{Zn^{2+}}\) & \([\mathrm{Ar}]\,3d^{10}\) & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Check.} Electron counts: \(25 - 2 = 23 = 18 + 5\); \(29 - 1 = 28 = 18 + 10\); \(29 - 2 = 27\);
+\(30 - 2 = 28\). \(\mathrm{Mn^{2+}}\) and \(\mathrm{Fe^{3+}}\) are isoelectronic (\(23\) electrons each), and both
+are \(d^5\).
+\end{exbox}
+
 \begin{misconception}
 The rule ``\(4s\) fills before \(3d\) but empties before \(3d\)'' looks contradictory but is not. Once \(3d\) is
 occupied it lies below \(4s\) in energy, so on ionisation the \(4s\) electrons leave first. Always remove from
 the highest principal quantum number, not from the last orbital you filled.
 \end{misconception}
+
+Counting unpaired electrons, as in the last two examples, is more than a bookkeeping exercise: it can be
+measured, and the measurement is what confirmed the configurations above.
 
 \subsection{Unpaired electrons and magnetic moment}\label{sec:atom-magnetic-moment}
 
@@ -1368,16 +3041,66 @@ proof)
 where BM is the Bohr magneton. For \(n = 1, 2, 3, 4, 5\): \(\mu = 1.73, 2.83, 3.87, 4.90, 5.92\ \mathrm{BM}\).
 \end{keybox}
 
+\inwords{Count the unpaired electrons, \(n\); multiply \(n\) by \(n + 2\); the square root is the magnetic
+moment in Bohr magnetons. More unpaired electrons, a stronger magnet.}
+
 Here \(n\) counts unpaired electrons, not the principal quantum number; the context always makes clear which is
-meant. Running the formula backwards identifies an ion's configuration from its measured moment.
+meant. Running the formula backwards identifies an ion's configuration from its measured moment. The
+\textbf{Bohr magneton} is simply the natural unit of magnetism for one electron, as the electronvolt is a natural
+unit of energy.
+
+The formula is \emph{spin-only}: it ignores any magnetism from the electrons' orbital motion. For first-series
+transition-metal ions in compounds the orbital part is largely quenched by the surrounding atoms, so the formula
+works well; for the lanthanoids it does not, and measured moments differ markedly from it.
 
 \begin{exbox}{Magnetic moment of an ion}\label{ex:atom-magnetic}
 Find the spin-only magnetic moment of \(\mathrm{Cr^{3+}}\) (\(Z_{\mathrm{Cr}} = 24\)).
 
-\(\mathrm{Cr} = [\mathrm{Ar}]\,3d^5\,4s^1\). Remove the \(4s\) electron first, then two \(3d\):
+\textbf{What we know.} \(\mathrm{Cr} = [\mathrm{Ar}]\,3d^5\,4s^1\) (an exception); the charge is \(+3\).
+
+\textbf{What we want.} \(\mu\) in BM.
+
+\textbf{Plan.} Remove three electrons, \(4s\) first; count unpaired electrons; substitute.
+
+\textbf{Solve.} \(\mathrm{Cr} = [\mathrm{Ar}]\,3d^5\,4s^1\). Remove the \(4s\) electron first, then two \(3d\):
 \(\mathrm{Cr^{3+}} = [\mathrm{Ar}]\,3d^3\), three electrons in separate \(d\) orbitals, \(n = 3\) unpaired.
 \(\mu = \sqrt{3\times5} = \sqrt{15} = 3.87\ \mathrm{BM}\).
+
+\textbf{Check.} \(24 - 3 = 21 = 18 + 3\) electrons. The answer appears in the keybox list for \(n = 3\).
 \end{exbox}
+
+\begin{exbox}{From a measured moment back to the ion}\label{ex:atom-moment-backwards}
+A salt of a first-series transition metal in the \(+2\) state has a magnetic moment of \(4.90\ \mathrm{BM}\).
+How many unpaired electrons does the ion have, and which two \(\mathrm{M^{2+}}\) ions fit?
+
+\textbf{What we know.} \(\mu = 4.90\ \mathrm{BM}\); \(\mu = \sqrt{n(n+2)}\).
+
+\textbf{What we want.} \(n\), then the ions.
+
+\textbf{Plan.} Square: \(n(n+2) = \mu^2\). Since \(n\) is a small whole number (\(0\) to \(5\) for a \(d\) set),
+try values rather than solve a quadratic.
+
+\textbf{Solve.} \(\mu^2 = 24.0\). Trying \(n = 4\): \(4\times6 = 24\). So \(n = 4\) unpaired electrons, a \(d^4\)
+or \(d^6\) ion (Hund: \(d^4\) is four singles; \(d^6\) is one pair and four singles). As \(\mathrm{M^{2+}}\),
+\(d^4\) is \(\mathrm{Cr^{2+}}\) (\(24 - 2 = 22 = 18 + 4\)) and \(d^6\) is \(\mathrm{Fe^{2+}}\) (\(26 - 2 = 24 = 18 + 6\)).
+
+\textbf{Check.} \(\sqrt{24} = 4.90\). A moment alone cannot tell \(d^4\) from \(d^6\); the chemistry of the salt
+must decide.
+\end{exbox}
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does the nineteenth electron of potassium go into \(4s\) rather than \(3d\)? (\(4s\) has the lower
+  \(n + l\), \(4\) against \(5\): it penetrates the argon core and lies lower in energy at \(Z = 19\).)
+\item Why can an orbital not hold three electrons? (By Pauli's principle no two electrons share all four quantum
+  numbers; in one orbital only \(m_s\) can differ, and it has only two values.)
+\item Write the configuration of \(\mathrm{Cu}\) and of \(\mathrm{Cu^{2+}}\). (\([\mathrm{Ar}]\,3d^{10}\,4s^1\);
+  \([\mathrm{Ar}]\,3d^9\).)
+\item Which is paramagnetic, \(\mathrm{Zn^{2+}}\) or \(\mathrm{Fe^{3+}}\), and what is the spin-only moment of the
+  paramagnetic one? (\(\mathrm{Fe^{3+}}\), \(3d^5\) with five unpaired electrons: \(\sqrt{35} = 5.92\ \mathrm{BM}\);
+  \(\mathrm{Zn^{2+}}\), \(3d^{10}\), is diamagnetic.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Summary}\label{sec:atom-summary}
 
