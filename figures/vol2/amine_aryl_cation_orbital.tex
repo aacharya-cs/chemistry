@@ -1,0 +1,40 @@
+% fig:amine-aryl-cation-orbital: why an aryl cation is so unstable. (a) The phenyl cation's empty orbital is an
+% sp2 hybrid in the plane of the ring, at right angles to the p orbitals of the pi system, so the ring cannot
+% feed it. (b) A tertiary alkyl cation's empty orbital is a p orbital that the neighbouring C-H bonds can
+% overlap with (hyperconjugation). Cached by \tikzfig.
+\begin{tikzpicture}[font=\small]
+% ---------------- (a) phenyl cation, ring seen obliquely (y squashed)
+\begin{scope}
+\def\ry{0.42}
+% p orbitals: back carbons first (angles 60,120,180), then the front ones
+\foreach \ang in {120,60,180,0,240,300}{
+  \coordinate (c) at ({1.3*cos(\ang)},{1.3*\ry*sin(\ang)});
+  \fill[cPrim!28,draw=cPrim,hair line] ($(c)+(0,0.5)$) ellipse (0.15 and 0.45);
+  \fill[cPrim!12,draw=cPrim,hair line] ($(c)+(0,-0.5)$) ellipse (0.15 and 0.45);}
+% ring
+\draw[outline] (0:1.3) \foreach \ang in {60,120,...,360}{ -- ({1.3*cos(\ang)},{1.3*\ry*sin(\ang)})};
+\foreach \ang in {60,120,180,240,300}{\fill[cInk] ({1.3*cos(\ang)},{1.3*\ry*sin(\ang)}) circle (1.3pt);}
+\fill[cCrim] (1.3,0) circle (1.6pt);
+% empty sp2 lobe in the ring plane
+\draw[cCrim,thin line,dash pattern=on 2pt off 1.5pt,fill=white] (2.05,0) ellipse (0.62 and 0.2);
+\node[text=cCrim] at (1.62,0.42) {$+$};
+\node[text=cCrim,align=left,anchor=west,font=\footnotesize] at (2.0,-0.75) {empty sp$^2$ orbital\\in the ring plane};
+\node[text=cPrim,align=right,anchor=east,font=\footnotesize] at (-1.6,0) {p orbitals of\\the $\pi$ system,\\at $90^\circ$ to\\the ring plane};
+\node[font=\footnotesize\bfseries] at (0.3,-2.2) {(a) phenyl cation: no overlap, no help};
+\end{scope}
+% ---------------- (b) tertiary alkyl cation
+\begin{scope}[xshift=7.9cm]
+\coordinate (C) at (0,0);
+\fill[white,draw=cCrim,thin line,dash pattern=on 2pt off 1.5pt] (0,0.55) ellipse (0.17 and 0.5);
+\fill[white,draw=cCrim,thin line,dash pattern=on 2pt off 1.5pt] (0,-0.55) ellipse (0.17 and 0.5);
+\draw[outline] (C)--(-1.15,0) (C)--(0.62,-0.45) (C)--(0.62,0.45);
+\fill[cCrim] (C) circle (1.6pt);
+\node[text=cCrim] at (0.4,0) {$+$};
+\node[text=cSteel] at (-1.55,0) {$\mathrm{CH_3}$};
+\node[text=cSteel] at (1.02,-0.6) {$\mathrm{CH_3}$};
+\node[text=cSteel] at (1.02,0.6) {$\mathrm{CH_3}$};
+\node[text=cCrim,align=center,font=\footnotesize] at (-1.0,0.85) {empty p\\orbital};
+\node[text=cInk,align=center,font=\footnotesize] at (0,-1.55) {C--H bonds of the methyl groups\\overlap with it (hyperconjugation)};
+\node[font=\footnotesize\bfseries] at (0,-2.2) {(b) tertiary alkyl cation: fed by neighbours};
+\end{scope}
+\end{tikzpicture}

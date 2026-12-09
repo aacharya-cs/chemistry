@@ -1,0 +1,22 @@
+% fig:amine-solvation-ammonium: hydrogen bonding of water to the N-H hydrogens of the methylammonium,
+% dimethylammonium and trimethylammonium ions (three, two and one N-H); cached by \tikzfig.
+\begin{tikzpicture}[font=\small]
+% each panel: groups on N+ at 45, 135, 225, 315 degrees; every N-H hydrogen carries a water molecule
+\foreach \px/\hangs/\mangs/\name/\nh in {%
+  0/{45,225,315}/{135}/{methylammonium}/{three N--H, three waters},%
+  4.6/{45,315}/{135,225}/{dimethylammonium}/{two N--H, two waters},%
+  9.2/{45}/{135,225,315}/{trimethylammonium}/{one N--H, one water}}{
+\begin{scope}[xshift=\px cm]
+\node[text=cInk] at (0,0) {$\mathrm{N^{+}}$};
+\foreach \ang in \hangs {
+  \draw[outline] (\ang:0.3)--(\ang:0.82);
+  \node[text=cInk] at (\ang:1.02) {$\mathrm{H}$};
+  \draw[cPrim,thin line,dash pattern=on 2pt off 1.5pt] (\ang:1.25)--(\ang:1.8);
+  \node[text=cPrim] at (\ang:2.15) {$\mathrm{OH_2}$};}
+\foreach \ang in \mangs {
+  \draw[outline] (\ang:0.3)--(\ang:0.82);
+  \node[text=cSteel] at (\ang:1.18) {$\mathrm{CH_3}$};}
+\node[align=center,text=cInk] at (0,-2.3) {\name\\\footnotesize\nh};
+\end{scope}}
+\node[anchor=west,text=cPrim,font=\footnotesize] at (-1.6,2.5) {dashed: hydrogen bond to a water oxygen};
+\end{tikzpicture}

@@ -112,3 +112,16 @@ No item needs an owner decision. Note for the owner (outside this chapter, not a
 `tools/stylecheck.py` currently reports many duplicate labels between `chapters/vol2/ch07-alcohols.tex`
 and Vol I ch01/ch06 (`arch:basic-*`, `sec:eqm-*`, `ch:equilibrium`), apparently a scratch-file collision
 in another agent's chapter. It does not affect this chapter's gate.
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01 (see reviews/vol1-ch01.md). One writer. All existing content, labels and numbers kept;
+every new number recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| F1 | why carbon | Class 10 opening; valency check; catenation by bond energies (Si–O vs C–O); hybridisation from a count (keybox); σ/π counting | fixed |
+| F2 | drawing, classifying | Bond-line reading method box, hidden hydrogens (Figure found-skeletal-hydrogens); classification example; why functional groups matter | fixed |
+| F3 | series, DoU | Arithmetic-progression toolkit (14n + 2); degrees of carbon; DoU examples and impossible formulae | fixed |
+| F4 | IUPAC | Word-root table; locant-comparison toolkit; drawing from a name (Figure found-name-to-structure); about 30 worked names in both directions; correcting wrong names | fixed |
+| F5 | every section | Check-your-understanding box | fixed |

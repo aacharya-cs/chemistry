@@ -91,3 +91,14 @@ misconceptions 6 + 1 trapbox, motivbox 1, figures 9 (8 floats + 1 figbox in a me
 |---|---|---|---|---|
 | 48 | ch03 Section on basicity of amines | ch03 and ch10 now both tabulate alkylamine pKb values (identical numbers). Recommendation: keep both (ch03 introduces, ch10 extends), or let ch03 point forward to Table tab:amine-alkyl-data and Fig. amine-basicity-gas-water | none (other chapter) | owner |
 | 49 | Fig. amine-basicity-gas-water | Gas-phase proton affinities are NIST values, not NCERT data (beyond syllabus, used only to show the trend). Recommendation: keep, as the caption flags the axis | none | owner |
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01. One writer. All existing content, labels and numbers kept; every new number recomputed.
+
+| # | where | change | status |
+|---|---|---|---|
+| N1 | preparations | Two strategies; oxidation-state ladder and balanced tin equation with a mass example; Gabriel mechanism box; Hofmann migration with 13C check and mass example; method-choice table | fixed |
+| N2 | basicity | pKb comparison toolkit; solvation (Figure amine-solvation-ammonium); methylamine order quantified; aniline weakness by counting resonance structures; separation example | fixed |
+| N3 | reactions, diazonium | Acylation arrow by arrow; Hinsberg as a chain of questions with method box; why aryl diazonium is stable cold (Figure amine-aryl-cation-orbital); replacement-reagent and coupling-pH examples; colour of azo dyes | fixed |
+| N4 | every section | Check-your-understanding box | fixed |

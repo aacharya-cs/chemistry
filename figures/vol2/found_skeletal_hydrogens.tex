@@ -1,0 +1,66 @@
+% fig:found-skeletal-hydrogens: reading a bond-line formula; each skeletal drawing beside the same molecule with every carbon and its hidden hydrogens written in (added 2026-12-08)
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\tikzset{sk/.style={thick,cInk}, lb/.style={inner sep=1.2pt}, hh/.style={text=cCrim}}
+% ---------- row 1: 5,5-dimethylhex-3-en-2-ol, skeletal ----------
+\def\dx{0.65}\def\dy{0.375}
+\coordinate (a1) at (0,0);
+\coordinate (a2) at (\dx,\dy);
+\coordinate (a3) at (2*\dx,0);
+\coordinate (a4) at (3*\dx,\dy);
+\coordinate (a5) at (4*\dx,0);
+\coordinate (a6) at (5*\dx,\dy);
+\coordinate (a7) at (5*\dx,-\dy);
+\coordinate (a8) at (4*\dx,-0.75);
+\coordinate (ao) at (\dx,\dy+0.62);
+\draw[sk] (a1)--(a2)--(a3) (a4)--(a5)--(a6) (a5)--(a7) (a5)--(a8);
+\draw[sk] (a3)--(a4);
+\draw[sk] ($(a3)!0.12!(a4)+(0.05,-0.085)$)--($(a3)!0.88!(a4)+(0.05,-0.085)$);
+\draw[sk] (a2)--(ao) node[above,inner sep=1pt]{OH};
+\node[font=\scriptsize,text=cInk!65] at (2*\dx,-1.6) {(a) bond-line};
+% arrow
+\draw[->,thick,cInk!50] (3.75,0)--(4.55,0);
+% ---------- row 1: expanded ----------
+\begin{scope}[xshift=5.35cm]
+\def\ex{1.05}\def\ey{0.55}
+\node[lb] (b1) at (0,0) {C\textcolor{cCrim}{H$_3$}};
+\node[lb] (b2) at (\ex,\ey) {C\textcolor{cCrim}{H}};
+\node[lb] (b3) at (2*\ex,0) {C\textcolor{cCrim}{H}};
+\node[lb] (b4) at (3*\ex,\ey) {C\textcolor{cCrim}{H}};
+\node[lb] (b5) at (4*\ex,0) {C};
+\node[lb] (b6) at (5*\ex,\ey) {C\textcolor{cCrim}{H$_3$}};
+\node[lb] (b7) at (5*\ex,-\ey) {C\textcolor{cCrim}{H$_3$}};
+\node[lb] (b8) at (4*\ex,-1.0) {C\textcolor{cCrim}{H$_3$}};
+\node[lb] (bo) at (\ex,\ey+0.75) {OH};
+\draw[sk] (b1)--(b2) (b2)--(b3) (b4)--(b5) (b5)--(b6) (b5)--(b7) (b5)--(b8) (b2)--(bo);
+\draw[sk,double,double distance=1.6pt] (b3)--(b4);
+\node[font=\scriptsize,text=cInk!65] at (0,-0.42) {C1};
+\node[font=\scriptsize,text=cInk!65] at (\ex-0.45,\ey+0.3) {C2};
+\node[font=\scriptsize,text=cInk!65] at (2*\ex,-0.42) {C3};
+\node[font=\scriptsize,text=cInk!65] at (3*\ex,\ey+0.38) {C4};
+\node[font=\scriptsize,text=cInk!65] at (4*\ex-0.42,-0.2) {C5};
+\node[font=\scriptsize,text=cInk!65] at (5*\ex+0.15,\ey+0.38) {C6};
+\node[font=\scriptsize,text=cInk!65] at (2.5*\ex,-1.6) {(b) every C and H written: \(\mathrm{C_8H_{16}O}\)};
+\end{scope}
+% ---------- row 2: methylcyclohexane, skeletal ----------
+\begin{scope}[yshift=-4.0cm,xshift=1.3cm]
+\def\r{0.62}
+\foreach \k in {0,...,5}{\coordinate (r\k) at ({90+60*\k}:\r);}
+\draw[sk] (r0)--(r1)--(r2)--(r3)--(r4)--(r5)--cycle;
+\draw[sk] (r0)--++(0,0.55);
+\node[font=\scriptsize,text=cInk!65] at (0,-1.25) {(c) bond-line};
+\end{scope}
+\draw[->,thick,cInk!50] (3.75,-4.0)--(4.55,-4.0);
+% ---------- row 2: expanded ----------
+\begin{scope}[yshift=-4.1cm,xshift=7.9cm]
+\def\R{1.0}
+\node[lb] (q0) at (90:\R) {C\textcolor{cCrim}{H}};
+\node[lb] (q1) at (150:\R) {C\textcolor{cCrim}{H$_2$}};
+\node[lb] (q2) at (210:\R) {C\textcolor{cCrim}{H$_2$}};
+\node[lb] (q3) at (270:\R) {C\textcolor{cCrim}{H$_2$}};
+\node[lb] (q4) at (330:\R) {C\textcolor{cCrim}{H$_2$}};
+\node[lb] (q5) at (30:\R) {C\textcolor{cCrim}{H$_2$}};
+\node[lb] (qm) at (0,\R+0.8) {C\textcolor{cCrim}{H$_3$}};
+\draw[sk] (q0)--(q1) (q1)--(q2) (q2)--(q3) (q3)--(q4) (q4)--(q5) (q5)--(q0) (q0)--(qm);
+\node[font=\scriptsize,text=cInk!65,align=center] at (0,-1.62) {(d) every C and H written: \(\mathrm{C_7H_{14}}\)};
+\end{scope}
+\end{tikzpicture}
