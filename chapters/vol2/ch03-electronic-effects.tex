@@ -14,13 +14,23 @@ them to rank the stability of reactive intermediates and the strength of acids a
 mechanism in the chapters that follow rests on what is built here; it is the operating system of organic
 chemistry.
 
+Class~10 science showed you carbon sharing electrons in covalent bonds, and gave you ethanol and ethanoic acid as
+the first members of their families. It told you that ethanoic acid is a weak acid, but not \emph{why} it is an
+acid at all while ethanol, which also has an O--H group, is not; and it drew the bonds of benzene, if at all, as a
+hexagon without saying why that ring behaves so differently from ethene. Those are exactly the questions this
+chapter answers, and every answer is built from two things you already have: opposite charges attract (and like
+charges repel), and electrons in molecules occupy orbitals whose shapes and overlap were worked out in
+\chref{ch:bonding}.
+
 \begin{motivbox}{What this chapter does, and what it builds on}
 The chapter starts from three ideas of Volume~I. Electronegativity (\chref{ch:periodic},
 Section~\ref{sec:periodic-definition-trends-importance}) decides which end of a bond carries the electrons;
 bond polarity and dipole moments (\chref{ch:bonding}, Section~\ref{sec:bond-bond-polarity}) turn that into
 partial charges; resonance and hybridisation (\chref{ch:bonding}, Sections~\ref{sec:bond-resonance}
 and~\ref{sec:bond-part-hybridisation}) explain how electrons spread over several atoms and why an sp orbital
-holds its electrons more tightly than an sp\(^3\) one. From Volume~II it uses the hybridisation of carbon and
+holds its electrons more tightly than an sp\(^3\) one. The molecular orbitals of \chref{ch:bonding}
+(Section~\ref{sec:bond-core-idea-lcao}) and the standing-wave picture of the electron in \chref{ch:atom} return
+when we ask why hyperconjugation and aromaticity work. From Volume~II it uses the hybridisation of carbon and
 the language of primary, secondary and tertiary carbons of \chref{ch:orgfound}. The first part asks how
 bonds break and introduces the inductive and electromeric effects; the second develops resonance,
 hyperconjugation and aromaticity; the third uses all four effects to rank carbocations, carbanions and free
@@ -36,9 +46,16 @@ S\textsubscript{N}1 and S\textsubscript{N}2 mechanisms (\chref{ch:halo}), the ac
 
 A reaction is a rearrangement of electrons: old bonds break and new ones form. So we begin with the two ways
 a bond can break, and with the effect that decides, in a molecule that has not yet reacted, where its
-electrons sit.
+electrons sit. Nothing in this part needs more than the electronegativity scale of \chref{ch:periodic}, the idea
+of a polar bond from \chref{ch:bonding}, Hess's law from \chref{ch:thermo}, and the p\(K_a\) scale of
+\chref{ch:equilibrium}; a short toolkit box revises the one piece of arithmetic that is new.
 
 \subsection{How bonds break: homolysis and heterolysis}\label{sec:elec-bonds-break-homolysis}
+
+Class~10 wrote chemical equations that say what goes in and what comes out, but nothing about the path between.
+Yet two reactions with the same overall equation can follow quite different paths, at very different speeds, and
+the path is where all of organic chemistry's predictive power lies. Every path begins with a bond breaking, so
+the first question is: in how many ways can a bond break?
 
 A covalent bond is a shared pair of electrons (\chref{ch:bonding}, Section~\ref{sec:bond-covalent-bond}).
 When it breaks, the pair can be divided in only two ways.
@@ -54,6 +71,47 @@ deal of energy in the gas phase, so heterolysis happens almost only in polar sol
 dipoles cluster around each ion and stabilise it, and for bonds that are already polar, such as C--Br or
 C--O.
 
+\inwords{Homolysis shares the electrons out fairly, one each, and makes two neutral fragments with an odd electron.
+Heterolysis gives both electrons to one partner and makes a pair of ions. Which happens depends on how unequally
+the bond was shared to begin with, and on whether the surroundings can look after the ions.}
+
+How large is the energy difference? Example~\ref{ex:elec-heterolysis-energy} puts a number on it for hydrogen
+chloride, and the number explains at once why heterolysis needs a polar solvent.
+
+\begin{exbox}{Why heterolysis needs a polar solvent: hydrogen chloride}\label{ex:elec-heterolysis-energy}
+Hydrogen chloride is a gas made of covalent molecules, yet it ionises completely in water. Compare the energy
+needed to break the H--Cl bond homolytically and heterolytically in the gas phase.
+
+\textbf{What we know.} From Volume~I: H--Cl bond enthalpy \(431\ \mathrm{kJ\,mol^{-1}}\)
+(Table~\ref{tab:bond-lengths-enthalpies}); ionisation enthalpy of hydrogen \(1312\ \mathrm{kJ\,mol^{-1}}\)
+(\chref{ch:atom}); electron-gain enthalpy of chlorine \(-349\ \mathrm{kJ\,mol^{-1}}\) (\chref{ch:periodic}).
+
+\textbf{What we want.} \(\Delta H\) for \(\mathrm{HCl(g) \to H^\bullet(g) + Cl^\bullet(g)}\) and for
+\(\mathrm{HCl(g) \to H^+(g) + Cl^-(g)}\).
+
+\textbf{Plan.} Homolysis is just the bond enthalpy. For heterolysis use Hess's law (\chref{ch:thermo}): break the
+bond homolytically, then move one electron from the hydrogen atom to the chlorine atom.
+
+\begin{center}
+\begin{tabular}{@{}lr@{}}\toprule
+Step & \(\Delta H\) / \(\mathrm{kJ\,mol^{-1}}\) \\ \midrule
+\(\mathrm{HCl \to H^\bullet + Cl^\bullet}\) (homolysis) & \(+431\) \\
+\(\mathrm{H^\bullet \to H^+ + e^-}\) (ionise hydrogen) & \(+1312\) \\
+\(\mathrm{Cl^\bullet + e^- \to Cl^-}\) (chlorine gains the electron) & \(-349\) \\ \midrule
+\(\mathrm{HCl \to H^+ + Cl^-}\) (heterolysis) & \(+1394\) \\ \bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} Homolysis costs \(431\ \mathrm{kJ\,mol^{-1}}\); heterolysis in the gas phase costs
+\(431 + 1312 - 349 = 1394\ \mathrm{kJ\,mol^{-1}}\), more than three times as much. The extra is the work of pulling
+a positive ion away from a negative one.
+
+\textbf{Check.} In water the ions are surrounded by water dipoles, and the energy released by this hydration
+(well over \(1000\ \mathrm{kJ\,mol^{-1}}\) for the two ions together) repays that cost; that is
+why HCl ionises in water but never splits into ions in the gas phase. Heterolysis is a reaction of
+solutions; homolysis is a reaction of gases, nonpolar solvents and light.
+\end{exbox}
+
 Chemists record these electron movements with \textbf{curly arrows}. A full-headed curly arrow moves a
 \emph{pair} of electrons; a half-headed ``fish-hook'' arrow moves \emph{one} electron, so a homolysis needs
 two of them. Every arrow starts where the electrons are, at a bond or a lone pair, and ends where they go,
@@ -67,6 +125,13 @@ shows both kinds of fission.
 \figcaption{fig:elec-two-ways-bond}{The two ways a bond can break. In homolysis two fish-hook arrows, each moving one electron, start at the middle of the Cl--Cl bond, one going to each chlorine atom. In heterolysis one curly arrow carries the whole C--Br bonding pair to bromine, which leaves as bromide; the carbon, having lost its share of the pair, becomes a carbocation. Count the electrons round each atom before and after.}
 \end{figure}
 
+Think of a curly arrow as an accountant's entry rather than a picture of motion: it records which electrons end
+up where, so that the charges on the products can be worked out by counting. Bromine in C--Br owns one electron
+of the bonding pair (plus its six non-bonding electrons, seven in all, the number it has as a neutral atom); after
+heterolysis it owns both, eight in all, one more than neutral, so it is \(\mathrm{Br^-}\). The carbon owned one and
+now owns none, so it is one electron short of neutral and carries \(+1\). The same counting, applied to every arrow
+in this book, is the formal-charge rule of \chref{ch:bonding} (Section~\ref{sec:bond-formal-charge}) in action.
+
 The fragments formed (radicals, carbocations, which are carbon cations, and carbanions, which are carbon
 anions) are \textbf{reactive intermediates}: short-lived, high-energy species that are formed in one step
 of a reaction and consumed in the next. Whether a reaction goes, how fast, and which product it gives are
@@ -78,22 +143,43 @@ Classify each fission and say what is formed: (a) the O--O bond of di-\emph{tert
 \(\mathrm{(CH_3)_3CO{-}OC(CH_3)_3}\), on heating in benzene; (b) the C--Cl bond of 2-chloro-2-methylpropane
 in aqueous ethanol.
 
-\emph{Reasoning.} Ask whether the bond is polar and whether the medium can stabilise ions.
+\textbf{What to look for.} Is the bond polar (do the two atoms differ in electronegativity)? Can the medium
+stabilise ions (is the solvent polar)? Is there heat or light to supply the energy for homolysis?
 
-(a) The O--O bond joins two identical atoms, so it is nonpolar; benzene is a nonpolar solvent, and the bond
-is weak (about \(150\ \mathrm{kJ\,mol^{-1}}\)). It breaks homolytically: two fish-hook arrows start at the
-middle of the O--O bond, one ending on each oxygen, giving two \emph{tert}-butoxyl radicals
+\textbf{Reasoning.} (a) The O--O bond joins two identical atoms, so it is nonpolar; benzene is a nonpolar solvent,
+and the bond is weak (about \(150\ \mathrm{kJ\,mol^{-1}}\)). It breaks homolytically: two fish-hook arrows start at
+the middle of the O--O bond, one ending on each oxygen, giving two \emph{tert}-butoxyl radicals
 \(\mathrm{(CH_3)_3CO^\bullet}\). This is why peroxides are used to start radical reactions.
 
 (b) The C--Cl bond is polar (\(\mathrm{C}^{\delta+}{-}\mathrm{Cl}^{\delta-}\)) and aqueous ethanol is a
 polar solvent. It breaks heterolytically: one curly arrow from the middle of the C--Cl bond to Cl gives
 \(\mathrm{Cl^-}\) and the tertiary carbocation \(\mathrm{(CH_3)_3C^+}\). This is the first step of the
 S\textsubscript{N}1 reaction of \chref{ch:halo}.
+
+\textbf{Answer.} (a) Homolysis, two alkoxyl radicals; (b) heterolysis, a carbocation and a chloride ion.
+
+\textbf{Check.} Count electrons. In (a) each oxygen ends with seven valence electrons (one unpaired), so the
+fragments are neutral radicals, as two fish-hooks require. In (b) chlorine ends with eight (an anion) and the
+carbon with six (a cation); the total charge is still zero.
 \end{exbox}
+
+\begin{misconception}
+``Heterolysis always gives the anion to the atom that ends up negative in the product I want.'' Heterolysis gives
+the pair to the \emph{more electronegative} atom, because that is where the pair already spends more of its time.
+A C--Br bond breaks to \(\mathrm{C^+}\) and \(\mathrm{Br^-}\), never to \(\mathrm{C^-}\) and \(\mathrm{Br^+}\).
+And a curly arrow is never drawn \emph{from} the atom that becomes positive: the arrow starts at the bond and points
+to the atom that takes the electrons.
+\end{misconception}
+
+Homolysis and heterolysis describe a bond at the moment it breaks. Long before that, while the molecule is still
+sitting quietly in its bottle, its electrons are already unevenly spread, and that unevenness decides which bond
+will break and where a reagent will attack. The first effect that describes it is the inductive effect.
 
 \subsection{Polar bonds and the inductive effect}\label{sec:elec-polar-bonds-inductive}
 
-A bond between atoms of different electronegativity is \textbf{polar}: the shared pair sits closer to the
+Class~10 drew the bonds of methane and ethanol as plain lines, as if every shared pair sat exactly halfway between
+the two atoms. That is true only when the two atoms are identical. A bond between atoms of different
+electronegativity is \textbf{polar}: the shared pair sits closer to the
 more electronegative atom, which carries a partial negative charge \(\delta-\), leaving a partial positive
 charge \(\delta+\) on its partner (\chref{ch:bonding}, Section~\ref{sec:bond-bond-polarity}). Chlorine (3.0 on
 Pauling's scale) is more electronegative than carbon (2.5), so in chloroethane the C--Cl bond is polarised
@@ -114,27 +200,92 @@ pictures the relay.
 \figcaption{fig:elec-effect-chlorine-1}{The −I effect of chlorine in 1-chlorobutane. Each bond pair is displaced towards Cl (arrows, thinner further away), so each carbon carries a smaller partial positive charge than the one before; by C3 or C4 the effect has almost gone. The δ notation is only qualitative: δδ+ means ``smaller than δ+''.}
 \end{figure}
 
+\inwords{An electronegative atom tugs on the electrons of the bond it is in; the carbon it is tugging becomes
+slightly positive, so that carbon tugs, more gently, on the next bond along; and so on down the chain, each tug
+weaker than the last. No electron changes its bond; each pair only leans a little.}
+
+\subsubsection{Why the inductive effect fades along a chain}
+
+Two separate reasons make the relay weak, and both come from electrostatics.
+
+\emph{First, each link passes on only a fraction.} A σ bond is held tightly between two nuclei, in an orbital that
+points straight along the bond axis (\chref{ch:bonding}, Section~\ref{sec:bond-sigma-bond}). When the charge at one
+end changes, the pair leans towards it, but only slightly: it cannot leave the region between its own two nuclei.
+So C1, which carries a partial charge \(\delta\), makes C2 carry only a fraction of that, call it \(f\delta\) with
+\(f\) less than one; C2 then makes C3 carry \(f\) of \emph{its} charge, \(f^2\delta\); C3 makes C4 carry
+\(f^3\delta\). A quantity multiplied again and again by the same fraction shrinks very fast (the toolkit below).
+
+\emph{Second, the charge that does the pulling is further away.} By Coulomb's law the attraction between two
+charges weakens as the distance between them grows. A carbon three bonds from the chlorine is about twice as far
+from it, through space, as the carbon it is bonded to; part of the inductive effect actually acts directly through space
+(chemists call that part the \emph{field effect}), and that part weakens with distance too.
+
+Both reasons say the same thing: the effect is strongest on the atom next to the electronegative group and has
+almost vanished three or four bonds away.
+
+\begin{methodbox}{Maths toolkit: repeated multiplication by the same fraction}
+\textbf{The pattern.} If something keeps a fixed fraction \(f\) of its size at each step, then after \(n\) steps it
+is \(f^n\) of what it started as. With \(f = 0.4\): one step leaves \(0.4\), two steps \(0.4\times0.4 = 0.16\),
+three steps \(0.064\). Each step multiplies, it does not subtract, so the size falls quickly at first and then
+creeps towards zero without ever quite reaching it. (Compound interest is the same pattern with \(f\) greater than
+one.)
+
+\textbf{Finding \(f\) from data.} Divide each value by the one before it. If the ratios are all about the same,
+the pattern fits and their common value is \(f\). If you know only the first and the third values, \(f^2\) is
+their ratio, so \(f\) is its square root.
+
+\textbf{From p\(K_a\) to \(K_a\).} A fall of \(\Delta\) in p\(K_a\) means \(K_a\) is multiplied by \(10^{\Delta}\),
+because p\(K_a = -\log K_a\). Logarithms and powers of ten were introduced in \chref{ch:equilibrium}
+(Section~\ref{sec:eqm-ph-scale}, ``Maths toolkit: logarithms''); a calculator gives \(10^{0.77} = 5.9\) directly.
+\end{methodbox}
+
 How fast does it fade? Acid strengths measure it, because, as Section~\ref{sec:elec-makes-acid-strong} will
-show, an electron-withdrawing group near a --COOH group makes the acid stronger. Example~\ref{ex:elec-inductive-decay}
-turns that into a number.
+show, an electron-withdrawing group near a --COOH group makes the acid stronger: it pulls electron density away
+from the negatively charged carboxylate ion left behind when the acid loses \(\mathrm{H^+}\), spreading and so
+stabilising that charge. Example~\ref{ex:elec-inductive-decay} turns that into a number, and
+Figure~\ref{fig:elec-inductive-decay} draws it.
 
 \begin{exbox}{Measuring how fast the inductive effect fades}\label{ex:elec-inductive-decay}
 Butanoic acid has p\(K_a\) 4.82; its 2-, 3- and 4-chloro derivatives have p\(K_a\) 2.86, 4.05 and 4.52. By
 what factor does the chlorine atom increase \(K_a\) in each position, and by roughly how much does its
 effect shrink for each bond further from the --COOH group?
 
-\emph{Reasoning.} Each unit of p\(K_a\) is a factor of 10 in \(K_a\) (p\(K_a = -\log K_a\)), so the ratio of
-\(K_a\) values is \(10^{\Delta}\), where \(\Delta\) is the drop in p\(K_a\).
+\textbf{What we know.} Four p\(K_a\) values; p\(K_a = -\log K_a\).
 
-\(\Delta\) is \(4.82-2.86 = 1.96\) at C2, \(4.82-4.05 = 0.77\) at C3 and \(4.82-4.52 = 0.30\) at C4. The
-factors are \(10^{1.96} = 91\), \(10^{0.77} = 5.9\) and \(10^{0.30} = 2.0\). The effect on p\(K_a\) falls by
-\(1.96/0.77 = 2.5\) from C2 to C3, and by \(0.77/0.30 = 2.6\) from C3 to C4: each extra bond cuts the
-inductive effect to roughly 40\% of its value. Three bonds away, a chlorine atom merely doubles \(K_a\).
+\textbf{What we want.} The factor by which \(K_a\) grows at each position, and the fraction \(f\) passed on per bond.
+
+\textbf{Plan.} Each unit of p\(K_a\) is a factor of 10 in \(K_a\), so the ratio of \(K_a\) values is
+\(10^{\Delta}\), where \(\Delta\) is the drop in p\(K_a\). Then divide successive \(\Delta\) values (toolkit above).
+
+\begin{center}
+\begin{tabular}{@{}lccc@{}}\toprule
+Position of Cl & p\(K_a\) & \(\Delta = 4.82 - \mathrm{p}K_a\) & \(K_a\) multiplied by \(10^{\Delta}\) \\ \midrule
+C2 & 2.86 & 1.96 & 91 \\
+C3 & 4.05 & 0.77 & 5.9 \\
+C4 & 4.52 & 0.30 & 2.0 \\ \bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Solve.} The effect on p\(K_a\) falls by \(1.96/0.77 = 2.5\) from C2 to C3, and by \(0.77/0.30 = 2.6\) from
+C3 to C4: each extra bond cuts the inductive effect to roughly 40\% of its value (\(f \approx 0.39\)). Three bonds
+away, a chlorine atom merely doubles \(K_a\).
+
+\textbf{Check.} The two ratios agree (2.5 and 2.6), so the ``same fraction each step'' model fits. It predicts that
+a chlorine one bond further still (at C5 of a longer acid) would lower p\(K_a\) by only about
+\(0.30 \times 0.39 \approx 0.12\), multiplying \(K_a\) by a factor of about 1.3: too small to matter in most
+arguments. That is the quantitative meaning of ``negligible beyond about three bonds''.
 \ans{\(\times 91,\ \times 5.9,\ \times 2.0\); about 2.5-fold weaker per bond}
 \end{exbox}
 
+\begin{figure}[htbp]
+\centering
+\tikzfig{elec_inductive_decay}
+\figcaption{fig:elec-inductive-decay}{How fast the inductive effect fades, measured by the fall in p$K_a$ of butanoic acid caused by one chlorine atom. Moving the chlorine one bond further from --COOH keeps only about 0.39 of the effect (dashed curve, the ``same fraction each step'' pattern), so $K_a$ is multiplied by 91, then 5.9, then only 2.0. The open bar at C5 is the pattern's estimate, not a measurement.}
+\end{figure}
+
 Groups that withdraw electrons through σ bonds more strongly than hydrogen exert a \textbf{−I effect};
-groups that release electrons relative to hydrogen exert a \textbf{+I effect}. The same acid-strength method
+groups that release electrons relative to hydrogen exert a \textbf{+I effect}. Hydrogen is the zero of the scale
+because almost every organic group replaces a hydrogen atom. The same acid-strength method
 ranks them: put the group X on the \(\mathrm{CH_2}\) of ethanoic acid and see how far the p\(K_a\) of
 \(\mathrm{XCH_2COOH}\) falls (Table~\ref{tab:elec-inductive-scale}).
 
@@ -170,6 +321,10 @@ The resulting orders are:
 group, and the more of them, the larger the effect.
 \end{keybox}
 
+\inwords{Read the −I list as ``how hard does this group pull electrons towards itself?'' and the +I list as ``how
+readily does this group let its electrons drift away?''. Hydrogen sits at the bottom of both lists: it is the
+reference everything else is measured against.}
+
 The orders follow from two ideas. A group withdraws strongly if the atom attached to the chain is very
 electronegative (F, O, N) or carries a positive charge (\(\mathrm{{-}NR_3^+}\), and the nitrogen of
 \(\mathrm{{-}NO_2}\), which carries a formal \(+\) charge); a negatively charged group (\(\mathrm{{-}O^-}\),
@@ -180,6 +335,35 @@ attached, so electron density drifts away from the alkyl group. More alkyl branc
 The position of --COOH is a common source of disagreement: some books put it above --F, but the p\(K_a\) of
 malonic acid, \(\mathrm{HOOCCH_2COOH}\) (2.83, or 3.13 once the two equivalent COOH groups are allowed
 for), shows that --COOH withdraws about as strongly as --I, and less than --F.
+
+The halogens show the first idea most cleanly. Along F, Cl, Br, I the electronegativity falls (4.0, 3.0, 2.8,
+2.5), and the p\(K_a\) of \(\mathrm{XCH_2COOH}\) rises in the same order (2.59, 2.86, 2.90, 3.18): the weaker the
+pull, the weaker the acid. Why should the order of a number measured on whole molecules follow a property of single
+atoms so faithfully? Because both measure the same thing, the hold of a nucleus, screened by its inner electrons,
+on electrons in a bond (\chref{ch:periodic}).
+
+\begin{exbox}{Ranking acids by the inductive effect}\label{ex:elec-inductive-rank}
+Without looking at Table~\ref{tab:elec-inductive-scale}, arrange in order of increasing acid strength:
+ethanoic acid, propanoic acid, fluoroethanoic acid, chloroethanoic acid, methoxyethanoic acid
+(\(\mathrm{CH_3OCH_2COOH}\)) and 4-chlorobutanoic acid.
+
+\textbf{What to look for.} Every acid has the same --COOH group, so differences come from the group attached and
+how far away it is.
+
+\textbf{Reasoning.} A −I group on the carbon next to --COOH stabilises the carboxylate and strengthens the acid;
+the more electronegative the attached atom, the stronger the effect: F \(>\) Cl \(>\) O of \(\mathrm{OCH_3}\)
+(oxygen is very electronegative, but its pull is shared out over the methyl group it also carries, and the table
+confirms it is the weakest of the three). A chlorine three bonds further away has a much smaller effect (only
+about 0.3 p\(K_a\) units, Example~\ref{ex:elec-inductive-decay}). A methyl group is +I and weakens the acid
+slightly.
+
+\textbf{Answer.} Propanoic \(<\) ethanoic \(<\) 4-chlorobutanoic \(<\) methoxyethanoic \(<\) chloroethanoic
+\(<\) fluoroethanoic.
+
+\textbf{Check.} The p\(K_a\) values from the table and the example: 4.87, 4.76, 4.52, 3.57, 2.86, 2.59, falling
+steadily, as the order requires. (4-Chlorobutanoic acid is compared here with ethanoic acid; strictly its parent is
+butanoic acid, 4.82, but the two parents differ by only 0.06.)
+\end{exbox}
 
 \begin{ideabox}{The inductive effect is a ranking tool}
 The inductive effect tells you whether a group helps or hurts a nearby charge. An electron-withdrawing (−I)
@@ -196,18 +380,31 @@ also not the same as the hyperconjugation or resonance of the next part, which d
 neighbouring orbitals.
 \end{misconception}
 
-\textbf{Limits.} The inductive effect is small (worth at most about 2 p\(K_a\) units from one group next to
-the charged centre) and is easily outweighed by resonance. The +I effect of alkyl groups is the weakest
+\textbf{Limits.} The inductive effect is small: one neutral group next to the charged centre is worth about 2 to 3
+p\(K_a\) units at most (3.1 for --NO\(_2\) in Table~\ref{tab:elec-inductive-scale}), and it is easily outweighed by
+resonance. The +I effect of alkyl groups is the weakest
 and least certain entry: in the gas phase, with no solvent, larger alkyl groups actually stabilise a
 \emph{negative} charge too, by their polarisability, so 2-methylpropan-2-ol is a stronger acid than methanol
 in the gas phase, the reverse of the order in water. The solution orders in this chapter include the effect
-of the solvent.
+of the solvent. And the ``same fraction per bond'' model is a rule of thumb, not a law: in a ring, where two paths
+of bonds connect the same pair of atoms, and in rigid molecules, the through-space part can make the effect larger
+than the bond count suggests.
+
+The inductive effect is always present but always small, because σ electrons are held tightly. What happens to
+electrons that are held less tightly, those of a π bond, when a reagent comes close? That is the electromeric
+effect.
 
 \subsection{The electromeric effect}\label{sec:elec-electromeric-effect}
 
 The inductive effect is permanent. A second effect appears only when a reagent attacks a multiple bond, and
 it is the reason π bonds react so readily: π electrons are held further from the nuclei than σ electrons
-(\chref{ch:orgfound}, Section~\ref{sec:found-bonds-bonds}) and can be shifted completely. As an electrophile
+(\chref{ch:orgfound}, Section~\ref{sec:found-bonds-bonds}) and can be shifted completely. The orbital picture of
+\chref{ch:bonding} (Section~\ref{sec:bond-pi-bond}) shows why: a π bond is made by \emph{sideways} overlap of two
+\(p\) orbitals, above and below the bond axis, which is weaker than the head-on overlap of a σ bond. The bond
+enthalpies agree. A C=C bond (\(614\ \mathrm{kJ\,mol^{-1}}\)) is not twice as strong as a C--C bond
+(\(348\ \mathrm{kJ\,mol^{-1}}\)): the π part adds only \(614 - 348 = 266\ \mathrm{kJ\,mol^{-1}}\), less than the σ
+part. Loosely held electrons, lying out in the open above and below the molecule, are exactly what an approaching
+charged reagent can push or pull. As an electrophile
 (\(\mathrm{H^+}\), say) approaches a C=C or C=O bond, the π pair shifts entirely to one atom; if the reagent
 is removed before it bonds, the pair shifts back. This temporary, complete transfer of π electrons in
 response to an attacking reagent is the \textbf{electromeric effect} (E effect).
@@ -217,11 +414,37 @@ the addition of \(\mathrm{H^+}\) to an alkene: the pair forms the new C--H bond.
 pair moves \emph{away} from the atom attacked, as when a nucleophile such as \(\mathrm{CN^-}\) attacks the
 carbon of a C=O group and the π pair is pushed onto oxygen (Figure~\ref{fig:elec-electromeric-effect}).
 
+\inwords{An electron-hungry reagent (an electrophile) pulls the π pair towards the atom it is attacking: +E. An
+electron-rich reagent (a nucleophile) cannot accept more electrons, so it pushes the π pair away from the atom it
+attacks, onto the other atom of the double bond: −E. Which one you have depends on the kind of reagent.}
+
 \begin{figure}[htbp]
 \centering
 \figinput{elec_electromeric_effect}
 \figcaption{fig:elec-electromeric-effect}{The electromeric effect. Top: the π pair of ethene moves to the carbon that becomes bonded to H$^+$ (+E), leaving the other carbon positive. Bottom: as cyanide attacks the carbonyl carbon of propanone, the C=O π pair moves onto oxygen (−E), which becomes an alkoxide. In both cases the arrow starts at the π bond.}
 \end{figure}
+
+\begin{exbox}{Is the electromeric effect +E or −E?}\label{ex:elec-electromeric-sign}
+Say whether each shift is +E or −E, and which atom ends up positive or negative: (a) \(\mathrm{H^+}\) attacks the
+oxygen of propanone; (b) the hydroxide ion attacks the carbonyl carbon of ethanal; (c) \(\mathrm{Br^+}\) (from
+\(\mathrm{Br_2}\)) attacks a carbon of ethene.
+
+\textbf{What to look for.} Is the reagent an electrophile (positive or electron-poor, wants a pair) or a
+nucleophile (negative or with a lone pair, gives a pair)? Which atom does it attach to?
+
+\textbf{Reasoning.} (a) \(\mathrm{H^+}\) is an electrophile and bonds to oxygen; the C=O π pair moves \emph{to}
+oxygen to make the O--H bond: +E. Carbon is left with six electrons and a positive charge,
+\(\mathrm{(CH_3)_2C^+{-}OH}\). (b) \(\mathrm{OH^-}\) is a nucleophile and bonds to carbon; carbon cannot hold ten
+electrons, so the π pair moves \emph{away} from carbon onto oxygen: −E. Oxygen becomes \(\mathrm{O^-}\).
+(c) \(\mathrm{Br^+}\) is an electrophile; the π pair moves to the carbon it attacks, forming the C--Br bond: +E.
+The other carbon becomes positive.
+
+\textbf{Answer.} (a) +E, carbon positive; (b) −E, oxygen negative; (c) +E, the other carbon positive.
+
+\textbf{Check.} In every case the arrow starts at the π bond, and total charge is conserved: \(+1\) in (a) and
+(c), \(-1\) in (b). In (a) and (b) it is always oxygen, the more electronegative atom, that ends up with the
+electrons, which is why C=O reacts with electrophiles at oxygen and with nucleophiles at carbon.
+\end{exbox}
 
 \begin{remarkbox}{Inductive and electromeric effects compared}
 The inductive effect is permanent, partial (a displacement, shown by δ signs) and transmitted through σ
@@ -230,30 +453,74 @@ to π bonds and present only while a reagent is attacking. When the two act in o
 electromeric effect wins while the reaction is under way, because it is a complete transfer.
 \end{remarkbox}
 
+\begin{misconception}
+``+E means the π pair moves towards the positive end of the bond.'' The sign refers to the \emph{reagent}, not to
+the bond's polarity: +E means the pair moves towards the atom the reagent attaches to, −E away from it. With a
+C=O group, an electrophile attacks oxygen (+E) and a nucleophile attacks carbon (−E), yet in both cases the pair
+ends on oxygen.
+\end{misconception}
+
+\textbf{Limits.} The electromeric effect is a description of the first instant of a reaction, not of the molecule
+at rest; it cannot be measured on its own, and modern books simply draw it as the first curly arrow of a
+mechanism. It is worth keeping as a name because NCERT uses it, and because the distinction it makes
+(permanent and partial versus temporary and complete) is the one that separates ground-state effects from
+mechanisms.
+
 These two effects describe electrons moving \emph{along} σ bonds or \emph{within} one π bond. Many of the
 most important effects in organic chemistry, however, come from electrons spread over several atoms at once,
 and that needs the idea of resonance.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does the C--Br bond of 2-bromo-2-methylpropane break heterolytically in water but the Br--Br bond of
+  bromine break homolytically in sunlight? (C--Br is polar and water stabilises the ions; Br--Br is nonpolar, and
+  in the gas phase or a nonpolar solvent separating ions costs far too much.)
+\item A chlorine atom at C2 of butanoic acid multiplies \(K_a\) by 91. Roughly what would two bonds further
+  away do? (Two more steps at about 0.4 each leave \(0.16\) of the effect: about \(1.96 \times 0.16 = 0.3\)
+  p\(K_a\) units, a factor of 2, as found for C4.)
+\item Which is the stronger acid, \(\mathrm{BrCH_2COOH}\) or \(\mathrm{ICH_2COOH}\), and why? (\(\mathrm{BrCH_2COOH}\),
+  2.90 against 3.18: bromine is more electronegative than iodine, so it is more strongly −I.)
+\item When \(\mathrm{H^+}\) adds to ethene, is the electromeric shift +E or −E? (+E: the π pair moves to the carbon
+  that bonds to \(\mathrm{H^+}\).)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Resonance, Hyperconjugation and Aromaticity}\label{sec:elec-part-resonance-hyperconjugation-aromaticity}
 
 The inductive effect is too weak to explain why phenol is a million times more acidic than ethanol, or why
 benzene refuses to add bromine. Both facts come from \emph{delocalisation}: electrons that are not confined to
 one bond or one atom. This part develops the idea in three steps: resonance, hyperconjugation (a weaker
-relative), and aromaticity (its most powerful form).
+relative), and aromaticity (its most powerful form). The tool throughout is the curly arrow of the previous part,
+now used not to break bonds but to compare drawings of the same molecule.
 
 \subsection{When one drawing is not enough: resonance}\label{sec:elec-when-one-drawing}
+
+Class~10 taught you to draw a molecule with one structure: each line a shared pair, each atom with its octet. For
+most molecules that single drawing is enough. For some it cannot be, because the experimental facts sit between
+two equally good drawings.
 
 \chref{ch:bonding} (Section~\ref{sec:bond-resonance}) introduced resonance with ozone and the carbonate
 ion, \(\mathrm{CO_3^{2-}}\). Carbonate can be drawn with one C=O and two C--O\(^-\) bonds, but experiment
 shows all three C--O bonds are identical (129 pm, between a C--O single bond, 143 pm, and a C=O double
-bond, 120 pm). The same is true of the two C--O bonds of a carboxylate ion and the six C--C bonds of benzene
-(139 pm). No single Lewis structure describes these species. Instead, we draw several \textbf{resonance
-structures} (canonical forms) and recognise that the real molecule is a \textbf{resonance hybrid}: a single
+bond, 121 pm). The same is true of the two C--O bonds of a carboxylate ion and the six C--C bonds of benzene
+(139 pm, between C--C, 154 pm, and C=C, 134 pm). No single Lewis structure describes these species. Instead, we
+draw several \textbf{resonance structures} (canonical forms) and recognise that the real molecule is a
+\textbf{resonance hybrid}: a single
 structure, intermediate between them, in which some electrons are \textbf{delocalised} over several atoms.
 The double-headed arrow \(\leftrightarrow\) between resonance structures does \emph{not} mean that the
 molecule flips back and forth (\chref{ch:bonding} names this misconception); it means that the truth is a
 blend of the drawings, as a rhinoceros might be described to someone who has never seen one as ``a cross
 between a unicorn and a dragon'': a real animal described by two imaginary ones.
+
+\inwords{Resonance structures are several imperfect drawings of one real molecule. None of them exists; the
+molecule is permanently the blend. We need more than one drawing only because a Lewis structure can show a bond
+as single or double, but never as one and a half.}
+
+What lets the electrons spread out? In the ethanoate ion the carbon and both oxygens are sp\(^2\) hybridised and lie
+in one plane, and each has a \(p\) orbital standing at right angles to that plane (\chref{ch:bonding},
+Section~\ref{sec:bond-pi-bond}). The three parallel \(p\) orbitals overlap side by side into one continuous
+π system over all three atoms, and the four electrons in it (the C=O π pair and one oxygen lone pair) belong to the
+whole system, not to one bond. Resonance is the Lewis-structure way of describing that delocalisation.
 
 Curly arrows generate one resonance structure from another. The arrows move only π electrons and lone pairs;
 no σ bond is broken. Figure~\ref{fig:elec-ethanoate-ion-moving} shows the ethanoate ion: a lone pair of the
@@ -267,8 +534,11 @@ upper oxygen, so that carbon never exceeds its octet.
 \end{figure}
 
 Resonance structures must obey strict rules, because they are different descriptions of the \emph{same}
-molecule:
+molecule. \chref{ch:bonding} gave them in general; here they are restated as the working procedure an organic
+chemist uses, with the curly arrows that produce each new structure.
 
+\begin{methodbox}{Drawing resonance structures with curly arrows}
+\textbf{The rules every structure must obey.}
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
@@ -284,17 +554,158 @@ molecule:
   Delocalisation needs a continuous system of parallel \(p\) orbitals, so the atoms involved must lie in (or
   near) one plane.
 \end{enumerate}
+\textbf{The arrows.}
+\begin{enumerate}
+\def\labelenumi{\alph{enumi}.}
+\tightlist
+\item
+  An arrow starts at a lone pair (or a negative charge, which is a lone pair) or at a π bond; never at a σ bond,
+  a positive charge or a hydrogen atom. (Hyperconjugation, later in this part, is the one place where an arrow starts
+  at a σ bond.)
+\item
+  A lone pair can only move into the bond to a \emph{neighbouring} atom, making it a π bond. A π bond can only
+  move onto one of its own atoms (becoming a lone pair) or into the next bond along (shifting the π bond by one
+  position).
+\item
+  If an arrow would give an atom more than eight electrons, a second arrow must, at the same time, move a pair
+  \emph{away} from that atom. If the arrow ends at an atom with an empty orbital (a carbocation carbon), one
+  arrow is enough.
+\item
+  Recount the formal charges: an atom that has given a lone pair into a bond becomes one unit more positive; an
+  atom that has received a pair as a lone pair becomes one unit more negative.
+\end{enumerate}
+\textbf{The check.} Same atoms in the same places, same total charge, same number of electrons, every second-period
+atom with at most eight. Then look for further arrows from the new structure, until you return to a structure
+already drawn.
+\end{methodbox}
+
+\inwords{Push electrons only from where electrons are (lone pairs, π bonds), only one atom or bond along, and
+never pile more than eight round an atom: if one arrow pushes a pair in, another must push a pair out.}
 
 Delocalisation is possible in a few recurring patterns, and recognising them is most of the skill: a lone
 pair next to a π bond (as in ethanoate, phenol, amides); a π bond next to an empty \(p\) orbital (the allyl
 and benzyl cations); a π bond next to another π bond (buta-1,3-diene, benzene); and a π bond to an
-electronegative atom conjugated with another π bond (propenal, nitrobenzene).
+electronegative atom conjugated with another π bond (propenal, nitrobenzene). A lone pair next to an empty
+\(p\) orbital (an oxygen or nitrogen next to a carbocation) is a fifth pattern, met with carbocations in
+Section~\ref{sec:elec-carbocations}. In each pattern the arrows follow the same recipe:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{0.36\textwidth}p{0.56\textwidth}@{}}\toprule
+Pattern & Arrows \\ \midrule
+lone pair next to a π bond & two: lone pair into the bond; π pair onto the far atom \\
+lone pair next to an empty \(p\) & one: lone pair into the bond to the cationic atom \\
+π bond next to an empty \(p\) & one: π pair into the bond to the cationic atom \\
+π bond next to a π bond to O or N & two: first π pair into the middle bond; C=O (or C=N) π pair onto O (or N) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{exbox}{Generating resonance structures with curly arrows}\label{ex:elec-resonance-arrows}
+Draw the resonance structures of (a) propenal, \(\mathrm{CH_2{=}CH{-}CHO}\); (b) methoxyethene,
+\(\mathrm{CH_2{=}CH{-}OCH_3}\); (c) nitromethane, \(\mathrm{CH_3NO_2}\), whose Lewis structure has one N=O, one
+N--O\(^-\) and a positive charge on nitrogen.
+
+\textbf{What to look for.} Find the pattern: which lone pairs and π bonds sit next to each other?
+
+\textbf{Reasoning.} (a) Propenal has a C=C next to a C=O: the fourth pattern. One arrow moves the C=C π pair into
+the C--C bond between C2 and C3 (the carbonyl carbon is C1); carbon C1 would then have ten electrons, so a second
+arrow moves the C=O π pair onto oxygen. Result: \(\mathrm{{}^{+}CH_2{-}CH{=}CH{-}O^-}\). The positive charge has
+appeared on the end carbon C3, the β-carbon, which is the carbon a nucleophile attacks in many reactions of such
+compounds.
+
+(b) Methoxyethene has an oxygen lone pair next to a C=C: the first pattern. One arrow moves the lone pair into the
+O--C bond; a second moves the C=C π pair onto the end carbon. Result:
+\(\mathrm{{}^{-}CH_2{-}CH{=}O^{+}{-}CH_3}\). Here the effect runs the other way from (a): the end carbon
+becomes \emph{negative}, so it is the end carbon that electrophiles attack.
+
+(c) The oxygen of N--O\(^-\) carries a lone pair next to the N=O π bond: the first pattern again. One arrow makes the
+N--O\(^-\) bond double; the other moves the N=O π pair onto the other oxygen. The new structure is the old one with
+the two oxygens exchanged, so the two structures are equivalent.
+
+\textbf{Answer.}
+\[
+\text{(a)}\ \mathrm{CH_2{=}CH{-}CH{=}O \leftrightarrow {}^{+}CH_2{-}CH{=}CH{-}O^-};\qquad
+\text{(b)}\ \mathrm{CH_2{=}CH{-}O{-}CH_3 \leftrightarrow {}^{-}CH_2{-}CH{=}O^{+}{-}CH_3};
+\]
+(c) two equivalent structures, each N--O bond of order 1.5, each oxygen \(-\tfrac12\).
+
+\textbf{Check.} Total charge zero in every structure; no carbon, nitrogen or oxygen over eight electrons; no atom
+moved. In (c) nitrogen keeps its \(+1\) throughout, because it never gains or loses a lone pair, and both N--O bonds
+of nitromethane are indeed the same length.
+\end{exbox}
+
+\subsubsection{Which contributor matters most?}
 
 The structures do not contribute equally. The more stable a structure would be on its own, the more it
 resembles the hybrid. Structures contribute more if they have, in order of importance: more covalent bonds;
 complete octets on every atom; less separation of opposite charges; any negative charge on the more
 electronegative atom and positive charge on the less electronegative atom. Equivalent structures contribute
 equally.
+
+Why that order? Each criterion is an energy argument. A covalent bond is worth several hundred
+\(\mathrm{kJ\,mol^{-1}}\) (Table~\ref{tab:bond-lengths-enthalpies}), so a structure with one bond fewer is far higher
+in energy. An atom without its octet has an empty, low-lying orbital and is badly electron-deficient. Separating a
+\(+\) from a \(-\) costs the work of pulling opposite charges apart (the same cost that made gas-phase heterolysis
+so expensive in Example~\ref{ex:elec-heterolysis-energy}). And an electronegative atom holds extra electrons with
+a lower energy than an electropositive one does. The first two criteria involve whole bonds and whole electron
+pairs; the last two involve only where a charge sits, which is why they come last.
+
+\begin{methodbox}{Ranking resonance contributors}
+Compare the structures one criterion at a time, in this order, and stop at the first that separates them.
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item \textbf{More covalent bonds} is better.
+\item \textbf{Every second-period atom with a full octet} is better (this overrides the electronegativity rule below).
+\item \textbf{Fewer formal charges, and opposite charges closer together}, is better; a neutral structure beats a
+  charge-separated one.
+\item \textbf{Negative charge on the more electronegative atom}, positive charge on the less electronegative, is
+  better.
+\end{enumerate}
+Equivalent structures contribute equally, and the more nearly equal the contributors, the larger the resonance
+stabilisation.
+\end{methodbox}
+
+\inwords{The hybrid looks most like the drawing that would be most comfortable on its own: most bonds, all
+octets full, fewest charges, and any charge on the atom that can best carry it.}
+
+\begin{exbox}{Judging which contributor matters most}\label{ex:elec-rank-contributors}
+For each pair, say which structure contributes more and what that tells us about the real species: (a) the enolate
+ion of ethanal, \(\mathrm{CH_2{=}CH{-}O^- \leftrightarrow {}^{-}CH_2{-}CH{=}O}\); (b) protonated propanone,
+\(\mathrm{(CH_3)_2C{=}O^{+}H \leftrightarrow (CH_3)_2C^{+}{-}OH}\); (c) methoxyethene, from
+Example~\ref{ex:elec-resonance-arrows}.
+
+\textbf{What to look for.} Go down the ranking method box criterion by criterion.
+
+\textbf{Reasoning.} (a) Both structures have the same number of bonds, every atom has an octet, and each carries one
+charge. The fourth criterion decides: oxygen (3.5) carries a negative charge better than carbon (2.5), so
+\(\mathrm{CH_2{=}CH{-}O^-}\) contributes more. Both still matter: the carbon end carries real negative charge, and the
+enolate can react at carbon or at oxygen (\chref{ch:carbonyl}).
+
+(b) Both structures have one charge, but they differ in bonds and octets. The first has one more bond (C=O) and
+every atom with an octet; in the second the carbon has only six electrons. The first two criteria decide, in favour
+of \(\mathrm{(CH_3)_2C{=}O^{+}H}\), even though it puts the positive charge on the \emph{more} electronegative atom.
+The second structure still contributes, and it explains why a protonated carbonyl carbon is far more open to attack
+by a weak nucleophile than an ordinary one: it carries a real share of the positive charge. This is how acids
+catalyse reactions of aldehydes and ketones.
+
+(c) The neutral structure has the same number of bonds as the charge-separated one, all octets complete in both,
+but no charges; it contributes far more. The minor structure is still enough to make the end carbon of
+methoxyethene electron-rich.
+
+\textbf{Answer.} (a) O\(^-\) form; (b) the oxonium form \(\mathrm{(CH_3)_2C{=}O^{+}H}\); (c) the neutral form.
+
+\textbf{Check.} In (b), had we applied the electronegativity rule first we would have chosen the wrong structure;
+the octet rule comes before it for exactly this reason.
+\end{exbox}
+
+\begin{misconception}
+``The major contributor is the real structure, and the minor one can be ignored.'' The real molecule is the hybrid,
+and the minor contributor tells you where the reactivity is. The minor structure of propenal puts a \(+\) charge on
+the end carbon; of methoxyethene, a \(-\) charge on it; of protonated propanone, a \(+\) charge on carbon. Reactions
+happen exactly there.
+\end{misconception}
 
 \begin{keybox}{Delocalisation lowers energy}
 A molecule or ion described by several resonance structures is more stable than any one of them would be,
@@ -305,25 +716,36 @@ contributing structures are equivalent, as in carboxylate ions and benzene.
 
 Why should spreading electrons out lower their energy? An electron confined to a small region has a large
 kinetic energy (the wave nature of the electron, \chref{ch:atom}, means that squeezing it into a smaller
-space raises its energy); letting it range over several atoms lowers that energy. This is stated here without
-proof, because the full argument needs the quantum mechanics of molecular orbitals.
+space raises its energy); letting it range over several atoms lowers that energy. \chref{ch:atom} showed this for an
+electron in a box of width \(L\) (Figure~\ref{fig:atom-electron-confined-one}): its lowest energy is proportional to
+\(1/L^2\), so letting the electron spread over a box one and a half times as wide cuts that energy to
+\((1/1.5)^2 \approx 0.44\) of its value. A π electron spread over three atoms instead of two is in a longer box.
+The box is only a cartoon of a molecule (real electrons also feel the attraction of each nucleus), so this
+explanation is offered as a picture, not a proof; the full argument needs the quantum mechanics of molecular
+orbitals.
 
 \begin{exbox}{Drawing and ranking the resonance structures of an amide}\label{ex:elec-amide-resonance}
 Draw the resonance structures of ethanamide, \(\mathrm{CH_3CONH_2}\), say which contributes more, and use
 the result to explain why its C--N bond (136 pm) is much shorter than the C--N bond of methylamine
 (147 pm), and why amides are hardly basic.
 
-\emph{Reasoning.} Look for the pattern ``lone pair next to a π bond'': the nitrogen lone pair sits next to
+\textbf{What to look for.} The pattern ``lone pair next to a π bond'': the nitrogen lone pair sits next to
 the C=O bond.
 
-One curly arrow moves the N lone pair into the C--N bond; a second moves the C=O π pair onto oxygen. This
-gives \(\mathrm{CH_3C(O^-){=}N^+H_2}\), alongside the ordinary structure \(\mathrm{CH_3C({=}O){-}NH_2}\).
+\textbf{Reasoning.} One curly arrow moves the N lone pair into the C--N bond; a second moves the C=O π pair onto
+oxygen. This gives \(\mathrm{CH_3C(O^-){=}N^+H_2}\), alongside the ordinary structure \(\mathrm{CH_3C({=}O){-}NH_2}\).
 Both have the same number of bonds and complete octets, but the second separates charge, so the neutral
 structure contributes more. The charge-separated structure is nevertheless important, because it puts the
 negative charge on the electronegative oxygen. The hybrid therefore has partial C=N double-bond character
 (hence the short C--N bond, and a planar nitrogen), and the nitrogen lone pair is partly drawn into the
-C=O group, so it is not available to accept a proton. Amides are essentially neutral
+C=O group, so it is not available to accept a proton.
+
+\textbf{Answer.} The neutral structure contributes more; the charge-separated one makes the C--N bond partly double
+and ties up the nitrogen lone pair. Amides are essentially neutral
 (Section~\ref{sec:elec-basicity-amines-nitrogen}).
+
+\textbf{Check.} 136 pm lies between a C--N single bond (147 pm) and a C=N double bond (about 128 pm), nearer the
+single bond, just as a ``mostly neutral, partly charge-separated'' hybrid requires.
 \end{exbox}
 
 Benzene gives the clearest measurement of resonance energy, by Hess's law (\chref{ch:thermo}).
@@ -340,11 +762,22 @@ both end as cyclohexane, benzene must start \(360 - 208 = 152\ \mathrm{kJ\,mol^{
 \figcaption{fig:elec-enthalpies-hydrogenation-kj}{Enthalpies of hydrogenation (kJ mol$^{-1}$), all measured down to cyclohexane, reveal the resonance energy of benzene. Three isolated C=C bonds would release $3\times 120 = 360$; benzene releases only 208, so it lies about 150 kJ mol$^{-1}$ lower than a Kekulé structure. This extra stability is why benzene resists addition reactions, which would destroy its delocalised ring, and prefers substitution, which preserves it (\chref{ch:hydrocarbons}).}
 \end{figure}
 
+\begin{misconception}
+``A resonance structure with a charge can be ignored because the molecule is neutral.'' Charge-separated structures
+of neutral molecules (the amide, propenal, methoxyethene above) contribute less, but they are the ones that explain
+the short bonds, the dipole moments and the sites of reaction. Equally wrong is the opposite error: ``more
+resonance structures always means more stable.'' Structures that break the octet rule or pile up charges add almost
+nothing; it is the number of \emph{good} structures, and how nearly equal they are, that counts.
+\end{misconception}
+
 \textbf{Limits.} Resonance needs overlapping, parallel \(p\) orbitals. If the atoms are forced out of one
 plane, the delocalisation, and with it the stabilisation, is lost; this ``steric inhibition of resonance''
 returns in the \emph{ortho} effect of Section~\ref{sec:elec-alcohols-phenols-carboxylic}. And resonance
 structures are a bookkeeping device of Lewis structures: molecular-orbital theory describes the same
 delocalisation directly, and is needed to explain aromaticity (Section~\ref{sec:elec-aromaticity-special-stability}).
+
+Resonance so far has been a property of a whole molecule. Its most useful form, for predicting reactions, is what
+happens when one group carries its lone pair or its π bond into the π system of the rest of the molecule.
 
 \subsection{The mesomeric (resonance) effect}\label{sec:elec-mesomeric-resonance-effect}
 
@@ -361,6 +794,15 @@ effect} (M or R effect).
 \textbf{−R (−M) groups} withdraw electrons from the π system into an electronegative atom; the atom
 attached to the ring carries a π bond to a more electronegative atom: \(\mathrm{{-}NO_2}\), \(\mathrm{{-}CN}\),
 \(\mathrm{{-}CHO}\), \(\mathrm{{-}COR}\), \(\mathrm{{-}COOH}\), \(\mathrm{{-}COOR}\), \(\mathrm{{-}SO_3H}\).
+
+\inwords{Look only at the atom joined to the ring or double bond. If it has a lone pair it can push that pair in:
++R. If it is doubly (or triply) bonded to something more electronegative, that partner can pull a π pair out: −R.}
+
+The two lists are the first and fourth patterns of the arrow recipe seen from the substituent's side. Methoxyethene
+(Example~\ref{ex:elec-resonance-arrows}) is +R at work: the oxygen lone pair puts negative charge on the far carbon.
+Propenal is −R at work: the C=O pulls the C=C π pair towards itself and leaves the far carbon positive. Unlike the
+inductive effect, the R effect does not fade bond by bond; it reaches every other atom of a conjugated chain or ring
+undiminished in kind, because the π system is one continuous orbital.
 
 In phenol, the oxygen lone pair is delocalised into the ring, placing negative charge on the \emph{ortho}
 and \emph{para} carbons (Figure~\ref{fig:elec-resonance-phenol-oxygen}). In nitrobenzene, the nitro group
@@ -382,22 +824,34 @@ derivatives react (\chref{ch:hydrocarbons}) and how acidic or basic they are
 \figcaption{fig:elec-resonance-nitrobenzene}{Resonance in nitrobenzene, the mirror image of phenol. A ring π pair moves into the C--N bond as an N=O π pair moves onto oxygen; the ring is left with a positive charge, which the next arrows move round to the \emph{para} and second \emph{ortho} carbon. The $-$R group withdraws electron density from exactly the positions that +OH enriches.}
 \end{figure}
 
+Why \emph{ortho} and \emph{para}, and never \emph{meta}? Number the ring carbons from the one carrying the
+substituent (C1). Each arrow that moves a charge round the ring moves it by two carbons: from C2 to C4 to C6.
+Starting from C1, the charge can only land on even-numbered carbons, which are the \emph{ortho} (2, 6) and
+\emph{para} (4) positions; the odd-numbered \emph{meta} carbons (3, 5) are always skipped. It is the same
+``every other atom'' rule that put the charge on the end carbon, not the middle one, of propenal.
+
 \begin{exbox}{Is a group +R or −R, and what is its net effect?}\label{ex:elec-classify-groups}
 Classify \(\mathrm{{-}OCH_3}\), \(\mathrm{{-}Cl}\), \(\mathrm{{-}CHO}\) and \(\mathrm{{-}NHCOCH_3}\) attached to
 a benzene ring by their resonance and inductive effects, and say whether each is a net donor or a net
 acceptor of electrons to the ring.
 
-\emph{Method.} Look at the atom bonded to the ring. A lone pair on it means +R; a π bond from it to a
+\textbf{What to look for.} The atom bonded to the ring. A lone pair on it means +R; a π bond from it to a
 more electronegative atom means −R. Then compare with its inductive effect.
 
-\(\mathrm{{-}OCH_3}\): O has lone pairs (+R) and is electronegative (−I). The oxygen \(2p\) lone pair
-overlaps well with the carbon \(2p\) orbitals of the ring, so +R wins: a net donor. \(\mathrm{{-}Cl}\):
+\textbf{Reasoning.} \(\mathrm{{-}OCH_3}\): O has lone pairs (+R) and is electronegative (−I). The oxygen \(2p\) lone
+pair overlaps well with the carbon \(2p\) orbitals of the ring, so +R wins: a net donor. \(\mathrm{{-}Cl}\):
 lone pairs (+R) but very electronegative (−I); the chlorine \(3p\) lone pair overlaps poorly with carbon
 \(2p\), so −I wins: a net acceptor, which still pushes some charge to \emph{ortho} and \emph{para}.
 \(\mathrm{{-}CHO}\): the ring carbon is bonded to a C=O carbon, so −R; also −I. A strong net acceptor.
 \(\mathrm{{-}NHCOCH_3}\): the N lone pair is +R towards the ring, but it is also shared with the C=O
 group (as in Example~\ref{ex:elec-amide-resonance}), so it is a weaker donor than \(\mathrm{{-}NH_2}\); still a
 net donor.
+
+\textbf{Answer.} Net donors: \(\mathrm{{-}OCH_3}\), \(\mathrm{{-}NHCOCH_3}\). Net acceptors: \(\mathrm{{-}Cl}\),
+\(\mathrm{{-}CHO}\).
+
+\textbf{Check.} These are the facts \chref{ch:hydrocarbons} uses: anisole (methoxybenzene) and acetanilide
+(\emph{N}-phenylethanamide) react with electrophiles faster than benzene, chlorobenzene and benzaldehyde more slowly.
 \end{exbox}
 
 \begin{misconception}
@@ -416,9 +870,18 @@ pairs are in larger \(3p\), \(4p\) or \(5p\) orbitals that overlap poorly with c
 (Fluorine's lone pairs are \(2p\) and overlap well, but fluorine is so electronegative that it holds them
 tightly; it too is a net acceptor.)
 
+Why should resonance usually beat induction when both are possible? Induction only leans a σ pair a little, and the
+lean fades by more than half per bond; resonance moves a whole lone pair into a π system that reaches every other
+atom of the ring. A complete transfer over a whole conjugated system outweighs a partial lean that dies away, unless,
+as with chlorine, poor orbital overlap makes the transfer feeble.
+
 \textbf{Limits.} The R effect needs conjugation: a group separated from the ring by an sp\(^3\) carbon (the
 \(\mathrm{CH_2}\) of benzylamine, for example) can act only inductively. And the effect is switched off if
 the group is twisted out of the plane of the ring.
+
+Lone pairs and π bonds are the obvious sources of electrons to delocalise. But a carbocation with only alkyl groups
+attached has neither, and yet alkyl groups stabilise it strongly. The electrons that do so come from an unexpected
+place: ordinary C--H σ bonds.
 
 \subsection{Hyperconjugation}\label{sec:elec-hyperconjugation}
 
@@ -439,6 +902,50 @@ orbital, delocalising the positive charge over the neighbouring C--H bonds
 \figcaption{fig:elec-hyperconjugation-carbocation-electrons}{Hyperconjugation in a carbocation. Left: a neighbouring C--H σ bond, rotated to lie parallel to the empty $2p$ orbital, feeds some of its electron density into it. Right: the same idea written as resonance. The curly arrow starts at the C--H bond and makes the C--C bond double, giving a ``no-bond'' structure with H$^+$ and no C--H bond. Each α-hydrogen supplies one such structure.}
 \end{figure}
 
+\inwords{A C--H bond next door leans its electron pair a little into the empty orbital of the carbocation, the way
+a neighbour shares a little of a full plate with someone who has none. Each such neighbour helps; the more C--H
+bonds next door, the better fed the cation.}
+
+\subsubsection{The orbital picture: why a filled orbital and an empty one gain energy}
+
+\chref{ch:bonding} (Section~\ref{sec:bond-core-idea-lcao}) showed that when two orbitals overlap they combine into
+two new ones, one lower in energy than the lower of the two and one higher than the higher. In \(\mathrm{H_2}\) each
+atom brought one electron, both went into the lower combination, and that energy drop is the bond. Apply the same
+rule to a C--H σ orbital (low in energy, holding two electrons) overlapping with the empty \(2p\) orbital of a
+carbocation (higher in energy, holding none), as in Figure~\ref{fig:elec-hyperconj-orbitals}(a).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{elec_hyperconj_orbitals}
+\figcaption{fig:elec-hyperconj-orbitals}{Hyperconjugation as the mixing of two orbitals. (a) A filled C--H σ orbital and the empty $2p$ orbital of a carbocation combine into a lower orbital, which takes both electrons, and a higher one, which stays empty and so costs nothing: a net gain. (b) In a radical the $2p$ orbital already holds one electron, which has to go into the raised combination; two electrons go down and one goes up, so the gain is smaller.}
+\end{figure}
+
+\begin{enumerate}
+\tightlist
+\item The two orbitals combine into a lower and a higher orbital, as all overlapping pairs do.
+\item The two C--H electrons go into the lower combination, which lies below the original σ orbital: each of them
+  is lowered in energy. This lower orbital is mostly the C--H bond, with a little of the \(p\) orbital mixed in; that
+  little is the ``spreading'' of the σ electrons onto the cationic carbon.
+\item The higher combination is empty. Raising an empty orbital costs no energy, because no electron has to sit in it.
+\item Net result: two electrons lowered, none raised. The cation is stabilised, and part of the positive charge has
+  moved from the carbon onto the neighbouring C--H bonds.
+\end{enumerate}
+
+Three consequences follow from this picture, and each is observed. \emph{The overlap must be side-on and parallel},
+so only C--H bonds on the \emph{neighbouring} carbon can take part; the C--H bonds on the cationic carbon lie in the
+nodal plane of the \(p\) orbital. \emph{A filled orbital needs an empty or half-empty partner}: if both orbitals were
+full, two electrons would go down and two would go up, and the gain would vanish (as in \(\mathrm{He_2}\),
+\chref{ch:bonding}); so hyperconjugation matters for cations, radicals and π systems, not for an ordinary alkane.
+\emph{A radical gains less than a cation}: its \(p\) orbital already holds one electron, which must go into the raised
+combination (Figure~\ref{fig:elec-hyperconj-orbitals}(b)). That is why the stability differences among radicals are
+smaller than among carbocations (Section~\ref{sec:elec-carbanions-free-radicals}).
+
+What about rotation? The methyl group next to a cationic centre spins freely, so at any instant its three C--H bonds
+point in different directions. It does not matter: the stabilisation each C--H bond gives goes as the square of the cosine of
+the angle between that bond and the \(p\) orbital, seen looking along the C--C bond, and for three bonds spaced \(120^\circ\) apart those three
+squares always add up to \(\tfrac32\), whatever the angle of rotation (try it with \(0^\circ\), \(120^\circ\),
+\(240^\circ\): \(1 + \tfrac14 + \tfrac14 = \tfrac32\)). A methyl group always hyperconjugates equally well.
+
 Each C--H bond on a carbon adjacent to the cationic carbon (an \textbf{α-hydrogen}, on an
 \textbf{α-carbon}) contributes. (The hydrogen on the cationic carbon itself does not count: its C--H bond
 lies in the plane of the cation, at right angles to the empty \(p\) orbital, and cannot overlap with it.)
@@ -446,7 +953,19 @@ The more α-hydrogens, the more delocalisation and the more stable the species. 
 \(\mathrm{(CH_3)_3C^+}\) has 9 α-hydrogens; the isopropyl cation 6; the ethyl cation 3; the methyl cation
 none. Hyperconjugation therefore explains the order \(\mathrm{3^\circ > 2^\circ > 1^\circ > CH_3^+}\) for
 carbocations (and radicals) and, counting the C--H bonds on the carbons attached to the C=C, the stability
-order of alkenes (Table~\ref{tab:elec-alkene-hydrogenation}).
+order of alkenes (Table~\ref{tab:elec-alkene-hydrogenation}). An alkene has no empty \(p\) orbital; there the
+partner is the empty antibonding π* orbital of the C=C, which lies higher, so the gain is smaller than in a cation,
+but it is the same kind of mixing.
+
+\begin{keybox}{Hyperconjugation}
+\textbf{Hyperconjugation} is the delocalisation of the electrons of a C--H (or C--C) σ bond into an adjacent empty or
+partly filled \(p\) orbital, or into an adjacent π system. Only bonds on the carbon \emph{next to} the sp\(^2\)
+centre (α-hydrogens) take part. The more α-hydrogens, the greater the stabilisation:
+\[
+\text{cations and radicals: } 3^\circ\ (9\ \alpha\text{-H}) > 2^\circ\ (6) > 1^\circ\ (3) > \mathrm{CH_3}\ (0)
+\]
+and, for alkenes, the more substituted (more α-hydrogens) the more stable.
+\end{keybox}
 
 \begin{tablebox}{Enthalpies of hydrogenation of alkenes and their α-hydrogens}
 \centering
@@ -470,22 +989,30 @@ Alkene & & α-hydrogens & \(\Delta_\mathrm{hyd}H^\circ\) / \(\mathrm{kJ\,mol^{-1
 Less heat released on hydrogenation means the alkene started lower in energy: more α-hydrogens, more
 stability. (\emph{Trans}-but-2-ene beats \emph{cis} for a separate reason, the steric clash between the
 \emph{cis} methyl groups. But-1-ene, with only two α-hydrogens, sits with propene; its ethyl group has more
-C--C bonds, which hyperconjugate weakly too.)
+C--C bonds, which hyperconjugate weakly too.) Comparing alkenes this way is fair only when they give the
+\emph{same} alkane, or alkanes of similar energy: \emph{cis}- and \emph{trans}-but-2-ene and but-1-ene all give
+butane, so the differences between their values (120, 116, 127) are differences in the energies of the alkenes
+themselves. From but-1-ene (2 α-H) to \emph{trans}-but-2-ene (6 α-H) the alkene is
+\(127 - 116 = 11\ \mathrm{kJ\,mol^{-1}}\) more stable.
 
 \begin{exbox}{Counting hyperconjugative structures}\label{ex:elec-count-alpha-h}
 How many hyperconjugative (no-bond) structures can be written for (a) the 2-methylbutan-2-yl cation,
 \(\mathrm{(CH_3)_2C^+CH_2CH_3}\), and (b) 2-methylbut-2-ene, \(\mathrm{(CH_3)_2C{=}CHCH_3}\)? Which of the
 alkenes 2-methylbut-2-ene and 2-methylbut-1-ene, \(\mathrm{CH_2{=}C(CH_3)CH_2CH_3}\), is more stable?
 
-\emph{Method.} Find the sp\(^2\) carbon(s); list the carbons bonded to them; count the hydrogens on those
+\textbf{What to look for.} Find the sp\(^2\) carbon(s); list the carbons bonded to them; count the hydrogens on those
 carbons only.
 
-(a) The cationic carbon carries two \(\mathrm{CH_3}\) groups (3 + 3 hydrogens) and one \(\mathrm{CH_2}\) (2
-hydrogens): 8 α-hydrogens, so 8 no-bond structures. (b) The sp\(^2\) carbons carry three \(\mathrm{CH_3}\)
-groups in all: 9 α-hydrogens. 2-Methylbut-1-ene has a \(\mathrm{CH_3}\) and a \(\mathrm{CH_2}\) on its
-substituted sp\(^2\) carbon and nothing on the \(\mathrm{CH_2{=}}\) end: 5 α-hydrogens. So 2-methylbut-2-ene,
-the more substituted alkene, is more stable; this is why it is the major product when 2-methylbutan-2-ol is
-dehydrated (Saytzeff's rule, \chref{ch:hydrocarbons}).
+\textbf{Reasoning.} (a) The cationic carbon carries two \(\mathrm{CH_3}\) groups (3 + 3 hydrogens) and one
+\(\mathrm{CH_2}\) (2 hydrogens): 8 α-hydrogens, so 8 no-bond structures. (b) The sp\(^2\) carbons carry three
+\(\mathrm{CH_3}\) groups in all: 9 α-hydrogens. 2-Methylbut-1-ene has a \(\mathrm{CH_3}\) and a \(\mathrm{CH_2}\) on
+its substituted sp\(^2\) carbon and nothing on the \(\mathrm{CH_2{=}}\) end: 5 α-hydrogens.
+
+\textbf{Answer.} (a) 8; (b) 9. 2-Methylbut-2-ene, the more substituted alkene, is more stable; this is why it is the
+major product when 2-methylbutan-2-ol is dehydrated (Saytzeff's rule, \chref{ch:hydrocarbons}).
+
+\textbf{Check.} The terminal \(\mathrm{CH_3}\) of the ethyl group in (a) is \emph{two} carbons from the cationic centre
+and is not counted; nor are the hydrogens on the sp\(^2\) carbons in (b) (the one H on C3 lies in the plane).
 \ans{(a) 8; (b) 9; 2-methylbut-2-ene}
 \end{exbox}
 
@@ -507,7 +1034,14 @@ hyperconjugate too, more weakly, which is why the effect of a \emph{tert}-butyl 
 
 \textbf{Limits.} Hyperconjugation is a smaller effect than true resonance: an allyl or benzyl cation, with
 a π bond next to the empty orbital, is stabilised much more than a carbocation with one extra alkyl group.
-The ``no-bond'' structures are not meant literally; no proton is ever released.
+The ``no-bond'' structures are not meant literally; no proton is ever released. They are the Lewis-structure way of
+writing the small amount of \(p\) character mixed into the C--H orbital of Figure~\ref{fig:elec-hyperconj-orbitals},
+which is why each one contributes only a little. And counting α-hydrogens ranks only closely related species; it
+cannot compare, say, a cation with an alkene.
+
+Resonance, the mesomeric effect and hyperconjugation all say ``delocalisation lowers energy''. The last topic of this
+part is the one case where that slogan fails: in a ring, delocalisation can raise the energy instead, and the
+number of π electrons decides which.
 
 \subsection{Aromaticity: the special stability of benzene}\label{sec:elec-aromaticity-special-stability}
 
@@ -528,19 +1062,88 @@ electrons (\textbf{Hückel's rule}). A cyclic, planar, fully conjugated system w
 \textbf{non-aromatic}: it behaves like an ordinary open-chain compound.
 \end{keybox}
 
-The rule is stated here without a full proof, because the proof needs the molecular orbitals of a ring.
+\inwords{Join the \(p\) orbitals into a closed, flat loop and count the π electrons. Two, six, ten (two more than a
+multiple of four): extra stable. Four, eight (an exact multiple of four): extra unstable. No closed flat loop: the
+rule does not apply at all.}
+
+\subsubsection{Why \texorpdfstring{\(4n+2\)}{4n+2}? Electron waves round a ring}
+
+The first three conditions are easy to understand: they make sure there is a closed loop round which a π electron
+can travel. A loop broken by an sp\(^3\) carbon is like a racetrack with a wall across it. The fourth condition needs
+the wave picture of the electron.
+
+\chref{ch:atom} (Figure~\ref{fig:atom-de-broglie-standing}) showed that an electron wave running round a closed loop
+survives only if a whole number of wavelengths fits the circumference; any other wave cancels itself. A π electron
+in a ring is in exactly that situation. Three facts about such ring waves give Hückel's rule:
+\begin{enumerate}
+\tightlist
+\item The lowest-energy wave has \emph{no} nodes: it has the same sign all the way round. There is only one such
+  wave, so the lowest π orbital is single.
+\item Every other allowed wave can run round the ring in either direction, clockwise or anticlockwise, with
+  exactly the same energy. So the higher orbitals come in \emph{pairs} of equal energy. (In a ring with an even
+  number of atoms the very top orbital, whose sign alternates from atom to atom, is single again, but it is
+  antibonding and normally empty.)
+\item By the Pauli principle (\chref{ch:atom}) each orbital holds two electrons, so the lowest orbital takes 2 and
+  each pair above it takes 4.
+\end{enumerate}
+A completely filled set of orbitals (a \emph{closed shell}, like the filled shells of a noble gas) therefore needs
+\(2\), \(2+4 = 6\), \(2+4+4 = 10\), \(\ldots\) electrons: \(4n+2\). With \(4n\) electrons the last pair of
+orbitals is only half full, one electron in each (Hund's rule), and the molecule is a reactive diradical, or
+distorts to avoid being one.
+
 Figure~\ref{fig:elec-frost-circles} shows the result in a form that can be checked by eye. For a ring of
 \(N\) atoms there are \(N\) π molecular orbitals; draw the ring as a regular polygon inside a circle, one
 corner pointing down, and each corner marks the energy of one orbital. There is always one lowest orbital and
 then pairs of equal energy. Two electrons fill the lowest orbital and each pair takes four more, so a closed,
 fully paired shell needs \(2, 6, 10, \ldots = 4n+2\) electrons. With \(4n\) electrons the last two must go
-singly into a pair of non-bonding orbitals, as in cyclobutadiene: an unstable diradical.
+singly into a pair of non-bonding orbitals, as in cyclobutadiene: an unstable diradical. The construction itself is
+stated here without proof, because the proof needs the molecular-orbital mathematics of a ring; the toolkit below
+shows how to read energies off it.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{elec_frost_circles}
 \figcaption{fig:elec-frost-circles}{The π molecular orbitals of rings, found by inscribing the ring, corner down, in a circle (a Frost circle); each corner is one orbital, and the dashed line is the energy of an isolated $p$ orbital. Benzene and the cyclopentadienyl anion put their six π electrons in bonding orbitals, all paired: aromatic. Cyclobutadiene's four electrons fill the lowest orbital and leave one electron in each of two non-bonding orbitals: antiaromatic.}
 \end{figure}
+
+\begin{methodbox}{Maths toolkit: the heights of the corners of a regular polygon}
+Draw a circle of radius \(R\) with its centre at height zero, and a regular polygon of \(N\) sides inside it with one
+corner at the bottom. Going round from the bottom corner, the corners are \(360^\circ/N\) apart. The corner reached
+after turning through an angle \(\theta\) from the bottom sits at height \(-R\cos\theta\) (from Class~10
+trigonometry: the bottom corner, \(\theta = 0\), is at \(-R\); a corner at \(\theta = 90^\circ\) is at height 0;
+the top, \(\theta = 180^\circ\), is at \(+R\)).
+
+\textbf{Hexagon} (\(360^\circ/6 = 60^\circ\) apart; \(\cos 60^\circ = \tfrac12\)): heights \(-R\); \(-\tfrac12R\)
+twice; \(+\tfrac12R\) twice; \(+R\).
+\textbf{Square} (\(90^\circ\) apart): \(-R\); \(0\) twice; \(+R\).
+\textbf{Pentagon} (\(72^\circ\) apart; \(\cos 72^\circ = 0.309\), \(\cos 144^\circ = -0.809\)): \(-R\);
+\(-0.309R\) twice; \(+0.809R\) twice.
+Corners at the same height on left and right are the pairs of equal energy.
+\end{methodbox}
+
+\begin{derivbox}{Why six π electrons are stabilised and four are not}
+Measure energies from that of an isolated \(p\) orbital (the centre of the circle), and let \(b\) be the energy by
+which each electron of an isolated C=C π bond lies below it. Molecular-orbital theory (stated without proof) puts the
+Frost circle's radius at \(R = 2b\).
+
+\emph{Benzene.} From the toolkit, its orbitals lie at \(-2b\) (one), \(-b\) (two), \(+b\) (two), \(+2b\) (one). The six
+π electrons fill the three lowest: total lowering \(2(2b) + 4(b) = 8b\). Three isolated C=C bonds would hold their six
+electrons at \(-b\) each: \(6b\). Benzene gains an extra \(8b - 6b = 2b\).
+
+\emph{Cyclobutadiene.} Orbitals at \(-2b\) (one), \(0\) (two), \(+2b\) (one). Four electrons: two at \(-2b\), and one in
+each of the two orbitals at \(0\), unpaired. Total lowering \(2(2b) = 4b\), exactly what two isolated C=C bonds give
+(\(4 \times b\)). Delocalisation gains nothing, and it leaves two unpaired electrons in non-bonding orbitals.
+
+\emph{Calibrate.} Benzene's measured resonance energy is about \(150\ \mathrm{kJ\,mol^{-1}}\), so \(2b \approx 150\)
+and \(b \approx 75\ \mathrm{kJ\,mol^{-1}}\). The simple theory is rough, but it gets the essential contrast right:
+six electrons in a ring are worth about \(150\ \mathrm{kJ\,mol^{-1}}\) of extra stability, four are worth nothing,
+and the real cyclobutadiene, with its square ring strained and its two odd electrons exposed, is even worse off than
+two separate double bonds. That is antiaromaticity.
+\end{derivbox}
+
+\inwords{Aromatic rings are the molecular version of a noble gas: every electron is paired in a low-energy orbital and
+there is a large gap to the next empty one. An antiaromatic ring is the opposite: two electrons are left unpaired,
+and they sit at no lower energy than in a lone \(p\) orbital.}
 
 Counting π electrons is the skill to practise. Each double bond in the ring contributes 2. A lone pair on a
 ring atom contributes 2 \emph{only if} it must be in a \(p\) orbital to complete the loop; an atom that is
@@ -559,23 +1162,58 @@ Aromaticity explains facts that would otherwise be strange. Cyclopentadiene (p\(
 from its \(\mathrm{CH_2}\) gives the aromatic cyclopentadienyl anion. Cycloheptatrienyl bromide is an ionic
 solid that dissolves in water, because it dissociates into \(\mathrm{Br^-}\) and the aromatic tropylium cation.
 Furan, thiophene and pyrrole, five-membered rings with a heteroatom, are aromatic because one lone pair of the
-heteroatom completes the sextet.
+heteroatom completes the sextet. The smallest case is the cyclopropenyl cation, \(\mathrm{C_3H_3^+}\): one C=C and an
+empty \(p\) orbital give 2 π electrons, \(4n+2\) with \(n = 0\), and its salts are stable solids.
 
 \begin{exbox}{Aromatic, antiaromatic or non-aromatic?}\label{ex:elec-aromatic-classify}
 Classify: (a) the cyclopentadienyl cation, \(\mathrm{C_5H_5^+}\); (b) cyclooctatetraene, \(\mathrm{C_8H_8}\);
 (c) the cyclooctatetraene dianion, \(\mathrm{C_8H_8^{2-}}\), which is planar; (d) cyclohepta-1,3,5-triene,
 \(\mathrm{C_7H_8}\).
 
-\emph{Method.} Cyclic? Planar? Every ring atom with a \(p\) orbital? Then count.
+\textbf{What to look for.} Cyclic? Planar? Every ring atom with a \(p\) orbital? Then count.
 
-(a) Cyclic, planar, every carbon sp\(^2\) (the cationic one has an empty \(p\)): 2 C=C give 4 π electrons,
-\(4n\) with \(n=1\): \textbf{antiaromatic}. That is why 5-bromocyclopentadiene does not ionise.
+\textbf{Reasoning.} (a) Cyclic, planar, every carbon sp\(^2\) (the cationic one has an empty \(p\)): 2 C=C give 4 π
+electrons, \(4n\) with \(n=1\): antiaromatic. That is why 5-bromocyclopentadiene does not ionise.
 (b) Eight π electrons would be antiaromatic if the ring were flat, so the molecule avoids it by folding into
-a tub, where neighbouring double bonds are twisted apart: \textbf{non-aromatic}. It adds bromine like an
+a tub, where neighbouring double bonds are twisted apart: non-aromatic. It adds bromine like an
 ordinary alkene. (c) Adding two electrons gives 10 π electrons, \(4n+2\) with \(n=2\), and the ring
-flattens: \textbf{aromatic}. (d) The \(\mathrm{CH_2}\) carbon is sp\(^3\) and breaks the loop:
-\textbf{non-aromatic}. Remove a hydride ion from it and the tropylium cation (6 π) is aromatic.
+flattens: aromatic. (d) The \(\mathrm{CH_2}\) carbon is sp\(^3\) and breaks the loop:
+non-aromatic. Remove a hydride ion from it and the tropylium cation (6 π) is aromatic.
+
+\textbf{Answer.} (a) antiaromatic; (b) non-aromatic; (c) aromatic; (d) non-aromatic.
+
+\textbf{Check.} The Frost pentagon (toolkit) puts the cation's four electrons as two at \(-2b\) and one in each of the
+two orbitals at \(-0.62b\): unpaired, the antiaromatic signature. The anion's six fill those orbitals completely.
 \ans{(a) antiaromatic; (b) non-aromatic; (c) aromatic; (d) non-aromatic}
+\end{exbox}
+
+\begin{exbox}{Using a Frost circle: the tropylium cation and its anion}\label{ex:elec-tropylium-frost}
+The cycloheptatrienyl ring \(\mathrm{C_7H_7}\) is planar with seven sp\(^2\) carbons. Use a Frost circle to decide
+whether the cation \(\mathrm{C_7H_7^+}\) and the anion \(\mathrm{C_7H_7^-}\) are aromatic.
+
+\textbf{What we know.} Seven \(p\) orbitals in a closed loop, so seven π orbitals; circle radius \(2b\). The cation
+has 6 π electrons (three C=C, one empty \(p\)); the anion 8 (three C=C, one lone pair).
+
+\textbf{What we want.} Whether each count gives a closed shell of bonding orbitals.
+
+\textbf{Plan.} Heptagon corners are \(360^\circ/7 = 51.4^\circ\) apart; height \(= -2b\cos\theta\).
+
+\begin{center}
+\begin{tabular}{@{}lccc@{}}\toprule
+Angle \(\theta\) from bottom & \(0^\circ\) & \(51.4^\circ\) (twice) & \(102.9^\circ\) (twice) \\ \midrule
+Energy & \(-2b\) & \(-1.25b\) & \(+0.45b\) \\ \bottomrule
+\end{tabular}
+\end{center}
+(The top pair, at \(154.3^\circ\), lies at \(+1.80b\).)
+
+\textbf{Solve.} The cation's 6 electrons fill the three bonding orbitals exactly: \(2(2b) + 4(1.25b) = 9.0b\) of
+lowering, all paired: aromatic, as \(4n+2\) with \(n=1\) predicts. The anion's two extra electrons must go into the
+pair at \(+0.45b\), which is \emph{antibonding}, one in each orbital, unpaired: antiaromatic (\(4n\), \(n=2\)), and the
+real anion avoids planarity.
+
+\textbf{Check.} Hückel's rule gives the same verdicts without any trigonometry (6 is \(4n+2\); 8 is \(4n\)), and the
+facts agree: tropylium bromide is an ionic solid that dissolves in water, while cycloheptatriene loses \(\mathrm{H^+}\)
+to give the anion far less readily than cyclopentadiene does.
 \end{exbox}
 
 \begin{misconception}
@@ -587,27 +1225,120 @@ but six π electrons.
 
 \textbf{Limits.} Hückel's rule is exact only for single, planar rings. It is used, with care, for fused rings
 such as naphthalene (10 π) and for large rings, which may twist out of plane; a large ring can satisfy
-\(4n+2\) and still be non-aromatic if crowding prevents it from being flat.
+\(4n+2\) and still be non-aromatic if crowding prevents it from being flat. And the Frost-circle energies come from
+the simplest form of molecular-orbital theory; they predict the pattern (which counts are stable) reliably, but the
+numbers, such as \(b \approx 75\ \mathrm{kJ\,mol^{-1}}\), only roughly.
 
 \begin{connection}
-Aromatic rings are everywhere in biology and medicine: four of the five DNA and RNA bases, the amino
-acids phenylalanine, tyrosine and tryptophan, the haem of haemoglobin and the chlorophyll of plants are all
-built on aromatic rings. Their flat, electron-rich surfaces stack on top of each other, which helps hold the
-base pairs of DNA in a stable helix, and why many anticancer drugs, which are flat aromatic molecules, can
-slide between those bases.
+Aromatic rings are everywhere in biology and medicine: the five bases of DNA and RNA (built on purine and
+pyrimidine rings), the amino acids phenylalanine, tyrosine and tryptophan, the haem of haemoglobin and the
+chlorophyll of plants are all built on aromatic rings. Their flat, electron-rich surfaces stack on top of each other,
+which helps hold the base pairs of DNA in a stable helix, and is why many anticancer drugs, which are flat aromatic
+molecules, can slide between those bases.
 \end{connection}
 
 With induction, resonance, hyperconjugation and aromaticity in hand, we can now judge the stability of the
 species that matter most in mechanisms: the reactive intermediates.
 
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Are \(\mathrm{CH_3{-}CH{=}O}\) and \(\mathrm{CH_2{=}CH{-}OH}\) resonance structures? (No: a hydrogen atom has
+  moved, so they are different compounds, tautomers.)
+\item Which contributes more to the hybrid of the ethanoate ion, and why? (Neither: the two structures are equivalent,
+  so they contribute equally, and each C--O bond has order 1.5.)
+\item Why is the ethyl cation more stable than the methyl cation, but the neopentyl cation \(\mathrm{(CH_3)_3CCH_2^+}\)
+  gains nothing from hyperconjugation with C--H bonds? (Ethyl has 3 α-hydrogens; the α-carbon of neopentyl is
+  quaternary and has none.)
+\item Is the cyclopropenyl anion, \(\mathrm{C_3H_3^-}\), planar and aromatic? (If planar it would have 4 π electrons,
+  \(4n\): antiaromatic; so it is not aromatic, and the anion is very hard to form.)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Reactive Intermediates and Reaction Types}\label{sec:elec-part-reactive-intermediates-reaction}
 
-A reaction that passes through an intermediate goes faster, and goes in the direction that gives the more
-stable intermediate. So the stability orders of this part are, in practice, predictions of rate and
-product. We take the intermediates in turn, then classify the reagents that form them and the reactions they
-take part in.
+Class~10 named the reactions of carbon compounds by what goes in and what comes out. Methane and chlorine in
+sunlight give chloromethane and hydrogen chloride: a \emph{substitution}. Vegetable oil and hydrogen over hot
+nickel give a solid fat: an \emph{addition}. What Class~10 never said is what happens in between, or why the
+chlorine takes this hydrogen rather than that one. The answer is that most reactions do not go from reactants to
+products in one leap. They pass through short-lived species that exist for a millionth of a second or less, the
+\textbf{reactive intermediates} met at the start of this chapter (Section~\ref{sec:elec-bonds-break-homolysis}):
+radicals, made when a bond breaks evenly, and carbocations and carbanions, made when it breaks unevenly. The two
+parts since then have given us the tools (induction, resonance, hyperconjugation, aromaticity) for judging where
+electrons sit. This part puts those tools to work on the intermediates themselves.
+
+Why should the stability of a species that lives for a microsecond matter? Because a reaction that passes
+through an intermediate goes faster the more stable that intermediate is, and when it can form more than one,
+it goes mainly by the more stable one. So the stability orders of this part are, in practice, predictions of
+rate and product. We take the intermediates in turn, then classify the reagents that form them and the reactions
+they take part in, and end with the energy profile that ties stability to speed.
+
+Every intermediate is made by moving electrons, and every move is drawn with an arrow. Before meeting the
+intermediates one by one it pays to make the arrow rules of Section~\ref{sec:elec-bonds-break-homolysis} into a
+procedure that also keeps track of charges, because the charge an arrow leaves behind is exactly what tells us
+which intermediate has been made.
+
+\begin{methodbox}{Following electrons with arrows}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textbf{Choose the arrow.} A full-headed curly arrow moves a \emph{pair} of electrons (heterolysis, and
+  every reaction between a nucleophile and an electrophile). A half-headed fish-hook moves \emph{one} electron, so
+  breaking a bond evenly (homolysis) takes two fish-hooks, one for each electron.
+\item \textbf{Start where the electrons are.} The tail sits on a lone pair or on the middle of a bond; never on
+  a positive charge, an empty orbital or a bare H atom, which have no electrons to give.
+\item \textbf{End where they go.} The head points at an atom (which receives the pair as a lone pair) or at the
+  space between two atoms (where the pair becomes a new bond).
+\item \textbf{Update the charges.} An atom that gives away a lone pair to make a new bond becomes one unit more
+  positive (it owned both electrons and now shares them). An atom that receives a bonding pair as a lone pair
+  becomes one unit more negative, and the atom it was bonded to becomes one unit more positive.
+\item \textbf{Check.} The total charge is the same before and after, and every first-row atom has at most eight
+  valence electrons. Count the electrons round the carbon you care about: three bonds and nothing else is
+  \(6\) (a carbocation, charge \(+1\)); three bonds and one unpaired electron is \(7\) (a radical, neutral); three
+  bonds and a lone pair is \(8\) (a carbanion, charge \(-1\)).
+\end{enumerate}
+\end{methodbox}
+
+\inwords{An arrow is a record of where a pair (or a single electron) came from and where it went. The charges
+are not extra information to memorise: they follow from counting what each atom owned before the move and what
+it owns after.}
+
+The charge rule in step 4 is the formal-charge bookkeeping of \chref{ch:bonding}
+(Section~\ref{sec:bond-formal-charge}): a carbon with four bonds owns, on that count, four electrons and is
+neutral; with three bonds and no lone pair it owns three and carries \(+1\); with three bonds and a lone pair it
+owns five and carries \(-1\).
+
+\begin{exbox}{Which intermediate does a fission make?}\label{ex:elec-which-intermediate}
+For each change, draw the arrows and name the carbon species formed: (a) the C--Br bond of
+2-bromo-2-methylpropane breaks in water, bromine taking the pair; (b) the amide ion, \(\mathrm{NH_2^-}\), removes
+the hydrogen of ethyne as a proton, \(\mathrm{HC{\equiv}C{-}H + NH_2^- \to HC{\equiv}C^- + NH_3}\); (c) the
+C--C bond of ethane breaks evenly at \(1000\ \mathrm{K}\).
+
+\emph{What to look for.} Who ends up with the bonding pair of the bond that breaks: the other atom (carbon loses
+it), carbon (carbon keeps it), or both equally?
+
+\emph{Reasoning.} (a) One curly arrow from the middle of the C--Br bond to Br. Bromine gains a lone pair and
+becomes \(\mathrm{Br^-}\); the carbon is left with three bonds and no lone pair, six electrons: the
+\emph{tert}-butyl carbocation, \(\mathrm{(CH_3)_3C^+}\). (b) Two arrows: one from a lone pair of \(\mathrm{NH_2^-}\)
+to the hydrogen (forming the new N--H bond), and one from the middle of the C--H bond onto the carbon. The carbon
+keeps the pair: three bonds (counting the triple bond as three) and a lone pair, eight electrons: the carbanion
+\(\mathrm{HC{\equiv}C^-}\). (c) Two fish-hooks from the middle of the C--C bond, one to each carbon. Each carbon
+has three C--H bonds and one unpaired electron, seven electrons: two methyl radicals, \(\mathrm{CH_3^\bullet}\).
+
+\emph{Answer.} (a) a carbocation; (b) a carbanion; (c) two radicals.
+
+\emph{Check.} Charges balance: (a) \(0 \to (+1) + (-1)\); (b) \((-1) \to (-1) + 0\); (c) \(0 \to 0 + 0\). The
+amide ion's nitrogen, which gave away a lone pair, went from \(-1\) to \(0\), as step 4 of the method says it must.
+\end{exbox}
+
+The three answers are the three intermediates of this part, and they are distinguished by one number: the
+electrons round carbon, \(6\), \(7\) or \(8\). We start with the one that has fewest, because its hunger for
+electrons makes it the easiest to reason about.
 
 \subsection{Carbocations}\label{sec:elec-carbocations}
+
+In Class~10 carbon always formed four covalent bonds and never an ion: losing four electrons to make
+\(\mathrm{C^{4+}}\) costs far too much energy. Yet a carbon atom can carry a single positive charge for a moment,
+when a polar bond to a leaving group (Br, Cl, or a protonated OH) breaks heterolytically in a polar solvent, as in
+Example~\ref{ex:elec-which-intermediate}(a), or when a proton adds to a C=C bond. What is that species like, and
+why are some versions of it so much easier to make than others?
 
 A \textbf{carbocation} is a species with a positively charged carbon bearing only six valence electrons. With
 three groups attached it is sp\(^2\) hybridised and trigonal planar, and its empty \(p\) orbital stands
@@ -618,11 +1349,37 @@ anything that can feed electron density into it stabilises the cation. Three eff
 alkyl groups by induction and, more importantly, hyperconjugation; adjacent π bonds by resonance; and adjacent
 atoms with lone pairs (O, N), also by resonance.
 
+\inwords{A carbocation is a carbon that has lost its share of one bonding pair. It has three bonds, no lone
+pair, and an empty orbital that it would very much like to fill.}
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{elec_intermediate_geometries}
 \figcaption{fig:elec-intermediate-geometries}{The shapes of the three carbon intermediates. A carbocation is planar, with an empty $2p$ orbital; a carbon radical is nearly planar, with its odd electron in the $2p$ orbital; a simple carbanion is pyramidal, like ammonia, with its lone pair in an sp$^3$ orbital. The electron count (6, 7, 8) explains the shapes.}
 \end{figure}
+
+Why should feeding in electron density make the ion more stable, that is, lower in energy? The physical picture
+is electrostatic. A charge squeezed onto one small atom has a high energy, because every part of it repels every
+other part at close range; the same charge shared over several atoms, or partly cancelled by electron density
+drawn in from neighbours, has a lower energy. (A charged metal sphere behaves the same way: the larger the
+sphere, the less work it takes to put a given charge on it.) Every stabilising effect below is a way of
+spreading the \(+1\) charge beyond the cationic carbon.
+
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textbf{Induction (+I).} An alkyl group bonded to the cationic carbon lets its bonding pair drift slightly
+  towards the electron-poor centre (Section~\ref{sec:elec-polar-bonds-inductive}); each alkyl group takes a
+  small share of the charge.
+\item \textbf{Hyperconjugation.} A C--H bond on the next carbon (an \(\alpha\)-hydrogen, counted from the cationic
+  carbon) can rotate to lie parallel to the empty \(p\) orbital and share part of its bonding pair with it
+  (Figure~\ref{fig:elec-hyperconjugation-carbocation-electrons}). The ethyl cation has \(3\) such C--H bonds, the
+  isopropyl cation \(6\) and the \emph{tert}-butyl cation \(9\); the more there are, the more widely the charge is
+  spread. This effect is larger than induction.
+\item \textbf{Resonance with a π bond.} A C=C next to the cationic carbon can swing its π pair towards the empty
+  orbital, which moves the positive charge two carbons along. The charge is then shared by two (allyl) or more
+  (benzyl) carbons, not merely nibbled at by neighbours.
+\item \textbf{Resonance with a lone pair.} An O or N next to the cationic carbon can donate a whole lone pair into
+  the empty orbital, forming a π bond and completing carbon's octet.
+\end{enumerate}
 
 Putting the effects together gives the stability ladder of Figure~\ref{fig:elec-carbocation-left-approximate}.
 Alkyl groups climb the ladder one rung at a time (3, 6, 9 α-hydrogens). A π bond next to the cationic
@@ -651,30 +1408,69 @@ stable that its salts can be kept in a bottle.
 Electron-donating groups (alkyl, and +R groups such as \(\mathrm{{-}OCH_3}\) on a benzyl cation or directly on
 the cationic carbon) stabilise; electron-withdrawing groups (\(\mathrm{{-}NO_2}\), \(\mathrm{{-}CF_3}\), a C=O
 next to the cation) destabilise. Vinyl (\(\mathrm{CH_2{=}CH^+}\)) and phenyl (\(\mathrm{C_6H_5^+}\)) cations
-are less stable than even a primary alkyl cation: the charge sits on an sp\(^2\) carbon (more electronegative
-than sp\(^3\)), and its empty orbital lies in the plane of the π system, at right angles to it, so no
-resonance can help.
+are less stable than even a primary alkyl cation: the charge sits on a carbon with more \(s\)-character (sp in
+the vinyl cation, sp\(^2\) in the phenyl cation), which is more electronegative than an sp\(^3\)-bonded alkyl
+carbon, and the empty orbital lies at right angles to the neighbouring π orbitals, so no resonance can help.
 \end{ideabox}
+
+\inwords{Count the helpers. Each alkyl group helps a little, a neighbouring double bond or benzene ring helps a
+lot, and a neighbouring O or N lone pair helps most; anything that pulls electrons away makes matters worse.}
 
 One case looks paradoxical: oxygen is strongly −I, yet the methoxymethyl cation, \(\mathrm{CH_3O{-}CH_2^+}\),
 is far more stable than the ethyl cation. A lone pair on oxygen can move into the empty orbital to give
 \(\mathrm{CH_3O^+{=}CH_2}\), in which \emph{every} atom has an octet. Resonance that completes an octet
-outweighs any inductive effect.
+outweighs any inductive effect. The −I pull of oxygen acts through one σ bond and only shifts the bonding pair a
+little; the +R donation supplies a whole pair into an orbital that was empty.
 
 \begin{exbox}{Ranking carbocations}\label{ex:elec-rank-carbocations}
 Arrange in decreasing stability: (a) \(\mathrm{CH_3{-}CH^+{-}CH_3}\); (b) \(\mathrm{CH_2{=}CH{-}CH^+{-}CH_3}\);
 (c) \(\mathrm{CF_3{-}CH^+{-}CH_3}\); (d) \(\mathrm{CH_3O{-}CH^+{-}CH_3}\).
 
-\emph{Method.} All four are secondary, so the alkyl count is the same; decide by the extra group on the
+\emph{What to look for.} All four are secondary, so the alkyl count is the same; decide by the extra group on the
 cationic carbon. Resonance with a lone pair that completes an octet beats resonance with a π bond, which
 beats nothing; a −I group destabilises.
 
-(d) has an oxygen lone pair next to the empty orbital: \(\mathrm{CH_3O^+{=}CH{-}CH_3}\) gives every atom an
-octet. (b) is a secondary cation that is also allylic: the charge is shared with the end carbon. (a) is an
-ordinary secondary cation. (c) carries a \(\mathrm{CF_3}\) group, whose three fluorine atoms make its carbon
-strongly δ+; that withdraws electron density from a carbon that already lacks it.
+\emph{Reasoning.} (d) has an oxygen lone pair next to the empty orbital: \(\mathrm{CH_3O^+{=}CH{-}CH_3}\) gives
+every atom an octet. (b) is a secondary cation that is also allylic: the charge is shared with the end carbon.
+(a) is an ordinary secondary cation. (c) carries a \(\mathrm{CF_3}\) group, whose three fluorine atoms make its
+carbon strongly δ+; that withdraws electron density from a carbon that already lacks it.
+
+\emph{Answer.}
 \ans{(d) \textgreater{} (b) \textgreater{} (a) \textgreater{} (c)}
+
+\emph{Check.} The two ends of the order are the two extremes of the method: an octet-completing lone pair at the
+top, a strong −I group at the bottom. Swapping the ends would mean that withdrawing electrons stabilises a
+positive charge, which contradicts the electrostatic picture.
 \end{exbox}
+
+\begin{exbox}{Where resonance cannot help}\label{ex:elec-vinyl-cation}
+Arrange in decreasing stability: (a) \(\mathrm{CH_2{=}CH^+}\); (b) \(\mathrm{CH_3CH_2^+}\); (c)
+\(\mathrm{(CH_3)_2CH^+}\); (d) \(\mathrm{(C_6H_5)_2CH^+}\).
+
+\emph{What to look for.} For each cation, the number of α-hydrogens (hyperconjugation), any π system that can
+overlap with the empty orbital (resonance), and the hybridisation of the cationic carbon.
+
+\emph{Reasoning.} (d) has two benzene rings attached to the cationic carbon; each can delocalise the charge into
+its \emph{ortho} and \emph{para} positions, so the charge is spread over seven carbons. (c) is secondary, with six
+α-hydrogens; (b) primary, with three. (a) has a π bond right next to the charge, which tempts one to call it
+allylic, but the double bond \emph{includes} the cationic carbon: the empty orbital lies at right angles to the
+π bond and cannot overlap with it, and the charge sits on a carbon with more \(s\)-character. It is the least
+stable of the four.
+
+\emph{Answer.}
+\ans{(d) \textgreater{} (c) \textgreater{} (b) \textgreater{} (a)}
+
+\emph{Check.} The order matches the ladder of Figure~\ref{fig:elec-carbocation-left-approximate} for (b)--(d), and
+the ideabox places vinyl below even a primary alkyl cation.
+\end{exbox}
+
+\begin{misconception}
+``A primary carbocation is always unstable.'' The labels primary, secondary and tertiary count only the alkyl
+groups on the cationic carbon. They compare alkyl cations fairly with one another, but they say nothing about
+resonance. The benzyl cation, \(\mathrm{C_6H_5CH_2^+}\), is primary yet about as stable as the tertiary
+\emph{tert}-butyl cation, and \(\mathrm{CH_3OCH_2^+}\) is primary yet more stable than either. Look for resonance
+first, then count alkyl groups.
+\end{misconception}
 
 \textbf{Rearrangements.} Because a carbocation is so electron-hungry, it will rearrange to a more stable
 cation whenever it can do so in one step. A hydrogen atom with its bonding pair (a \textbf{1,2-hydride
@@ -683,6 +1479,11 @@ door to the cationic carbon, moving the positive charge to the carbon it left. T
 electrons with it, so the carbon it left is now the one short of a pair. A secondary cation next to a
 tertiary carbon thus becomes a tertiary cation (Figure~\ref{fig:elec-1-2-hydride}). The shift is fast because
 the migrating group never leaves the molecule: in the transition state it is bonded weakly to both carbons.
+
+The ``1,2'' simply numbers the two carbons involved: the cationic carbon is 1 and its neighbour, from which the
+group moves, is 2. In arrow language the shift is a single curly arrow whose tail sits on the C--H (or C--C) bond
+of carbon 2 and whose head points at the empty orbital of carbon 1. By step 4 of the arrow method, carbon 2 has
+lost a bonding pair and becomes positive, while carbon 1 gains a bond and becomes neutral.
 
 \begin{figure}[htbp]
 \centering
@@ -694,6 +1495,9 @@ the migrating group never leaves the molecule: in the transition state it is bon
 3,3-Dimethylbut-1-ene, \(\mathrm{CH_2{=}CH{-}C(CH_3)_3}\), adds HBr to give mainly 2-bromo-2,3-dimethylbutane,
 not 2-bromo-3,3-dimethylbutane. Explain.
 
+\emph{What to look for.} Which cation forms first, and whether a neighbouring carbon can hand over a hydrogen or
+an alkyl group to make a more stable one.
+
 \emph{Reasoning.} \(\mathrm{H^+}\) adds to C1 (the \(\mathrm{CH_2}\) end), giving the secondary cation at C2,
 \(\mathrm{CH_3{-}CH^+{-}C(CH_3)_3}\), rather than a primary cation at C1. C3 next door is quaternary: it has no
 hydrogen to shift, but it has three methyl groups. A 1,2-methyl shift moves one \(\mathrm{CH_3}\), with its
@@ -701,6 +1505,10 @@ bonding pair, from C3 to C2. The charge moves to C3, which now carries two methy
 chain: a tertiary cation, \(\mathrm{CH_3{-}CH(CH_3){-}C^+(CH_3)_2}\). Bromide captures it to give
 \(\mathrm{(CH_3)_2CH{-}CBr(CH_3)_2}\), 2-bromo-2,3-dimethylbutane. The carbon skeleton itself has changed:
 the product has an isopropyl group that the starting alkene did not.
+
+\emph{Check.} Count atoms: the alkene is \(\mathrm{C_6H_{12}}\), and adding HBr must give \(\mathrm{C_6H_{13}Br}\);
+both the expected and the observed products have that formula, as isomers must. The shift went from a secondary
+to a tertiary cation, never the reverse.
 \end{exbox}
 
 \begin{misconception}
@@ -711,7 +1519,29 @@ cation next to a secondary carbon would rearrange, but a tertiary cation next to
 not.
 \end{misconception}
 
+The carbocation picture has limits that matter in practice. Free carbocations form only in polar solvents that
+can cluster round and stabilise the ions, from substrates that can give at least a secondary (or
+resonance-stabilised) cation; methyl and primary cations are so unstable that reactions which seem to need them take
+another route, such as the one-step S\(_\mathrm{N}\)2 path of \chref{ch:halo}. And the ladder is a ranking of
+energies, not of lifetimes in a bottle: apart from a few aromatic or heavily delocalised cations, all of these
+live for far less than a second.
+
+A carbon with six electrons is hungry for a pair. The next subsection asks what happens when carbon has
+seven electrons, or eight, and why the stability orders then change.
+
 \subsection{Carbanions, free radicals and carbenes}\label{sec:elec-carbanions-free-radicals}
+
+A bond to carbon can break in three ways, and the carbocation is only one of them. If carbon keeps the bonding
+pair, it becomes negative; if the pair splits evenly, carbon keeps one electron and stays neutral. Each outcome
+gives a different intermediate, and since the electron count changes, so do the shape and the rules for
+stability.
+
+\subsubsection{Carbanions}
+
+A carbanion forms when a bond to carbon breaks with carbon keeping the pair. The commonest route is a strong base
+pulling a proton off a C--H bond, as in Example~\ref{ex:elec-which-intermediate}(b); another is a bond from carbon
+to a metal much less electronegative than carbon, such as the C--Mg bond of a Grignard reagent
+(\chref{ch:halo}), in which the bonding pair already sits mostly on carbon.
 
 A \textbf{carbanion} has a negatively charged carbon with eight valence electrons: three bonds and a lone
 pair. Four electron pairs make simple alkyl carbanions sp\(^3\) and pyramidal, like the isoelectronic
@@ -723,6 +1553,14 @@ empty orbital push more density onto a carbon that already has too much:
 \mathrm{CH_3^- > 1^\circ > 2^\circ > 3^\circ}
 \]
 
+\inwords{A carbanion already has a full octet and an extra negative charge. Anything that pushes more electrons
+towards it makes it less comfortable; anything that pulls electrons away, or lets the charge spread out, makes it
+more comfortable.}
+
+The electrostatic picture is the same as for carbocations, run in reverse. A negative charge crowded onto one
+carbon has a high energy; +I alkyl groups add to the crowding, so methyl, with no alkyl groups, is the least
+unstable simple carbanion and tertiary the most.
+
 Carbanions are stabilised by electron-withdrawing groups (−I, −R), by resonance (the allyl and benzyl
 anions, and the enolate ion of \chref{ch:carbonyl}, which puts the charge on oxygen), and by increasing
 \(s\)-character of the orbital holding the lone pair. An \(s\) orbital is closer to the nucleus than a \(p\)
@@ -730,6 +1568,39 @@ orbital, so a lone pair in an sp orbital (50\% \(s\)) is held more tightly, and 
 in sp\(^2\) (33\%) or sp\(^3\) (25\%): \(\mathrm{HC{\equiv}C^- > CH_2{=}CH^- > CH_3CH_2^-}\). That is why
 terminal alkynes are acidic enough to react with sodium or sodamide (\chref{ch:hydrocarbons}). A carbanion
 next to a π system becomes planar (sp\(^2\)), so that its lone pair, now in a \(p\) orbital, can be delocalised.
+
+The percentages come from counting orbitals: an sp hybrid is made from one \(s\) and one \(p\) orbital, so it is
+\(\tfrac12\) (50\%) \(s\); an sp\(^2\) hybrid from one \(s\) and two \(p\), \(\tfrac13\) (33\%); an sp\(^3\) hybrid from
+one \(s\) and three \(p\), \(\tfrac14\) (25\%) (\chref{ch:bonding}). The more \(s\) in the mix, the closer the pair
+sits to the nucleus, so a carbon using more \(s\)-character behaves as if it were more electronegative.
+
+\begin{exbox}{Ranking carbanions}\label{ex:elec-rank-carbanions}
+Arrange in decreasing stability: (a) \(\mathrm{CH_3CH_2^-}\); (b) \(\mathrm{HC{\equiv}C^-}\); (c)
+\(\mathrm{CH_2{=}CH{-}CH_2^-}\); (d) \(\mathrm{(CH_3)_3C^-}\).
+
+\emph{What to look for.} Too many electrons, so electron donors destabilise and anything that spreads or holds the
+charge tightly stabilises: the hybridisation of the charged carbon, resonance, and alkyl groups.
+
+\emph{Reasoning.} (b) holds its lone pair in an sp orbital, 50\% \(s\), the tightest grip of the four. (c) is the
+allyl anion: the charged carbon becomes sp\(^2\) and its lone pair, in a \(p\) orbital, is shared with the far end of
+the double bond, so the charge is spread over two carbons. (a) and (d) both hold the pair in an sp\(^3\) orbital
+with no resonance, and (d) has three +I methyl groups pushing on it against one in (a).
+
+\emph{Answer.}
+\ans{(b) \textgreater{} (c) \textgreater{} (a) \textgreater{} (d)}
+
+\emph{Check.} The conjugate acids should follow the same order of acidity, since a more stable carbanion means a
+more acidic C--H bond: ethyne (p\(K_a\) 25) is indeed far more acidic than ethane (p\(K_a\) 50), the comparison that
+Figure~\ref{fig:elec-p-scale-spans} will show.
+\end{exbox}
+
+\subsubsection{Free radicals}
+
+A radical forms when a bond breaks evenly, two fish-hooks from the middle of the bond, one to each atom. This is
+how the Class~10 reaction of methane with chlorine in sunlight starts: ultraviolet light breaks the weak Cl--Cl
+bond into two chlorine atoms, \(\mathrm{Cl^\bullet}\); a chlorine atom then pulls a hydrogen atom off methane,
+leaving the methyl radical \(\mathrm{CH_3^\bullet}\), which takes a chlorine atom from \(\mathrm{Cl_2}\) and makes
+another \(\mathrm{Cl^\bullet}\) to continue the chain (\chref{ch:hydrocarbons}).
 
 A \textbf{free radical} has a carbon with seven valence electrons: three bonds and one unpaired electron.
 Alkyl radicals are nearly planar (sp\(^2\), with the odd electron in a \(p\) orbital, though the shape is
@@ -741,6 +1612,14 @@ the differences are smaller because one electron, not a whole charge, is being a
 \mathrm{(C_6H_5)_3C^\bullet > C_6H_5CH_2^\bullet \approx CH_2{=}CHCH_2^\bullet > 3^\circ > 2^\circ > 1^\circ > CH_3^\bullet}
 \]
 
+\inwords{A radical is one electron short of an octet, not two. It likes the same helpers as a carbocation, but
+it needs them less, so the gaps between rungs on its ladder are smaller.}
+
+In the allyl radical the odd electron is shared between the two end carbons: three fish-hooks (one from the
+odd electron, one from each electron of the π bond) shift the double bond along and put the odd electron on the
+far end. Unlike the cation, the radical carries no charge to spread, so the gain from each helper is the gain from
+delocalising one electron, a smaller quantity.
+
 Radical stability is measured by how easily the C--H bond breaks, because homolysis of a C--H bond makes a
 radical and a hydrogen atom: the more stable the radical, the less energy is needed.
 
@@ -751,28 +1630,47 @@ primary C--H, 413 for a secondary and 400 for a tertiary. (a) By how much is a t
 than a primary one, judged this way? (b) Which hydrogen of 2-methylpropane, \(\mathrm{(CH_3)_3CH}\), is
 removed most easily by a chlorine atom?
 
-\emph{Reasoning.} Each homolysis gives \(\mathrm{H^\bullet}\) plus a radical, so differences in the bond
-enthalpies are differences in the energies of the radicals (the hydrogen atom is common to all).
+\emph{What we know.} Four bond-dissociation enthalpies, from methane (439) to tertiary (400).
 
-(a) \(423 - 400 = 23\ \mathrm{kJ\,mol^{-1}}\): the tertiary radical lies about \(23\ \mathrm{kJ\,mol^{-1}}\)
-lower. The whole range from methyl to tertiary is \(439 - 400 = 39\ \mathrm{kJ\,mol^{-1}}\), much smaller than
-the range of carbocation stabilities, as expected for a species with only one missing electron. (b) The
-single tertiary C--H (400) is weaker than any of the nine primary C--H bonds (423), so it is removed
-preferentially, although statistics favour the primary hydrogens nine to one. This decides which hydrogen
-is replaced in free-radical halogenation (\chref{ch:hydrocarbons}).
+\emph{What we want.} (a) An energy difference between two radicals; (b) the weakest C--H bond in one molecule.
+
+\emph{Plan.} Each homolysis gives \(\mathrm{H^\bullet}\) plus a radical, so differences in the bond enthalpies are
+differences in the energies of the radicals (the hydrogen atom is common to all). Subtract.
+
+\emph{Solve.} (a) \(423 - 400 = 23\ \mathrm{kJ\,mol^{-1}}\): the tertiary radical lies about
+\(23\ \mathrm{kJ\,mol^{-1}}\) lower. The whole range from methyl to tertiary is
+\(439 - 400 = 39\ \mathrm{kJ\,mol^{-1}}\), much smaller than the range of carbocation stabilities, as expected
+for a species with only one missing electron. (b) The single tertiary C--H (400) is weaker than any of the nine
+primary C--H bonds (423), so it is removed preferentially, although statistics favour the primary hydrogens
+nine to one. This decides which hydrogen is replaced in free-radical halogenation (\chref{ch:hydrocarbons}).
 \ans{(a) about \(23\ \mathrm{kJ\,mol^{-1}}\); (b) the tertiary H}
+
+\emph{Check.} The steps primary to secondary (\(423 - 413 = 10\)) and secondary to tertiary (\(413 - 400 = 13\))
+are each smaller than the whole, and they add up: \(10 + 13 = 23\).
 \end{exbox}
+
+\subsubsection{Carbenes and nitrenes}
 
 A \textbf{carbene} is a neutral, divalent carbon with only six valence electrons: two bonds and two
 non-bonding electrons, as in dichlorocarbene, \(\mathrm{{:}CCl_2}\), formed when chloroform is treated with
 strong base (\(\mathrm{OH^-}\) removes \(\mathrm{H^+}\) to give \(\mathrm{CCl_3^-}\), which loses
 \(\mathrm{Cl^-}\)). Carbenes are fleeting and extremely reactive; they appear in the Reimer--Tiemann reaction
-(\chref{ch:alcohols}) and the carbylamine test (\chref{ch:amines}). In the commonest (singlet) form the two
-non-bonding electrons are paired in an sp\(^2\) orbital and the \(p\) orbital is empty, so the carbene is an
-electrophile and is stabilised by neighbouring atoms with lone pairs (Cl, O, N). The nitrogen analogues,
-\textbf{nitrenes} (\(\mathrm{R{-}\ddot{N}}\)), with six valence electrons on nitrogen, are often drawn in the
-Hofmann bromamide rearrangement (\chref{ch:amines}), although there the migration happens as the bromide
-leaves. Table~\ref{tab:elec-intermediates} collects the four intermediates.
+(\chref{ch:alcohols}) and the carbylamine test (\chref{ch:amines}). In dichlorocarbene and the other carbenes
+of this book (the singlet form) the two non-bonding electrons are paired in an sp\(^2\) orbital and the \(p\)
+orbital is empty, so the carbene is an electrophile and is stabilised by neighbouring atoms with lone pairs
+(Cl, O, N). (The parent carbene, \(\mathrm{CH_2}\), is different: its two non-bonding electrons are unpaired, in
+the triplet form, and it behaves more like a double radical.) The nitrogen analogues,
+\textbf{nitrenes} (\(\mathrm{R{-}\ddot{N}}\)), with six valence electrons on nitrogen (one bond and two
+non-bonding pairs), are often drawn in the Hofmann bromamide rearrangement (\chref{ch:amines}), although there
+the migration happens as the bromide leaves. Table~\ref{tab:elec-intermediates} collects the four
+intermediates.
+
+The formation of dichlorocarbene is two heterolyses in a row, and the arrow method shows why each step goes as it
+does. First, a lone pair of \(\mathrm{OH^-}\) takes the hydrogen of \(\mathrm{CHCl_3}\) while the C--H pair stays on
+carbon: three −I chlorine atoms make that hydrogen unusually acidic and stabilise the resulting
+\(\mathrm{CCl_3^-}\). Second, one C--Cl bond breaks with chlorine taking the pair; the carbon, which had three
+bonds and a lone pair (eight electrons), is left with two bonds and a lone pair (six electrons) and no charge:
+\(\mathrm{{:}CCl_2}\).
 
 \begin{tablebox}{The reactive intermediates of carbon}
 \centering
@@ -794,12 +1692,31 @@ destabilised by them, so \(1^\circ > 2^\circ > 3^\circ\). Before ranking, ask wh
 electrons or too many. Resonance, which simply spreads the charge or the odd electron, stabilises all three.
 \end{misconception}
 
+These orders are comparisons between intermediates of the same kind. They do not say that a tertiary radical
+can be kept in a bottle (almost none can; the triphenylmethyl radical, which survives in solution, is the famous
+exception), nor that a tertiary carbocation is more stable than a methyl carbanion, which are different species
+made under different conditions. Use them to choose between two routes in one reaction, which is exactly how
+the rest of this book uses them.
+
+Intermediates do not form on their own: something has to push or pull the electrons. That something is a
+reagent, and reagents divide naturally into two kinds.
+
 \subsection{Nucleophiles and electrophiles}\label{sec:elec-nucleophiles-electrophiles}
 
 The intermediates above are made and destroyed by reagents, and most organic reactions are an encounter
 between an electron-rich species and an electron-poor one. Recognising which is which is half of predicting
 the mechanism, and the definitions are the Lewis definitions of \chref{ch:equilibrium}
 (Section~\ref{sec:eqm-three-theories-increasing}).
+
+In everyday words: a \emph{nucleophile} is a species with electrons to spare, looking for a positive centre to
+share them with; an \emph{electrophile} is a species short of electrons, looking for a pair to accept. The Greek
+names say the same thing. A nucleus is positive, so a ``nucleus-lover'' is drawn to positive centres; an
+``electron-lover'' is drawn to electrons. Opposite charges attract, and a reaction between the two is the
+chemical version of that attraction, completed by a new bond. A plug and socket is a fair picture: the
+nucleophile brings the pair (the plug), the electrophile offers the empty orbital or the electron-poor atom (the
+socket). The picture breaks in one way worth noticing: unlike a plug, the nucleophile changes as it reacts,
+because the pair it brings becomes a shared bonding pair, and often some other bond in the electrophile has to
+break to make room.
 
 An \textbf{electrophile} (``electron-lover'') is an electron-pair acceptor, a Lewis acid. It is positively
 charged or has an electron-deficient atom: \(\mathrm{H^+}\), \(\mathrm{NO_2^+}\), \(\mathrm{Br^+}\) (from
@@ -811,20 +1728,55 @@ has a lone pair or π bond: \(\mathrm{OH^-}\), \(\mathrm{CN^-}\), \(\mathrm{RO^-
 \(\mathrm{H_2O}\), \(\mathrm{NH_3}\), \(\mathrm{ROH}\), amines, and the π bond of an alkene or arene. In a
 mechanism the curly arrow always runs \emph{from} the nucleophile \emph{to} the electrophile.
 
+\inwords{Find the electrons and find the gap. The arrow starts at the electrons (a lone pair or a π bond of the
+nucleophile) and ends at the gap (the empty orbital or δ+ atom of the electrophile).}
+
+Figure~\ref{fig:elec-nucleophile-meets-electrophile} shows the two commonest encounters. In the first,
+hydroxide's lone pair attacks the δ+ carbon of bromomethane; because carbon cannot hold ten electrons, the C--Br
+pair leaves onto bromine at the same time. In the second, the π pair of ethene is the nucleophile and a proton the
+electrophile; the carbon that does not receive the hydrogen is left with six electrons, a carbocation. Both use the
+arrow method above: each arrow starts at a pair, and the charges follow from step 4.
+
+\begin{figure}[htbp]
+\centering
+\figinput{elec_nucleophile_meets_electrophile}
+\figcaption{fig:elec-nucleophile-meets-electrophile}{A nucleophile meets an electrophile. Top: a lone pair of hydroxide attacks the δ+ carbon of bromomethane while the C--Br pair leaves onto bromine (two curly arrows, one step). Bottom: the π pair of ethene, the nucleophile, forms a bond to a proton; the other carbon is left with six electrons and a positive charge. Every arrow starts at a pair of electrons and ends at the electron-poor atom.}
+\end{figure}
+
 \begin{exbox}{Classifying reagents}\label{ex:elec-classify-reagents}
 Classify each as a nucleophile, an electrophile or both: \(\mathrm{SO_3}\), \(\mathrm{CH_3O^-}\),
 \(\mathrm{CH_2{=}CH_2}\), \(\mathrm{CH_3^+}\), \(\mathrm{H_2O}\), \(\mathrm{CH_3CHO}\).
 
-\emph{Method.} Look for a lone pair or π bond (nucleophile), and for an empty orbital, an incomplete octet or
-a δ+ atom (electrophile).
+\emph{What to look for.} Look for a lone pair or π bond (nucleophile), and for an empty orbital, an incomplete
+octet or a δ+ atom (electrophile).
 
-\(\mathrm{SO_3}\): sulphur is bonded to three electronegative oxygens and is strongly δ+: electrophile (it
-attacks benzene in sulphonation). \(\mathrm{CH_3O^-}\): negative, with lone pairs: nucleophile.
+\emph{Reasoning.} \(\mathrm{SO_3}\): sulphur is bonded to three electronegative oxygens and is strongly δ+:
+electrophile (it attacks benzene in sulphonation). \(\mathrm{CH_3O^-}\): negative, with lone pairs: nucleophile.
 \(\mathrm{CH_2{=}CH_2}\): a π bond: nucleophile (towards \(\mathrm{H^+}\), \(\mathrm{Br_2}\)).
 \(\mathrm{CH_3^+}\): six electrons, empty \(p\): electrophile. \(\mathrm{H_2O}\): lone pairs on O make it a
 nucleophile; its δ+ hydrogens let it act as an acid, but it is rarely an electrophile at carbon.
 \(\mathrm{CH_3CHO}\): the carbonyl carbon is δ+ (electrophile, attacked by \(\mathrm{CN^-}\)); the oxygen lone
 pairs can accept \(\mathrm{H^+}\) (nucleophile towards a proton). So ethanal can be both, at different atoms.
+
+\emph{Answer.}
+\begin{center}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Species & Feature & Role \\
+\midrule
+\(\mathrm{SO_3}\) & strongly δ+ S & electrophile \\
+\(\mathrm{CH_3O^-}\) & negative O with lone pairs & nucleophile \\
+\(\mathrm{CH_2{=}CH_2}\) & π bond & nucleophile \\
+\(\mathrm{CH_3^+}\) & empty \(p\) orbital & electrophile \\
+\(\mathrm{H_2O}\) & lone pairs on O & nucleophile \\
+\(\mathrm{CH_3CHO}\) & δ+ C and lone pairs on O & both \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Check.} Every species classed as a nucleophile has a pair to give; every electrophile has a gap. Ethanal has
+both, at different atoms, which is why it reacts with nucleophiles at carbon and with acids at oxygen.
 \end{exbox}
 
 \begin{misconception}
@@ -836,21 +1788,52 @@ for a \emph{lone pair or π bond} (nucleophile) or an \emph{empty orbital or δ+
 charge.
 \end{misconception}
 
+Knowing that a species is a nucleophile is the first question; the second is how good a nucleophile it is.
 \textbf{Nucleophilicity} (how fast a species attacks carbon, a rate) usually parallels basicity (how
 strongly it binds \(\mathrm{H^+}\), an equilibrium) when the attacking atom is the same:
-\(\mathrm{RO^- > HO^- > RCOO^- > ROH}\); a negative species is a better nucleophile than its neutral conjugate
+\(\mathrm{RO^-} > \mathrm{HO^-} > \mathrm{RCOO^-} > \mathrm{ROH}\); a negative species is a better nucleophile than its neutral conjugate
 acid. Down a group, in polar protic solvents such as water and alcohols, nucleophilicity \emph{increases}
-while basicity decreases: \(\mathrm{I^- > Br^- > Cl^- > F^-}\). Small, charge-dense ions such as
+while basicity decreases: \(\mathrm{I^-} > \mathrm{Br^-} > \mathrm{Cl^-} > \mathrm{F^-}\). Small, charge-dense ions such as
 \(\mathrm{F^-}\) are tightly wrapped in a shell of hydrogen-bonded solvent molecules that must be stripped away
 before they can attack, whereas large, polarisable \(\mathrm{I^-}\) is loosely solvated and its diffuse
 electron cloud reaches the carbon easily. \textbf{Limit:} this order is a solvent effect. In polar aprotic
 solvents such as propanone or DMSO, which cannot hydrogen-bond to anions, the halide ions are ``naked'' and
-the order follows basicity, \(\mathrm{F^- > Cl^- > Br^- > I^-}\) (\chref{ch:halo}).
+the order follows basicity, \(\mathrm{F^-} > \mathrm{Cl^-} > \mathrm{Br^-} > \mathrm{I^-}\) (\chref{ch:halo}).
+
+The two quantities differ because they measure different things. Basicity is about where an equilibrium lies once
+everything has settled: how strongly the base holds a proton in the end. Nucleophilicity is about how fast the
+first approach to a carbon goes, and so depends on anything that gets in the way: a solvent shell to be shed,
+bulky groups round the attacking atom, or a carbon buried among other groups. A bulky base such as
+\emph{tert}-butoxide, \(\mathrm{(CH_3)_3CO^-}\), is a strong base but a poor nucleophile, because a small proton
+on the outside of a molecule is easy to reach and a carbon is not.
+
+\begin{exbox}{Which is the better nucleophile?}\label{ex:elec-better-nucleophile}
+In each pair, which attacks the carbon of bromomethane faster? (a) \(\mathrm{OH^-}\) or \(\mathrm{H_2O}\);
+(b) \(\mathrm{CH_3O^-}\) or \(\mathrm{CH_3COO^-}\); (c) \(\mathrm{I^-}\) or \(\mathrm{F^-}\) in water; (d) the
+same pair in DMSO.
+
+\emph{What to look for.} Same attacking atom: follow basicity. Different atoms down a group: ask about the
+solvent.
+
+\emph{Reasoning.} (a) Both attack through oxygen; the anion has more electron density on that oxygen than the
+neutral molecule, so \(\mathrm{OH^-}\). (b) Both attack through oxygen; in ethanoate the charge is shared by two
+oxygens (resonance), so each oxygen is less electron-rich and the ion is a weaker base: \(\mathrm{CH_3O^-}\).
+(c) Water hydrogen-bonds tightly to small \(\mathrm{F^-}\) and only loosely to large \(\mathrm{I^-}\):
+\(\mathrm{I^-}\). (d) DMSO cannot hydrogen-bond to anions, so the stronger base wins: \(\mathrm{F^-}\).
+
+\emph{Answer.} (a) \(\mathrm{OH^-}\); (b) \(\mathrm{CH_3O^-}\); (c) \(\mathrm{I^-}\); (d) \(\mathrm{F^-}\).
+
+\emph{Check.} Parts (c) and (d) give opposite answers for the same pair of ions, as they must if the order down a
+group is a solvent effect rather than a property of the ions alone.
+\end{exbox}
+
+With electron-rich and electron-poor partners named, the reactions themselves can be sorted.
 
 \subsection{Types of organic reactions}\label{sec:elec-types-organic-reactions}
 
-With reagents classified, reactions can be too. Thousands of organic reactions fall into four families,
-defined by what happens to the substrate's bonds (Table~\ref{tab:elec-reaction-types}).
+With reagents classified, reactions can be too. Class~10 met two of the families by name, the substitution of
+chlorine for hydrogen in methane and the addition of hydrogen to vegetable oils. Thousands of organic reactions
+fall into four families, defined by what happens to the substrate's bonds (Table~\ref{tab:elec-reaction-types}).
 
 \begin{tablebox}{The four families of organic reactions}
 \centering
@@ -865,6 +1848,15 @@ Type & What happens & Example \\
 \end{tabular}\label{tab:elec-reaction-types}
 \end{tablebox}
 
+A quick way to tell the families apart is to count bonds on the substrate's carbon atoms. In a substitution the
+number of σ bonds and π bonds stays the same; only a partner changes. In an addition a π bond is lost and two
+new σ bonds are gained, so the product is \emph{saturated} where the reactant was not. Elimination is addition
+run backwards: two σ bonds on neighbouring carbons are lost and a π bond is gained. In a rearrangement nothing
+need be added or lost at all; the molecular formula is unchanged and the atoms are reconnected.
+
+\inwords{Substitution swaps a partner; addition opens a double bond; elimination makes one; rearrangement
+reshuffles the atoms already there.}
+
 Each family is further labelled by the attacking species: \textbf{nucleophilic substitution}
 (S\textsubscript{N}, the chemistry of haloalkanes, \chref{ch:halo}), \textbf{electrophilic substitution}
 (S\textsubscript{E}, the chemistry of benzene, \chref{ch:hydrocarbons}), \textbf{electrophilic addition}
@@ -872,34 +1864,95 @@ Each family is further labelled by the attacking species: \textbf{nucleophilic s
 \chref{ch:carbonyl}), and \textbf{free-radical substitution} (alkanes, \chref{ch:hydrocarbons}). The label
 names the reagent that attacks the substrate: in electrophilic addition to an alkene, the alkene is the
 nucleophile and the reagent (\(\mathrm{H^+}\), \(\mathrm{Br_2}\)) the electrophile. Oxidation and reduction (a
-change in the number of bonds from carbon to O, N or halogen, or to H) cut across these families.
+change in the number of bonds from carbon to O, N or halogen, or to H) cut across these families; they are the
+organic face of the oxidation-number bookkeeping of \chref{ch:redox}.
+
+\begin{misconception}
+``In electrophilic addition the alkene is the electrophile.'' The adjective describes the \emph{reagent}, the
+species that attacks, not the substrate it attacks. An alkene is electron-rich (its π pair is the nucleophile);
+it reacts with electrophiles, so its additions are \emph{electrophilic}. In the same way a carbonyl compound,
+with its δ+ carbon, reacts with nucleophiles, and its additions are \emph{nucleophilic}.
+\end{misconception}
 
 \begin{exbox}{Naming a reaction type}\label{ex:elec-reaction-type}
 Classify fully: (a) \(\mathrm{CH_3CHO + HCN \to CH_3CH(OH)CN}\); (b)
 \(\mathrm{C_6H_6 + HNO_3 \xrightarrow{H_2SO_4} C_6H_5NO_2 + H_2O}\); (c)
 \(\mathrm{CH_4 + Cl_2} \xrightarrow{h\nu} \mathrm{CH_3Cl + HCl}\).
 
-(a) Two molecules combine and the C=O π bond becomes two σ bonds: addition. The species that attacks the
-carbonyl carbon is \(\mathrm{CN^-}\) (Figure~\ref{fig:elec-electromeric-effect}): \textbf{nucleophilic
+\emph{What to look for.} First the family (has a π bond been lost, gained, or kept?), then the attacking species
+(an anion or lone pair, a cation or electron-poor species, or a radical).
+
+\emph{Reasoning.} (a) Two molecules combine and the C=O π bond becomes two σ bonds: addition. The species that
+attacks the carbonyl carbon is \(\mathrm{CN^-}\) (Figure~\ref{fig:elec-electromeric-effect}): \textbf{nucleophilic
 addition}. (b) H on the ring is replaced by \(\mathrm{NO_2}\), and the attacking species is
 \(\mathrm{NO_2^+}\): \textbf{electrophilic substitution}. (c) H replaced by Cl, in light, by a chain of
 chlorine atoms and methyl radicals: \textbf{free-radical substitution}.
+
+\emph{Answer.} (a) nucleophilic addition; (b) electrophilic substitution; (c) free-radical substitution.
+
+\emph{Check.} In (b) and (c) the ring and the methane keep all their π and σ bonds, only swapping a partner, as a
+substitution must; in (a) the product has one π bond fewer than the reactants, as an addition must.
 \end{exbox}
+
+The four families say \emph{what} changes. Whether a reaction is fast or slow, and why stable intermediates make
+it faster, needs one more picture: the energy along the way.
 
 \subsection{Energy profiles: one step or two?}\label{sec:elec-energy-profiles-one}
 
-The last tool connects stability to speed. Every reaction step passes through a \textbf{transition state}
+The last tool connects stability to speed. Class~10 noticed that many reactions need a push to start: a match to
+light the gas, heat to start a decomposition, sunlight for methane and chlorine. Even a reaction that releases
+energy overall must first climb over an energy barrier, as a walker crossing a range of hills must first climb to
+the pass. Every reaction step passes through a \textbf{transition state}
 (TS): the highest-energy arrangement of atoms along the path from reactants to products, in which bonds are
 partly broken and partly formed. The energy needed to reach it is the \textbf{activation energy} \(E_a\); the
 larger it is, the slower the step. A transition state lasts for a single molecular vibration and cannot be
 isolated. An \textbf{intermediate}, by contrast, sits in a shallow valley between two transition states: it
 has a real, if short, lifetime. Figure~\ref{fig:elec-energy-profiles-one} contrasts the two kinds of profile.
 
+\inwords{The transition state is the top of the pass; the intermediate is a hollow on the way down from one pass
+before the climb to the next. You can stop in a hollow, briefly; you cannot stop on the top of a pass.}
+
+Why does a bigger barrier mean a slower step? At any temperature the molecules have a spread of energies, and only
+the small fraction with at least \(E_a\) in a collision can get over; that fraction shrinks very rapidly as \(E_a\)
+grows (stated without proof here, because it needs the kinetics of the later physical chemistry volume). In a
+reaction of two or more steps, the step whose transition state is highest is the \textbf{rate-determining step}:
+like the narrowest point on a road, it sets the pace of the whole journey however quick the other steps are.
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{elec_energy_profiles_one}
 \figcaption{fig:elec-energy-profiles-one}{Energy profiles. In a one-step reaction, bonds break and form together through a single transition state (TS), and the barrier $E_a$ is measured from the reactants. In a two-step reaction an intermediate (such as a carbocation) is formed and consumed; it sits in a valley between TS$_1$ and TS$_2$. The step with the higher transition state, here the first, is the slow, rate-determining step.}
 \end{figure}
+
+\begin{exbox}{Reading an energy profile}\label{ex:elec-read-profile}
+A reaction has this energy profile, relative to the reactants at \(0\): first transition state
+\(+80\ \mathrm{kJ\,mol^{-1}}\), intermediate \(+60\), second transition state \(+70\), products \(-20\). (a) How many
+steps are there? (b) Which is rate-determining, and what is its activation energy? (c) What is the barrier for the
+intermediate to go on to products, and what is \(\Delta_\mathrm{r}H\) overall?
+
+\emph{What we know.} Five energies along the path: \(0\), \(80\), \(60\), \(70\), \(-20\).
+
+\emph{What we want.} Number of steps, the slow step and its \(E_a\), the second barrier and the overall energy
+change.
+
+\emph{Plan.} Each transition state is one step. The slow step has the highest transition state. A barrier is
+measured from the valley the step starts in; the overall change is products minus reactants.
+
+\emph{Solve.} (a) Two transition states, so two steps, with one intermediate between them. (b) TS\(_1\) at \(80\)
+is higher than TS\(_2\) at \(70\), so step 1 is rate-determining, with \(E_a = 80 - 0 = 80\ \mathrm{kJ\,mol^{-1}}\).
+(c) From the intermediate, \(70 - 60 = 10\ \mathrm{kJ\,mol^{-1}}\): a tiny barrier, so the intermediate lives only
+briefly. Overall \(\Delta_\mathrm{r}H = -20 - 0 = -20\ \mathrm{kJ\,mol^{-1}}\), exothermic.
+
+\emph{Check.} The intermediate (\(60\)) lies below both transition states (\(80\), \(70\)), as a valley must, and the
+small second barrier fits the picture of a short-lived intermediate.
+\end{exbox}
+
+\begin{misconception}
+``A reaction that gives out a lot of energy must be fast.'' How much energy is released (\(\Delta_\mathrm{r}H\),
+\chref{ch:thermo}) and how fast it is released (set by \(E_a\)) are separate questions. Petrol and air release
+a great deal of energy on burning, yet a can of petrol sits safely in air for years because the barrier is high;
+a spark supplies the energy to cross it.
+\end{misconception}
 
 \begin{connection}
 One idea links intermediate stability to reaction speed. The \textbf{Hammond postulate} says that a
@@ -911,11 +1964,38 @@ alkenes are protonated so as to give the more stable cation (Markovnikov's rule,
 and so on.
 \end{connection}
 
+An energy profile is a simplification. The ``reaction coordinate'' along the bottom stands for many bond lengths
+and angles changing at once, squeezed into one line; the real landscape has many dimensions, and the profile
+follows the lowest path through it. The Hammond postulate is likewise a guide, stated without proof, that works
+best when the step is strongly uphill.
+
 The same principle, that a more stable charged species is formed more readily, decides acid and base
 strength, where the species in question is not a fleeting intermediate but a conjugate base or acid at
 equilibrium.
 
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why is a radical's stability order the same as a carbocation's but a carbanion's the reverse? (Carbocations
+  and radicals are electron-poor, so electron donors stabilise them; a carbanion has an extra pair, so donors
+  crowd it further.)
+\item An arrow is drawn from the C--H bond of a carbon next to a carbocation to the cationic carbon. What has
+  happened, and where is the charge now? (A 1,2-hydride shift; the charge is on the carbon the hydrogen left.)
+\item Is \(\mathrm{BF_3}\) a nucleophile or an electrophile? (An electrophile: boron has only six valence
+  electrons and an empty orbital.)
+\item A two-step reaction has TS\(_1\) at \(+50\) and TS\(_2\) at \(+65\ \mathrm{kJ\,mol^{-1}}\). Which step is
+  rate-determining? (The second: its transition state is higher.)
+\end{enumerate}
+\end{remarkbox}
+
 \section{Acidity and Basicity}\label{sec:elec-part-acidity-basicity}
+
+Class~10 sorted substances into acids and bases with litmus, and found a puzzle it did not solve. Ethanoic acid
+turns blue litmus red and fizzes with sodium hydrogencarbonate; ethanol does neither, yet both contain an O--H
+group, and both give hydrogen with sodium. \chref{ch:equilibrium} gave a number for the difference: ethanoic
+acid has p\(K_a\) 4.76, ethanol about 16, so ethanoic acid gives up its proton about \(10^{11}\) times more
+readily. It did not say \emph{why}. This part answers that question with the tools of the chapter, and shows that
+the answer is the same idea that ranked the intermediates: a charged species is easier to form when its charge is
+better accommodated.
 
 \subsection{What makes an acid strong?}\label{sec:elec-makes-acid-strong}
 
@@ -924,6 +2004,26 @@ measured by the acid dissociation constant \(K_a\), or more conveniently by p\(K
 (\chref{ch:equilibrium}, Section~\ref{sec:eqm-acid-base-ionisation}): the \textbf{smaller the p\(K_a\), the
 stronger the acid}, and each unit of p\(K_a\) is a factor of ten in \(K_a\). Organic acids span an enormous
 range (Figure~\ref{fig:elec-p-scale-spans}).
+
+\inwords{p\(K_a\) is the power of ten in \(K_a\) with its sign changed. A small p\(K_a\) means a large \(K_a\): much of
+the acid has given up its proton. Going down the scale by one unit makes the acid ten times stronger.}
+
+Comparing two acids means turning a difference in p\(K_a\) into a factor, and the following toolkit is all that is
+needed; the logarithms themselves were introduced in \chref{ch:equilibrium} (Section~\ref{sec:eqm-ph-scale}).
+
+\begin{methodbox}{Maths toolkit: a difference of p\texorpdfstring{$K_a$}{Ka} as a factor}
+\textbf{The rule.} If acid 1 has p\(K_a\) smaller than acid 2 by \(\Delta\), then
+\(K_a(1)/K_a(2) = 10^{\Delta}\). This follows from the quotient rule:
+\(\log\bigl(K_a(1)/K_a(2)\bigr) = \log K_a(1) - \log K_a(2) = \mathrm{p}K_a(2) - \mathrm{p}K_a(1) = \Delta\).
+
+\textbf{Whole numbers.} \(\Delta = 3\) means a factor of \(10^3 = 1000\).
+
+\textbf{Decimals.} Split \(\Delta\) into a whole number and a decimal part, and use \(10^{0.30} \approx 2\),
+\(10^{0.48} \approx 3\), \(10^{0.70} \approx 5\), \(10^{0.90} \approx 8\) (or the \(10^x\) key). So
+\(10^{1.9} = 10^{0.9}\times10^{1} \approx 8\times10 = 80\), and \(10^{2.85} = 10^{0.85}\times10^{2} \approx 7.1\times100 = 710\).
+
+\textbf{Negative differences} give factors below 1: \(10^{-3.6} = 10^{0.4}\times10^{-4} = 2.5\times10^{-4}\).
+\end{methodbox}
 
 \begin{figure}[htbp]
 \centering
@@ -936,6 +2036,11 @@ water (\(K_a = K_w/[\mathrm{H_2O}] = 10^{-14}/55.5\)); this is the value to use 
 alcohols. And ethanoic acid has p\(K_a\) 4.76 (\(K_a = 1.74\times10^{-5}\)), the value used throughout the book,
 including the problems of \chref{ch:equilibrium}; some older books round \(K_a\) to \(1.8\times10^{-5}\), which
 gives 4.74.
+
+The water value is worth one line of arithmetic, because it is easy to misremember. Pure water is
+\(55.5\ \mathrm{M}\) in \(\mathrm{H_2O}\) (\(1000\ \mathrm{g\,L^{-1}}\) divided by \(18.02\ \mathrm{g\,mol^{-1}}\)), and
+\(K_a = 1.0\times10^{-14}/55.5 = 1.8\times10^{-16}\), so p\(K_a = 15.7\). The often-quoted 14 is p\(K_w\), a different
+quantity, which leaves out the water concentration.
 
 The p\(K_a\) values of two acids also predict the direction of any proton transfer between them, and this is
 how the acid--base tests of this part work.
@@ -953,7 +2058,50 @@ K = \frac{[\mathrm{A^-}][\mathrm{HB}]}{[\mathrm{HA}][\mathrm{B^-}]}
 \]
 If HA is the stronger acid (smaller p\(K_a\)), \(K > 1\): \textbf{a proton transfer goes in the direction
 that forms the weaker acid}, and each unit of difference in p\(K_a\) is a factor of 10 in \(K\).
+
+In small steps: the first fraction is the definition of \(K\) for the transfer. Multiplying it by
+\([\mathrm{H_3O^+}]/[\mathrm{H_3O^+}] = 1\) changes nothing, but lets it be split into two familiar fractions: the
+first is \(K_a\) of HA, the second is \(1/K_a\) of HB. Taking logarithms with the quotient rule gives
+\(\log K = \log K_a(\mathrm{HA}) - \log K_a(\mathrm{HB})\), and since \(\log K_a = -\mathrm{p}K_a\), the result follows.
 \end{derivbox}
+
+\inwords{Protons flow downhill: from the stronger acid to the stronger base, ending on the weaker acid. The bigger
+the gap in p\(K_a\), the more completely the transfer goes.}
+
+\begin{exbox}{Will this base remove that proton?}\label{ex:elec-proton-transfer}
+Find \(K\) for each proton transfer and say whether it goes: (a) ethanoic acid with hydroxide; (b) ethanol with
+hydroxide; (c) ethyne with hydroxide; (d) ethyne with the amide ion, \(\mathrm{NH_2^-}\). Use p\(K_a\): ethanoic
+acid 4.76, water 15.7, ethanol 15.9, ethyne 25, ammonia 38.
+
+\emph{What we know.} The p\(K_a\) of each acid HA and of the conjugate acid HB of each base (water for
+\(\mathrm{OH^-}\), ammonia for \(\mathrm{NH_2^-}\)).
+
+\emph{What we want.} \(K\) for \(\mathrm{HA + B^- \rightleftharpoons A^- + HB}\).
+
+\emph{Plan.} \(\log K = \mathrm{p}K_a(\mathrm{HB}) - \mathrm{p}K_a(\mathrm{HA})\), then the toolkit.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+& HA (p\(K_a\)) & HB (p\(K_a\)) & \(\log K\) & \(K\) \\
+\midrule
+(a) & ethanoic acid (4.76) & water (15.7) & \(10.94\) & \(8.7\times10^{10}\) \\
+(b) & ethanol (15.9) & water (15.7) & \(-0.2\) & \(0.63\) \\
+(c) & ethyne (25) & water (15.7) & \(-9.3\) & \(5.0\times10^{-10}\) \\
+(d) & ethyne (25) & ammonia (38) & \(13\) & \(1\times10^{13}\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Solve.} (a) goes completely: ethanoic acid dissolves in NaOH as sodium ethanoate. (b) \(K\) is close to 1:
+an alcohol and hydroxide give a mixture with comparable amounts of alkoxide and hydroxide, neither complete nor
+negligible. (c) does not go at all: hydroxide cannot deprotonate ethyne. (d) goes completely, which is why
+sodamide (\(\mathrm{NaNH_2}\)) is the base used to make sodium ethynide (\chref{ch:hydrocarbons}).
+
+\emph{Check.} In every case the transfer goes (\(K > 1\)) exactly when it makes the weaker acid: water (15.7) is
+weaker than ethanoic acid, and ammonia (38) is weaker than ethyne (25).
+\end{exbox}
 
 Since dissociation is an equilibrium between HA and \(\mathrm{A^-}\), anything that makes \(\mathrm{A^-}\)
 \emph{more stable} relative to HA pulls the equilibrium to the right. HA is a neutral molecule, while
@@ -965,6 +2113,40 @@ Stabilise the negative charge of \(\mathrm{A^-}\) (by putting it on a more elect
 by spreading it over several atoms by resonance, by pulling on it inductively, or by holding it in an orbital
 with more \(s\)-character) and the acid gets stronger.
 \end{keybox}
+
+\inwords{An acid gives up its proton easily when the anion left behind is comfortable with its negative charge.
+Ask not ``how badly does the acid want to lose H\(^+\)?'' but ``how happy is \(\mathrm{A^-}\) to have the
+electrons?''}
+
+How large are the energies involved? \chref{ch:equilibrium} (Section~\ref{sec:eqm-dg-to-k}) linked an
+equilibrium constant to the standard Gibbs energy change, and the link turns every p\(K_a\) into an energy.
+
+\begin{derivbox}{The energy cost of losing a proton}
+Start from \(\Delta G^\circ = -RT\ln K\) and apply it to the dissociation of HA, for which \(K = K_a\). Since
+\(\ln x = 2.303\log x\),
+\[
+\Delta G^\circ = -2.303RT\log K_a = 2.303RT\,\mathrm{p}K_a .
+\]
+At 298 K, \(2.303RT = 2.303\times8.314\times298\ \mathrm{J\,mol^{-1}} = 5.71\ \mathrm{kJ\,mol^{-1}}\), so
+\(\Delta G^\circ = 5.71\,\mathrm{p}K_a\ \mathrm{kJ\,mol^{-1}}\).
+\end{derivbox}
+
+\inwords{Each unit of p\(K_a\) is worth about \(5.7\ \mathrm{kJ\,mol^{-1}}\) of standard Gibbs energy. Every acid
+with a positive p\(K_a\) loses its proton uphill; a stronger acid simply has a shorter climb.}
+
+For ethanoic acid \(\Delta G^\circ = 5.71\times4.76 = 27.2\ \mathrm{kJ\,mol^{-1}}\), for phenol
+\(5.71\times10.0 = 57.1\) and for ethanol \(5.71\times15.9 = 90.8\ \mathrm{kJ\,mol^{-1}}\). Figure~\ref{fig:elec-acid-energy-ladder}
+draws these climbs side by side. The neutral acids start at the same level; what differs is how high the anion
+sits, and that height is set by how well the anion holds its charge. The differences are modest: the whole span
+from ethanol to chloroethanoic acid is about \(75\ \mathrm{kJ\,mol^{-1}}\), a fifth of the energy of one C--H bond.
+Acidity is decided by fine differences in stabilisation, which is why the subtle effects of this chapter matter so
+much.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{elec_acid_energy_ladder}
+\figcaption{fig:elec-acid-energy-ladder}{The standard Gibbs energy needed to remove a proton, $\Delta G^\circ = 5.71\,\mathrm{p}K_a$ kJ mol$^{-1}$ at 298 K, drawn to scale for four acids. Each neutral acid HA is set at the same level so that the climbs can be compared; the more stable the anion A$^-$, the lower it sits, the shorter the climb and the stronger the acid. Resonance (phenoxide, ethanoate) lowers the anion most; the −I effect of chlorine lowers it further.}
+\end{figure}
 
 Four factors decide the stability of \(\mathrm{A^-}\), usually in this order of importance (remembered as
 ARIO: atom, resonance, induction, orbital):
@@ -992,6 +2174,50 @@ ARIO: atom, resonance, induction, orbital):
   \textgreater{} \(\mathrm{CH_3CH_3}\) (50).
 \end{enumerate}
 
+Why does size beat electronegativity down a group, when it loses across a period? Across a period the atoms are
+about the same size, so the one with the greater nuclear pull (higher electronegativity) holds the extra electron
+pair more tightly. Down a group the atoms grow rapidly: the same \(-1\) charge on iodide is spread over a much
+larger volume than on fluoride, and the long, weak H--I bond is easy to break. The size change outweighs the
+fall in electronegativity. The rule of thumb is to compare electronegativity only between atoms in the same row.
+
+The four factors become a procedure that works on any acid.
+
+\begin{methodbox}{Ranking acids from the stability of the conjugate base}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textbf{Find the acidic hydrogen} (usually on O, N or S, or on a C next to a π system or −I groups), remove it
+  as \(\mathrm{H^+}\) and draw \(\mathrm{A^-}\) with the lone pair left behind.
+\item \textbf{Atom.} Which atom carries the charge? Same row: higher electronegativity wins. Same group: larger
+  atom wins.
+\item \textbf{Resonance.} Can the charge move by curly arrows onto other atoms? Onto an equivalent oxygen
+  (carboxylate) is best; onto ring carbons (phenoxide) is good but less so.
+\item \textbf{Induction.} Are there −I groups (F, Cl, \(\mathrm{NO_2}\), \(\mathrm{CF_3}\)) nearby? Closer and more
+  numerous means stronger. +I alkyl groups weaken.
+\item \textbf{Orbital.} If the charge is on carbon, more \(s\)-character (sp \(>\) sp\(^2\) \(>\) sp\(^3\)) means more
+  stable.
+\item \textbf{Anchor and check.} Compare with known values: alkanes 50, alkenes 44, ammonia 38, alkynes 25, alcohols
+  about 16, water 15.7, phenol 10.0, ethanoic acid 4.76.
+\end{enumerate}
+\end{methodbox}
+
+\begin{exbox}{Ranking acids by the method}\label{ex:elec-rank-acids-method}
+Arrange in increasing acidity: ethane, ammonia, ethyne, ethanol, ethanoic acid.
+
+\emph{What to look for.} The atom that carries the charge in each conjugate base, then resonance and hybridisation.
+
+\emph{Reasoning.} Draw the conjugate bases: \(\mathrm{CH_3CH_2^-}\), \(\mathrm{NH_2^-}\), \(\mathrm{HC{\equiv}C^-}\),
+\(\mathrm{CH_3CH_2O^-}\), \(\mathrm{CH_3COO^-}\). Two have the charge on oxygen, the most electronegative atom here;
+of these, ethanoate shares it over two oxygens by resonance, so ethanoic acid is the strongest and ethanol next.
+Three have the charge on C or N. By electronegativity alone ammonia would beat both hydrocarbons, but the
+ethynide carbon is sp (50\% \(s\)), which makes it effectively more electronegative than the sp\(^3\) nitrogen of
+the amide ion; so ethyne beats ammonia. The ethyl anion, on an sp\(^3\) carbon, is the least stable.
+
+\emph{Answer.}
+\ans{ethane \textless{} ammonia \textless{} ethyne \textless{} ethanol \textless{} ethanoic acid}
+
+\emph{Check.} The p\(K_a\) values, 50, 38, 25, 15.9 and 4.76, fall steadily along the answer. The one step that
+breaks the simple ``atom first'' rule, ethyne over ammonia, is the exception discussed next.
+\end{exbox}
+
 The order is a guide, not a law, and the exceptions are instructive. Ethyne (p\(K_a\) 25) is a far stronger
 acid than ammonia (38), although N is more electronegative than C: an sp carbon (50\% \(s\)) is effectively
 more electronegative than the sp\(^3\) nitrogen of ammonia (25\% \(s\)), so here factor 4 beats factor 1.
@@ -1006,11 +2232,14 @@ one is acidic, because only its loss gives a resonance-stabilised anion. Always 
 how well it holds the charge.
 \end{misconception}
 
+With the method in hand, the three families of O--H acids can be compared in detail.
+
 \subsection{Alcohols, phenols and carboxylic acids}\label{sec:elec-alcohols-phenols-carboxylic}
 
 These three families, each with an O--H group, show the factors working together, because in each the charge
 of the conjugate base starts on the same atom, oxygen. What differs is where it can go next
-(Figure~\ref{fig:elec-carboxylic-acids-stronger}).
+(Figure~\ref{fig:elec-carboxylic-acids-stronger}). This is the Class~10 puzzle in its cleanest form: with the
+atom held fixed, the first factor of the method drops out, and resonance and induction decide everything.
 
 \begin{figure}[htbp]
 \centering
@@ -1018,10 +2247,17 @@ of the conjugate base starts on the same atom, oxygen. What differs is where it 
 \figcaption{fig:elec-carboxylic-acids-stronger}{Why carboxylic acids are stronger than phenols, and phenols stronger than alcohols. In ethoxide the charge is held on one oxygen. In phenoxide it is delocalised onto three ring carbons (one of the three carbanion structures is shown), but carbon is less electronegative than oxygen, so those structures contribute less. In ethanoate both resonance structures put the charge on oxygen and are equivalent, so they contribute equally.}
 \end{figure}
 
-Alcohols are slightly weaker acids than water (ethanol 15.9, methanol 15.5, against 15.7): the alkyl group is
-+I, and the bulky alkoxide ion is less well solvated by water than \(\mathrm{OH^-}\). The resulting order,
-carboxylic acid \textgreater{} phenol \textgreater{} water \textgreater{} alcohol, decides which compounds
-react with which bases (Table~\ref{tab:elec-acid-tests}).
+Read the figure with the method. In ethoxide no arrow can move the charge: the oxygen is bonded only to
+sp\(^3\) carbon, and there is no π bond to receive it. In phenoxide an oxygen lone pair can swing into the ring,
+pushing a π pair onto an \emph{ortho} or \emph{para} carbon; the charge is shared, but the structures that put it
+on carbon are less important than the one that keeps it on oxygen. In ethanoate the arrows move the charge from
+one oxygen to the other, and the two structures are identical in energy: the charge is shared exactly half and
+half between two electronegative atoms, the best arrangement of the three.
+
+Most alcohols are slightly weaker acids than water (ethanol 15.9, against 15.7; methanol, at 15.5, is about as
+acidic as water): the alkyl group is +I, and the bulky alkoxide ion is less well solvated by water than
+\(\mathrm{OH^-}\). The resulting order, carboxylic acid \textgreater{} phenol \textgreater{} water
+\textgreater{} alcohol, decides which compounds react with which bases (Table~\ref{tab:elec-acid-tests}).
 
 \begin{tablebox}{Which O--H acids react with which reagents}
 \centering
@@ -1041,20 +2277,33 @@ phenols) almost completely, but an alcohol only to a small extent. Hydrogencarbo
 carbonic acid (p\(K_a\) 6.4), so only acids with p\(K_a\) well below 6.4 protonate it and liberate
 \(\mathrm{CO_2}\).
 
+The sodium reaction is different in kind from the other two, which is why it cannot tell the families apart.
+Sodium is not a base: it is a reducing agent that gives an electron to the O--H hydrogen, and two hydrogen atoms
+pair up as \(\mathrm{H_2}\). The bubbles escape, so the reaction runs to completion however weak the acid. The
+other two tests are proton-transfer equilibria, and their outcome depends on the p\(K_a\) gap.
+
 \begin{exbox}{The bicarbonate test, quantitatively}\label{ex:elec-bicarbonate}
 Calculate the equilibrium constant for \(\mathrm{HA + HCO_3^- \rightleftharpoons A^- + H_2CO_3}\) when HA is
 (a) benzoic acid (p\(K_a\) 4.20), (b) phenol (10.0), (c) picric acid, 2,4,6-trinitrophenol (0.71, the NCERT value). Carbonic
-acid has p\(K_a\) 6.4.
+acid has p\(K_a\) 6.4 (6.37 in \chref{ch:equilibrium}, rounded).
 
-\emph{Reasoning.} From the derivation, \(\log K = \mathrm{p}K_a(\mathrm{H_2CO_3}) - \mathrm{p}K_a(\mathrm{HA})\).
+\emph{What we know.} The p\(K_a\) of each acid and of carbonic acid, the conjugate acid of \(\mathrm{HCO_3^-}\).
 
-(a) \(\log K = 6.4 - 4.20 = 2.2\), \(K = 10^{2.2} = 160\): the reaction goes; the carbonic acid formed
+\emph{What we want.} \(K\) for each transfer, and whether \(\mathrm{CO_2}\) is given off.
+
+\emph{Plan.} From the derivation, \(\log K = \mathrm{p}K_a(\mathrm{H_2CO_3}) - \mathrm{p}K_a(\mathrm{HA})\); then
+the toolkit.
+
+\emph{Solve.} (a) \(\log K = 6.4 - 4.20 = 2.2\), \(K = 10^{2.2} = 160\): the reaction goes; the carbonic acid formed
 decomposes to \(\mathrm{CO_2}\) and water, which drives it further. Effervescence. (b) \(\log K = 6.4 - 10.0 =
 -3.6\), \(K = 2.5\times10^{-4}\): almost no reaction, no effervescence. (c) \(\log K = 6.4 - 0.71 = 5.69\), \(K = 4.9\times10^5\):
 picric acid liberates \(\mathrm{CO_2}\) as readily as a carboxylic acid. (Measured values of its p\(K_a\) are
 nearer 0.4, which makes \(K\) about \(10^6\); the conclusion is the same.) The test therefore separates
 carboxylic acids from ordinary phenols, but a phenol with several −R groups behaves like a carboxylic acid.
 \ans{(a) 160; (b) \(2.5\times10^{-4}\); (c) \(4.9\times10^5\)}
+
+\emph{Check.} \(K > 1\) exactly for the two acids with p\(K_a\) below 6.4. Using 6.37 instead of 6.4 changes (a) only to
+150, which does not change the conclusion.
 \end{exbox}
 
 \textbf{Substituent effects on carboxylic acids.} Electron-withdrawing groups make acids stronger, the more
@@ -1082,12 +2331,28 @@ because it lacks the electron-releasing methyl group, and propanoic and butanoic
 groups, are slightly weaker still. Benzoic acid is stronger than ethanoic acid because the sp\(^2\) ring
 carbon attached to --COOH is more electronegative than an sp\(^3\) carbon, and the ring has no +I effect.
 
+The table rewards a slower reading, because each column isolates one variable. Down the first column, the
+halogen is fixed in position and the number or kind changes: two chlorines lower the p\(K_a\) by
+\(4.76 - 1.29 = 3.47\) (about 3000-fold), and the four monohalo acids follow electronegativity,
+F (2.59) \(<\) Cl (2.86) \(<\) Br (2.90) \(<\) I (3.18). Down the right-hand column, one chlorine moves away from the
+--COOH group, and its effect fades with each bond, the decay measured in Example~\ref{ex:elec-inductive-decay}.
+
+\inwords{Each electron-withdrawing group near the --COO\(^-\) group pulls a little of its negative charge away
+and makes the ion more comfortable. More groups pull harder; groups further away pull more weakly.}
+
 \textbf{Substituent effects on phenols.} Here resonance as well as induction matters, because the phenoxide
 charge reaches the \emph{ortho} and \emph{para} ring carbons. A −R group (--NO\(_2\), --CN, --CHO) at
 \emph{ortho} or \emph{para} can take the charge onto its own electronegative atoms, which stabilises the
 phenoxide enormously (Figure~\ref{fig:elec-extra-resonance-structure}); at \emph{meta} the charge never reaches
 the carbon carrying the group, so it can act only by induction. 4-Nitrophenol (p\(K_a\) 7.15) is about 700
 times more acidic than phenol; 3-nitrophenol (8.3), with induction only, about 50 times.
+
+Why does position matter so much? Follow the arrows of Figure~\ref{fig:elec-resonance-phenol-oxygen}: each
+resonance structure moves the charge two ring atoms along, so starting from the carbon bonded to oxygen it can only
+land on the two \emph{ortho} carbons and the \emph{para} carbon. A group at an \emph{ortho} or \emph{para} position
+therefore sits on a carbon that carries charge in one structure, and a nitro group there can pull the charge right
+onto its own oxygen. The \emph{meta} carbons never carry the charge, so a nitro group there can only tug through the
+σ bonds.
 
 \begin{figure}[htbp]
 \centering
@@ -1097,6 +2362,27 @@ times more acidic than phenol; 3-nitrophenol (8.3), with induction only, about 5
 
 Electron-releasing groups (--CH\(_3\), --OCH\(_3\)) destabilise the phenoxide and make phenols weaker acids:
 \emph{p}-cresol (4-methylphenol) has p\(K_a\) 10.26.
+
+\begin{exbox}{Ranking substituted phenols}\label{ex:elec-rank-phenols}
+Arrange in increasing acidity: phenol, 4-methylphenol, 3-nitrophenol, 4-nitrophenol and 2,4,6-trinitrophenol
+(picric acid).
+
+\emph{What to look for.} All five phenoxides carry the charge on oxygen with resonance into the ring, so decide
+by the substituents: +I groups weaken, −I groups strengthen a little, −R groups at \emph{ortho} or \emph{para}
+strengthen a lot.
+
+\emph{Reasoning.} The methyl group of 4-methylphenol is +I and pushes density onto a ring that already carries
+part of the charge: weaker than phenol. 3-Nitrophenol gains only the −I pull of the nitro group. 4-Nitrophenol
+gains the extra resonance structure that puts the charge on a nitro oxygen. Picric acid has three nitro groups,
+all at \emph{ortho} or \emph{para} positions, so the charge can reach three of them.
+
+\emph{Answer.}
+\ans{4-methylphenol \textless{} phenol \textless{} 3-nitrophenol \textless{} 4-nitrophenol \textless{} picric acid}
+
+\emph{Check.} The p\(K_a\) values, 10.26, 10.0, 8.3, 7.15 and 0.71, fall steadily along the answer. In factors:
+4-nitrophenol is \(10^{10.0 - 7.15} = 10^{2.85} \approx 710\) times as acidic as phenol, 3-nitrophenol
+\(10^{1.7} \approx 50\) times.
+\end{exbox}
 
 \begin{misconception}
 The \textbf{ortho effect} in benzoic acids is an exception that catches many students. Almost \emph{any}
@@ -1113,19 +2399,36 @@ from the inductive effect alone.
 Arrange in increasing acidity: ethanol, 2,2,2-trifluoroethanol, phenol, 4-nitrophenol, ethanoic acid and
 chloroethanoic acid.
 
-\emph{Method.} Group by the main factor first (resonance: alkoxide \textless{} phenoxide \textless{}
+\emph{What to look for.} Group by the main factor first (resonance: alkoxide \textless{} phenoxide \textless{}
 carboxylate), then refine within each group by induction or extra resonance.
 
-Alkoxides have no resonance: ethanol (15.9) is the weakest; three fluorine atoms (−I) on the neighbouring
-carbon stabilise the trifluoroethoxide, so trifluoroethanol (12.4) is \(10^{3.5}\approx 3000\) times stronger,
-but still weaker than phenol, because induction cannot match resonance. Phenol (10.0) has resonance into the
-ring; 4-nitrophenol (7.15) has the extra structure of Figure~\ref{fig:elec-extra-resonance-structure}.
+\emph{Reasoning.} Alkoxides have no resonance: ethanol (15.9) is the weakest; three fluorine atoms (−I) on the
+neighbouring carbon stabilise the trifluoroethoxide, so trifluoroethanol (12.4) is \(10^{3.5}\approx 3000\) times
+stronger, but still weaker than phenol, because induction cannot match resonance. Phenol (10.0) has resonance into
+the ring; 4-nitrophenol (7.15) has the extra structure of Figure~\ref{fig:elec-extra-resonance-structure}.
 Carboxylic acids have the best resonance: ethanoic acid (4.76), and chloroethanoic acid (2.86) with −I in
 addition.
+
+\emph{Answer.}
 \ans{ethanol \textless{} trifluoroethanol \textless{} phenol \textless{} 4-nitrophenol \textless{} ethanoic \textless{} chloroethanoic}
+
+\emph{Check.} The p\(K_a\) values fall along the answer, 15.9, 12.4, 10.0, 7.15, 4.76, 2.86. Even three fluorine
+atoms, worth 3.5 units, leave trifluoroethanol below phenol, as the ``resonance before induction'' order of the
+method predicts.
 \end{exbox}
 
+The method has limits even within O--H acids. The p\(K_a\) values are for water at 298 K; in the gas phase, with no
+solvent to stabilise the anions, larger alkoxides are actually \emph{more} acidic, because a big alkyl group can
+spread the charge by polarisation (Section~\ref{sec:elec-polar-bonds-inductive}). And steric effects such as the
+\emph{ortho} effect lie outside the four factors altogether. Bases are the mirror image of acids, and the same
+reasoning, run in reverse, ranks them.
+
 \subsection{Basicity of amines and nitrogen compounds}\label{sec:elec-basicity-amines-nitrogen}
+
+Class~10 met one organic-looking base, ammonia, which turns red litmus blue. Amines are ammonia with one, two or
+three hydrogens replaced by carbon groups, and they smell like it too (the smell of stale fish is
+trimethylamine). Are they stronger or weaker bases than ammonia, and why is aniline, an amine attached to a
+benzene ring, so much weaker than either?
 
 Bases are the mirror image of acids. A base accepts a proton using a lone pair. For amines,
 \(\mathrm{RNH_2 + H_2O \rightleftharpoons RNH_3^+ + OH^-}\), measured by p\(K_b\) (smaller = stronger base)
@@ -1140,6 +2443,48 @@ Electron-releasing groups that push density onto nitrogen and stabilise the posi
 acid strengthen it.
 \end{keybox}
 
+\inwords{A base works by offering its lone pair to a proton. If the pair is already busy (spread into a ring or
+onto an oxygen) or held tightly, the base offers it reluctantly; if neighbours push extra electron density onto
+nitrogen, it offers it readily.}
+
+The relation p\(K_a\) + p\(K_b\) = 14 lets bases and acids sit on one scale. A base whose conjugate acid has a high
+p\(K_a\) holds the proton tightly, which is what being a strong base means. Converting is a subtraction: ammonia
+(p\(K_b\) 4.75) has conjugate-acid p\(K_a = 14 - 4.75 = 9.25\); aniline (9.38) has \(14 - 9.38 = 4.62\).
+
+\begin{exbox}{Bases on the acid scale}\label{ex:elec-bases-acid-scale}
+(a) Convert to conjugate-acid p\(K_a\) values: ammonia (p\(K_b\) 4.75), methylamine (3.38), aniline (9.38),
+pyridine (8.77). (b) Does methylamine take a proton from the anilinium ion,
+\(\mathrm{C_6H_5NH_3^+ + CH_3NH_2 \rightleftharpoons C_6H_5NH_2 + CH_3NH_3^+}\)? Find \(K\).
+
+\emph{What we know.} Four p\(K_b\) values; p\(K_a\) + p\(K_b\) = 14 at 298 K.
+
+\emph{What we want.} (a) Four p\(K_a\) values; (b) \(K\) for a proton transfer.
+
+\emph{Plan.} (a) Subtract each p\(K_b\) from 14. (b) Use the proton-transfer derivation: HA is the anilinium ion, HB
+the methylammonium ion, \(\log K = \mathrm{p}K_a(\mathrm{HB}) - \mathrm{p}K_a(\mathrm{HA})\).
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Base & p\(K_b\) & p\(K_a\) of conjugate acid \\
+\midrule
+methylamine & 3.38 & 10.62 \\
+ammonia & 4.75 & 9.25 \\
+pyridine & 8.77 & 5.23 \\
+aniline & 9.38 & 4.62 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Solve.} (b) \(\log K = 10.62 - 4.62 = 6.0\), so \(K = 10^6\): methylamine strips the proton from the
+anilinium ion almost completely.
+
+\emph{Check.} The stronger base (methylamine) ends up with the proton, forming the weaker acid
+(\(\mathrm{CH_3NH_3^+}\), p\(K_a\) 10.62, weaker than anilinium, 4.62), as the rule ``protons go to make the weaker
+acid'' requires.
+\end{exbox}
+
 \textbf{Alkylamines versus ammonia.} Alkyl groups are +I, so in the gas phase, where only the inductive
 effect operates, basicity rises steadily: \(\mathrm{(CH_3)_3N > (CH_3)_2NH > CH_3NH_2 > NH_3}\). In water the
 order is scrambled, because the conjugate acid \(\mathrm{R_3NH^+}\) is also stabilised by hydrogen bonding to
@@ -1148,6 +2493,13 @@ water through its N--H bonds: \(\mathrm{RNH_3^+}\) has three to offer, \(\mathrm
 inductive, solvation and steric effects gives the values of Table~\ref{tab:elec-amine-basicity} (NCERT values).
 \chref{ch:amines} returns to the same values in fuller form (Table~\ref{tab:amine-alkyl-data}) and draws the gas-phase
 and aqueous orders side by side (Figure~\ref{fig:amine-basicity-gas-water}).
+
+Three effects pull in different directions, and it helps to take them one at a time as alkyl groups are added.
+The +I effect pushes electron density onto nitrogen and stabilises the positive charge of the conjugate acid: it
+favours tertiary over secondary over primary. Hydrogen bonding to water stabilises the conjugate acid through its
+N--H bonds: it favours primary (three N--H) over secondary (two) over tertiary (one). Crowding round the nitrogen
+keeps water molecules away and hinders solvation further: it also favours the less substituted amine. The first
+effect wins from ammonia to the secondary amine; by the tertiary amine the loss of solvation catches up.
 
 \begin{tablebox}{p\(K_b\) values of amines in water at 298 K}
 \centering
@@ -1183,10 +2535,17 @@ Electron-withdrawing groups on the ring (--NO\(_2\), especially \emph{ortho} or 
 further; electron-releasing groups (--CH\(_3\), --OCH\(_3\) at \emph{para}) strengthen it slightly. In
 benzylamine the \(\mathrm{CH_2}\) insulates the nitrogen from the ring, so it behaves like an alkylamine.
 
+The aniline argument has the same shape as the phenol argument, but read from the other side of the equilibrium.
+For phenol, resonance stabilises the \emph{product} (phenoxide) more than the reactant, so it helps the acid
+ionise. For aniline, resonance stabilises the \emph{reactant} (the free base) and is lost on protonation, so it
+holds the base back. Resonance that the base enjoys and the conjugate acid cannot share always weakens a base.
+
 \textbf{Hybridisation and aromaticity.} Pyridine's lone pair sits in an sp\(^2\) orbital, held more tightly
 than the sp\(^3\) pair of piperidine, its saturated analogue; pyrrole's lone pair is part of the aromatic
 sextet (Figure~\ref{fig:elec-counting-electrons-pyridine}), so protonating nitrogen would destroy the
-aromaticity. Figure~\ref{fig:elec-availability-nitrogen-lone} puts these bases in order.
+aromaticity. Figure~\ref{fig:elec-availability-nitrogen-lone} puts these bases in order. Pyridine (p\(K_b\) 8.77)
+is nearly as weak a base as aniline, for a different reason: its lone pair is not delocalised at all, but it is held
+close to the nitrogen nucleus in an orbital with 33\% \(s\)-character.
 
 \begin{figure}[htbp]
 \centering
@@ -1208,21 +2567,39 @@ which is why arginine is always positively charged in the body.
 \figcaption{fig:elec-guanidinium-resonance}{The guanidinium ion. A lone pair of one NH$_2$ group forms a C=N bond as the existing C=N π pair moves onto the other nitrogen; three equivalent structures result, each with the charge on a different nitrogen. Because protonation \emph{creates} this delocalisation, guanidine is a very strong base.}
 \end{figure}
 
+\begin{misconception}
+``Every nitrogen with a lone pair is basic.'' A lone pair is necessary but not enough: it must also be
+\emph{available}. In an amide it is shared with the carbonyl oxygen, and in pyrrole it is one of the six π
+electrons that make the ring aromatic; using it for a proton would cost that stabilisation. Both compounds are
+far weaker bases than ammonia, and pyrrole, when forced, protonates on carbon instead.
+\end{misconception}
+
 \begin{exbox}{Ranking nitrogen bases}\label{ex:elec-rank-bases}
 Arrange in decreasing basicity: aniline, cyclohexylamine, 4-nitroaniline, ethanamide and 4-methylaniline
 (\emph{p}-toluidine).
 
-\emph{Method.} Ask for each: is the lone pair on an sp\(^3\) nitrogen next to alkyl groups only, is it
+\emph{What to look for.} Ask for each: is the lone pair on an sp\(^3\) nitrogen next to alkyl groups only, is it
 delocalised into a ring, or onto a C=O? Then refine by ring substituents.
 
-Cyclohexylamine is a primary alkylamine (p\(K_b\) about 3.3): the lone pair is fully available. The three
-aromatic amines have the lone pair delocalised into the ring; among them the +I and hyperconjugation of a
-\emph{para} methyl push density back (4-methylaniline, p\(K_b\) 8.9), and a \emph{para} nitro group pulls the
+\emph{Reasoning.} Cyclohexylamine is a primary alkylamine (p\(K_b\) about 3.3): the lone pair is fully available.
+The three aromatic amines have the lone pair delocalised into the ring; among them the +I and hyperconjugation of
+a \emph{para} methyl push density back (4-methylaniline, p\(K_b\) 8.9), and a \emph{para} nitro group pulls the
 pair right out onto its oxygens (4-nitroaniline, 13.0), with aniline (9.38) between. Ethanamide's lone pair is
 delocalised onto oxygen (conjugate-acid p\(K_a\) about \(-0.5\), so p\(K_b\) about 14.5): weaker even than
 4-nitroaniline.
+
+\emph{Answer.}
 \ans{cyclohexylamine \textgreater{} 4-methylaniline \textgreater{} aniline \textgreater{} 4-nitroaniline \textgreater{} ethanamide}
+
+\emph{Check.} The p\(K_b\) values rise steadily along the answer, 3.3, 8.9, 9.38, 13.0, 14.5, as they must for
+decreasing basicity; and the biggest jump (from cyclohexylamine to the aromatic amines) is the loss of a whole
+lone pair to resonance, the largest single factor.
 \end{exbox}
+
+The rules for bases share the limits of those for acids. The values hold in water at 298 K; in the gas phase or
+in other solvents the amine orders change, as the alkylamines show. And basicity is not nucleophilicity: a bulky
+tertiary amine can be a fair base towards a small proton yet a poor nucleophile towards a crowded carbon, for the
+reasons given in Section~\ref{sec:elec-nucleophiles-electrophiles}.
 
 \begin{connection}
 Acid--base properties decide where a drug goes in the body. Most drugs are weak acids or weak bases, and
@@ -1231,6 +2608,39 @@ in the acidic stomach (pH ≈ 2) and is partly absorbed there, while amine drugs
 largely protonated in the stomach and absorbed in the more alkaline intestine. Medicinal chemists tune
 p\(K_a\) values with exactly the substituent effects of this section.
 \end{connection}
+
+\begin{exbox}{How much aspirin is un-ionised in the stomach?}\label{ex:elec-aspirin-ionised}
+Aspirin has p\(K_a\) 3.5. What fraction of it is un-ionised (HA) at pH 2.0 (stomach) and at pH 7.4 (blood)?
+
+\emph{What we know.} p\(K_a\) 3.5; two pH values.
+
+\emph{What we want.} The fraction present as HA at each pH.
+
+\emph{Plan.} The Henderson--Hasselbalch equation of \chref{ch:equilibrium}
+(Section~\ref{sec:eqm-buffer-solutions-henderson}), \(\mathrm{pH} = \mathrm{p}K_a + \log([\mathrm{A^-}]/[\mathrm{HA}])\),
+rearranged to \([\mathrm{A^-}]/[\mathrm{HA}] = 10^{\mathrm{pH} - \mathrm{p}K_a}\); then the fraction of HA is
+\(1/(1 + [\mathrm{A^-}]/[\mathrm{HA}])\).
+
+\emph{Solve.} At pH 2.0: \([\mathrm{A^-}]/[\mathrm{HA}] = 10^{2.0 - 3.5} = 10^{-1.5} = 0.032\), so the fraction of HA
+is \(1/1.032 = 0.97\): about 97\% un-ionised. At pH 7.4: \([\mathrm{A^-}]/[\mathrm{HA}] = 10^{3.9} \approx 7900\), so
+only about 1 molecule in 7900 is un-ionised.
+
+\emph{Check.} When pH is below p\(K_a\) the acid form should dominate, and when pH is above p\(K_a\) the ion should;
+both answers agree. At pH = p\(K_a\) the ratio would be \(10^0 = 1\), half and half.
+\end{exbox}
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does ethanoic acid fizz with sodium hydrogencarbonate while phenol does not? (Ethanoic acid, p\(K_a\)
+  4.76, is stronger than carbonic acid, 6.4, so it protonates \(\mathrm{HCO_3^-}\); phenol, 10.0, is weaker.)
+\item Which is the stronger acid, 2-chlorobutanoic acid or 4-chlorobutanoic acid, and why? (2-Chloro, p\(K_a\) 2.86
+  against 4.52: the −I effect fades with each bond from the --COOH group.)
+\item Why is 3-nitrophenol a weaker acid than 4-nitrophenol? (At \emph{meta} the phenoxide charge never reaches the
+  carbon bearing the nitro group, so only its −I effect acts.)
+\item Why is aniline a much weaker base than cyclohexylamine? (Its nitrogen lone pair is delocalised into the ring;
+  protonation would lose that resonance.)
+\end{enumerate}
+\end{remarkbox}
 
 \section{Summary}\label{sec:elec-summary}
 

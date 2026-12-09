@@ -1,0 +1,25 @@
+% fig:elec-nucleophile-meets-electrophile: hydroxide attacking bromomethane (two curly arrows, one step) and
+% ethene's pi pair attacking H+ (one curly arrow); drawn inline by \figinput (chemfig)
+% Arrows: O lone pair -> C; C-Br bond -> Br; C=C pi bond -> H+. Charges follow the arrow bookkeeping.
+\setchemfig{atom sep=2.4em}
+\begin{tabular}{@{}c@{}}
+\schemestart
+\chemfig{H-@{o}\charge{90=\:,270=\:,0=\:,45:5pt=$\scriptstyle-$}{O}}
+\hspace{7mm}
+\chemfig{@{c}C(-[2]H)(-[6]H)(-[:215,0.8]H)-[@{cb},1.3]@{br}\charge{90=\:,0=\:,270=\:}{Br}}
+\chemmove{\draw[curly](o.east)++(3pt,0)..controls +(40:9mm) and +(140:9mm)..(c.north west);
+          \draw[curly](cb)..controls +(-90:8mm) and +(-110:8mm)..(br.south);}
+\arrow{->}[,1.1]
+\chemfig{H-\charge{90=\:,270=\:}{O}-CH_3}\+\chemfig{\charge{90=\:,0=\:,270=\:,180=\:,45:5pt=$\scriptstyle-$}{Br}}
+\schemestop\\[2pt]
+\small nucleophile (lone pair on O) \quad attacks \quad electrophile (δ+ carbon)\\[14pt]
+\schemestart
+\chemfig{H_2C=[@{pi}]CH_2}
+\hspace{9mm}
+\chemfig{@{h}H^{+}}
+\chemmove{\draw[curly](pi)..controls +(90:9mm) and +(120:7mm)..(h.north west);}
+\arrow{->}[,1.1]
+\chemfig{H_3C-\chemabove{C}{\scriptstyle+}H_2}
+\schemestop\\[2pt]
+\small nucleophile (π pair of the alkene) \quad attacks \quad electrophile (proton)
+\end{tabular}

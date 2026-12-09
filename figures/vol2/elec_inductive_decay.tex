@@ -1,0 +1,19 @@
+% fig:elec-inductive-decay: the fall in pKa of butanoic acid (4.82) caused by one Cl at C2, C3 or C4; cached by \tikzfig
+% Bar heights = Delta pKa = 1.96, 0.77, 0.30 (1 pKa unit = 1.6 cm). Dashed curve: 1.96 x 0.39^(n-2), the
+% geometric decay fitted to C2 and C4 (0.39 = sqrt(0.30/1.96)); its C5 value 0.12 is an estimate, drawn open.
+\begin{tikzpicture}[font=\footnotesize,y=1.6cm,x=1.0cm]
+\draw[->,thick,cInk!70] (0,0)--(0,2.45) node[above,align=center]{fall in p$K_a$\\(4.82 $-$ p$K_a$)};
+\draw[thick,cInk!70] (0,0)--(8.6,0);
+\foreach \y in {0,0.5,1,1.5,2}{\draw[cInk!70] (-0.08,\y)--(0.08,\y) node[left=3pt,text=cInk]{\y};}
+\foreach \x/\h/\l/\k in {1.4/1.96/C2/{$\times 91$},3.4/0.77/C3/{$\times 5.9$},5.4/0.30/C4/{$\times 2.0$}}{
+  \fill[hlblue!35,draw=hlblue] (\x-0.45,0) rectangle (\x+0.45,\h);
+  \node[anchor=south west,text=cInk,inner sep=2pt] at (\x+0.45,\h){\h};
+  \node[below=2pt,align=center] at (\x,0){Cl at \l\\[-1pt]{\color{hlblue!80!black}$K_a$ \k}};}
+\fill[hlblue!12] (7.4,0) rectangle (8.3,0.12);
+\draw[hlblue,dashed,thick] (7.4,0) rectangle (8.3,0.12);
+\node[below=2pt,align=center] at (7.85,0){Cl at C5\\[-1pt]{\color{cGrey}estimate}};
+\node[anchor=south west,text=cGrey,inner sep=2pt] at (8.3,0.12){0.12};
+\draw[hlred,thick,dashed] plot[smooth,domain=1.4:5.4,samples=30] (\x,{1.96*0.39^((\x-1.4)/2)});
+\draw[hlred!60,thick,dotted] plot[smooth,domain=5.4:7.85,samples=20] (\x,{1.96*0.39^((\x-1.4)/2)});
+\node[text=hlred,anchor=west,align=left] at (4.0,1.55){each bond passes on\\only about 0.39 of\\what it receives};
+\end{tikzpicture}

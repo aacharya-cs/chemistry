@@ -116,3 +116,16 @@ All numbers recomputed in Python (standard library).
 |---|---|---|---|
 | O1 | Ethanoic acid pKa: Vol I ch06 uses Ka = 1.8e-5 (pKa 4.74) in problems; Vol II ch03 and ch09 use the measured 4.76 (Ka 1.75e-5) | keep both: add one sentence in Vol I ch06 (sec:eqm-acid-base-ionisation) that the measured value is 4.76 and the problems round Ka. This chapter already says so from its side. | owner |
 | O2 | −I order: this chapter now puts −F above −COOH (supported by pKa data); some JEE coaching lists put −COOH first | accept the data-based order; if the owner prefers to match coaching lists, keep the note that books differ | owner |
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01 (see reviews/vol1-ch01.md). Two writers. All existing content, labels and numbers kept;
+every new number recomputed in Python.
+
+| # | where | change | status |
+|---|---|---|---|
+| L1 | fission, inductive | Heterolysis Hess example (431 vs 1394 kJ/mol); why induction fades (Figure elec-inductive-decay, repeated-fraction toolkit); electromeric effect from loose π electrons | fixed |
+| L2 | resonance, hyperconjugation, aromaticity | Curly-arrow method box and arrow-recipe table; ranking contributors; orbital picture of hyperconjugation (Figure elec-hyperconj-orbitals); why 4n+2, polygon toolkit, benzene vs cyclobutadiene derivation, tropylium Frost example | fixed |
+| L3 | intermediates, reagents, acidity | Arrow-following method box; stability orders explained (vinyl cation, carbanions); nucleophile/electrophile picture (Figure elec-nucleophile-meets-electrophile); energy-profile reading; pKa-difference toolkit, ΔG° = 2.303RT pKa (Figure elec-acid-energy-ladder), acid-ranking method, phenol and base examples, aspirin ionisation | fixed |
+| L4 | correctness | C=O 121 pm (matches Vol I); inductive limit "2 to 3 pKa units (3.1 for NO2)"; all five nucleobases aromatic; methanol (15.5) about as acidic as water, ethanol weaker; vinyl cation carbon is sp; "faster the more stable the intermediate"; CH2 is a triplet | fixed |
+| L5 | every section | Check-your-understanding box | fixed |

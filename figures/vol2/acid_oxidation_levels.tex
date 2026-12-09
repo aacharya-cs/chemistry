@@ -1,0 +1,16 @@
+% fig:acid-oxidation-levels: oxidation level of the functional carbon (number of bonds to O, N or
+% halogen), level 0 to 4, with the two-carbon examples; acids, derivatives and nitriles share level 3.
+% Cached by \tikzfig. New figure, 2026-12-09 (Class-10 enrichment of vol2-ch09).
+\begin{tikzpicture}[font=\scriptsize]
+\tikzset{lv/.style={draw=cSteel,fill=cSteel!8,rounded corners=2pt,text width=21mm,align=center,
+  minimum height=30mm,anchor=north}}
+\node[lv] (l0) at (0,0)    {\textbf{level 0}\\[2pt]no bonds to\\O, N, X\\[4pt]\ce{CH3CH3}\\ethane\\[2pt]\ce{C6H5CH3}\\(ring \ce{CH3})};
+\node[lv] (l1) at (2.6,0)  {\textbf{level 1}\\[2pt]one bond\\[4pt]\ce{CH3CH2OH}\\ethanol\\[2pt]\ce{CH3CH2Br}\\\ce{CH3CH2NH2}};
+\node[lv] (l2) at (5.2,0)  {\textbf{level 2}\\[2pt]two bonds\\[4pt]\ce{CH3CHO}\\ethanal\\[2pt]\ce{CH3COCH3}\\(ketone C)};
+\node[lv,draw=cCrim,fill=cCrim!8,text width=27mm] (l3) at (8.3,0) {\textbf{level 3}\\[2pt]three bonds\\[4pt]\ce{CH3COOH} acid\\\ce{CH3COCl}, \ce{(CH3CO)2O}\\\ce{CH3COOC2H5}, \ce{CH3CONH2}\\$\mathrm{CH_3C{\equiv}N}$ nitrile};
+\node[lv] (l4) at (11.4,0) {\textbf{level 4}\\[2pt]four bonds\\[4pt]\ce{CO2}\\[2pt]\ce{CO3^2-}\\carbonate};
+\draw[-{Stealth[length=5pt]},thick,cPrim] (-1.0,0.45)--(12.5,0.45)
+  node[midway,above]{oxidation: more bonds to O, N or halogen (needs an oxidising agent)};
+\draw[{Stealth[length=5pt]}-,thick,cTeal] (-1.0,-3.35)--(12.5,-3.35)
+  node[midway,below]{reduction: fewer bonds to O, N or halogen};
+\end{tikzpicture}

@@ -94,3 +94,14 @@ words 2717 -> 10518. Practice problems 8 -> 15.
 None. (Observed during the pass, outside this chapter: `\xrightarrow{CaO,\ \Delta}`, `\xrightarrow{\Delta}` and
 `\xrightarrow{KOH,\ \Delta}` inside `\mathrm` in ch05 lines 47, 208, 296 and ch08 line 243 print a missing-glyph box,
 as C2 did here; stylecheck's Greek-in-`\mathrm` rule does not catch `\Delta`. Left to those chapters' agents.)
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01. One writer. All existing content, labels and numbers kept; every new number recomputed.
+
+| # | where | change | status |
+|---|---|---|---|
+| C1 | acidity | Class 10 opening; pKa-difference toolkit; percent ionised (chloroethanoic acid needs the quadratic); hydrogencarbonate test derived from Vol I ch06 equilibria; acidity ladder (Figure acid-acidity-ladder) | fixed |
+| C2 | preparation, derivatives | Oxidation levels (Figure acid-oxidation-levels); arrow-by-arrow acyl substitution and Fischer esterification; reactivity order as one property of the leaving group; HVZ step by step; decarboxylation | fixed |
+| C3 | data | Vinegar "5-8%" (NCERT Class 10) | fixed |
+| C4 | every section | Check-your-understanding box | fixed |

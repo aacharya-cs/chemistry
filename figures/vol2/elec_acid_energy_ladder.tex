@@ -1,0 +1,18 @@
+% fig:elec-acid-energy-ladder: standard Gibbs energy of proton loss, Delta G = 2.303RT pKa = 5.71 pKa kJ/mol at 298 K,
+% drawn to scale (1 kJ/mol = 0.05 cm) for ethanol (15.9 -> 90.8), phenol (10.0 -> 57.1), ethanoic acid (4.76 -> 27.2)
+% and chloroethanoic acid (2.86 -> 16.3); cached by \tikzfig
+\begin{tikzpicture}[font=\small,y=0.05cm]
+\draw[-{Stealth[length=5pt]},cGrey,thick] (-1.6,0)--(-1.6,102) node[above,align=center,text=cInk,font=\footnotesize]{standard Gibbs\\energy};
+\foreach \x/\g/\pk/\acid/\base in {0/90.8/15.9/ethanol/ethoxide, 2.9/57.1/10.0/phenol/phenoxide,
+  5.8/27.2/4.76/ethanoic acid/ethanoate, 8.7/16.3/2.86/chloroethanoic acid/chloroethanoate}{
+  \draw[cInk,very thick] (\x-0.9,0)--(\x+0.9,0);
+  \draw[cPrim,very thick] (\x-0.9,\g)--(\x+0.9,\g);
+  \draw[densely dotted,cGrey] (\x-0.9,0)--(\x-0.9,\g);
+  \draw[-{Stealth[length=4pt]},cCrim,thick] (\x,1.5)--(\x,\g-1.5);
+  \node[anchor=north,align=center,font=\footnotesize] at (\x,-2){\acid\\p$K_a$ \pk};
+  \node[anchor=south,font=\footnotesize,text=cPrim] at (\x,\g+1){\base\ $+\ \mathrm{H_3O^+}$};
+  \node[anchor=west,font=\footnotesize,text=cCrim,fill=white,inner sep=1pt] at (\x+0.08,\g/2){\g};
+}
+\node[anchor=west,font=\footnotesize,align=left,text=cInk] at (6.6,80){numbers: $\Delta G^\circ$ in kJ mol$^{-1}$\\(1 p$K_a$ unit $=$ 5.71 kJ mol$^{-1}$)};
+\node[anchor=south west,font=\footnotesize,text=cInk] at (-1.5,0.5){HA};
+\end{tikzpicture}

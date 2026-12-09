@@ -1,0 +1,47 @@
+% fig:poly-functionality: one, two and three reactive groups per molecule give a pair, a chain, a network; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,
+  mA/.style={circle,draw=cPrim,fill=cPrim!12,thick,minimum size=5.5mm,inner sep=0pt},
+  mB/.style={circle,draw=cTeal,fill=cTeal!12,thick,minimum size=5.5mm,inner sep=0pt},
+  lk/.style={cCrim,line width=1.6pt},
+  gpA/.style={cPrim,thick},
+  gpB/.style={cTeal,thick}]
+% ------------------------------------------------ row 1: one group each
+\node[anchor=west,align=left] at (-0.2,0.55){\textbf{one group per molecule}};
+\node[mA] (a1) at (0.4,0){A};
+\draw[gpA] (a1.east) -- ++(0.3,0);
+\node[mB] (b1) at (2.0,0){B};
+\draw[gpB] (b1.west) -- ++(-0.3,0);
+\draw[->,cInk,thick] (2.6,0) -- (3.3,0);
+\node[mA] (a2) at (3.8,0){A};
+\node[mB] (b2) at (4.75,0){B};
+\draw[lk] (a2.east) -- (b2.west);
+\node[anchor=west,align=left,text width=4.9cm] at (5.4,0){one link, then no free groups:\\the reaction stops (ethyl ethanoate)};
+% ------------------------------------------------ row 2: two groups each
+\begin{scope}[yshift=-1.55cm]
+\node[anchor=west,align=left] at (-0.2,0.55){\textbf{two groups per molecule (bifunctional)}};
+\foreach \i in {0,...,5}{
+  \pgfmathsetmacro{\x}{0.4+0.95*\i}
+  \ifodd\i \node[mB] (c\i) at (\x,0){B}; \else \node[mA] (c\i) at (\x,0){A}; \fi}
+\foreach \i/\j in {0/1,1/2,2/3,3/4,4/5}{\draw[lk] (c\i.east) -- (c\j.west);}
+\draw[gpA] (c0.west) -- ++(-0.3,0);
+\draw[gpB] (c5.east) -- ++(0.3,0);
+\node[anchor=west,align=left] at (6.1,0){every product still has a free group\\at each end: a chain (nylon-6,6)};
+\end{scope}
+% ------------------------------------------------ row 3: some molecules carry three groups
+\begin{scope}[yshift=-3.75cm]
+\node[anchor=west,align=left] at (-0.2,1.4){\textbf{three groups on some molecules}};
+\foreach \i/\t in {1/B,2/A,3/B,4/A,5/B}{
+  \pgfmathsetmacro{\x}{0.4+0.95*(\i-1)}
+  \if\t A \node[mA] (t\i) at (\x,0.8){A}; \else \node[mB] (t\i) at (\x,0.8){B}; \fi}
+\foreach \i/\t in {1/A,2/B,3/A,4/B,5/A}{
+  \pgfmathsetmacro{\x}{0.4+0.95*(\i-1)}
+  \if\t A \node[mA] (b\i) at (\x,0){A}; \else \node[mB] (b\i) at (\x,0){B}; \fi}
+\foreach \i/\j in {1/2,2/3,3/4,4/5}{\draw[lk] (t\i.east) -- (t\j.west); \draw[lk] (b\i.east) -- (b\j.west);}
+\draw[lk] (b3.north) -- (t3.south);
+\draw[lk] (b5.north) -- (t5.south);
+\draw[gpB] (t1.west) -- ++(-0.3,0);
+\draw[gpA] (b1.west) -- ++(-0.3,0);
+\draw[gpA] (b5.east) -- ++(0.3,0);
+\node[anchor=west,align=left] at (5.4,0.4){molecules with three groups are\\branch points that join chains to\\one another: a network (Bakelite)};
+\end{scope}
+\end{tikzpicture}

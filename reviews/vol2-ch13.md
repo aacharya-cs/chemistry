@@ -88,3 +88,14 @@ figure 7, words 9898. `qualitygate.py` PASS; build 0 errors, 0 overfull boxes.
 | 48 | Problem type 1 | Only NEET/JEE Main | New JEE Advanced 1-4 (acetophenone from C8H8O, DoU recomputed) | fixed |
 | 49 | Prob 4-4 | Did not rule out isomers of C7H9N | Solution rules out benzylamine (no stable diazonium) and N-methylaniline (no carbylamine) | fixed |
 | 50 | Practice | 8 problems (< 10), no numerical or oxidation-level items | 14 problems (oxidation levels, carbon counts, order of steps, test order, iodoform mass, allyl alcohol structure), answers same count and order | fixed |
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01, adapted for a map chapter. One writer.
+
+| # | where | change | status |
+|---|---|---|---|
+| M1 | map | "Why each arrow works" tables (aliphatic, ladder, aromatic) with a mechanism and a section reference per arrow | fixed |
+| M2 | planning | New subsection with a planning method box, overall-yield toolkit, retrosynthesis Figure roadmap-retrosynthesis, six traps and nine fully reasoned conversions (carbon count checked) | fixed |
+| M3 | correctness | Toluene route: 4-nitrotoluene must be separated from the 2-isomer before oxidation; Δ inside \mathrm printed as a box, fixed; haloform rows now point to sec:carbonyl-haloform | fixed |
+| M4 | every section | Check-your-understanding box (conversion problems) | fixed |

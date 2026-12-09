@@ -1,0 +1,28 @@
+% fig:roadmap-retrosynthesis: working backwards from butan-2-one to propene, with the carbon count of every piece and the rejected disconnection; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  n/.style={draw,rounded corners=3pt,minimum width=30mm,minimum height=9mm,font=\footnotesize,align=center,inner sep=2.5pt,line width=0.7pt},
+  r/.style={-{Implies},double,double distance=1.8pt,line width=0.6pt,draw=cInk,shorten <=1pt,shorten >=1pt},
+  rx/.style={r,draw=cGrey},
+  why/.style={font=\scriptsize,align=left,inner sep=1.5pt,text=cInk},
+  fwd/.style={font=\scriptsize,align=right,inner sep=1.5pt,text=cGrey}]
+\node[n,draw=hlmag,fill=hlmagbg] (t) at (0,0) {$\mathrm{CH_3CH_2COCH_3}$\\butan-2-one (target), \textbf{4 C}};
+\node[n,draw=hlblue,fill=hlbluebg] (a) at (0,-2.3) {$\mathrm{CH_3CH_2CH(OH)CH_3}$\\butan-2-ol, \textbf{4 C}};
+\node[n,draw=hlgreen,fill=hlgreenbg,minimum width=40mm] (b1) at (-3.3,-4.9) {$\mathrm{CH_3MgBr}$ \,+\, $\mathrm{CH_3CH_2CHO}$\\\textbf{1 C} \,+\, propanal, \textbf{3 C}};
+\node[n,draw=cGrey,fill=hlgreybg,minimum width=40mm,text=cGrey] (b2) at (3.3,-4.9) {$\mathrm{CH_3CH_2MgBr}$ \,+\, $\mathrm{CH_3CHO}$\\\textbf{2 C} \,+\, ethanal, \textbf{2 C}};
+\node[n,draw=hlblue,fill=hlbluebg] (c) at (-3.3,-7.4) {$\mathrm{CH_3CH_2CH_2OH}$\\propan-1-ol, \textbf{3 C}};
+\node[n,draw=hlred,fill=hlredbg] (d) at (-3.3,-9.9) {$\mathrm{CH_3CH{=}CH_2}$\\propene (start), \textbf{3 C}};
+\draw[r] (t.south) -- (a.north)
+  node[why,midway,right=4pt] {C=O came from CH--OH:\\a secondary alcohol, oxidised}
+  node[fwd,midway,left=4pt] {forward:\\$\mathrm{K_2Cr_2O_7/H^+}$};
+\draw[r] (a.south) -- (b1.north)
+  node[why,pos=0.5,above left=2pt and 10pt,align=right] {cut beside C--OH:\\Grignard + aldehyde};
+\draw[rx] (a.south) -- (b2.north)
+  node[why,pos=0.5,above right=2pt and 10pt,text=cGrey] {the other cut:\\no 3 C piece, rejected};
+\draw[r] (b1.south) -- (c.north)
+  node[why,midway,right=4pt] {CHO came from CH$_2$OH:\\oxidise, but stop (PCC)}
+  node[fwd,midway,left=4pt] {forward:\\PCC};
+\draw[r] (c.south) -- (d.north)
+  node[why,midway,right=4pt] {OH on the end carbon:\\anti-Markovnikov hydration}
+  node[fwd,midway,left=4pt] {forward:\\$\mathrm{B_2H_6}$; $\mathrm{H_2O_2/OH^-}$};
+\node[why,anchor=north west,text=cGrey] at (0.9,-6.6) {The double arrow $\Rightarrow$ means\\``is made from''. Read it\\backwards from the target;\\run the reactions forwards,\\bottom to top.};
+\end{tikzpicture}

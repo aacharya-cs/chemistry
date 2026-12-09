@@ -1,0 +1,58 @@
+% fig:poly-micelle-formation: soap anions in water below and above the critical micelle
+% concentration, and in hard water; cached by \tikzfig
+% Each soap anion: zig-zag hydrocarbon tail ending in a crimson carboxylate head.
+\begin{tikzpicture}[font=\small,
+  ion/.pic={
+    \draw[cInk!75,thick,decorate,decoration={zigzag,amplitude=1.1pt,segment length=2.8pt}]
+      (0,0) -- (0.45,0);
+    \fill[cCrim] (0.53,0) circle (0.085);},
+  ]
+% ---------- (a) below the CMC
+\begin{scope}
+\fill[cPrim!8] (0,0) rectangle (3.4,2.6);
+\draw[cSteel,thick] (0,2.6) -- (0,0) -- (3.4,0) -- (3.4,2.6);
+\draw[cPrim,thick] (0,2.6) -- (3.4,2.6);
+\foreach \x in {0.6,1.7,2.8}{\pic[rotate=-90] at (\x,3.05) {ion};}
+\pic[rotate=20] at (0.5,1.3) {ion};
+\pic[rotate=200] at (2.6,0.75) {ion};
+\pic[rotate=110] at (1.9,1.05) {ion};
+\node[cGrey,anchor=south east,font=\footnotesize] at (3.4,3.1) {air};
+\node[align=center,anchor=north] at (1.7,-0.15) {(a) below the CMC: a few\\ions, at the surface and\\single in the water};
+\end{scope}
+% ---------- (b) above the CMC
+\begin{scope}[xshift=4.2cm]
+\fill[cPrim!8] (0,0) rectangle (3.4,2.6);
+\draw[cSteel,thick] (0,2.6) -- (0,0) -- (3.4,0) -- (3.4,2.6);
+\draw[cPrim,thick] (0,2.6) -- (3.4,2.6);
+\foreach \x in {0.2,0.5,...,3.25}{\pic[rotate=-90] at (\x,3.05) {ion};}
+\foreach \a in {0,30,...,359}{\pic[rotate=\a] at ($(0.95,1.05)+(\a:0.03)$) {ion};}
+\foreach \a in {15,45,...,374}{\pic[rotate=\a] at ($(2.45,1.15)+(\a:0.03)$) {ion};}
+\node[cGrey,anchor=south east,font=\footnotesize] at (3.4,3.1) {air};
+\node[align=center,anchor=north] at (1.7,-0.15) {(b) above the CMC: the\\surface is full, and extra\\ions gather into micelles};
+\end{scope}
+% ---------- (c) hard water
+\begin{scope}[xshift=8.4cm]
+\fill[cPrim!8] (0,0) rectangle (3.4,2.6);
+\draw[cSteel,thick] (0,2.6) -- (0,0) -- (3.4,0) -- (3.4,2.6);
+\draw[cPrim,thick] (0,2.6) -- (3.4,2.6);
+% scum layer at the bottom: pairs of anions held by a Ca2+ ion
+\fill[cAmber!35] (0.05,0.05) rectangle (3.35,0.62);
+\foreach \x in {0.85,2.55}{
+  \pic[rotate=0] at ($(\x,0.33)+(-0.75,0)$) {ion};
+  \pic[rotate=180] at ($(\x,0.33)+(0.75,0)$) {ion};
+  \fill[cFor] (\x,0.33) circle (0.13);}
+% a calcium ion approaching two free anions
+\pic[rotate=0] at (0.45,1.85) {ion};
+\pic[rotate=180] at (2.05,1.85) {ion};
+\fill[cFor] (1.25,1.85) circle (0.13);
+\node[cFor,anchor=south,font=\footnotesize] at (1.25,2.0) {$\mathrm{Ca^{2+}}$};
+\node[cInk,anchor=south,font=\footnotesize,align=center] at (1.7,0.63) {scum,\\$\mathrm{(C_{17}H_{35}COO)_2Ca}$};
+\node[cGrey,anchor=south east,font=\footnotesize] at (3.4,3.1) {air};
+\node[align=center,anchor=north] at (1.7,-0.15) {(c) hard water: $\mathrm{Ca^{2+}}$\\takes two anions each\\into an insoluble solid};
+\end{scope}
+% ---------- key
+\begin{scope}[yshift=-1.75cm,xshift=3.2cm]
+\pic at (0,0) {ion};
+\node[anchor=west,font=\footnotesize] at (0.7,0) {one soap anion: nonpolar tail, charged head ($-\mathrm{COO^-}$)};
+\end{scope}
+\end{tikzpicture}

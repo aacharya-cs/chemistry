@@ -1,0 +1,30 @@
+% fig:acid-acidity-ladder: vertical pKa scale (water, 298 K) for the acids of vol2-ch09, with the
+% carbonic-acid line at 6.4 (hydrogencarbonate test) and brackets for NaHCO3 and NaOH solubility.
+% Values as in Vol I ch06 (tab:eqm-ka-values) and Vol II ch03. Cached by \tikzfig.
+% New figure, 2026-12-09 (Class-10 enrichment of vol2-ch09).
+\begin{tikzpicture}[font=\scriptsize,y=-0.42cm]
+% axis
+\draw[cInk,thick] (0,-0.3)--(0,16.6);
+\foreach \v in {0,2,...,16}{\draw[cInk] (-0.1,\v)--(0,\v) node[left=2pt]{\v};}
+\node[rotate=90,font=\footnotesize] at (-1.0,8.15) {p$K_a$ (smaller = stronger acid)};
+% compounds: value / label y / label
+\foreach \v/\ly/\t/\c in {0.65/0.0/{trichloroethanoic acid 0.65}/cPrim,
+  2.86/1.6/{chloroethanoic acid 2.86}/cPrim,
+  3.75/2.9/{methanoic acid 3.75}/cPrim,
+  4.20/4.0/{benzoic acid 4.20}/cPrim,
+  4.76/5.1/{ethanoic acid 4.76}/cPrim,
+  6.4/7.05/{carbonic acid 6.4 (6.37)}/cCrim,
+  10.0/10.0/{phenol 10.0}/cTeal,
+  15.9/15.9/{ethanol 15.9}/cSteel}{
+  \fill[\c] (0,\v) circle (2.2pt);
+  \draw[cGrey,thin] (0.08,\v)--(0.7,\ly)--(0.85,\ly);
+  \node[right,\c!80!black] at (0.85,\ly) {\t};}
+% dividing line
+\draw[cCrim,dashed,thick] (-0.4,6.4)--(5.6,6.4);
+% brackets
+\draw[cPrim,thick] (5.9,-0.2)--(6.05,-0.2)--(6.05,6.2)--(5.9,6.2);
+\node[cPrim,right,align=left] at (6.1,3.0) {fizz with\\\ce{NaHCO3}\\(\ce{CO2} given off)};
+\draw[cTeal,thick] (7.9,-0.2)--(8.05,-0.2)--(8.05,10.2)--(7.9,10.2);
+\node[cTeal,right,align=left] at (8.1,5.0) {dissolve in\\aqueous\\NaOH};
+\node[cSteel,right,align=left] at (3.0,13.6) {neither: ethanol is\\too weak an acid};
+\end{tikzpicture}

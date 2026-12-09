@@ -141,3 +141,13 @@ Gate: PASS before and after (after: 9 worked examples, 9 misconceptions, 6 probl
 | JP2 | Practice Problems | 12 problems, one numerical. | 21 problems, answers in the same order; new: ionic mechanisms, φ for X̄n = 50 (0.98), averages for 2.0e4/8.0e4 chains (equal numbers 5.0e4/6.8e4/1.36; equal masses 3.2e4/5.0e4/1.56), terylene (n = 200, 188 g water per kg), PHBV 20% HV units → 22.5% by mass, copolymer types, Novolac vs Bakelite, antibiotics and colds, Mg$^{2+}$ hard water (0.61 g stearate per litre). | fixed |
 | JP3 | numbers | Every new number recomputed in Python (standard library, atomic masses C 12.011, H 1.008, N 14.007, O 15.999, Br 79.904). One slip caught: the 4-bromophenyl end group was first written 155.0; C6H4Br is 156.0 (end groups 312 g mol⁻¹), conclusion unchanged. | Corrected. | fixed |
 | JO1 | CLAUDE.md line 13, `tools/quality-rubric.md` A14 | Still describe the chapter as "scope under the owner's review" / topics that left NCERT and JEE Main (outside this pass's remit). | Recommend: CLAUDE.md "polymers and everyday chemistry (examined in JEE Advanced only)"; rubric A14 add "and the chapter covers them at JEE Advanced depth". | owner |
+
+## Class-10-ready enrichment of the whole main text (2026-12-09)
+
+Same brief as Vol I ch01. Two writers. All existing content, labels and numbers kept; every new number recomputed.
+
+| # | where | change | status |
+|---|---|---|---|
+| Y1 | polymers | Why size matters; classification reasons; addition energetics and heat example; radical counting; properties from repeat units (ideabox); functionality (Figure poly-functionality); amide-link mechanism; monomer-finding method subsection; weighted-average toolkit and Mn/Mw table example; Carothers table and imbalance example; rubber entropy (Figure poly-rubber-entropy) | fixed |
+| Y2 | everyday life | Reordered from Class 10: soaps first, then drugs, then food (motivbox updated); saponification masses; micelles from the hydrophobic effect (Figure poly-micelle-formation); scum as Ksp vs Qsp; competitive inhibition by Le Chatelier, sulpha drugs (Figure poly-sulpha-paba); antacid example; benzoate pH toolkit and example | fixed |
+| Y3 | every section | Check-your-understanding box | fixed |
