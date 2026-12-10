@@ -124,3 +124,94 @@ Labels `tk:...` were added to the earlier boxes so the later ones can point to t
 | C10 | Checked, kept | Vol I ch05/ch06 logarithms (ch05 introduces ln and defers to ch06 by design); Vol I ch06/ch08 proportion (ch06 announces ch08's extension); Vol I ch08 units and Vol III ch04 pm³, Vol IV ch08 mass fraction, Vol III ch02/ch05, Vol IV ch09 logarithm boxes | none | Each already points back and adds something specific |
 
 Build: every touched chapter 0 errors, 0 overfull, stylecheck 0, qualitygate PASS. Full book: 1604 pages, 0 errors, 0 undefined references, 0 overfull boxes; stylecheck 0 issues in 36 files.
+
+## Cross-volume links (2026-12-10)
+
+Forward links from Volumes I and II to the Class 12 physical (III) and inorganic (IV) volumes, new links inside
+III and IV, and chapter-level `\chref`s in III and IV upgraded to a section. Each link is one clause or sentence;
+none is in a problem solution or practice answer.
+
+**New links, Volume I and II**
+
+| from (file, section) | to (label) |
+|---|---|
+| I ch01, mole concept: basicity of H3PO3 | sec:pno-p-oxoacids |
+| I ch01, problem type Oleum (\method) | sec:pno-sulphuric-acid |
+| I ch01, classification of matter: colloids | ch:surface |
+| I ch02, isotopes: heavy water | sec:hgen-heavy-water |
+| I ch03, position of hydrogen | sec:hgen-part-position |
+| I ch03, the four blocks | ch:sblock, ch:pblock-bc to ch:pblock-halnoble, ch:dfblock |
+| I ch03, lanthanoid contraction | sec:dfblk-lanthanoid-contraction |
+| I ch03, chlorine--fluorine anomaly (connection) | sec:phx-oxidising |
+| I ch03, diagonal relationships | sec:sblk-lithium, sec:sblk-beryllium |
+| I ch03, inert-pair effect | sec:pbc-inert-pair |
+| I ch04, diborane | sec:pbc-diborane |
+| I ch04, back-bonding in BF3 | sec:pbc-bf3 |
+| I ch04, NaCl lattice misconception | sec:solid-ionic-structures |
+| I ch04, VSEPR six-domain shapes | sec:phx-interhalogen-shapes, sec:phx-xenon-shapes |
+| I ch04, Drago's rule | sec:pno-hydride-angles |
+| I ch04, hydrogen bonding: structure of ice | sec:hgen-water-structure |
+| I ch05, enthalpy of solution | sec:sblk-contest |
+| I ch05, Gibbs energy remark: blast-furnace coupling | sec:metal-part-thermo |
+| I ch05, maximum work: fuel cells | sec:echem-fuel-cells |
+| I ch06, Haber connection box | sec:pno-ammonia, sec:pno-sulphuric-acid |
+| I ch06, strong and weak electrolytes | sec:echem-part-conductance |
+| I ch07, corrosion (connection) | sec:echem-corrosion |
+| I ch07, permanganate titrations | sec:dfblk-permanganate, sec:qual-permanganate |
+| I ch07, volume strength of H2O2 | sec:hgen-part-peroxide |
+| I ch07, dichromate titrations | sec:envir-cod, sec:dfblk-dichromate |
+| I ch07, electrochemical series: lithium | sec:sblk-reducing |
+| I ch07, problem type arch:redox-19 (\method) | sec:phx-bleaching-powder |
+| I ch08, three states (solid) | ch:solidstate |
+| I ch08, critical temperature | tab:surf-tc-adsorption |
+| I ch08, surface tension | sec:surf-unbalanced |
+| II ch04, azeotrope misconception | sec:soln-azeotropes |
+| II ch04, adsorption chromatography | sec:surf-adsorption-terms |
+| II ch04, Lassaigne: Prussian blue | ch:coordination |
+| II ch06, freons (with the note that CFCs absorb only below about 220 nm) | sec:envir-cfc |
+| II ch06, DDT | sec:envir-pesticides |
+| II ch08, Tollens' reagent complex | ch:coordination |
+| II ch12, Ziegler--Natta catalyst | sec:coord-industry |
+| II ch12, micelles as association colloids | sec:surf-classification, sec:surf-surfactants |
+| II ch12, hard water | sec:hgen-hard-water |
+| II ch12, phosphate builders | sec:envir-eutrophication |
+| II ch13, practical organic chemistry | ch:qualanalysis, sec:qual-part-organic |
+
+**New links, Volume III**
+
+| from (file, section) | to (label) |
+|---|---|
+| III ch01, osmotic pressure for large molecules | ex:surf-colligative |
+| III ch02, electrolytic conduction: solid electrolytes | sec:solid-impurity |
+| III ch02, electrolytic refining | sec:metal-electrorefining |
+| III ch02, Example ex:echem-aluminium | sec:metal-hall-heroult |
+| III ch03, method of initial rates | sec:qual-clock |
+| III ch03, first-order reactions: BOD | sec:envir-bod |
+| III ch03, homogeneous catalysis | sec:dfblk-catalysis |
+| III ch03, shape-selective zeolites | sec:pbc-zeolites |
+| III ch05, applications of adsorption: froth flotation | sec:metal-froth |
+| III ch05, colloids around us: alum | ex:pbc-alum-water |
+
+**Chapter-level links upgraded to a section (Volumes III and IV)**: III ch01 (2: surf-colloid-size,
+echem-variation-concentration), ch02 (1: kin-activation-energy), ch04 (2: dfblk-radii, kin-arrhenius), ch05 (2:
+kin-activation-energy, soln-part-colligative); IV ch01 (8: echem-corrosion, metal-part-thermo, echem-fuel-cells,
+pbc-diborane, echem-part-nernst, pbc-g14-halogens, envir-control-water, envir-part-greenhouse), ch02 (15:
+echem-part-electrolysis, hgen-part-hydrides, pno-nitric-acid, echem-secondary, echem-corrosion,
+echem-concentration-cells, hgen-hard-water, pbc-alums, soln-fp-depression, phx-chlorine-properties,
+envir-heavy-metals, echem-faraday, metal-leaching, metal-iron, phx-bleaching-powder), ch03 (11: coord-cft-picture,
+surf-charge, qual-confirm-three, metal-ellingham-line, solid-crystalline-amorphous twice, surf-adsorption-terms,
+metal-iron, coord-part-carbonyls, coord-synergic, envir-ghg), ch04 (3: envir-nox, pbc-g14-halogens,
+envir-part-ozone), ch05 (2: qual-anion-confirm, metal-part-cyanide), ch06 (5: coord-part-carbonyls,
+coord-high-low-spin, coord-cft-picture, kin-part-catalysis, envir-heavy-metals), ch07 (2: qual-anion-confirm,
+metal-part-cyanide), ch08 (9: dfblk-magnetic, envir-sox, pno-sulphuric-acid, sblk-oxoacid-salts,
+dfblk-interstitial-alloys, coord-stability-constants, solid-impurity, soln-fp-depression, coord-synergic), ch09 (4:
+coord-colour, solid-nonstoichiometric, coord-spectrochemical, surf-purification), ch10 (11:
+metal-calcination-roasting, pno-sulphuric-acid, metal-iron, coord-synergic, echem-corrosion, phx-chlorine-uses,
+dfblk-dichromate, metal-leaching, surf-applications, surf-around-us, pbc-zeolites). Chapter-level links in the
+motivboxes and "What to carry forward" paragraphs were left as they are, because they point to whole chapters.
+
+Suggested and adjusted: fig:hgen-water-structure does not exist (the ice structure is a section), so the link goes to
+sec:hgen-water-structure; for Drago's rule the more precise sec:pno-hydride-angles replaces sec:pno-part-hydrides;
+for back-bonding sec:pbc-bf3 (where BF3 back-bonding is treated) replaces sec:pbc-diborane, which is linked from
+the diborane paragraph instead. Already present and kept: selective precipitation to sec:qual-group-scheme
+(I ch06), Si--Si catenation to ch:pblock-bc (II ch01), Raoult and osmotic molar mass (II ch04, ch12).
