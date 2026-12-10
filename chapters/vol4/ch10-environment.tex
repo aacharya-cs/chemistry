@@ -104,7 +104,7 @@ here.
 \end{figure}
 
 \begin{misconception}
-``The ozone layer is a layer of nearly pure ozone.'' Even at its peak, near 25 km, ozone is only about 10 molecules
+``The ozone layer is a layer of nearly pure ozone.'' Even where its share of the air is greatest, near 30 km, ozone is only about 10 molecules
 in every million. If all the ozone above one square metre of ground were brought down to \(273\ \mathrm{K}\) and
 \(1\ \mathrm{atm}\), it would form a layer about 3 mm thick (Example~\ref{ex:envir-dobson}). The ``layer'' is the
 height range where this trace gas is most concentrated.
@@ -131,8 +131,8 @@ concentration}, in micrograms per cubic metre (\(\mu\mathrm{g\,m^{-3}}\)).
 \end{defbox}
 
 The two are linked by the ideal-gas equation \(pV = nRT\) of \chref{ch:gases}. At \(298\ \mathrm{K}\) and
-\(1\ \mathrm{bar}\) one mole of any gas occupies \(RT/p = 0.0831 \times 298 = 24.8\ \mathrm{L}\), so a cubic
-metre (\(1000\ \mathrm{L}\)) of air holds \(1000/24.8 = 40.4\ \mathrm{mol}\) of molecules. A pollutant at
+\(1\ \mathrm{bar}\) one mole of any gas occupies \(RT/p = 0.08314 \times 298 = 24.78\ \mathrm{L}\), so a cubic
+metre (\(1000\ \mathrm{L}\)) of air holds \(1000/24.78 = 40.4\ \mathrm{mol}\) of molecules. A pollutant at
 \(x\) ppm is \(x\times10^{-6}\) of these moles, and multiplying by its molar mass gives its mass.
 
 \begin{exbox}{From ppm to micrograms per cubic metre}\label{ex:envir-ppm-mass}
@@ -141,11 +141,11 @@ this as a mass concentration, and compare it with India's 24-hour standard for \
 \(80\ \mu\mathrm{g\,m^{-3}}\).
 
 \emph{What we know.} \(x = 0.10\times10^{-6}\) (by amount); \(M(\mathrm{SO_2}) = 32.06 + 2(16.00) =
-64.06\ \mathrm{g\,mol^{-1}}\); molar volume \(RT/p = 0.08314\times298 = 24.8\ \mathrm{L\,mol^{-1}}\).
+64.06\ \mathrm{g\,mol^{-1}}\); molar volume \(RT/p = 0.08314\times298 = 24.78\ \mathrm{L\,mol^{-1}}\).
 \emph{What we want.} Micrograms of \(\mathrm{SO_2}\) in \(1\ \mathrm{m^3}\).
 \emph{Plan.} Moles of air in \(1\ \mathrm{m^3}\), times \(x\), times \(M\).
 
-\emph{Solve.} Air in \(1\ \mathrm{m^3}\): \(1000/24.8 = 40.4\ \mathrm{mol}\). \(\mathrm{SO_2}\):
+\emph{Solve.} Air in \(1\ \mathrm{m^3}\): \(1000/24.78 = 40.4\ \mathrm{mol}\). \(\mathrm{SO_2}\):
 \(40.4\times0.10\times10^{-6} = 4.04\times10^{-6}\ \mathrm{mol}\). Mass: \(4.04\times10^{-6}\times64.06 =
 2.59\times10^{-4}\ \mathrm{g} = 259\ \mu\mathrm{g}\). So \(0.10\ \mathrm{ppm} = 259\ \mu\mathrm{g\,m^{-3}}\),
 more than three times the standard.
@@ -373,16 +373,18 @@ x_{\mathrm{CO_2}} = \frac{4.20\times10^{-4}}{1.67\times10^{3}} = 2.51\times10^{-
 carbon dioxide (written as \(\mathrm{H_2CO_3}\), whatever its exact form) is
 \(c = 2.51\times10^{-7}\times55.5 = 1.40\times10^{-5}\ \mathrm{M}\).
 \stepn{3} \textbf{How much ionises.} Carbonic acid is a weak acid with \(K_{a1} = 4.3\times10^{-7}\)
-(\chref{ch:equilibrium}); its second ionisation is negligible. With the approximation \([\mathrm{H^+}] \approx
-\sqrt{K_ac}\),
+(\chref{ch:equilibrium}); its second ionisation is negligible. With no other acid present,
+\([\mathrm{H^+}] = [\mathrm{HCO_3^-}]\), so \(K_{a1} = [\mathrm{H^+}]^2/c\) and \([\mathrm{H^+}] = \sqrt{K_{a1}c}\),
 \[
 [\mathrm{H^+}] = \sqrt{4.3\times10^{-7}\times1.40\times10^{-5}} = 2.45\times10^{-6}\ \mathrm{M}, \qquad
 \mathrm{pH} = -\log(2.45\times10^{-6}) = 5.61.
 \]
-\stepn{4} \textbf{Check the approximation.} The ionised fraction is \(2.45\times10^{-6}/1.40\times10^{-5} =
-18\%\), above the 5\% limit, so the full quadratic is safer; it gives \([\mathrm{H^+}] = 2.24\times10^{-6}\ \mathrm{M}\),
-pH 5.65. Water's own \(\mathrm{H^+}\) changes the result by less than 0.01. Before 1800, with 280 ppm of
-\(\mathrm{CO_2}\), the same calculation gives 5.75. The textbook value, used from here on, is the round
+\stepn{4} \textbf{Why no quadratic is needed.} The ionised fraction is \(2.45\times10^{-6}/1.40\times10^{-5} =
+18\%\), above the usual 5\% limit, and yet step 3 is exact. A raindrop is open to the air: every carbon dioxide
+molecule that ionises is replaced from the air, so the un-ionised acid stays at the Henry's-law value \(c\), and
+\([\mathrm{H^+}]^2 = K_{a1}c\) holds without approximation. (The closed-flask quadratic of \chref{ch:equilibrium},
+which subtracts the ionised part from \(c\), would wrongly give pH 5.65.) Water's own \(\mathrm{H^+}\) changes the
+result by less than 0.01. Before 1800, with 280 ppm of \(\mathrm{CO_2}\), the same calculation gives 5.70. The textbook value, used from here on, is the round
 figure: \textbf{clean rain has a pH of about 5.6}.
 \end{derivbox}
 
@@ -449,7 +451,7 @@ below about pH 5 most fish cannot breed.
 \end{itemize}
 
 \begin{exbox}{Marble dissolved by acid rain}\label{ex:envir-marble}
-Rain of pH 4.0 falls on a marble statue. Assuming all its excess acidity reacts with the marble, what mass of
+Rain of pH 4.0 falls on a marble statue. Assuming all its acidity reacts with the marble, what mass of
 calcium carbonate does \(1.0\ \mathrm{L}\) of the rain dissolve? A city receives \(800\ \mathrm{mm}\) of such rain
 a year; what mass of marble could be lost from each square metre of exposed surface in a year?
 
@@ -618,7 +620,7 @@ per mole (the toolkit of \chref{ch:hydrocarbons}, \(h = 6.626\times10^{-34}\ \ma
 \emph{Solve.} Sun: \(\lambda_\mathrm{max} = 2.898\times10^{-3}/5800 = 5.0\times10^{-7}\ \mathrm{m} = 500\ \mathrm{nm}\)
 (green, the middle of the visible range); \(E_\mathrm{m} = (6.022\times10^{23})(6.626\times10^{-34})(3.0\times10^8)/
 (5.0\times10^{-7}) = 2.39\times10^{5}\ \mathrm{J\,mol^{-1}} = 239\ \mathrm{kJ\,mol^{-1}}\). Earth:
-\(\lambda_\mathrm{max} = 2.898\times10^{-3}/288 = 1.01\times10^{-5}\ \mathrm{m} = 10.1\ \mu\mathrm{m}\) (far
+\(\lambda_\mathrm{max} = 2.898\times10^{-3}/288 = 1.01\times10^{-5}\ \mathrm{m} = 10.1\ \mu\mathrm{m}\) (thermal
 infrared); \(E_\mathrm{m} = 11.9\ \mathrm{kJ\,mol^{-1}}\).
 \emph{Check.} The Earth's radiation has twenty times the wavelength and one-twentieth the energy per photon. At
 \(12\ \mathrm{kJ\,mol^{-1}}\) it cannot break or even electronically excite any bond (bond enthalpies are hundreds of
@@ -1020,7 +1022,7 @@ ultraviolet that splits \(\mathrm{O_2}\) has already been absorbed.)
 ClO^{\bullet} + O_2}\); \(\mathrm{ClO^{\bullet} + O \to Cl^{\bullet} + O_2}\); net \(\mathrm{O_3 + O \to 2O_2}\).)
 \item Why is the ozone hole worst over Antarctica in spring, not winter? (Chlorine is released from reservoirs on
 cloud surfaces in the dark winter, but it is the spring sunlight that splits \(\mathrm{Cl_2}\) and HOCl into atoms.)
-\item Why are HFCs not ozone-depleting? (They contain no chlorine; C--F bonds are too strong to be broken.)
+\item Why are HFCs not ozone-depleting? (They contain no chlorine or bromine; their C--F bonds are too strong for stratospheric ultraviolet to break, and any fluorine atom that does form is locked up at once as HF.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1084,7 +1086,7 @@ and 46.82 kbar (Table~\ref{tab:soln-henry-constants}).
 \emph{Check.} NCERT's statement that cold water holds ``up to 10 ppm'' of oxygen agrees. (Measured saturation at 293
 K is \(9.1\ \mathrm{mg\,L^{-1}}\); NCERT's constant is somewhat low, and the water vapour in the air lowers
 \(p_{\mathrm{O_2}}\) by 2\%.) Ten milligrams per litre is a tiny store: the same volume of air holds about
-\(270\ \mathrm{mg}\). Warming the water by 10 K removes a quarter of it, which is why hot cooling water from a power
+\(280\ \mathrm{mg}\). Warming the water by 10 K removes a quarter of it, which is why hot cooling water from a power
 station is itself a pollutant.
 \ans{10.7 mg/L at 293 K; 8.0 mg/L at 303 K}
 \end{exbox}
@@ -1281,8 +1283,9 @@ acid. The excess dichromate needs \(15.0\ \mathrm{mL}\) of \(0.100\ \mathrm{M}\)
 
 \begin{misconception}
 ``COD and BOD are two names for the same number.'' Dichromate oxidises nearly all organic matter, while bacteria
-digest only the biodegradable part, and only about two-thirds of it in five days. So COD is always at least as large
-as BOD, and usually larger. The ratio \(\mathrm{BOD_5}/\mathrm{COD}\) tells an engineer how biodegradable a waste is:
+digest only the biodegradable part, and only about two-thirds of it in five days. So COD is almost always larger
+than BOD (the rare exceptions are substances that dichromate cannot oxidise, such as pyridine, and ammonia, which
+nitrifying bacteria oxidise but dichromate does not). The ratio \(\mathrm{BOD_5}/\mathrm{COD}\) tells an engineer how biodegradable a waste is:
 near 0.5 or above for sewage, which suits biological treatment; much lower for many industrial wastes.
 \end{misconception}
 
@@ -1354,7 +1357,8 @@ dichromate in \chref{ch:dfblock}).
 \end{itemize}
 
 Not every toxic substance in water is a heavy metal. Table~\ref{tab:envir-drinking-water} gives the limits for
-drinking water that NCERT quotes, with the current Indian standard where it differs, and the reason for each.
+drinking water that NCERT quotes, the current Indian standard (IS 10500:2012; a figure in brackets is the limit
+allowed when no other source of water is available), and the reason for each.
 
 \begin{tablebox}{Standards for drinking water}
 \centering\small
@@ -1365,11 +1369,11 @@ Lead & 50 ppb & 10 ppb & damages nerves, kidneys and red blood cells\\
 Nitrate & 50 ppm & 45 ppm & reduced to nitrite, which oxidises the iron(II) of haemoglobin to iron(III) (methaemoglobinaemia, ``blue baby'' syndrome)\\
 Sulphate & 500 ppm & 200 ppm (400 if no other source) & laxative effect at high levels\\
 Cadmium & 0.005 ppm & 0.003 ppm & kidney and bone damage\\
-Iron & 0.2 ppm & & taste, staining; not toxic\\
-Manganese & 0.05 ppm & & taste, staining\\
-Aluminium & 0.2 ppm & & suspected nervous effects\\
-Copper & 3.0 ppm & & liver damage at high levels\\
-Zinc & 5.0 ppm & & taste; not very toxic\\
+Iron & 0.2 ppm & 0.3 ppm & taste, staining; not toxic\\
+Manganese & 0.05 ppm & 0.1 ppm (0.3 if no other source) & taste, staining\\
+Aluminium & 0.2 ppm & 0.03 ppm (0.2 if no other source) & suspected nervous effects\\
+Copper & 3.0 ppm & 0.05 ppm (1.5 if no other source) & liver damage at high levels\\
+Zinc & 5.0 ppm & 5 ppm (15 if no other source) & taste; not very toxic\\
 pH & 5.5--9.5 & 6.5--8.5 & corrosion of pipes (low pH) or scale and bitter taste (high pH)\\
 \bottomrule
 \end{tabular}
@@ -1409,7 +1413,7 @@ Heavy metals and persistent pesticides reach water mostly from the land, which i
 temperature: 34.86 kbar at 293 K, 46.82 kbar at 303 K.)
 \item What do the subscript 5 and the temperature in \(\mathrm{BOD_5}\) at 293 K mean? (The oxygen consumed in 5 days
 at 293 K.)
-\item Why is COD larger than BOD for the same water? (Dichromate oxidises nearly all organic matter; bacteria digest
+\item Why is COD normally larger than BOD for the same water? (Dichromate oxidises nearly all organic matter; bacteria digest
 only the biodegradable part, and only partly in 5 days.)
 \item One mole of dichromate is equivalent to how many moles of \(\mathrm{O_2}\)? (1.5: it accepts 6 electrons, oxygen
 4.)
@@ -1443,8 +1447,8 @@ toxic to mammals and persist in soil. Many fungicides were organomercury compoun
 at Minamata.
 
 Why do some pesticides accumulate in living things? Three properties are needed, each from earlier chapters. The
-compound must be \emph{persistent}: DDT's aryl C--Cl bonds resist the hydrolysis and substitution that would break it
-down (\chref{ch:halo}). It must be \emph{fat-soluble}: DDT is non-polar, so it dissolves in fat and not in water, and an
+compound must be \emph{persistent}: DDT's aryl C--Cl bonds and its crowded \(\mathrm{CCl_3}\) group resist the hydrolysis
+and substitution that would break it down (\chref{ch:halo}); it changes only slowly, into the equally persistent DDE. It must be \emph{fat-soluble}: DDT is non-polar, so it dissolves in fat and not in water, and an
 organism cannot excrete it in urine. And it must be \emph{taken in faster than it is lost}: an animal eats many times
 its own mass of food in its life and keeps the DDT from all of it. The concentration in an organism then exceeds that
 in its surroundings (\textbf{bioaccumulation}), and rises at each step up a food chain (\textbf{biomagnification}).
@@ -1766,8 +1770,8 @@ potassium bromide and water. Atom economy, yield and the hazards of what is used
 \textbf{Limits of atom economy.} Atom economy is calculated from the equation, so it ignores the yield, the solvents and
 the reagents used in work-up (which often outweigh the reactants), the energy needed, and the toxicity of what is used
 and made. A reaction with 100\% atom economy can still be hazardous. The E-factor, the mass of all waste per mass of
-product, measured on the real process, captures more: it is below 0.1 for bulk chemicals made in huge, efficient plants
-and often 25--100 for medicines made in many steps.
+product, measured on the real process, captures more: it is below 0.1 in oil refining, about 1--5 for bulk chemicals
+made in huge, efficient plants, and often 25--100 for medicines made in many steps.
 
 \subsection{Green chemistry in practice}\label{sec:envir-green-practice}
 
@@ -1806,7 +1810,7 @@ persistent, and recovered and reused.)
 \item \textbf{Pollutants and the atmosphere:} a pollutant is a substance in the wrong place at a harmful concentration;
 primary pollutants are emitted, secondary ones form in the air. The troposphere (0--11 km) cools with height and mixes;
 the stratosphere warms with height because ozone absorbs ultraviolet, and does not mix. For gases, ppm is by volume
-(amount); at 298 K and 1 bar, mass concentration \(= x\times M\times(1000/24.8)\ \mathrm{g\,m^{-3}}\).
+(amount); at 298 K and 1 bar, mass concentration \(= x\times M\times(1000/24.78)\ \mathrm{g\,m^{-3}}\).
 \item \textbf{Oxides:} \(\mathrm{SO_2}\) from sulphur in coal and from roasting ores, oxidised in air (catalysed by particles,
 or by \(\mathrm{O_3}\) and \(\mathrm{H_2O_2}\)) to \(\mathrm{SO_3}\); NO from \(\mathrm{N_2 + O_2}\) only at high
 temperature, because the reaction is endothermic (\(K \approx 4\times10^{-31}\) at 298 K, \(4\times10^{-4}\) at 2000 K);
@@ -1829,7 +1833,7 @@ clouds release \(\mathrm{Cl_2}\) and HOCl from the reservoirs \(\mathrm{ClONO_2}
 \item \textbf{Oxygen demand of water:} saturated water holds only about \(10\ \mathrm{mg\,L^{-1}}\) of \(\mathrm{O_2}\), less
 when warm. \(\mathrm{BOD_5}\) (oxygen used by bacteria in 5 days at 293 K) \(= (D_1 - D_2)/P\); clean water below
 \(5\ \mathrm{mg\,L^{-1}}\). \(\mathrm{BOD}_t = L_0(1 - e^{-kt})\). COD by acidified dichromate: 1 mol
-\(\mathrm{Cr_2O_7^{2-}}\) \(\equiv\) 1.5 mol \(\mathrm{O_2}\); \(\mathrm{COD} = 8000\,c(B-S)/V\); \(\mathrm{COD} \ge \mathrm{BOD}\).
+\(\mathrm{Cr_2O_7^{2-}}\) \(\equiv\) 1.5 mol \(\mathrm{O_2}\); \(\mathrm{COD} = 8000\,c(B-S)/V\); COD is normally larger than BOD.
 \item \textbf{Other water pollutants:} pathogens (tested via coliforms); nitrate and phosphate cause eutrophication; soft
 heavy-metal ions (\(\mathrm{Hg^{2+}}\), \(\mathrm{Cd^{2+}}\), \(\mathrm{Pb^{2+}}\)) bind to thiol groups, as their sulphide
 ores show; fluoride helps teeth at 1 ppm and mottles them above 2 ppm; nitrate above 50 ppm causes methaemoglobinaemia.
@@ -1959,7 +1963,7 @@ one \(\mathrm{CaCO_3}\); each C gives one \(\mathrm{CO_2}\)).
 \(\mathrm{SO_2}\) 64).
 
 \prob{JEE Main}\label{prob:envir-5-1} Express 9.0 ppm of CO at 298 K and 1 bar in \(\mathrm{mg\,m^{-3}}\).
-\sol \(9.0\times10^{-6}\times(1000/24.8)\ \mathrm{mol} = 3.63\times10^{-4}\ \mathrm{mol}\); \(\times28.01 =
+\sol \(9.0\times10^{-6}\times(1000/24.78)\ \mathrm{mol} = 3.63\times10^{-4}\ \mathrm{mol}\); \(\times28.01 =
 1.02\times10^{-2}\ \mathrm{g} = 10.2\ \mathrm{mg\,m^{-3}}\).
 
 \prob{JEE Main}\label{prob:envir-5-2} What mass of \(\mathrm{CO_2}\) forms when 1.00 kg of methane burns completely?
@@ -2083,7 +2087,7 @@ as HbCO in air with 100 ppm CO and 21\% \(\mathrm{O_2}\).
 \item Find the theoretical oxygen demand of water containing \(200\ \mathrm{mg\,L^{-1}}\) of propanone,
 \(\mathrm{C_3H_6O}\).
 \item Two effluents have (A) \(\mathrm{BOD_5} = 150\), COD \(= 300\) and (B) \(\mathrm{BOD_5} = 40\), COD \(= 400\
-\mathrm{mg\,L^{-1}}\). Which is better suited to biological treatment, and why can COD never be less than BOD?
+\mathrm{mg\,L^{-1}}\). Which is better suited to biological treatment, and why is COD normally larger than BOD?
 \item Find the atom economy of the synthesis of urea, \(\mathrm{2NH_3 + CO_2 \to CO(NH_2)_2 + H_2O}\).
 \item What mass of \(\mathrm{CO_2}\) is formed by burning one tonne of carbon?
 \item In a lake where nitrogen limits the growth of algae of composition \(\mathrm{(CH_2O)_{106}(NH_3)_{16}(H_3PO_4)}\),

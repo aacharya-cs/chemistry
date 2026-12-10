@@ -1,6 +1,6 @@
 % fig:envir-smog-daily: schematic daily course of NO, hydrocarbons, NO2 and O3 in photochemical smog; cached by \tikzfig
 \begin{tikzpicture}
-\begin{axis}[width=10.8cm,height=6.4cm,xmin=0,xmax=24,ymin=0,ymax=1.15,
+\begin{axis}[width=10.8cm,height=6.8cm,xmin=0,xmax=24,ymin=0,ymax=1.32,
   xlabel={time of day / h},ylabel={concentration (relative)},
   xtick={0,4,8,12,16,20,24},ytick=\empty,
   axis lines=left,clip=false,tick label style={font=\small},label style={font=\small}]
@@ -9,10 +9,10 @@
 \addplot[cAcc,very thick,domain=0:24,samples=150]{0.10+0.65*exp(-((x-10)/2.2)^2)+0.10*exp(-((x-19.5)/2)^2)};
 \addplot[cCrim,very thick,domain=0:24,samples=150]{0.04+0.95*exp(-((x-14)/2.6)^2)};
 \node[font=\small,text=cPrim,anchor=east] at (axis cs:6.2,0.84){NO};
-\node[font=\small,text=cGrey!70!black,anchor=west] at (axis cs:8.6,0.95){hydrocarbons};
-\draw[cGrey] (axis cs:8.55,0.94)--(axis cs:7.95,0.87);
+\node[font=\small,text=cGrey!70!black,anchor=west] at (axis cs:8.5,1.12){hydrocarbons};
+\draw[cGrey] (axis cs:8.5,1.10)--(axis cs:7.95,0.87);
 \node[font=\small,text=cAcc,anchor=south] at (axis cs:10,0.76){$\mathrm{NO_2}$};
 \node[font=\small,text=cCrim,anchor=west] at (axis cs:15.9,0.85){$\mathrm{O_3}$};
-\draw[cAmber,thick,<->] (axis cs:6,1.1)--node[above,font=\small,text=cSteel]{daylight}(axis cs:19,1.1);
+\draw[cAmber,thick,<->] (axis cs:6,1.27)--node[above,font=\small,text=cSteel]{daylight}(axis cs:19,1.27);
 \end{axis}
 \end{tikzpicture}

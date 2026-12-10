@@ -956,10 +956,10 @@ plates and the current spreads at their edges. Instead, the cell is filled with 
 usually potassium chloride (Table~\ref{tab:echem-kcl-standards}), its resistance is measured, and
 \(G^* = \kappa R\) is calculated once and for all.
 
-Table~\ref{tab:echem-conductivities} shows how wide the range of conductivity is. A metal conducts about ten million
-times better than a strong salt solution, because a metal has some \(10^{29}\) mobile electrons in every cubic metre,
-while a molar solution has about \(10^{27}\) ions, each a sluggish, hydrated particle thousands of times heavier than an
-electron, ploughing through water.
+Table~\ref{tab:echem-conductivities} shows how wide the range of conductivity is. A metal conducts some five million
+times better than a molar salt solution, because a metal has some \(10^{29}\) mobile electrons in every cubic metre,
+while a molar solution has about \(10^{27}\) ions, each a sluggish, hydrated particle tens of thousands of times heavier
+than an electron, ploughing through water.
 
 \begin{tablebox}{Conductivity of some materials at 298 K}
 \centering\small
@@ -1001,7 +1001,7 @@ direct current through a solution is electrolysis. Products form at the electrod
 metal, chlorine), the concentration near each electrode changes, and the products themselves make a small galvanic
 cell that opposes the battery. This back-EMF, called \textbf{polarisation}, makes the measured resistance meaningless.
 
-The cure is \textbf{alternating current}, typically at about \(1000\) reversals per second. Whatever a half-cycle
+The cure is \textbf{alternating current}, typically at about \(1000\) cycles per second (\(1\ \mathrm{kHz}\)). Whatever a half-cycle
 does at an electrode, the next half-cycle undoes before it can build up, so the solution behaves as a plain
 resistance. The electrodes are of platinum coated with platinum black, whose large rough surface spreads the tiny
 reactions thinly and reduces polarisation further. The resistance is then found with a \textbf{Wheatstone bridge}
@@ -1014,7 +1014,7 @@ adjusted until the detector shows no current, the two corners it joins are at th
 \]
 The detector must respond to alternating current: headphones (silence at balance) in the classical form, an electronic
 null detector today. A direct-current galvanometer would show nothing at all, since the needle cannot follow a current
-that reverses a thousand times a second.
+that reverses two thousand times a second.
 
 \begin{figure}[htbp]
 \centering
@@ -1163,8 +1163,9 @@ conductivity falls in proportion to the square root of the concentration.
 \[
 \Lambda_\mathrm{m} = \Lambda^\circ_\mathrm{m} - A\sqrt{c}
 \]
-\(A\) depends on the solvent, the temperature and the charge type of the electrolyte (\(1{:}1\) such as NaCl, \(2{:}1\)
-such as \(\mathrm{CaCl_2}\), \(2{:}2\) such as \(\mathrm{MgSO_4}\)); it is the same for all electrolytes of one type. The
+\(A\) depends on the solvent, the temperature and, above all, the charge type of the electrolyte (\(1{:}1\) such as NaCl,
+\(2{:}1\) such as \(\mathrm{CaCl_2}\), \(2{:}2\) such as \(\mathrm{MgSO_4}\)); NCERT treats it as the same for all electrolytes of
+one type, and it differs only slightly between them (the full theory adds a small term in \(\Lambda^\circ_\mathrm{m}\)). The
 relation holds for dilute solutions, below about \(0.01\ \mathrm{M}\).
 \end{keybox}
 \inwords{For a strong electrolyte, a plot of molar conductivity against \(\sqrt{c}\) is a straight line falling from
@@ -1172,7 +1173,7 @@ relation holds for dilute solutions, below about \(0.01\ \mathrm{M}\).
 
 The equation is stated without proof, because the calculation needs the electrostatics of a charged cloud around each
 ion, beyond Class~12. Its result can be put in words: the theory finds that the thickness of the ionic atmosphere
-shrinks in proportion to \(1/\sqrt{c}\), and the closer the atmosphere sits to its ion, the harder it holds the ion
+is proportional to \(1/\sqrt{c}\), and the closer the atmosphere sits to its ion, the harder it holds the ion
 back; so the drag grows as \(\sqrt{c}\), not in proportion to \(c\). For water at \(298\ \mathrm{K}\) the theory gives
 \(A \approx 94\ \mathrm{S\,cm^2\,mol^{-1}}\) per \(\sqrt{\mathrm{mol\,L^{-1}}}\) for KCl, and the measured values of
 Table~\ref{tab:echem-kcl-lambda} fit it closely at low concentration and drift above the line at higher concentration,
@@ -1295,8 +1296,9 @@ Cation & \(\lambda^\circ\) / \(\mathrm{S\,cm^2\,mol^{-1}}\) & Anion & \(\lambda^
 of them, per mole of \(\tfrac12\mathrm{Ca^{2+}}\) and so on.\par}
 \end{tablebox}
 
-Two things in the table deserve a comment. First, the small, highly charged lithium and sodium ions are \emph{slower}
-than the larger potassium ion. The reason is hydration: a small ion holds a thick shell of water molecules tightly and
+Two things in the table deserve a comment. First, the small sodium ion (and lithium, smaller still) is \emph{slower}
+than the larger potassium ion, although all three carry the same charge. The reason is hydration: a small ion, with its
+charge concentrated in a small volume, holds a thick shell of water molecules tightly and
 must drag it along, so its effective size in water is larger than potassium's. Second, \(\mathrm{H^+}\) and
 \(\mathrm{OH^-}\) are far faster than any other ion, as the beyond-the-syllabus box below explains.
 
@@ -1673,9 +1675,9 @@ in series the same \(Q\) flows through each, so \(m \propto M/n\): the second la
 \inwords{Count the electrons the circuit delivers (\(It/F\) moles), divide by the electrons each atom or molecule needs, and
 you have the moles of product. Faraday's two laws are that one sentence.}
 
-The Faraday constant got its name from these laws. Faraday's own measurements showed that \(96\,500\) coulombs (in modern
-terms) always deposit one equivalent mass of any substance, \(108\ \mathrm{g}\) of silver, \(31.8\ \mathrm{g}\) of copper,
-\(9\ \mathrm{g}\) of aluminium; a quantity of electricity came in fixed packets, a strong hint, sixty years before
+The Faraday constant got its name from these laws. Faraday's measurements showed that a fixed quantity of electricity
+always releases one equivalent mass of a substance; in modern terms, \(96\,500\) coulombs deposit \(108\ \mathrm{g}\) of
+silver, \(31.8\ \mathrm{g}\) of copper or \(9\ \mathrm{g}\) of aluminium; a quantity of electricity came in fixed packets, a strong hint, sixty years before
 Thomson's discovery, that charge is carried by particles (\chref{ch:atom}).
 
 \begin{methodbox}{Solving an electrolysis calculation}
@@ -1795,7 +1797,7 @@ conveniently; corrosion is the same physics at work on a rusting gate, where the
 Any spontaneous redox reaction can in principle drive a cell, yet only a handful are used. A practical battery must
 give a useful and \emph{steady} voltage; it must store much energy in little mass and volume; it must not discharge
 itself while waiting on a shelf; it must be safe, cheap and, ideally, rechargeable. The Nernst equation explains the
-second requirement on the list: the EMF stays constant while the cell runs only if the concentrations in \(Q\) do not
+first requirement on the list, a steady voltage: the EMF stays constant while the cell runs only if the concentrations in \(Q\) do not
 change, so the best cells use solids, or keep the electrolyte's composition fixed. Batteries are of two kinds. A
 \textbf{primary} cell is used once: its reaction cannot practically be reversed, and it is thrown away when flat. A
 \textbf{secondary} cell can be recharged by passing a current through it in the reverse direction, turning it for a
@@ -2091,7 +2093,8 @@ and is oxidised.
 
 \textbf{Solve.} (a) Zinc is lower than iron: zinc is the anode and corrodes; the steel is protected (galvanising,
 sacrificial protection). (b) Iron is lower than tin: iron is the anode and rusts at the scratch, faster than bare iron would.
-(c) Iron is lower than copper: iron rusts, faster still, since the gap is larger.
+(c) Iron is lower than copper: iron is the anode and rusts at the scratch; the larger gap gives the cell a larger EMF, and
+the attack is usually more severe than with tin.
 
 \textbf{Check.} The cell EMFs under standard conditions: zinc--iron \(0.32\ \mathrm{V}\) with zinc oxidised; iron--tin
 \(0.30\ \mathrm{V}\) and iron--copper \(0.78\ \mathrm{V}\) with iron oxidised. A protecting coat must lie \emph{below} iron in the
@@ -2293,7 +2296,8 @@ the anode, where hydrogen is oxidised.
 \prob{JEE Advanced}\label{prob:echem-4-3} The cell \(\mathrm{Pt\,|\,H_2(1\ bar)\,|\,HA(0.10\ M)\,\|\,SCE}\) reads \(0.412\ \mathrm{V}\) at
 \(298\ \mathrm{K}\), HA being a weak monoprotic acid. Find the pH and \(K_a\) of HA.
 \sol \(\mathrm{pH} = (0.412 - 0.242)/0.0591 = 2.88\); \([\mathrm{H^+}] = 10^{-2.88} = 1.33\times10^{-3}\ \mathrm{M}\).
-\(K_a = (1.33\times10^{-3})^2/(0.10 - 0.00133) = 1.8\times10^{-5}\): the acid is ethanoic acid (\chref{ch:equilibrium}).
+\(K_a = (1.33\times10^{-3})^2/(0.10 - 0.00133) = 1.8\times10^{-5}\), a value typical of ethanoic acid
+(\(1.74\times10^{-5}\), \chref{ch:equilibrium}).
 \end{archetype}
 
 \begin{archetype}{\texorpdfstring{Solubility products and other constants from $E^\circ$}{Solubility products and other constants from E°}}\label{arch:echem-5}
@@ -2314,7 +2318,8 @@ standard EMF of the cell whose reaction is \(\mathrm{AgCl(s) \to Ag^+(aq) + Cl^-
 \prob{JEE Main}\label{prob:echem-5-2} \(E^\circ(\mathrm{AgI/Ag}) = -0.15\ \mathrm{V}\) and \(E^\circ(\mathrm{Ag^+/Ag}) = +0.80\ \mathrm{V}\). Find
 \(K_\mathrm{sp}\) of AgI at \(298\ \mathrm{K}\).
 \sol \(E^\circ_\mathrm{cell} = -0.15 - 0.80 = -0.95\ \mathrm{V}\), \(n = 1\); \(\log K_\mathrm{sp} = -0.95/0.0591 = -16.07\), so
-\(K_\mathrm{sp} = 8.4\times10^{-17}\), in agreement with Table~\ref{tab:eqm-ksp-values}.
+\(K_\mathrm{sp} = 8.4\times10^{-17}\), close to the \(8.3\times10^{-17}\) of Table~\ref{tab:eqm-ksp-values} (the difference is
+the rounding of the potentials).
 
 \prob{JEE Advanced}\label{prob:echem-5-3} \(K_\mathrm{sp}(\mathrm{Ag_2CrO_4}) = 1.1\times10^{-12}\) and
 \(E^\circ(\mathrm{Ag^+/Ag}) = +0.80\ \mathrm{V}\). Find \(E^\circ\) for \(\mathrm{Ag_2CrO_4(s) + 2e^- \to 2Ag(s) + CrO_4^{2-}(aq)}\) at

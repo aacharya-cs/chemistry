@@ -10,18 +10,18 @@
   \node[above] at (\x,\v/40){\v}; \node[below] at (\x,0){\lab};}
 \end{scope}
 % ---- right: MJ per litre, 0..35 -> 0..3.5 cm
-\begin{scope}[xshift=6.4cm]
-\draw[cInk] (0,0) -- (6.9,0); \draw[cInk] (0,0) -- (0,3.9);
+\begin{scope}[xshift=6.3cm]
+\draw[cInk] (0,0) -- (7.45,0); \draw[cInk] (0,0) -- (0,3.9);
 \foreach \v in {0,10,20,30}{\draw[cInk] (0,\v/10) -- (-0.08,\v/10) node[left]{\v};}
 \node[rotate=90,anchor=south] at (-0.65,1.9){energy per litre / MJ\,L$^{-1}$};
-\foreach \x/\v/\c in {0.55/0.013/cCrim,1.65/5.7/cCrim,2.75/10.0/cCrim,3.85/0.039/cAcc,4.95/24.8/cAmber,6.05/33.7/cSteel}{
+\foreach \x/\v/\c in {0.6/0.013/cCrim,1.85/5.7/cCrim,3.1/10.0/cCrim,4.35/0.039/cAcc,5.6/24.8/cAmber,6.85/33.7/cSteel}{
   \fill[\c!50] (\x-0.3,0) rectangle (\x+0.3,\v/10); \draw[\c] (\x-0.3,0) rectangle (\x+0.3,\v/10);
   \node[above] at (\x,\v/10){\v};}
-\node[below,align=center] at (0.55,0){$\mathrm{H_2}$\\gas};
-\node[below,align=center] at (1.65,0){$\mathrm{H_2}$\\700 bar};
-\node[below,align=center] at (2.75,0){$\mathrm{H_2}$\\liquid};
-\node[below,align=center] at (3.85,0){$\mathrm{CH_4}$\\gas};
-\node[below,align=center] at (4.95,0){propane\\liquid};
-\node[below,align=center] at (6.05,0){octane\\liquid};
+\node[below,align=center] at (0.6,0){$\mathrm{H_2}$\\gas};
+\node[below,align=center] at (1.85,0){$\mathrm{H_2}$\\700 bar};
+\node[below,align=center] at (3.1,0){$\mathrm{H_2}$\\liquid};
+\node[below,align=center] at (4.35,0){$\mathrm{CH_4}$\\gas};
+\node[below,align=center] at (5.6,0){propane\\liquid};
+\node[below,align=center] at (6.85,0){octane\\liquid};
 \end{scope}
 \end{tikzpicture}

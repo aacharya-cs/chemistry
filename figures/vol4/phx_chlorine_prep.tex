@@ -18,7 +18,7 @@
 \draw[glass] (-0.08,2.25) .. controls (-0.35,2.35) and (-0.4,2.7) .. (-0.3,2.85) (0.0,2.25) .. controls (0.27,2.35) and (0.32,2.7) .. (0.22,2.85);
 \draw[glass] (-0.3,2.85) -- (0.22,2.85);
 % delivery tube from flask
-\draw[tube] (0.17,1.9) -- (0.17,2.08) -- (2.6,2.08) -- (2.6,0.7);
+\draw[tube] (0.17,1.6) -- (0.17,2.08) -- (2.6,2.08) -- (2.6,0.7);
 % flame
 \fill[cAcc!80] (0,-1.55) .. controls (-0.25,-1.25) and (-0.1,-1.15) .. (0,-0.98) .. controls (0.1,-1.15) and (0.25,-1.25) .. (0,-1.55);
 \fill[cAmber!60] (0,-1.5) .. controls (-0.12,-1.32) and (-0.05,-1.25) .. (0,-1.15) .. controls (0.05,-1.25) and (0.12,-1.32) .. (0,-1.5);
@@ -53,7 +53,8 @@
 \fill[gas] (-0.55,-1.4) rectangle (0.55,-0.3);
 \fill[yellow!55!green!14] (-0.55,-0.3) rectangle (0.55,0.4);
 \draw[glass] (-0.55,0.4) -- (-0.55,-1.4) -- (0.55,-1.4) -- (0.55,0.4);
-\draw[glass,fill=cGrey!25] (-0.7,0.4) rectangle (0.7,0.5);
+\draw[glass,fill=cGrey!25] (-0.7,0.4) rectangle (0.25,0.5); % cover left ajar on the right for the air to escape
+\draw[tube] (0,0.5) -- (0,-1.15); % delivery tube reaches the bottom of the jar
 \node[align=center,anchor=north] at (0,-1.5) {gas jar: Cl$_2$ collected\\by upward displacement\\of air};
 \draw[-{Stealth},cGrey,line width=0.6pt] (0.9,-0.9) -- (0.9,0.3) node[right,pos=0.5,align=left,text=cInk]{air\\pushed\\up};
 \end{scope}

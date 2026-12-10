@@ -26,8 +26,8 @@
 \end{scope}
 % ---- Cr(CO)6
 \begin{scope}[xshift=5.75cm]
- \coordinate (T) at (0,1.25,0); \coordinate (Bo) at (0,-1.25,0); \coordinate (R) at (1.1,0,0);
- \coordinate (L) at (-1.1,0,0); \coordinate (F) at (0,0,1.35); \coordinate (K) at (0,0,-1.35);
+ \coordinate (T) at (0,1.25,0); \coordinate (Bo) at (0,-1.25,0); \coordinate (R) at (0.95,0,0);
+ \coordinate (L) at (-0.95,0,0); \coordinate (F) at (0,0,1.35); \coordinate (K) at (0,0,-1.35);
  \foreach \P in {T,Bo,R,L}{\draw[bond] (0,0,0)--(\P);} \draw[hash] (0,0,0)--(K);
  \fill[cInk] (0,0,0)--($(F)!0.07cm!90:(0,0,0)$)--($(F)!0.07cm!-90:(0,0,0)$)--cycle;
  \node[met] at (0,0,0){Cr};
@@ -35,10 +35,10 @@
  \node[align=center,anchor=north] at (0,-1.55){$\mathrm{[Cr(CO)_6]}$\\octahedral};
 \end{scope}
 % ---- Mn2(CO)10
-\begin{scope}[xshift=8.95cm]
+\begin{scope}[xshift=9.15cm]
  \foreach \sx/\dir in {-0.55/-1,0.55/1}{
   \begin{scope}[xshift=\sx cm]
-   \coordinate (ax) at (\dir*1.0,0,0); \coordinate (u) at (0,1.05,0); \coordinate (d) at (0,-1.05,0);
+   \coordinate (ax) at (\dir*0.9,0,0); \coordinate (u) at (0,1.05,0); \coordinate (d) at (0,-1.05,0);
    \coordinate (f) at (0,0,1.15); \coordinate (k) at (0,0,-1.15);
    \draw[bond] (0,0,0)--(ax) (0,0,0)--(u) (0,0,0)--(d); \draw[hash] (0,0,0)--(k);
    \fill[cInk] (0,0,0)--($(f)!0.07cm!90:(0,0,0)$)--($(f)!0.07cm!-90:(0,0,0)$)--cycle;
@@ -49,14 +49,15 @@
  \node[align=center,anchor=north] at (0,-1.55){$\mathrm{[Mn_2(CO)_{10}]}$\\Mn--Mn bond\\(crimson)};
 \end{scope}
 % ---- Co2(CO)8
-\begin{scope}[xshift=12.95cm]
+\begin{scope}[xshift=13.1cm]
  \coordinate (c1) at (-0.6,0); \coordinate (c2) at (0.6,0);
  \draw[bond,cCrim] (c1)--(c2);
  % bridging CO above and below the Co-Co bond (drawn in the page)
  \foreach \s in {1,-1}{
    \draw[bond] (c1)--(0,0.62*\s) (c2)--(0,0.62*\s);
    \draw[bond] (-0.04,0.62*\s)--(-0.04,1.05*\s) (0.04,0.62*\s)--(0.04,1.05*\s);
-   \node[inner sep=0.5pt,fill=white,font=\footnotesize] at (0,1.2*\s){O};}
+   \node[inner sep=0.5pt,fill=white,font=\footnotesize] at (0,1.2*\s){O};
+   \node[inner sep=0.6pt,fill=white,font=\footnotesize] at (0,0.62*\s){C};}
  % terminal CO: three on each Co
  \foreach \c/\d in {c1/-1,c2/1}{
    \draw[bond] (\c)--++(\d*0.62,0.72) (\c)--++(\d*0.62,-0.72); \draw[hash] (\c)--++(\d*0.75,0);

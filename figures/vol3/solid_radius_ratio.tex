@@ -1,4 +1,4 @@
-% fig:solid-radius-ratio: the limiting cases, cation just touching all its anions and the anions touching each other (crimson); (a) triangle 0.155, (b) square section of the octahedron 0.414, (c) diagonal plane of the cube 0.732; drawn to scale
+% fig:solid-radius-ratio: the limiting cases, cation just touching all its anions and the anions touching each other (crimson); (a) triangle 0.155, (b) square section of the octahedron 0.414, (c) diagonal plane of the cube 0.732, where only the anions along the cube edges (short sides) touch; drawn to scale
 \begin{tikzpicture}[font=\small]
   \fill[cFor!28,draw=cFor,thin line] (1.600,2.116) circle (0.750);
   \fill[cFor!28,draw=cFor,thin line] (0.850,0.817) circle (0.750);
@@ -20,7 +20,8 @@
   \fill[cFor!28,draw=cFor,thin line] (11.661,2.000) circle (0.750);
   \fill[cFor!28,draw=cFor,thin line] (9.539,2.000) circle (0.750);
   \fill[cPrim!55,draw=cPrim,thin line] (10.600,1.250) circle (0.549);
-  \draw[thin line,cCrim] (9.539,0.500)--(11.661,0.500)--(11.661,2.000)--(9.539,2.000)--cycle;
+  \draw[thin line,cSteel,dashed] (9.539,0.500)--(11.661,0.500) (9.539,2.000)--(11.661,2.000);
+  \draw[thin line,cCrim] (9.539,0.500)--(9.539,2.000) (11.661,0.500)--(11.661,2.000);
   \draw[thin line,cInk] (9.539,0.500)--(11.661,2.000);
   \node[anchor=north,align=center,font=\footnotesize] at (10.6,-0.15) {(c) cube, CN 8; the plane through\\ two opposite edges of the cube:\\ $r_+ + r_- = \sqrt3\,r_-$\\ $r_+/r_- = 0.732$};
   \fill[cFor!28,draw=cFor,thin line] (3.6,-2.6) circle (0.18); \node[anchor=west] at (3.85,-2.6) {anion};

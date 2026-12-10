@@ -19,11 +19,10 @@
 \draw[flow] (rec) -- (cacl);
 % main flows
 \draw[flow] (tower) -- node[above]{$\mathrm{NaHCO_3}$} (calc);
-\draw[flow] ([xshift=1.6cm]tower.south) -- ++(0,-1.0) -| node[pos=0.3, above]{$\mathrm{NH_4Cl}$ solution} ([xshift=-1.2cm]rec.north);
+\draw[flow] ([xshift=1.6cm]tower.south) -- ++(0,-1.0) -| node[pos=0.3, above]{$\mathrm{NH_4Cl}$ solution} ([xshift=1.2cm]rec.north);
 \draw[flow] (kiln) -- node[above]{$\mathrm{CaO}$} node[below]{(slaked)} (rec);
 % recycles
-\draw[rec] (rec.south) -- ++(0,-0.55) -| node[pos=0.25, below]{$\mathrm{NH_3}$ recycled} ([xshift=-1.4cm]kiln.south);
-\draw[rec] ([xshift=-1.4cm]kiln.north) -- node[left]{$\mathrm{NH_3}$} ([xshift=-1.4cm]tower.south);
-\draw[co2] ([xshift=0.4cm]kiln.north) -- node[right]{$\mathrm{CO_2}$} ([xshift=0.4cm]tower.south);
+\draw[rec] ([xshift=-1.2cm]rec.north) |- node[pos=0.75, below]{$\mathrm{NH_3}$ recycled} (0.7,-2.3) -- ([xshift=0.7cm]tower.south);
+\draw[co2] ([xshift=-0.8cm]kiln.north) -- node[left]{$\mathrm{CO_2}$} ([xshift=-0.8cm]tower.south);
 \draw[co2] (calc.north) -- ++(0,0.5) -| node[pos=0.25, above]{$\mathrm{CO_2}$ recycled} (tower.north);
 \end{tikzpicture}

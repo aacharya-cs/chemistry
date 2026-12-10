@@ -822,9 +822,11 @@ the concentration is multiplied by \((1 - k\Delta t)\), as just shown. After \(N
 \stepn{2} \textbf{Shrink the steps.} The steps must be short for the rate to be nearly constant within each, so let
 \(N\) grow. The bracket raised to the power \(N\) settles down to a fixed number, which a calculator shows for
 \(kt = 1\): \(N = 10\) gives \(0.9^{10} = 0.349\); \(N = 100\) gives \(0.366\); \(N = 1000\) gives \(0.3677\); \(N =
-10\,000\) gives \(0.3679\). The limit is \(e^{-1} = 0.3679\), and for any \(kt\) the limit is \(e^{-kt}\) (stated
-without proof, because showing it in general needs calculus; Example~\ref{ex:kin-small-steps} checks it for another
-value). Hence
+10\,000\) gives \(0.3679\). The limit is \(e^{-1} = 1/e = 0.3679\) (this limit is one way of defining the number \(e\),
+which is taken on trust here). Any other \(kt\) reduces to this one: write \(N = M\,kt\), so that
+\((1 - kt/N)^N = \big[(1 - 1/M)^M\big]^{kt}\); as \(N\) grows so does \(M\), the bracket settles to \(e^{-1}\), and the whole
+expression to \((e^{-1})^{kt} = e^{-kt}\). (Example~\ref{ex:kin-small-steps} checks this numerically for \(kt = 2\).)
+Hence
 \[
 [\mathrm{R}] = [\mathrm{R}]_0\,e^{-kt}.
 \]
@@ -955,8 +957,9 @@ reaction finishes in two half-lives (Figure~\ref{fig:kin-half-life}).
 \end{misconception}
 
 \begin{beyondbox}{Second-order reactions and the general half-life}
-For a reaction \(\mathrm{2R \rightarrow P}\) (or \(\mathrm{A + B}\) with equal concentrations) with rate \(k[\mathrm{R}]^2\),
-the integrated law (stated without proof, because it needs calculus) is \(1/[\mathrm{R}] = 1/[\mathrm{R}]_0 + kt\): a plot of
+For a reaction whose reactant disappears as \(-\Delta[\mathrm{R}]/\Delta t = k[\mathrm{R}]^2\) (for example
+\(\mathrm{A + B}\) with equal starting concentrations; for \(\mathrm{2R \rightarrow P}\) with the rate of reaction written
+\(k[\mathrm{R}]^2\), \(k\) below becomes \(2k\)), the integrated law (stated without proof, because it needs calculus) is \(1/[\mathrm{R}] = 1/[\mathrm{R}]_0 + kt\): a plot of
 \(1/[\mathrm{R}]\) against \(t\) is a straight line of slope \(k\), and \(t_{1/2} = 1/(k[\mathrm{R}]_0)\). Comparing the three
 cases, \(t_{1/2} \propto [\mathrm{R}]_0^{\,1-n}\) for order \(n\): doubling the starting concentration doubles the half-life
 of a zero-order reaction, leaves that of a first-order reaction unchanged, and halves that of a second-order one. That
@@ -1030,8 +1033,9 @@ order. Differences in \(\ln[\mathrm{R}]\): \(0.288\), \(0.288\), \(0.287\), \(0.
 \(k = 0.0288\ \mathrm{min^{-1}}\) and \(t_{1/2} = 0.693/0.0288 = 24.1\ \mathrm{min}\).
 
 \emph{Check.} From the first and last points, \(k = \ln(0.200/0.0633)/40 = 1.151/40 = 0.0288\ \mathrm{min^{-1}}\). Between
-\(20\) and \(40\ \mathrm{min}\) the concentration fell from \(0.1125\) to \(0.0633\), a little more than halving in
-\(20\ \mathrm{min}\) (\(\tfrac{0.0633}{0.1125} = 0.563\)), consistent with a half-life a little over \(20\ \mathrm{min}\).
+\(20\) and \(40\ \mathrm{min}\) the concentration fell from \(0.1125\) to \(0.0633\), a little less than halving in
+\(20\ \mathrm{min}\) (\(\tfrac{0.0633}{0.1125} = 0.563\), more than one half left), consistent with a half-life a little over
+\(20\ \mathrm{min}\).
 \end{exbox}
 
 \begin{methodbox}{Finding the order of a reaction}
@@ -1064,7 +1068,9 @@ law, with the number of nuclei in place of a concentration. Writing the rate con
 \text{activity } A = \lambda N, \qquad N = N_0\,e^{-\lambda t}, \qquad t_{1/2} = \frac{0.693}{\lambda}.
 \]
 The \textbf{activity}, the number of decays per second (unit the becquerel, \(1\ \mathrm{Bq} = 1\ \mathrm{s^{-1}}\)),
-is proportional to \(N\), so it falls with the same half-life and can stand in for \(N\) in the integrated law. Volume~I
+is proportional to \(N\), so it falls with the same half-life and can stand in for \(N\) in the integrated law. (This
+activity \(A\) has nothing to do with the Arrhenius pre-exponential factor \(A\) of Section~\ref{sec:kin-arrhenius}; the
+context always shows which is meant.) Volume~I
 met carbon-14, half-life \(5730\) years, as a way of dating wood and bone (\chref{ch:atom}). Unlike a chemical rate
 constant, \(\lambda\) is unaffected by temperature, pressure or chemical combination, because the nucleus is
 untouched by anything that happens to the electrons.
@@ -1169,11 +1175,11 @@ In the acid-catalysed inversion of a sucrose solution at \(298\ \mathrm{K}\), th
 \(+24.0^\circ\) at the start, \(+12.0^\circ\) after \(30.0\ \mathrm{min}\) and \(-7.5^\circ\) when the reaction was
 complete. Find the pseudo-first-order rate constant and the half-life.
 
-\emph{What we know.} \(r_0 = +24.0^\circ\), \(r_t = +12.0^\circ\) at \(30.0\ \mathrm{min}\), \(r_\infty = -7.5^\circ\).
+\emph{What we know.} The angles of rotation (written \(\alpha\), as in Volume~II) \(\alpha_0 = +24.0^\circ\), \(\alpha_t = +12.0^\circ\) at \(30.0\ \mathrm{min}\), \(\alpha_\infty = -7.5^\circ\).
 \emph{What we want.} \(k\) and \(t_{1/2}\).
-\emph{Plan.} Sucrose left is proportional to \(r_t - r_\infty\), sucrose at the start to \(r_0 - r_\infty\).
+\emph{Plan.} Sucrose left is proportional to \(\alpha_t - \alpha_\infty\), sucrose at the start to \(\alpha_0 - \alpha_\infty\).
 
-\emph{Solve.} \(r_0 - r_\infty = 24.0 - (-7.5) = 31.5^\circ\); \(r_t - r_\infty = 12.0 + 7.5 = 19.5^\circ\).
+\emph{Solve.} \(\alpha_0 - \alpha_\infty = 24.0 - (-7.5) = 31.5^\circ\); \(\alpha_t - \alpha_\infty = 12.0 + 7.5 = 19.5^\circ\).
 \(k = (2.303/30.0)\log(31.5/19.5) = (2.303/30.0)(0.2083) = 0.0160\ \mathrm{min^{-1}}\);
 \(t_{1/2} = 0.693/0.0160 = 43\ \mathrm{min}\).
 
@@ -1559,11 +1565,11 @@ collision. The steric factor \(P\) is the fraction of collisions with a suitable
 In a gas at \(300\ \mathrm{K}\) and \(1\ \mathrm{bar}\) (\(0.040\ \mathrm{mol\,L^{-1}}\) of molecules), the molecules collide
 with one another about \(1.4\times10^{8}\ \mathrm{mol\,L^{-1}\,s^{-1}}\) times (in moles of collisions). (a) If every
 collision between two molecules destroyed both of them, roughly how long would the gas last? (b) For a reaction with
-\(E_a = 100\ \mathrm{kJ\,mol^{-1}}\) and \(P = 1\), what is the rate of reaction?
+\(E_a = 100\ \mathrm{kJ\,mol^{-1}}\) and \(P = 1\), at what rate are molecules used up at the start?
 
 \emph{What we know.} Collision rate \(Z = 1.4\times10^{8}\ \mathrm{mol\,L^{-1}\,s^{-1}}\); \(c = 0.040\ \mathrm{M}\);
 \(f = e^{-E_a/RT}\).
-\emph{What we want.} A time and a rate.
+\emph{What we want.} A time and a rate of loss of molecules.
 \emph{Plan.} (a) Each collision uses two molecules, so the gas is used at \(2Z\); time \(\approx c/2Z\).
 (b) Rate \(= Z\times f\) in moles of reacting collisions, each using two molecules.
 
@@ -1571,7 +1577,7 @@ collision between two molecules destroyed both of them, roughly how long would t
 (b) \(E_a/RT = 100\,000/(8.314\times300) = 40.1\); \(f = e^{-40.1} = 3.9\times10^{-18}\). Rate of loss of molecules
 \(= 2\times1.4\times10^{8}\times3.9\times10^{-18} = 1.1\times10^{-9}\ \mathrm{mol\,L^{-1}\,s^{-1}}\).
 
-\emph{Check.} At that rate the \(0.040\ \mathrm{M}\) of gas would last about \(0.040/1.1\times10^{-9} = 4\times10^{7}\ \mathrm{s}\),
+\emph{Check.} At that starting rate the \(0.040\ \mathrm{M}\) of gas would last about \(0.040/1.1\times10^{-9} = 4\times10^{7}\ \mathrm{s}\),
 more than a year. The barrier alone turns a reaction that would be over in a fraction of a nanosecond into one that
 takes a year; only about four collisions in \(10^{18}\) succeed.
 \end{exbox}
@@ -1724,8 +1730,9 @@ Catalytic converter & \(\mathrm{2CO + O_2 \rightarrow 2CO_2}\); \(\mathrm{2NO + 
 The \textbf{activity} of a catalyst is its ability to speed a reaction, and it depends above all on how strongly the
 reactants are chemisorbed. Too weak an adsorption and the reactant's bonds are hardly loosened, so little happens; too
 strong and the products cannot leave, so the sites are blocked. The best catalysts bind with intermediate strength. For
-the hydrogenation of alkenes on metals, activity rises from the metals of group 5 to those of group 11, with the
-maximum around groups 7 to 9 (iron, ruthenium, cobalt, rhodium, nickel and platinum near the top); this is why the
+the hydrogenation of alkenes on the metals of groups 5 to 11, activity rises from group 5 to a maximum around groups 7
+to 9 and falls again towards group 11 (NCERT's wording: it ``increases from group 5 to group 11'', with the maximum in
+groups 7--9); the early metals bind hydrogen and the alkene too strongly, copper and silver too weakly. This is why the
 transition metals, with partly filled d orbitals able to form bonds of moderate strength, dominate industrial catalysis.
 The activity of platinum is dramatic: a mixture of hydrogen and oxygen that can stand for years explodes when platinum
 is added, \(\mathrm{2H_2(g) + O_2(g) \xrightarrow{Pt} 2H_2O(l)}\).
@@ -1855,8 +1862,9 @@ barely change the rate; doubling the enzyme doubles it: at saturation the enzyme
 \item \textbf{Specificity}: each enzyme catalyses one reaction or one kind of bond (lock and key); urease hydrolyses urea
   and nothing else.
 \item \textbf{Optimum temperature}: the rate rises with temperature, as Arrhenius predicts, up to about \(298\)--\(310\ \mathrm{K}\);
-  above that the weak forces holding the active site fail (denaturation) and the rate collapses. Enzymes stop working
-  but survive in the cold, which is why food is frozen and not boiled for storage.
+  above that the weak forces holding the active site fail (denaturation) and the rate collapses. Cold slows an enzyme
+  without destroying it: frozen food keeps because its enzymes (and its microbes) work very slowly, and vegetables are
+  often blanched in boiling water before freezing to destroy their enzymes for good.
 \item \textbf{Optimum pH}: the acidic and basic groups of the site must be in the right state of protonation, so each
   enzyme works in a narrow pH range, usually 5 to 7 (pepsin, in the stomach, near pH 2).
 \item \textbf{Activators and inhibitors}: some enzymes need metal ions (\(\mathrm{Na^+}\), \(\mathrm{Mn^{2+}}\), \(\mathrm{Co^{2+}}\),
@@ -2211,7 +2219,7 @@ products.
 \item \(\Delta_\mathrm{r}H = 90 - 60 = +30\ \mathrm{kJ\,mol^{-1}}\), endothermic; new barriers \(65\) (forward) and \(35\) (backward)
 \(\mathrm{kJ\,mol^{-1}}\).
 \item \(e^{(60\,000/8.314)(1/300 - 1/310)} = 2.17\); the collision frequency grows by \(\sqrt{310/300} = 1.017\), under \(2\%\).
-\item Sucrose left \(\propto r_t - r_\infty\): \(20/40 = \tfrac12\) at \(20\ \mathrm{min}\), so \(t_{1/2} = 20\ \mathrm{min}\) and
+\item Sucrose left \(\propto \alpha_t - \alpha_\infty\) (\(\alpha\) the angle of rotation): \(20/40 = \tfrac12\) at \(20\ \mathrm{min}\), so \(t_{1/2} = 20\ \mathrm{min}\) and
 \(k = 0.693/20 = 0.035\ \mathrm{min^{-1}}\).
 \item A disappears with rate \((k_1 + k_2)[\mathrm{A}]\), first order with \(k = 4.0\times10^{-3}\ \mathrm{s^{-1}}\), so \(t_{1/2} =
 0.693/4.0\times10^{-3} = 173\ \mathrm{s}\). At every instant B and C form in the ratio \(k_1 : k_2 = 1 : 3\), so B is \(25\%\) of the

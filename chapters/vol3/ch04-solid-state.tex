@@ -105,8 +105,9 @@ steam & \(0.0831\times373\times1000/1.00 = 3.10\times10^{4}\) & \(5.15\times10^{
 \(s = \sqrt[3]{3.26\times10^{-23}}\ \mathrm{cm} = 3.20\times10^{-8}\ \mathrm{cm} = 320\ \mathrm{pm}\), using
 \(1\ \mathrm{cm} = 10^{10}\ \mathrm{pm}\). The other rows are the same arithmetic.
 \emph{Check.} Ice and water differ by about \(3\%\) in spacing: the molecules are touching in both. In steam
-they are about twelve times farther apart, and the volume is about \(1600\) times larger, the same factor
-\chref{ch:gases} quoted for water and its vapour. A spacing of about \(300\ \mathrm{pm}\) is sensible for a molecule
+they are about twelve times farther apart, and the volume is about \(1700\) times larger (about \(1600\) if the
+liquid is taken at \(373\ \mathrm{K}\), where it is a little less dense: the factor \chref{ch:gases} quoted for water
+and its vapour at the boiling point). A spacing of about \(300\ \mathrm{pm}\) is sensible for a molecule
 whose O--H bond is \(96\ \mathrm{pm}\) long and which is hydrogen bonded to its neighbours.
 \end{exbox}
 
@@ -682,7 +683,7 @@ and only the fourth layer repeats A: ABCABC\ldots, \textbf{cubic close packing} 
 \begin{figure}[htbp]
 \centering
 \tikzfig{solid_stacking}
-\figcaption{fig:solid-stacking}{Stacking close-packed layers, seen from above. (a) Layer B covers only half the hollows of layer A; the others (c) stay open. (b) A third layer directly over A gives ABAB\ldots, hcp. (c) A third layer over the c hollows gives ABCABC\ldots, ccp. Notice that in (c) you can look straight down through the c hollows of the first two layers only after the third layer is added.}
+\figcaption{fig:solid-stacking}{Stacking close-packed layers, seen from above. (a) Layer B covers only half the hollows of layer A; the others (c) stay open. (b) A third layer directly over A gives ABAB\ldots, hcp. (c) A third layer over the c hollows gives ABCABC\ldots, ccp. Notice that in (b) the c hollows are never covered, so in hcp you can look straight down through the stack along them; in (c) the third layer covers them, and ccp has no such open channel.}
 \end{figure}
 
 In both structures each sphere touches six in its own layer, three in the layer above and three in the layer
@@ -824,9 +825,10 @@ all inside the cell: \(8 = 2\times4\).
 \figcaption{fig:solid-fcc-voids}{Where the voids are in the fcc (ccp) cell. (a) Octahedral voids (crimson) at the body centre, inside the octahedron of six face centres drawn, and at the twelve edge centres. (b) Tetrahedral voids (blue) at the centres of the eight small cubes; one tetrahedron of a corner and three face centres is drawn round its void. Notice that the eight tetrahedral voids themselves form a small cube of edge \(a/2\).}
 \end{figure}
 
-The count does not depend on the cubic cell. Every sphere in close packing has three spheres resting on it from above
-and sits on three below, and each of these contacts, together with its neighbours, closes tetrahedra: in all, every
-sphere is a corner of 8 tetrahedral voids and of 6 octahedral voids. A tetrahedral void has 4 corners, so the number
+The count does not depend on the cubic cell; it can be made from any one sphere. Take a corner atom of the fcc cell.
+Eight cells meet at it, and in each it is a corner of the small cube next to it, so it is a corner of 8 tetrahedral
+voids. Six cell edges meet at it, and the centre of each is an octahedral void, so it is a corner of 6 octahedral
+voids. Every sphere is equivalent, so every sphere is a corner of 8 tetrahedral voids and of 6 octahedral voids. A tetrahedral void has 4 corners, so the number
 of tetrahedral voids is \(8N/4 = 2N\); an octahedral void has 6 corners, so the number of octahedral voids is
 \(6N/6 = N\). The same holds in hcp, where the voids sit in columns along \(c\).
 
@@ -964,7 +966,9 @@ next-nearest are the centres of the six neighbouring cells, one edge away.
 
 \emph{Check.} The next shell is only \(286.6/248.2 = 1.155\) times farther than the first, which is why bcc is
 sometimes described as having ``8 + 6'' neighbours; in fcc the next shell, at \(a = \sqrt2\,d\), is \(41\%\) farther.
-A metallic radius of \(124\ \mathrm{pm}\) for iron sits sensibly between those of manganese and cobalt.
+A metallic radius of \(124\ \mathrm{pm}\) is close to the \(126\ \mathrm{pm}\) listed for iron in \chref{ch:dfblock};
+tables of metallic radii refer to twelve neighbours, and with only eight the radius comes out slightly smaller (the
+end of Section~\ref{sec:solid-packing-efficiency} returns to this).
 \end{exbox}
 
 \begin{misconception}
@@ -1266,7 +1270,7 @@ the smallest radius ratio for which the coordination number is stable (Figure~\r
 \begin{figure}[htbp]
 \centering
 \tikzfig{solid_radius_ratio}
-\figcaption{fig:solid-radius-ratio}{The limiting radius ratios, drawn to scale: in each case the cation (blue) just touches every anion, and the anions just touch one another (crimson lines). Notice how the hole between the anions grows from the triangle (a) to the square section of the octahedron (b) to the cube (c), and the cation with it.}
+\figcaption{fig:solid-radius-ratio}{The limiting radius ratios, drawn to scale: in each case the cation (blue) just touches every anion, and the anions just touch one another (crimson lines; in (c) the dashed long sides are face diagonals, along which the anions do not touch). Notice how the hole between the anions grows from the triangle (a) to the square section of the octahedron (b) to the cube (c), and the cation with it.}
 \end{figure}
 
 \begin{derivbox}{The limiting radius ratios}
@@ -1563,8 +1567,8 @@ shared, so \(1\times8 = 2\times4\).)
 
 \section{Imperfections in Solids}\label{sec:solid-part-defects}
 
-A crystal grown slowly from solution looks perfect, but even the best crystals have about one site in a million
-wrong at room temperature, and far more near the melting point. These faults are not mere blemishes. They let ions
+A crystal grown slowly from solution looks perfect, but even the best crystals have some sites wrong at room
+temperature (most of them frozen in from when the crystal was hot), and far more near the melting point. These faults are not mere blemishes. They let ions
 move through a solid (the electrolyte of a solid-oxide fuel cell works this way), give gemstones and salts their
 colours, and make semiconductors work. A fault confined to one site or a few is a \textbf{point defect}; a fault
 along a line or a plane of atoms (a dislocation, or a grain boundary) is a line or plane defect and is not treated
@@ -1739,7 +1743,8 @@ electrons: they are \(n\)-type semiconductors.
 Iron(II) oxide is never exactly FeO: its composition lies between about \(\mathrm{Fe_{0.93}O}\) and
 \(\mathrm{Fe_{0.96}O}\). Some \(\mathrm{Fe^{2+}}\) sites are empty, and the missing positive charge is made up by
 converting some other \(\mathrm{Fe^{2+}}\) ions to \(\mathrm{Fe^{3+}}\): for every vacancy, two \(\mathrm{Fe^{2+}}\)
-become \(\mathrm{Fe^{3+}}\). NiO, FeS and CuO behave similarly. Electrons can hop from \(\mathrm{Fe^{2+}}\) to
+become \(\mathrm{Fe^{3+}}\). NiO and FeS behave similarly, and so does \(\mathrm{Cu_2O}\), where some
+\(\mathrm{Cu^+}\) become \(\mathrm{Cu^{2+}}\). Electrons can hop from \(\mathrm{Fe^{2+}}\) to
 neighbouring \(\mathrm{Fe^{3+}}\), so these solids are semiconductors too (\(p\)-type).
 
 \begin{exbox}{How much iron is iron(III) in \texorpdfstring{$\mathrm{Fe_{0.93}O}$}{Fe0.93O}?}\label{ex:solid-feo}
