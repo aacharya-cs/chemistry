@@ -1,0 +1,46 @@
+% fig:pbc-diborane: (a) geometry of B2H6 with bond lengths and bridge angle; (b) one 3c-2e B-H-B bond from two sp3 hybrids and H 1s
+\begin{tikzpicture}[font=\footnotesize]
+% ---------- (a) geometry ----------
+\coordinate (B1) at (-0.9,0); \coordinate (B2) at (0.9,0);
+\coordinate (Hu) at (0,1.02); \coordinate (Hd) at (0,-1.02);
+\coordinate (T1) at (-1.8,0.78); \coordinate (T2) at (-1.8,-0.78);
+\coordinate (T3) at (1.8,0.78); \coordinate (T4) at (1.8,-0.78);
+\draw[line width=0.75pt,cCrim,shorten <=5pt,shorten >=5pt] (B1)--(Hu);
+\draw[line width=0.75pt,cCrim,shorten <=5pt,shorten >=5pt] (B2)--(Hu);
+\draw[line width=0.75pt,cCrim,shorten <=5pt,shorten >=5pt] (B1)--(Hd);
+\draw[line width=0.75pt,cCrim,shorten <=5pt,shorten >=5pt] (B2)--(Hd);
+% terminal: wedge towards viewer (upper), dashes away (lower)
+\fill[cInk] ($(B1)!0.16!(T1)$) -- ($(T1)!0.2!(B1)+(0.05,0.07)$) -- ($(T1)!0.2!(B1)+(-0.05,-0.07)$) -- cycle;
+\fill[cInk] ($(B2)!0.16!(T3)$) -- ($(T3)!0.2!(B2)+(0.05,-0.07)$) -- ($(T3)!0.2!(B2)+(-0.05,0.07)$) -- cycle;
+\draw[line width=0.75pt,cInk,dash pattern=on 1.5pt off 1.2pt,shorten <=5pt,shorten >=6pt] (B1)--(T2);
+\draw[line width=0.75pt,cInk,dash pattern=on 1.5pt off 1.2pt,shorten <=5pt,shorten >=6pt] (B2)--(T4);
+\foreach \p in {B1,B2} \node[fill=white,inner sep=1.2pt,font=\small] at (\p) {B};
+\foreach \p in {Hu,Hd} \node[fill=white,inner sep=1pt,font=\small,text=cCrim] at (\p) {H};
+\foreach \p in {T1,T2,T3,T4} \node[fill=white,inner sep=1pt,font=\small] at (\p) {H};
+% bridge angle at B1
+\draw[angle arc,cSteel] ($(B1)+(48.6:0.42)$) arc[start angle=48.6,end angle=-48.6,radius=0.42];
+\node[text=cSteel,font=\scriptsize] at (-0.25,0) {$97^\circ$};
+% labels
+\draw[leader] (0.47,0.5)--(1.0,1.45) node[above,text=cCrim] {133 pm};
+\draw[leader] (-1.42,0.42)--(-2.2,1.35) node[above] {119 pm};
+\node[text=cSteel,align=center] at (0,-1.75) {terminal H--B--H $120^\circ$, in the plane\\at right angles to the page};
+\node[font=\small] at (0,2.05) {(a)};
+% ---------- (b) one bridge, orbital picture ----------
+\begin{scope}[xshift=4.9cm]
+\coordinate (b1) at (-1.25,-0.45); \coordinate (b2) at (1.25,-0.45); \coordinate (h) at (0,0.65);
+% bonding MO envelope (one pair over three centres)
+\path[fill=cAcc!12,draw=cAcc,thin line,dash pattern=on 3pt off 1.5pt]
+  (-1.75,-0.62) .. controls (-1.3,0.45) and (-0.55,1.35) .. (0,1.3) .. controls (0.55,1.35) and (1.3,0.45) .. (1.75,-0.62)
+  .. controls (0.9,-0.05) and (-0.9,-0.05) .. cycle;
+% sp3 hybrid lobes from each B pointing at H
+\fill[cPrim!35,draw=cPrim,thin line,rotate around={41.3:(b1)}] ($(b1)+(0.62,0)$) ellipse[x radius=0.62,y radius=0.26];
+\fill[cPrim!35,draw=cPrim,thin line,rotate around={138.7:(b2)}] ($(b2)+(0.62,0)$) ellipse[x radius=0.62,y radius=0.26];
+\fill[cCrim!30,draw=cCrim,thin line] (h) circle[radius=0.3];
+\node[font=\small,circle,fill=white,inner sep=0.5pt] at (b1) {B}; \node[font=\small,circle,fill=white,inner sep=0.5pt] at (b2) {B}; \node[font=\small] at (h) {H};
+\node[text=cPrim,anchor=north] at (-1.25,-0.68) {sp$^3$ on B};
+\node[text=cPrim,anchor=north] at (1.25,-0.68) {sp$^3$ on B};
+\draw[leader] (0.25,0.85)--(0.9,1.55) node[above right,text=cCrim,xshift=-6pt] {$1s$ on H};
+\node[text=cAcc,align=center] at (0,-1.55) {one electron pair fills the bonding\\orbital spread over B, H and B};
+\node[font=\small] at (0,2.05) {(b)};
+\end{scope}
+\end{tikzpicture}

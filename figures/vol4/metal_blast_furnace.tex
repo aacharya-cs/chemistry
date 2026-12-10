@@ -1,0 +1,54 @@
+% fig:metal-blast-furnace: blast furnace for iron, with temperatures (left) and the main reactions of each zone (right); cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+% furnace body with temperature shading
+\shade[top color=cAmber!25,bottom color=cCrim!45] (-1,9)--(-2,3.2)--(-1.5,1.6)--(-1.5,0)--(1.5,0)--(1.5,1.6)--(2,3.2)--(1,9)--cycle;
+% molten layers
+\fill[cSteel!70] (-1.5,0) rectangle (1.5,0.45);
+\fill[cAmber!85!cInk] (-1.5,0.45) rectangle (1.5,0.85);
+\node[text=white] at (0,0.22){molten iron};
+\node at (0,0.65){slag};
+% outline (refractory lining)
+\draw[cInk,line width=1.6pt] (-1,9)--(-2,3.2)--(-1.5,1.6)--(-1.5,0)--(1.5,0)--(1.5,1.6)--(2,3.2)--(1,9);
+% charge pieces
+\foreach \x/\y in {-0.5/8.4,0.3/8.0,-0.1/7.4,0.6/6.8,-0.8/6.5,0.1/6.0,-0.4/5.4,0.9/5.1,-1.1/4.6,0.4/4.3,-0.2/3.7,1.2/3.6,-1.3/3.3,0.6/2.9,-0.6/2.6}
+  {\fill[cInk!65] (\x,\y) circle (0.09);}
+% charging hopper
+\draw[cInk,line width=1pt] (-0.7,9.9)--(-0.25,9.3)--(0.25,9.3)--(0.7,9.9);
+\draw[->,thick,cInk] (0,10.6)--(0,9.95);
+\node[anchor=south,align=center] at (0,10.6){ore, coke, limestone};
+% waste gas outlets
+\draw[cInk,line width=1pt] (-1,8.7)--(-1.8,8.7) (1,8.7)--(1.8,8.7);
+\draw[->,thick,cGrey] (-1.8,8.95)--(-2.4,8.95);
+\node[anchor=east,align=right,text=cSteel] at (-2.4,9.25){waste gases\\(CO, CO\(_2\), N\(_2\))};
+% tuyeres and hot air
+\draw[->,very thick,cAcc] (-3.0,1.75)--(-1.6,1.75);
+\draw[->,very thick,cAcc] (2.65,1.75)--(1.6,1.75);
+\node[anchor=south,text=cAcc] at (-2.5,1.8){hot air};
+% taps
+\draw[->,thick,cInk] (1.5,0.65)--(2.3,0.65) node[right]{slag out};
+\draw[->,thick,cInk] (-1.5,0.22)--(-2.3,0.22) node[left]{iron out};
+% temperature scale on the left
+\foreach \y/\t in {8.3/{about 500 K},6.0/{900 K},3.9/{1500 K},2.6/{1800 K}}
+  {\draw[cSteel,thin] (-2.75,\y)--(-2.55,\y); \node[anchor=east,text=cSteel] at (-2.8,\y){\t};}
+\node[anchor=east,text=cSteel] at (-2.8,1.15){about 2200 K at the tuyeres};
+\draw[cSteel,thin] (-2.65,8.5)--(-2.65,2.4);
+% reactions on the right
+\begin{scope}[every node/.style={anchor=west,align=left}]
+\draw[leader,cSteel] (1.0,7.6)--(2.9,7.6);
+\node at (3.0,7.6){\textbf{500--800 K}: reduction by CO\\
+$\mathrm{3Fe_2O_3 + CO \to 2Fe_3O_4 + CO_2}$\\
+$\mathrm{Fe_3O_4 + 4CO \to 3Fe + 4CO_2}$\\
+$\mathrm{Fe_2O_3 + CO \to 2FeO + CO_2}$};
+\draw[leader,cSteel] (1.6,5.0)--(2.9,5.0);
+\node at (3.0,5.0){\textbf{900--1500 K}\\
+$\mathrm{C + CO_2 \to 2CO}$\\
+$\mathrm{FeO + CO \to Fe + CO_2}$\\
+$\mathrm{CaCO_3 \to CaO + CO_2}$};
+\draw[leader,cSteel] (1.95,3.0)--(2.9,3.0);
+\node at (3.0,3.0){\textbf{about 1800 K}: slag forms, iron melts\\
+$\mathrm{CaO + SiO_2 \to CaSiO_3}$};
+\draw[leader,cSteel] (1.5,1.45)--(2.9,1.45);
+\node at (3.0,1.45){\textbf{about 2200 K}: coke burns\\
+$\mathrm{C + O_2 \to CO_2}$, then $\mathrm{CO_2 + C \to 2CO}$};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,15 @@
+% fig:dfblk-permanganate-media: products of permanganate reduction in strongly alkaline, neutral and acid solution
+\begin{tikzpicture}[box/.style={draw=cInk,thin line,rounded corners=2pt,minimum width=3.4cm,minimum height=1.25cm,align=center,font=\small},
+  capt/.style={font=\footnotesize,align=center,anchor=north}]
+\node[box,fill=cPlum!25] (p) at (0,0) {$\mathrm{MnO_4^-}$, $+7$\\purple, $d^0$};
+\node[box,fill=cFor!22] (m) at (-4.6,-2.6) {$\mathrm{MnO_4^{2-}}$, $+6$\\green, $d^1$};
+\node[box,fill=cAmber!35] (o) at (0,-2.6) {$\mathrm{MnO_2}$, $+4$\\brown solid, $d^3$};
+\node[box,fill=cCrim!10] (c) at (4.6,-2.6) {$\mathrm{Mn^{2+}}$, $+2$\\almost colourless, $d^5$};
+\draw[thin line,-bookhead] (p.south west) -- (m.north);
+\draw[thin line,-bookhead] (p.south) -- (o.north);
+\draw[thin line,-bookhead] (p.south east) -- (c.north);
+\node[capt] at ([yshift=-3pt]m.south) {\textbf{strongly alkaline}\\gains $1\,e^-$, n-factor 1\\$E^\circ = +0.56$ V};
+\node[capt] at ([yshift=-3pt]o.south) {\textbf{neutral or faintly alkaline}\\gains $3\,e^-$, n-factor 3\\$E^\circ = +0.59$ V};
+\node[capt] at ([yshift=-3pt]c.south) {\textbf{acid}\\gains $5\,e^-$, n-factor 5\\$E^\circ = +1.51$ V};
+\node[font=\footnotesize,text=cSteel,align=center] at (0,-5.25) {the more $\mathrm{H^+}$ there is to take the oxide ions away as water, the further the reduction goes};
+\end{tikzpicture}

@@ -1,0 +1,61 @@
+% fig:phx-interhalogen-shapes: VSEPR shapes of ICl (linear), ClF3 (T-shaped, AX3E2), BrF5 (square pyramidal, AX5E), IF7 (pentagonal bipyramidal, AX7), I3- (linear, AX2E3), ICl4- (square planar, AX4E2); lone pairs as shaded lobes; \figinput (macros with parameters)
+\begin{tikzpicture}[font=\scriptsize]
+\def\wedgebond#1#2{\fill[cInk] (#1) -- ($(#2)!2.4pt!90:(#1)$) -- ($(#2)!2.4pt!-90:(#1)$) -- cycle;}
+\def\hashbond#1#2{\draw[cInk,line width=0.9pt,dash pattern=on 1.6pt off 1.4pt] (#1) -- (#2);}
+\def\plainbond#1#2{\draw[cInk,line width=0.9pt] (#1) -- (#2);}
+\def\lobe#1{\begin{scope}[rotate=#1-90]
+  \fill[cAmber!45,draw=cAcc!80,line width=0.4pt] (0,0.5) ellipse[x radius=0.2,y radius=0.34];
+  \fill[cAcc] (-0.065,0.58) circle(1.2pt); \fill[cAcc] (0.065,0.58) circle(1.2pt);\end{scope}}
+\def\atom#1#2#3{\node[circle,fill=#3,inner sep=0.8pt,minimum size=12pt] at (#1) {#2};}
+\def\names#1#2#3{\node[font=\footnotesize] at (0,-1.5){#1}; \node at (0,-1.88){#2};\node at (0,-2.22){#3};}
+% ---------- ICl
+\begin{scope}
+\coordinate (a) at (-0.6,0);\coordinate (b) at (0.6,0);
+\plainbond{a}{b}
+\atom{a}{I}{cPlum!30}\atom{b}{Cl}{cFor!35}
+\names{ICl (XX$'$)}{diatomic}{linear}
+\end{scope}
+% ---------- ClF3
+\begin{scope}[xshift=4.2cm]
+\lobe{26}\lobe{-40}
+\coordinate (u) at (0,1.05);\coordinate (d) at (0,-1.05);\coordinate (l) at (-0.95,-0.12);
+\plainbond{0,0}{u}\plainbond{0,0}{d}\plainbond{0,0}{l}
+\atom{0,0}{Cl}{cFor!45}\atom{u}{F}{cFor!18}\atom{d}{F}{cFor!18}\atom{l}{F}{cFor!18}
+\names{ClF$_3$ (XX$'_3$)}{AX$_3$E$_2$, sp$^3$d}{T-shaped}
+\end{scope}
+% ---------- BrF5
+\begin{scope}[xshift=8.4cm]
+\lobe{270}
+\coordinate (u) at (0,1.05);\coordinate (l) at (-0.95,0);\coordinate (r) at (0.95,0);\coordinate (w) at (-0.58,-0.4);\coordinate (h) at (0.58,0.4);
+\hashbond{0,0}{h}\plainbond{0,0}{u}\plainbond{0,0}{l}\plainbond{0,0}{r}\wedgebond{0,0}{w}
+\atom{0,0}{Br}{cCrim!40}\atom{u}{F}{cFor!18}\atom{l}{F}{cFor!18}\atom{r}{F}{cFor!18}\atom{w}{F}{cFor!18}\atom{h}{F}{cFor!18}
+\names{BrF$_5$, IF$_5$ (XX$'_5$)}{AX$_5$E, sp$^3$d$^2$}{square pyramidal}
+\end{scope}
+% ---------- IF7
+\begin{scope}[yshift=-4.3cm]
+\coordinate (u) at (0,1.1);\coordinate (d) at (0,-1.1);
+\coordinate (e1) at (-72:1.1 and 0.42);\coordinate (e2) at (0:1.1 and 0.42);\coordinate (e3) at (72:1.1 and 0.42);
+\coordinate (e4) at (144:1.1 and 0.42);\coordinate (e5) at (216:1.1 and 0.42);
+\hashbond{0,0}{e3}\hashbond{0,0}{e4}
+\plainbond{0,0}{u}\plainbond{0,0}{d}\plainbond{0,0}{e2}\wedgebond{0,0}{e5}\wedgebond{0,0}{e1}
+\draw[cGrey,line width=0.4pt,dash pattern=on 1.5pt off 1.5pt] (e1)--(e2)--(e3)--(e4)--(e5)--cycle;
+\atom{0,0}{I}{cPlum!30}\atom{u}{F}{cFor!18}\atom{d}{F}{cFor!18}\atom{e1}{F}{cFor!18}\atom{e2}{F}{cFor!18}\atom{e3}{F}{cFor!18}\atom{e4}{F}{cFor!18}\atom{e5}{F}{cFor!18}
+\names{IF$_7$ (XX$'_7$)}{AX$_7$, sp$^3$d$^3$}{pentagonal bipyramidal}
+\end{scope}
+% ---------- I3-
+\begin{scope}[yshift=-4.3cm,xshift=4.2cm]
+\lobe{26}\lobe{-40}\lobe{187}
+\coordinate (u) at (0,1.05);\coordinate (d) at (0,-1.05);
+\plainbond{0,0}{u}\plainbond{0,0}{d}
+\atom{0,0}{I}{cPlum!30}\atom{u}{I}{cPlum!15}\atom{d}{I}{cPlum!15}
+\names{I$_3^-$ (polyhalide)}{AX$_2$E$_3$, sp$^3$d}{linear}
+\end{scope}
+% ---------- ICl4-
+\begin{scope}[yshift=-4.3cm,xshift=8.4cm]
+\lobe{90}\lobe{270}
+\coordinate (l) at (-0.95,0);\coordinate (r) at (0.95,0);\coordinate (w) at (-0.58,-0.4);\coordinate (h) at (0.58,0.4);
+\hashbond{0,0}{h}\plainbond{0,0}{l}\plainbond{0,0}{r}\wedgebond{0,0}{w}
+\atom{0,0}{I}{cPlum!30}\atom{l}{Cl}{cFor!35}\atom{r}{Cl}{cFor!35}\atom{w}{Cl}{cFor!35}\atom{h}{Cl}{cFor!35}
+\names{ICl$_4^-$ (polyhalide)}{AX$_4$E$_2$, sp$^3$d$^2$}{square planar}
+\end{scope}
+\end{tikzpicture}

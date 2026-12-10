@@ -1,0 +1,17 @@
+% fig:dfblk-lanthanoid-radii: radii of Ln3+ ions (NCERT, Lu from standard tables) and Y3+ for comparison
+\begin{tikzpicture}
+\begin{axis}[bookplot, width=11.5cm, height=6.8cm,
+  xmin=56.4, xmax=71.6, ymin=82, ymax=109,
+  xtick={57,...,71}, xticklabels={La,Ce,Pr,Nd,Pm,Sm,Eu,Gd,Tb,Dy,Ho,Er,Tm,Yb,Lu},
+  ytick={85,90,95,100,105},
+  axis x line=bottom, axis y line=left,
+  axis line style={line width=0.7pt,draw=cInk,-},
+  ylabel={radius of Ln$^{3+}$ / pm},
+  ylabel style={at={(axis description cs:-0.08,0.5)},anchor=south}]
+\addplot[cPlum, mark=*, mark size=1.8pt] coordinates
+ {(57,106)(58,103)(59,101)(60,99)(61,98)(62,96)(63,95)(64,94)(65,92)(66,91)(67,89)(68,88)(69,87)(70,86)(71,85)};
+\draw[guide] (axis cs:56.4,90) -- (axis cs:71.6,90);
+\node[font=\footnotesize, text=cSteel, anchor=south west] at (axis cs:56.6,90.2) {Y$^{3+}$, about 90 pm};
+\node[font=\footnotesize, anchor=south west, align=left] at (axis cs:63.3,99.5) {21 pm in fourteen steps:\\each $4f$ electron shields\\the extra proton poorly};
+\end{axis}
+\end{tikzpicture}

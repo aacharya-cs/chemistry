@@ -1,0 +1,68 @@
+% fig:coord-optical: optical isomers of chelate complexes, drawn in 3D with mirror planes (dashed).
+% Top: the two enantiomers of [Co(en)3]3+ (each en a blue arc joining two cis N donors).
+% Bottom: the two enantiomers of cis-[CoCl2(en)2]+ and, right, trans-[CoCl2(en)2]+, which has a
+% mirror plane of its own and is therefore achiral. \figinput (macros with # parameters).
+\begin{tikzpicture}[font=\small,x={(1cm,0cm)},y={(0cm,1cm)},z={(-0.5cm,-0.42cm)},
+  lig/.style={inner sep=0.8pt,fill=white},met/.style={inner sep=1pt,fill=white,font=\small\bfseries},
+  edge/.style={cGrey!80,hair line},bond/.style={cInk,line width=0.9pt},
+  chel/.style={cPrim,line width=1.6pt}]
+% skeleton: #1 shift, #2 xscale (1 or -1)
+\def\skel#1#2{%
+ \begin{scope}[shift={#1},xscale=#2]
+ \coordinate (O) at (0,0,0);
+ \coordinate (T) at (0,1.3,0); \coordinate (Bo) at (0,-1.3,0);
+ \coordinate (R) at (1.3,0,0); \coordinate (L) at (-1.3,0,0);
+ \coordinate (F) at (0,0,1.45); \coordinate (K) at (0,0,-1.45);
+ \draw[edge] (R)--(K)--(L)--(F)--cycle;
+ \foreach \P in {R,K,L,F}{\draw[edge] (T)--(\P) (Bo)--(\P);}
+ \foreach \P in {T,Bo,R,L}{\draw[bond] (O)--(\P);}
+ \draw[bond,dash pattern=on 1.6pt off 1.2pt] (O)--(K);
+ \fill[cInk] (O)--($(F)!0.07cm!90:(O)$)--($(F)!0.07cm!-90:(O)$)--cycle;
+ \end{scope}}
+% chelate arc between two vertices (in the current skeleton's frame)
+\def\en#1#2#3{\coordinate (m) at ($(#1)!0.5!(#2)$); \draw[chel] (#1) .. controls ($(O)!#3!(m)$) .. (#2);}
+\def\Nd#1{\node[lig] at (#1){N};}
+\def\Cl#1{\node[lig,text=cCrim] at (#1){Cl};}
+% ---------------- row 1: [Co(en)3]3+
+\skel{(0,0)}{1}
+\begin{scope}[shift={(0,0)}]\coordinate (O) at (0,0,0);
+ \coordinate (T) at (0,1.3,0); \coordinate (Bo) at (0,-1.3,0); \coordinate (R) at (1.3,0,0);
+ \coordinate (L) at (-1.3,0,0); \coordinate (F) at (0,0,1.45); \coordinate (K) at (0,0,-1.45);
+ \en{T}{R}{1.8}\en{Bo}{K}{2.6}\en{L}{F}{1.8}\foreach \P in {T,Bo,R,L,F,K}{\Nd{\P}}\node[met] at (O){Co};
+\end{scope}
+\draw[cSteel,dash pattern=on 4pt off 2pt,thin line] (2.6,-1.9)--(2.6,1.9) node[above,text=cSteel,font=\footnotesize]{mirror};
+\skel{(5.2,0)}{-1}
+\begin{scope}[shift={(5.2,0)},xscale=-1]\coordinate (O) at (0,0,0);
+ \coordinate (T) at (0,1.3,0); \coordinate (Bo) at (0,-1.3,0); \coordinate (R) at (1.3,0,0);
+ \coordinate (L) at (-1.3,0,0); \coordinate (F) at (0,0,1.45); \coordinate (K) at (0,0,-1.45);
+ \en{T}{R}{1.8}\en{Bo}{K}{2.6}\en{L}{F}{1.8}\foreach \P in {T,Bo,R,L,F,K}{\Nd{\P}}\node[met] at (O){Co};
+\end{scope}
+\node[align=left,anchor=west] at (7.3,0){$\mathrm{[Co(en)_3]^{3+}}$: two enantiomers.\\[2pt]
+  Each is the mirror image of the\\other, and no rotation brings\\one onto the other.\\[4pt]
+  \textcolor{cPrim}{\rule[0.5ex]{6mm}{1.6pt}}\ en, $\mathrm{H_2NCH_2CH_2NH_2}$,\\
+  \phantom{\rule{6mm}{1pt}}\ spanning two \textit{cis} positions};
+% ---------------- row 2: cis-[CoCl2(en)2]+ pair and trans
+\begin{scope}[yshift=-4.6cm]
+\skel{(0,0)}{1}
+\begin{scope}\coordinate (O) at (0,0,0);
+ \coordinate (T) at (0,1.3,0); \coordinate (Bo) at (0,-1.3,0); \coordinate (R) at (1.3,0,0);
+ \coordinate (L) at (-1.3,0,0); \coordinate (F) at (0,0,1.45); \coordinate (K) at (0,0,-1.45);
+ \en{Bo}{K}{2.6}\en{L}{F}{1.8}\Cl{T}\Cl{R}\foreach \P in {Bo,K,L,F}{\Nd{\P}}\node[met] at (O){Co};
+\end{scope}
+\draw[cSteel,dash pattern=on 4pt off 2pt,thin line] (2.6,-1.9)--(2.6,1.9) node[above,text=cSteel,font=\footnotesize]{mirror};
+\skel{(5.2,0)}{-1}
+\begin{scope}[shift={(5.2,0)},xscale=-1]\coordinate (O) at (0,0,0);
+ \coordinate (T) at (0,1.3,0); \coordinate (Bo) at (0,-1.3,0); \coordinate (R) at (1.3,0,0);
+ \coordinate (L) at (-1.3,0,0); \coordinate (F) at (0,0,1.45); \coordinate (K) at (0,0,-1.45);
+ \en{Bo}{K}{2.6}\en{L}{F}{1.8}\Cl{T}\Cl{R}\foreach \P in {Bo,K,L,F}{\Nd{\P}}\node[met] at (O){Co};
+\end{scope}
+\node at (2.6,-2.45){\textit{cis}-$\mathrm{[CoCl_2(en)_2]^+}$: a pair of enantiomers (chiral)};
+\skel{(10.9,0)}{1}
+\begin{scope}[shift={(10.9,0)}]\coordinate (O) at (0,0,0);
+ \coordinate (T) at (0,1.3,0); \coordinate (Bo) at (0,-1.3,0); \coordinate (R) at (1.3,0,0);
+ \coordinate (L) at (-1.3,0,0); \coordinate (F) at (0,0,1.45); \coordinate (K) at (0,0,-1.45);
+ \en{L}{F}{1.8}\en{R}{K}{1.8}\Cl{T}\Cl{Bo}\foreach \P in {L,F,R,K}{\Nd{\P}}\node[met] at (O){Co};
+\end{scope}
+\node[align=center] at (10.9,-2.6){\textit{trans}-$\mathrm{[CoCl_2(en)_2]^+}$: the plane of\\the four N is a mirror plane (achiral)};
+\end{scope}
+\end{tikzpicture}

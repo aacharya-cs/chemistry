@@ -1,0 +1,18 @@
+% fig:sblk-carbonates: decomposition temperature T = dH/dS of the group 2 carbonates (ex:sblk-carbonate-stability)
+\begin{tikzpicture}
+\begin{axis}[width=10cm, height=6.4cm, ybar, bar width=26pt,
+  ymin=0, ymax=1900, ytick={0,400,800,1200,1600},
+  symbolic x coords={Mg,Ca,Sr,Ba}, xtick=data,
+  xticklabels={{$\mathrm{MgCO_3}$\\[-1pt]{\scriptsize $\mathrm{Mg^{2+}}$ 65 pm}},{$\mathrm{CaCO_3}$\\[-1pt]{\scriptsize $\mathrm{Ca^{2+}}$ 99 pm}},{$\mathrm{SrCO_3}$\\[-1pt]{\scriptsize $\mathrm{Sr^{2+}}$ 113 pm}},{$\mathrm{BaCO_3}$\\[-1pt]{\scriptsize $\mathrm{Ba^{2+}}$ 135 pm}}},
+  xticklabel style={align=center, font=\footnotesize},
+  ylabel={$T = \Delta H/\Delta S$ / K},
+  /pgf/number format/1000 sep={},
+  enlarge x limits=0.18,
+  nodes near coords, every node near coord/.append style={font=\scriptsize, yshift=1pt}]
+\addplot[fill=cAcc!40, draw=cAcc] coordinates {(Mg,575)(Ca,1106)(Sr,1372)(Ba,1563)};
+\node[font=\scriptsize, align=center] at (axis cs:Mg,287) {$\Delta H$\\$+101$};
+\node[font=\scriptsize, align=center] at (axis cs:Ca,553) {$\Delta H$\\$+178$};
+\node[font=\scriptsize, align=center] at (axis cs:Sr,686) {$\Delta H$\\$+235$};
+\node[font=\scriptsize, align=center] at (axis cs:Ba,781) {$\Delta H$\\$+272$};
+\end{axis}
+\end{tikzpicture}

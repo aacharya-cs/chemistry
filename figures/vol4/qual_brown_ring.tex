@@ -1,0 +1,31 @@
+% fig:qual-brown-ring: the brown ring test for nitrate, a test tube with two layers; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  lab/.style={font=\small,align=left,anchor=west,inner sep=1pt},
+  lead/.style={draw=cSteel,line width=0.5pt}]
+% liquids (drawn first, clipped to the tube interior)
+\begin{scope}
+\clip (-0.6,5.0) -- (-0.6,0.6) arc[start angle=180,end angle=360,radius=0.6] -- (0.6,5.0) -- cycle;
+\fill[cGrey!35] (-0.7,-0.1) rectangle (0.7,1.75);            % concentrated H2SO4 (lower layer)
+\fill[cAmber!95!black!70] (-0.7,1.75) rectangle (0.7,2.15);  % brown ring
+\fill[cFor!12] (-0.7,2.15) rectangle (0.7,3.9);              % aqueous FeSO4 + nitrate
+\end{scope}
+% tube outline
+\draw[cInk,line width=1pt] (-0.6,5.0) -- (-0.6,0.6) arc[start angle=180,end angle=360,radius=0.6] -- (0.6,5.0);
+\draw[cInk,line width=0.8pt] (-0.72,5.0) -- (-0.6,5.0) (0.6,5.0) -- (0.72,5.0);
+% meniscus line
+\draw[cFor!60!black,line width=0.5pt] (-0.6,3.9) -- (0.6,3.9);
+% dropper pouring acid down the side
+\draw[cInk,line width=0.8pt,fill=white] (-1.55,6.35) -- (-1.25,6.35) -- (-0.62,5.15) -- (-0.74,5.05) -- cycle;
+\fill[cGrey!60] (-1.62,6.35) rectangle (-1.18,6.95);
+\draw[cInk,line width=0.6pt] (-1.62,6.35) rectangle (-1.18,6.95);
+\draw[-{Stealth[length=2mm]},cSteel,line width=0.7pt] (-0.52,4.85) .. controls (-0.5,3.6) .. (-0.45,2.0);
+% labels
+\draw[lead] (0.6,3.1) -- (1.2,3.1);
+\node[lab] at (1.25,3.1) {aqueous layer: nitrate solution\\with fresh iron(II) sulphate};
+\draw[lead] (0.6,1.95) -- (1.2,1.95);
+\node[lab,text=cAmber!70!black] at (1.25,1.95) {\textbf{brown ring} of [Fe(H\(_2\)O)\(_5\)(NO)]\(^{2+}\)\\at the junction};
+\draw[lead] (0.6,0.9) -- (1.2,0.9);
+\node[lab] at (1.25,0.9) {concentrated H\(_2\)SO\(_4\): denser,\\forms the lower layer};
+\node[lab,anchor=east,align=right] at (-1.7,6.65) {conc.\ H\(_2\)SO\(_4\) poured\\slowly down the side};
+\node[font=\footnotesize\itshape,text=cSteel,align=left,anchor=west] at (1.25,4.6) {do not shake or warm:\\the NO complex decomposes};
+\end{tikzpicture}

@@ -1,0 +1,62 @@
+% fig:phx-chlorine-prep: lab preparation of Cl2 from MnO2 + conc HCl; water wash (HCl), conc H2SO4 (dry), collection by upward displacement of air; cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize]
+\tikzset{glass/.style={draw=cSteel,line width=0.8pt},tube/.style={draw=cSteel,line width=1.6pt},
+  gas/.style={fill=yellow!55!green!35}}
+% ---------- flask (centre 0,0, radius 0.9)
+\begin{scope}
+\clip (0,0) circle (0.9);
+\fill[gas] (-1,-1) rectangle (1,1);
+\fill[cGrey!45] (-1,-1) rectangle (1,-0.35);
+\foreach \x/\y in {-0.4/-0.6,-0.1/-0.75,0.25/-0.55,0.45/-0.75,-0.6/-0.45,0.1/-0.45}{\fill[cInk] (\x,\y) circle (1.4pt);}
+\end{scope}
+\draw[glass] (-0.22,0.87) arc (104:436:0.9);
+\draw[glass] (-0.22,0.87) -- (-0.22,1.7) (0.22,0.87) -- (0.22,1.7);
+\draw[glass,fill=cGrey!25] (-0.3,1.7) rectangle (0.3,1.9); % stopper
+% thistle funnel
+\draw[glass] (-0.08,1.9) -- (-0.08,-0.5) (0.0,1.9) -- (0.0,-0.5);
+\draw[glass] (-0.08,1.9) -- (-0.08,2.25) (0.0,1.9) -- (0.0,2.25);
+\draw[glass] (-0.08,2.25) .. controls (-0.35,2.35) and (-0.4,2.7) .. (-0.3,2.85) (0.0,2.25) .. controls (0.27,2.35) and (0.32,2.7) .. (0.22,2.85);
+\draw[glass] (-0.3,2.85) -- (0.22,2.85);
+% delivery tube from flask
+\draw[tube] (0.17,1.9) -- (0.17,2.08) -- (2.6,2.08) -- (2.6,0.7);
+% flame
+\fill[cAcc!80] (0,-1.55) .. controls (-0.25,-1.25) and (-0.1,-1.15) .. (0,-0.98) .. controls (0.1,-1.15) and (0.25,-1.25) .. (0,-1.55);
+\fill[cAmber!60] (0,-1.5) .. controls (-0.12,-1.32) and (-0.05,-1.25) .. (0,-1.15) .. controls (0.05,-1.25) and (0.12,-1.32) .. (0,-1.5);
+\draw[glass] (-0.2,-1.55) rectangle (0.2,-2.0);
+\draw[thin line,cInk] (-1.0,-0.95) -- (1.0,-0.95); % gauze
+% labels for flask
+\draw[leader] (-0.45,-0.6) -- (-1.5,-0.3) node[left,align=right]{MnO$_2$ and\\conc.\ HCl};
+\draw[leader] (-0.3,2.75) -- (-1.2,2.75) node[left]{thistle funnel};
+\node[below] at (0,-2.0) {heat};
+% ---------- wash bottle 1 (water), centre x=2.8
+\begin{scope}[xshift=2.8cm]
+\fill[cPrim!15] (-0.45,-1.4) rectangle (0.45,-0.2);
+\draw[glass] (-0.45,0.5) -- (-0.45,-1.4) -- (0.45,-1.4) -- (0.45,0.5);
+\draw[glass,fill=cGrey!25] (-0.5,0.5) rectangle (0.5,0.7);
+\draw[tube] (-0.2,0.7) -- (-0.2,-1.15);
+\draw[tube] (0.2,0.0) -- (0.2,2.45) -- (2.0,2.45) -- (2.0,0.7);
+\foreach \y in {-1.0,-0.75,-0.5}{\draw[cSteel,line width=0.4pt] (-0.12,\y) circle (1.2pt);}
+\node[align=center,anchor=north] at (0,-1.5) {water\\(removes HCl)};
+\end{scope}
+% ---------- wash bottle 2 (conc. H2SO4), centre x=5.0
+\begin{scope}[xshift=5.0cm]
+\fill[cAmber!25] (-0.45,-1.4) rectangle (0.45,-0.2);
+\draw[glass] (-0.45,0.5) -- (-0.45,-1.4) -- (0.45,-1.4) -- (0.45,0.5);
+\draw[glass,fill=cGrey!25] (-0.5,0.5) rectangle (0.5,0.7);
+\draw[tube] (-0.2,0.7) -- (-0.2,-1.15);
+\draw[tube] (0.2,0.0) -- (0.2,2.45) -- (2.6,2.45) -- (2.6,-1.15);
+\foreach \y in {-1.0,-0.75,-0.5}{\draw[cSteel,line width=0.4pt] (-0.12,\y) circle (1.2pt);}
+\node[align=center,anchor=north] at (0,-1.5) {conc.\ H$_2$SO$_4$\\(dries the gas)};
+\end{scope}
+% ---------- gas jar, centre x=7.6
+\begin{scope}[xshift=7.6cm]
+\fill[gas] (-0.55,-1.4) rectangle (0.55,-0.3);
+\fill[yellow!55!green!14] (-0.55,-0.3) rectangle (0.55,0.4);
+\draw[glass] (-0.55,0.4) -- (-0.55,-1.4) -- (0.55,-1.4) -- (0.55,0.4);
+\draw[glass,fill=cGrey!25] (-0.7,0.4) rectangle (0.7,0.5);
+\node[align=center,anchor=north] at (0,-1.5) {gas jar: Cl$_2$ collected\\by upward displacement\\of air};
+\draw[-{Stealth},cGrey,line width=0.6pt] (0.9,-0.9) -- (0.9,0.3) node[right,pos=0.5,align=left,text=cInk]{air\\pushed\\up};
+\end{scope}
+\draw[-{Stealth},cFor,line width=0.7pt] (1.0,2.3) -- (2.1,2.3) node[above,midway,text=cInk]{Cl$_2$ + HCl + H$_2$O};
+\draw[-{Stealth},cFor,line width=0.7pt] (6.1,2.65) -- (7.2,2.65) node[above,midway,text=cInk]{dry Cl$_2$};
+\end{tikzpicture}

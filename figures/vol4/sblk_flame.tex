@@ -1,0 +1,37 @@
+% fig:sblk-flame: flame-test emissions placed on the visible spectrum (380-780 nm)
+\begin{tikzpicture}[x=0.026cm, font=\footnotesize]
+% spectrum strip: 380 nm at x=0, 780 nm at x=400
+\shade[left color=cPlum, right color=cPrim] (0,0) rectangle (70,0.6);
+\shade[left color=cPrim, right color=cTeal] (70,0) rectangle (110,0.6);
+\shade[left color=cTeal, right color=green!60!cFor] (110,0) rectangle (150,0.6);
+\shade[left color=green!60!cFor, right color=yellow] (150,0) rectangle (200,0.6);
+\shade[left color=yellow, right color=orange] (200,0) rectangle (225,0.6);
+\shade[left color=orange, right color=red] (225,0) rectangle (270,0.6);
+\shade[left color=red, right color=red!40!black] (270,0) rectangle (400,0.6);
+\draw[cInk, line width=0.5pt] (0,0) rectangle (400,0.6);
+% scale
+\foreach \l in {400,450,500,550,600,650,700,750}{
+  \draw[cInk, line width=0.4pt] (\l-380,0) -- (\l-380,-0.12);
+  \node[anchor=north, font=\scriptsize] at (\l-380,-0.12) {\l};}
+\node[anchor=north, font=\scriptsize] at (330,-0.5) {wavelength / nm};
+% atomic lines above the strip (solid)
+\draw[cInk, line width=0.9pt] (24,0.6) -- (24,1.25);
+\node[anchor=south, align=center, font=\scriptsize] at (24,1.25) {K\\404};
+\draw[cInk, line width=0.9pt] (75,0.6) -- (75,1.25);
+\node[anchor=south, align=center, font=\scriptsize] at (75,1.25) {Cs\\455};
+\draw[cInk, line width=0.9pt] (209,0.6) -- (209,1.25);
+\node[anchor=south, align=center, font=\scriptsize] at (209,1.25) {Na\\589};
+\draw[cInk, line width=0.9pt] (291,0.6) -- (291,1.25);
+\node[anchor=south, align=center, font=\scriptsize] at (291,1.25) {Li\\671};
+\draw[cInk, line width=0.9pt] (386,0.6) -- (386,1.25);
+\node[anchor=south, align=center, font=\scriptsize] at (386,1.25) {K\\766};
+% molecular bands below the strip (dashed)
+\draw[cSteel, line width=0.9pt, dash pattern=on 2pt off 1.2pt] (144,0) -- (144,-0.1) (144,-0.48) -- (144,-0.90);
+\node[anchor=north, align=center, font=\scriptsize, text=cSteel] at (144,-0.90) {Ba\\524};
+\draw[cSteel, line width=0.9pt, dash pattern=on 2pt off 1.2pt] (226,0) -- (226,-0.1) (226,-0.48) -- (226,-0.90);
+\node[anchor=north, align=center, font=\scriptsize, text=cSteel] at (226,-0.90) {Sr\\606};
+\draw[cSteel, line width=0.9pt, dash pattern=on 2pt off 1.2pt] (242,0) -- (242,-0.1) (242,-0.48) -- (242,-1.65);
+\node[anchor=north, align=center, font=\scriptsize, text=cSteel] at (242,-1.65) {Ca\\622};
+\node[anchor=west, font=\scriptsize] at (405,1.55) {atomic lines};
+\node[anchor=west, font=\scriptsize, text=cSteel] at (405,-1.25) {molecular bands};
+\end{tikzpicture}

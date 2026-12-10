@@ -1,0 +1,36 @@
+% fig:envir-ir-modes: N2 stretch and the three vibrations of CO2, with the dipole verdict; cached by \tikzfig
+\begin{tikzpicture}[font=\small,
+  Oat/.style={circle,draw=cInk,fill=cCrim!45,minimum size=6.5mm,inner sep=0pt},
+  Cat/.style={circle,draw=cInk,fill=cGrey!70,minimum size=5.5mm,inner sep=0pt},
+  Nat/.style={circle,draw=cInk,fill=cPrim!40,minimum size=6.5mm,inner sep=0pt},
+  mv/.style={-{Stealth[length=2.2mm]},thick,cFor},
+  bnd/.style={thick,cInk}]
+% row labels
+\node[anchor=west,align=left] at (-0.3,0) {\textbf{(a)} $\mathrm{N_2}$ stretch};
+\node[anchor=west,align=left] at (-0.3,-1.5) {\textbf{(b)} $\mathrm{CO_2}$ symmetric\\\phantom{\textbf{(b)}} stretch};
+\node[anchor=west,align=left] at (-0.3,-3.0) {\textbf{(c)} $\mathrm{CO_2}$ asymmetric\\\phantom{\textbf{(c)}} stretch};
+\node[anchor=west,align=left] at (-0.3,-4.6) {\textbf{(d)} $\mathrm{CO_2}$ bend};
+% (a) N2
+\node[Nat] (n1) at (4.6,0) {N}; \node[Nat] (n2) at (5.8,0) {N};
+\draw[bnd] (n1)--(n2);
+\draw[mv] (n1.west)--+(-0.55,0); \draw[mv] (n2.east)--+(0.55,0);
+% (b) symmetric
+\node[Oat] (o1) at (4.0,-1.5) {O}; \node[Cat] (c1) at (5.2,-1.5) {C}; \node[Oat] (o2) at (6.4,-1.5) {O};
+\draw[bnd] (o1)--(c1)--(o2);
+\draw[mv] (o1.west)--+(-0.55,0); \draw[mv] (o2.east)--+(0.55,0);
+% (c) asymmetric
+\node[Oat] (o3) at (4.0,-3.0) {O}; \node[Cat] (c2) at (5.2,-3.0) {C}; \node[Oat] (o4) at (6.4,-3.0) {O};
+\draw[bnd] (o3)--(c2)--(o4);
+\draw[mv] (3.75,-2.52)--(4.25,-2.52);
+\draw[mv] (5.45,-2.52)--(4.95,-2.52);
+\draw[mv] (6.15,-2.52)--(6.65,-2.52);
+% (d) bend
+\node[Oat] (o5) at (4.0,-4.75) {O}; \node[Cat] (c3) at (5.2,-4.45) {C}; \node[Oat] (o6) at (6.4,-4.75) {O};
+\draw[bnd] (o5)--(c3)--(o6);
+\draw[mv] (o5.south)--+(0,-0.45); \draw[mv] (o6.south)--+(0,-0.45); \draw[mv] (c3.north)--+(0,0.45);
+% verdicts
+\node[anchor=west,align=left,text=cSteel] at (7.5,0) {$\mu = 0$ always: \textbf{IR inactive}};
+\node[anchor=west,align=left,text=cSteel] at (7.5,-1.5) {bond dipoles stay equal and\\opposite, $\mu = 0$: \textbf{IR inactive}};
+\node[anchor=west,align=left,text=cCrim] at (7.5,-3.0) {one bond long, one short:\\$\mu$ appears and reverses: \textbf{IR active}\\(absorbs at $4.3\ \mu\mathrm{m}$)};
+\node[anchor=west,align=left,text=cCrim] at (7.5,-4.6) {molecule kinks, dipoles add:\\\textbf{IR active} (absorbs at $15\ \mu\mathrm{m}$)};
+\end{tikzpicture}

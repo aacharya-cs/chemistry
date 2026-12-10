@@ -1,0 +1,50 @@
+% fig:metal-froth: froth flotation cell (left) and a mineral grain held at a bubble by collector molecules (right); cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+% tank
+\fill[cPrim!10] (0,0) rectangle (5,3.2);
+\draw[cInk,line width=0.9pt] (0,4.0)--(0,0)--(5,0)--(5,3.6);
+% froth layer
+\fill[cGrey!35] (0,3.2) rectangle (5,3.95);
+\foreach \x/\y in {0.25/3.35,0.6/3.6,0.95/3.3,1.3/3.7,1.65/3.4,2.0/3.65,2.35/3.3,2.7/3.6,3.05/3.38,3.4/3.7,3.75/3.35,4.1/3.62,4.45/3.32,4.8/3.62}
+  {\draw[cInk,fill=white] (\x,\y) circle (0.17); \fill[cInk] (\x+0.1,\y-0.1) circle (0.05);}
+% overflow launder
+\draw[cInk,line width=0.9pt] (5,3.6)--(5.6,3.4)--(5.6,2.6)--(6.4,2.6);
+\draw[->,thick,cInk] (5.15,3.75)--(5.9,3.0);
+\node[anchor=north west,align=left] at (5.65,2.5){froth with\\mineral overflows};
+% stirrer
+\draw[cInk,line width=1.4pt] (2.5,4.5)--(2.5,0.9);
+\fill[cSteel] (1.9,0.8) rectangle (3.1,1.0);
+\draw[->,cInk] (2.85,4.2) arc (20:340:0.38 and 0.12);
+\node[anchor=west] at (2.95,4.5){rotating paddle};
+% air pipe
+\draw[cInk,line width=1.1pt] (0.6,4.6)--(0.6,0.5)--(1.6,0.5);
+\node[anchor=south] at (0.6,5.05){air};
+\draw[->,thick,cInk] (0.6,5.05)--(0.6,4.65);
+% rising bubbles with grains
+\foreach \x/\y in {1.2/1.0,1.8/1.6,3.4/1.3,3.9/2.0,1.4/2.3,2.9/2.6,4.3/2.8,2.0/2.9}
+  {\draw[cInk,fill=white] (\x,\y) circle (0.13); \fill[cInk] (\x+0.08,\y-0.08) circle (0.045);}
+% gangue settling
+\foreach \x in {0.9,1.3,1.9,2.6,3.2,3.7,4.2,4.6}{\fill[cAmber!80!cInk] (\x,0.12) circle (0.06);}
+\foreach \x in {1.1,2.2,3.0,3.5,4.4}{\fill[cAmber!80!cInk] (\x,0.25) circle (0.05);}
+\node[anchor=north] at (2.5,-0.05){gangue, wetted by water, sinks};
+\node[align=center] at (4.0,0.62){ore + water\\+ collector};
+% legend
+\fill[cInk] (0.2,-0.9) circle (0.05); \node[anchor=west] at (0.3,-0.9){sulphide grain};
+\fill[cAmber!80!cInk] (2.9,-0.9) circle (0.06); \node[anchor=west] at (3.0,-0.9){gangue grain};
+% inset: bubble and grain with collector
+\begin{scope}[xshift=11.6cm,yshift=1.6cm]
+\fill[cPrim!10] (-2.95,-1.7) rectangle (2.95,2.1);
+\draw[cInk,thin] (-2.95,-1.7) rectangle (2.95,2.1);
+\draw[cInk,line width=0.8pt,fill=white] (0,0.75) circle (1.0);
+\node at (0,1.3){air bubble};
+\fill[cInk!70] (-0.9,-1.45) rectangle (0.9,-0.6);
+\node[text=white] at (0,-1.05){PbS grain};
+% collector molecules: polar head on grain, tail into the bubble
+\foreach \x in {-0.7,-0.35,0,0.35,0.7}{
+  \fill[cCrim] (\x,-0.52) circle (0.08);
+  \draw[cInk,line width=0.9pt] (\x,-0.44)--(\x,-0.06);}
+\node[anchor=west,align=left,text=cCrim] at (0.9,-0.55){polar head\\on the grain};
+\node[anchor=east,align=right] at (-0.85,-0.25){hydrocarbon\\tail in air};
+\node[align=center] at (0,-1.95){collector makes the grain water-repellent};
+\end{scope}
+\end{tikzpicture}

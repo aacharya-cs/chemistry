@@ -1,0 +1,36 @@
+% fig:sblk-becl2: BeCl2 as linear monomer, bridged dimer and chain polymer (lone pairs on Cl not drawn)
+\begin{tikzpicture}[font=\small, bond/.style={line width=0.8pt, cInk}, dative/.style={line width=0.8pt, cCrim, -{Stealth[length=4pt,width=3pt]}, shorten >=1pt}]
+% (a) monomer
+\begin{scope}
+\node (a1) at (0,0) {Cl}; \node[text=cPrim] (aB) at (1.1,0) {Be}; \node (a2) at (2.2,0) {Cl};
+\draw[bond] (a1) -- (aB); \draw[bond] (aB) -- (a2);
+\node[font=\footnotesize] at (1.1,-0.75) {180\textdegree};
+\node[font=\footnotesize, align=center] at (1.1,-1.55) {(a) monomer, linear, $sp$\\vapour above 1200 K};
+\end{scope}
+% (b) dimer
+\begin{scope}[xshift=3.9cm]
+\node (b1) at (0,0) {Cl}; \node[text=cPrim] (bB1) at (1.0,0) {Be};
+\node (bt) at (1.8,0.75) {Cl}; \node (bb) at (1.8,-0.75) {Cl};
+\node[text=cPrim] (bB2) at (2.6,0) {Be}; \node (b2) at (3.6,0) {Cl};
+\draw[bond] (b1) -- (bB1); \draw[bond] (bB2) -- (b2);
+\draw[bond] (bB1) -- (bt); \draw[bond] (bB2) -- (bb);
+\draw[dative] (bt) -- (bB2); \draw[dative] (bb) -- (bB1);
+\node[font=\footnotesize, align=center] at (1.8,-1.55) {(b) bridged dimer $\mathrm{Be_2Cl_4}$\\vapour, lower temperature};
+\end{scope}
+% (c) chain polymer
+\begin{scope}[xshift=9.9cm]
+\foreach \i in {0,1,2}{
+  \node[text=cPrim] (c\i) at (1.6*\i,0) {Be};}
+\foreach \i/\j in {0/1,1/2}{
+  \node (u\i) at (1.6*\i+0.8,0.75) {Cl};
+  \node (d\i) at (1.6*\i+0.8,-0.75) {Cl};
+  \draw[bond] (c\i) -- (u\i); \draw[dative] (d\i) -- (c\i);
+  \draw[dative] (u\i) -- (c\j); \draw[bond] (c\j) -- (d\i);}
+\node (ul) at (-0.8,0.75) {Cl}; \node (dl) at (-0.8,-0.75) {Cl};
+\node (ur) at (4.0,0.75) {Cl}; \node (dr) at (4.0,-0.75) {Cl};
+\draw[bond] (c0) -- (ul); \draw[bond] (c0) -- (dl);
+\draw[bond] (c2) -- (ur); \draw[bond] (c2) -- (dr);
+\node at (-1.35,0) {$\cdots$}; \node at (4.55,0) {$\cdots$};
+\node[font=\footnotesize, align=center] at (1.6,-1.55) {(c) chain polymer, solid\\each Be tetrahedral, $sp^3$};
+\end{scope}
+\end{tikzpicture}

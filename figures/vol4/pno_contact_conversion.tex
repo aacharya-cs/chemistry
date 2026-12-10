@@ -1,0 +1,14 @@
+% fig:pno-contact-conversion: equilibrium conversion of SO2 to SO3 vs temperature at 2 and 10 bar (8% SO2, 12% O2, 80% N2), from Delta_rH and Delta_rS at 298 K (scratch contact.py)
+\begin{tikzpicture}
+\begin{axis}[width=10cm, height=6.4cm, xmin=600, xmax=1100, ymin=0, ymax=105,
+  xtick={600,700,800,900,1000,1100}, ytick={0,20,40,60,80,100},
+  xlabel={temperature / K}, ylabel={equilibrium conversion of SO$_2$ / \%},
+  xticklabel style={/pgf/number format/1000 sep={}}]
+\addplot[cPrim, thick] coordinates {(600,100.0) (625,99.9) (650,99.8) (675,99.6) (700,99.2) (725,98.5) (750,97.5) (775,95.9) (800,93.6) (825,90.3) (850,86.0) (875,80.7) (900,74.4) (925,67.3) (950,59.8) (975,52.3) (1000,45.0) (1025,38.2) (1050,32.2) (1075,26.9) (1100,22.4)};
+\addplot[cCrim, thick] coordinates {(600,100.0) (625,100.0) (650,99.9) (675,99.8) (700,99.6) (725,99.3) (750,98.9) (775,98.1) (800,97.0) (825,95.4) (850,93.1) (875,90.2) (900,86.4) (925,81.7) (950,76.3) (975,70.3) (1000,63.9) (1025,57.2) (1050,50.7) (1075,44.4) (1100,38.5)};
+\draw[cGrey, dashed] (axis cs:720,0) -- (axis cs:720,104);
+\node[cSteel, font=\scriptsize, anchor=south west, align=left] at (axis cs:722,6) {about 720 K:\\the working\\temperature};
+\node[cCrim, font=\scriptsize, anchor=south west] at (axis cs:990,66) {10 bar};
+\node[cPrim, font=\scriptsize, anchor=north east] at (axis cs:985,46) {2 bar};
+\end{axis}
+\end{tikzpicture}

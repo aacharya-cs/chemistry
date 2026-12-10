@@ -1,0 +1,42 @@
+% fig:qual-anion-scheme: the scheme of acid tests and confirmatory tests for the syllabus anions; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  q/.style={draw=cSteel,fill=hlgreybg,rounded corners=3pt,text width=36mm,minimum height=10mm,font=\footnotesize,align=flush center,inner sep=3pt,line width=0.7pt},
+  r/.style={draw,rounded corners=3pt,text width=52mm,minimum height=8mm,font=\footnotesize,align=flush left,inner sep=3pt,line width=0.7pt},
+  c/.style={draw=cSteel,rounded corners=3pt,text width=42mm,minimum height=8mm,font=\footnotesize,align=flush left,inner sep=3pt,line width=0.5pt,fill=white},
+  a/.style={-{Stealth[length=2.2mm,width=1.6mm]},line width=0.8pt,draw=cInk},
+  lab/.style={font=\scriptsize\itshape,inner sep=1.5pt,text=cInk}]
+% column heads
+\node[font=\footnotesize\bfseries] at (0,1.0) {test on the solid};
+\node[font=\footnotesize\bfseries] at (5.35,1.0) {observation \(\Rightarrow\) anion};
+\node[font=\footnotesize\bfseries] at (10.7,1.0) {confirmatory test};
+% questions
+\node[q] (q1) at (0,-0.55) {1. dilute H\(_2\)SO\(_4\)};
+\node[q] (q2) at (0,-3.6) {2. concentrated H\(_2\)SO\(_4\), warm\\(copper turnings for nitrate)};
+\node[q] (q3) at (0,-7.55) {3. no gas with either acid:\\BaCl\(_2\) in dilute HCl};
+% results for 1
+\node[r,draw=hlblue,fill=hlbluebg] (r11) at (5.35,0) {odourless CO\(_2\); lime water milky\\\(\Rightarrow\) \textbf{CO\(_3^{2-}\) or HCO\(_3^-\)}};
+\node[r,draw=hlblue,fill=hlbluebg] (r12) at (5.35,-1.1) {H\(_2\)S, rotten eggs; lead acetate paper black \(\Rightarrow\) \textbf{S\(^{2-}\)}};
+% results for 2
+\node[r,draw=hlamb,fill=hlambbg] (r21) at (5.35,-2.3) {colourless HCl; white fumes with NH\(_3\) \(\Rightarrow\) \textbf{Cl\(^-\)}};
+\node[r,draw=hlamb,fill=hlambbg] (r22) at (5.35,-3.2) {HBr with red-brown Br\(_2\) \(\Rightarrow\) \textbf{Br\(^-\)}};
+\node[r,draw=hlamb,fill=hlambbg] (r23) at (5.35,-4.1) {violet I\(_2\) vapour; smell of H\(_2\)S \(\Rightarrow\) \textbf{I\(^-\)}};
+\node[r,draw=hlamb,fill=hlambbg] (r24) at (5.35,-5.0) {brown NO\(_2\) with Cu; blue solution \(\Rightarrow\) \textbf{NO\(_3^-\)}};
+% result for 3
+\node[r,draw=hlteal,fill=hltealbg] (r31) at (5.35,-7.55) {white precipitate, insoluble in\\concentrated acid \(\Rightarrow\) \textbf{SO\(_4^{2-}\)}};
+% confirmations
+\node[c] (c11) at (10.7,0) {MgSO\(_4\): precipitate at once (CO\(_3^{2-}\)), only on boiling (HCO\(_3^-\))};
+\node[c] (c12) at (10.7,-1.1) {sodium nitroprusside: violet};
+\node[c] (c21) at (10.7,-2.3) {AgCl white, soluble in dilute NH\(_3\); chromyl chloride test};
+\node[c] (c22) at (10.7,-3.2) {AgBr pale yellow; Cl\(_2\) water + CCl\(_4\): orange layer};
+\node[c] (c23) at (10.7,-4.1) {AgI yellow, insoluble in NH\(_3\); Cl\(_2\) water + CCl\(_4\): violet layer};
+\node[c] (c24) at (10.7,-5.0) {brown ring with fresh FeSO\(_4\) and conc.\ H\(_2\)SO\(_4\)};
+\node[c] (c31) at (10.7,-7.55) {lead acetate: white PbSO\(_4\), soluble in ammonium acetate};
+% arrows
+\draw[a] (q1.south) -- (q2.north) node[lab,midway,right=1pt] {no gas};
+\draw[a] (q2.south) -- (q3.north) node[lab,midway,right=1pt] {no gas};
+\foreach \t in {r11,r12} {\draw[a] (q1.east) -- (\t.west);}
+\foreach \t in {r21,r22,r23,r24} {\draw[a] (q2.east) -- (\t.west);}
+\draw[a] (q3.east) -- (r31.west);
+\foreach \s/\t in {r11/c11,r12/c12,r21/c21,r22/c22,r23/c23,r24/c24,r31/c31} {\draw[a,draw=cSteel] (\s.east) -- (\t.west);}
+\node[lab,align=left,anchor=west] at (2.2,-6.25) {anions of weak or volatile acids react first;\\redox separates Br\(^-\) and I\(^-\) from Cl\(^-\)};
+\end{tikzpicture}

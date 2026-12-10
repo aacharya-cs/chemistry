@@ -1,0 +1,50 @@
+% fig:coord-geometries: the four coordination geometries of the syllabus, drawn in 3D (oblique
+% projection: z axis towards the reader). Linear [Ag(NH3)2]+ (sp), tetrahedral [NiCl4]2- (sp3),
+% square planar [Ni(CN)4]2- (dsp2), octahedral [Co(NH3)6]3+ (d2sp3). Cached by \tikzfig.
+\begin{tikzpicture}[font=\small,x={(1cm,0cm)},y={(0cm,1cm)},z={(-0.5cm,-0.42cm)},
+  lig/.style={inner sep=1pt,fill=white},met/.style={inner sep=1pt,fill=white,font=\small\bfseries},
+  edge/.style={cGrey,thin line},bond/.style={cInk,line width=0.9pt}]
+% ---- linear
+\begin{scope}[xshift=0.2cm]
+ \coordinate (M) at (0,0,0);
+ \draw[bond] (-1.05,0,0)--(1.05,0,0);
+ \node[met] at (M){Ag};
+ \node[lig] at (-1.25,0,0){NH$_3$}; \node[lig] at (1.25,0,0){NH$_3$};
+ \node[align=center] at (0,-2.25,0){linear, $180^\circ$\\CN 2, sp\\$\mathrm{[Ag(NH_3)_2]^+}$};
+\end{scope}
+% ---- tetrahedral (drawn as two bonds in the page, one wedge towards the reader, one hashed away)
+\begin{scope}[xshift=3.7cm]
+ \coordinate (A) at (0,1.35); \coordinate (B) at (-1.2,-0.55);
+ \coordinate (C) at (0.3,-1.05); \coordinate (D) at (1.25,-0.2);
+ \draw[edge] (A)--(B)--(C)--cycle (A)--(D)--(C) (B)--(D);
+ \foreach \P in {A,B}{\draw[bond] (0,0)--(\P);}
+ \draw[bond,dash pattern=on 1.6pt off 1.2pt] (0,0)--(D);
+ \fill[cInk] (0,0)--($(C)!0.08cm!90:(0,0)$)--($(C)!0.08cm!-90:(0,0)$)--cycle;
+ \node[met] at (0,0){Ni};
+ \foreach \P in {A,B,C,D}{\node[lig] at (\P){Cl};}
+ \node[align=center] at (0,-2.25){tetrahedral, $109.5^\circ$\\CN 4, sp$^3$\\$\mathrm{[NiCl_4]^{2-}}$};
+\end{scope}
+% ---- square planar
+\begin{scope}[xshift=7.9cm]
+ \coordinate (A) at (1.4,0,0); \coordinate (B) at (0,0,-1.6); \coordinate (C) at (-1.4,0,0); \coordinate (D) at (0,0,1.6);
+ \draw[edge] (A)--(B)--(C)--(D)--cycle;
+ \foreach \P in {A,B,C,D}{\draw[bond] (0,0,0)--(\P);}
+ \node[met] at (0,0,0){Ni};
+ \foreach \P in {A,B,C,D}{\node[lig] at (\P){CN};}
+ \node[align=center] at (0,-2.25,0){square planar, $90^\circ$\\CN 4, dsp$^2$\\$\mathrm{[Ni(CN)_4]^{2-}}$};
+\end{scope}
+% ---- octahedral
+\begin{scope}[xshift=12.5cm]
+ \coordinate (T) at (0,1.45,0); \coordinate (Bo) at (0,-1.45,0);
+ \coordinate (R) at (1.45,0,0); \coordinate (L) at (-1.45,0,0);
+ \coordinate (F) at (0,0,1.6); \coordinate (K) at (0,0,-1.6);
+ \draw[edge] (R)--(K)--(L)--(F)--cycle;
+ \foreach \P in {R,K,L,F}{\draw[edge] (T)--(\P) (Bo)--(\P);}
+ \foreach \P in {T,Bo,R,L}{\draw[bond] (0,0,0)--(\P);}
+ \draw[bond,dash pattern=on 1.6pt off 1.2pt] (0,0,0)--(K);
+ \fill[cInk] (0,0,0)--($(F)!0.07cm!90:(0,0,0)$)--($(F)!0.07cm!-90:(0,0,0)$)--cycle;
+ \node[met] at (0,0,0){Co};
+ \foreach \P in {T,Bo,R,L,F,K}{\node[lig] at (\P){NH$_3$};}
+ \node[align=center] at (0,-2.25,0){octahedral, $90^\circ$\\CN 6, d$^2$sp$^3$\\$\mathrm{[Co(NH_3)_6]^{3+}}$};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,41 @@
+% fig:coord-cft-splitting: crystal field splitting of the five d orbitals. Centre: octahedral field, e_g raised by
+% 0.6 Delta_o and t_2g lowered by 0.4 Delta_o about the barycentre (the energy in a spherical field of the
+% same total charge). Right: tetrahedral field, inverted and smaller (Delta_t = 4/9 Delta_o): t_2 up by
+% 0.4 Delta_t, e down by 0.6 Delta_t. Energies to scale with Delta_o = 3 cm. Cached by \tikzfig.
+\begin{tikzpicture}[font=\small,lev/.style={line width=1.4pt,cInk},bary/.style={guide},
+  link/.style={cGrey,thin line,dash pattern=on 2pt off 1.5pt}]
+% barycentre at y = 0; Delta_o = 3.0 so e_g at +1.8, t_2g at -1.2; Delta_t = 4/9*3 = 1.333: t2 +0.533, e -0.8
+% free ion
+\foreach \i in {0,...,4}{\draw[lev] (\i*0.36-0.9,-2.2)--(\i*0.36-0.62,-2.2);}
+\node[align=center,anchor=north] at (0,-2.5){free ion\\five $d$ orbitals\\of equal energy};
+% spherical field
+\foreach \i in {0,...,4}{\draw[lev] (\i*0.36+1.95,0)--(\i*0.36+2.23,0);}
+\node[align=center,anchor=north] at (2.85,-2.5){spherical field\\all raised\\equally};
+\draw[link] (0.62,-2.2)--(1.9,0);
+% octahedral
+\begin{scope}[xshift=6.6cm]
+ \draw[bary] (-1.0,0)--(2.9,0);
+ \foreach \i in {0,1}{\draw[lev] (\i*0.45-0.4,1.8)--(\i*0.45-0.05,1.8);}
+ \foreach \i in {0,1,2}{\draw[lev] (\i*0.45-0.62,-1.2)--(\i*0.45-0.27,-1.2);}
+ \node[anchor=west] at (1.55,1.8){$e_g$: $d_{x^2-y^2}$, $d_{z^2}$};
+ \node[anchor=west] at (1.55,-1.2){$t_{2g}$: $d_{xy}$, $d_{yz}$, $d_{xz}$};
+ \draw[dim] (-1.0,-1.2)--(-1.0,1.8) node[pos=0.62,left]{$\Delta_\mathrm{o}$};
+ \draw[dim,cCrim] (0.95,0)--(0.95,1.8) node[pos=0.5,right,text=cCrim,font=\footnotesize]{$+0.6\Delta_\mathrm{o}$};
+ \draw[dim,cPrim] (0.95,0)--(0.95,-1.2) node[pos=0.5,right,text=cPrim,font=\footnotesize]{$-0.4\Delta_\mathrm{o}$};
+ \node[align=center,anchor=north] at (0.5,-2.5){octahedral field\\(six ligands on the axes)};
+\end{scope}
+\draw[link] (3.75,0)--(6.2,1.8) (3.75,0)--(5.98,-1.2);
+% tetrahedral
+\begin{scope}[xshift=12.8cm]
+ \draw[bary] (-1.4,0)--(1.2,0);
+ \foreach \i in {0,1,2}{\draw[lev] (\i*0.45-0.72,0.533)--(\i*0.45-0.37,0.533);}
+ \foreach \i in {0,1}{\draw[lev] (\i*0.45-0.5,-0.8)--(\i*0.45-0.15,-0.8);}
+ \node[anchor=west] at (0.75,0.533){$t_2$};
+ \node[anchor=west] at (0.55,-0.8){$e$};
+ \draw[dim] (-1.2,-0.8)--(-1.2,0.533) node[midway,left]{$\Delta_\mathrm{t}$};
+ \node[align=center,font=\footnotesize] at (0,1.55){$\Delta_\mathrm{t} = \tfrac49\Delta_\mathrm{o}$\\order inverted};
+ \node[align=center,anchor=north] at (0,-2.5){tetrahedral field\\(four ligands)};
+\end{scope}
+\draw[->,cSteel,thin line] (-1.5,-2.0)--(-1.5,2.2) node[above,text=cSteel,font=\footnotesize]{energy};
+\node[font=\footnotesize,text=cSteel,anchor=south] at (2.95,0.05){barycentre};
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+% fig:metal-electrorefining: electrolytic refining of copper: impure Cu anode, pure Cu cathode, CuSO4 + H2SO4, anode mud; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\fill[cPrim!18] (0.05,0.05) rectangle (6.95,3.4);
+\draw[cInk,line width=0.9pt] (0,4.0)--(0,0)--(7,0)--(7,4.0);
+% anode (impure) and cathode (pure)
+\fill[cAcc!70!cInk] (1.2,1.4) rectangle (1.9,4.4);
+\fill[cAcc!55] (5.4,1.4) rectangle (5.6,4.4);
+\node[anchor=south,align=center] at (1.55,4.9){impure copper\\anode ($+$)};
+\node[anchor=south,align=center] at (5.5,4.9){pure copper\\cathode ($-$)};
+\draw[cInk,thick] (1.55,4.4)--(1.55,4.85) (5.5,4.4)--(5.5,4.85);
+% anode mud
+\fill[cInk!60] (0.8,0.05) .. controls (1.2,0.45) and (1.9,0.45) .. (2.3,0.05)--cycle;
+\draw[leader,cInk] (1.55,0.2)--(1.0,-0.45) node[anchor=north,align=center]{anode mud: Ag, Au, Pt\\(and $\mathrm{PbSO_4}$)};
+% ion movement
+\foreach \y in {1.75,2.4}{
+  \draw[->,thick,cCrim] (2.1,\y)--(5.2,\y);}
+\node[text=cCrim,fill=cPrim!18,inner sep=1pt] at (3.65,2.08){$\mathrm{Cu^{2+}}$};
+\node[align=center] at (3.65,3.0){$\mathrm{CuSO_4 + H_2SO_4}$\\solution};
+\node[align=center,text=cSteel] at (3.65,0.95){$\mathrm{Fe^{2+}}$, $\mathrm{Zn^{2+}}$, $\mathrm{Ni^{2+}}$ stay in solution};
+% half-equations
+\node[anchor=north,align=center] at (5.4,-0.45){anode: $\mathrm{Cu \to Cu^{2+} + 2e^-}$\\cathode: $\mathrm{Cu^{2+} + 2e^- \to Cu}$};
+\end{tikzpicture}

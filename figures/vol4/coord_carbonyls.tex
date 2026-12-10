@@ -1,0 +1,68 @@
+% fig:coord-carbonyls: structures of the common binary metal carbonyls (each CO bound through carbon; wedge
+% towards the reader, hashed bond away). Tetrahedral Ni(CO)4, trigonal bipyramidal Fe(CO)5, octahedral Cr(CO)6,
+% Mn2(CO)10 (two square-pyramidal Mn(CO)5 joined by a Mn-Mn bond, axial CO along the Mn-Mn axis) and
+% Co2(CO)8 (Co-Co bond bridged by two CO, three terminal CO on each Co). Cached by \tikzfig.
+\begin{tikzpicture}[font=\small,x={(1cm,0cm)},y={(0cm,1cm)},z={(-0.5cm,-0.42cm)},
+  lig/.style={inner sep=0.8pt,fill=white,font=\footnotesize},met/.style={inner sep=1pt,fill=white,font=\small\bfseries},
+  bond/.style={cInk,line width=0.9pt},hash/.style={cInk,line width=0.9pt,dash pattern=on 1.4pt off 1.1pt}]
+% ---- Ni(CO)4
+\begin{scope}
+ \coordinate (A) at (0,1.2); \coordinate (B) at (-1.1,-0.5); \coordinate (C) at (0.3,-0.95); \coordinate (D) at (1.15,-0.15);
+ \draw[bond] (0,0)--(A) (0,0)--(B); \draw[hash] (0,0)--(D);
+ \fill[cInk] (0,0)--($(C)!0.07cm!90:(0,0)$)--($(C)!0.07cm!-90:(0,0)$)--cycle;
+ \node[met] at (0,0){Ni};
+ \foreach \P in {A,B,C,D}{\node[lig] at (\P){CO};}
+ \node[align=center,anchor=north] at (0,-1.55){$\mathrm{[Ni(CO)_4]}$\\tetrahedral};
+\end{scope}
+% ---- Fe(CO)5
+\begin{scope}[xshift=2.75cm]
+ \coordinate (A) at (0,1.25); \coordinate (B) at (0,-1.25); \coordinate (C) at (1.0,0);
+ \coordinate (D) at (-0.8,-0.5); \coordinate (E) at (-0.8,0.45);
+ \draw[bond] (0,0)--(A) (0,0)--(B) (0,0)--(C); \draw[hash] (0,0)--(E);
+ \fill[cInk] (0,0)--($(D)!0.07cm!90:(0,0)$)--($(D)!0.07cm!-90:(0,0)$)--cycle;
+ \node[met] at (0,0){Fe};
+ \foreach \P in {A,B,C,D,E}{\node[lig] at (\P){CO};}
+ \node[align=center,anchor=north] at (0,-1.55){$\mathrm{[Fe(CO)_5]}$\\trigonal\\bipyramidal};
+\end{scope}
+% ---- Cr(CO)6
+\begin{scope}[xshift=5.75cm]
+ \coordinate (T) at (0,1.25,0); \coordinate (Bo) at (0,-1.25,0); \coordinate (R) at (1.1,0,0);
+ \coordinate (L) at (-1.1,0,0); \coordinate (F) at (0,0,1.35); \coordinate (K) at (0,0,-1.35);
+ \foreach \P in {T,Bo,R,L}{\draw[bond] (0,0,0)--(\P);} \draw[hash] (0,0,0)--(K);
+ \fill[cInk] (0,0,0)--($(F)!0.07cm!90:(0,0,0)$)--($(F)!0.07cm!-90:(0,0,0)$)--cycle;
+ \node[met] at (0,0,0){Cr};
+ \foreach \P in {T,Bo,R,L,F,K}{\node[lig] at (\P){CO};}
+ \node[align=center,anchor=north] at (0,-1.55){$\mathrm{[Cr(CO)_6]}$\\octahedral};
+\end{scope}
+% ---- Mn2(CO)10
+\begin{scope}[xshift=8.95cm]
+ \foreach \sx/\dir in {-0.55/-1,0.55/1}{
+  \begin{scope}[xshift=\sx cm]
+   \coordinate (ax) at (\dir*1.0,0,0); \coordinate (u) at (0,1.05,0); \coordinate (d) at (0,-1.05,0);
+   \coordinate (f) at (0,0,1.15); \coordinate (k) at (0,0,-1.15);
+   \draw[bond] (0,0,0)--(ax) (0,0,0)--(u) (0,0,0)--(d); \draw[hash] (0,0,0)--(k);
+   \fill[cInk] (0,0,0)--($(f)!0.07cm!90:(0,0,0)$)--($(f)!0.07cm!-90:(0,0,0)$)--cycle;
+   \foreach \P in {ax,u,d,f,k}{\node[lig] at (\P){CO};}
+  \end{scope}}
+ \draw[bond,cCrim] (-0.4,0)--(0.4,0);
+ \node[met] at (-0.55,0){Mn}; \node[met] at (0.55,0){Mn};
+ \node[align=center,anchor=north] at (0,-1.55){$\mathrm{[Mn_2(CO)_{10}]}$\\Mn--Mn bond\\(crimson)};
+\end{scope}
+% ---- Co2(CO)8
+\begin{scope}[xshift=12.95cm]
+ \coordinate (c1) at (-0.6,0); \coordinate (c2) at (0.6,0);
+ \draw[bond,cCrim] (c1)--(c2);
+ % bridging CO above and below the Co-Co bond (drawn in the page)
+ \foreach \s in {1,-1}{
+   \draw[bond] (c1)--(0,0.62*\s) (c2)--(0,0.62*\s);
+   \draw[bond] (-0.04,0.62*\s)--(-0.04,1.05*\s) (0.04,0.62*\s)--(0.04,1.05*\s);
+   \node[inner sep=0.5pt,fill=white,font=\footnotesize] at (0,1.2*\s){O};}
+ % terminal CO: three on each Co
+ \foreach \c/\d in {c1/-1,c2/1}{
+   \draw[bond] (\c)--++(\d*0.62,0.72) (\c)--++(\d*0.62,-0.72); \draw[hash] (\c)--++(\d*0.75,0);
+   \node[lig] at ($(\c)+(\d*0.72,0.85)$){CO}; \node[lig] at ($(\c)+(\d*0.72,-0.85)$){CO};
+   \node[lig] at ($(\c)+(\d*0.98,0)$){CO};}
+ \node[met] at (c1){Co}; \node[met] at (c2){Co};
+ \node[align=center,anchor=north] at (0,-1.55){$\mathrm{[Co_2(CO)_8]}$\\two bridging\\CO groups};
+\end{scope}
+\end{tikzpicture}

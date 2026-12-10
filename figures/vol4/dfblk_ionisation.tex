@@ -1,0 +1,25 @@
+% fig:dfblk-ionisation: first, second and third ionisation enthalpies of the 3d elements (NCERT values)
+\begin{tikzpicture}
+\begin{axis}[bookplot, width=11.5cm, height=7.6cm,
+  xmin=0.5, xmax=10.6, ymin=0, ymax=4300,
+  xtick={1,...,10}, xticklabels={Sc,Ti,V,Cr,Mn,Fe,Co,Ni,Cu,Zn},
+  ytick={0,1000,2000,3000,4000}, /pgf/number format/1000 sep={},
+  ylabel={$\Delta_\mathrm{i}H$ / kJ\,mol$^{-1}$},
+  ylabel style={at={(axis description cs:0.0,1.0)},anchor=south west,rotate=-90,xshift=-8pt}]
+\addplot[cTeal, mark=*, mark size=1.7pt] coordinates
+ {(1,631)(2,656)(3,650)(4,653)(5,717)(6,762)(7,758)(8,736)(9,745)(10,906)};
+\addplot[cPrim, mark=square*, mark size=1.6pt] coordinates
+ {(1,1235)(2,1309)(3,1414)(4,1592)(5,1509)(6,1561)(7,1644)(8,1752)(9,1958)(10,1734)};
+\addplot[cCrim, mark=triangle*, mark size=2pt] coordinates
+ {(1,2393)(2,2657)(3,2833)(4,2990)(5,3260)(6,2962)(7,3243)(8,3402)(9,3556)(10,3829)};
+\node[cTeal, font=\footnotesize, anchor=west] at (axis cs:10.15,906) {$\Delta_\mathrm{i}H_1$};
+\node[cPrim, font=\footnotesize, anchor=west] at (axis cs:10.15,1734) {$\Delta_\mathrm{i}H_2$};
+\node[cCrim, font=\footnotesize, anchor=west] at (axis cs:10.15,3829) {$\Delta_\mathrm{i}H_3$};
+% annotations
+\node[cPrim, font=\footnotesize, anchor=south, align=center] at (axis cs:4,1700) {Cr$^+$ is $3d^5$};
+\node[cPrim, font=\footnotesize, anchor=south, align=center] at (axis cs:9,2000) {Cu$^+$ is $3d^{10}$};
+\node[cCrim, font=\footnotesize, anchor=south, align=center] at (axis cs:5,3330) {Mn$^{2+}$ is $3d^5$};
+\node[cCrim, font=\footnotesize, anchor=north, align=center] at (axis cs:6,2880) {Fe$^{2+}\to$ Fe$^{3+}$\\gives $3d^5$};
+\node[cTeal, font=\footnotesize, anchor=south, align=center] at (axis cs:3.5,700) {small, nearly level rise};
+\end{axis}
+\end{tikzpicture}

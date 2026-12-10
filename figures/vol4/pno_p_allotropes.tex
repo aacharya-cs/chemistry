@@ -1,0 +1,28 @@
+% fig:pno-p-allotropes: (a) white phosphorus P4 tetrahedron; (b) red phosphorus chain of opened P4 units
+\begin{tikzpicture}[font=\footnotesize, atom/.style={circle,fill=cAmber!60,draw=cInk,line width=0.5pt,inner sep=0pt,minimum size=4.2mm,font=\scriptsize}]
+% (a) white P4
+\begin{scope}
+\coordinate (A) at (0,1.9); \coordinate (B) at (-1.1,0); \coordinate (C) at (1.1,0); \coordinate (D) at (0.35,0.75);
+\draw[cInk,line width=0.9pt] (A)--(B) (A)--(C) (B)--(C) (A)--(D);
+\draw[cInk,line width=0.9pt,densely dashed] (B)--(D) (C)--(D);
+\foreach \p in {A,B,C,D} \node[atom] at (\p) {P};
+\draw[cSteel,thin] ($(A)!0.28!(B)$) arc[start angle=240,end angle=300,radius=0.62];
+\node[text=cSteel] at (-0.2,1.05) {\(60^\circ\)};
+\node[text=cSteel,anchor=east] at (-0.6,1.05) {221 pm};
+\node[align=center] at (0,-0.75) {(a) white phosphorus, \(\mathrm{P_4}\)\\discrete, strained tetrahedra};
+\end{scope}
+% (b) red phosphorus chain
+\begin{scope}[xshift=3.6cm]
+\foreach \i in {0,1,2}{
+  \begin{scope}[xshift=\i*2.3cm]
+  \coordinate (A\i) at (0,1.7); \coordinate (B\i) at (-0.65,0.45); \coordinate (C\i) at (0.65,0.45); \coordinate (D\i) at (0.1,0.05);
+  \draw[cInk,line width=0.9pt] (A\i)--(B\i) (A\i)--(C\i) (A\i)--(D\i) (B\i)--(D\i) (C\i)--(D\i);
+  \draw[cGrey,line width=0.8pt,densely dashed] (B\i)--(C\i);
+  \end{scope}}
+\draw[cCrim,line width=1.2pt] (C0)--(B1) (C1)--(B2);
+\draw[cCrim,line width=1.2pt] (B0)--++(-0.55,0) (C2)--++(0.55,0);
+\node[text=cCrim] at (-1.45,0.45) {\(\cdots\)}; \node[text=cCrim] at (6.05,0.45) {\(\cdots\)};
+\foreach \i in {0,1,2} {\foreach \p in {A,B,C,D} \node[atom] at (\p\i) {P};}
+\node[align=center] at (2.3,-0.75) {(b) red phosphorus: one bond of each \(\mathrm{P_4}\) opened (grey),\\tetrahedra linked into chains (crimson)};
+\end{scope}
+\end{tikzpicture}

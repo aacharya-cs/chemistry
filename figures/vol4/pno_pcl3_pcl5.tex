@@ -1,0 +1,36 @@
+% fig:pno-pcl3-pcl5: shapes of PCl3 (trigonal pyramid with lone pair) and PCl5 (trigonal bipyramid, axial 240 pm, equatorial 202 pm)
+\begin{tikzpicture}[font=\footnotesize,
+  cen/.style={circle,fill=cAmber!60,draw=cInk,line width=0.5pt,inner sep=0pt,minimum size=5mm},
+  cl/.style={circle,fill=cFor!25,draw=cInk,line width=0.5pt,inner sep=0pt,minimum size=5mm,font=\scriptsize},
+  clax/.style={circle,fill=cCrim!20,draw=cCrim,line width=0.6pt,inner sep=0pt,minimum size=5mm,font=\scriptsize}]
+% (a) PCl3
+\begin{scope}
+\coordinate (P) at (0,0.6);
+\fill[cPrim!15,draw=cPrim!60] (0,0.75) .. controls (-0.55,1.5) and (-0.25,2.15) .. (0,2.15) .. controls (0.25,2.15) and (0.55,1.5) .. (0,0.75);
+\node[text=cPrim] at (0,1.75) {\(\boldsymbol{:}\)};
+\draw[cInk,line width=0.9pt] (P)--(-1.2,-0.3) (P)--(1.25,-0.25);
+\draw[cInk,line width=0.9pt,densely dashed] (P)--(0.25,-0.85);
+\node[cen] at (P) {\scriptsize P};
+\node[cl] at (-1.2,-0.3) {Cl}; \node[cl] at (1.25,-0.25) {Cl}; \node[cl] at (0.25,-0.85) {Cl};
+\node[text=cSteel] at (-0.5,-0.02) {\(100^\circ\)};
+\node[align=center] at (0,-1.7) {(a) \(\mathrm{PCl_3}\): trigonal pyramid\\three bond pairs, one lone pair};
+\end{scope}
+% (b) PCl5
+\begin{scope}[xshift=5.4cm]
+\coordinate (P) at (0,0.5);
+\coordinate (T) at (0,2.25); \coordinate (Bt) at (0,-1.25);
+\coordinate (E1) at (-1.5,0.2); \coordinate (E2) at (1.4,0.05); \coordinate (E3) at (0.35,1.05);
+\draw[cGrey,thin] (E1)--(E2)--(E3)--cycle;
+\draw[cCrim,line width=1.0pt] (P)--(T) (P)--(Bt);
+\draw[cInk,line width=0.9pt] (P)--(E1) (P)--(E2);
+\draw[cInk,line width=0.9pt,densely dashed] (P)--(E3);
+\node[cen] at (P) {\scriptsize P};
+\node[clax] at (T) {Cl}; \node[clax] at (Bt) {Cl};
+\node[cl] at (E1) {Cl}; \node[cl] at (E2) {Cl}; \node[cl] at (E3) {Cl};
+\node[text=cCrim,anchor=west] at (0.15,1.55) {axial 240 pm};
+\node[text=cInk,anchor=north east,align=right] at (-1.15,-0.05) {equatorial\\202 pm};
+\node[text=cSteel,anchor=west] at (1.5,0.55) {\(120^\circ\) in the plane};
+\node[text=cSteel,anchor=west] at (0.15,-0.55) {\(90^\circ\) axial to plane};
+\node[align=center] at (0,-2.0) {(b) \(\mathrm{PCl_5}\) (gas): trigonal bipyramid};
+\end{scope}
+\end{tikzpicture}

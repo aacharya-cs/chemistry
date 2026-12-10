@@ -1,0 +1,39 @@
+% fig:pno-hydride-trends: bond angles and boiling points of the group 15 and 16 hydrides (data of tab:pno-hydrides, NCERT)
+\begin{tikzpicture}
+\begin{axis}[name=ang, width=7.0cm, height=6.2cm,
+  xmin=1.2, xmax=6.6, ymin=85, ymax=112,
+  xtick={2,3,4,5,6}, ytick={90,95,100,105,110},
+  xlabel={period of E}, ylabel={H--E--H angle / degree},
+  title={\footnotesize (a) bond angle falls towards $90^\circ$}]
+\addplot[cPrim, thick, mark=*, mark size=1.6pt] coordinates {(2,107)(3,93.6)(4,91.8)(5,91.3)};
+\addplot[cCrim, thick, mark=square*, mark size=1.6pt] coordinates {(2,104.5)(3,92)(4,91)(5,90)};
+\draw[cGrey, dashed] (axis cs:1.2,90) -- (axis cs:6.6,90);
+\node[cPrim, font=\scriptsize, anchor=south west] at (axis cs:2,107) {NH$_3$};
+\node[cCrim, font=\scriptsize, anchor=north east] at (axis cs:2,104.5) {H$_2$O};
+\node[cPrim, font=\scriptsize, anchor=south west] at (axis cs:3,93.6) {PH$_3$};
+\node[cCrim, font=\scriptsize, anchor=north] at (axis cs:3,89.6) {H$_2$S};
+\node[cPrim, font=\scriptsize, anchor=south west] at (axis cs:5,91.3) {SbH$_3$};
+\node[cCrim, font=\scriptsize, anchor=north] at (axis cs:5,89.6) {H$_2$Te};
+\node[cSteel, font=\scriptsize, anchor=north east] at (axis cs:6.55,89.8) {pure $p$: $90^\circ$};
+\node[cPrim, font=\scriptsize, anchor=west] at (axis cs:3.6,108) {group 15};
+\node[cCrim, font=\scriptsize, anchor=west] at (axis cs:3.6,104.5) {group 16};
+\end{axis}
+\begin{axis}[at={(ang.south east)}, xshift=1.7cm, width=7.0cm, height=6.2cm,
+  xmin=1.6, xmax=6.6, ymin=150, ymax=400,
+  xtick={2,3,4,5,6}, ytick={150,200,250,300,350,400},
+  xlabel={period of E}, ylabel={boiling point / K},
+  title={\footnotesize (b) hydrogen bonding lifts NH$_3$ and H$_2$O}]
+\addplot[cPrim, thick, mark=*, mark size=1.6pt] coordinates {(2,239.7)(3,185.5)(4,210.6)(5,254.6)(6,290)};
+\addplot[cCrim, thick, mark=square*, mark size=1.6pt] coordinates {(2,373)(3,213)(4,232)(5,269)};
+\addplot[cPrim, dashed, thin] coordinates {(3,185.5)(2,170)};
+\addplot[cCrim, dashed, thin] coordinates {(3,213)(2,200)};
+\node[cPrim, font=\scriptsize, anchor=west] at (axis cs:2.05,242) {NH$_3$};
+\node[cCrim, font=\scriptsize, anchor=west] at (axis cs:2.08,373) {H$_2$O};
+\node[cPrim, font=\scriptsize, anchor=north] at (axis cs:3,183) {PH$_3$};
+\node[cCrim, font=\scriptsize, anchor=south east] at (axis cs:2.95,216) {H$_2$S};
+\node[cPrim, font=\scriptsize, anchor=north west] at (axis cs:5,252) {SbH$_3$};
+\node[cCrim, font=\scriptsize, anchor=south east] at (axis cs:5,272) {H$_2$Te};
+\node[cPrim, font=\scriptsize, anchor=south] at (axis cs:6,292) {BiH$_3$};
+\node[cSteel, font=\scriptsize, anchor=west, align=left] at (axis cs:3.5,168) {dashed: trend\\without H-bonds};
+\end{axis}
+\end{tikzpicture}

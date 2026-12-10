@@ -1,0 +1,35 @@
+% fig:metal-hall-heroult: Hall--Heroult cell for aluminium: carbon-lined steel tank (cathode), graphite anodes, alumina in molten cryolite, molten Al pool; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+% steel shell and carbon lining
+\fill[cSteel!45] (-0.3,-0.3) rectangle (8.3,3.6);
+\fill[cInk!80] (0,0) rectangle (8,3.6);
+\fill[cAmber!30] (0.3,0.3) rectangle (7.7,3.0);   % molten electrolyte
+\fill[cGrey!70] (0.3,0.3) rectangle (7.7,0.9);    % molten aluminium
+\fill[cMoon] (0.3,3.0) rectangle (7.7,3.35);       % crust
+\node at (4,0.6){molten aluminium (cathode product)};
+% anodes
+\foreach \x in {1.2,3.4,5.6}{
+  \fill[cInk!55] (\x,1.5) rectangle (\x+1.2,4.6);
+  \draw[cInk,thick] (\x+0.6,4.6)--(\x+0.6,5.1);
+  \foreach \b in {0.15,0.45,0.75,1.05}{\draw[cInk,fill=white] (\x+\b,1.35) circle (0.07);}
+  \draw[cInk,fill=white] (\x-0.15,2.1) circle (0.08); \draw[cInk,fill=white] (\x+1.35,2.5) circle (0.08);
+}
+\draw[cInk,thick] (1.8,5.1)--(6.2,5.1);
+\node[anchor=south] at (4.0,5.15){$+$ (graphite anodes)};
+\node[text=white,rotate=90] at (1.8,3.05){anode};
+% labels
+\node[anchor=west,align=left] at (9.0,1.75){$\mathrm{Al_2O_3}$ dissolved in molten\\$\mathrm{Na_3AlF_6}$ + $\mathrm{CaF_2}$, about 1200 K};
+\draw[leader,cInk] (7.4,1.6)--(9.0,1.75);
+\draw[cInk,thick] (8.3,0.95)--(9.0,0.95) node[right]{$-$ (carbon lining is the cathode)};
+\draw[->,thick,cInk] (8.15,0.6)--(9.0,0.25) node[right]{aluminium tapped off};
+\node[anchor=west] at (9.0,3.3){crust of frozen electrolyte};
+\draw[leader,cInk] (7.6,3.2)--(9.0,3.3);
+\node[anchor=west] at (9.0,2.6){bubbles of $\mathrm{CO_2}$ (and CO)};
+\draw[leader,cInk] (7.05,2.5)--(9.0,2.6);
+\node[anchor=west] at (9.0,-0.2){steel shell};
+\draw[leader,cInk] (8.2,-0.2)--(9.0,-0.2);
+% half-equations
+\node[anchor=north west,align=left] at (-0.3,-0.5){cathode: $\mathrm{Al^{3+} + 3e^- \to Al(l)}$\qquad
+anode: $\mathrm{C(s) + 2O^{2-} \to CO_2(g) + 4e^-}$ and $\mathrm{C(s) + O^{2-} \to CO(g) + 2e^-}$\\
+overall: $\mathrm{2Al_2O_3 + 3C \to 4Al + 3CO_2}$};
+\end{tikzpicture}

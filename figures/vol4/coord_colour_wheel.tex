@@ -1,0 +1,36 @@
+% fig:coord-colour-wheel: left, a six-colour wheel: a complex that absorbs one colour looks the colour opposite
+% (red/green, orange/blue, yellow/violet); approximate wavelength ranges in nm. Right, the absorption band of
+% [Ti(H2O)6]3+ (maximum 498 nm, drawn as a Gaussian band of half-width about 50 nm, schematic height) over the
+% visible spectrum: it removes green and blue-green, the red and violet ends pass, and the solution looks
+% purple. Spectral colours are the only non-palette colours, by necessity. Cached by \tikzfig.
+\begin{tikzpicture}[font=\small]
+\colorlet{sRed}{red!85!black}\colorlet{sOra}{orange!95!red}\colorlet{sYel}{yellow!90!orange}
+\colorlet{sGre}{green!60!black}\colorlet{sBlu}{blue!75!cyan}\colorlet{sVio}{violet!85!blue}
+\begin{scope}
+ \foreach \a/\c/\n/\r in {90/sRed/red/{620--750},30/sOra/orange/{590--620},-30/sYel/yellow/{560--590},
+                          -90/sGre/green/{490--560},-150/sBlu/blue/{430--490},150/sVio/violet/{400--430}}{
+  \fill[\c] (0,0)--(\a-30:1.5) arc[start angle=\a-30,end angle=\a+30,radius=1.5]--cycle;
+  \node[align=center,font=\footnotesize] at (\a:2.15){\n\\\r};}
+ \fill[white] (0,0) circle (0.42);
+ \foreach \a in {90,30,-30}{\draw[cInk,{smallhead}-{smallhead},thin line] (\a:0.55)--(\a+180:0.55);}
+ \node[align=center,anchor=north] at (0,-2.75){a solution that absorbs one colour\\shows the colour opposite it};
+\end{scope}
+\begin{scope}[xshift=4.3cm,yshift=-1.4cm]
+ % spectrum strip 400..750 nm mapped to 0..7 cm (1 cm = 50 nm)
+ \shade[left color=sVio,right color=sBlu] (0,0) rectangle (0.9,0.35);
+ \shade[left color=sBlu,right color=sGre] (0.9,0) rectangle (2.0,0.35);
+ \shade[left color=sGre,right color=sYel] (2.0,0) rectangle (3.4,0.35);
+ \shade[left color=sYel,right color=sOra] (3.4,0) rectangle (4.2,0.35);
+ \shade[left color=sOra,right color=sRed] (4.2,0) rectangle (5.0,0.35);
+ \fill[sRed] (5.0,0) rectangle (7.0,0.35);
+ \draw[cInk,thin line] (0,0) rectangle (7,0.35);
+ \foreach \l in {400,450,...,750}{\draw[cInk,thin line] ({(\l-400)/50},0)--++(0,-0.08) node[below,font=\footnotesize]{\l};}
+ \node[font=\footnotesize] at (3.5,-0.7){wavelength / nm};
+ % absorption band: Gaussian centred 498 nm (x=1.96), sigma ~ 42 nm (0.84 cm)
+ \draw[cInk,curve,domain=0:7,samples=80,smooth] plot (\x,{0.5+2.4*exp(-((\x-1.96)^2)/(2*0.84^2))});
+ \draw[cInk,thin line,-smallhead] (0,0.5)--(0,3.25) node[above,font=\footnotesize]{absorbance};
+ \draw[guide] (1.96,0.5)--(1.96,2.9); \draw[leader,cSteel] (3.2,2.5)--(2.25,2.75);
+ \node[anchor=west,font=\footnotesize,align=left] at (3.25,2.5){$\lambda_\mathrm{max} = 498$ nm: green and\\blue-green absorbed};
+ \node[anchor=west,font=\footnotesize,align=left] at (4.1,1.1){red and violet pass:\\$\mathrm{[Ti(H_2O)_6]^{3+}}$ looks purple};
+\end{scope}
+\end{tikzpicture}

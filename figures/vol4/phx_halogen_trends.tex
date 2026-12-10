@@ -1,0 +1,21 @@
+% fig:phx-halogen-trends: electron-gain enthalpy and X-X bond enthalpy of the halogens; both peak at Cl; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[name=left, width=6.4cm, height=5.6cm, ybar, bar width=16pt,
+  symbolic x coords={F,Cl,Br,I}, xtick=data, enlarge x limits=0.18,
+  ymin=-370, ymax=0, ytick={-350,-300,-250,-200,-150,-100,-50,0},
+  ylabel={$\Delta_\mathrm{eg}H$ / kJ mol$^{-1}$}, ylabel style={font=\footnotesize},
+  tick label style={font=\footnotesize}, axis x line*=top, axis y line*=left,
+  title={electron-gain enthalpy}, title style={font=\footnotesize, yshift=14pt},
+  nodes near coords, nodes near coords style={font=\scriptsize, anchor=north}, point meta=y]
+\addplot[fill=cPrim!45, draw=cPrim] coordinates {(F,-328) (Cl,-349) (Br,-325) (I,-295)};
+\end{axis}
+\begin{axis}[at={(left.east)}, anchor=west, xshift=1.9cm, width=6.4cm, height=5.6cm, ybar, bar width=16pt,
+  symbolic x coords={F,Cl,Br,I}, xtick=data, enlarge x limits=0.18,
+  ymin=0, ymax=280, ytick={0,50,100,150,200,250},
+  ylabel={$\Delta_\mathrm{bond}H$(X--X) / kJ mol$^{-1}$}, ylabel style={font=\footnotesize},
+  tick label style={font=\footnotesize}, axis x line*=bottom, axis y line*=left,
+  title={X--X bond enthalpy}, title style={font=\footnotesize},
+  nodes near coords, nodes near coords style={font=\scriptsize}, point meta=y]
+\addplot[fill=cFor!45, draw=cFor] coordinates {(F,158.8) (Cl,242.6) (Br,192.8) (I,151.1)};
+\end{axis}
+\end{tikzpicture}

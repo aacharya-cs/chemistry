@@ -14,7 +14,9 @@ as one PDF in volumes:
 - **Volume III, Physical Chemistry of Class 12**: 5 chapters in two parts. Solutions, electrochemistry,
   chemical kinetics (with catalysis), and, for JEE Advanced, the solid state and surface chemistry.
 
-Planned: inorganic chemistry (p-, d- and f-block elements, coordination compounds, and the JEE Advanced extras).
+- **Volume IV, Inorganic Chemistry**: 10 chapters in three parts. Hydrogen, the s-block, groups 13–18, the d- and
+  f-block elements, coordination compounds, the isolation of metals, qualitative analysis and practical chemistry,
+  and environmental chemistry.
 
 **Read online:** https://aacharya-cs.github.io/chemistry/Chemistry.pdf (opens in the browser)<br>
 **Download:** https://github.com/aacharya-cs/chemistry/releases/latest/download/Chemistry.pdf

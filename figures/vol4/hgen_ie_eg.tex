@@ -1,0 +1,31 @@
+% fig:hgen-ie-eg: ionisation and electron-gain enthalpies of H against Li, Na, F, Cl; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+% ---- left panel: ionisation enthalpy, 0..1800 kJ/mol mapped to 0..3.6 cm
+\begin{scope}
+\draw[cInk] (0,0) -- (5.2,0);
+\draw[cInk] (0,0) -- (0,3.75);
+\foreach \v in {0,400,800,1200,1600}{\draw[cInk] (0,\v/500) -- (-0.08,\v/500) node[left]{\v};}
+\node[rotate=90,anchor=south] at (-0.95,1.8){$\Delta_\mathrm{i}H_1$ / kJ\,mol$^{-1}$};
+\foreach \x/\el/\v/\c in {0.6/Li/520/cPrim,1.5/Na/496/cPrim,2.6/H/1312/cCrim,3.7/F/1681/cFor,4.6/Cl/1256/cFor}{
+  \fill[\c!55] (\x-0.3,0) rectangle (\x+0.3,\v/500);
+  \draw[\c] (\x-0.3,0) rectangle (\x+0.3,\v/500);
+  \node[above] at (\x,\v/500){\v};
+  \node[below] at (\x,0){\el};}
+\node[anchor=north] at (2.6,-0.4){ionisation enthalpy};
+\end{scope}
+% ---- right panel: electron-gain enthalpy, 0..-400 mapped to 0..-3.2 cm (bars hang down)
+\begin{scope}[xshift=7.4cm,yshift=3.6cm]
+\draw[cInk] (0,0) -- (5.2,0);
+\draw[cInk] (0,0) -- (0,-3.35);
+\foreach \v in {0,-100,-200,-300}{\draw[cInk] (0,\v/125) -- (-0.08,\v/125) node[left]{$\v$};}
+\node[rotate=90,anchor=south] at (-0.95,-1.6){$\Delta_\mathrm{eg}H$ / kJ\,mol$^{-1}$};
+\foreach \x/\el/\v/\c in {0.6/Li/-60/cPrim,1.5/Na/-53/cPrim,2.6/H/-73/cCrim,3.7/F/-328/cFor,4.6/Cl/-349/cFor}{
+  \fill[\c!55] (\x-0.3,0) rectangle (\x+0.3,\v/125);
+  \draw[\c] (\x-0.3,0) rectangle (\x+0.3,\v/125);
+  \node[below] at (\x,\v/125){$\v$};
+  \node[above] at (\x,0){\el};}
+\node[anchor=north] at (2.6,-3.6){electron-gain enthalpy};
+\end{scope}
+% legend
+\node[anchor=west] at (0.2,-1.15){\textcolor{cPrim}{\rule{6pt}{6pt}} group 1\quad \textcolor{cCrim}{\rule{6pt}{6pt}} hydrogen\quad \textcolor{cFor}{\rule{6pt}{6pt}} group 17};
+\end{tikzpicture}

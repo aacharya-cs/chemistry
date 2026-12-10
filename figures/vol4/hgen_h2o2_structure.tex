@@ -1,0 +1,43 @@
+% fig:hgen-h2o2-structure: open-book structure of hydrogen peroxide, side view and view along O-O; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+% ---------------- (a) perspective "open book"
+\begin{scope}
+\coordinate (Ob) at (0,0); \coordinate (Ot) at (0,1.8);
+% pages
+\fill[cPrim!10] (Ob) -- (Ot) -- (-2.0,2.25) -- (-2.0,0.45) -- cycle;
+\draw[cPrim!60] (Ob) -- (Ot) -- (-2.0,2.25) -- (-2.0,0.45) -- cycle;
+\fill[cTeal!12] (Ob) -- (Ot) -- (1.6,1.4) -- (1.6,-0.4) -- cycle;
+\draw[cTeal!70] (Ob) -- (Ot) -- (1.6,1.4) -- (1.6,-0.4) -- cycle;
+% H atoms, each in its own page, nearly perpendicular to O-O
+\coordinate (H1) at ($(Ot)+(-1.05,0.36)$);
+\coordinate (H2) at ($(Ob)+(1.0,-0.16)$);
+\draw[very thick,cInk] (Ob) -- (Ot);
+\draw[very thick,cInk] (Ot) -- (H1);
+\draw[very thick,cInk] (Ob) -- (H2);
+\node[circle,fill=cCrim!30,draw=cCrim,inner sep=1.5pt] at (Ot){O};
+\node[circle,fill=cCrim!30,draw=cCrim,inner sep=1.5pt] at (Ob){O};
+\node[circle,fill=cGrey!20,draw=cInk,inner sep=1.2pt] at (H1){H};
+\node[circle,fill=cGrey!20,draw=cInk,inner sep=1.2pt] at (H2){H};
+% labels
+\node[cSteel,anchor=west] at (0.08,0.9){147.5 pm};
+\node[cSteel,anchor=south] at ($(Ot)!0.5!(H1)+(0.3,0.14)$){95.0 pm};
+\draw[cSteel] ($(Ot)+(0,-0.42)$) arc[start angle=270,end angle=161,radius=0.42];
+\node[cSteel,anchor=east] at ($(Ot)+(-0.32,-0.62)$){$94.8^\circ$};
+\node[cPlum,anchor=south] at (-0.6,2.75){pages at $111.5^\circ$ (dihedral angle)};
+\node[anchor=north] at (0,-0.85){(a) the open book (gas)};
+\end{scope}
+% ---------------- (b) looking along the O-O bond
+\begin{scope}[xshift=5.6cm,yshift=0.9cm]
+\draw[cCrim,fill=cCrim!15] (0,0) circle (0.33);
+\node at (0,0){O--O};
+% front H (solid), back H gas (solid), back H solid (dashed)
+\draw[very thick,cInk] (150:0.33) -- (150:1.5) node[anchor=east]{H (front)};
+\draw[very thick,cInk] (38.5:0.33) -- (38.5:1.5) node[anchor=south west]{H (back), gas};
+\draw[thick,dashed,cSteel] (59.8:0.33) -- (59.8:1.9) node[anchor=south]{H (back), solid};
+\draw[cPlum,thick] (150:0.95) arc[start angle=150,end angle=38.5,radius=0.95];
+\node[cPlum] at (118:1.25){$111.5^\circ$};
+\draw[cSteel] (150:0.65) arc[start angle=150,end angle=59.8,radius=0.65];
+\node[cSteel] at (-0.3,-0.75){solid: $90.2^\circ$};
+\node[anchor=north] at (0,-1.75){(b) view along O--O};
+\end{scope}
+\end{tikzpicture}

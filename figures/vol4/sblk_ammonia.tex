@@ -1,0 +1,40 @@
+% fig:sblk-ammonia: ammoniated Na+ (N lone pairs inwards) and the solvated electron in a cavity (H atoms inwards)
+\begin{tikzpicture}[font=\scriptsize]
+% ---- left: ammoniated cation
+\begin{scope}
+\fill[cPrim!10] (0,0) circle (1.75);
+\node[circle, draw=cPrim, fill=cPrim!30, thick, inner sep=1.5pt, minimum size=8mm] at (0,0) {\small $\mathrm{Na^+}$};
+\foreach \a in {90,150,210,270,330,30}{
+  % lone pair pointing at the cation
+  \fill[cCrim] (\a:0.62) ++(\a+90:0.06) circle (0.028);
+  \fill[cCrim] (\a:0.62) ++(\a-90:0.06) circle (0.028);
+  % N and its three H atoms pointing away
+  \draw[cInk, line width=0.5pt] (\a:0.86) -- ++(\a:0.40);
+  \draw[cInk, line width=0.5pt] (\a:0.86) -- ++(\a+50:0.36);
+  \draw[cInk, line width=0.5pt] (\a:0.86) -- ++(\a-50:0.36);
+  \node[circle, fill=cPrim!25, draw=cPrim, inner sep=0pt, minimum size=3.6mm] at (\a:0.86) {N};
+  \node[inner sep=0pt] at ($(\a:0.86)+(\a:0.52)$) {H};
+  \node[inner sep=0pt] at ($(\a:0.86)+(\a+50:0.47)$) {H};
+  \node[inner sep=0pt] at ($(\a:0.86)+(\a-50:0.47)$) {H};
+}
+\node[anchor=north, align=center, font=\footnotesize] at (0,-2.05) {ammoniated cation $\mathrm{[Na(NH_3)_x]^+}$\\nitrogen lone pairs point inwards};
+\end{scope}
+% ---- right: solvated electron
+\begin{scope}[xshift=6.2cm]
+\fill[cPrim!10] (0,0) circle (1.95);
+\draw[cSteel, dash pattern=on 2pt off 1.5pt, fill=white] (0,0) circle (0.72);
+\shade[inner color=cPrim!70, outer color=white] (0,0) circle (0.5);
+\node[font=\small] at (0,0) {$\mathrm{e^-}$};
+\foreach \a in {90,150,210,270,330,30}{
+  % one N-H points at the electron; the other two point outwards
+  \draw[cInk, line width=0.5pt] (\a:1.22) -- (\a:0.88);
+  \draw[cInk, line width=0.5pt] (\a:1.22) -- ++(\a+70:0.34);
+  \draw[cInk, line width=0.5pt] (\a:1.22) -- ++(\a-70:0.34);
+  \node[circle, fill=cPrim!25, draw=cPrim, inner sep=0pt, minimum size=3.6mm] at (\a:1.22) {N};
+  \node[inner sep=0pt, text=cCrim] at (\a:0.80) {H};
+  \node[inner sep=0pt] at ($(\a:1.22)+(\a+70:0.45)$) {H};
+  \node[inner sep=0pt] at ($(\a:1.22)+(\a-70:0.45)$) {H};
+}
+\node[anchor=north, align=center, font=\footnotesize] at (0,-2.05) {solvated electron $\mathrm{[e(NH_3)_y]^-}$\\cavity of radius about 300 pm; H atoms point inwards};
+\end{scope}
+\end{tikzpicture}

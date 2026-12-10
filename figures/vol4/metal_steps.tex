@@ -1,0 +1,29 @@
+% fig:metal-steps: the steps of metallurgy (top) and the reduction method chosen by place in the reactivity series (bottom); cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,>=Stealth,
+  stepbox/.style={draw=cInk,line width=0.7pt,fill=cMoon,rounded corners=2pt,minimum width=2.2cm,text width=2.2cm,minimum height=0.75cm,align=center,font=\small\bfseries},
+  sub/.style={align=left,text width=3.4cm,anchor=north,font=\footnotesize}]
+\node[stepbox] (a) at (0,0) {ore};
+\node[stepbox] (b) at (4.2,0) {concentrated ore};
+\node[stepbox] (c) at (8.4,0) {crude metal};
+\node[stepbox] (d) at (12.6,0) {pure metal};
+\draw[->,thick,cInk] (a)--(b) node[midway,above,font=\footnotesize]{concentrate};
+\draw[->,thick,cInk] (b)--(c) node[midway,above,font=\footnotesize]{extract};
+\draw[->,thick,cInk] (c)--(d) node[midway,above,font=\footnotesize]{refine};
+\node[sub] at (0,-0.6) {mineral mixed with gangue (sand, clay, rock)};
+\node[sub] at (4.2,-0.6) {gravity separation\\froth flotation\\magnetic separation\\leaching};
+\node[sub] at (8.4,-0.6) {calcination or roasting to the oxide, then reduction: by C or CO, by another metal, by electrolysis, or self-reduction};
+\node[sub] at (12.6,-0.6) {distillation, liquation, electrolytic, zone and vapour-phase refining};
+% reactivity series strip
+\begin{scope}[yshift=-4.3cm]
+\foreach \m [count=\i] in {K,Na,Ca,Mg,Al,Zn,Fe,Sn,Pb,Cu,Hg,Ag,Au}{
+  \node[draw=cInk,line width=0.5pt,minimum width=1.0cm,minimum height=0.62cm,font=\small] (m\i) at ({(\i-1)*1.06},0) {\m};}
+\fill[cCrim!14] ($(m1.south west)+(0,-0.12)$) rectangle ($(m5.south east)+(0,-0.62)$);
+\fill[cAcc!16] ($(m6.south west)+(0,-0.12)$) rectangle ($(m10.south east)+(0,-0.62)$);
+\fill[cFor!14] ($(m11.south west)+(0,-0.12)$) rectangle ($(m13.south east)+(0,-0.62)$);
+\node[font=\footnotesize] at ($(m3.south)+(0,-0.37)$) {electrolysis of a melt};
+\node[font=\footnotesize] at ($(m8.south)+(0,-0.37)$) {reduction by carbon or CO};
+\node[font=\footnotesize] at ($(m12.south)+(0,-0.37)$) {heat alone, or native};
+\draw[->,thick,cSteel] ($(m1.north west)+(0,0.25)$)--($(m13.north east)+(0,0.25)$)
+  node[midway,above,text=cSteel]{metal less reactive; its oxide less stable; extraction easier};
+\end{scope}
+\end{tikzpicture}

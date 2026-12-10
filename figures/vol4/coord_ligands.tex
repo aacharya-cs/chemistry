@@ -1,0 +1,20 @@
+% fig:coord-ligands: polydentate and ambidentate ligands, donor atoms in crimson. (a) en and (b) oxalate each
+% bind one metal ion through two donor atoms, closing a five-membered chelate ring. (c) The ambidentate nitrite
+% ion binds (charges and the second N-O bond order omitted) through N (nitrito-N) or through O (nitrito-O). (d) EDTA4- has six donor atoms (two N, four
+% carboxylate O) and can wrap a single ion. Drawn with chemfig, so \figinput.
+\begin{tikzpicture}[font=\small]
+\setchemfig{atom sep=2.6em,bond style={line width=0.8pt}}
+\node at (0,0) {\chemfig{M*5(-H_2\textcolor{cCrim}{N}-CH_2-CH_2-\textcolor{cCrim}{N}H_2-)}};
+\node[align=center,anchor=north] at (0,-1.35) {(a) en, bidentate:\\a five-membered ring};
+\node at (4.2,0) {\chemfig{M*5(-\textcolor{cCrim}{O}-C(=O)-C(=O)-\textcolor{cCrim}{O}-)}};
+\node[align=center,anchor=north] at (4.2,-1.35) {(b) oxalate (ox), bidentate:\\a five-membered ring};
+\setchemfig{atom sep=2.2em}
+\node at (8.6,0.45) {\chemfig{M-\textcolor{cCrim}{N}(=[1]O)-[7]O}};
+\node at (8.6,-0.65) {\chemfig{M-\textcolor{cCrim}{O}-N=[1]O}};
+\node[align=left,anchor=west,font=\footnotesize] at (10.0,0.45) {nitrito-N (nitro)};
+\node[align=left,anchor=west,font=\footnotesize] at (10.0,-0.65) {nitrito-O};
+\node[align=center,anchor=north] at (9.4,-1.35) {(c) $\mathrm{NO_2^-}$, ambidentate (charges\\omitted): one donor atom at a time};
+\setchemfig{atom sep=2.0em}
+\node at (5.6,-4.4) {\chemfig{{}^{-}\textcolor{cCrim}{O}-[0]C(=[2]O)-[0]CH_2-[7]\textcolor{cCrim}{N}(-[5]CH_2-[4]C(=[6]O)-[4]{}^{-}\textcolor{cCrim}{O})-[0]CH_2-[0]CH_2-[0]\textcolor{cCrim}{N}(-[1]CH_2-[0]C(=[2]O)-[0]\textcolor{cCrim}{O}^{-})-[7]CH_2-[0]C(=[6]O)-[0]\textcolor{cCrim}{O}^{-}}};
+\node[align=center,anchor=north] at (5.6,-5.9) {(d) EDTA$^{4-}$ (ethylenediaminetetraacetate), hexadentate: two N and four O donors};
+\end{tikzpicture}

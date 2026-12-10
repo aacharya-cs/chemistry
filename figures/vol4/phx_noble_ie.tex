@@ -1,0 +1,13 @@
+% fig:phx-noble-ie: first ionisation enthalpies of the noble gases (Vol I values) with the 1175 kJ/mol of O2 -> O2+ marked; Bartlett's argument; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=10.5cm, height=6.2cm, ybar, bar width=20pt,
+  symbolic x coords={He,Ne,Ar,Kr,Xe,Rn}, xtick=data, enlarge x limits=0.12,
+  ymin=0, ymax=2700, ytick={0,500,1000,1500,2000,2500},
+  ylabel={$\Delta_\mathrm{i}H_1$ / kJ mol$^{-1}$}, ylabel style={font=\footnotesize},
+  tick label style={font=\footnotesize}, axis x line*=bottom, axis y line*=left,
+  nodes near coords, nodes near coords style={font=\scriptsize, anchor=north}, point meta=y, /pgf/number format/1000 sep={}, yticklabel style={/pgf/number format/1000 sep={}}]
+\addplot[fill=cPlum!35, draw=cPlum] coordinates {(He,2372) (Ne,2080) (Ar,1521) (Kr,1351) (Xe,1170) (Rn,1037)};
+\draw[cCrim, line width=0.9pt, dash pattern=on 4pt off 2pt] (rel axis cs:0,0.435) -- (rel axis cs:1,0.435);
+\end{axis}
+\node[font=\scriptsize, text=cCrim, align=left, anchor=west] at (9.1,2.25) {O$_2 \to$ O$_2^+$\\1175};
+\end{tikzpicture}

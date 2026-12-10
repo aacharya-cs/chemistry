@@ -1,0 +1,21 @@
+% fig:coord-cft-dorbitals: why the octahedral field splits the d orbitals. View down the z axis onto the xy plane;
+% the four equatorial ligands (negative point charges) sit on the +-x and +-y axes (the two axial ones are
+% above and below the page). Left: d_{x^2-y^2} points its lobes straight at the ligands (raised, e_g).
+% Right: d_xy points between them (lowered, t_2g). Cached by \tikzfig.
+\begin{tikzpicture}[font=\small]
+\foreach \sx/\rot/\col/\name/\fate in {0/0/cCrim/{d_{x^2-y^2}}/{lobes point \emph{at} the ligands:\\repelled most, raised ($e_g$)},
+                                      7.2/45/cPrim/{d_{xy}}/{lobes point \emph{between} the ligands:\\repelled less, lowered ($t_{2g}$)}}{
+ \begin{scope}[xshift=\sx cm]
+  \draw[cGrey,thin line,-smallhead] (-2.2,0)--(2.2,0) node[right,text=cInk]{$x$};
+  \draw[cGrey,thin line,-smallhead] (0,-2.2)--(0,2.2) node[above,text=cInk]{$y$};
+  \foreach \a/\s in {0/45,90/18,180/45,270/18}{
+    \fill[\col!\s,draw=\col,thin line,rotate=\rot] (\a:0.72) ellipse[x radius=0.68,y radius=0.3,rotate=\a];}
+  \foreach \a/\t in {0/+,90/-,180/+,270/-}{\node at (\a+\rot:0.78){$\t$};}
+  \foreach \a in {0,90,180,270}{
+    \shade[ball color=cSteel!60] (\a:1.75) circle (0.2); \node[text=white,font=\footnotesize\bfseries] at (\a:1.75){$-$};}
+  \node[font=\small] at (-1.55,1.65){$\name$};
+  \node[align=center,anchor=north,font=\small] at (0,-2.35){\fate};
+ \end{scope}}
+\node[align=left,anchor=west,font=\footnotesize,text=cSteel] at (2.55,1.95){ligand (point charge)};
+\draw[cSteel,leader] (2.5,1.95)--(1.85,0.2);
+\end{tikzpicture}

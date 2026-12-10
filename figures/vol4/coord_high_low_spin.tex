@@ -1,0 +1,34 @@
+% fig:coord-high-low-spin: the two ways of placing six d electrons (Co3+, d6) in an octahedral field.
+% Left, weak field F-: Delta_o (156 kJ/mol) < P (about 251 kJ/mol), electrons spread out, t2g^4 eg^2, four
+% unpaired, high spin. Right, strong field NH3: Delta_o (274 kJ/mol) > P, electrons pair, t2g^6 eg^0,
+% diamagnetic, low spin. Level spacings drawn in proportion to Delta_o. Cached by \tikzfig.
+\begin{tikzpicture}[font=\small,lev/.style={line width=1.3pt,cInk},
+  up/.style={cInk,-{Straight Barb[left,length=2.2pt]},line width=0.8pt},
+  dn/.style={cInk,-{Straight Barb[left,length=2.2pt]},line width=0.8pt}]
+% scale: 1 cm = 100 kJ/mol; barycentre y=0
+% left: Delta_o=1.56: eg +0.936, t2g -0.624
+\begin{scope}
+ \foreach \i in {0,1}{\draw[lev] (\i*0.7-0.6,0.936)--(\i*0.7-0.1,0.936);}
+ \foreach \i in {0,1,2}{\draw[lev] (\i*0.7-0.95,-0.624)--(\i*0.7-0.45,-0.624);}
+ % eg: one up each
+ \foreach \x in {-0.35,0.35}{\draw[up] (\x,0.856)--++(0,0.46);}
+ % t2g: pair in first, up in other two
+ \draw[up] (-0.79,-0.704)--++(0,0.46); \draw[dn] (-0.61,-0.244)--++(0,-0.46);
+ \foreach \x in {-0.0,0.7}{\draw[up] (\x,-0.704)--++(0,0.46);}
+ \node[anchor=west] at (0.75,0.936){$e_g$};
+ \node[anchor=west] at (0.9,-0.624){$t_{2g}$};
+ \draw[dim] (-1.35,-0.624)--(-1.35,0.936) node[midway,left,align=right]{$\Delta_\mathrm{o}$\\[-1pt]\footnotesize 156 kJ mol$^{-1}$};
+ \node[align=center,anchor=north] at (-0.1,-1.25){$\mathrm{[CoF_6]^{3-}}$, weak field\\$\Delta_\mathrm{o} < P$: \textbf{high spin}\\$t_{2g}^4e_g^2$, four unpaired};
+\end{scope}
+% right: Delta_o=2.74: eg +1.644, t2g -1.096
+\begin{scope}[xshift=5.8cm]
+ \foreach \i in {0,1}{\draw[lev] (\i*0.7-0.6,1.644)--(\i*0.7-0.1,1.644);}
+ \foreach \i in {0,1,2}{\draw[lev] (\i*0.7-0.95,-1.096)--(\i*0.7-0.45,-1.096);}
+ \foreach \x in {-0.7,0,0.7}{\draw[up] (\x-0.09,-1.176)--++(0,0.46); \draw[dn] (\x+0.09,-0.716)--++(0,-0.46);}
+ \node[anchor=west] at (0.75,1.644){$e_g$};
+ \node[anchor=west] at (0.9,-1.096){$t_{2g}$};
+ \draw[dim] (-1.35,-1.096)--(-1.35,1.644) node[midway,left,align=right]{$\Delta_\mathrm{o}$\\[-1pt]\footnotesize 274 kJ mol$^{-1}$};
+ \node[align=center,anchor=north] at (-0.1,-1.6){$\mathrm{[Co(NH_3)_6]^{3+}}$, strong field\\$\Delta_\mathrm{o} > P$: \textbf{low spin}\\$t_{2g}^6e_g^0$, diamagnetic};
+\end{scope}
+\node[align=left,anchor=west,font=\footnotesize] at (8.0,0.35){$P$: the pairing energy, the cost\\of putting a second electron into\\an occupied orbital; for $\mathrm{Co^{3+}}$\\$P \approx 251\ \mathrm{kJ\,mol^{-1}}$};
+\end{tikzpicture}

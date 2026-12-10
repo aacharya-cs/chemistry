@@ -1,0 +1,35 @@
+% fig:qual-group12-scheme: separation and confirmation of the group I and group II cations; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  g/.style={draw=cSteel,fill=hlgreybg,rounded corners=3pt,minimum height=9mm,font=\footnotesize,align=flush center,inner sep=3pt,line width=0.7pt},
+  n/.style={draw=cSteel,fill=white,rounded corners=3pt,minimum height=8mm,font=\footnotesize,align=flush center,inner sep=2.5pt,line width=0.5pt},
+  t/.style={draw=hlred,fill=hlredbg,rounded corners=3pt,minimum height=8mm,font=\footnotesize,align=flush left,inner sep=2.5pt,line width=0.6pt},
+  a/.style={-{Stealth[length=2.2mm,width=1.6mm]},line width=0.8pt,draw=cInk},
+  lab/.style={font=\scriptsize\itshape,inner sep=1.5pt,text=cInk,fill=white}]
+% ---- group I ----
+\node[g,text width=42mm] (gI) at (0,0) {\textbf{group I precipitate}\\AgCl, PbCl\(_2\)};
+\node[n,text width=23mm] (pb1) at (-1.35,-2.0) {hot filtrate:\\Pb\(^{2+}\)};
+\node[n,text width=23mm] (ag1) at (1.35,-2.0) {residue:\\AgCl};
+\draw[a] (gI.south) -- ++(0,-0.45) -| (pb1.north);
+\draw[a] (gI.south) -- ++(0,-0.45) -| (ag1.north);
+\node[lab] at (0,-0.85) {boil with water};
+\node[t,text width=23mm] (pbt) at (-1.35,-4.0) {KI: yellow PbI\(_2\); K\(_2\)CrO\(_4\): yellow PbCrO\(_4\)};
+\node[t,text width=23mm] (agt) at (1.35,-4.0) {dissolves in NH\(_3\); HNO\(_3\): white again};
+\draw[a] (pb1) -- (pbt); \draw[a] (ag1) -- (agt);
+% ---- group II ----
+\node[g,text width=48mm] (gII) at (7.3,0) {\textbf{group II precipitate}\\HgS, PbS, CuS (black)};
+\node[n,text width=24mm] (hg1) at (4.6,-2.0) {residue: HgS};
+\node[n,text width=36mm] (pc1) at (8.6,-2.0) {solution: Pb\(^{2+}\), Cu\(^{2+}\)};
+\draw[a] (gII.south) -- ++(0,-0.45) -| (hg1.north);
+\draw[a] (gII.south) -- ++(0,-0.45) -| (pc1.north);
+\node[lab] at (7.3,-0.85) {boil with dilute HNO\(_3\)};
+\node[t,text width=26mm] (hgt) at (4.6,-4.0) {aqua regia, then SnCl\(_2\): white Hg\(_2\)Cl\(_2\) turning grey (Hg)};
+\node[n,text width=22mm] (pb2) at (7.3,-4.0) {white PbSO\(_4\)};
+\node[n,text width=22mm] (cu2) at (9.9,-4.0) {filtrate: Cu\(^{2+}\)};
+\draw[a] (hg1) -- (hgt);
+\draw[a] (pc1.south) -- ++(0,-0.5) -| (pb2.north);
+\draw[a] (pc1.south) -- ++(0,-0.5) -| (cu2.north);
+\node[lab] at (8.6,-2.95) {dil.\ H\(_2\)SO\(_4\) + ethanol};
+\node[t,text width=22mm] (pbt2) at (7.3,-6.0) {ammonium acetate, then K\(_2\)CrO\(_4\): yellow PbCrO\(_4\)};
+\node[t,text width=22mm] (cut) at (9.9,-6.0) {excess NH\(_3\): deep blue; K\(_4\)[Fe(CN)\(_6\)]: chocolate brown};
+\draw[a] (pb2) -- (pbt2); \draw[a] (cu2) -- (cut);
+\end{tikzpicture}

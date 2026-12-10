@@ -1,0 +1,18 @@
+% fig:hgen-water-density: density of liquid water between 273 and 293 K, maximum at 277 K; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=9cm,height=5.6cm,xlabel={$T$ / K},ylabel={density / g\,cm$^{-3}$},
+  xmin=272,xmax=294,ymin=0.9980,ymax=1.0002,
+  xtick={273,277,281,285,289,293},
+  ytick={0.9980,0.9985,0.9990,0.9995,1.0000},
+  yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=4,/pgf/number format/zerofill},
+  scaled y ticks=false]
+\addplot[cPrim,thick,smooth,mark=*,mark size=1.2pt] coordinates {
+ (273.15,0.99984) (274.15,0.99990) (275.15,0.99994) (276.15,0.99997) (277.13,0.999972) (278.15,0.99996)
+ (279.15,0.99994) (280.15,0.99990) (281.15,0.99985) (282.15,0.99978) (283.15,0.99970) (285.15,0.99950)
+ (287.15,0.99924) (289.15,0.99894) (291.15,0.99860) (293.15,0.99820)};
+\draw[cSteel,dashed] (axis cs:277.13,0.99850) -- (axis cs:277.13,0.999972);
+\node[cSteel,anchor=west,font=\footnotesize] at (axis cs:277.4,0.99905){maximum, 277 K};
+\node[cCrim,anchor=west,font=\footnotesize] at (axis cs:274.6,0.99830){ice at 273 K: 0.917 (far off scale)};
+\draw[cCrim,-bookhead] (axis cs:274.6,0.99830) -- (axis cs:273.3,0.99803);
+\end{axis}
+\end{tikzpicture}

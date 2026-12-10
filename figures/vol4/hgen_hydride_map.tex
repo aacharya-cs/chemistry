@@ -1,0 +1,35 @@
+% fig:hgen-hydride-map: the three classes of hydride across the periodic table; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,x=0.68cm,y=-0.62cm]
+% ionic (saline)
+\foreach \c/\r/\s in {1/2/Li,1/3/Na,1/4/K,2/4/Ca,1/5/Rb,2/5/Sr,1/6/Cs,2/6/Ba}
+ {\fill[cCrim!28] (\c-1,\r-1) rectangle (\c,\r); \draw[cInk!60] (\c-1,\r-1) rectangle (\c,\r); \node at (\c-0.5,\r-0.5){\s};}
+% intermediate
+\foreach \c/\r/\s in {2/2/Be,2/3/Mg,11/4/Cu,12/4/Zn,11/5/Ag,12/5/Cd,11/6/Au,12/6/Hg}
+ {\fill[cGrey!30] (\c-1,\r-1) rectangle (\c,\r); \draw[cInk!60] (\c-1,\r-1) rectangle (\c,\r); \node at (\c-0.5,\r-0.5){\s};}
+% covalent
+\foreach \c/\r/\s in {13/2/B,14/2/C,15/2/N,16/2/O,17/2/F,13/3/Al,14/3/Si,15/3/P,16/3/S,17/3/Cl,
+ 13/4/Ga,14/4/Ge,15/4/As,16/4/Se,17/4/Br,13/5/In,14/5/Sn,15/5/Sb,16/5/Te,17/5/I,13/6/Tl,14/6/Pb,15/6/Bi,16/6/Po,17/6/At}
+ {\fill[cPrim!25] (\c-1,\r-1) rectangle (\c,\r); \draw[cInk!60] (\c-1,\r-1) rectangle (\c,\r); \node at (\c-0.5,\r-0.5){\s};}
+% metallic (interstitial)
+\foreach \c/\r/\s in {3/4/Sc,4/4/Ti,5/4/V,6/4/Cr,10/4/Ni,3/5/Y,4/5/Zr,5/5/Nb,10/5/Pd,3/6/La,4/6/Hf,5/6/Ta,10/6/Pt}
+ {\fill[cAmber!45] (\c-1,\r-1) rectangle (\c,\r); \draw[cInk!60] (\c-1,\r-1) rectangle (\c,\r); \node at (\c-0.5,\r-0.5){\s};}
+% no stable binary hydride (hydride gap and noble gases)
+\foreach \c/\r/\s in {7/4/Mn,8/4/Fe,9/4/Co,6/5/Mo,7/5/Tc,8/5/Ru,9/5/Rh,6/6/W,7/6/Re,8/6/Os,9/6/Ir,
+ 18/1/He,18/2/Ne,18/3/Ar,18/4/Kr,18/5/Xe,18/6/Rn}
+ {\draw[cInk!60] (\c-1,\r-1) rectangle (\c,\r); \node at (\c-0.5,\r-0.5){\s};}
+% hydrogen itself
+\fill[cTeal!30] (0,0) rectangle (1,1); \draw[cInk!60] (0,0) rectangle (1,1); \node at (0.5,0.5){H};
+% hydride gap outline: groups 7-9 and the heavier group 6 metals
+\draw[cCrim,very thick,dashed] (6,3) -- (9,3) -- (9,6) -- (5,6) -- (5,4) -- (6,4) -- cycle;
+\node[cCrim,anchor=south] at (7.5,3){hydride gap};
+% group numbers
+\foreach \g in {1,2,...,18}{\node[cSteel,anchor=south] at (\g-0.5,0){\g};}
+% legend
+\begin{scope}[shift={(0,7.0)}]
+\fill[cCrim!28] (0,0) rectangle (0.6,0.6); \draw[cInk!60] (0,0) rectangle (0.6,0.6); \node[anchor=west] at (0.7,0.3){ionic (saline)};
+\fill[cPrim!25] (5.2,0) rectangle (5.8,0.6); \draw[cInk!60] (5.2,0) rectangle (5.8,0.6); \node[anchor=west] at (5.9,0.3){covalent (molecular)};
+\fill[cAmber!45] (11,0) rectangle (11.6,0.6); \draw[cInk!60] (11,0) rectangle (11.6,0.6); \node[anchor=west] at (11.7,0.3){metallic (interstitial)};
+\fill[cGrey!30] (0,1.0) rectangle (0.6,1.6); \draw[cInk!60] (0,1.0) rectangle (0.6,1.6); \node[anchor=west] at (0.7,1.3){intermediate: polymeric, covalent or unstable};
+\draw[cInk!60] (11,1.0) rectangle (11.6,1.6); \node[anchor=west] at (11.7,1.3){no stable binary hydride};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+% fig:pbc-silicones: chain building from R2SiCl2, chain stopping by R3SiCl, cross-linking by RSiCl3 (R = CH3)
+\begin{tikzpicture}[font=\footnotesize]
+\tikzset{si/.style={inner sep=1pt,font=\small},ox/.style={inner sep=0.8pt,font=\small,text=cCrim},me/.style={inner sep=0.5pt,font=\scriptsize,text=cSteel}}
+% top chain: Me3Si-O-[SiMe2-O]-SiMe2-O-SiMe3 with one branch Si
+\foreach \x/\n in {0/s0,1.5/s1,3.0/s2,4.5/s3,6.0/s4} \node[si] (\n) at (\x,0) {Si};
+\foreach \x/\n in {0.75/o1,2.25/o2,3.75/o3,5.25/o4} \node[ox] (\n) at (\x,0) {O};
+\foreach \a/\b in {s0/o1,o1/s1,s1/o2,o2/s2,s2/o3,o3/s3,s3/o4,o4/s4} \draw[line width=0.8pt] (\a)--(\b);
+% methyl groups
+\foreach \n in {s0,s1,s3,s4} {\node[me] (\n u) at ($(\n)+(0,0.62)$) {CH$_3$}; \draw[line width=0.6pt] (\n)--(\n u);}
+\foreach \n in {s0,s1,s2,s3,s4} {\node[me] (\n d) at ($(\n)+(0,-0.62)$) {CH$_3$}; \draw[line width=0.6pt] (\n)--(\n d);}
+\node[me] (s0l) at (-0.85,0) {H$_3$C}; \draw[line width=0.6pt] (s0)--(s0l);
+\node[me] (s4r) at (6.85,0) {CH$_3$}; \draw[line width=0.6pt] (s4)--(s4r);
+% cross-link from s2 upwards to a second chain
+\node[ox] (ox) at (3.0,0.75) {O}; \draw[line width=0.8pt] (s2)--(ox);
+\node[si] (t2) at (3.0,1.5) {Si}; \draw[line width=0.8pt] (ox)--(t2);
+\node[ox] (tl) at (2.25,1.5) {O}; \node[ox] (tr) at (3.75,1.5) {O};
+\draw[line width=0.8pt] (tl)--(t2)--(tr);
+\draw[line width=0.8pt,dash pattern=on 1.5pt off 1.5pt] (tl)--(1.6,1.5); \draw[line width=0.8pt,dash pattern=on 1.5pt off 1.5pt] (tr)--(4.4,1.5);
+\node[me] (t2u) at (3.0,2.12) {CH$_3$}; \draw[line width=0.6pt] (t2)--(t2u);
+% labels
+\draw[leader,cAcc] (-0.05,-0.85)--(-0.6,-1.55) node[below,text=cAcc,align=center] {chain stopper\\from (CH$_3$)$_3$SiCl};
+\draw[leader,cPrim] (1.55,-0.85)--(2.0,-1.55) node[below,text=cPrim,align=center] {chain unit\\from (CH$_3$)$_2$SiCl$_2$};
+\draw[leader,cFor] (3.25,1.65)--(5.4,2.05) node[right,text=cFor,align=left] {cross-link\\from CH$_3$SiCl$_3$};
+\draw[leader,cAcc] (6.05,-0.85)--(6.4,-1.55) node[below,text=cAcc,align=center] {chain stopper};
+\end{tikzpicture}

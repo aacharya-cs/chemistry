@@ -1,0 +1,26 @@
+% fig:pbc-ns-pair-energy: energy to remove the ns2 pair, groups 13 (IE2+IE3) and 14 (IE3+IE4); data of tab:pbc-atomic and IE4 (measured)
+\begin{tikzpicture}
+\begin{axis}[name=g13,width=6.9cm,height=5.8cm,xmin=1.6,xmax=6.4,xtick={2,3,4,5,6},xlabel={period},
+  ylabel={energy / kJ mol$^{-1}$},ymin=4200,ymax=6500,ytick={4500,5000,5500,6000},
+  /pgf/number format/1000 sep={},title={\footnotesize (a) group 13: $\Delta_\mathrm{i}H_2+\Delta_\mathrm{i}H_3$},
+  tick label style={font=\footnotesize},label style={font=\footnotesize},clip=false]
+\addplot[cCrim,thick,mark=*,mark size=1.8pt] coordinates {(2,6086)(3,4562)(4,4941)(5,4524)(6,4848)};
+\node[font=\footnotesize,anchor=south west] at (axis cs:2,6086){B};
+\node[font=\footnotesize,anchor=north] at (axis cs:3,4530){Al};
+\node[font=\footnotesize,anchor=south] at (axis cs:4,4970){Ga};
+\node[font=\footnotesize,anchor=north] at (axis cs:5,4490){In};
+\node[font=\footnotesize,anchor=south] at (axis cs:6,4880){Tl};
+\node[font=\scriptsize,text=cSteel,align=center] at (axis cs:4.6,5600){cost rises at Ga (after $3d^{10}$)\\and at Tl (after $4f^{14}5d^{10}$)};
+\end{axis}
+\begin{axis}[at={(g13.east)},anchor=west,xshift=1.9cm,width=6.9cm,height=5.8cm,xmin=1.6,xmax=6.4,xtick={2,3,4,5,6},
+  xlabel={period},ylabel={energy / kJ mol$^{-1}$},ymin=6400,ymax=11400,ytick={7000,8000,9000,10000,11000},
+  scaled y ticks=false,/pgf/number format/1000 sep={},title={\footnotesize (b) group 14: $\Delta_\mathrm{i}H_3+\Delta_\mathrm{i}H_4$},
+  tick label style={font=\footnotesize},label style={font=\footnotesize},clip=false]
+\addplot[cPrim,thick,mark=triangle*,mark size=2.2pt] coordinates {(2,10843)(3,7588)(4,7713)(5,6873)(6,7164)};
+\node[font=\footnotesize,anchor=south west] at (axis cs:2,10843){C};
+\node[font=\footnotesize,anchor=north] at (axis cs:3,7520){Si};
+\node[font=\footnotesize,anchor=south] at (axis cs:4,7760){Ge};
+\node[font=\footnotesize,anchor=north east] at (axis cs:4.95,6873){Sn};
+\node[font=\footnotesize,anchor=south] at (axis cs:6,7210){Pb};
+\end{axis}
+\end{tikzpicture}

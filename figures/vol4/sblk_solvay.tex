@@ -1,0 +1,29 @@
+% fig:sblk-solvay: flow diagram of the Solvay process (NH3 and CO2 recycled)
+\begin{tikzpicture}[font=\footnotesize,
+  unit/.style={bx, draw=cInk, fill=cPrim!8, text width=4.3cm, font=\scriptsize},
+  flow/.style={-bookhead, thick, cInk},
+  rec/.style={-bookhead, thick, cTeal},
+  co2/.style={-bookhead, thick, cAcc}]
+\node[unit] (tower) at (0,0) {\footnotesize carbonation tower\\[1pt]$\mathrm{NaCl + NH_3 + CO_2 + H_2O}$\\$\to \mathrm{NaHCO_3(s) + NH_4Cl}$};
+\node[unit] (calc) at (6.8,0) {\footnotesize calciner\\[1pt]$\mathrm{2NaHCO_3 \to Na_2CO_3}$\\$+\ \mathrm{H_2O + CO_2}$};
+\node[unit] (kiln) at (0,-3.6) {\footnotesize lime kiln\\[1pt]$\mathrm{CaCO_3 \to CaO + CO_2}$};
+\node[unit] (rec) at (6.8,-3.6) {\footnotesize ammonia recovery\\[1pt]$\mathrm{2NH_4Cl + Ca(OH)_2}$\\$\to \mathrm{2NH_3 + CaCl_2 + 2H_2O}$};
+% inputs and outputs
+\node[anchor=east, align=right] (brine) at (-2.8,0) {brine\\(NaCl)};
+\draw[flow] (brine) -- (tower);
+\node[anchor=east, align=right] (lime) at (-2.8,-3.6) {limestone,\\fuel};
+\draw[flow] (lime) -- (kiln);
+\node[anchor=west, align=left] (soda) at (9.6,0) {$\mathrm{Na_2CO_3}$\\(product)};
+\draw[flow] (calc) -- (soda);
+\node[anchor=west, align=left] (cacl) at (9.6,-3.6) {$\mathrm{CaCl_2}$\\(by-product)};
+\draw[flow] (rec) -- (cacl);
+% main flows
+\draw[flow] (tower) -- node[above]{$\mathrm{NaHCO_3}$} (calc);
+\draw[flow] ([xshift=1.6cm]tower.south) -- ++(0,-1.0) -| node[pos=0.3, above]{$\mathrm{NH_4Cl}$ solution} ([xshift=-1.2cm]rec.north);
+\draw[flow] (kiln) -- node[above]{$\mathrm{CaO}$} node[below]{(slaked)} (rec);
+% recycles
+\draw[rec] (rec.south) -- ++(0,-0.55) -| node[pos=0.25, below]{$\mathrm{NH_3}$ recycled} ([xshift=-1.4cm]kiln.south);
+\draw[rec] ([xshift=-1.4cm]kiln.north) -- node[left]{$\mathrm{NH_3}$} ([xshift=-1.4cm]tower.south);
+\draw[co2] ([xshift=0.4cm]kiln.north) -- node[right]{$\mathrm{CO_2}$} ([xshift=0.4cm]tower.south);
+\draw[co2] (calc.north) -- ++(0,0.5) -| node[pos=0.25, above]{$\mathrm{CO_2}$ recycled} (tower.north);
+\end{tikzpicture}

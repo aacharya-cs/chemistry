@@ -1,0 +1,27 @@
+% fig:hgen-fuel-energy: energy released on combustion per gram and per litre for hydrogen and three fuels; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+% ---- left: kJ per gram, 0..150 -> 0..3.75 cm
+\begin{scope}
+\draw[cInk] (0,0) -- (5.0,0); \draw[cInk] (0,0) -- (0,3.9);
+\foreach \v in {0,50,100,150}{\draw[cInk] (0,\v/40) -- (-0.08,\v/40) node[left]{\v};}
+\node[rotate=90,anchor=south] at (-0.75,1.9){energy per gram / kJ\,g$^{-1}$};
+\foreach \x/\lab/\v/\c in {0.6/{$\mathrm{H_2}$}/141.8/cCrim,1.8/{$\mathrm{CH_4}$}/55.5/cAcc,3.05/propane/50.3/cAmber,4.35/octane/47.9/cSteel}{
+  \fill[\c!50] (\x-0.3,0) rectangle (\x+0.3,\v/40); \draw[\c] (\x-0.3,0) rectangle (\x+0.3,\v/40);
+  \node[above] at (\x,\v/40){\v}; \node[below] at (\x,0){\lab};}
+\end{scope}
+% ---- right: MJ per litre, 0..35 -> 0..3.5 cm
+\begin{scope}[xshift=6.4cm]
+\draw[cInk] (0,0) -- (6.9,0); \draw[cInk] (0,0) -- (0,3.9);
+\foreach \v in {0,10,20,30}{\draw[cInk] (0,\v/10) -- (-0.08,\v/10) node[left]{\v};}
+\node[rotate=90,anchor=south] at (-0.65,1.9){energy per litre / MJ\,L$^{-1}$};
+\foreach \x/\v/\c in {0.55/0.013/cCrim,1.65/5.7/cCrim,2.75/10.0/cCrim,3.85/0.039/cAcc,4.95/24.8/cAmber,6.05/33.7/cSteel}{
+  \fill[\c!50] (\x-0.3,0) rectangle (\x+0.3,\v/10); \draw[\c] (\x-0.3,0) rectangle (\x+0.3,\v/10);
+  \node[above] at (\x,\v/10){\v};}
+\node[below,align=center] at (0.55,0){$\mathrm{H_2}$\\gas};
+\node[below,align=center] at (1.65,0){$\mathrm{H_2}$\\700 bar};
+\node[below,align=center] at (2.75,0){$\mathrm{H_2}$\\liquid};
+\node[below,align=center] at (3.85,0){$\mathrm{CH_4}$\\gas};
+\node[below,align=center] at (4.95,0){propane\\liquid};
+\node[below,align=center] at (6.05,0){octane\\liquid};
+\end{scope}
+\end{tikzpicture}

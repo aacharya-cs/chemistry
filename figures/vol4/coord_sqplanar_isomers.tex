@@ -1,0 +1,26 @@
+% fig:coord-sqplanar-isomers: geometrical isomers of square planar Pt(II) complexes, drawn flat (all five atoms
+% in the page). Left: cis- and trans-[PtCl2(NH3)2] (cisplatin is the cis isomer). Right: the three isomers of
+% [PtBrCl(NH3)(py)], fixed by which ligand is trans to Cl. \figinput (macro with # parameters).
+\begin{tikzpicture}[font=\small,lig/.style={inner sep=1pt},met/.style={inner sep=1pt,font=\small\bfseries},
+  bond/.style={cInk,line width=0.9pt}]
+% #1 x, #2 top-left, #3 top-right, #4 bottom-right, #5 bottom-left, #6 caption
+\def\sqp#1#2#3#4#5#6{%
+ \begin{scope}[xshift=#1cm]
+ \foreach \a in {45,135,225,315}{\draw[bond] (0,0)--(\a:0.95);}
+ \draw[cGrey,thin line] (45:1.05)--(135:1.05)--(225:1.05)--(315:1.05)--cycle;
+ \node[met,fill=white] at (0,0){Pt};
+ \node[lig,anchor=south east] at (135:0.95){#2}; \node[lig,anchor=south west] at (45:0.95){#3};
+ \node[lig,anchor=north west] at (315:0.95){#4}; \node[lig,anchor=north east] at (225:0.95){#5};
+ \node[align=center,anchor=north] at (0,-1.25){#6};
+ \end{scope}}
+\def\A{H$_3$N}\def\Ar{NH$_3$}\def\C{\textcolor{cCrim}{Cl}}
+\sqp{0}{\C}{\C}{\Ar}{\A}{\textit{cis} (cisplatin)\\Cl--Pt--Cl $90^\circ$}
+\sqp{3.2}{\C}{\Ar}{\C}{\A}{\textit{trans}\\Cl--Pt--Cl $180^\circ$}
+\draw[cGrey,thin line] (4.9,-2.1)--(4.9,1.4);
+\def\B{\textcolor{cTeal}{Br}}\def\P{py}
+\sqp{6.8}{\C}{\B}{\P}{\A}{Cl \textit{trans} to py}
+\sqp{9.9}{\C}{\B}{\Ar}{\P}{Cl \textit{trans} to NH$_3$}
+\sqp{13.0}{\C}{\P}{\B}{\A}{Cl \textit{trans} to Br}
+\node[font=\small\bfseries] at (1.6,1.75){$\mathrm{[PtCl_2(NH_3)_2]}$, type $\mathrm{MA_2B_2}$};
+\node[font=\small\bfseries] at (9.9,1.75){$\mathrm{[PtBrCl(NH_3)(py)]}$, type MABCD: three isomers};
+\end{tikzpicture}

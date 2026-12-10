@@ -1,0 +1,21 @@
+% fig:qual-group3-scheme: separation and confirmation of the group III cations; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  g/.style={draw=cSteel,fill=hlgreybg,rounded corners=3pt,minimum height=9mm,font=\footnotesize,align=flush center,inner sep=3pt,line width=0.7pt},
+  n/.style={draw=cSteel,fill=white,rounded corners=3pt,minimum height=8mm,font=\footnotesize,align=flush center,inner sep=2.5pt,line width=0.5pt},
+  t/.style={draw=hlred,fill=hlredbg,rounded corners=3pt,minimum height=8mm,font=\footnotesize,align=flush left,inner sep=2.5pt,line width=0.6pt},
+  a/.style={-{Stealth[length=2.2mm,width=1.6mm]},line width=0.8pt,draw=cInk},
+  lab/.style={font=\scriptsize\itshape,inner sep=1.5pt,text=cInk,fill=white}]
+\node[g,text width=70mm] (g) at (3.0,0) {\textbf{group III precipitate}\\Fe(OH)\(_3\) red-brown, Al(OH)\(_3\) white, Cr(OH)\(_3\) grey-green};
+\node[n,text width=40mm,fill=hlambbg,draw=hlamb] (fe) at (0,-2.2) {residue: Fe(OH)\(_3\) (brown)};
+\node[n,text width=52mm] (sol) at (6.6,-2.2) {solution: [Al(OH)\(_4\)]\(^-\) (colourless),\\CrO\(_4^{2-}\) (yellow if Cr present)};
+\draw[a] (g.south) -- ++(0,-0.55) -| (fe.north);
+\draw[a] (g.south) -- ++(0,-0.55) -| (sol.north);
+\node[lab] at (3.0,-1.0) {boil with NaOH + H\(_2\)O\(_2\)};
+\node[t,text width=40mm] (fet) at (0,-4.4) {dissolve in dilute HCl;\\K\(_4\)[Fe(CN)\(_6\)]: Prussian blue;\\KSCN: blood red};
+\node[t,text width=34mm] (crt) at (4.9,-4.4) {Cr: acetic acid + lead acetate: yellow PbCrO\(_4\); or H\(_2\)O\(_2\) + amyl alcohol in acid: blue CrO\(_5\)};
+\node[t,text width=34mm] (alt) at (8.9,-4.4) {Al: NH\(_4\)Cl (or HCl, then NH\(_3\)): white Al(OH)\(_3\); blue lake with litmus};
+\draw[a] (fe) -- (fet);
+\draw[a] (sol.south) -- ++(0,-0.5) -| (crt.north);
+\draw[a] (sol.south) -- ++(0,-0.5) -| (alt.north);
+\node[lab] at (6.6,-3.2) {divide into two portions};
+\end{tikzpicture}

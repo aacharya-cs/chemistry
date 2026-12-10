@@ -1,0 +1,29 @@
+% fig:envir-ozone-cycle: the Cl/ClO catalytic cycle destroying ozone, with initiation and reservoirs; cached by \tikzfig
+\begin{tikzpicture}[font=\small,
+  sp/.style={draw=cInk,thick,rounded corners=2pt,fill=cMoon,minimum width=1.5cm,minimum height=7mm},
+  arr/.style={-{Stealth[length=2.6mm]},very thick,cCrim},
+  side/.style={-{Stealth[length=2.2mm]},thick,cInk}]
+\node[sp] (cl) at (0,0) {$\mathrm{Cl^{\bullet}}$};
+\node[sp] (clo) at (5,0) {$\mathrm{ClO^{\bullet}}$};
+% top arc: Cl + O3 -> ClO + O2
+\draw[arr] (cl.north) to[out=60,in=120] coordinate[pos=0.25] (a1) coordinate[pos=0.75] (a2) (clo.north);
+\node[text=cInk] (o3) at (1.0,2.15) {$\mathrm{O_3}$};
+\node[text=cInk] (o2a) at (4.0,2.15) {$\mathrm{O_2}$};
+\draw[side] (o3) -- (a1);
+\draw[side] (a2) -- (o2a);
+% bottom arc: ClO + O -> Cl + O2
+\draw[arr] (clo.south) to[out=-120,in=-60] coordinate[pos=0.25] (b1) coordinate[pos=0.75] (b2) (cl.south);
+\node[text=cInk] (o) at (4.0,-2.15) {$\mathrm{O}$};
+\node[text=cInk] (o2b) at (1.0,-2.15) {$\mathrm{O_2}$};
+\draw[side] (o) -- (b1);
+\draw[side] (b2) -- (o2b);
+\node[text=cSteel,align=center] at (2.5,0) {net:\\$\mathrm{O_3 + O \to 2O_2}$};
+% initiation
+\node[text=cInk] (cfc) at (-3.3,0) {$\mathrm{CF_2Cl_2}$};
+\draw[side,cPrim] (cfc) -- node[above,text=cPrim]{$h\nu$} (cl.west);
+% reservoirs
+\node[text=cGrey!80!black] (hcl) at (-1.6,-2.15) {HCl};
+\draw[side,cGrey,dashed] (cl.south west) -- node[left,text=cGrey!80!black,pos=0.4]{$+\mathrm{CH_4}$} (hcl);
+\node[text=cGrey!80!black] (clono) at (7.0,-2.15) {$\mathrm{ClONO_2}$};
+\draw[side,cGrey,dashed] (clo.south east) -- node[right,text=cGrey!80!black,pos=0.4]{$+\mathrm{NO_2}$} (clono);
+\end{tikzpicture}

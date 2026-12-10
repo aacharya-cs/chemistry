@@ -1,0 +1,32 @@
+% fig:qual-cation-groups: the separation of the syllabus cations into groups 0 to VI; cached by \tikzfig
+\begin{tikzpicture}[x=1cm,y=1cm,
+  s/.style={draw=cSteel,fill=hlgreybg,rounded corners=3pt,text width=50mm,minimum height=9mm,font=\footnotesize,align=flush center,inner sep=3pt,line width=0.7pt},
+  p/.style={draw,rounded corners=3pt,text width=44mm,minimum height=9mm,font=\footnotesize,align=flush left,inner sep=3pt,line width=0.7pt},
+  w/.style={font=\scriptsize\itshape,text=cSteel,align=left,anchor=west,text width=34mm},
+  a/.style={-{Stealth[length=2.2mm,width=1.6mm]},line width=0.8pt,draw=cInk},
+  lab/.style={font=\scriptsize\itshape,inner sep=1.5pt,text=cInk}]
+\node[s,fill=white] (s0) at (0,0) {\textbf{original salt}};
+\node[p,draw=cSteel,fill=white] (p0) at (6.75,0) {\textbf{group 0}: warm with NaOH \(\to\) NH\(_3\): NH\(_4^+\)};
+\node[s] (s1) at (0,-1.55) {solution + dilute HCl};
+\node[p,draw=hlgrey,fill=white] (p1) at (6.75,-1.55) {\textbf{I}: AgCl, PbCl\(_2\) (white)};
+\node[s] (s2) at (0,-3.1) {filtrate + H\(_2\)S in about 0.3 M HCl};
+\node[p,draw=cInk,fill=cGrey!30] (p2) at (6.75,-3.1) {\textbf{II}: HgS, PbS, CuS (black)};
+\node[s] (s3) at (0,-4.85) {filtrate: boil off H\(_2\)S; conc.\ HNO\(_3\) (Fe\(^{2+}\to\)Fe\(^{3+}\)); NH\(_4\)Cl, then NH\(_4\)OH};
+\node[p,draw=hlamb,fill=hlambbg] (p3) at (6.75,-4.85) {\textbf{III}: Fe(OH)\(_3\) red-brown, Al(OH)\(_3\) white, Cr(OH)\(_3\) green};
+\node[s] (s4) at (0,-6.6) {filtrate (ammoniacal) + H\(_2\)S};
+\node[p,draw=hlteal,fill=hltealbg] (p4) at (6.75,-6.6) {\textbf{IV}: ZnS white, MnS buff, NiS black};
+\node[s] (s5) at (0,-8.25) {filtrate: boil off H\(_2\)S; (NH\(_4\))\(_2\)CO\(_3\) with NH\(_4\)Cl, NH\(_4\)OH};
+\node[p,draw=hlblue,fill=hlbluebg] (p5) at (6.75,-8.25) {\textbf{V}: BaCO\(_3\), CaCO\(_3\) (white)};
+\node[s,fill=white] (s6) at (0,-9.9) {filtrate};
+\node[p,draw=hlvio,fill=hlviobg] (p6) at (6.75,-9.9) {\textbf{VI}: Mg\(^{2+}\) (Na\(_2\)HPO\(_4\) + NH\(_3\) \(\to\) MgNH\(_4\)PO\(_4\))};
+\foreach \i/\j in {0/1,1/2,2/3,3/4,4/5,5/6} {\draw[a] (s\i.south) -- (s\j.north);}
+\foreach \i in {0,...,5} {\draw[a] (s\i.east) -- (p\i.west) node[lab,midway,above=1pt] {\ifnum\i=0 portion\else precipitate\fi};}
+\draw[a] (s6.east) -- (p6.west) node[lab,midway,above=1pt] {test};
+% controlling ideas
+\node[w] at (9.15,-1.55) {only these chlorides have small \(K_\mathrm{sp}\)};
+\node[w] at (9.15,-3.1) {\([\mathrm{S^{2-}}]\approx10^{-20}\) M: least soluble sulphides only};
+\node[w] at (9.15,-4.85) {buffer: \([\mathrm{OH^-}]\approx2\times10^{-6}\) M; only M(OH)\(_3\); Zn, Ni held as ammines};
+\node[w] at (9.15,-6.6) {\([\mathrm{S^{2-}}]\approx10^{-6}\) M: all remaining sulphides};
+\node[w] at (9.15,-8.25) {NH\(_4^+\) lowers \([\mathrm{CO_3^{2-}}]\); MgCO\(_3\) stays dissolved};
+\node[w] at (9.15,0) {test first: later reagents add NH\(_4^+\)};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+% fig:envir-atmosphere-layers: temperature against altitude (standard atmosphere), layers and ozone layer; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=9.6cm,height=7.4cm,xmin=170,xmax=300,ymin=0,ymax=100,
+  xlabel={temperature / K},ylabel={height / km},
+  xtick={180,200,220,240,260,280,300},ytick={0,10,20,30,40,50,60,70,80,90,100},
+  axis lines=left,clip=false,tick label style={font=\small},label style={font=\small}]
+% ozone layer band
+\fill[cAmber!30] (axis cs:170,15) rectangle (axis cs:300,35);
+\node[font=\small,text=cAcc!80!black,anchor=east] at (axis cs:298,25){ozone layer};
+% layer boundaries, labelled at the left where the curve leaves room
+\draw[cGrey,densely dashed] (axis cs:170,11)--(axis cs:300,11);
+\draw[cGrey,densely dashed] (axis cs:170,50)--(axis cs:300,50);
+\draw[cGrey,densely dashed] (axis cs:170,86)--(axis cs:300,86);
+\node[font=\small,text=cSteel,anchor=south west] at (axis cs:171,11){tropopause};
+\node[font=\small,text=cSteel,anchor=south west] at (axis cs:171,50){stratopause};
+\node[font=\small,text=cSteel,anchor=south east] at (axis cs:299,86){mesopause};
+% layer names
+\node[font=\small\bfseries,text=cInk,anchor=west] at (axis cs:171,4.5){troposphere};
+\node[font=\small\bfseries,text=cInk,anchor=west] at (axis cs:171,40){stratosphere};
+\node[font=\small\bfseries,text=cInk,anchor=west] at (axis cs:171,66){mesosphere};
+\node[font=\small\bfseries,text=cInk,anchor=west] at (axis cs:203,95){thermosphere};
+% temperature profile
+\addplot[cPrim,very thick] coordinates {(288,0) (217,11) (217,20) (229,32) (271,47) (271,51) (215,71) (187,86) (187,91) (195,100)};
+\end{axis}
+\end{tikzpicture}

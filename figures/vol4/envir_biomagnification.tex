@@ -1,0 +1,15 @@
+% fig:envir-biomagnification: DDT concentration up an estuarine food chain, log scale (rounded classic values); cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=10.6cm,height=6.6cm,ybar,bar width=10mm,ymode=log,log origin=infty,
+  ymin=1e-5,ymax=200,
+  xmin=0.4,xmax=5.6,xtick={1,2,3,4,5},
+  xticklabels={water,plankton,small fish,large fish,fish-eating\\birds},
+  x tick label style={font=\small,align=center},
+  ylabel={DDT concentration / ppm},
+  ytick={1e-5,1e-4,1e-3,1e-2,1e-1,1,10,100},
+  axis lines=left,clip=false,tick label style={font=\small},label style={font=\small},
+  nodes near coords,nodes near coords style={font=\small,text=cInk},
+  point meta=explicit symbolic]
+\addplot[fill=cTeal!55,draw=cInk] coordinates {(1,0.00005)[0.00005] (2,0.04)[0.04] (3,0.5)[0.5] (4,2)[2] (5,25)[25]};
+\end{axis}
+\end{tikzpicture}

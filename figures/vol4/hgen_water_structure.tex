@@ -1,0 +1,56 @@
+% fig:hgen-water-structure: (a) the water molecule; (b) tetrahedral hydrogen bonding round one molecule in ice; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+% ---------------- (a) the molecule
+\begin{scope}
+\node[circle,fill=cCrim!30,draw=cCrim,minimum size=9mm] (O) at (0,0) {O};
+\node[circle,fill=cGrey!20,draw=cInk,minimum size=6mm] (H1) at (-1.27,-0.98) {H};
+\node[circle,fill=cGrey!20,draw=cInk,minimum size=6mm] (H2) at (1.27,-0.98) {H};
+\draw[very thick,cInk] (O) -- (H1);
+\draw[very thick,cInk] (O) -- (H2);
+% lone pairs
+\foreach \a in {57,123}{
+  \draw[cPrim,fill=cPrim!12] (\a:0.95) ellipse [x radius=0.3,y radius=0.17,rotate=\a];
+  \fill[cPrim] (\a:0.95) ++(\a+90:0.08) circle (1.1pt);
+  \fill[cPrim] (\a:0.95) ++(\a-90:0.08) circle (1.1pt);}
+\node[cPrim,anchor=south] at (0,1.25){two lone pairs};
+% angle
+\draw[cSteel] (-127.75:0.75) arc[start angle=-127.75,end angle=-52.25,radius=0.75];
+\node[cSteel] at (0,-1.05){$104.5^\circ$};
+% bond length
+\node[cSteel,anchor=east] at (-0.75,-0.25){96 pm};
+% partial charges
+\node[cCrim] at (0.62,0.28){$\delta-$};
+\node at (-1.27,-1.52){$\delta+$};
+\node at (1.27,-1.52){$\delta+$};
+% dipole
+\draw[-bookhead,thick,cPlum] (2.05,-1.1) -- (2.05,0.2);
+\node[cPlum,anchor=west,align=left] at (2.1,-0.45){$\mu = 1.85$ D};
+\node[anchor=north] at (0.3,-2.7){(a) the molecule};
+\end{scope}
+% ---------------- (b) tetrahedral hydrogen bonding in ice
+\begin{scope}[xshift=7.6cm,yshift=-0.15cm]
+\coordinate (C) at (0,0);
+% neighbours: below (accept H from centre), above (donate H to centre)
+\coordinate (NL) at (-1.6,-1.3); \coordinate (NR) at (1.6,-1.3);
+\coordinate (UL) at (-1.6,1.3);  \coordinate (UR) at (1.6,1.3);
+% centre's own H atoms point down to NL, NR
+\coordinate (h1) at ($(C)!0.33!(NL)$); \coordinate (h2) at ($(C)!0.33!(NR)$);
+% neighbours above point their H at the centre
+\coordinate (h3) at ($(UL)!0.33!(C)$); \coordinate (h4) at ($(UR)!0.33!(C)$);
+\draw[very thick,cInk] (C) -- (h1); \draw[very thick,cInk] (C) -- (h2);
+\draw[very thick,cInk] (UL) -- (h3); \draw[very thick,cInk] (UR) -- (h4);
+\draw[cCrim,thick,densely dotted] (h1) -- (NL); \draw[cCrim,thick,densely dotted] (h2) -- (NR);
+\draw[cCrim,thick,densely dotted] (h3) -- (C); \draw[cCrim,thick,densely dotted] (h4) -- (C);
+% outer H atoms on neighbours (drawn short, greyed)
+\foreach \P/\d in {NL/200,NR/-20,UL/160,UR/20}{\draw[thick,cGrey] (\P) -- ++(\d:0.9) node[circle,fill=cGrey!15,draw=cGrey,inner sep=0.6pt]{H};}
+\foreach \P/\d in {NL/-100,NR/-80}{\draw[thick,cGrey] (\P) -- ++(\d:0.9) node[circle,fill=cGrey!15,draw=cGrey,inner sep=0.6pt]{H};}
+\foreach \P in {NL,NR,UL,UR}{\node[circle,fill=cCrim!20,draw=cCrim,minimum size=6.5mm] at (\P){O};}
+\node[circle,fill=cCrim!30,draw=cCrim,minimum size=6.5mm] at (C){O};
+\foreach \h in {h1,h2,h3,h4}{\node[circle,fill=cGrey!20,draw=cInk,inner sep=1pt] at (\h){H};}
+% labels
+\node[cCrim,anchor=west] at (0.95,0.25){hydrogen bond};
+\draw[cSteel,<->] ($(C)+(0.28,-0.35)$) -- ($(NL)+(0.28,-0.35)$);
+\node[cSteel,anchor=north west] at (-0.55,-1.0){276 pm};
+\node[anchor=north] at (0,-2.55){(b) four neighbours in ice};
+\end{scope}
+\end{tikzpicture}

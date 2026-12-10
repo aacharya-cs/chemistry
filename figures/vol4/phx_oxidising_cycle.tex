@@ -1,0 +1,33 @@
+% fig:phx-oxidising-cycle: enthalpy staircase 1/2 X2 -> X(g) -> X-(g) -> X-(aq) for F (-764) and Cl (-608); cached by \tikzfig
+\begin{tikzpicture}[font=\scriptsize,y=0.0058cm,x=1cm]
+% axis
+\draw[-{Stealth},cInk,line width=0.6pt] (0,-820) -- (0,300) node[above,font=\footnotesize]{$H$ / kJ mol$^{-1}$};
+\foreach \v in {-800,-600,-400,-200,0,200}{\draw[cInk] (-0.08,\v) -- (0,\v) node[left,font=\scriptsize]{$\v$};}
+\draw[guide] (0,0) -- (12.3,0);
+% fluorine (levels 0, 79, -249, -764)
+\begin{scope}[xshift=0.6cm]
+\node[font=\footnotesize,text=cPrim] at (2.6,250) {fluorine};
+\draw[line width=1.4pt,cPrim] (0,0) -- (1.1,0) node[below,midway,text=cInk]{$\tfrac12$F$_2$};
+\draw[line width=1.4pt,cPrim] (1.5,79) -- (2.6,79) node[above,midway,text=cInk]{F(g)};
+\draw[line width=1.4pt,cPrim] (3.0,-249) -- (4.1,-249) node[below,midway,text=cInk]{F$^-$(g)};
+\draw[line width=1.4pt,cPrim] (4.5,-764) -- (5.6,-764) node[below,midway,text=cInk]{F$^-$(aq)};
+\draw[-{Stealth},cCrim,line width=0.8pt] (1.3,0) -- (1.3,77) node[left,pos=0.8,text=cInk]{$+79$};
+\draw[-{Stealth},cPrim,line width=0.8pt] (2.8,79) -- (2.8,-247) node[left,pos=0.5,text=cInk]{$-328$};
+\draw[-{Stealth},cFor,line width=0.8pt] (4.3,-249) -- (4.3,-762) node[left,pos=0.5,text=cInk]{$-515$};
+\draw[-{Stealth},cInk,line width=1.0pt,dash pattern=on 3pt off 2pt] (5.8,0) -- (5.8,-762) node[right,pos=0.55,text=cInk,align=left]{total\\$-764$};
+\end{scope}
+% chlorine (levels 0, 122, -227, -608)
+\begin{scope}[xshift=6.6cm]
+\node[font=\footnotesize,text=cFor] at (2.6,250) {chlorine};
+\draw[line width=1.4pt,cFor] (0,0) -- (1.1,0) node[below,midway,text=cInk]{$\tfrac12$Cl$_2$};
+\draw[line width=1.4pt,cFor] (1.5,122) -- (2.6,122) node[above,midway,text=cInk]{Cl(g)};
+\draw[line width=1.4pt,cFor] (3.0,-227) -- (4.1,-227) node[below,midway,text=cInk]{Cl$^-$(g)};
+\draw[line width=1.4pt,cFor] (4.5,-608) -- (5.6,-608) node[below,midway,text=cInk]{Cl$^-$(aq)};
+\draw[-{Stealth},cCrim,line width=0.8pt] (1.3,0) -- (1.3,120) node[left,pos=0.75,text=cInk]{$+122$};
+\draw[-{Stealth},cPrim,line width=0.8pt] (2.8,122) -- (2.8,-225) node[left,pos=0.5,text=cInk]{$-349$};
+\draw[-{Stealth},cFor,line width=0.8pt] (4.3,-227) -- (4.3,-606) node[left,pos=0.5,text=cInk]{$-381$};
+\draw[-{Stealth},cInk,line width=1.0pt,dash pattern=on 3pt off 2pt] (5.8,0) -- (5.8,-606) node[right,pos=0.55,text=cInk,align=left]{total\\$-608$};
+\end{scope}
+% legend
+\node[anchor=west,align=left,font=\scriptsize] at (0.6,-930) {\textcolor{cCrim}{atomisation}\quad \textcolor{cPrim}{electron gain}\quad \textcolor{cFor}{hydration}};
+\end{tikzpicture}

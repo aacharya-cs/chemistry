@@ -1,0 +1,33 @@
+% fig:dfblk-magnetic: spin-only magnetic moment against number of d electrons for high-spin aqua ions, with observed ranges (NCERT)
+\begin{tikzpicture}
+\begin{axis}[bookplot, width=11cm, height=7cm,
+  xmin=-0.5, xmax=10.6, ymin=0, ymax=6.6,
+  xtick={0,...,10}, ytick={0,1,2,3,4,5,6},
+  xlabel={number of $3d$ electrons},
+  ylabel={$\mu$ / BM},
+  xlabel style={at={(axis description cs:1.0,0.0)},anchor=west,xshift=6pt},
+  ylabel style={at={(axis description cs:0.0,1.0)},anchor=south west,rotate=-90,xshift=-8pt}]
+\addplot[cPrim, mark=*, mark size=1.8pt] coordinates
+ {(0,0)(1,1.73)(2,2.83)(3,3.87)(4,4.90)(5,5.92)(6,4.90)(7,3.87)(8,2.83)(9,1.73)(10,0)};
+% observed values (single values as crosses, ranges as bars)
+\addplot[cCrim, only marks, mark=x, mark size=3pt, line width=0.9pt] coordinates
+ {(1,1.75)(2,2.76)(3,3.86)(4,4.80)(5,5.96)};
+\draw[cCrim, line width=2.2pt] (axis cs:6,5.3) -- (axis cs:6,5.5);
+\draw[cCrim, line width=2.2pt] (axis cs:7,4.4) -- (axis cs:7,5.2);
+\draw[cCrim, line width=2.2pt] (axis cs:8,2.9) -- (axis cs:8,3.4);
+\draw[cCrim, line width=2.2pt] (axis cs:9,1.8) -- (axis cs:9,2.2);
+\node[font=\footnotesize, yshift=-17pt, rotate=90, anchor=east, text=cSteel] at (axis cs:0,0) {Sc$^{3+}$};
+\node[font=\footnotesize, yshift=-17pt, rotate=90, anchor=east, text=cSteel] at (axis cs:1,0) {Ti$^{3+}$};
+\node[font=\footnotesize, yshift=-17pt, rotate=90, anchor=east, text=cSteel] at (axis cs:2,0) {Ti$^{2+}$};
+\node[font=\footnotesize, yshift=-17pt, rotate=90, anchor=east, text=cSteel] at (axis cs:3,0) {V$^{2+}$};
+\node[font=\footnotesize, yshift=-17pt, rotate=90, anchor=east, text=cSteel] at (axis cs:4,0) {Cr$^{2+}$};
+\node[font=\footnotesize, yshift=-17pt, rotate=90, anchor=east, text=cSteel] at (axis cs:5,0) {Mn$^{2+}$};
+\node[font=\footnotesize, yshift=-17pt, rotate=90, anchor=east, text=cSteel] at (axis cs:6,0) {Fe$^{2+}$};
+\node[font=\footnotesize, yshift=-17pt, rotate=90, anchor=east, text=cSteel] at (axis cs:7,0) {Co$^{2+}$};
+\node[font=\footnotesize, yshift=-17pt, rotate=90, anchor=east, text=cSteel] at (axis cs:8,0) {Ni$^{2+}$};
+\node[font=\footnotesize, yshift=-17pt, rotate=90, anchor=east, text=cSteel] at (axis cs:9,0) {Cu$^{2+}$};
+\node[font=\footnotesize, yshift=-17pt, rotate=90, anchor=east, text=cSteel] at (axis cs:10,0) {Zn$^{2+}$};
+\node[cPrim, font=\footnotesize, anchor=south] at (axis cs:5,6.0) {spin-only, $\sqrt{n(n+2)}$};
+\node[cCrim, font=\footnotesize, anchor=west, align=left] at (axis cs:7.3,5.2) {observed\\(bars: range)};
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,73 @@
+% fig:dfblk-oxoanions: structures of chromate, dichromate, manganate and permanganate (tetrahedral MO4 units)
+\begin{tikzpicture}[atom/.style={inner sep=1.2pt,font=\small},
+  bnd/.style={line width=0.8pt,cInk},
+  dbl/.style={double,double distance=1.7pt,line width=0.6pt,cInk},
+  back/.style={line width=0.8pt,cInk,dash pattern=on 1.6pt off 1.2pt},
+  chg/.style={font=\footnotesize,text=cCrim}]
+% ---------- (a) chromate
+\begin{scope}
+\node[atom,text=cAcc!80!black] (m) at (0,0) {Cr};
+\node[atom] (a) at (0,1.15) {O};
+\node[atom] (b) at (-1.05,-0.55) {O};
+\node[atom] (c) at (0.75,-0.85) {O};
+\node[atom] (d) at (1.1,0.2) {O};
+\draw[dbl] (m) -- (a);
+\draw[dbl] (m) -- (b);
+\fill[cInk] (0.17,-0.12) -- (0.66,-0.68) -- (0.52,-0.76) -- cycle;
+\draw[back] (m) -- (d);
+\node[chg,anchor=west] at (c.east) {$-$};
+\node[chg,anchor=west] at (d.east) {$-$};
+\node[font=\footnotesize,align=center] at (0,-1.65) {(a) chromate, $\mathrm{CrO_4^{2-}}$\\yellow; tetrahedral; Cr $+6$};
+\end{scope}
+% ---------- (b) dichromate
+\begin{scope}[xshift=5.0cm]
+\node[atom,text=cAcc!80!black] (m1) at (-1.15,0) {Cr};
+\node[atom,text=cAcc!80!black] (m2) at (1.15,0) {Cr};
+\node[atom,text=cCrim] (br) at (0,0.62) {O};
+\draw[bnd] (m1) -- (br) -- (m2);
+\node[atom] (a1) at (-1.55,1.15) {O};
+\node[atom] (b1) at (-2.3,-0.35) {O};
+\node[atom] (c1) at (-1.15,-1.05) {O};
+\node[atom] (a2) at (1.55,1.15) {O};
+\node[atom] (b2) at (2.3,-0.35) {O};
+\node[atom] (c2) at (1.15,-1.05) {O};
+\draw[dbl] (m1) -- (a1); \draw[dbl] (m1) -- (b1); \draw[bnd] (m1) -- (c1);
+\draw[dbl] (m2) -- (a2); \draw[dbl] (m2) -- (b2); \draw[bnd] (m2) -- (c2);
+\node[chg,anchor=west] at (c1.east) {$-$};
+\node[chg,anchor=west] at (c2.east) {$-$};
+\draw[cSteel,thin line] (-0.32,0.42) arc[start angle=212,end angle=328,radius=0.38];
+\node[font=\footnotesize,text=cSteel] at (0,0.05) {126$^\circ$};
+\node[font=\footnotesize,text=cSteel,anchor=south] at (0,0.9) {bridge 179 pm};
+\node[font=\footnotesize,text=cSteel,anchor=west,align=left] at (2.5,-0.35) {terminal\\163 pm};
+\node[font=\footnotesize,align=center] at (0,-1.65) {(b) dichromate, $\mathrm{Cr_2O_7^{2-}}$, orange:\\two tetrahedra sharing one O; Cr $+6$};
+\end{scope}
+% ---------- (c) manganate
+\begin{scope}[yshift=-3.9cm]
+\node[atom,text=cFor] (m) at (0,0) {Mn};
+\node[atom] (a) at (0,1.15) {O};
+\node[atom] (b) at (-1.05,-0.55) {O};
+\node[atom] (c) at (0.75,-0.85) {O};
+\node[atom] (d) at (1.1,0.2) {O};
+\draw[dbl] (m) -- (a);
+\draw[dbl] (m) -- (b);
+\fill[cInk] (0.2,-0.13) -- (0.66,-0.68) -- (0.52,-0.76) -- cycle;
+\draw[back] (m) -- (d);
+\node[chg,anchor=west] at (c.east) {$-$};
+\node[chg,anchor=west] at (d.east) {$-$};
+\node[font=\footnotesize,align=center] at (0,-1.65) {(c) manganate, $\mathrm{MnO_4^{2-}}$\\green; tetrahedral; Mn $+6$, $d^1$};
+\end{scope}
+% ---------- (d) permanganate
+\begin{scope}[xshift=5.0cm,yshift=-3.9cm]
+\node[atom,text=cPlum] (m) at (0,0) {Mn};
+\node[atom] (a) at (0,1.15) {O};
+\node[atom] (b) at (-1.05,-0.55) {O};
+\node[atom] (c) at (0.75,-0.85) {O};
+\node[atom] (d) at (1.1,0.2) {O};
+\draw[dbl] (m) -- (a);
+\draw[dbl] (m) -- (b);
+\fill[cInk] (0.2,-0.13) -- (0.66,-0.68) -- (0.52,-0.76) -- cycle;
+\draw[back,double,double distance=1.7pt,line width=0.6pt] (m) -- (d);
+\node[chg,anchor=west] at (c.east) {$-$};
+\node[font=\footnotesize,align=center] at (0,-1.65) {(d) permanganate, $\mathrm{MnO_4^-}$\\purple; tetrahedral; Mn $+7$, $d^0$};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+% fig:qual-clock: 1/t against [I-] for the H2O2-iodide clock reaction ([H2O2] = 0.010 M, thiosulphate 1.0e-4 M);
+% times 88, 44, 29, 22, 18 s computed from k = 0.0114 L/mol/s and rounded (Python); line 1/t = 2.28 [I-]; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=9.5cm,height=6.6cm,xmin=0,xmax=0.03,ymin=0,ymax=0.07,axis lines=left,clip=false,
+  xtick={0,0.005,0.010,0.015,0.020,0.025,0.030},
+  xticklabels={0,0.005,0.010,0.015,0.020,0.025,0.030},
+  ytick={0,0.01,0.02,0.03,0.04,0.05,0.06,0.07},
+  yticklabels={0,0.01,0.02,0.03,0.04,0.05,0.06,0.07},
+  scaled ticks=false,
+  xlabel={\([\mathrm{I^-}]\) / M},ylabel={\(1/t\) / \(\mathrm{s^{-1}}\)},
+  tick label style={font=\small},label style={font=\small}]
+\addplot[hlblue,thick,domain=0:0.028] {2.28*x};
+\addplot[only marks,mark=*,mark size=2.2pt,hlred] coordinates {(0.005,0.01136) (0.010,0.02273) (0.015,0.03448) (0.020,0.04545) (0.025,0.05556)};
+\node[font=\scriptsize,anchor=west] at (axis cs:0.0055,0.0095) {88 s};
+\node[font=\scriptsize,anchor=west] at (axis cs:0.0105,0.0210) {44 s};
+\node[font=\scriptsize,anchor=west] at (axis cs:0.0155,0.0330) {29 s};
+\node[font=\scriptsize,anchor=west] at (axis cs:0.0205,0.0440) {22 s};
+\node[font=\scriptsize,anchor=west] at (axis cs:0.0255,0.0540) {18 s};
+\node[font=\scriptsize,text=hlblue,anchor=south east,align=right] at (axis cs:0.0185,0.050) {straight line through the origin:\\rate \(\propto [\mathrm{I^-}]\), first order};
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+% fig:dfblk-atomisation: enthalpy of atomisation (NCERT) and melting point across the 3d series
+\begin{tikzpicture}
+\begin{axis}[bookplot, name=ax1, width=11cm, height=6.2cm, ybar, bar width=13pt,
+  symbolic x coords={Sc,Ti,V,Cr,Mn,Fe,Co,Ni,Cu,Zn}, xtick=data,
+  ymin=0, ymax=700, ytick={0,100,200,300,400,500},
+  axis line style={line width=0.7pt,draw=cInk,-},
+  ylabel={$\Delta_\mathrm{a}H^\circ$ / kJ\,mol$^{-1}$},
+  ylabel style={at={(axis description cs:-0.08,0.5)},anchor=south,rotate=0},
+  nodes near coords, every node near coord/.append style={font=\footnotesize,text=cInk},
+  enlarge x limits=0.06]
+\addplot[fill=cPrim!40,draw=cPrim,line width=0.6pt] coordinates
+ {(Sc,326)(Ti,473)(V,515)(Cr,397)(Mn,281)(Fe,416)(Co,425)(Ni,430)(Cu,339)(Zn,126)};
+\node[font=\footnotesize,text=cCrim,align=center,anchor=south] at (axis cs:Mn,585) {Mn: $3d^5$ electrons\\held to the atom};
+\node[font=\footnotesize,text=cCrim,align=left,anchor=west,xshift=9pt] at (axis cs:Zn,126) {Zn: $3d^{10}$, no\\$d$ electrons\\for bonding};
+\node[font=\footnotesize,text=cInk,align=center,anchor=south] at (axis cs:Ti,585) {peak near V:\\most unpaired $d$\\electrons bond};
+\end{axis}
+\end{tikzpicture}

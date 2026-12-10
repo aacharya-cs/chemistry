@@ -1,0 +1,36 @@
+% fig:dfblk-colour: (a) colour wheel of complementary colours; (b) d-d transition in [Ti(H2O)6]3+
+\begin{tikzpicture}
+% (a) colour wheel
+\begin{scope}
+\def\R{1.75}
+\foreach \a/\c/\n/\w/\tc in {90/red!85!black/red/620--750/white,30/orange/orange/595--620/cInk,-30/yellow!90!orange/yellow/570--595/cInk,-90/green!60!black/green/495--570/white,-150/blue!80!cyan/blue/450--495/white,150/violet!80!blue/violet/400--450/white}{
+  \fill[\c] (0,0) -- (\a-30:\R) arc[start angle=\a-30,end angle=\a+30,radius=\R] -- cycle;
+  \node[font=\footnotesize,text=\tc,align=center] at (\a:1.12) {\n\\[-1pt]\scriptsize \w};
+}
+\draw[white,line width=1pt] (0,0) circle[radius=\R];
+\draw[cInk,thin line] (0,0) circle[radius=\R];
+\node[font=\small] at (0,-2.5) {(a) colours opposite each other};
+\node[font=\small] at (0,-2.95) {are complementary (wavelengths in nm)};
+\end{scope}
+% (b) d-d transition
+\begin{scope}[xshift=5.2cm,yshift=-1.6cm]
+\draw[thin line,-bookhead] (-0.3,0) -- (-0.3,3.9) node[midway,above,rotate=90,font=\footnotesize] {energy};
+% free ion
+\foreach \x in {0.1,0.45,0.8,1.15,1.5} \draw[line width=1pt] (\x,1.75) -- ++(0.28,0);
+\node[font=\footnotesize,align=center] at (0.8,0.35) {free ion: five\\$d$ orbitals at\\one energy};
+\draw[guide] (1.85,1.85) -- (2.6,2.95);
+\draw[guide] (1.85,1.7) -- (2.6,1.1);
+% split
+\foreach \x in {2.75,3.15,3.55} \draw[line width=1pt] (\x,1.0) -- ++(0.3,0);
+\foreach \x in {2.95,3.35} \draw[line width=1pt] (\x,3.05) -- ++(0.3,0);
+\draw[cCrim,line width=0.9pt,-{Stealth[length=1.6mm,width=1.2mm]}] (2.9,0.82) -- (2.9,1.2);
+\draw[cCrim,line width=0.9pt,dashed,-bookhead] (3.1,1.12) -- (3.1,2.95);
+\draw[dim] (4.05,1.0) -- (4.05,3.05);
+\node[font=\footnotesize,anchor=west,align=left] at (4.1,2.03) {gap: about\\240 kJ\,mol$^{-1}$};
+\draw[photon] (1.3,3.55) -- (2.95,2.3);
+\node[font=\footnotesize,text=cAcc,align=center] at (1.9,4.05) {photon, about 500 nm\\(blue-green), absorbed};
+\node[font=\footnotesize,align=center] at (3.3,0.15) {in water:\\three lower,\\two upper};
+\node[font=\small] at (2.1,-0.9) {(b) Ti$^{3+}$ ($3d^1$): the jump absorbs};
+\node[font=\small] at (2.1,-1.35) {blue-green; red and violet pass};
+\end{scope}
+\end{tikzpicture}

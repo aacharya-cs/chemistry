@@ -1,0 +1,17 @@
+% fig:dfblk-chromate-dichromate: fraction of Cr(VI) present as dichromate against pH, total Cr(VI) 0.10 M, K = 3e14, two-species model
+\begin{tikzpicture}
+\begin{axis}[bookplot, width=10.5cm, height=6.4cm,
+  xmin=2, xmax=11.2, ymin=0, ymax=1.12,
+  xtick={2,3,...,11}, ytick={0,0.25,0.5,0.75,1},
+  yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2},
+  xlabel={pH},
+  ylabel={fraction of Cr as $\mathrm{Cr_2O_7^{2-}}$},
+  xlabel style={at={(axis description cs:1.0,0.0)},anchor=north east,yshift=-14pt},
+  ylabel style={at={(axis description cs:0.0,1.0)},anchor=south west,rotate=-90,xshift=-8pt}]
+\addplot[cAcc] coordinates {(2.0,1.0) (2.6,0.9999) (3.2,0.9998) (3.5,0.9996) (3.8,0.9992) (4.1,0.9984) (4.4,0.9968) (4.7,0.9936) (5.0,0.9872) (5.15,0.9819) (5.3,0.9746) (5.45,0.9643) (5.6,0.9499) (5.75,0.93) (5.9,0.9026) (6.05,0.8653) (6.2,0.8153) (6.35,0.7497) (6.5,0.6667) (6.65,0.5661) (6.8,0.4522) (6.95,0.3345) (7.1,0.2265) (7.25,0.1402) (7.4,0.0804) (7.55,0.0436) (7.7,0.0228) (7.85,0.0117) (8.0,0.0059) (8.3,0.0015) (8.6,0.0004) (9.05,0.0) (11.0,0.0)};
+\draw[guide] (axis cs:6.5,0) -- (axis cs:6.5,0.6667);
+\node[font=\footnotesize, anchor=west, align=left] at (axis cs:6.6,0.72) {pH 6.5: $[\mathrm{Cr_2O_7^{2-}}] = [\mathrm{CrO_4^{2-}}]$};
+\node[font=\footnotesize, text=cAcc, anchor=west, align=left] at (axis cs:2.3,0.82) {acid: orange\\dichromate};
+\node[font=\footnotesize, text=cAmber!70!cInk, anchor=east, align=right] at (axis cs:11,0.3) {alkali: yellow\\chromate};
+\end{axis}
+\end{tikzpicture}
