@@ -65,3 +65,62 @@ jeemain.nta.nic.in/document/syllabus-2026/); NMC NEET (UG) 2026 syllabus (letter
 JEE Advanced 2026 syllabus (jeeadv.ac.in/documents/jee-advanced-2026-syllabus.pdf, archived copy; it states it is
 unchanged from 2025, which is unchanged from the 2023 revision). The timing of NEET's 2024 removal rests on secondary
 reports. The 2026 absence was confirmed in the NMC document.
+
+## Four-volume consistency sweep (2026-12-10)
+
+Cross-chapter layer after Vols III-IV were added. Data were extracted from all 36 chapters by a script (E° couples,
+Ka/pKa/Kb/pKb/Ksp by species, radii, ionisation and electron-gain enthalpies, electronegativities, bond enthalpies and
+lengths, ΔfH°, S°, R, F, N_A, h, c, k_B, molar volume, Kw, Kc(HI), vapour pressure of water) and every multi-valued
+item was read in context.
+
+### Part A: settled items
+
+| # | quantity / item | files | before → after | reason |
+|---|---|---|---|---|
+| A1 | Haber ΔrH° | Vol I ch06 (Le Chatelier, temperature) | −92.4 → −92.2 kJ/mol, "twice ΔfH°(NH3) = −46.1; NCERT quotes −92.4" | Book value (Vol I ch05, Vol IV ch01, ch04 already −92.2); NCERT noted once |
+| A2 | O–H bond enthalpy | Vol I ch05/ch04, Vol II ch02/ch05, Vol IV ch01, ch04 | checked; no change | 464.5 everywhere; Vol IV ch04 hydride table keeps NCERT 463 with its note |
+| A3 | NH3 Kb | all | checked; no change | 1.77×10⁻⁵ (pKb 4.75) everywhere, including Vol IV ch04 and ch09 |
+| A4 | Cl–Cl bond length | Vol I ch03 (covalent-radius text, ex:periodic-radius-additivity, fig:periodic-radius-definitions caption and drawing) | 198 → 199 pm; r(Cl) "about 99"; BrCl 114 + 99.5 = 213.5 ≈ 214 pm | Agree with Vol I ch04 and Vol IV ch05 (199) |
+| A5 | MgCO3 decomposition | Vol IV ch02 ex:sblk-carbonate-stability, its table, fig:sblk-carbonates, practice answer | 101/175 → 100.6/174.9; 577 → 575 K | Same data as Vol IV ch08 ex:metal-calcine-mgco3 (ΔfH°, S° tables), which gives 100 600/174.9 = 575 K; ch02's values were roundings of these. ch02 now cites ch08 |
+| A6 | Activation energy symbol | Vol III ch05 (text ×2, fig. surf-energy-curves, surf-isobars), Vol II ch11 (fig. bio-enzyme-profile caption and drawing) | E_\mathrm{a} → E_a | Book-wide italic E_a (Vol III ch03) |
+| A7 | Formation constant symbol | Vol IV ch09 (Ag–ammonia passage, summary, practice answer) | K_f → β₂ | Symbol of Vol IV ch07 (and ch08); K_f is the cryoscopic constant of Vol III ch01 |
+| A8a | prob:kin-1-3 | Vol III ch03 | JEE Advanced → JEE Main | One-step rate conversion; order stays NEET, JEE Main, JEE Main |
+| A8b | prob:coord-2-3 | Vol IV ch07 | JEE Advanced → JEE Main | Recognising an ambidentate ligand; order kept |
+| A8c | prob:soln-9-3 | Vol III ch01 | added (b): fraction of water frozen as ice at −0.500 °C (m = 0.269, 62.8% frozen) | Label now honest; recomputed in Python |
+| A8d | prob:soln-3-2 | Vol III ch01 | added (b): liquid composition giving an equimolar vapour (p = 267 mmHg, x_A = 0.333) | One-line part was NEET-level; now JEE Main |
+| A9 | Practice problem order | Vol IV ch06 | chromate/dichromate pH problem moved from 16 to 20 (answer moved in step) | Harder than 17-19; no \ref pointed to it |
+| A10 | O second electron-gain enthalpy | Vol I ch03 | note added after +780: not measurable directly, found from Born-Haber cycles; NCERT Class 12 quotes +702 | Keep +780 (Vol I ch03, ch04, Vol IV ch04 agree) |
+| A11 | N–N single bond | Vol II ch01 (text, fig:found-average-single-bond) | 163 → about 160 kJ/mol | Agree with Vol I ch04 and Vol IV ch04 |
+
+### Part B: further conflicts found by the sweep
+
+| # | quantity / item | files | before → after | reason |
+|---|---|---|---|---|
+| B1 | S–S bond enthalpy | Vol IV ch04 (group 16 anomaly text, prob:pno-2-2) | 265 → 266; four S–S 1060 → 1064 (still > 850 for two S=S) | Agree with Vol II ch01 (text and figure) |
+| B2 | Ne first ionisation enthalpy | Vol IV ch05 (tab:phx-group18-data, fig:phx-noble-ie, a problem solution) | 2080 → 2081 | The table note says "ionisation enthalpies are those of ch:periodic", which uses 2081 |
+| B3 | Symbol m in Vol III ch05 | ex:surf-colligative | m is both the mass of adsorbent (x/m) and the molality | Example now says that here only m is a molality, with a pointer to x/m |
+| B4 | F first ionisation enthalpy | Vol IV ch05 halogen table 1680 vs 1681 elsewhere | left | NCERT Class 12 value, already explained in the table note |
+| B5 | X–X bond enthalpies (158.8, 242.6, 192.8, 151.1 in Vol IV ch05 vs 158, 242, 193, 151 elsewhere) | Vol IV ch05 vs Vol I, II, IV ch01 | left | Rounding only, never in one passage |
+| B6 | H2S Ka1 | Vol IV ch04 hydride table 1.3×10⁻⁷ (NCERT Class 12) vs 9.1×10⁻⁸ (Vol I ch06, Vol IV ch09) | left | Deliberate; ch04's table note already gives 9.1×10⁻⁸ |
+| B7 | Si covalent radius | Vol I ch03 period figure 117, group-14 figure and Vol IV ch03 118 | left | NCERT's two tables differ by 1 pm; rounding only |
+| B8 | F (Faraday) | Vol III ch02 electrolysis section uses 96 500 (stated "use F = 9.65×10⁴"), elsewhere 96 485 | left | Deliberate NCERT convention for Faraday's-law arithmetic, stated in the section |
+| B9 | Checked, consistent | all | none | All E° couples quoted more than once (Zn, Cu, Ag, Fe³⁺/Fe²⁺, I₂, Cl₂, Br₂, Ni, Mn³⁺, Cr³⁺/Cr²⁺, AgCl/Ag, ...); every Ksp quoted twice or more (AgCl, AgBr, AgI, BaSO4, CaF2, Mg(OH)2, Fe(OH)3, Fe(OH)2, ZnS, CuS, MnS, Mn(OH)2, PbCl2, Ag2CrO4, Ca(OH)2); pKa/pKb of ethanoic, methanoic, benzoic, picric acids, phenol, 4-nitrophenol, water, ethanol, HCN (9.3/9.31, rounding), NH3, amines; ionic radii (Pauling) and group tables of Vol IV against Vol I ch03; ΔfH° (CO2, H2O, CH4, NH3, CO, CaO, SO2), S° (CO2, O2, H2, N2, NH3, MgO); R, N_A, h, c, k_B; 22.7 L (22.4 only as "older books"); Kw; Kc(HI) 54.8; water vapour pressure (23.8 mmHg = 3.17 kPa at 298 K) |
+
+### Part C: duplicated toolkits
+
+Labels `tk:...` were added to the earlier boxes so the later ones can point to them (Method~\ref).
+
+| # | quantity / item | files | before → after | reason |
+|---|---|---|---|---|
+| C1 | Weighted averages | Vol II ch11, ch12 (earlier: Vol I ch01) | ch11 keeps only the inversion x = (P − P2)/(P1 − P2); ch12 keeps only the general Σwx/Σw form with unnormalised weights; both point to Vol I ch01 | Duplicates of Vol I ch01 |
+| C2 | Product rule for counting | Vol II ch08, ch11 (earlier: Vol II ch02) | ch08 item 1 and ch11's multiplication rule and 2ⁿ now point to ch02; ch08 keeps the aldol counting, ch11 keeps n! and mᵏ | Duplicates |
+| C3 | pKa difference as a factor | Vol II ch07, ch09, ch10 (earlier: Vol II ch03) | ch07 keeps only the proton-transfer K = Ka(HA)/Ka(HB) and examples; ch09 becomes a two-line collection pointing to ch03 and ch08; ch10 keeps the pKb form and examples | Duplicates of ch03's rule and mental values |
+| C4 | Ratio of two forms from pH and pKa | Vol II ch11, ch12 (earlier: Vol II ch08) | ch11 keeps the two ratios and rules of thumb with a pointer; ch12 keeps the acid-fraction steps and landmarks with pointers to ch08's two toolkits | Duplicates of ch08 |
+| C5 | Repeated fraction fⁿ | Vol II ch04 (earlier: Vol II ch03) | points to ch03; keeps "removed = 1 − fⁿ, not n(1 − f)" | Duplicate |
+| C6 | Order from a ratio of rates | Vol III ch03 (earlier: Vol II ch06) | points to Vol II ch06 for the simple cases; keeps fractional orders and the logarithm formula | Duplicate |
+| C7 | Millimoles | Vol I ch07 (earlier: Vol I ch01) | points to ch01; keeps milliequivalents (example now in meq) | Duplicate |
+| C8 | Slope of a straight line | Vol I ch08 (earlier: Vol I ch03) | slope item points to ch03; intercept and x-crossing kept | Partial duplicate |
+| C9 | Coulomb energy | Vol I ch04 (earlier: Vol I ch02 physics toolkit) | item 1 points to ch02's U = −kZe²/r; sign, distance, charge, per-mole points kept | Partial duplicate |
+| C10 | Checked, kept | Vol I ch05/ch06 logarithms (ch05 introduces ln and defers to ch06 by design); Vol I ch06/ch08 proportion (ch06 announces ch08's extension); Vol I ch08 units and Vol III ch04 pm³, Vol IV ch08 mass fraction, Vol III ch02/ch05, Vol IV ch09 logarithm boxes | none | Each already points back and adds something specific |
+
+Build: every touched chapter 0 errors, 0 overfull, stylecheck 0, qualitygate PASS. Full book: 1604 pages, 0 errors, 0 undefined references, 0 overfull boxes; stylecheck 0 issues in 36 files.

@@ -290,15 +290,12 @@ four stereocentres and \(2^4 = 16\) stereoisomers (\chref{ch:isomerism},
 Section~\ref{sec:isomer-more-than-one}). The count uses a counting rule that is worth stating once.
 
 \begin{methodbox}{Maths toolkit: counting arrangements by multiplying}
-\textbf{The multiplication rule.} If one choice can be made in \(a\) ways and, for each of those, a second
-choice in \(b\) ways, the two together can be made in \(a\times b\) ways. Three choices of shirt and two of
-trousers give \(3\times2 = 6\) outfits.
-
-\textbf{Stereocentres.} Each stereocentre has two possible arrangements (in a Fischer projection, the --OH on
-the left or on the right). With \(n\) independent stereocentres there are \(2\times2\times\cdots\times2 =
-2^n\) arrangements: 4 for two stereocentres, 8 for three, 16 for four. (Symmetry can make two arrangements the
-same molecule, as in the \emph{meso} compounds of \chref{ch:isomerism}; that does not happen in glucose,
-whose two ends differ.)
+\textbf{The multiplication rule} is the product rule of \chref{ch:isomerism} (Method~\ref{tk:isomer-product-rule}):
+\(a\) ways for one choice and \(b\) for an independent second give \(a\times b\) together, so \(n\) stereocentres,
+each with two arrangements (in a Fischer projection, the --OH on the left or on the right), give \(2^n\): 4 for
+two, 8 for three, 16 for four. (Symmetry can make two arrangements the same molecule, as in the \emph{meso}
+compounds of \chref{ch:isomerism}; that does not happen in glucose, whose two ends differ.) Two further counts are
+needed in this chapter.
 
 \textbf{Orderings.} The number of ways of putting \(n\) different objects in a row is
 \(n! = n\times(n-1)\times\cdots\times1\): the first place has \(n\) choices, the second \(n-1\), and so on. So
@@ -543,19 +540,15 @@ To find the equilibrium proportions from the rotations we need one small piece o
 mixture.
 
 \begin{methodbox}{Maths toolkit: weighted averages}
-If a mixture contains a fraction \(x\) of one component, with property value \(P_1\), and the fraction \(1-x\)
-of a second, with value \(P_2\), and the property simply adds up in proportion to the amounts, then the
-mixture has
-\[
-P = xP_1 + (1-x)P_2 .
-\]
-This is the same rule that gives the average atomic mass of chlorine from its isotopes (Volume~I,
-\chref{ch:basic}). To find the fraction from a measured \(P\), rearrange: \(P - P_2 = x(P_1 - P_2)\), so
+The weighted average is the toolkit of Volume~I (\chref{ch:basic}, Method~\ref{tk:basic-weighted-average}), the rule
+that gives the average atomic mass of chlorine from its isotopes. For two components, a fraction \(x\) with property
+value \(P_1\) and \(1-x\) with \(P_2\), and a property that adds up in proportion to the amounts, it reads
+\(P = xP_1 + (1-x)P_2\). The new step here is to run it backwards and find the fraction from a measured \(P\):
+\(P - P_2 = x(P_1 - P_2)\), so
 \[
 x = \frac{P - P_2}{P_1 - P_2} .
 \]
-\emph{Sense check}: the mixture's value always lies between \(P_1\) and \(P_2\), closer to the component
-present in larger amount. If \(P\) is exactly halfway, \(x = \tfrac12\).
+\emph{Sense check}: \(P\) always lies between \(P_1\) and \(P_2\); if it is exactly halfway, \(x = \tfrac12\).
 \end{methodbox}
 
 \begin{exbox}{The composition of glucose at equilibrium}\label{ex:bio-mutarotation}
@@ -1175,13 +1168,9 @@ To calculate it we need one tool from Volume~I: how the ratio of the two forms o
 pH.
 
 \begin{methodbox}{Maths toolkit: the ratio of two forms from p\(K_a\) and pH}
-The logarithm rules are in the Maths toolkit of Volume~I (\chref{ch:equilibrium},
-Section~\ref{sec:eqm-ph-scale}). For an acid group HA with conjugate base A\(^-\), the Henderson--Hasselbalch
-equation (\chref{ch:equilibrium}, Section~\ref{sec:eqm-buffer-solutions-henderson}) is
-\[
-\mathrm{pH} = \mathrm{p}K_a + \log\frac{[\mathrm{A^-}]}{[\mathrm{HA}]} .
-\]
-Rearranged: \(\log([\mathrm{A^-}]/[\mathrm{HA}]) = \mathrm{pH} - \mathrm{p}K_a\), so
+The rearranged Henderson--Hasselbalch equation (\chref{ch:equilibrium},
+Section~\ref{sec:eqm-buffer-solutions-henderson}; \chref{ch:carbonyl}, Method~\ref{tk:carbonyl-free-base}) gives,
+for an acid group HA with conjugate base A\(^-\),
 \[
 \frac{[\mathrm{A^-}]}{[\mathrm{HA}]} = 10^{\,\mathrm{pH} - \mathrm{p}K_a}, \qquad
 \frac{[\mathrm{HA}]}{[\mathrm{A^-}]} = 10^{\,\mathrm{p}K_a - \mathrm{pH}} .
@@ -1587,7 +1576,7 @@ reacts far faster. The enzyme comes out unchanged, ready for the next molecule.}
 \begin{figure}[htbp]
 \centering
 \tikzfig{bio_enzyme_profile}
-\figcaption{fig:bio-enzyme-profile}{Energy profiles for a reaction without (red) and with (blue) an enzyme (schematic). The enzyme binds the substrate as an ES complex and offers a path with a much lower activation energy $E_\mathrm{a}$. The starting and final energies, and so the overall energy change, are the same on both paths, and the enzyme is regenerated.}
+\figcaption{fig:bio-enzyme-profile}{Energy profiles for a reaction without (red) and with (blue) an enzyme (schematic). The enzyme binds the substrate as an ES complex and offers a path with a much lower activation energy $E_a$. The starting and final energies, and so the overall energy change, are the same on both paths, and the enzyme is regenerated.}
 \end{figure}
 
 Where does the lower activation energy come from? Three effects, each familiar. \emph{Proximity}: the active site
