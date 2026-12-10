@@ -1,0 +1,51 @@
+% fig:echem-cuso4: electrolysis of CuSO4(aq) with an inert Pt anode (left) and a copper anode (right)
+\begin{tikzpicture}[font=\footnotesize]
+% ---------------- left: platinum anode -----------------
+\begin{scope}
+\fill[hlblue!16] (0.02,0.02) rectangle (4.18,1.9);
+\draw[cInk,thick] (0,2.3)--(0,0)--(4.2,0)--(4.2,2.3);
+% cathode: copper plate with a fresh copper coat
+\fill[hlamb!85] (0.95,0.4) rectangle (1.25,3.0);
+\fill[hlamb!60!cCrim] (0.9,0.4) rectangle (0.95,1.9) (1.25,0.4) rectangle (1.3,1.9);
+% anode: platinum with oxygen bubbles
+\fill[cSteel!70] (2.95,0.4) rectangle (3.2,3.0);
+\foreach \y in {0.6,0.95,1.3,1.62}{\draw[hlteal] (3.4,\y) circle(0.07); \draw[hlteal] (2.78,\y+0.15) circle(0.06);}
+\node[text=hlteal,anchor=west] at (3.3,2.15){$\mathrm{O_2}$};
+\node[font=\scriptsize] at (2.1,0.2){$\mathrm{CuSO_4(aq)}$, fading};
+% supply
+\draw[thick] (1.1,3.0)--(1.1,3.6)--(1.98,3.6);
+\draw[thick] (2.22,3.6)--(3.075,3.6)--(3.075,3.0);
+\draw[thick] (1.98,3.42)--(1.98,3.78);
+\draw[line width=1.6pt] (2.22,3.3)--(2.22,3.9);
+\node[font=\scriptsize] at (1.8,3.85){$-$};
+\node[font=\scriptsize] at (2.42,3.95){$+$};
+\node[font=\bfseries] at (0.7,2.75){$-$};
+\node[font=\bfseries] at (3.5,2.75){$+$};
+\node[align=center,font=\scriptsize,anchor=north] at (0.6,-0.08){\textbf{cathode} (Cu)\\$\mathrm{Cu^{2+} + 2e^- \to Cu}$};
+\node[align=center,font=\scriptsize,anchor=north] at (3.45,-0.08){\textbf{anode} (Pt)\\$\mathrm{2H_2O \to O_2 + 4H^+ + 4e^-}$};
+\node[font=\small] at (2.1,4.45){\textbf{inert platinum anode}};
+\end{scope}
+% ---------------- right: copper anode -----------------
+\begin{scope}[xshift=6.6cm]
+\fill[hlblue!28] (0.02,0.02) rectangle (4.18,1.9);
+\draw[cInk,thick] (0,2.3)--(0,0)--(4.2,0)--(4.2,2.3);
+\fill[hlamb!85] (0.95,0.4) rectangle (1.25,3.0);
+\fill[hlamb!60!cCrim] (0.9,0.4) rectangle (0.95,1.9) (1.25,0.4) rectangle (1.3,1.9);
+% anode: copper, thinned where it dips into the solution
+\fill[hlamb!85] (2.95,1.9) rectangle (3.25,3.0);
+\fill[hlamb!85] (3.02,0.55) rectangle (3.18,1.9);
+\draw[cSteel,densely dashed] (2.95,0.4) rectangle (3.25,1.9);
+\node[font=\scriptsize] at (2.1,0.2){$\mathrm{CuSO_4(aq)}$, unchanged};
+\draw[thick] (1.1,3.0)--(1.1,3.6)--(1.98,3.6);
+\draw[thick] (2.22,3.6)--(3.1,3.6)--(3.1,3.0);
+\draw[thick] (1.98,3.42)--(1.98,3.78);
+\draw[line width=1.6pt] (2.22,3.3)--(2.22,3.9);
+\node[font=\scriptsize] at (1.8,3.85){$-$};
+\node[font=\scriptsize] at (2.42,3.95){$+$};
+\node[font=\bfseries] at (0.7,2.75){$-$};
+\node[font=\bfseries] at (3.5,2.75){$+$};
+\node[align=center,font=\scriptsize,anchor=north] at (0.6,-0.08){\textbf{cathode} (Cu)\\$\mathrm{Cu^{2+} + 2e^- \to Cu}$};
+\node[align=center,font=\scriptsize,anchor=north] at (3.35,-0.08){\textbf{anode} (Cu, dissolving)\\$\mathrm{Cu \to Cu^{2+} + 2e^-}$};
+\node[font=\small] at (2.1,4.45){\textbf{copper anode}};
+\end{scope}
+\end{tikzpicture}

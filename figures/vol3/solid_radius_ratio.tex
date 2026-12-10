@@ -1,0 +1,29 @@
+% fig:solid-radius-ratio: the limiting cases, cation just touching all its anions and the anions touching each other (crimson); (a) triangle 0.155, (b) square section of the octahedron 0.414, (c) diagonal plane of the cube 0.732; drawn to scale
+\begin{tikzpicture}[font=\small]
+  \fill[cFor!28,draw=cFor,thin line] (1.600,2.116) circle (0.750);
+  \fill[cFor!28,draw=cFor,thin line] (0.850,0.817) circle (0.750);
+  \fill[cFor!28,draw=cFor,thin line] (2.350,0.817) circle (0.750);
+  \fill[cPrim!55,draw=cPrim,thin line] (1.600,1.250) circle (0.116);
+  \draw[thin line,cCrim] (0.850,0.817)--(2.350,0.817)--(1.600,2.116)--cycle;
+  \draw[thin line,cInk] (1.600,1.250)--(0.850,0.817);
+  \node[anchor=north,align=center,font=\footnotesize] at (1.6,-0.15) {(a) triangle, CN 3:\\ $r_+ + r_- = (2/\sqrt3)\,r_-$\\ $r_+/r_- = 0.155$};
+  \fill[cFor!28,draw=cFor,thin line] (5.050,0.500) circle (0.750);
+  \fill[cFor!28,draw=cFor,thin line] (6.550,0.500) circle (0.750);
+  \fill[cFor!28,draw=cFor,thin line] (6.550,2.000) circle (0.750);
+  \fill[cFor!28,draw=cFor,thin line] (5.050,2.000) circle (0.750);
+  \fill[cPrim!55,draw=cPrim,thin line] (5.800,1.250) circle (0.311);
+  \draw[thin line,cCrim] (5.050,0.500)--(6.550,0.500)--(6.550,2.000)--(5.050,2.000)--cycle;
+  \draw[thin line,cInk] (5.050,0.500)--(6.550,2.000);
+  \node[anchor=north,align=center,font=\footnotesize] at (5.8,-0.15) {(b) octahedron, CN 6; the square\\ of four of its six anions:\\ $r_+ + r_- = \sqrt2\,r_-$\\ $r_+/r_- = 0.414$};
+  \fill[cFor!28,draw=cFor,thin line] (9.539,0.500) circle (0.750);
+  \fill[cFor!28,draw=cFor,thin line] (11.661,0.500) circle (0.750);
+  \fill[cFor!28,draw=cFor,thin line] (11.661,2.000) circle (0.750);
+  \fill[cFor!28,draw=cFor,thin line] (9.539,2.000) circle (0.750);
+  \fill[cPrim!55,draw=cPrim,thin line] (10.600,1.250) circle (0.549);
+  \draw[thin line,cCrim] (9.539,0.500)--(11.661,0.500)--(11.661,2.000)--(9.539,2.000)--cycle;
+  \draw[thin line,cInk] (9.539,0.500)--(11.661,2.000);
+  \node[anchor=north,align=center,font=\footnotesize] at (10.6,-0.15) {(c) cube, CN 8; the plane through\\ two opposite edges of the cube:\\ $r_+ + r_- = \sqrt3\,r_-$\\ $r_+/r_- = 0.732$};
+  \fill[cFor!28,draw=cFor,thin line] (3.6,-2.6) circle (0.18); \node[anchor=west] at (3.85,-2.6) {anion};
+  \fill[cPrim!55,draw=cPrim,thin line] (5.6,-2.6) circle (0.12); \node[anchor=west] at (5.85,-2.6) {cation};
+  \draw[thin line,cCrim] (7.6,-2.6)--(8.0,-2.6); \node[anchor=west] at (8.05,-2.6) {anions touch};
+\end{tikzpicture}

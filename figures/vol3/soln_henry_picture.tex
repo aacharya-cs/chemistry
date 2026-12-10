@@ -1,0 +1,34 @@
+% fig:soln-henry-picture: drawn 2026-12-10; right panel: same gas in half the volume (pressure doubled), 6 gas molecules in half the space, 6 dissolved against 3; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+\foreach \xo/\ph in {0/2.9,4.6/2.1}{
+  \begin{scope}[xshift=\xo cm]
+    \fill[cPrim!10] (0,0) rectangle (3,1.3);
+    \draw[cInk,line width=0.8pt] (0,3.4)--(0,0)--(3,0)--(3,3.4);
+    \draw[cPrim,line width=0.6pt] (0,1.3)--(3,1.3);
+    \fill[cRock] (0.02,\ph) rectangle (2.98,\ph+0.22);
+    \draw[cInk,line width=0.8pt] (1.5,\ph+0.22)--(1.5,3.6);
+  \end{scope}}
+% left: pressure p: 6 gas molecules in 1.6 of height, 3 dissolved
+\foreach \p in {(0.35,2.1),(0.75,2.6),(1.45,2.25),(2.15,2.65),(2.55,2.0),(1.75,1.75)}{\fill[cAcc] \p circle (0.09);}
+\foreach \p in {(0.45,0.45),(1.5,0.8),(2.5,0.35)}{\fill[cAcc] \p circle (0.09);}
+\draw[cCrim,thick,-{Stealth[length=1.6mm]}] (1.0,1.65)--(1.0,1.0);
+\draw[cTeal,thick,-{Stealth[length=1.6mm]}] (2.1,1.0)--(2.1,1.65);
+% right: pressure 2p: 6 gas molecules in 0.8 of height, 6 dissolved
+\begin{scope}[xshift=4.6cm]
+\foreach \p in {(0.25,1.55),(0.75,1.9),(1.35,1.6),(1.75,1.95),(2.25,1.6),(2.75,1.9)}{\fill[cAcc] \p circle (0.09);}
+\foreach \p in {(0.3,0.4),(0.75,0.9),(1.45,0.5),(1.95,0.95),(2.6,0.45),(1.1,0.2)}{\fill[cAcc] \p circle (0.09);}
+\draw[cCrim,thick,-{Stealth[length=1.6mm]}] (0.5,1.65)--(0.5,1.0);
+\draw[cCrim,thick,-{Stealth[length=1.6mm]}] (1.05,1.65)--(1.05,1.0);
+
+\end{scope}
+\begin{scope}[xshift=4.6cm]
+\draw[cTeal,thick,-{Stealth[length=1.6mm]}] (1.55,1.0)--(1.55,1.65);
+\draw[cTeal,thick,-{Stealth[length=1.6mm]}] (2.5,1.0)--(2.5,1.65);
+\end{scope}
+\node[anchor=north] at (1.5,-0.1){pressure $p$: few arrivals,};
+\node[anchor=north] at (1.5,-0.5){few dissolved molecules};
+\node[anchor=north] at (6.1,-0.1){pressure $2p$: twice the arrivals,};
+\node[anchor=north] at (6.1,-0.5){twice as many dissolved};
+\node[cCrim,anchor=east] at (-0.1,1.3){dissolving $\downarrow$};
+\node[cTeal,anchor=west] at (7.7,1.3){$\uparrow$ escaping};
+\end{tikzpicture}

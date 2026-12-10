@@ -1,0 +1,22 @@
+% fig:soln-bp-elevation: water-like solvent, Clausius-Clapeyron with dvapH = 40.66 kJ/mol; solution curve = (1 - 0.10) x solvent (lowering exaggerated); cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot,width=8.6cm,height=6cm,xmin=366,xmax=381,ymin=0.70,ymax=1.30,
+  xlabel={temperature},ylabel={vapour pressure},xlabel style={yshift=-12pt},xtick=\empty,ytick=\empty]
+\fill[cAmber!30] (axis cs:373.15,0.9117)--(axis cs:373.15,1.013)--(axis cs:376.174,1.013)--cycle;
+\addplot[cPrim,very thick,smooth] coordinates {(366.00,0.7842) (366.50,0.7986) (367.00,0.8133) (367.50,0.8281) (368.00,0.8432) (368.50,0.8586) (369.00,0.8742) (369.50,0.8900) (370.00,0.9060) (370.50,0.9224) (371.00,0.9389) (371.50,0.9557) (372.00,0.9728) (372.50,0.9901) (373.00,1.0077) (373.50,1.0255) (374.00,1.0436) (374.50,1.0620) (375.00,1.0807) (375.50,1.0996) (376.00,1.1188) (376.50,1.1383) (377.00,1.1581) (377.50,1.1781) (378.00,1.1985) (378.50,1.2192) (379.00,1.2401) (379.50,1.2614) (380.00,1.2830) (380.50,1.3048) (381.00,1.3270)};
+\addplot[cCrim,very thick,smooth] coordinates {(366.00,0.7058) (366.50,0.7187) (367.00,0.7319) (367.50,0.7453) (368.00,0.7589) (368.50,0.7727) (369.00,0.7868) (369.50,0.8010) (370.00,0.8154) (370.50,0.8301) (371.00,0.8450) (371.50,0.8601) (372.00,0.8755) (372.50,0.8911) (373.00,0.9069) (373.50,0.9230) (374.00,0.9393) (374.50,0.9558) (375.00,0.9726) (375.50,0.9896) (376.00,1.0069) (376.50,1.0245) (377.00,1.0423) (377.50,1.0603) (378.00,1.0787) (378.50,1.0973) (379.00,1.1161) (379.50,1.1353) (380.00,1.1547) (380.50,1.1744) (381.00,1.1943)};
+\draw[cInk,dashed] (axis cs:366,1.013)--(axis cs:381,1.013);
+\node[font=\small,anchor=south west] at (axis cs:366.2,1.015){1 atm};
+\draw[cSteel,densely dotted] (axis cs:373.15,0.70)--(axis cs:373.15,1.013);
+\draw[cSteel,densely dotted] (axis cs:376.174,0.70)--(axis cs:376.174,1.013);
+\node[font=\small,anchor=north] at (axis cs:373.15,0.70){$T_\mathrm{b}^\circ$};
+\node[font=\small,anchor=north] at (axis cs:376.174,0.70){$T_\mathrm{b}$};
+\draw[cInk,{Stealth[length=1.6mm]}-{Stealth[length=1.6mm]}] (axis cs:373.15,0.75)--(axis cs:376.174,0.75);
+\node[font=\small,anchor=south] at (axis cs:374.662,0.75){$\Delta T_\mathrm{b}$};
+\draw[cInk,{Stealth[length=1.6mm]}-{Stealth[length=1.6mm]}] (axis cs:372.6,0.9117)--(axis cs:372.6,1.013);
+\draw[cSteel] (axis cs:369.9,1.10)--(axis cs:372.55,0.9623);
+\node[font=\small,anchor=east] at (axis cs:370,1.10){$\Delta p = x_\mathrm{B}p^\circ$};
+\node[cPrim,font=\small,anchor=south east] at (axis cs:376.0,1.16){pure solvent};
+\node[cCrim,font=\small,anchor=north west] at (axis cs:376.8,1.02){solution};
+\end{axis}
+\end{tikzpicture}

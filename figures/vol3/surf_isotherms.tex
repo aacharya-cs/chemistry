@@ -1,0 +1,19 @@
+% fig:surf-isotherms: adsorption isotherms, x/m against p at three temperatures T1 < T2 < T3; the three regions (proportional, fractional power, saturation); curves of Langmuir form for illustration; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=11cm,height=7.2cm,xmin=0,xmax=10,ymin=0,ymax=9.5,xtick=\empty,ytick=\empty,
+  xlabel={pressure \(p\) of the gas},ylabel={extent of adsorption \(x/m\)},samples=100,clip=false]
+\addplot[cPrim,curve,domain=0:10] {8*1.2*x/(1+1.2*x)};
+\addplot[cTeal,curve,domain=0:10] {8*0.5*x/(1+0.5*x)};
+\addplot[cAcc,curve,domain=0:10] {8*0.22*x/(1+0.22*x)};
+\node[font=\scriptsize,text=cPrim,anchor=west] at (axis cs:10.1,7.34) {\(T_1\) (lowest)};
+\node[font=\scriptsize,text=cTeal,anchor=west] at (axis cs:10.1,6.67) {\(T_2\)};
+\node[font=\scriptsize,text=cAcc,anchor=west] at (axis cs:10.1,5.5) {\(T_3\) (highest)};
+\draw[guide] (axis cs:0,8) -- (axis cs:10,8);
+\node[font=\scriptsize,anchor=south east] at (axis cs:10,8) {high \(p\): surface fully covered (saturation), \(x/m\) independent of \(p\)};
+% regions on the T2 curve
+\node[font=\scriptsize,align=left,anchor=west] (r1) at (axis cs:0.9,0.7) {low \(p\): \(x/m \propto p\)};
+\draw[leader] (r1.west) -- (axis cs:0.3,1.04);
+\node[font=\scriptsize,align=left,anchor=north west] (r2) at (axis cs:3.6,3.7) {middle: \(x/m \propto p^{1/n}\)};
+\draw[leader] (r2.north west) -- (axis cs:3.0,4.75);
+\end{axis}
+\end{tikzpicture}

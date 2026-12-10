@@ -11,7 +11,10 @@ as one PDF in volumes:
   phenols and ethers, aldehydes and ketones, carboxylic acids, amines, biomolecules, polymers, and a
   road map of every conversion.
 
-Planned: Class 12 physical chemistry (solutions, electrochemistry, kinetics) and inorganic chemistry.
+- **Volume III, Physical Chemistry of Class 12**: 5 chapters in two parts. Solutions, electrochemistry,
+  chemical kinetics (with catalysis), and, for JEE Advanced, the solid state and surface chemistry.
+
+Planned: inorganic chemistry (p-, d- and f-block elements, coordination compounds, and the JEE Advanced extras).
 
 **Read online:** https://aacharya-cs.github.io/chemistry/Chemistry.pdf (opens in the browser)<br>
 **Download:** https://github.com/aacharya-cs/chemistry/releases/latest/download/Chemistry.pdf

@@ -1,0 +1,32 @@
+% fig:kin-maxwell-energy: f(E) = (2/sqrt(pi)) (RT)^(-3/2) sqrt(E) exp(-E/RT), E in kJ/mol, T = 300 and 340 K; tails beyond Ea = 15 kJ/mol shaded (areas 0.73% and 1.40%), magnified ten times in the inset; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[name=main,width=11cm,height=6.4cm,xmin=0,xmax=26,ymin=0,ymax=0.24,
+  xlabel={kinetic energy $E$ / kJ\,mol$^{-1}$},ylabel={fraction of molecules per kJ\,mol$^{-1}$},
+  xtick={0,5,10,15,20,25},ytick={0,0.1,0.2},
+  yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=1},
+  axis lines=left,clip=false]
+\addplot[draw=none,fill=hlred!40,domain=15:26,samples=40] {2/sqrt(pi)*(8.314*0.340)^(-1.5)*sqrt(x)*exp(-x/(8.314*0.340))} \closedcycle;
+\addplot[draw=none,fill=hlblue!50,domain=15:26,samples=40] {2/sqrt(pi)*(8.314*0.300)^(-1.5)*sqrt(x)*exp(-x/(8.314*0.300))} \closedcycle;
+\addplot[hlblue,very thick,domain=0.001:26,samples=160]{2/sqrt(pi)*(8.314*0.300)^(-1.5)*sqrt(x)*exp(-x/(8.314*0.300))};
+\addplot[hlred,very thick,domain=0.001:26,samples=160]{2/sqrt(pi)*(8.314*0.340)^(-1.5)*sqrt(x)*exp(-x/(8.314*0.340))};
+\draw[cInk,thick,densely dashed] (axis cs:15,0)--(axis cs:15,0.06);
+\node[font=\scriptsize,anchor=south] at (axis cs:15,0.06){$E_a$};
+\node[font=\scriptsize,text=hlblue,anchor=west] at (axis cs:3.0,0.205){$T_1 = 300$ K};
+\node[font=\scriptsize,text=hlred,anchor=west] at (axis cs:6.0,0.125){$T_2 = 340$ K};
+\draw[cGrey] (axis cs:14.6,-0.004) rectangle (axis cs:26,0.012);
+\coordinate (zoomA) at (axis cs:22.5,0.012);
+\end{axis}
+\begin{axis}[at={(main.north east)},anchor=north east,xshift=-0.2cm,yshift=-0.3cm,width=5.6cm,height=3.6cm,
+  xmin=14.5,xmax=26,ymin=0,ymax=0.0052,xtick={15,20,25},ytick=\empty,
+  axis lines=left,clip=false,tick label style={font=\scriptsize},
+  title={\scriptsize the tail beyond $E_a$, magnified},title style={yshift=-1.5pt}]
+\addplot[draw=none,fill=hlred!40,domain=15:26,samples=40] {2/sqrt(pi)*(8.314*0.340)^(-1.5)*sqrt(x)*exp(-x/(8.314*0.340))} \closedcycle;
+\addplot[draw=none,fill=hlblue!50,domain=15:26,samples=40] {2/sqrt(pi)*(8.314*0.300)^(-1.5)*sqrt(x)*exp(-x/(8.314*0.300))} \closedcycle;
+\addplot[hlblue,thick,domain=15:26,samples=60]{2/sqrt(pi)*(8.314*0.300)^(-1.5)*sqrt(x)*exp(-x/(8.314*0.300))};
+\addplot[hlred,thick,domain=15:26,samples=60]{2/sqrt(pi)*(8.314*0.340)^(-1.5)*sqrt(x)*exp(-x/(8.314*0.340))};
+\draw[cInk,densely dashed] (axis cs:15,0)--(axis cs:15,0.0052);
+\node[font=\scriptsize,anchor=west,align=left] at (axis cs:18.2,0.0036){area: $0.73\%$ at $T_1$,\\$1.40\%$ at $T_2$};
+\coordinate (zoomB) at (axis cs:22.5,0);
+\end{axis}
+\draw[cGrey,->] (zoomA)--(zoomB);
+\end{tikzpicture}

@@ -1,0 +1,15 @@
+% fig:surf-isobars: adsorption isobars, x/m against T at constant p: (a) physisorption falls steadily; (b) chemisorption rises (activation) then falls (exothermic); schematic curves; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[name=a,width=6.6cm,height=5.2cm,xmin=0,xmax=10,ymin=0,ymax=10,xtick=\empty,ytick=\empty,
+  xlabel={temperature \(T\)},ylabel={\(x/m\) at constant \(p\)},title={(a) physisorption},title style={font=\footnotesize},samples=60]
+\addplot[cPrim,curve,domain=0.5:9.5] {9*exp(-0.28*x)};
+\node[font=\scriptsize,align=left,anchor=west] at (axis cs:3.2,6.4) {falls as \(T\) rises:\\exothermic, no barrier};
+\end{axis}
+\begin{axis}[at={(a.east)},anchor=west,xshift=1.6cm,width=6.6cm,height=5.2cm,xmin=0,xmax=10,ymin=0,ymax=10,xtick=\empty,ytick=\empty,
+  xlabel={temperature \(T\)},ylabel={\(x/m\) at constant \(p\)},title={(b) chemisorption},title style={font=\footnotesize},samples=80]
+\addplot[cCrim,curve,domain=0.5:9.5] {8.5*exp(-((x-5.5)^2)/4.5)+0.4};
+\node[font=\scriptsize,align=center,anchor=south] at (axis cs:5.5,9.0) {maximum};
+\node[font=\scriptsize,align=left,anchor=north west] at (axis cs:0.3,9.7) {rises: more\\molecules can\\cross \(E_\mathrm{a}\)};
+\node[font=\scriptsize,align=left,anchor=west] at (axis cs:7.1,7.6) {then falls:\\exothermic};
+\end{axis}
+\end{tikzpicture}

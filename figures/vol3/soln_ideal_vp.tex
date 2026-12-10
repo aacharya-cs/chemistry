@@ -1,0 +1,16 @@
+% fig:soln-ideal-vp: benzene-toluene at 298 K from Raoult's law (p0 95.1, 28.4 mmHg); dew curve from 1/p = yA/pA0 + yB/pB0; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot,width=8.6cm,height=6.2cm,xmin=0,xmax=1,ymin=0,ymax=105,
+  xlabel={mole fraction of benzene},ylabel={vapour pressure / mmHg},
+  xtick={0,0.5,1},xticklabels={0,0.5,1},ytick={0,28.4,50,95.1},yticklabels={0,28.4,50,95.1}]
+\addplot[cPrim,thick] coordinates {(0,0) (1,95.1)};
+\addplot[cTeal,thick] coordinates {(0,28.4) (1,0)};
+\addplot[cInk,very thick] coordinates {(0,28.4) (1,95.1)};
+\addplot[cAcc,thick,dashed,smooth] coordinates {(0.000,28.40) (0.150,31.73) (0.271,35.07) (0.371,38.40) (0.456,41.74) (0.527,45.07) (0.589,48.41) (0.643,51.74) (0.691,55.08) (0.733,58.42) (0.770,61.75) (0.804,65.08) (0.834,68.42) (0.861,71.75) (0.887,75.09) (0.909,78.42) (0.931,81.76) (0.950,85.09) (0.968,88.43) (0.985,91.76) (1.000,95.10)};
+\node[cInk,font=\small,anchor=south west] at (axis cs:0.04,84){$p_\text{total}$ against liquid composition};
+\node[cAcc,font=\small,anchor=north west,align=left] at (axis cs:0.66,44){dashed: $p_\text{total}$ against\\vapour composition};
+\node[cPrim,font=\small,anchor=south west] at (axis cs:0.17,3){$p_\mathrm{benzene}$};
+\node[cTeal,font=\small,anchor=south] at (axis cs:0.75,9){$p_\mathrm{toluene}$};
+\node[font=\small,anchor=west] at (axis cs:1.01,95.1){$p^\circ_\mathrm{benzene}$};
+\end{axis}
+\end{tikzpicture}

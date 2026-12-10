@@ -1,0 +1,16 @@
+# Review log: Volume III, Chapter 1, Solutions
+
+Written 2026-12-10 from scratch (owner's request: add the Class 12 physical chemistry the book lacked), to the
+book's Class-10-ready manner (why-first openings, `\inwords` glosses, small-step derivations, Maths toolkits,
+plan/table/check worked examples, misconceptions, limits, a check-your-understanding box per section) and to
+CLAUDE.md. Coverage checked against the NCERT Class 12 textbook and the JEE Main, NEET (UG) and JEE Advanced
+2026 syllabi (Part B chapters: JEE Advanced 2026 syllabus only, quoted in the chapter's syllabus note).
+
+Contents: 25 worked examples, 16 misconceptions, 9 figures, 9 problem types, 18 practice problems. Every number recomputed in Python (standard library). Single-chapter build 0 errors, 0 overfull
+boxes; stylecheck 0 issues; qualitygate PASS. Every figure rendered and checked.
+
+Data quoted from standard references rather than derived (spot-checked by the integrator): NCERT K_b/K_f, Henry's-law and van 't Hoff i tables; divers' gas mix; azeotrope data (ethanol–water matches Vol II); benzene and toluene vapour pressures.
+
+| # | where | finding | fix | status |
+|---|---|---|---|---|
+| 1 | whole chapter | new chapter | written and checked as above | fixed |

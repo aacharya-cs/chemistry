@@ -1,0 +1,26 @@
+% fig:kin-half-life: first order [R]/[R]0 = 2^(-t/t_half) against zero order 1 - t/(2 t_half) with the same first half-life; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=10.5cm,height=6.2cm,xmin=0,xmax=5.2,ymin=0,ymax=1.08,
+  xlabel={time / half-lives},ylabel={fraction left, $[\mathrm{R}]/[\mathrm{R}]_0$},
+  xtick={0,1,2,3,4,5},ytick={0,0.25,0.5,0.75,1},
+  yticklabels={0,$\frac14$,$\frac12$,$\frac34$,1},
+  axis lines=left,clip=false]
+\addplot[hlred,very thick,domain=0:2,samples=2]{1-x/2};
+\addplot[hlred,very thick,domain=2:5,samples=2]{0};
+\addplot[hlblue,very thick,domain=0:5,samples=120]{2^(-x)};
+\draw[cGrey,densely dashed] (axis cs:1,0)--(axis cs:1,0.5)--(axis cs:0,0.5);
+\fill[hlblue] (axis cs:1,0.5) circle (1.6pt);
+\draw[cGrey,densely dashed] (axis cs:2,0)--(axis cs:2,0.25)--(axis cs:0,0.25);
+\fill[hlblue] (axis cs:2,0.25) circle (1.6pt);
+\draw[cGrey,densely dashed] (axis cs:3,0)--(axis cs:3,0.125)--(axis cs:0,0.125);
+\fill[hlblue] (axis cs:3,0.125) circle (1.6pt);
+\draw[cGrey,densely dashed] (axis cs:4,0)--(axis cs:4,0.0625)--(axis cs:0,0.0625);
+\fill[hlblue] (axis cs:4,0.0625) circle (1.6pt);
+\node[font=\scriptsize,text=hlblue,anchor=south west] at (axis cs:1.02,0.5){$\tfrac12$};
+\node[font=\scriptsize,text=hlblue,anchor=south west] at (axis cs:2.02,0.25){$\tfrac14$};
+\node[font=\scriptsize,text=hlblue,anchor=south west] at (axis cs:3.02,0.125){$\tfrac18$};
+\node[font=\scriptsize,text=hlblue,anchor=south west] at (axis cs:4.02,0.0625){$\tfrac1{16}$};
+\node[font=\scriptsize,text=hlblue,anchor=west,align=left] at (axis cs:2.6,0.42){first order: halves in\\every half-life, never\\reaches zero};
+\node[font=\scriptsize,text=hlred,anchor=west,align=left] at (axis cs:1.15,0.80){zero order: straight line,\\finished after two\\``half-lives''};
+\end{axis}
+\end{tikzpicture}

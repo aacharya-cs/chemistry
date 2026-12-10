@@ -1,0 +1,18 @@
+% fig:surf-freundlich-log: the Freundlich data of ex:surf-freundlich-fit plotted as log(x/m) against log p; straight line of slope 1/n = 0.40 and intercept log k = -0.301 (k = 0.50); data computed in Python; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=10.5cm,height=7cm,xmin=-0.45,xmax=1.05,ymin=-0.50,ymax=0.15,
+  xlabel={\(\log(p/\mathrm{bar})\)},ylabel={\(\log\,(x/m)\)},
+  xtick={-0.4,-0.2,0,0.2,0.4,0.6,0.8,1.0},ytick={-0.5,-0.4,-0.3,-0.2,-0.1,0,0.1},
+  yticklabel style={/pgf/number format/fixed},xticklabel style={/pgf/number format/fixed},clip=false]
+\draw[guide] (axis cs:0,-0.50) -- (axis cs:0,0.06);
+\addplot[cPrim,curve,domain=-0.4:1.0] {0.40*x-0.301};
+\addplot[only marks,mark=*,mark size=2.2pt,cCrim] coordinates {(-0.301,-0.421) (0,-0.301) (0.301,-0.180) (0.602,-0.060) (0.903,0.060)};
+% slope triangle between the end points
+\draw[guide,cSteel] (axis cs:-0.301,-0.421) -- (axis cs:0.903,-0.421) -- (axis cs:0.903,0.060);
+\node[font=\scriptsize,anchor=north] at (axis cs:0.45,-0.425) {run \(=0.903-(-0.301)=1.204\)};
+\node[font=\scriptsize,anchor=west,align=left] at (axis cs:0.92,-0.18) {rise \(=0.060-(-0.421)\)\\\(\phantom{\text{rise }}=0.481\)};
+\node[font=\scriptsize,align=left,anchor=north west] at (axis cs:-0.43,0.13) {slope \(=1/n = 0.481/1.204 = 0.40\)};
+\node[font=\scriptsize,anchor=north west,align=left] (ic) at (axis cs:0.06,-0.33) {intercept at \(\log p = 0\): \(\log k = -0.301\),\\so \(k = 10^{-0.301} = 0.50\)};
+\draw[leader] (ic.north west) -- (axis cs:0.005,-0.305);
+\end{axis}
+\end{tikzpicture}

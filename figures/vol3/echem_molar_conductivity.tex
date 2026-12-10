@@ -1,0 +1,24 @@
+% fig:echem-molar-conductivity: Lambda_m against sqrt(c) for KCl (measured, with DHO line) and ethanoic acid (calculated from Ka)
+\begin{tikzpicture}
+\begin{axis}[bookplot, width=10.5cm, height=7cm,
+  xmin=0, xmax=0.35, ymin=0, ymax=430,
+  xtick={0,0.05,0.10,0.15,0.20,0.25,0.30}, ytick={0,100,200,300,400},
+  xticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2},
+  xlabel={$\sqrt{c}\ /\ \sqrt{\mathrm{mol\,L^{-1}}}$}, ylabel={$\Lambda_\mathrm{m}\ /\ \mathrm{S\,cm^2\,mol^{-1}}$},
+  xlabel style={at={(axis description cs:1.0,0.0)},anchor=north east,yshift=-14pt},
+  ylabel style={at={(axis description cs:0.0,1.0)},anchor=south west,rotate=-90,xshift=-8pt}]
+% KCl: DHO limiting line and measured points
+\addplot[cPrim, domain=0:0.32, samples=2] {149.9 - 94.5*x};
+\addplot[only marks, mark=*, mark size=1.6pt, cPrim] coordinates {
+ (0.02236,147.81) (0.03162,146.95) (0.07071,143.55) (0.1,141.27) (0.14142,138.34) (0.22361,133.37) (0.31623,128.96)};
+\node[cPrim, font=\footnotesize, anchor=south west] at (axis cs:0.16,152) {KCl (strong): measured points};
+\node[cPrim, font=\footnotesize, anchor=north east] at (axis cs:0.30,112) {line: $\Lambda_\mathrm{m} = 149.9 - 94.5\sqrt{c}$};
+% ethanoic acid, calculated from Ka = 1.74e-5 and Lambda0 = 390.5
+\addplot[cCrim, domain=0.0015:0.32, samples=200]
+  {390.5*( -(1.74e-5/(x*x)) + sqrt( (1.74e-5/(x*x))^2 + 4*(1.74e-5/(x*x)) ) )/2};
+\addplot[only marks, mark=o, mark size=2pt, cCrim] coordinates {(0,390.5)};
+\node[cCrim, font=\footnotesize, anchor=west] at (axis cs:0.012,395) {$\Lambda^\circ_\mathrm{m} = 390.5$ (from Kohlrausch's law)};
+\node[cCrim, font=\footnotesize, anchor=south west] at (axis cs:0.12,22) {ethanoic acid (weak)};
+\addplot[only marks, mark=o, mark size=2pt, cPrim] coordinates {(0,149.9)};
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,24 @@
+% fig:kin-two-step-profile: schematic two-step profile; TS1 higher than TS2, so step 1 is rate-determining; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth]
+\draw[->,thick,cInk] (0,0)--(10.2,0) node[below left,font=\footnotesize]{reaction coordinate};
+\draw[->,thick,cInk] (0,0)--(0,5.0) node[above,font=\footnotesize]{energy};
+% levels: reactants 1.8, TS1 4.3, intermediate 2.6, TS2 3.4, products 0.7
+\draw[cInk,very thick] (0.4,1.8)--(1.2,1.8) .. controls (2.0,1.8) and (2.3,4.3) .. (3.0,4.3)
+  .. controls (3.7,4.3) and (4.0,2.6) .. (4.8,2.6) .. controls (5.6,2.6) and (5.9,3.4) .. (6.5,3.4)
+  .. controls (7.1,3.4) and (7.5,0.7) .. (8.4,0.7)--(9.4,0.7);
+\node[font=\scriptsize,anchor=north] at (0.85,1.75){\begin{tabular}{c}reactants\\$\mathrm{2NO_2 + CO}$\end{tabular}};
+\node[font=\scriptsize,anchor=south] at (9.05,0.9){\begin{tabular}{c}products\\$\mathrm{NO + CO_2 + NO_2}$\end{tabular}};
+\node[font=\scriptsize,anchor=south] at (3.0,4.35){TS$_1$};
+\node[font=\scriptsize,anchor=south] at (6.5,3.45){TS$_2$};
+\node[font=\scriptsize,anchor=north,align=center] at (4.8,2.5){intermediate\\$\mathrm{NO_3 + NO + CO}$};
+% Ea1
+\draw[densely dotted,cGrey] (0.55,4.3)--(3.0,4.3);
+\draw[<->,cCrim,thick] (0.7,1.83)--(0.7,4.27);
+\node[font=\scriptsize,text=cCrim,anchor=west,align=left] at (0.75,3.3){$E_{a,1}$ (large:\\slow step)};
+% Ea2
+\draw[densely dotted,cGrey] (4.8,2.6)--(8.0,2.6) (6.5,3.4)--(8.0,3.4);
+\draw[<->,cPrim,thick] (7.85,2.63)--(7.85,3.37) node[midway,right,font=\scriptsize,align=left]{$E_{a,2}$ (small:\\fast step)};
+\node[font=\scriptsize,anchor=north,text=cGrey] at (2.6,-0.05){step 1};
+\node[font=\scriptsize,anchor=north,text=cGrey] at (6.6,-0.05){step 2};
+\draw[densely dotted,cGrey] (4.8,1.95)--(4.8,0);
+\end{tikzpicture}

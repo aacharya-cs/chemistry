@@ -1,0 +1,31 @@
+% fig:surf-energy-curves: schematic potential energy of a gas molecule against its distance from the surface; physisorption (shallow, far) and chemisorption (deep, close) wells, the crossing that sets the activation energy of chemisorption; Morse curves computed for typical magnitudes; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=11.5cm,height=8cm,xmin=0.08,xmax=0.72,ymin=-170,ymax=110,
+  axis lines=middle,axis line style={-{Stealth[length=2mm]}},
+  xlabel={distance of the molecule from the surface \(\longrightarrow\)},ylabel={potential energy / \(\mathrm{kJ\,mol^{-1}}\)},
+  xlabel style={at={(axis description cs:0.62,0)},anchor=north},
+  ylabel style={at={(axis description cs:0,1.02)},anchor=south west},
+  xtick=\empty,ytick={-150,-100,-50,50,100},clip=false,samples=120]
+% physisorption (Morse, depth 20 at 0.32)
+\addplot[cPrim,curve,domain=0.235:0.70] {20*(1-exp(-14*(x-0.32)))^2-20};
+% chemisorption (Morse, depth 230 below +80 at 0.15)
+\addplot[cCrim,curve,domain=0.1143:0.2542] {230*(1-exp(-20*(x-0.15)))^2-150};
+\addplot[cCrim,thin line,densely dashed,domain=0.2542:0.70] {230*(1-exp(-20*(x-0.15)))^2-150};
+% markers
+\draw[guide] (axis cs:0.32,-20) -- (axis cs:0.62,-20);
+\draw[guide] (axis cs:0.15,-150) -- (axis cs:0.62,-150);
+\draw[dim] (axis cs:0.60,0) -- (axis cs:0.60,-20);
+\node[anchor=north,font=\scriptsize,align=center,text=cPrim] at (axis cs:0.60,-23) {\(\Delta H_\mathrm{phys}\)\\\(\approx-20\)};
+\draw[dim] (axis cs:0.66,0) -- (axis cs:0.66,-150);
+\node[anchor=west,font=\scriptsize,align=left,text=cCrim] at (axis cs:0.665,-100) {\(\Delta H_\mathrm{chem}\)\\\(\approx-150\)};
+% activation energy
+\fill[cInk] (axis cs:0.2542,25.7) circle (1.6pt);
+\draw[dim] (axis cs:0.2542,0) -- (axis cs:0.2542,25.7);
+\node[anchor=west,font=\scriptsize] at (axis cs:0.262,13) {\(E_\mathrm{a}\)};
+% labels
+\node[font=\scriptsize,text=cPrim,align=center,anchor=north] at (axis cs:0.40,-24) {physisorption well:\\shallow, far out};
+\node[font=\scriptsize,text=cCrim,align=center,anchor=west] at (axis cs:0.175,-128) {chemisorption well:\\deep, close in};
+\node[font=\scriptsize,text=cCrim,align=left,anchor=north west] at (axis cs:0.45,70) {chemisorption curve far from the surface:\\the molecule's own bonds must first be\\loosened, so it starts high};
+\node[font=\scriptsize,anchor=south,align=center] at (axis cs:0.55,2) {free gas molecule};
+\end{axis}
+\end{tikzpicture}

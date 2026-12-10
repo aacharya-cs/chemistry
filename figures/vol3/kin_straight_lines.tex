@@ -1,0 +1,25 @@
+% fig:kin-straight-lines: (a) zero order [NH3] = 0.040 - 2.5e-4 t; (b) first order ln[N2O5] = ln 2.000 - 6.2e-4 t with the points of tab:kin-n2o5-data; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[name=a,width=6.8cm,height=5.6cm,xmin=0,xmax=180,ymin=0,ymax=0.045,
+  xlabel={$t$ / s},ylabel={$[\mathrm{NH_3}]$ / M},
+  xtick={0,40,80,120,160},ytick={0,0.01,0.02,0.03,0.04},
+  yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2,/pgf/number format/fixed zerofill},
+  scaled y ticks=false,axis lines=left,clip=false,
+  title={\footnotesize (a) zero order: $[\mathrm{R}]$ against $t$}]
+\addplot[hlred,very thick,domain=0:160,samples=2]{0.040-2.5e-4*x};
+\addplot[only marks,mark=*,mark size=1.4pt,cInk] coordinates {(0,0.040)(20,0.035)(40,0.030)(60,0.025)(80,0.020)(100,0.015)(120,0.010)(140,0.005)};
+\node[font=\scriptsize,anchor=west,align=left] at (axis cs:70,0.034){slope $=-k$\\$=-2.5\times10^{-4}$ M\,s$^{-1}$};
+\end{axis}
+\begin{axis}[at={(a.east)},anchor=west,xshift=1.5cm,width=6.8cm,height=5.6cm,xmin=0,xmax=3800,ymin=-1.8,ymax=1.0,
+  xlabel={$t$ / s},ylabel={$\ln([\mathrm{N_2O_5}]/\mathrm{M})$},
+  xtick={0,1200,2400,3600},ytick={-1.5,-1,-0.5,0,0.5},
+  scaled x ticks=false,xticklabel style={/pgf/number format/1000 sep={}},
+  axis lines=left,clip=false,
+  title={\footnotesize (b) first order: $\ln[\mathrm{R}]$ against $t$}]
+\addplot[hlblue,very thick,domain=0:3600,samples=2]{0.6931-6.2e-4*x};
+\addplot[only marks,mark=*,mark size=1.4pt,cInk] coordinates {(0,0.6931)(300,0.5074)(600,0.3214)(900,0.1354)(1200,-0.0513)(1800,-0.4231)(2400,-0.7941)(3000,-1.1680)(3600,-1.5371)};
+\draw[cGrey,densely dashed] (axis cs:0,0)--(axis cs:3800,0);
+\node[font=\scriptsize,anchor=south west,align=left] at (axis cs:1500,0.15){slope $=-k$\\$=-6.2\times10^{-4}$ s$^{-1}$};
+\node[font=\scriptsize,anchor=west] at (axis cs:60,0.80){intercept $\ln 2.000=0.693$};
+\end{axis}
+\end{tikzpicture}

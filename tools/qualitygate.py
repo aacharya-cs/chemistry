@@ -188,7 +188,7 @@ def check(path, labels):
 def main():
     args = [a for a in sys.argv[1:]]
     paths = []
-    for a in args or ['chapters/vol1', 'chapters/vol2']:
+    for a in args or ['chapters/vol1', 'chapters/vol2', 'chapters/vol3']:
         p = ROOT / a
         paths += sorted(p.glob('ch*.tex')) if p.is_dir() else [p]
     labels = all_labels()

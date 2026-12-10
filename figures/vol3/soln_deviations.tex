@@ -1,0 +1,32 @@
+% fig:soln-deviations: two-suffix Margules model, ln(gamma_A) = A x_B^2 with A = +0.9 and -0.9; pA0 = 100, pB0 = 60 (arbitrary units); cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot,at={(0cm,0)},width=6.4cm,height=5.4cm,xmin=0,xmax=1,ymin=0,ymax=118,
+  xlabel={$x_\mathrm{A}$},ylabel={vapour pressure},ytick={60},yticklabels={$p^\circ_\mathrm{B}$},xtick={0,1},xticklabels={0,1},
+  title={(a) positive deviation},title style={font=\small,yshift=-2pt}]
+\addplot[cGrey,dashed] coordinates {(0,0) (1,100)};
+\addplot[cGrey,dashed] coordinates {(0,60) (1,0)};
+\addplot[cGrey,dashed] coordinates {(0,60) (1,100)};
+\addplot[cPrim,thick,smooth] coordinates {(0.000,0.00) (0.050,11.26) (0.100,20.73) (0.150,28.74) (0.200,35.58) (0.250,41.48) (0.300,46.63) (0.350,51.19) (0.400,55.31) (0.450,59.08) (0.500,62.62) (0.550,66.00) (0.600,69.29) (0.650,72.58) (0.700,75.91) (0.750,79.34) (0.800,82.93) (0.850,86.74) (0.900,90.81) (0.950,95.21) (1.000,100.00)};
+\addplot[cTeal,thick,smooth] coordinates {(0.000,60.00) (0.050,57.13) (0.100,54.49) (0.150,52.04) (0.200,49.76) (0.250,47.60) (0.300,45.54) (0.350,43.55) (0.400,41.58) (0.450,39.60) (0.500,37.57) (0.550,35.45) (0.600,33.18) (0.650,30.72) (0.700,27.98) (0.750,24.89) (0.800,21.35) (0.850,17.24) (0.900,12.44) (0.950,6.76) (1.000,0.00)};
+\addplot[cInk,very thick,smooth] coordinates {(0.000,60.00) (0.050,68.39) (0.100,75.22) (0.150,80.78) (0.200,85.34) (0.250,89.08) (0.300,92.17) (0.350,94.74) (0.400,96.88) (0.450,98.68) (0.500,100.19) (0.550,101.44) (0.600,102.48) (0.650,103.29) (0.700,103.88) (0.750,104.23) (0.800,104.28) (0.850,103.98) (0.900,103.25) (0.950,101.97) (1.000,100.00)};
+\node[font=\small,anchor=west] at (axis cs:1.02,100){$p^\circ_\mathrm{A}$};
+\node[cInk,font=\small] at (axis cs:0.42,110){$p_\text{total}$};
+\node[cPrim,font=\small,anchor=north west] at (axis cs:0.30,40){$p_\mathrm{A}$};
+\node[cTeal,font=\small,anchor=north east] at (axis cs:0.80,15){$p_\mathrm{B}$};
+\end{axis}
+\begin{axis}[bookplot,at={(7.6cm,0)},width=6.4cm,height=5.4cm,xmin=0,xmax=1,ymin=0,ymax=118,
+  xlabel={$x_\mathrm{A}$},ylabel={vapour pressure},ytick={60},yticklabels={$p^\circ_\mathrm{B}$},xtick={0,1},xticklabels={0,1},
+  title={(b) negative deviation},title style={font=\small,yshift=-2pt}]
+\addplot[cGrey,dashed] coordinates {(0,0) (1,100)};
+\addplot[cGrey,dashed] coordinates {(0,60) (1,0)};
+\addplot[cGrey,dashed] coordinates {(0,60) (1,100)};
+\addplot[cPrim,thick,smooth] coordinates {(0.000,0.00) (0.050,2.22) (0.100,4.82) (0.150,7.83) (0.200,11.24) (0.250,15.07) (0.300,19.30) (0.350,23.93) (0.400,28.93) (0.450,34.27) (0.500,39.93) (0.550,45.84) (0.600,51.95) (0.650,58.21) (0.700,64.55) (0.750,70.90) (0.800,77.17) (0.850,83.30) (0.900,89.19) (0.950,94.79) (1.000,100.00)};
+\addplot[cTeal,thick,smooth] coordinates {(0.000,60.00) (0.050,56.87) (0.100,53.52) (0.150,49.98) (0.200,46.30) (0.250,42.54) (0.300,38.73) (0.350,34.93) (0.400,31.17) (0.450,27.50) (0.500,23.96) (0.550,20.56) (0.600,17.36) (0.650,14.36) (0.700,11.58) (0.750,9.04) (0.800,6.75) (0.850,4.70) (0.900,2.89) (0.950,1.33) (1.000,0.00)};
+\addplot[cInk,very thick,smooth] coordinates {(0.000,60.00) (0.050,59.09) (0.100,58.34) (0.150,57.81) (0.200,57.55) (0.250,57.61) (0.300,58.03) (0.350,58.86) (0.400,60.10) (0.450,61.78) (0.500,63.88) (0.550,66.40) (0.600,69.31) (0.650,72.57) (0.700,76.13) (0.750,79.94) (0.800,83.92) (0.850,87.99) (0.900,92.09) (0.950,96.12) (1.000,100.00)};
+\node[font=\small,anchor=west] at (axis cs:1.02,100){$p^\circ_\mathrm{A}$};
+\node[cInk,font=\small] at (axis cs:0.52,72.5){$p_\text{total}$};
+\node[cPrim,font=\small,anchor=north west] at (axis cs:0.62,46){$p_\mathrm{A}$};
+\node[cTeal,font=\small,anchor=south west] at (axis cs:0.02,30){$p_\mathrm{B}$};
+\node[cGrey!70!cInk,font=\small,anchor=south east] at (axis cs:0.98,104){Raoult (dashed)};
+\end{axis}
+\end{tikzpicture}

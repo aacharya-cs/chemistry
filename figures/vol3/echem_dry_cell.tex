@@ -1,0 +1,22 @@
+% fig:echem-dry-cell: section through a Leclanche dry cell
+\begin{tikzpicture}[font=\footnotesize]
+% zinc can
+\fill[cGrey!70] (0,0) rectangle (3.2,4.4);
+% electrolyte paste
+\fill[hlamb!22] (0.2,0.2) rectangle (3.0,4.0);
+% MnO2 + carbon paste
+\fill[cInk!35] (0.65,0.6) rectangle (2.55,3.75);
+% graphite rod
+\fill[cInk!85] (1.4,0.9) rectangle (1.8,4.75);
+% seal and cap
+\fill[cInk!60] (0.2,4.0) rectangle (3.0,4.4);
+\fill[hlamb!70] (1.25,4.75) rectangle (1.95,5.0);
+\draw[outline] (0,0) rectangle (3.2,4.4);
+% labels with leaders
+\draw[leader,cSteel] (1.95,4.9) -- (3.6,4.9); \node[anchor=west] at (3.6,4.9){brass cap ($+$ terminal)};
+\draw[leader,cSteel] (2.6,4.2) -- (3.6,4.3); \node[anchor=west] at (3.6,4.3){seal};
+\draw[leader,cSteel] (1.7,3.4) -- (3.6,3.6); \node[anchor=west] at (3.6,3.6){graphite rod (cathode connection)};
+\draw[leader,cSteel] (2.3,2.4) -- (3.6,2.7); \node[anchor=west,align=left] at (3.6,2.7){$\mathrm{MnO_2}$ + carbon paste:\\$\mathrm{MnO_2 + NH_4^+ + e^- \to MnO(OH) + NH_3}$};
+\draw[leader,cSteel] (2.8,1.4) -- (3.6,1.5); \node[anchor=west] at (3.6,1.5){moist $\mathrm{NH_4Cl}$ + $\mathrm{ZnCl_2}$ paste (electrolyte)};
+\draw[leader,cSteel] (3.1,0.4) -- (3.6,0.5); \node[anchor=west,align=left] at (3.6,0.5){zinc can, anode ($-$):\\$\mathrm{Zn \to Zn^{2+} + 2e^-}$};
+\end{tikzpicture}

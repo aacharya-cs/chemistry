@@ -1,0 +1,34 @@
+% fig:kin-collision-orientation: OH- meeting CH3Br (three H: two drawn left, one behind C) (a) at carbon, opposite Br (effective) and (b) at the Br end (ineffective); space-filling sketch, not to scale; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth]
+\tikzset{atomC/.style={circle,draw=cInk,fill=cGrey!45,minimum size=0.62cm,inner sep=0pt,font=\scriptsize},
+  atomBr/.style={circle,draw=cInk,fill=hlred!35,minimum size=0.84cm,inner sep=0pt,font=\scriptsize},
+  atomH/.style={circle,draw=cInk,fill=white,minimum size=0.36cm,inner sep=0pt,font=\tiny},
+  atomO/.style={circle,draw=cInk,fill=hlblue!35,minimum size=0.6cm,inner sep=0pt,font=\scriptsize}}
+% ---- (a) effective
+\begin{scope}
+\node[atomBr] (br) at (1.05,0){Br};
+\node[atomH] at (0.30,0.44){H};
+\node[atomH] at (-0.20,0.40){H};
+\node[atomH] at (-0.20,-0.40){H};
+\node[atomC] (c) at (0.25,0){C};
+\node[atomO] (o) at (-2.3,0){O};
+\node[atomH] at (-2.78,0.22){H};
+\node[font=\scriptsize,anchor=south] at (-2.3,0.32){$-$};
+\draw[->,thick,cCrim] (-1.9,0)--(-0.75,0);
+\node[font=\scriptsize,align=center,anchor=north] at (-0.6,-0.8){(a) attack on carbon, opposite Br:\\effective, \(\mathrm{CH_3OH + Br^-}\) form};
+\end{scope}
+% ---- (b) ineffective
+\begin{scope}[xshift=7.2cm]
+\node[atomBr] (br2) at (1.05,0){Br};
+\node[atomH] at (0.30,0.44){H};
+\node[atomH] at (-0.20,0.40){H};
+\node[atomH] at (-0.20,-0.40){H};
+\node[atomC] at (0.25,0){C};
+\node[atomO] (o2) at (2.95,0){O};
+\node[atomH] at (3.43,0.22){H};
+\node[font=\scriptsize,anchor=south] at (2.95,0.32){$-$};
+\draw[->,thick,cCrim] (2.55,0.05)--(1.62,0.05);
+\draw[->,thick,cGrey,densely dashed] (1.75,-0.15) .. controls (2.2,-0.45) .. (2.75,-0.55);
+\node[font=\scriptsize,align=center,anchor=north] at (1.2,-0.8){(b) collision on the Br end:\\ineffective, bounces off};
+\end{scope}
+\end{tikzpicture}

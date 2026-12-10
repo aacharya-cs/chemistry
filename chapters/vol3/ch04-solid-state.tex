@@ -1,0 +1,2151 @@
+% Volume III, Chapter 4: The Solid State
+% Written 2026-12-10 for Volume III (Class 12 physical chemistry); JEE Advanced only.
+\partdivider{B}{Solids and Surfaces}{The order inside crystals and the special chemistry of the atoms at a surface; examined in JEE Advanced only.}{\chref{ch:solidstate} The Solid State\\[1.2mm]
+\chref{ch:surface} Surface Chemistry}
+
+\ncertchapter{4}{The Solid State}\chlabel{ch:solidstate}
+
+Break a lump of rock salt and it splits along flat, shiny faces that meet at right angles; break it again and
+the pieces are smaller cubes. Break a lump of glass and you get curved, shell-shaped surfaces with no
+preferred direction at all. Both are hard, transparent, brittle solids, so the difference must lie in something
+we cannot see: the way their particles are arranged. In salt the sodium and chloride ions sit in a pattern that
+repeats exactly, billions of times in every direction, and the crystal breaks along the planes of that pattern.
+In glass the atoms are bonded to the same neighbours as in a crystal of quartz, but the pattern never settles
+into a repeat. This chapter is about such patterns: how to describe them with a small box of atoms that is
+copied over and over, how tightly spheres can be stacked, why a small cation and a large anion choose one
+arrangement and not another, and what happens when the pattern is broken here and there. The arithmetic needed
+is that of cubes, squares and Pythagoras' theorem; the reward is that a single measurement of the size of the
+repeating box tells you the density of a metal to three figures, or the value of Avogadro's constant.
+
+\begin{motivbox}{What this chapter does, and what it builds on}
+\chref{ch:gases} explained the three states of matter as a contest between the attraction of neighbouring
+particles and their thermal energy \(RT\); a solid is the state in which attraction wins and the particles are
+locked in place. This chapter starts there, separates crystalline solids (long-range order) from amorphous ones
+(short-range order only), and sorts crystals by the force that holds them together: the intermolecular forces
+of \chref{ch:gases} and \chref{ch:bonding} in molecular solids, the ionic lattice of \chref{ch:bonding} in salts,
+the metallic bond in metals and the covalent bond in network solids such as diamond. It then builds the
+language of crystals (lattice, unit cell, the seven crystal systems), counts the atoms in a unit cell, stacks
+spheres as tightly as possible to reach the two close-packed structures (hcp and ccp), finds the holes
+(voids) between them, and works out, with the right-angled triangles of \chref{ch:bonding}, how much of the
+space each arrangement fills and how dense the solid must be. The ionic radii of \chref{ch:periodic} then decide,
+through the radius ratio, how many anions a cation can gather round itself, which explains the structures of
+sodium chloride, caesium chloride, zinc sulphide, fluorite and sodium oxide. The last part breaks the perfect
+pattern: point defects, which the entropy of \chref{ch:thermo} makes unavoidable, and which colour crystals,
+let ions move through a solid, and give oxides such as \(\mathrm{Fe_{0.95}O}\) formulae that are not whole
+numbers. \chref{ch:surface}, the next chapter, turns to the atoms at the surface of a solid, whose
+neighbours are missing on one side.
+\end{motivbox}
+
+\scopebox{\textbf{Status, checked December 2026.} NCERT's list of rationalised content (2022; the reprinted
+textbooks appeared for 2023--24) dropped \emph{The Solid State} from the Class~12 textbook, and the unit is not
+in the CBSE syllabus for 2026--27, the JEE Main 2026 syllabus or the NEET (UG) 2026 syllabus. The JEE Advanced
+2026 syllabus still lists it: ``Classification of solids, crystalline state, seven crystal systems (cell
+parameters \(a\), \(b\), \(c\), \(\alpha\), \(\beta\), \(\gamma\)), close packed structure of solids (cubic and
+hexagonal), packing in fcc, bcc and hcp lattices; nearest neighbours, ionic radii and radius ratio, point
+defects.'' Everything in this chapter serves that list; the problems are graded JEE Main and JEE Advanced only as
+a measure of difficulty. Check the current information bulletin before the examination.}
+
+\section{Solids and How They Differ}\label{sec:solid-part-kinds}
+
+Everyone can tell a solid from a liquid: a solid keeps its shape. Explaining why, and why some solids melt
+sharply while others soften over a range of temperatures, needs a picture of the particles. This part sets up
+that picture. It starts from the balance of attraction and thermal energy that \chref{ch:gases} used for gases
+and liquids, then separates two kinds of solid by the order of their particles, and finally sorts crystals into
+four classes by the bonds that hold them together.
+
+\subsection{Why solids are rigid}\label{sec:solid-why-rigid}
+
+\chref{ch:gases} (Section~\ref{sec:gas-thermal-energy}) compared the energy of attraction between neighbouring
+particles with the thermal energy, measured by \(RT\) (about \(2.5\ \mathrm{kJ\,mol^{-1}}\) at
+\(298\ \mathrm{K}\)). When the attraction is much larger than \(RT\), each particle sits in a well of energy
+made by its neighbours (Figure~\ref{fig:gas-pair-energy}) and cannot climb out. It still moves: it vibrates
+about a fixed point, like a ball rattling in a cup. But it does not wander away. That is what a solid is: a
+collection of particles held at fixed positions by their attractions, each vibrating about its own position.
+
+The everyday properties follow at once.
+\begin{itemize}[itemsep=2pt]
+\item \textbf{A definite shape and volume.} The particles cannot slide past one another (that would mean leaving
+their wells), so the shape is fixed; they are already touching, so the volume is fixed too.
+\item \textbf{Almost incompressible.} Pushing the particles closer runs into the steep repulsion of overlapping
+electron clouds (the wall on the left of Figure~\ref{fig:gas-pair-energy}).
+\item \textbf{Very slow diffusion.} A particle moves to a new site only when it gathers, by chance, enough
+energy to jump out of its well, and only if there is an empty site to jump into. Section~\ref{sec:solid-why-defects}
+will show that such empty sites always exist.
+\item \textbf{Density close to that of the liquid.} Melting loosens the particles but does not separate them,
+so most solids are only a few per cent denser than their liquids (ice, which is \emph{less} dense than water,
+is the famous exception, explained by its open hydrogen-bonded network in \chref{ch:bonding}).
+\end{itemize}
+
+The worked example puts numbers on the last point, and on the contrast with a gas.
+
+\begin{exbox}{How far apart are the molecules in ice, water and steam?}\label{ex:solid-spacing-states}
+Ice has density \(0.917\ \mathrm{g\,cm^{-3}}\) at \(273\ \mathrm{K}\) and liquid water \(0.997\
+\mathrm{g\,cm^{-3}}\) at \(298\ \mathrm{K}\); treat steam at \(373\ \mathrm{K}\) and \(1\ \mathrm{bar}\) as an
+ideal gas. Find the volume per molecule in each, and the average distance between molecular centres.
+
+\emph{What we know.} \(M(\mathrm{H_2O}) = 18.02\ \mathrm{g\,mol^{-1}}\), \(N_\mathrm{A} = 6.022\times10^{23}\
+\mathrm{mol^{-1}}\), \(R = 0.0831\ \mathrm{L\,bar\,mol^{-1}\,K^{-1}}\).
+\emph{What we want.} The volume per molecule, \(v\), and the spacing \(s\).
+\emph{Plan.} The molar volume is \(M/\rho\) for a condensed phase and \(RT/p\) for the gas. Dividing by
+\(N_\mathrm{A}\) gives \(v\). If each molecule is given a little cube of volume \(v\), the centres are one
+cube-edge apart, so \(s = \sqrt[3]{v}\) (the cube root is the Maths toolkit of \chref{ch:equilibrium},
+Section~\ref{sec:eqm-solubility-product}).
+
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}\toprule
+ & molar volume / \(\mathrm{cm^3\,mol^{-1}}\) & \(v\) / \(\mathrm{cm^3}\) & \(s\) / pm \\ \midrule
+ice & \(18.02/0.917 = 19.65\) & \(3.26\times10^{-23}\) & 320 \\
+water & \(18.02/0.997 = 18.07\) & \(3.00\times10^{-23}\) & 311 \\
+steam & \(0.0831\times373\times1000/1.00 = 3.10\times10^{4}\) & \(5.15\times10^{-20}\) & 3720 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Solve.} For ice, \(v = 19.65/(6.022\times10^{23}) = 3.26\times10^{-23}\ \mathrm{cm^3}\), and
+\(s = \sqrt[3]{3.26\times10^{-23}}\ \mathrm{cm} = 3.20\times10^{-8}\ \mathrm{cm} = 320\ \mathrm{pm}\), using
+\(1\ \mathrm{cm} = 10^{10}\ \mathrm{pm}\). The other rows are the same arithmetic.
+\emph{Check.} Ice and water differ by about \(3\%\) in spacing: the molecules are touching in both. In steam
+they are about twelve times farther apart, and the volume is about \(1600\) times larger, the same factor
+\chref{ch:gases} quoted for water and its vapour. A spacing of about \(300\ \mathrm{pm}\) is sensible for a molecule
+whose O--H bond is \(96\ \mathrm{pm}\) long and which is hydrogen bonded to its neighbours.
+\end{exbox}
+
+\inwords{A solid and its liquid have their particles touching; the solid differs because its particles are
+held at fixed places, so it keeps its shape. A gas has its particles far apart.}
+
+\begin{misconception}
+``The particles of a solid are at rest.'' They vibrate all the time, with an amplitude that grows as the solid is
+heated; melting happens when the vibration becomes large enough to shake the particles out of their places. Even
+at the lowest temperatures a small vibration remains. What is fixed in a solid is the average position of each
+particle, not the particle itself.
+\end{misconception}
+
+The picture of particles held at fixed places says nothing yet about \emph{which} places. That turns out to
+divide solids into two families with quite different behaviour.
+
+\subsection{Crystalline and amorphous solids}\label{sec:solid-crystalline-amorphous}
+
+\subsubsection{Long-range order and short-range order}
+
+Why should the arrangement matter, if the particles are fixed either way? Because properties such as the melting
+point and the way a solid breaks depend on whether every particle has exactly the same surroundings. Two words
+describe the possibilities.
+
+\begin{defbox}{Crystalline and amorphous solids}
+A \textbf{crystalline solid} (a crystal) has its particles arranged in a pattern that repeats regularly in all
+three directions over distances very large compared with the particles: it has \textbf{long-range order}.
+An \textbf{amorphous solid} (Greek \emph{amorphos}, without form) has \textbf{short-range order} only: each
+particle has roughly the same nearest neighbours as in the crystal, but the pattern does not repeat, so beyond a
+few particle diameters the arrangement is irregular.
+\end{defbox}
+
+Figure~\ref{fig:solid-crystal-amorphous} shows the difference with a flat model of silica, \(\mathrm{SiO_2}\). In
+both panels every silicon atom is bonded to three oxygen atoms and every oxygen atom bridges two silicon atoms (in
+the real three-dimensional solid each silicon has four oxygens, tetrahedrally). In the crystal (a) every ring has
+six silicon atoms and the pattern repeats exactly; in the glass (b) the rings have five, six or seven members and
+nothing repeats. Quartz is the crystal; quartz glass (fused silica), made by melting quartz and cooling it
+quickly, is the amorphous solid.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_crystal_amorphous}
+\figcaption{fig:solid-crystal-amorphous}{A flat model of silica, crystalline and amorphous. Notice that the short-range order is the same in both: each Si has three O neighbours and each O joins two Si. Only the crystal (a) has long-range order; in the glass (b) the rings have five, six or seven members and the pattern never repeats.}
+\end{figure}
+
+\subsubsection{Why the two kinds behave differently}
+
+Every property in which the two kinds differ follows from that one picture.
+
+\emph{Melting.} In a crystal every particle has identical surroundings, so every particle is held equally
+firmly, and the whole crystal gives way at one temperature: a \emph{sharp melting point}. In an amorphous solid
+the surroundings vary from place to place, so some particles are held more loosely than others and break free
+first; the solid \emph{softens over a range of temperatures}. That is why a glass-blower can work glass: heated, it
+passes slowly from rigid to treacle-like to runny, with no sharp point at which it turns liquid.
+
+\emph{Breaking.} A crystal contains flat planes of particles that run right through it. Bonds across some of
+these planes are weaker or fewer, and a sharp blow splits the crystal cleanly along them, giving flat faces at
+fixed angles (the cubes of rock salt). An amorphous solid has no such planes, and breaks with an irregular, often
+curved, surface.
+
+\emph{Direction.} Along different directions in a crystal the particles are spaced differently, so properties
+such as electrical conductivity, refractive index, thermal expansion and mechanical strength can depend on the
+direction in which they are measured: a crystal is \textbf{anisotropic}. Graphite conducts electricity several
+thousand times better along its layers than across them. An amorphous solid looks the same in every direction
+on average, so it is \textbf{isotropic}, like a liquid.
+
+\emph{Heat of fusion.} Melting a crystal destroys a definite amount of order, so it absorbs a definite enthalpy of
+fusion at its melting point. An amorphous solid has no such sharp step.
+
+\begin{tablebox}{Crystalline and amorphous solids compared}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}p{0.34\textwidth}>{\raggedright\arraybackslash}p{0.34\textwidth}@{}}
+\toprule
+property & crystalline & amorphous \\ \midrule
+order & long-range: the pattern repeats & short-range only \\
+melting & sharp, at one temperature & softens over a range \\
+cleavage & splits along flat planes & irregular, curved fracture \\
+direction & anisotropic & isotropic \\
+enthalpy of fusion & definite & no sharp value \\
+examples & NaCl, quartz, ice, diamond, copper, sugar & glass, quartz glass, rubber, many plastics, amorphous silicon \\
+\bottomrule
+\end{tabular}
+\label{tab:solid-crystal-amorphous}
+\end{tablebox}
+
+\subsubsection{How an amorphous solid forms}
+
+If the crystal is the orderly arrangement, why does any solid fail to reach it? Because arranging the particles
+takes time. As a liquid cools, its particles must shuffle into the repeating pattern. If the liquid is very viscous
+(molten silica is extremely viscous, because its atoms are joined in a network) or is cooled quickly, the
+particles are frozen in place before they have found their crystal positions. The result keeps the irregular
+arrangement of the liquid but is rigid. That is why amorphous solids are sometimes called
+\emph{supercooled liquids} or \emph{pseudo-solids}. Given enough time and warmth, many of them crystallise: old
+glass sometimes turns milky because tiny crystals have grown in it (devitrification), and amorphous silicon
+anneals to crystalline silicon when heated.
+
+\begin{misconception}
+``Old window panes are thicker at the bottom because glass is a liquid that flows.'' Glass at room temperature is
+a rigid solid: estimates of its viscosity give flow times far longer than the age of the universe for any
+visible sagging. Old panes are uneven because the old method of making sheet glass (spinning a disc of molten
+glass) gave uneven sheets, and glaziers often, but not always, put the thick edge at the bottom. Calling glass a
+``supercooled liquid'' describes its \emph{arrangement}, not its ability to flow.
+\end{misconception}
+
+\begin{misconception}
+``An amorphous solid has no order at all.'' Its short-range order is as definite as the crystal's: in quartz glass
+each silicon is still bonded to four oxygens at the same Si--O distance as in quartz. What is missing is only the
+repetition over long distances. A truly disordered solid, with atoms placed at random, would not exist, because
+atoms keep their bond lengths and angles.
+\end{misconception}
+
+\begin{exbox}{Crystalline or amorphous?}\label{ex:solid-crystalline-or-amorphous}
+Decide from the observation whether each solid is crystalline or amorphous. (a) A solid melts sharply at
+\(1083\,^\circ\mathrm{C}\). (b) A solid softens between \(500\) and \(700\,^\circ\mathrm{C}\). (c) The
+refractive index of a transparent solid is the same in every direction. (d) A solid splits into flat plates when
+struck with a blade.
+
+\emph{Plan.} Match each observation with the property it tests: melting (sharp or a range), direction
+(anisotropic or isotropic), breaking (cleavage or irregular fracture).
+
+\emph{Solve.} (a) Crystalline (a sharp melting point; this is copper). (b) Amorphous (softening over a range;
+this is a glass). (c) Probably amorphous, since an isotropic property points to no preferred direction; but some
+crystals, those of the cubic system, are also isotropic for light, so this test alone does not decide.
+(d) Crystalline: cleavage along planes (mica and graphite split into plates).
+
+\emph{Check.} Part (c) shows the limit of a single test: decide with more than one property, or, best of all, by
+X-ray diffraction, which gives sharp spots for a crystal and only diffuse rings for an amorphous solid.
+\end{exbox}
+
+The rest of this chapter is about crystals, because only for them does a small, repeated piece of structure tell
+you everything. First, though, crystals differ enormously among themselves: ice melts at \(273\ \mathrm{K}\),
+quartz only at about \(1980\ \mathrm{K}\). The next subsection explains why.
+
+\subsection{Four kinds of crystalline solid}\label{sec:solid-classes}
+
+What decides whether a crystal is soft or hard, melts low or high, conducts or insulates? The kind of particle at
+each site and the force between neighbouring particles. \chref{ch:bonding} met all the forces that matter;
+here they sort crystals into four classes.
+
+\subsubsection{Molecular solids}
+
+The particles are molecules, and inside each molecule the atoms are joined by strong covalent bonds; but between
+molecules there are only the intermolecular forces of \chref{ch:gases}
+(Section~\ref{sec:gas-intermolecular-forces}): dispersion forces, dipole--dipole forces and hydrogen bonds. Melting
+a molecular solid breaks only these weak attractions, not the molecules, so molecular solids are soft and melt low.
+They are of three kinds, in order of increasing attraction:
+\begin{itemize}[itemsep=2pt]
+\item \emph{non-polar}: held by dispersion forces only, such as argon, solid hydrogen, iodine, solid carbon dioxide
+(dry ice), naphthalene; very soft, low melting (argon \(84\ \mathrm{K}\), \(\mathrm{CO_2}\) sublimes at
+\(195\ \mathrm{K}\));
+\item \emph{polar}: dipole--dipole forces as well, such as solid HCl and \(\mathrm{SO_2}\); a little higher;
+\item \emph{hydrogen bonded}: ice, solid ammonia; higher again for their size (ice \(273\ \mathrm{K}\)).
+\end{itemize}
+All are electrical insulators: there are no free charges, because every electron belongs to a molecule.
+
+\subsubsection{Ionic solids}
+
+The particles are cations and anions, held by the electrostatic attraction of opposite charges acting equally in
+every direction (\chref{ch:bonding}, Section~\ref{sec:bond-lattice-enthalpy}). Each ion surrounds itself with as
+many oppositely charged neighbours as fit; Section~\ref{sec:solid-part-ionic} will show how many fit. The
+attraction is strong (the lattice enthalpy of NaCl is \(788\ \mathrm{kJ\,mol^{-1}}\)), so ionic solids are hard
+and melt high, but brittle, because displacing one layer of ions by one spacing brings like charges face to face
+(Figure~\ref{fig:bond-nacl-layer-cleave}). The solid does not conduct, since the ions cannot move; the melt and
+the solution do (\chref{ch:bonding}, Section~\ref{sec:bond-properties-ionic-compounds}).
+
+\subsubsection{Metallic solids}
+
+The particles are metal atoms that have given up their valence electrons to the whole crystal. The result is a
+lattice of positive ions immersed in a ``sea'' of electrons that belong to no single atom and move freely through
+the crystal. Every positive ion is attracted to the electron sea around it, and that attraction, the
+\textbf{metallic bond}, holds the solid together. The picture explains the characteristic properties: the free
+electrons carry current and heat (metals conduct both well); they reflect light (lustre); and because the bond
+has no direction and no fixed partners, layers of ions can slide over one another without breaking the solid, so
+metals are malleable and ductile. The strength varies widely: sodium (one valence electron per atom) is soft and
+melts at \(371\ \mathrm{K}\), tungsten (six) melts at \(3695\ \mathrm{K}\).
+
+\subsubsection{Covalent network solids}
+
+The particles are atoms joined to their neighbours by covalent bonds that run through the whole crystal, so the
+crystal is one giant molecule. Melting means breaking covalent bonds, and these solids are the hardest and
+highest-melting of all: diamond (each carbon bonded tetrahedrally to four others), silicon carbide (carborundum),
+quartz (\(\mathrm{SiO_2}\)) and boron nitride. They are insulators, since every valence electron is locked in a
+bond. Graphite is the instructive exception: each carbon is bonded to three others in flat hexagonal sheets
+(sp\(^2\), \chref{ch:bonding}), the fourth electron of each atom is delocalised over the sheet, and the sheets
+are held to one another only by dispersion forces. So graphite conducts along the sheets, and the sheets slide
+over one another, which makes it soft enough to write with and a good dry lubricant.
+
+\begin{tablebox}{The four classes of crystalline solid}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.14\textwidth}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.21\textwidth}>{\raggedright\arraybackslash}p{0.23\textwidth}@{}}
+\toprule
+class & particles & attraction & typical properties & examples \\ \midrule
+molecular & molecules & dispersion, dipole--dipole, hydrogen bonds & soft; low melting; insulators & Ar, \(\mathrm{I_2}\), dry ice, HCl, ice \\
+ionic & cations, anions & electrostatic (non-directional) & hard, brittle; high melting; conduct only when molten or dissolved & NaCl, MgO, \(\mathrm{CaF_2}\), ZnS \\
+metallic & positive ions in an electron sea & metallic bond & malleable, ductile, lustrous; conduct heat and electricity & Na, Cu, Fe, Mg, W \\
+covalent network & atoms & covalent bonds through the crystal & very hard; very high melting; insulators (graphite excepted) & diamond, SiC, \(\mathrm{SiO_2}\), graphite \\
+\bottomrule
+\end{tabular}
+\label{tab:solid-classes}
+\end{tablebox}
+
+\begin{exbox}{Classifying solids from their properties}\label{ex:solid-classify}
+Classify each solid and justify: (a) a white solid melting at \(801\,^\circ\mathrm{C}\) that conducts when molten but
+not when solid; (b) a solid that sublimes at \(-78\,^\circ\mathrm{C}\); (c) a shiny solid that conducts in the solid
+state and can be hammered into sheets; (d) an extremely hard solid melting above \(2700\,^\circ\mathrm{C}\) that does
+not conduct in any state; (e) a solid melting at \(0\,^\circ\mathrm{C}\) whose liquid is denser than the solid.
+
+\emph{Plan.} Use Table~\ref{tab:solid-classes}: conduction in the solid points to a metal (or graphite);
+conduction only in the melt points to ions; low melting points to molecules; very high melting with no conduction
+points to a covalent network.
+
+\emph{Solve.} (a) Ionic (this is NaCl): high melting, ions free to move only in the melt. (b) Molecular,
+non-polar: only dispersion forces to overcome (this is dry ice, \(\mathrm{CO_2}\), \(195\ \mathrm{K}\)).
+(c) Metallic: free electrons conduct and the non-directional bond lets layers slide. (d) Covalent network (silicon
+carbide, for example): covalent bonds must be broken to melt it and no electrons are free. (e) Molecular,
+hydrogen bonded: ice, whose open hydrogen-bonded network makes it less dense than water.
+
+\emph{Check.} Each answer uses two independent properties (melting and conduction), which is safer than one.
+\end{exbox}
+
+\begin{misconception}
+``Covalent bonds are strong, so covalent substances have high melting points.'' That holds only for network
+solids, where melting breaks covalent bonds. Solid iodine and solid methane are covalent too, but melting them
+separates whole molecules held by weak dispersion forces, and they melt at \(387\ \mathrm{K}\) and \(91\
+\mathrm{K}\). Ask which attraction melting has to overcome, not which bonds the substance contains.
+\end{misconception}
+
+The classes are idealisations, and many solids sit between them, just as bonds sit between ionic and covalent
+(Fajans' rules, \chref{ch:bonding}). Zinc sulphide is partly covalent, graphite is a network in two directions and
+molecular in the third, and the metallic bond shades into the covalent bond in elements such as tin and bismuth.
+The classification is a starting point for predicting properties, not a set of sealed boxes. Whatever the bond,
+a crystal is a repeated pattern, and the next part builds the language for describing that pattern.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does a crystal melt sharply but a glass soften over a range of temperatures? (In a crystal every particle
+has the same surroundings and is held equally firmly; in a glass the surroundings vary, so some particles break free
+before others.)
+\item Is quartz glass crystalline or amorphous, and what order does it keep? (Amorphous; it keeps the short-range
+order of quartz, each Si bonded to four O, but has no long-range repeat.)
+\item Solid A melts at \(1710\,^\circ\mathrm{C}\), is very hard and does not conduct. Solid B melts at
+\(114\,^\circ\mathrm{C}\) and is soft. Classify them. (A: covalent network, such as \(\mathrm{SiO_2}\); B: molecular,
+such as iodine.)
+\item Why does graphite conduct while diamond does not? (In graphite one electron per carbon is delocalised over
+each sheet; in diamond all four valence electrons are in localised C--C bonds.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Lattices and Unit Cells}\label{sec:solid-part-lattices}
+
+A crystal of salt the size of a grain of sugar contains about \(10^{18}\) ions. Nobody could list their
+positions, and nobody needs to: because the pattern repeats, it is enough to describe one small piece of it and
+say how the piece is repeated. This part builds the three ideas that make that possible: the lattice, which
+records only \emph{how} the pattern repeats; the unit cell, the smallest box that, copied, rebuilds the crystal;
+and the rule for counting how many atoms one unit cell really owns.
+
+\subsection{The crystal lattice and the unit cell}\label{sec:solid-lattice-unit-cell}
+
+\subsubsection{Lattice and motif}
+
+Look at a patterned wallpaper. However complicated the flowers, the pattern is fixed by two things: the flower
+itself, and the way it is repeated across the paper. A crystal is described in the same way.
+
+\begin{defbox}{Lattice, lattice point and motif}
+A \textbf{crystal lattice} (or space lattice) is a regular array of points in space, each with identical
+surroundings, that shows how the pattern of a crystal repeats. Each point is a \textbf{lattice point}. The
+\textbf{motif} (or basis) is the atom, ion, molecule or group of particles attached to every lattice point.
+Crystal \(=\) lattice \(+\) motif.
+\end{defbox}
+
+Figure~\ref{fig:solid-lattice-motif}(a) shows a two-dimensional crystal whose motif is a pair of atoms, one large and
+one small; panel (b) shows the lattice alone. The lattice points need not sit on atoms: what matters is that every
+point has the same surroundings, so that standing on any one of them you would see exactly the same view. For a
+metal such as copper the motif is a single atom, and lattice points and atoms coincide. For sodium chloride the
+motif is one \(\mathrm{Na^+}\) and one \(\mathrm{Cl^-}\), and the lattice is the face-centred cubic lattice met
+below.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_lattice_motif}
+\figcaption{fig:solid-lattice-motif}{Crystal, lattice and unit cell in two dimensions. (a) The crystal is one motif (here two atoms) repeated at every lattice point. (b) The lattice alone. Notice that the unit cell can be chosen in more than one way: A and B are both primitive (one lattice point each, the same area), while C is twice as large and holds two points.}
+\end{figure}
+
+\subsubsection{The unit cell}
+
+\begin{defbox}{Unit cell}
+A \textbf{unit cell} is the smallest portion of a crystal lattice which, repeated by moving it (without turning
+it) through whole steps along its three edges, generates the entire lattice. It is a parallelepiped described by
+the lengths \(a\), \(b\), \(c\) of its three edges and the angles \(\alpha\) (between \(b\) and \(c\)), \(\beta\)
+(between \(a\) and \(c\)) and \(\gamma\) (between \(a\) and \(b\)), the six \textbf{cell parameters}
+(Figure~\ref{fig:solid-cell-parameters}).
+\end{defbox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_cell_parameters}
+\figcaption{fig:solid-cell-parameters}{The six parameters of a unit cell. The edges \(a\), \(b\), \(c\) leave one corner; each angle is named after the edge it does \emph{not} touch: \(\alpha\) lies between \(b\) and \(c\), \(\beta\) between \(a\) and \(c\), \(\gamma\) between \(a\) and \(b\).}
+\end{figure}
+
+As Figure~\ref{fig:solid-lattice-motif}(b) shows, more than one cell can rebuild the same lattice. The convention
+is to choose the smallest cell that still shows the full symmetry of the lattice, with right angles wherever the
+lattice allows them. A cell with lattice points at its corners only is \textbf{primitive} (symbol P); one with extra
+points is \textbf{centred}. There are three ways of centring:
+\begin{itemize}[itemsep=2pt]
+\item \textbf{body-centred} (I, from German \emph{innenzentriert}): one extra point at the centre of the cell;
+\item \textbf{face-centred} (F): one extra point at the centre of each of the six faces;
+\item \textbf{end-centred} (C): extra points at the centres of one pair of opposite faces only.
+\end{itemize}
+Why put up with a larger, centred cell when a primitive one always exists? Because the primitive cell of a
+centred lattice is usually a skewed shape that hides the symmetry: the primitive cell of the face-centred cubic
+lattice is a rhombohedron with angles of \(60^\circ\), which looks nothing like the cube whose symmetry the crystal
+really has. The cube is easier to see, easier to calculate with, and tells you at a glance that the crystal is
+cubic.
+
+\begin{misconception}
+``The unit cell is one molecule (or one formula unit) of the compound.'' The unit cell is a box of the
+\emph{lattice}, chosen for its shape; it may hold several formula units. The cubic unit cell of sodium chloride
+holds four \(\mathrm{Na^+}\) and four \(\mathrm{Cl^-}\), that is, four formula units of NaCl, and there are no NaCl
+molecules in the crystal at all (Section~\ref{sec:solid-ionic-structures}).
+\end{misconception}
+
+With the language of cells and centring in hand, the next question is how many different shapes of cell nature
+uses.
+
+\subsection{The seven crystal systems}\label{sec:solid-seven-systems}
+
+Could a unit cell have any six parameters at all? In principle yes; but cells whose edges or angles happen to be
+equal are special, because the equalities give the lattice symmetry (a cube looks the same after a quarter turn
+about any edge direction; a general parallelepiped does not). Sorting cells by which edges are equal and which
+angles are right angles (or \(120^\circ\)) gives exactly seven families, the \textbf{seven crystal systems}
+(Table~\ref{tab:solid-seven-systems}).
+
+\begin{tablebox}{The seven crystal systems and the fourteen Bravais lattices}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}p{0.15\textwidth}>{\raggedright\arraybackslash}p{0.24\textwidth}@{}}
+\toprule
+system & edges & angles & Bravais lattices & examples \\ \midrule
+cubic & \(a=b=c\) & \(\alpha=\beta=\gamma=90^\circ\) & P, I, F (3) & NaCl, ZnS, Cu, Fe, KCl \\
+tetragonal & \(a=b\neq c\) & \(\alpha=\beta=\gamma=90^\circ\) & P, I (2) & white tin, \(\mathrm{SnO_2}\), \(\mathrm{TiO_2}\) \\
+orthorhombic & \(a\neq b\neq c\) & \(\alpha=\beta=\gamma=90^\circ\) & P, C, I, F (4) & rhombic sulphur, \(\mathrm{KNO_3}\), \(\mathrm{BaSO_4}\) \\
+hexagonal & \(a=b\neq c\) & \(\alpha=\beta=90^\circ\), \(\gamma=120^\circ\) & P (1) & graphite, ZnO, CdS, Mg \\
+rhombohedral (trigonal) & \(a=b=c\) & \(\alpha=\beta=\gamma\neq90^\circ\) & P (1) & calcite (\(\mathrm{CaCO_3}\)), cinnabar (HgS) \\
+monoclinic & \(a\neq b\neq c\) & \(\alpha=\gamma=90^\circ\), \(\beta\neq90^\circ\) & P, C (2) & monoclinic sulphur, \(\mathrm{Na_2SO_4\cdot10H_2O}\) \\
+triclinic & \(a\neq b\neq c\) & \(\alpha\neq\beta\neq\gamma\neq90^\circ\) & P (1) & \(\mathrm{K_2Cr_2O_7}\), \(\mathrm{CuSO_4\cdot5H_2O}\), \(\mathrm{H_3BO_3}\) \\
+\bottomrule
+\end{tabular}
+\label{tab:solid-seven-systems}
+\end{tablebox}
+
+\inwords{Read the table from the top down as a loss of symmetry: the cube has every edge equal and every angle
+square; each system below it gives up one equality or one right angle, until the triclinic cell has none left.}
+
+Combining the seven shapes with the four ways of placing lattice points (P, I, F, C) might seem to give 28
+lattices, but only 14 are different. These are the \textbf{Bravais lattices}, after Auguste Bravais, who proved in
+1848 that there are no others. The cubic system has three of them, primitive or \textbf{simple cubic} (sc),
+\textbf{body-centred cubic} (bcc) and \textbf{face-centred cubic} (fcc), and these three carry most of this
+chapter.
+
+\begin{beyondbox}{Why some centrings are missing}
+Two arguments remove the other combinations. First, some are the same lattice in disguise. A face-centred
+tetragonal lattice can be redrawn with a smaller tetragonal cell (turned through \(45^\circ\) about \(c\)) that is
+body-centred, so it adds nothing new. Second, some destroy the symmetry that defines the system. An
+end-centred cube has extra points on only one pair of faces, so it no longer looks the same along all three edges:
+it has stopped being cubic and is really a tetragonal lattice. Checking every case in this way leaves exactly 14.
+\end{beyondbox}
+
+\begin{exbox}{Naming the crystal system from the cell parameters}\label{ex:solid-identify-system}
+Name the crystal system of each substance from its cell parameters.
+(a) Rhombic sulphur: \(a = 1046\), \(b = 1287\), \(c = 2449\ \mathrm{pm}\); \(\alpha=\beta=\gamma=90^\circ\).
+(b) White tin: \(a = b = 583\), \(c = 318\ \mathrm{pm}\); \(\alpha=\beta=\gamma=90^\circ\).
+(c) Graphite: \(a = b = 246\), \(c = 671\ \mathrm{pm}\); \(\alpha=\beta=90^\circ\), \(\gamma=120^\circ\).
+(d) Monoclinic sulphur: \(a = 1102\), \(b = 1096\), \(c = 1090\ \mathrm{pm}\); \(\alpha=\gamma=90^\circ\),
+\(\beta = 96.7^\circ\).
+
+\emph{Plan.} First look at the angles (all \(90^\circ\)? one of \(120^\circ\)? one different?), then at which
+edges are equal, and match with Table~\ref{tab:solid-seven-systems}.
+
+\emph{Solve.} (a) All angles \(90^\circ\), all edges different: orthorhombic. (b) All angles \(90^\circ\), two
+edges equal: tetragonal. (c) \(\gamma = 120^\circ\) with \(a = b\): hexagonal. (d) Only \(\beta\) differs from
+\(90^\circ\), edges all different: monoclinic.
+
+\emph{Check.} In (d) the three edges are nearly equal, but ``nearly'' does not count: the system is decided by
+which parameters are \emph{required} by symmetry to be equal, and here none is. The two forms of sulphur, (a) and
+(d), are the same element in two crystal systems, an example of polymorphism.
+\end{exbox}
+
+\begin{misconception}
+``A cell with \(a=b=c\) must be cubic.'' Equal edges are not enough: the rhombohedral cell also has \(a=b=c\), but
+its angles are equal to one another and not \(90^\circ\). Always check the angles as well as the edges.
+\end{misconception}
+
+Knowing the shape of the box is half the description; the other half is what is inside it. Because neighbouring
+boxes share their corners, edges and faces, counting the atoms in a box takes some care.
+
+\subsection{Counting the atoms in a unit cell}\label{sec:solid-counting}
+
+\subsubsection{Shared atoms count as fractions}
+
+A unit cell is surrounded on every side by identical cells. An atom at a corner of the cell therefore sits at a
+corner of other cells too, and it would be counted several times over if each cell claimed it whole. How many cells
+share it? Figure~\ref{fig:solid-sharing} shows a block of eight cubic cells. The atom at the point where they all meet
+(crimson) is a corner of all eight, so each cell owns only \(\tfrac18\) of it. An atom at the middle of an edge
+(orange) lies on the line where four cells meet, so each owns \(\tfrac14\). An atom at the centre of a face (teal)
+is shared by the two cells on either side of the face, so each owns \(\tfrac12\). An atom inside the cell (purple)
+belongs to that cell alone.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_sharing}
+\figcaption{fig:solid-sharing}{Why shared atoms count as fractions. The heavy cube is one unit cell, surrounded in the drawing by seven of its neighbours. Notice how many cells meet at each atom: eight at a corner, four along an edge, two across a face, and only one for an atom inside.}
+\end{figure}
+
+\begin{keybox}{Contributions to a cubic unit cell}
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}\toprule
+position of the atom & corner & edge centre & face centre & body (inside) \\ \midrule
+cells sharing it & 8 & 4 & 2 & 1 \\
+share counted in one cell & \(\tfrac18\) & \(\tfrac14\) & \(\tfrac12\) & 1 \\ \bottomrule
+\end{tabular}
+\end{center}
+The number of atoms per unit cell, \(Z\), is the sum of these shares. (The fractions hold for any cell with eight
+corners, cubic or not; for the hexagonal prism of Section~\ref{sec:solid-packing-3d} a corner is shared by six
+prisms.)
+\end{keybox}
+
+\begin{exbox}{Atoms per cell in the three cubic lattices}\label{ex:solid-z-cubic}
+Find \(Z\) for the simple cubic, body-centred cubic and face-centred cubic cells, with one atom at every lattice
+point (Figure~\ref{fig:solid-cubic-cells}).
+
+\emph{What we know.} A cube has 8 corners and 6 faces. The sc cell has atoms at the corners only; bcc adds one at
+the body centre; fcc adds one at the centre of each face.
+\emph{Plan.} Multiply the number of atoms in each position by its share, and add.
+
+\emph{Solve.} Simple cubic: \(8\times\tfrac18 = 1\). Body-centred cubic: \(8\times\tfrac18 + 1\times1 = 2\).
+Face-centred cubic: \(8\times\tfrac18 + 6\times\tfrac12 = 1 + 3 = 4\).
+
+\emph{Check.} Each count is a whole number, as it must be: the cell is a repeating unit, so it owns a whole number of
+lattice points. Fractions that do not add up to a whole number mean an atom has been missed or miscounted.
+\end{exbox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_cubic_cells}
+\figcaption{fig:solid-cubic-cells}{The three cubic unit cells, with one atom at each lattice point, drawn small so that the positions can be seen. Notice that the bcc cell has one atom wholly inside it, while the six face-centred atoms of fcc are each shared with a neighbouring cell. In a real metal the atoms are large enough to touch (Figure~\ref{fig:solid-contact-diagonals}).}
+\end{figure}
+
+\inwords{Count an atom by asking how many identical boxes it sits in, and give each box an equal share: one eighth
+at a corner, a quarter on an edge, a half on a face, all of it inside.}
+
+\subsubsection{Formulae from positions}
+
+The same counting gives the formula of a compound from a drawing of its unit cell, because the formula is just the
+ratio of the numbers of each kind of atom per cell.
+
+\begin{exbox}{The formula of perovskite}\label{ex:solid-perovskite}
+In the cubic unit cell of the mineral perovskite, calcium ions occupy the corners, a titanium ion the body centre
+and oxide ions the face centres. Find the formula, and check that it is electrically neutral.
+
+\emph{Plan.} Count each kind of ion with the shares of the key box; the formula is their ratio.
+
+\emph{Solve.} Ca: \(8\times\tfrac18 = 1\). Ti: \(1\times1 = 1\). O: \(6\times\tfrac12 = 3\). The formula is
+\(\mathrm{CaTiO_3}\).
+
+\emph{Check.} Charges: \(\mathrm{Ca^{2+}}\), \(\mathrm{Ti^{4+}}\) and three \(\mathrm{O^{2-}}\) give
+\(+2+4-6 = 0\). A formula that came out charged would mean a miscount.
+\end{exbox}
+
+\begin{exbox}{When atoms are missing from the cell}\label{ex:solid-missing-atoms}
+A cubic solid has atoms A at the corners and atoms B at the face centres. Find its formula (a) as it stands;
+(b) if the A atoms at the two ends of one body diagonal are missing from every cell; (c) if instead the B atoms on
+two opposite faces are missing.
+
+\emph{Plan.} Count what remains, using the same shares; then reduce the ratio to whole numbers.
+
+\emph{Solve.} (a) A: \(8\times\tfrac18 = 1\); B: \(6\times\tfrac12 = 3\); formula \(\mathrm{AB_3}\).
+(b) Six corners remain: A \(= 6\times\tfrac18 = \tfrac34\); B \(= 3\). The ratio \(\tfrac34 : 3 = 1:4\), so the
+formula is \(\mathrm{AB_4}\).
+(c) Four face centres remain: B \(= 4\times\tfrac12 = 2\); A \(= 1\); formula \(\mathrm{AB_2}\).
+
+\emph{Check.} In (b) the missing atoms still count as shares (each was \(\tfrac18\)), not as whole atoms: removing
+``two atoms'' removes only \(\tfrac14\) of an atom from each cell.
+\end{exbox}
+
+\begin{misconception}
+``Count every atom drawn in the cell as one.'' A drawing of an fcc cell shows 14 atoms (8 corners and 6 faces), but
+the cell owns only 4 of them; the rest belong partly to its neighbours. Counting 14 makes the density come out
+three and a half times too large. Always weight each position by its share.
+\end{misconception}
+
+Counting tells us how many atoms a cell owns, but not how the atoms are arranged in space to make it. For the
+metals, which are made of one kind of atom, the arrangement is decided by a simple principle: pack the atoms as
+tightly as possible. That is the subject of the next part.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item A unit cell has \(a=b=c\) and \(\alpha=\beta=\gamma=72^\circ\). Which system? (Rhombohedral: equal edges,
+equal angles, not \(90^\circ\).)
+\item How many lattice points does a face-centred cubic cell own? (Four: \(8\times\tfrac18 + 6\times\tfrac12\).)
+\item In a cubic cell, X is at the corners and Y at the edge centres. What is the formula? (X: 1; Y:
+\(12\times\tfrac14 = 3\); \(\mathrm{XY_3}\).)
+\item Why do we use the cubic fcc cell rather than its smaller primitive cell? (The cube shows the full cubic
+symmetry and has right angles; the primitive cell is a skewed rhombohedron that hides it.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Close Packing}\label{sec:solid-part-close-packing}
+
+Why do most metals crystallise in just three structures? The metallic bond has no direction: each positive ion is
+attracted to the electron sea around it, and the more neighbours it has, the lower the energy. So the atoms of a
+metal behave much like equal hard spheres that want as many neighbours as possible, packed as tightly as possible.
+Stacking oranges on a market stall is the same problem, and it has a beautiful answer. This part builds it in three
+steps: a single layer of spheres, a stack of layers, and the holes that are left between them.
+
+\subsection{Packing in one and two dimensions}\label{sec:solid-packing-2d}
+
+In a row, equal spheres can only touch two neighbours. Rows placed side by side to make a flat layer can be lined up
+in two ways (Figure~\ref{fig:solid-layers-2d}). If each sphere sits directly beside a sphere of the next row, the
+layer is a \textbf{square layer}: each sphere touches four others, and the gaps between them are large. If each row
+is shifted by half a sphere so that its spheres fall into the dips of the row before, the layer is a
+\textbf{hexagonal layer}: each sphere touches six others, arranged at the corners of a hexagon, and the gaps are
+small triangles. The number of nearest neighbours a particle touches is its \textbf{coordination number} (CN): 4 in
+the square layer, 6 in the hexagonal one.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_layers_2d}
+\figcaption{fig:solid-layers-2d}{Two ways of arranging equal spheres in a layer. The crimson sphere touches four neighbours (amber) in the square layer and six in the hexagonal layer. Notice how much smaller the gaps are in (b): the hexagonal layer is the closest possible packing in a plane.}
+\end{figure}
+
+\begin{derivbox}{The fraction of a layer that the spheres cover}
+Take spheres of radius \(r\), whose cross-sections in the layer are circles of area \(\pi r^2\).
+
+\emph{Square layer.} The centres form squares of side \(2r\). Each square has a quarter of a circle at each of its
+four corners, one whole circle in all. Fraction covered \(= \pi r^2/(2r)^2 = \pi/4 = 0.785\).
+
+\emph{Hexagonal layer.} The centres form a pattern of rhombuses of side \(2r\) with angles of \(60^\circ\) and
+\(120^\circ\). The corner shares add up to one circle per rhombus (a quarter-circle's worth on average at each corner).
+The area of a rhombus is side \(\times\) side \(\times \sin60^\circ = (2r)^2(\sqrt3/2) = 2\sqrt3\,r^2\). Fraction
+covered \(= \pi r^2/(2\sqrt3\,r^2) = \pi/(2\sqrt3) = 0.907\).
+\end{derivbox}
+
+The hexagonal layer covers \(90.7\%\) of the plane, against \(78.5\%\) for the square layer, and no arrangement of
+equal circles does better. It is the natural starting point for packing in three dimensions.
+
+\subsection{Three dimensions: hcp and ccp}\label{sec:solid-packing-3d}
+
+\subsubsection{Stacking square layers}
+
+The simplest stack puts each square layer directly on top of the last, sphere on sphere. Every sphere then touches
+four in its own layer, one above and one below: CN 6. The repeating unit is a cube with a sphere at each corner, the
+\emph{simple cubic} structure. It wastes a great deal of space (Section~\ref{sec:solid-packing-efficiency} shows
+that only \(52\%\) of the volume is filled), and only one element, polonium, adopts it. If instead each sphere of the
+second layer is placed in a hollow between four spheres of the first, and the layers are held a little apart so that
+the spheres within a layer no longer touch, each sphere touches four above and four below: CN 8. That is the
+\emph{body-centred cubic} structure of sodium, potassium, iron and tungsten.
+
+\subsubsection{Stacking hexagonal layers}
+
+The densest stacking starts from hexagonal layers. Call the first layer A (Figure~\ref{fig:solid-stacking}(a)). It
+has two sets of triangular hollows, pointing up and pointing down, and they alternate. A second layer, B, cannot use
+both sets, because neighbouring hollows are too close for two spheres to sit in them; it fills one set, the
+\(b\) hollows, and the other set, marked \(c\), is left uncovered. Every sphere of B touches three spheres of A.
+
+The third layer has a choice, and the choice gives the two close-packed structures.
+\begin{itemize}[itemsep=2pt]
+\item The third layer can sit in the hollows of B that lie directly over the spheres of A. It is then a copy of A,
+and the stacking runs ABABAB\ldots: \textbf{hexagonal close packing} (hcp) (Figure~\ref{fig:solid-stacking}(b)).
+\item It can sit in the hollows of B that lie over the uncovered \(c\) hollows of A. It is then a new position, C,
+and only the fourth layer repeats A: ABCABC\ldots, \textbf{cubic close packing} (ccp)
+(Figure~\ref{fig:solid-stacking}(c)).
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_stacking}
+\figcaption{fig:solid-stacking}{Stacking close-packed layers, seen from above. (a) Layer B covers only half the hollows of layer A; the others (c) stay open. (b) A third layer directly over A gives ABAB\ldots, hcp. (c) A third layer over the c hollows gives ABCABC\ldots, ccp. Notice that in (c) you can look straight down through the c hollows of the first two layers only after the third layer is added.}
+\end{figure}
+
+In both structures each sphere touches six in its own layer, three in the layer above and three in the layer
+below: \textbf{CN 12}, the largest possible for equal spheres. And since the third layer sits equally snugly in
+either set of hollows, both fill exactly the same fraction of space, \(74\%\)
+(Section~\ref{sec:solid-packing-efficiency}). The two differ only in the position of every third layer, which is why
+cobalt can switch from one to the other on heating.
+
+\begin{misconception}
+``Hexagonal close packing is closer than cubic close packing'' (or the reverse). Both are equally close: each sphere
+has 12 neighbours, and both fill \(74.0\%\) of space. They differ in the \emph{sequence} of layers (ABAB against
+ABCABC), not in how tightly any layer sits on the one below.
+\end{misconception}
+
+\subsubsection{The unit cells of the close-packed structures}
+
+\emph{hcp.} The repeating unit is the hexagonal prism of Figure~\ref{fig:solid-hcp-cell}: an A layer at the top and
+bottom (a hexagon of six spheres with one at its centre) and three spheres of the B layer inside. A corner of the
+prism is shared by six prisms (three around it in its own layer, and both above and below), a face centre by two.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_hcp_cell}
+\figcaption{fig:solid-hcp-cell}{The hexagonal prism of hexagonal close packing. Notice the three orange atoms of layer B, sitting over alternate triangles of the A layers above and below them. Each corner atom is shared by six prisms, each face-centre atom by two, so the prism owns six atoms.}
+\end{figure}
+
+\begin{exbox}{Atoms in the hcp prism, and its height}\label{ex:solid-hcp-count}
+Find the number of atoms in the hexagonal prism of hcp, and its height \(c\) in terms of the atomic radius \(r\).
+
+\emph{Plan.} Count with shares (corner \(\tfrac16\), face \(\tfrac12\), inside 1). For the height, note that a
+B atom sits on a hollow of three touching A atoms, so the four centres make a regular tetrahedron of edge \(2r\);
+the layer spacing is the height of that tetrahedron, and \(c\) is two layer spacings.
+
+\emph{Solve.} \(Z = 12\times\tfrac16 + 2\times\tfrac12 + 3\times1 = 2 + 1 + 3 = 6\).
+For the height: the centre of the triangle of three A atoms is \(2r/\sqrt3\) from each of them (two-thirds of the
+height \(\sqrt3\,r\) of an equilateral triangle of side \(2r\)). The B atom above it is \(2r\) from each A atom, so
+by Pythagoras the layer spacing is \(\sqrt{(2r)^2 - (2r/\sqrt3)^2} = 2r\sqrt{2/3} = 1.633\,r\), and
+\(c = 2\times1.633\,r = 3.266\,r\). With the edge of the hexagon \(a = 2r\), \(c/a = \sqrt{8/3} = 1.633\).
+
+\emph{Check.} Real hcp metals come close: magnesium has \(c/a = 1.62\). Zinc (1.86) and cadmium (1.89) are
+stretched along \(c\), a sign that their atoms are not quite hard spheres.
+\end{exbox}
+
+\emph{ccp.} The cubic cell of cubic close packing is the face-centred cube: ccp and fcc are the same structure. The
+close-packed layers are not the faces of the cube; they lie across it, at right angles to a body diagonal. Look at the
+fcc cell of Figure~\ref{fig:solid-cubic-cells}(c): the corner atom at the front bottom left is one layer; the three
+face centres nearest it form a triangle, the next layer; the three face centres nearest the opposite corner form a
+third triangle, turned through \(60^\circ\); and the opposite corner begins the fourth. Along the body diagonal the
+layers run ABCA.
+
+\begin{exbox}{Counting the twelve neighbours from the fcc cell}\label{ex:solid-fcc-cn}
+Show from the fcc unit cell that every atom has 12 nearest neighbours, and find their distance in terms of the edge
+\(a\).
+
+\emph{Plan.} In fcc every lattice point is equivalent, so pick a corner atom. Its nearest neighbours are the face
+centres of the cells that meet at it.
+
+\emph{Solve.} A corner atom and the centre of an adjacent face are separated by half a face diagonal,
+\(\tfrac12\sqrt2\,a = a/\sqrt2 = 0.707a\), which is shorter than the edge \(a\) to the next corner. In each of the 8
+cells meeting at the corner, three faces touch that corner, giving \(8\times3 = 24\) face centres; but each face is
+shared by two of these cells, so each face centre has been counted twice. Neighbours \(= 24/2 = 12\), at
+\(a/\sqrt2\).
+
+\emph{Check.} 12 agrees with the layer count (6 + 3 + 3), as it must, since fcc is ccp.
+\end{exbox}
+
+\begin{tablebox}{The structures of some metals at room temperature}
+\centering\small
+\begin{tabular}{@{}lcl@{}}\toprule
+structure & CN & metals \\ \midrule
+hcp & 12 & Be, Mg, Ti, Co, Zn, Cd \\
+ccp (fcc) & 12 & Al, Ni, Cu, Ag, Au, Pt, Pb \\
+bcc & 8 & Li, Na, K, Cr, Fe, Mo, W, Ba \\
+simple cubic & 6 & Po (the only element) \\ \bottomrule
+\end{tabular}
+\label{tab:solid-metal-structures}
+\end{tablebox}
+
+Table~\ref{tab:solid-metal-structures} shows that the two close-packed structures and bcc between them account for
+almost every metal; the hard-sphere picture explains why close packing is common, but not which metal chooses which,
+a choice decided by small differences in the energy of the bonding electrons. Close packing still leaves a quarter
+of the space empty. Where that space is, and how big its pieces are, matters greatly, because ionic solids and many
+alloys are built by putting smaller atoms into it.
+
+\subsection{Voids: tetrahedral and octahedral}\label{sec:solid-voids}
+
+\subsubsection{Two kinds of hole}
+
+The empty spaces between close-packed spheres are called \textbf{voids} (or holes, or interstitial sites). There are
+only two kinds, both visible in Figure~\ref{fig:solid-voids}.
+\begin{itemize}[itemsep=2pt]
+\item Where a sphere of one layer sits on a hollow of three spheres of the layer below, the four spheres enclose a
+small space. Their centres form a regular tetrahedron, so this is a \textbf{tetrahedral void}: a small atom placed in
+it would touch four spheres.
+\item Where a hollow pointing up in one layer lies under a hollow pointing down in the next (the \(c\) hollows of
+Figure~\ref{fig:solid-stacking}(a) under layer B), a triangle of three spheres faces a triangle of three, turned through
+\(60^\circ\). The six centres form a regular octahedron, so this is an \textbf{octahedral void}: an atom in it would
+touch six spheres.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_voids}
+\figcaption{fig:solid-voids}{The two kinds of void in close packing. (a) A sphere resting on three makes a tetrahedral void (crimson dot) surrounded by four spheres. (b) Three spheres over three, turned through \(60^\circ\), make an octahedral void surrounded by six. Notice beside each the polyhedron formed by the centres of the surrounding spheres.}
+\end{figure}
+
+The octahedral void is the larger. Section~\ref{sec:solid-radius-ratio} will show, with the same geometry used for
+ions, that a sphere of radius \(0.414r\) just fits in an octahedral void of spheres of radius \(r\), and one of only
+\(0.225r\) in a tetrahedral void.
+
+\subsubsection{How many voids?}
+
+\begin{keybox}{The number of voids}
+In a close-packed arrangement (hcp or ccp) of \(N\) spheres there are
+\[
+N \text{ octahedral voids} \qquad\text{and}\qquad 2N \text{ tetrahedral voids}.
+\]
+\end{keybox}
+
+\begin{derivbox}{Counting the voids in the fcc unit cell}
+The fcc cell owns 4 atoms (Example~\ref{ex:solid-z-cubic}). Find the voids it owns
+(Figure~\ref{fig:solid-fcc-voids}).
+
+\emph{Octahedral voids.} The body centre is surrounded by the six face centres, which form an octahedron: one void,
+owned wholly. The middle of each edge is also an octahedral void: it is surrounded by the two corner atoms at the
+ends of the edge and by four face centres (two in this cell, two in its neighbours). There are 12 edges, each shared
+by four cells. Total: \(1 + 12\times\tfrac14 = 4\), the same as the number of atoms.
+
+\emph{Tetrahedral voids.} Divide the cube into eight small cubes of edge \(a/2\). Each small cube has atoms at four of
+its eight corners, one cell corner and three face centres, no two on the same edge: exactly the tetrahedron of
+Figure~\ref{fig:bond-tetrahedral-cube} in \chref{ch:bonding}. Its centre, the centre of the small cube, is a
+tetrahedral void, lying on a body diagonal one quarter of the way from the corner. Eight small cubes, eight voids,
+all inside the cell: \(8 = 2\times4\).
+\end{derivbox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_fcc_voids}
+\figcaption{fig:solid-fcc-voids}{Where the voids are in the fcc (ccp) cell. (a) Octahedral voids (crimson) at the body centre, inside the octahedron of six face centres drawn, and at the twelve edge centres. (b) Tetrahedral voids (blue) at the centres of the eight small cubes; one tetrahedron of a corner and three face centres is drawn round its void. Notice that the eight tetrahedral voids themselves form a small cube of edge \(a/2\).}
+\end{figure}
+
+The count does not depend on the cubic cell. Every sphere in close packing has three spheres resting on it from above
+and sits on three below, and each of these contacts, together with its neighbours, closes tetrahedra: in all, every
+sphere is a corner of 8 tetrahedral voids and of 6 octahedral voids. A tetrahedral void has 4 corners, so the number
+of tetrahedral voids is \(8N/4 = 2N\); an octahedral void has 6 corners, so the number of octahedral voids is
+\(6N/6 = N\). The same holds in hcp, where the voids sit in columns along \(c\).
+
+\begin{misconception}
+``Tetrahedral voids are larger than octahedral voids, since there are twice as many.'' Number and size are separate.
+There are twice as many tetrahedral voids, but each is much smaller: it fits a sphere of radius \(0.225r\), against
+\(0.414r\) for an octahedral void. Many small holes and fewer larger ones fill the same quarter of space.
+\end{misconception}
+
+\begin{exbox}{Counting voids in a sample}\label{ex:solid-voids-count}
+A metal crystallises in cubic close packing. How many octahedral and tetrahedral voids are there in \(0.50\
+\mathrm{mol}\) of it, and how many voids in all?
+
+\emph{Plan.} Number of atoms \(N = n N_\mathrm{A}\); then use the key box.
+
+\emph{Solve.} \(N = 0.50\times6.022\times10^{23} = 3.011\times10^{23}\). Octahedral voids \(= N = 3.011\times10^{23}\);
+tetrahedral voids \(= 2N = 6.022\times10^{23}\); total \(= 3N = 9.033\times10^{23}\).
+
+\emph{Check.} The answer would be the same for hcp; it would not apply to bcc, which is not close packed and has a
+different set of voids.
+\end{exbox}
+
+\subsubsection{Formulae from void occupancy}
+
+Many ionic compounds are built by packing the larger ions (usually the anions) in ccp or hcp and putting the smaller
+ions in some fraction of the voids. The formula then follows from the key box.
+
+\begin{exbox}{Formulae from the fraction of voids filled}\label{ex:solid-void-formulae}
+Find the formula of each solid. (a) Oxide ions in hcp, aluminium ions in two-thirds of the octahedral voids
+(corundum). (b) Atoms N in ccp, atoms M in one-third of the tetrahedral voids. (c) Oxide ions in ccp, magnesium ions
+in one-eighth of the tetrahedral voids and aluminium ions in half the octahedral voids (spinel).
+
+\emph{Plan.} Per packed ion there is 1 octahedral and 2 tetrahedral voids. Multiply by the fraction filled, write the
+ratio, and clear fractions.
+
+\emph{Solve.} (a) Per \(\mathrm{O^{2-}}\): Al \(= 1\times\tfrac23 = \tfrac23\). Ratio Al : O \(= \tfrac23 : 1 = 2:3\),
+so \(\mathrm{Al_2O_3}\).
+(b) Per N: M \(= 2\times\tfrac13 = \tfrac23\). M : N \(= 2:3\), so \(\mathrm{M_2N_3}\).
+(c) Per \(\mathrm{O^{2-}}\): Mg \(= 2\times\tfrac18 = \tfrac14\); Al \(= 1\times\tfrac12 = \tfrac12\). Mg : Al : O
+\(= \tfrac14 : \tfrac12 : 1 = 1:2:4\), so \(\mathrm{MgAl_2O_4}\).
+
+\emph{Check.} Charges: \(\mathrm{Al_2O_3}\), \(2(+3) + 3(-2) = 0\); \(\mathrm{MgAl_2O_4}\), \(+2 + 2(+3) + 4(-2) = 0\).
+Corundum (ruby and sapphire are corundum with traces of chromium or titanium) and spinel are real minerals with these
+structures.
+\end{exbox}
+
+\inwords{In close packing, every sphere ``brings'' one octahedral hole and two tetrahedral holes with it; filling a
+fraction of them with smaller atoms fixes the formula.}
+
+The hard-sphere model of this part has two limits worth stating. Real atoms are not hard: they are squeezed a little
+in some directions, which is why \(c/a\) of zinc differs from 1.633. And the fraction of voids filled in a real compound
+is decided by charge balance and by the size of the small ion, not by geometry alone; that is the business of
+Section~\ref{sec:solid-part-ionic}. First, though, the geometry must be made quantitative: how big is the cell for a
+given atom, and how much of it is filled?
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item What is the stacking sequence of ccp, and what is its unit cell? (ABCABC\ldots; the face-centred cube.)
+\item How many nearest neighbours does an atom have in hcp, and where are they? (12: six in its own layer, three above
+and three below.)
+\item How many tetrahedral voids does one fcc unit cell own, and where are they? (Eight, at the centres of the eight
+small cubes, on the body diagonals a quarter of the way in from each corner.)
+\item Anions B form ccp and cations A fill all the tetrahedral voids. Formula? (\(\mathrm{A_2B}\), as in
+\(\mathrm{Na_2O}\).)
+\end{enumerate}
+\end{remarkbox}
+
+\section{The Geometry of Cubic Cells}\label{sec:solid-part-geometry}
+
+The unit cell is only a few hundred picometres across, yet its edge can be measured to four figures by X-ray
+diffraction. Combined with the counting of Section~\ref{sec:solid-counting}, that one length gives the radius of the
+atoms, the distance and number of their nearest neighbours, the fraction of space they fill, and the density of the
+solid. All of it comes from one question: along which line in the cell do the atoms touch? This part answers it for
+the three cubic cells and then draws out the consequences.
+
+\subsection{Edge length, radius and nearest neighbours}\label{sec:solid-edge-radius}
+
+Treat the atoms as hard spheres of radius \(r\) that touch their nearest neighbours. In each cubic cell the touching
+happens along a different line (Figure~\ref{fig:solid-contact-diagonals}), and the diagonals of a cube are needed to
+measure it. They are the Maths toolkit ``right-angled triangles inside a cube'' of \chref{ch:bonding}
+(Section~\ref{sec:bond-basic-idea}): a face diagonal is \(\sqrt2\,a\) and a body diagonal \(\sqrt3\,a\) for a cube of
+edge \(a\).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_contact_diagonals}
+\figcaption{fig:solid-contact-diagonals}{Where the atoms touch in the three cubic cells, shown in slices through the cell (each sphere cut off by the cell walls). (a) Simple cubic: along the edge. (b) Body-centred cubic: along the body diagonal (crimson), through the central atom; the slice is the rectangle through two opposite edges, \(a\) by \(\sqrt2\,a\). (c) Face-centred cubic: along the face diagonal, through the face-centre atom. Notice that in (b) and (c) the corner atoms do not touch one another.}
+\end{figure}
+
+\begin{derivbox}{Edge length and radius in the three cubic cells}
+\emph{Simple cubic.} Neighbouring corner atoms touch along the edge, which holds two radii: \(a = 2r\).
+
+\emph{Body-centred cubic.} The corner atoms are not touching each other (if they were, the central atom would not
+fit). The central atom touches the eight corner atoms, so the line of contact is the body diagonal, which passes
+through a corner atom (one radius), the central atom (two radii) and the opposite corner atom (one radius):
+\(\sqrt3\,a = 4r\), so \(r = \sqrt3\,a/4 = 0.433a\).
+
+\emph{Face-centred cubic.} Each face-centre atom touches the four corner atoms of its face. The line of contact is
+the face diagonal: corner (one radius), face centre (two), corner (one): \(\sqrt2\,a = 4r\), so
+\(r = \sqrt2\,a/4 = a/(2\sqrt2) = 0.354a\).
+\end{derivbox}
+
+The nearest-neighbour distance \(d\), between the centres of two touching atoms, is always \(2r\): \(a\) in sc,
+\(\sqrt3\,a/2\) in bcc, \(a/\sqrt2\) in fcc. The coordination numbers follow from the same pictures: 6 in sc (one along
+each of the six directions of the cube's edges), 8 in bcc (the eight corners round the centre) and 12 in fcc
+(Example~\ref{ex:solid-fcc-cn}). Table~\ref{tab:solid-cubic-summary} collects these results, with the packing
+efficiencies derived next.
+
+\begin{tablebox}{The three cubic cells at a glance}
+\centering\small
+\begin{tabular}{@{}lccc@{}}\toprule
+ & simple cubic & body-centred cubic & face-centred cubic (ccp) \\ \midrule
+atoms per cell \(Z\) & 1 & 2 & 4 \\
+atoms touch along & edge & body diagonal & face diagonal \\
+relation of \(a\) and \(r\) & \(a = 2r\) & \(\sqrt3\,a = 4r\) & \(\sqrt2\,a = 4r\) \\
+nearest-neighbour distance \(d\) & \(a\) & \(\sqrt3\,a/2 = 0.866a\) & \(a/\sqrt2 = 0.707a\) \\
+coordination number & 6 & 8 & 12 \\
+next-nearest neighbours & 12 at \(\sqrt2\,a\) & 6 at \(a\) & 6 at \(a\) \\
+packing efficiency & \(52.4\%\) & \(68.0\%\) & \(74.0\%\) \\
+example & Po & Na, Fe, W & Cu, Al, Ag \\ \bottomrule
+\end{tabular}
+\label{tab:solid-cubic-summary}
+\end{tablebox}
+
+\begin{exbox}{The radius of an iron atom}\label{ex:solid-fe-radius}
+\(\alpha\)-iron is body-centred cubic with \(a = 286.6\ \mathrm{pm}\). Find the radius of an iron atom, the
+nearest-neighbour distance, and the distance and number of the next-nearest neighbours.
+
+\emph{What we know.} bcc: \(\sqrt3\,a = 4r\); nearest neighbours are the eight corners seen from the centre; the
+next-nearest are the centres of the six neighbouring cells, one edge away.
+\emph{Plan.} Substitute in the bcc relation.
+
+\emph{Solve.} \(r = \sqrt3\times286.6/4 = 124.1\ \mathrm{pm}\). Nearest-neighbour distance \(d = 2r = 248.2\
+\mathrm{pm}\) (8 neighbours). Next-nearest: 6 atoms at \(a = 286.6\ \mathrm{pm}\).
+
+\emph{Check.} The next shell is only \(286.6/248.2 = 1.155\) times farther than the first, which is why bcc is
+sometimes described as having ``8 + 6'' neighbours; in fcc the next shell, at \(a = \sqrt2\,d\), is \(41\%\) farther.
+A metallic radius of \(124\ \mathrm{pm}\) for iron sits sensibly between those of manganese and cobalt.
+\end{exbox}
+
+\begin{misconception}
+``In fcc the atoms touch along the edge, so \(a = 2r\).'' Along the edge of an fcc cell the two corner atoms are
+\emph{not} in contact: the face-centre atom between them holds them apart. Writing \(a = 2r\) for fcc (or for bcc)
+gives a radius \(41\%\) (or \(15\%\)) too large. Before using any relation, ask which atoms touch.
+\end{misconception}
+
+Knowing \(r\) in terms of \(a\), we can now ask how much of the cell the atoms actually fill.
+
+\subsection{Packing efficiency}\label{sec:solid-packing-efficiency}
+
+\begin{defbox}{Packing efficiency}
+The \textbf{packing efficiency} (or packing fraction) is the fraction of the volume of a crystal occupied by its
+atoms, taken as spheres:
+\[
+\text{packing efficiency} = \frac{Z\times\tfrac43\pi r^3}{\text{volume of the unit cell}}\times100\%.
+\]
+\end{defbox}
+
+The derivations need only two volume formulas and some practice with powers of square roots.
+
+\begin{methodbox}{Maths toolkit: volumes, and powers of square roots}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item A sphere of radius \(r\) has volume \(\tfrac43\pi r^3\); a cube of edge \(a\) has volume \(a^3\).
+\item To cube a product, cube each factor: \((4r/\sqrt3)^3 = 4^3r^3/(\sqrt3)^3 = 64r^3/(3\sqrt3)\), because
+\((\sqrt3)^3 = \sqrt3\times\sqrt3\times\sqrt3 = 3\sqrt3\). Likewise \((\sqrt2)^3 = 2\sqrt2\) and
+\((2\sqrt2)^3 = 16\sqrt2\).
+\item Write the answer as a number only at the end: \(\pi/6 = 0.5236\), \(\sqrt3\,\pi/8 = 0.6802\),
+\(\pi/(3\sqrt2) = 0.7405\).
+\end{enumerate}
+\end{methodbox}
+
+\begin{derivbox}{Packing efficiency of sc, bcc and fcc}
+Each derivation has three steps: write \(a\) in terms of \(r\), find the volume of the atoms in the cell, divide.
+
+\emph{Simple cubic} (\(Z = 1\), \(a = 2r\)). Cell volume \(a^3 = 8r^3\). Atoms: \(\tfrac43\pi r^3\). Efficiency
+\(= \tfrac43\pi r^3/8r^3 = \pi/6 = 0.524\), that is \(52.4\%\).
+
+\emph{Body-centred cubic} (\(Z = 2\), \(a = 4r/\sqrt3\)). Cell volume \(a^3 = 64r^3/(3\sqrt3)\). Atoms:
+\(2\times\tfrac43\pi r^3 = \tfrac83\pi r^3\). Efficiency
+\[
+\frac{\tfrac83\pi r^3}{64r^3/(3\sqrt3)} = \frac{8\pi}{3}\times\frac{3\sqrt3}{64} = \frac{\sqrt3\,\pi}{8} = 0.680,
+\]
+that is \(68.0\%\).
+
+\emph{Face-centred cubic} (\(Z = 4\), \(a = 2\sqrt2\,r\)). Cell volume \(a^3 = 16\sqrt2\,r^3\). Atoms:
+\(4\times\tfrac43\pi r^3 = \tfrac{16}{3}\pi r^3\). Efficiency
+\[
+\frac{\tfrac{16}{3}\pi r^3}{16\sqrt2\,r^3} = \frac{\pi}{3\sqrt2} = 0.740,
+\]
+that is \(74.0\%\).
+\end{derivbox}
+
+\begin{derivbox}{Packing efficiency of hcp}
+Use the hexagonal prism of Figure~\ref{fig:solid-hcp-cell}: \(Z = 6\), edge of the hexagon \(a = 2r\), height
+\(c = 4r\sqrt{2/3}\) (Example~\ref{ex:solid-hcp-count}).
+
+\emph{Base area.} A regular hexagon of side \(a\) is six equilateral triangles, each of area \(\tfrac{\sqrt3}{4}a^2\):
+area \(= \tfrac{3\sqrt3}{2}a^2 = \tfrac{3\sqrt3}{2}(2r)^2 = 6\sqrt3\,r^2\).
+
+\emph{Volume of the prism.} \(6\sqrt3\,r^2\times4r\sqrt{2/3} = 24\sqrt3\sqrt{2/3}\,r^3 = 24\sqrt2\,r^3\).
+
+\emph{Efficiency.} \(6\times\tfrac43\pi r^3/(24\sqrt2\,r^3) = 8\pi/(24\sqrt2) = \pi/(3\sqrt2) = 0.740\): exactly the same
+as fcc, as the layer argument of Section~\ref{sec:solid-packing-3d} said it must be.
+\end{derivbox}
+
+\begin{keybox}{Packing efficiencies}
+simple cubic \(\pi/6 = 52.4\%\) \quad body-centred cubic \(\sqrt3\,\pi/8 = 68.0\%\) \quad hcp and ccp (fcc)
+\(\pi/(3\sqrt2) = 74.0\%\).
+\end{keybox}
+
+\inwords{Close packing fills almost three-quarters of space; bcc about two-thirds; simple cubic only about half. The
+more neighbours each atom has, the less space is wasted.}
+
+\begin{exbox}{Empty space in a crystal of sodium}\label{ex:solid-empty-space}
+Sodium is bcc with \(a = 429\ \mathrm{pm}\). What volume of empty space does one unit cell contain, and what
+fraction is that?
+
+\emph{Plan.} Find \(r\) from the bcc relation, the volume of two atoms and of the cell; subtract.
+
+\emph{Solve.} \(r = \sqrt3\times429/4 = 185.8\ \mathrm{pm}\). Atoms: \(2\times\tfrac43\pi(185.8)^3 =
+5.37\times10^{7}\ \mathrm{pm^3}\). Cell: \(429^3 = 7.90\times10^{7}\ \mathrm{pm^3}\). Empty: \(2.52\times10^{7}\
+\mathrm{pm^3}\), a fraction \(2.52/7.90 = 0.319\), or about \(32\%\).
+
+\emph{Check.} \(100\% - 68.0\% = 32.0\%\), the bcc result, whatever the value of \(a\); the last figure differs only
+because \(r\) was rounded.
+\end{exbox}
+
+\begin{misconception}
+``Bigger atoms pack less efficiently.'' The packing efficiency of a given arrangement is a pure number, independent
+of the size of the spheres: \(r\) cancels in every derivation above. Copper and lead (both fcc) both fill
+\(74\%\) of space. What changes with size is the cell edge, and hence the density.
+\end{misconception}
+
+The packing efficiency is an ideal for hard spheres. Real atoms are soft, and their ``radius'' depends on how many
+neighbours they have (the metallic radius in a CN 8 structure is about \(3\%\) smaller than in CN 12). The geometry
+still gives one prediction that can be tested to three figures: the density.
+
+\subsection{Density from the unit cell}\label{sec:solid-density}
+
+\subsubsection{The density formula}
+
+Why can a single cell predict the density of a whole crystal? Because the crystal is nothing but cells, stacked
+without gaps, and every cell has the same mass and volume. The density of the crystal is therefore the density of one
+cell.
+
+\begin{derivbox}{Density from the unit cell}
+\emph{Step 1: mass of one atom.} One mole of atoms, \(N_\mathrm{A}\) of them, has mass \(M\) (in
+\(\mathrm{g\,mol^{-1}}\)), so one atom has mass \(M/N_\mathrm{A}\).
+
+\emph{Step 2: mass of the cell.} The cell owns \(Z\) atoms: mass \(= ZM/N_\mathrm{A}\).
+
+\emph{Step 3: volume of the cell.} For a cubic cell of edge \(a\), \(V = a^3\).
+
+\emph{Step 4: divide.}
+\[
+\rho = \frac{\text{mass of cell}}{\text{volume of cell}} = \frac{ZM}{a^3N_\mathrm{A}}.
+\]
+For an ionic or molecular solid, \(M\) is the molar mass of the formula unit and \(Z\) the number of formula units per
+cell.
+\end{derivbox}
+
+\begin{keybox}{Density of a cubic crystal}
+\[
+\rho = \frac{ZM}{a^3N_\mathrm{A}}
+\]
+\(Z\): formula units per cell (1 sc, 2 bcc, 4 fcc; 4 for NaCl, 1 for CsCl); \(M\): molar mass in
+\(\mathrm{g\,mol^{-1}}\); \(a\) in cm, so that \(\rho\) is in \(\mathrm{g\,cm^{-3}}\). (Some books write the density
+\(d\).)
+\end{keybox}
+
+\inwords{The density of a crystal is the mass of the atoms one cell owns, divided by the volume of that cell.}
+
+The formula holds four quantities, so any one can be found from the other three: the density from the cell, the
+type of cell (\(Z\)) from the density, the molar mass, or Avogadro's constant itself. The units are where marks are
+lost.
+
+\begin{methodbox}{Maths toolkit: from picometres cubed to cubic centimetres}
+\(1\ \mathrm{pm} = 10^{-12}\ \mathrm{m} = 10^{-10}\ \mathrm{cm}\) (since \(1\ \mathrm{m} = 100\ \mathrm{cm}\)). Cube
+both sides: \(1\ \mathrm{pm^3} = 10^{-30}\ \mathrm{cm^3}\). So an edge of \(361.5\ \mathrm{pm}\) is
+\(3.615\times10^{-8}\ \mathrm{cm}\), and \(a^3 = (3.615)^3\times10^{-24}\ \mathrm{cm^3} = 4.724\times10^{-23}\
+\mathrm{cm^3}\): cube the number and the power of ten separately. (The rules for powers of ten are the toolkit of
+\chref{ch:bonding}, Section~\ref{sec:bond-bond-length}.) If the answer is wanted in \(\mathrm{kg\,m^{-3}}\), multiply
+the value in \(\mathrm{g\,cm^{-3}}\) by 1000.
+\end{methodbox}
+
+\begin{exbox}{The density of copper}\label{ex:solid-density-cu}
+Copper is fcc with \(a = 361.5\ \mathrm{pm}\); \(M = 63.55\ \mathrm{g\,mol^{-1}}\). Calculate its density and compare
+it with the measured \(8.96\ \mathrm{g\,cm^{-3}}\).
+
+\emph{What we know.} \(Z = 4\); \(a = 3.615\times10^{-8}\ \mathrm{cm}\); \(N_\mathrm{A} = 6.022\times10^{23}\
+\mathrm{mol^{-1}}\).
+\emph{What we want.} \(\rho\) in \(\mathrm{g\,cm^{-3}}\).
+\emph{Plan.} Substitute in \(\rho = ZM/(a^3N_\mathrm{A})\), with \(a^3\) from the toolkit.
+
+\emph{Solve.}
+\[
+\rho = \frac{4\times63.55}{(4.724\times10^{-23})(6.022\times10^{23})} = \frac{254.2}{28.45} = 8.94\
+\mathrm{g\,cm^{-3}}.
+\]
+\emph{Check.} Within \(0.3\%\) of the measured value; the small difference reflects the temperature at which \(a\)
+was measured and the slight imperfections of real crystals (Section~\ref{sec:solid-part-defects}). The powers of ten
+cancel neatly (\(10^{-23}\times10^{23}\)), a useful check on the conversion.
+\end{exbox}
+
+\begin{exbox}{Which cubic cell? Finding \texorpdfstring{$Z$}{Z} from the density}\label{ex:solid-z-from-density}
+Aluminium is cubic with \(a = 405.0\ \mathrm{pm}\) and density \(2.70\ \mathrm{g\,cm^{-3}}\); \(M = 26.98\
+\mathrm{g\,mol^{-1}}\). Is the cell sc, bcc or fcc?
+
+\emph{Plan.} Rearrange to \(Z = \rho a^3N_\mathrm{A}/M\); the answer must be close to 1, 2 or 4.
+
+\emph{Solve.} \(a^3 = (4.050\times10^{-8})^3 = 6.643\times10^{-23}\ \mathrm{cm^3}\).
+\(Z = 2.70\times6.643\times10^{-23}\times6.022\times10^{23}/26.98 = 4.00\). The cell is face-centred cubic.
+
+\emph{Check.} Aluminium is indeed ccp (Table~\ref{tab:solid-metal-structures}). A result such as 3.2 would mean an
+error in the data or the arithmetic, since no cubic cell has three atoms.
+\end{exbox}
+
+\begin{exbox}{The molar mass of silver from its crystal}\label{ex:solid-molar-mass}
+Silver is fcc with \(a = 408.6\ \mathrm{pm}\) and density \(10.50\ \mathrm{g\,cm^{-3}}\). Find its molar mass.
+
+\emph{Plan.} \(M = \rho a^3N_\mathrm{A}/Z\).
+
+\emph{Solve.} \(a^3 = (4.086\times10^{-8})^3 = 6.822\times10^{-23}\ \mathrm{cm^3}\);
+\(M = 10.50\times6.822\times10^{-23}\times6.022\times10^{23}/4 = 107.8\ \mathrm{g\,mol^{-1}}\).
+
+\emph{Check.} The accepted value is \(107.87\ \mathrm{g\,mol^{-1}}\). This route to molar masses, through a crystal
+rather than a gas or a solution, works even for substances that cannot be vaporised or dissolved.
+\end{exbox}
+
+\begin{exbox}{Avogadro's constant from a crystal of tungsten}\label{ex:solid-avogadro}
+Tungsten is bcc with \(a = 316.5\ \mathrm{pm}\), density \(19.25\ \mathrm{g\,cm^{-3}}\) and \(M = 183.84\
+\mathrm{g\,mol^{-1}}\). Find \(N_\mathrm{A}\).
+
+\emph{Plan.} \(N_\mathrm{A} = ZM/(\rho a^3)\).
+
+\emph{Solve.} \(a^3 = (3.165\times10^{-8})^3 = 3.170\times10^{-23}\ \mathrm{cm^3}\);
+\(N_\mathrm{A} = 2\times183.84/(19.25\times3.170\times10^{-23}) = 6.02\times10^{23}\ \mathrm{mol^{-1}}\).
+
+\emph{Check.} This is, in refined form, how \(N_\mathrm{A}\) was measured most precisely before 2019: the edge of a
+nearly perfect silicon crystal by X-rays, its density and its molar mass. The method needs a crystal with very few
+defects, since a vacancy removes mass but not volume.
+\end{exbox}
+
+\begin{exbox}{The radius of a niobium atom from the density}\label{ex:solid-nb-radius}
+Niobium is bcc with density \(8.55\ \mathrm{g\,cm^{-3}}\); \(M = 92.91\ \mathrm{g\,mol^{-1}}\). Find the atomic
+radius.
+
+\emph{Plan.} Find \(a^3 = ZM/(\rho N_\mathrm{A})\), take the cube root (toolkit of \chref{ch:equilibrium},
+Section~\ref{sec:eqm-solubility-product}), then use \(r = \sqrt3\,a/4\).
+
+\emph{Solve.} \(a^3 = 2\times92.91/(8.55\times6.022\times10^{23}) = 3.609\times10^{-23}\ \mathrm{cm^3} =
+36.09\times10^{-24}\ \mathrm{cm^3}\). Then \(a = \sqrt[3]{36.09}\times10^{-8}\ \mathrm{cm} = 3.305\times10^{-8}\
+\mathrm{cm} = 330.5\ \mathrm{pm}\), and \(r = \sqrt3\times330.5/4 = 143.1\ \mathrm{pm}\).
+
+\emph{Check.} Rewriting the power as \(10^{-24}\) before taking the cube root makes the root of the power of ten
+exact. A radius of \(143\ \mathrm{pm}\) is typical of a transition metal of the fifth period.
+\end{exbox}
+
+\begin{exbox}{How many unit cells in a gram of copper?}\label{ex:solid-cells-per-gram}
+How many unit cells are there in \(1.00\ \mathrm{g}\) of copper (fcc, \(M = 63.55\ \mathrm{g\,mol^{-1}}\))?
+
+\emph{Plan.} Atoms \(= (m/M)N_\mathrm{A}\); each cell owns 4.
+
+\emph{Solve.} Atoms \(= (1.00/63.55)\times6.022\times10^{23} = 9.48\times10^{21}\); cells \(= 9.48\times10^{21}/4 =
+2.37\times10^{21}\).
+
+\emph{Check.} Each cell has volume \(4.72\times10^{-23}\ \mathrm{cm^3}\); \(2.37\times10^{21}\) of them fill
+\(0.112\ \mathrm{cm^3}\), and \(1.00/0.112 = 8.9\ \mathrm{g\,cm^{-3}}\), the density of
+Example~\ref{ex:solid-density-cu}.
+\end{exbox}
+
+\begin{tablebox}{Densities calculated from the unit cell and measured}
+\centering\small
+\begin{tabular}{@{}lccccc@{}}\toprule
+substance & cell & \(Z\) & \(a\) / pm & \(\rho\) calculated / \(\mathrm{g\,cm^{-3}}\) & \(\rho\) measured / \(\mathrm{g\,cm^{-3}}\) \\ \midrule
+Po & sc & 1 & 335.9 & 9.16 & 9.20 \\
+Na & bcc & 2 & 429.1 & 0.966 & 0.97 \\
+Fe & bcc & 2 & 286.6 & 7.88 & 7.87 \\
+W & bcc & 2 & 316.5 & 19.3 & 19.3 \\
+Al & fcc & 4 & 405.0 & 2.70 & 2.70 \\
+Cu & fcc & 4 & 361.5 & 8.94 & 8.96 \\
+Ag & fcc & 4 & 408.6 & 10.50 & 10.49 \\
+NaCl & fcc (rock salt) & 4 & 564.0 & 2.16 & 2.17 \\
+CsCl & sc (CsCl type) & 1 & 412.3 & 3.99 & 3.99 \\
+\bottomrule
+\end{tabular}
+\label{tab:solid-densities}
+\end{tablebox}
+
+\begin{misconception}
+``Putting \(a\) in picometres gives the density in \(\mathrm{g\,pm^{-3}}\), and that is fine.'' It gives a number
+\(10^{30}\) times too small to compare with anything. Convert \(a\) to centimetres before cubing it (or convert
+\(\mathrm{pm^3}\) to \(\mathrm{cm^3}\) with the factor \(10^{-30}\)); a metal density should come out between about
+\(0.5\) and \(23\ \mathrm{g\,cm^{-3}}\).
+\end{misconception}
+
+Table~\ref{tab:solid-densities} shows the agreement is excellent, which is strong evidence that the picture of a
+crystal as a stack of identical cells is right. It is a test of the counting, not of the hard-sphere radius: \(r\)
+does not appear in the formula. For metals the story ends here. For ionic solids there are two kinds of sphere, of
+different sizes, and the question of how they arrange themselves needs a new idea.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item An fcc metal has \(a = 400\ \mathrm{pm}\). What is its atomic radius? (\(\sqrt2\times400/4 = 141\ \mathrm{pm}\).)
+\item Which fills space better, bcc or hcp, and by how much? (hcp, \(74.0\%\) against \(68.0\%\).)
+\item The same metal could crystallise as bcc or fcc with the same atomic radius. Which form is denser? (fcc: it packs
+\(74\%\) of space against \(68\%\), so it is \(74.0/68.0 = 1.09\) times denser.)
+\item A cubic crystal has \(\rho a^3N_\mathrm{A}/M = 2.0\). What is its cell? (Body-centred cubic, \(Z = 2\).)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Ionic Solids}\label{sec:solid-part-ionic}
+
+In a metal every atom is the same size, so close packing settles the structure. In a salt there are two kinds of
+ion, usually of very different sizes, and opposite charges. Sodium chloride gives each ion six neighbours, caesium
+chloride eight, zinc sulphide four. Why? This part shows that, to a first approximation, the answer is a matter of
+geometry: how many large anions can touch a small cation. It derives the limiting ratios of radii, describes five
+structures that every student of crystals should know, and then tests the rule honestly against real salts.
+
+\subsection{The radius ratio}\label{sec:solid-radius-ratio}
+
+\subsubsection{Why the size of the cation matters}
+
+Think of a cation surrounded by anions. The cation attracts each anion; the anions repel one another. The best
+arrangement packs as many anions round the cation as possible, because each extra neighbour adds attraction, but
+only as long as every anion can still \emph{touch} the cation. If the cation is too small for the number of anions
+around it, the anions touch each other before they reach it: the cation ``rattles'' in its hole, the attraction is
+weakened, and the anion--anion repulsion is not paid for. Such a structure is unstable, and the crystal chooses one
+with fewer, closer anions. So the larger the cation compared with the anion, the more anions it can hold. The
+quantity that decides is the \textbf{radius ratio}, \(r_+/r_-\), the radius of the cation divided by that of the
+anion, with the ionic radii of \chref{ch:periodic} (Section~\ref{sec:periodic-ionic-radii}).
+
+The limiting case for each coordination number is the arrangement in which the cation just touches all its anions
+\emph{and} the anions just touch each other. A smaller cation would rattle. The geometry of that limiting case gives
+the smallest radius ratio for which the coordination number is stable (Figure~\ref{fig:solid-radius-ratio}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_radius_ratio}
+\figcaption{fig:solid-radius-ratio}{The limiting radius ratios, drawn to scale: in each case the cation (blue) just touches every anion, and the anions just touch one another (crimson lines). Notice how the hole between the anions grows from the triangle (a) to the square section of the octahedron (b) to the cube (c), and the cation with it.}
+\end{figure}
+
+\begin{derivbox}{The limiting radius ratios}
+Let the anion radius be \(r_-\) and the cation radius \(r_+\). In each case the touching anions are \(2r_-\) apart,
+and the cation centre is \(r_+ + r_-\) from each anion centre.
+
+\emph{Triangle (CN 3).} Three anion centres form an equilateral triangle of side \(2r_-\); the cation sits at its
+centre, which is \(2r_-/\sqrt3\) from each corner (two-thirds of the height \(\sqrt3\,r_-\)). So
+\(r_+ + r_- = 2r_-/\sqrt3\), and \(r_+/r_- = 2/\sqrt3 - 1 = 0.155\).
+
+\emph{Octahedron (CN 6).} Four of the six anions lie in a square of side \(2r_-\) round the cation
+(Figure~\ref{fig:solid-radius-ratio}(b)); the other two are above and below. The cation sits at the centre of the
+square, half a diagonal from each corner: \(r_+ + r_- = \tfrac12\times2\sqrt2\,r_- = \sqrt2\,r_-\), so
+\(r_+/r_- = \sqrt2 - 1 = 0.414\).
+
+\emph{Cube (CN 8).} The eight anions sit at the corners of a cube of edge \(2r_-\); the cation is at its centre, half
+a body diagonal from each corner (the rectangle through two opposite edges, Figure~\ref{fig:solid-radius-ratio}(c)):
+\(r_+ + r_- = \tfrac12\times2\sqrt3\,r_- = \sqrt3\,r_-\), so \(r_+/r_- = \sqrt3 - 1 = 0.732\).
+
+\emph{Tetrahedron (CN 4).} Place the four anions at alternate corners of a cube of edge \(s\), as in
+Figure~\ref{fig:bond-tetrahedral-cube} of \chref{ch:bonding}. Two anions are then a face diagonal apart, and they
+touch: \(\sqrt2\,s = 2r_-\). The cation at the centre of the cube is half a body diagonal from each anion:
+\(r_+ + r_- = \tfrac12\sqrt3\,s\). Dividing, \((r_+ + r_-)/r_- = (\sqrt3\,s/2)/(\sqrt2\,s/2) = \sqrt{3/2}\), so
+\(r_+/r_- = \sqrt{3/2} - 1 = 0.225\).
+\end{derivbox}
+
+\begin{tablebox}{Radius ratio and coordination number}
+\centering\small
+\begin{tabular}{@{}lll@{}}\toprule
+radius ratio \(r_+/r_-\) & coordination number & arrangement of the anions \\ \midrule
+below \(0.155\) & 2 & linear \\
+\(0.155\)--\(0.225\) & 3 & triangle \\
+\(0.225\)--\(0.414\) & 4 & tetrahedron (as in ZnS) \\
+\(0.414\)--\(0.732\) & 6 & octahedron (as in NaCl) \\
+\(0.732\)--\(1\) & 8 & cube (as in CsCl) \\ \bottomrule
+\end{tabular}
+\label{tab:solid-radius-ratio}
+\end{tablebox}
+
+\inwords{A small cation can only gather a few large anions round itself before they jostle one another; a cation
+nearly as big as its anions can gather eight. The radius ratio says which.}
+
+\subsubsection{The same numbers are the sizes of the voids}
+
+The geometry is the geometry of Section~\ref{sec:solid-voids}: a cation that just fits a tetrahedral hole between
+touching anions is a sphere just filling a tetrahedral void. So a close-packed array of spheres of radius \(r\) has
+tetrahedral voids that take a sphere of radius \(0.225r\) and octahedral voids that take \(0.414r\), the sizes
+quoted earlier.
+
+\begin{exbox}{How large a cation fits the voids of packed chloride ions?}\label{ex:solid-void-size}
+Chloride ions (\(r = 181\ \mathrm{pm}\)) are in cubic close packing. What is the largest cation that fits an
+octahedral void, and a tetrahedral void, without pushing the anions apart? Where would \(\mathrm{Na^+}\)
+(\(95\ \mathrm{pm}\)) go?
+
+\emph{Plan.} Multiply \(r_-\) by the limiting ratios.
+
+\emph{Solve.} Octahedral: \(0.414\times181 = 74.9\ \mathrm{pm}\); tetrahedral: \(0.225\times181 = 40.7\
+\mathrm{pm}\). \(\mathrm{Na^+}\) is larger than both, so it goes into the larger, octahedral void and pushes the
+chloride ions slightly apart.
+
+\emph{Check.} That is exactly what happens in NaCl: the \(\mathrm{Cl^-}\) ions do not touch one another (their
+centres are \(399\ \mathrm{pm}\) apart, against \(2\times181 = 362\ \mathrm{pm}\)), and each \(\mathrm{Na^+}\) touches
+its six \(\mathrm{Cl^-}\). A cation a little larger than the hole is stable; one smaller than the hole would rattle.
+\end{exbox}
+
+The radius ratio gives the coordination number; but what does the whole crystal look like? Five structure types
+cover most of the salts met in examinations.
+
+\subsection{Five structures to know}\label{sec:solid-ionic-structures}
+
+A useful way to describe an ionic structure is the one already used for spinel: pack the larger ions, usually the
+anions, and say which voids the smaller ions fill. A second idea ties the coordination numbers to the formula. In
+\(\mathrm{A}_x\mathrm{B}_y\) each A--B contact is counted once from A and once from B, so
+\(x\times\mathrm{CN(A)} = y\times\mathrm{CN(B)}\): in a 1:1 salt the two coordination numbers are equal, and in
+\(\mathrm{CaF_2}\) the cation has twice as many neighbours as the anion.
+
+\subsubsection{Sodium chloride (rock salt)}
+
+The \(\mathrm{Cl^-}\) ions form a face-centred cubic array (ccp), and the \(\mathrm{Na^+}\) ions fill \emph{all} the
+octahedral voids, at the edge centres and the body centre (Figure~\ref{fig:solid-nacl-cscl}(a)). Each
+\(\mathrm{Na^+}\) has six \(\mathrm{Cl^-}\) neighbours at the corners of an octahedron, and each \(\mathrm{Cl^-}\)
+six \(\mathrm{Na^+}\): coordination 6:6. Equally, the \(\mathrm{Na^+}\) ions on their own also form an fcc array,
+displaced from the chloride array by half an edge; the two interpenetrate. Counting: \(\mathrm{Cl^-}\) \(8\times\tfrac18
++ 6\times\tfrac12 = 4\); \(\mathrm{Na^+}\) \(12\times\tfrac14 + 1 = 4\); \(Z = 4\) formula units. Along an edge,
+\(\mathrm{Na^+}\) and \(\mathrm{Cl^-}\) alternate and touch, so \(a = 2(r_+ + r_-)\). The radius ratio is
+\(95/181 = 0.525\), inside the octahedral range. Many salts share the structure: the halides of Li, Na, K and Rb,
+AgCl, AgBr, and the oxides MgO, CaO and FeO.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_nacl_cscl}
+\figcaption{fig:solid-nacl-cscl}{The sodium chloride and caesium chloride structures, with the ions shrunk so that their positions can be seen. (a) Rock salt: \(\mathrm{Cl^-}\) at the fcc positions, \(\mathrm{Na^+}\) at the edge centres and body centre; the crimson lines join the central \(\mathrm{Na^+}\) to its octahedron of six \(\mathrm{Cl^-}\). (b) Caesium chloride: \(\mathrm{Cl^-}\) at the corners of a simple cube, \(\mathrm{Cs^+}\) at its centre, touching all eight. Notice that (b) is not body-centred cubic, because the centre and the corners hold different ions.}
+\end{figure}
+
+\begin{exbox}{The density of sodium chloride}\label{ex:solid-nacl-density}
+NaCl has the rock-salt structure with \(a = 564.0\ \mathrm{pm}\); \(M = 58.44\ \mathrm{g\,mol^{-1}}\). Find the
+density, and compare the Na--Cl distance with the sum of the ionic radii (\(95 + 181\ \mathrm{pm}\)).
+
+\emph{Plan.} \(Z = 4\) formula units; \(\rho = ZM/(a^3N_\mathrm{A})\). The Na--Cl distance is half an edge.
+
+\emph{Solve.} \(a^3 = (5.640\times10^{-8})^3 = 1.794\times10^{-22}\ \mathrm{cm^3}\);
+\(\rho = 4\times58.44/(1.794\times10^{-22}\times6.022\times10^{23}) = 233.8/108.0 = 2.16\ \mathrm{g\,cm^{-3}}\).
+Na--Cl \(= 564.0/2 = 282.0\ \mathrm{pm}\), against \(276\ \mathrm{pm}\) from the radii.
+
+\emph{Check.} The measured density is \(2.17\ \mathrm{g\,cm^{-3}}\). The \(2\%\) gap in the distance is a reminder
+that ionic radii are not exact constants: Pauling's radii were built to fit many salts on average.
+\end{exbox}
+
+\subsubsection{Caesium chloride}
+
+\(\mathrm{Cs^+}\) (\(169\ \mathrm{pm}\)) is nearly as large as \(\mathrm{Cl^-}\): \(r_+/r_- = 0.934\), in the cubic
+range. The \(\mathrm{Cl^-}\) ions form a simple cubic array and each \(\mathrm{Cs^+}\) sits at the centre of a cube
+(Figure~\ref{fig:solid-nacl-cscl}(b)): coordination 8:8. The cell holds one \(\mathrm{Cl^-}\) (\(8\times\tfrac18\))
+and one \(\mathrm{Cs^+}\): \(Z = 1\). The ions touch along the body diagonal, so \(\sqrt3\,a = 2(r_+ + r_-)\). CsBr,
+CsI and TlCl share the structure.
+
+\begin{misconception}
+``Caesium chloride is body-centred cubic.'' It looks like it, but a lattice point must have identical surroundings,
+and the corner (a \(\mathrm{Cl^-}\)) and the centre (a \(\mathrm{Cs^+}\)) do not. The lattice is \emph{simple cubic},
+with a motif of one \(\mathrm{Cs^+}\) and one \(\mathrm{Cl^-}\); that is why \(Z = 1\) formula unit, not 2. Only if the
+two ions were identical (as in iron) would the cell be bcc.
+\end{misconception}
+
+\begin{exbox}{The edge of the caesium chloride cell}\label{ex:solid-cscl-edge}
+Using \(r(\mathrm{Cs^+}) = 169\ \mathrm{pm}\) and \(r(\mathrm{Cl^-}) = 181\ \mathrm{pm}\), predict the edge of the CsCl
+cell. The measured edge is \(412.3\ \mathrm{pm}\); find the density from it (\(M = 168.36\ \mathrm{g\,mol^{-1}}\)).
+
+\emph{Plan.} Contact along the body diagonal: \(a = 2(r_+ + r_-)/\sqrt3\). Then \(\rho\) with \(Z = 1\).
+
+\emph{Solve.} \(a = 2\times350/\sqrt3 = 404\ \mathrm{pm}\). With the measured edge, \(a^3 = (4.123\times10^{-8})^3 =
+7.009\times10^{-23}\ \mathrm{cm^3}\), and \(\rho = 168.36/(7.009\times10^{-23}\times6.022\times10^{23}) = 3.99\
+\mathrm{g\,cm^{-3}}\).
+
+\emph{Check.} The prediction is \(2\%\) short, partly because Pauling's radii are fitted to six-coordinate salts and
+ions in eight-coordination are a few per cent larger. The density agrees with the measured \(3.99\ \mathrm{g\,cm^{-3}}\).
+A common slip is \(a = 2(r_+ + r_-)\), the rock-salt relation, which would give \(700\ \mathrm{pm}\).
+\end{exbox}
+
+\subsubsection{Zinc blende (zinc sulphide)}
+
+\(\mathrm{Zn^{2+}}\) is small compared with \(\mathrm{S^{2-}}\): \(74/184 = 0.402\), in the tetrahedral range. The
+\(\mathrm{S^{2-}}\) ions form an fcc array and the \(\mathrm{Zn^{2+}}\) ions fill \emph{half} the tetrahedral voids,
+alternate ones, so that no two zinc ions are in neighbouring small cubes (Figure~\ref{fig:solid-zns-caf2}(a)).
+Coordination 4:4; \(Z = 4\) (four S from the fcc positions, four Zn inside). Zn and S touch along a quarter of the body
+diagonal: \(r_+ + r_- = \sqrt3\,a/4\). The other form of ZnS, \emph{wurtzite}, has the same 4:4 coordination built on
+hcp instead of ccp. With every atom tetrahedrally surrounded, the zinc blende structure is diamond's structure with two
+kinds of atom.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_zns_caf2}
+\figcaption{fig:solid-zns-caf2}{Two structures built on tetrahedral voids, ions shrunk. (a) Zinc blende: \(\mathrm{S^{2-}}\) at the fcc positions, \(\mathrm{Zn^{2+}}\) in four of the eight tetrahedral voids, each joined to its four \(\mathrm{S^{2-}}\) neighbours. (b) Fluorite: \(\mathrm{Ca^{2+}}\) at the fcc positions, \(\mathrm{F^-}\) in all eight tetrahedral voids, forming the small dashed cube; one \(\mathrm{F^-}\) is joined to its four \(\mathrm{Ca^{2+}}\). Notice that in (b) each \(\mathrm{Ca^{2+}}\) at a face centre has eight \(\mathrm{F^-}\) round it, four in this cell and four in the next.}
+\end{figure}
+
+\begin{exbox}{The Zn--S distance and what it says about the bond}\label{ex:solid-zns-distance}
+Zinc blende has \(a = 541\ \mathrm{pm}\). Find the Zn--S distance and the density (\(M = 97.47\ \mathrm{g\,mol^{-1}}\)),
+and compare the distance with \(r(\mathrm{Zn^{2+}}) + r(\mathrm{S^{2-}}) = 74 + 184\ \mathrm{pm}\).
+
+\emph{Plan.} A tetrahedral void is a quarter of the way along the body diagonal from a corner: distance
+\(\sqrt3\,a/4\). Density with \(Z = 4\).
+
+\emph{Solve.} Zn--S \(= \sqrt3\times541/4 = 234\ \mathrm{pm}\). \(a^3 = (5.41\times10^{-8})^3 = 1.583\times10^{-22}\
+\mathrm{cm^3}\); \(\rho = 4\times97.47/(1.583\times10^{-22}\times6.022\times10^{23}) = 4.09\ \mathrm{g\,cm^{-3}}\).
+
+\emph{Check.} The density matches the measured \(4.09\ \mathrm{g\,cm^{-3}}\), so the structure is right. But the
+Zn--S distance is \(24\ \mathrm{pm}\) shorter than the ionic radii predict. The ions are not touching spheres: the
+large, soft \(\mathrm{S^{2-}}\) is strongly polarised by \(\mathrm{Zn^{2+}}\) (Fajans' rules, \chref{ch:bonding}), the
+bond is substantially covalent, and electron density shared between the atoms draws them closer.
+\end{exbox}
+
+\subsubsection{Fluorite (calcium fluoride)}
+
+In \(\mathrm{CaF_2}\) there are twice as many anions as cations. The \(\mathrm{Ca^{2+}}\) ions form an fcc array, and
+the \(\mathrm{F^-}\) ions fill \emph{all eight} tetrahedral voids (Figure~\ref{fig:solid-zns-caf2}(b)). Each
+\(\mathrm{F^-}\) has four \(\mathrm{Ca^{2+}}\) neighbours (a tetrahedron) and each \(\mathrm{Ca^{2+}}\) eight
+\(\mathrm{F^-}\) (a cube): coordination 8:4, as the rule \(1\times8 = 2\times4\) requires. \(Z = 4\) formula units:
+4 Ca and 8 F. Here the cations, not the anions, are described as packed, even though \(\mathrm{F^-}\) (\(136\
+\mathrm{pm}\)) is larger than \(\mathrm{Ca^{2+}}\) (\(99\ \mathrm{pm}\)). The two descriptions are equivalent: the
+eight fluoride ions make a simple cube, and the calcium ions sit at the centres of alternate cubes of fluoride ions,
+giving the calcium ion eight neighbours although its radius ratio, \(99/136 = 0.728\), sits just below the cubic limit
+of \(0.732\) (Section~\ref{sec:solid-radius-ratio-limits} returns to this borderline case). \(\mathrm{SrF_2}\), \(\mathrm{BaF_2}\),
+\(\mathrm{UO_2}\) and \(\mathrm{ThO_2}\) share the structure.
+
+\subsubsection{Antifluorite (sodium oxide)}
+
+Swap the roles of cation and anion in fluorite and you have the \textbf{antifluorite} structure of
+\(\mathrm{Na_2O}\): \(\mathrm{O^{2-}}\) ions in an fcc array, \(\mathrm{Na^+}\) ions in all the tetrahedral voids.
+Coordination 4:8 (each \(\mathrm{Na^+}\) has four \(\mathrm{O^{2-}}\), each \(\mathrm{O^{2-}}\) eight \(\mathrm{Na^+}\));
+\(Z = 4\) formula units, 8 Na and 4 O. \(\mathrm{Li_2O}\), \(\mathrm{K_2O}\) and \(\mathrm{Na_2S}\) are the same.
+
+\begin{tablebox}{Five ionic structures}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.12\textwidth}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.06\textwidth}>{\raggedright\arraybackslash}p{0.04\textwidth}>{\raggedright\arraybackslash}p{0.18\textwidth}>{\raggedright\arraybackslash}p{0.14\textwidth}@{}}
+\toprule
+structure & description & CN & \(Z\) & contact & other examples \\ \midrule
+NaCl & \(\mathrm{Cl^-}\) fcc; \(\mathrm{Na^+}\) in all octahedral voids & 6:6 & 4 & \(a = 2(r_++r_-)\) & KCl, AgBr, MgO \\
+CsCl & \(\mathrm{Cl^-}\) simple cubic; \(\mathrm{Cs^+}\) at the cube centre & 8:8 & 1 & \(\sqrt3\,a = 2(r_++r_-)\) & CsBr, CsI, TlCl \\
+ZnS (zinc blende) & \(\mathrm{S^{2-}}\) fcc; \(\mathrm{Zn^{2+}}\) in half the tetrahedral voids & 4:4 & 4 & \(\sqrt3\,a = 4(r_++r_-)\) & CuCl, AgI, BeS \\
+\(\mathrm{CaF_2}\) (fluorite) & \(\mathrm{Ca^{2+}}\) fcc; \(\mathrm{F^-}\) in all tetrahedral voids & 8:4 & 4 & \(\sqrt3\,a = 4(r_++r_-)\) & \(\mathrm{SrF_2}\), \(\mathrm{BaF_2}\), \(\mathrm{UO_2}\) \\
+\(\mathrm{Na_2O}\) (antifluorite) & \(\mathrm{O^{2-}}\) fcc; \(\mathrm{Na^+}\) in all tetrahedral voids & 4:8 & 4 & \(\sqrt3\,a = 4(r_++r_-)\) & \(\mathrm{Li_2O}\), \(\mathrm{K_2O}\), \(\mathrm{Na_2S}\) \\
+\bottomrule
+\end{tabular}
+\label{tab:solid-ionic-structures}
+\end{tablebox}
+
+\begin{exbox}{The Ca--F distance in fluorite}\label{ex:solid-caf2}
+Fluorite has \(a = 546.3\ \mathrm{pm}\). Find the Ca--F distance, compare it with \(99 + 136\ \mathrm{pm}\), and find
+the density (\(M = 78.08\ \mathrm{g\,mol^{-1}}\)).
+
+\emph{Plan.} \(\mathrm{F^-}\) sits in a tetrahedral void, \(\sqrt3\,a/4\) from the nearest \(\mathrm{Ca^{2+}}\);
+\(Z = 4\).
+
+\emph{Solve.} Ca--F \(= \sqrt3\times546.3/4 = 236.6\ \mathrm{pm}\), against \(235\ \mathrm{pm}\) from the radii.
+\(a^3 = (5.463\times10^{-8})^3 = 1.630\times10^{-22}\ \mathrm{cm^3}\); \(\rho = 4\times78.08/(1.630\times10^{-22}\times
+6.022\times10^{23}) = 3.18\ \mathrm{g\,cm^{-3}}\).
+
+\emph{Check.} Here the ionic picture works well: \(\mathrm{F^-}\) is small and hard to polarise, so the bond is nearly
+purely ionic, in contrast to ZnS. The measured density is \(3.18\ \mathrm{g\,cm^{-3}}\).
+\end{exbox}
+
+The geometric rule has passed several tests. The next subsection looks for the cases where it fails, and asks why.
+
+\subsection{How far the radius-ratio rule can be trusted}\label{sec:solid-radius-ratio-limits}
+
+\begin{exbox}{Predicting structures from the radius ratio}\label{ex:solid-radius-ratio-predict}
+Predict the coordination number of the cation in MgO, CsBr and LiI from Pauling's radii (\(\mathrm{Mg^{2+}}\) 65,
+\(\mathrm{O^{2-}}\) 140, \(\mathrm{Cs^+}\) 169, \(\mathrm{Br^-}\) 195, \(\mathrm{Li^+}\) 60, \(\mathrm{I^-}\) 216 pm),
+and compare with the observed structures (MgO rock salt, CsBr caesium chloride, LiI rock salt).
+
+\emph{Plan.} Compute \(r_+/r_-\) and read Table~\ref{tab:solid-radius-ratio}.
+
+\emph{Solve.} MgO: \(65/140 = 0.464\), octahedral, CN 6: rock salt, correct. CsBr: \(169/195 = 0.867\), cubic, CN 8:
+caesium chloride, correct. LiI: \(60/216 = 0.278\), tetrahedral, CN 4 predicted; observed CN 6: wrong.
+
+\emph{Check.} In LiI the tiny \(\mathrm{Li^+}\) rattles in an octahedral hole between iodide ions that touch one
+another, exactly the situation the rule says is unstable, yet the crystal chooses it. The rule is a guide, not a law.
+\end{exbox}
+
+\begin{tablebox}{The radius-ratio rule tested (Pauling radii)}
+\centering\small
+\begin{tabular}{@{}lccc@{}}\toprule
+salt & \(r_+/r_-\) & CN predicted & CN observed (structure) \\ \midrule
+LiI & 0.278 & 4 & 6 (rock salt) \\
+ZnS & 0.402 & 4 & 4 (zinc blende) \\
+LiF & 0.441 & 6 & 6 (rock salt) \\
+MgO & 0.464 & 6 & 6 (rock salt) \\
+NaCl & 0.525 & 6 & 6 (rock salt) \\
+\(\mathrm{CaF_2}\) & 0.728 & 6 & 8 (fluorite) \\
+KCl & 0.735 & 8 & 6 (rock salt) \\
+RbCl & 0.818 & 8 & 6 (rock salt) \\
+CsBr & 0.867 & 8 & 8 (caesium chloride) \\
+CsCl & 0.934 & 8 & 8 (caesium chloride) \\ \bottomrule
+\end{tabular}
+\label{tab:solid-radius-ratio-test}
+\end{tablebox}
+
+Table~\ref{tab:solid-radius-ratio-test} shows the rule right more often than not, and wrong near the boundaries and
+for some extreme cases. There are four reasons, each a limit of the model.
+\begin{itemize}[itemsep=2pt]
+\item \emph{Ions are not hard spheres.} Their electron clouds are soft and can be squeezed, and an ``ionic radius''
+depends on the coordination number and on the set of radii used (Shannon's radii, a more recent set, give different
+ratios; with them \(\mathrm{CaF_2}\) comes out clearly cubic).
+\item \emph{Covalency.} Where the cation polarises the anion strongly (ZnS, AgI, CuCl), shared electron density
+favours low coordination and directed bonds, as in diamond, whatever the sizes.
+\item \emph{Small energy differences.} The lattice energies of the rock-salt and caesium chloride arrangements of the
+same salt differ by only a few per cent, so small effects (the attraction between the large, polarisable anions, for
+example) can tip the balance either way.
+\item \emph{Temperature and pressure.} CsCl itself changes to the rock-salt structure when heated above about
+\(750\ \mathrm{K}\), and KCl changes to the caesium chloride structure under a pressure of about \(2\ \mathrm{GPa}\),
+which squeezes the anions more than the cations.
+\end{itemize}
+
+\begin{misconception}
+``The radius ratio fixes the structure.'' It is a geometric guide that works best far from the boundaries and for
+nearly ionic salts. Near a boundary (KCl at \(0.735\)), or where bonds are partly covalent (ZnS), use it only with the
+observed structure in mind; an examination question that gives a radius ratio wants the table, but a chemist knows the
+exceptions.
+\end{misconception}
+
+So far every crystal has been perfect: each site filled by the right ion, each ion in its place. No real crystal is
+like that, and the last part of the chapter explains why, and why it matters.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item A cation has \(r_+/r_- = 0.50\). What coordination number does the rule predict? (6, octahedral.)
+\item How many formula units are in the unit cell of NaCl, of CsCl, of ZnS? (4, 1, 4.)
+\item In fluorite, what is the coordination number of \(\mathrm{F^-}\), and why must it be half that of
+\(\mathrm{Ca^{2+}}\)? (4; there are twice as many \(\mathrm{F^-}\) as \(\mathrm{Ca^{2+}}\), and each Ca--F contact is
+shared, so \(1\times8 = 2\times4\).)
+\item Why is the Zn--S distance shorter than the sum of the ionic radii? (The bond is partly covalent: the polarised
+\(\mathrm{S^{2-}}\) shares electron density with \(\mathrm{Zn^{2+}}\).)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Imperfections in Solids}\label{sec:solid-part-defects}
+
+A crystal grown slowly from solution looks perfect, but even the best crystals have about one site in a million
+wrong at room temperature, and far more near the melting point. These faults are not mere blemishes. They let ions
+move through a solid (the electrolyte of a solid-oxide fuel cell works this way), give gemstones and salts their
+colours, and make semiconductors work. A fault confined to one site or a few is a \textbf{point defect}; a fault
+along a line or a plane of atoms (a dislocation, or a grain boundary) is a line or plane defect and is not treated
+here. This part explains first why defects must exist, and then sorts point defects into three families.
+
+\subsection{Why every crystal has defects}\label{sec:solid-why-defects}
+
+Making a vacancy, taking an atom from its site, costs energy: bonds are broken, so the enthalpy change
+\(\Delta H\) is positive. Why, then, does the crystal not stay perfect? Because of entropy. \chref{ch:thermo}
+(Section~\ref{sec:thermo-entropy-measure-dispersal}) counted entropy as \(S = k_\mathrm{B}\ln W\), where \(W\) is the
+number of ways of arranging the system. A perfect crystal can be arranged in only one way. A crystal of \(N\) sites
+with one vacancy can be arranged in \(N\) ways (the vacancy can be at any site); with a few vacancies the number of
+arrangements is enormous. So creating a few defects raises the entropy steeply, and at any temperature above
+absolute zero the term \(-T\Delta S\) in \(\Delta G = \Delta H - T\Delta S\) (\chref{ch:thermo},
+Section~\ref{sec:thermo-defining-deriving}) outweighs the cost for the first few defects. The Gibbs energy is lowest
+not for the perfect crystal but for one with a small, definite fraction of defects. As more defects are added the gain
+in entropy per defect falls while the cost per defect stays the same, so the fraction stops at an equilibrium value.
+
+That fraction can be stated (without proof, because the derivation needs the calculus of the Class~12 mathematics
+course): for a defect costing \(\Delta H\) per mole, the fraction of sites affected is about
+\(e^{-\Delta H/RT}\). It is tiny at room temperature and grows very steeply with temperature, the same form as the
+fraction of energetic molecules in the Arrhenius equation of \chref{ch:kinetics}.
+
+\begin{exbox}{How many vacancies does a metal have?}\label{ex:solid-vacancy-fraction}
+Making one mole of vacancies in a typical metal costs about \(100\ \mathrm{kJ\,mol^{-1}}\). Estimate the fraction of
+vacant sites at \(300\ \mathrm{K}\) and at \(1300\ \mathrm{K}\), using fraction \(\approx e^{-\Delta H/RT}\).
+
+\emph{Plan.} Compute \(\Delta H/RT\) with \(R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}\) and \(\Delta H\) in J; then use the
+\(e^x\) key (the natural logarithm and its inverse are the toolkits of \chref{ch:equilibrium}).
+
+\emph{Solve.} At \(300\ \mathrm{K}\): \(\Delta H/RT = 100\,000/(8.314\times300) = 40.1\), fraction \(= e^{-40.1} =
+3.9\times10^{-18}\). At \(1300\ \mathrm{K}\): \(\Delta H/RT = 9.25\), fraction \(= e^{-9.25} = 9.6\times10^{-5}\), about
+one site in ten thousand.
+
+\emph{Check.} Heating by a factor of about four raises the fraction by about \(10^{13}\). That is why metals are
+annealed (heated and cooled slowly) and why diffusion in solids, which needs vacancies, is fast only when hot. Real
+crystals at room temperature usually hold more vacancies than the equilibrium value, frozen in from when they were
+hot.
+\end{exbox}
+
+\begin{misconception}
+``A perfect crystal is the most stable state of a solid at room temperature.'' It has the lowest enthalpy but not the
+lowest Gibbs energy. Above \(0\ \mathrm{K}\) the entropy of mixing a few defects among many sites makes a slightly
+imperfect crystal more stable; only at absolute zero would perfection win. Defects are a matter of equilibrium, not of
+careless crystal growing.
+\end{misconception}
+
+\subsection{Stoichiometric defects}\label{sec:solid-stoichiometric}
+
+The first family leaves the formula of the crystal unchanged, so it is called \textbf{stoichiometric} (or intrinsic,
+or thermodynamic, because it is present in the pure crystal at equilibrium).
+
+\subsubsection{In non-ionic solids: vacancies and interstitials}
+
+\begin{itemize}[itemsep=2pt]
+\item A \textbf{vacancy defect}: some lattice sites are empty. The mass falls but the volume does not, so the density
+\emph{decreases}. Vacancies arise on heating.
+\item An \textbf{interstitial defect}: some atoms are squeezed into interstitial sites (voids) between the regular
+sites. Mass is added without new cells, so the density \emph{increases}.
+\end{itemize}
+
+\subsubsection{In ionic solids: Schottky and Frenkel defects}
+
+An ionic crystal must stay electrically neutral, so its defects come in balanced sets (Figure~\ref{fig:solid-point-defects}).
+
+\begin{defbox}{Schottky and Frenkel defects}
+A \textbf{Schottky defect} is a pair of vacancies, one cation and one anion missing (for a 1:1 salt; in
+\(\mathrm{AB_2}\), one cation and two anions), the ions having moved to the surface. Neutrality is kept and the density
+decreases. A \textbf{Frenkel defect} is an ion, usually the smaller cation, that has left its site for an interstitial
+site nearby, creating a vacancy and an interstitial at once (also called a dislocation defect). Mass and volume are
+unchanged, so the density is unchanged.
+\end{defbox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_point_defects}
+\figcaption{fig:solid-point-defects}{Point defects in one layer of a sodium chloride crystal. (a) Schottky: a cation and an anion missing, so the crystal stays neutral. (b) Frenkel: a cation has moved (arrow) from its site into an interstitial position. (c) Impurity: one \(\mathrm{Sr^{2+}}\) takes the place of one \(\mathrm{Na^+}\) and a second cation site is left empty, keeping the charge balanced. (d) F-centre: an electron occupies an anion vacancy. Notice that only (a) and (d) remove mass from the crystal.}
+\end{figure}
+
+Which kind does a salt prefer? The answer is size. An interstitial site in a closely packed salt is small, so only a
+small ion fits into it; and an interstitial ion is crowded by neighbours of both charges, which is tolerable only if the
+lattice is fairly open and the ions polarisable. So:
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Schottky defects} occur in highly ionic salts with high coordination numbers and cations and anions of
+similar size: NaCl, KCl, KBr, CsCl. NaCl has about \(10^{6}\) Schottky pairs per \(\mathrm{cm^3}\) at room temperature,
+among about \(10^{22}\) ions.
+\item \textbf{Frenkel defects} occur where the cation is much smaller than the anion and the coordination number is low:
+ZnS (the small \(\mathrm{Zn^{2+}}\) moves into one of the empty tetrahedral voids), AgCl, AgBr, AgI (the polarisable
+\(\mathrm{Ag^+}\) slips easily into interstitial sites).
+\item Silver bromide shows both.
+\end{itemize}
+
+Both defects let ions move: an ion next to a vacancy can jump into it, so the vacancy moves the other way, and an
+interstitial ion can hop from void to void. This is why ionic solids conduct electricity slightly when hot, and why
+AgBr's mobile silver ions matter in photographic film.
+
+\begin{exbox}{Detecting Schottky defects from the density}\label{ex:solid-schottky-density}
+The density of a crystal of NaCl calculated from its cell edge (the ``X-ray density'') is \(2.165\
+\mathrm{g\,cm^{-3}}\); the density measured by displacement is \(2.163\ \mathrm{g\,cm^{-3}}\). Assuming the difference
+is due to Schottky defects, what fraction of the ion sites is vacant?
+
+\emph{Plan.} The X-ray density assumes every site filled. Schottky vacancies remove mass at constant volume, so the
+fraction of mass missing is the fraction of sites empty: \(1 - \rho_\text{measured}/\rho_\text{X-ray}\).
+
+\emph{Solve.} \(1 - 2.163/2.165 = 9.2\times10^{-4}\): about \(0.09\%\) of the sites, roughly one in a thousand.
+
+\emph{Check.} Had the defects been Frenkel defects, the two densities would agree, since an ion moved to an interstitial
+site stays in the crystal. (This difference is larger than the equilibrium value at room temperature, and in practice
+includes pores and cracks; the method shows the principle.)
+\end{exbox}
+
+\begin{misconception}
+``A Frenkel defect lowers the density, because a site is empty.'' The site is empty, but the ion that left it is still
+in the crystal, at an interstitial site; no mass is lost and the volume is unchanged, so the density is unchanged. Only
+defects that remove matter (Schottky, vacancies) lower the density; interstitial atoms added from outside raise it.
+\end{misconception}
+
+\subsection{Impurity defects}\label{sec:solid-impurity}
+
+The second family comes from foreign ions. If molten NaCl containing a little \(\mathrm{SrCl_2}\) is crystallised,
+some \(\mathrm{Sr^{2+}}\) ions take the places of \(\mathrm{Na^+}\) ions. Each \(\mathrm{Sr^{2+}}\) brings two positive
+charges into a site meant for one, so to keep the crystal neutral one other cation site is left empty
+(Figure~\ref{fig:solid-point-defects}(c)): one cation vacancy for every \(\mathrm{Sr^{2+}}\). \(\mathrm{CdCl_2}\) in
+AgCl behaves the same way. Such vacancies, made to order, raise the ionic conductivity; the same trick, putting
+\(\mathrm{Ca^{2+}}\) or \(\mathrm{Y^{3+}}\) into zirconia (\(\mathrm{ZrO_2}\)), creates oxide-ion vacancies and gives the
+solid electrolyte of oxygen sensors and solid-oxide fuel cells.
+
+\begin{exbox}{Cation vacancies from a strontium chloride impurity}\label{ex:solid-srcl2}
+Sodium chloride is doped with \(10^{-3}\ \mathrm{mol\,\%}\) of \(\mathrm{SrCl_2}\). How many cation vacancies are there
+per mole of NaCl?
+
+\emph{Plan.} \(10^{-3}\ \mathrm{mol\,\%}\) means \(10^{-3}\ \mathrm{mol}\) of \(\mathrm{SrCl_2}\) per \(100\ \mathrm{mol}\)
+of NaCl. Each \(\mathrm{Sr^{2+}}\) creates one cation vacancy.
+
+\emph{Solve.} \(\mathrm{SrCl_2}\) per mole of NaCl \(= 10^{-3}/100 = 10^{-5}\ \mathrm{mol}\). Vacancies \(= 10^{-5}\times
+6.022\times10^{23} = 6.02\times10^{18}\).
+
+\emph{Check.} The trap is to forget the ``per cent'' (giving \(6.02\times10^{20}\)), or to count two vacancies per
+\(\mathrm{Sr^{2+}}\) because it has two charges: one \(\mathrm{Sr^{2+}}\) occupies one site and empties one more, which
+balances its one extra charge.
+\end{exbox}
+
+\subsection{Non-stoichiometric defects}\label{sec:solid-nonstoichiometric}
+
+The third family changes the ratio of the elements, so the formula is no longer a ratio of small whole numbers:
+\(\mathrm{Fe_{0.95}O}\), \(\mathrm{Zn_{1.0002}O}\). Such compounds are possible when one element can take more than one
+oxidation state, or when electrons can be trapped in the crystal, so that charge can still balance. There are two
+kinds.
+
+\subsubsection{Metal excess}
+
+\emph{By anion vacancies: F-centres.} Heat colourless NaCl in sodium vapour and it turns yellow. Sodium atoms settle on
+the surface and ionise; the \(\mathrm{Na^+}\) ions join the crystal, and chloride ions from inside diffuse out to meet
+them, leaving anion vacancies behind. The electrons released by the sodium atoms wander into the crystal and are trapped
+in these vacancies, each held by the six \(\mathrm{Na^+}\) ions around it (Figure~\ref{fig:solid-point-defects}(d)). An
+electron trapped in an anion vacancy is an \textbf{F-centre} (German \emph{Farbenzentrum}, colour centre). Like an electron
+in a box, it has energy levels, and it absorbs visible light in jumping between them; the crystal shows the
+complementary colour. The colour depends on the host crystal, not on the metal used: excess sodium or potassium makes
+NaCl yellow; KCl turns violet, LiCl pink.
+
+\emph{By extra cations in interstitial sites.} Zinc oxide is white when cold and yellow when hot. On heating it loses a
+little oxygen,
+\[
+\mathrm{ZnO \xrightarrow{heat} Zn^{2+} + \tfrac12O_2 + 2e^-},
+\]
+and the extra \(\mathrm{Zn^{2+}}\) ions and their electrons go into interstitial sites, giving \(\mathrm{Zn_{1+x}O}\). The
+trapped electrons absorb blue light, and the solid looks yellow. Such solids conduct weakly through the loosely held
+electrons: they are \(n\)-type semiconductors.
+
+\subsubsection{Metal deficiency}
+
+Iron(II) oxide is never exactly FeO: its composition lies between about \(\mathrm{Fe_{0.93}O}\) and
+\(\mathrm{Fe_{0.96}O}\). Some \(\mathrm{Fe^{2+}}\) sites are empty, and the missing positive charge is made up by
+converting some other \(\mathrm{Fe^{2+}}\) ions to \(\mathrm{Fe^{3+}}\): for every vacancy, two \(\mathrm{Fe^{2+}}\)
+become \(\mathrm{Fe^{3+}}\). NiO, FeS and CuO behave similarly. Electrons can hop from \(\mathrm{Fe^{2+}}\) to
+neighbouring \(\mathrm{Fe^{3+}}\), so these solids are semiconductors too (\(p\)-type).
+
+\begin{exbox}{How much iron is iron(III) in \texorpdfstring{$\mathrm{Fe_{0.93}O}$}{Fe0.93O}?}\label{ex:solid-feo}
+A sample of iron oxide has the formula \(\mathrm{Fe_{0.93}O}\). What percentage of the iron is present as
+\(\mathrm{Fe^{3+}}\)?
+
+\emph{What we know.} Per oxide ion (charge \(-2\)) there are \(0.93\) iron ions, some \(\mathrm{Fe^{2+}}\), some
+\(\mathrm{Fe^{3+}}\).
+\emph{Plan.} Let \(x\) be the amount of \(\mathrm{Fe^{3+}}\) per O. Then \(\mathrm{Fe^{2+}} = 0.93 - x\), and the
+positive charge must equal 2 (one unknown and a signed total, the Maths toolkit of \chref{ch:redox}).
+
+\emph{Solve.} \(3x + 2(0.93 - x) = 2\), so \(x + 1.86 = 2\) and \(x = 0.14\). Percentage of the iron as
+\(\mathrm{Fe^{3+}}\) \(= 0.14/0.93\times100 = 15.1\%\); the remaining \(84.9\%\) is \(\mathrm{Fe^{2+}}\).
+
+\emph{Check.} Vacancies per O \(= 1 - 0.93 = 0.07\), and \(\mathrm{Fe^{3+}} = 0.14 = 2\times0.07\): two
+\(\mathrm{Fe^{3+}}\) for every vacancy, as the charge argument requires.
+\end{exbox}
+
+\begin{misconception}
+``The yellow colour of NaCl heated in sodium vapour comes from sodium atoms (or impurity atoms) in the crystal.'' It
+comes from electrons trapped in anion vacancies, and its colour belongs to the host crystal: NaCl heated in potassium
+vapour turns the same yellow. Nothing coloured has been added; the electrons have simply been given somewhere to sit.
+\end{misconception}
+
+\begin{tablebox}{Point defects at a glance}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}p{0.33\textwidth}>{\raggedright\arraybackslash}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.2\textwidth}@{}}
+\toprule
+defect & what happens & density & examples \\ \midrule
+Schottky & equal (charge-balanced) cation and anion vacancies & decreases & NaCl, KCl, CsCl, AgBr \\
+Frenkel & cation moves to an interstitial site & unchanged & ZnS, AgCl, AgBr, AgI \\
+impurity & \(\mathrm{M^{2+}}\) replaces \(\mathrm{M^+}\); one cation vacancy each & changes slightly & \(\mathrm{SrCl_2}\) in NaCl, \(\mathrm{CdCl_2}\) in AgCl \\
+metal excess (anion vacancy) & electron trapped in the vacancy (F-centre) & decreases & NaCl in Na vapour (yellow), KCl (violet) \\
+metal excess (interstitial) & extra cations and electrons in voids & increases & \(\mathrm{Zn_{1+x}O}\) (yellow when hot) \\
+metal deficiency & cation vacancies, charge balanced by higher oxidation state & decreases & \(\mathrm{Fe_{0.95}O}\), NiO, FeS \\
+\bottomrule
+\end{tabular}
+\label{tab:solid-defects}
+\end{tablebox}
+
+The classification is cleaner than reality. A real crystal usually holds several kinds of defect at once, and the
+simple pictures of Figure~\ref{fig:solid-point-defects} ignore the way neighbouring ions relax round a vacancy or an
+interstitial ion. But the three questions behind every case (is mass lost or gained? how is charge balanced? does the
+formula change?) are enough to answer almost any question about point defects.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Which defect lowers the density of a crystal, Schottky or Frenkel? (Schottky: ions leave the crystal's interior
+for the surface, removing mass from the cells.)
+\item Why does AgCl show Frenkel rather than Schottky defects? (\(\mathrm{Ag^+}\) is small and polarisable, so it fits
+and is tolerated in an interstitial site.)
+\item One \(\mathrm{Cd^{2+}}\) ion enters AgCl. How many cation vacancies does it create? (One.)
+\item What is an F-centre, and why is it coloured? (An electron trapped in an anion vacancy; it absorbs visible light in
+jumping between its energy levels.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Summary}\label{sec:solid-summary}
+
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Solids:} particles held at fixed positions, about which they vibrate, because their attraction is much
+larger than \(RT\); hence a definite shape and volume, low compressibility and slow diffusion.
+\item \textbf{Crystalline and amorphous:} a crystal has long-range order (a repeating pattern), a sharp melting point,
+cleavage and anisotropy; an amorphous solid (glass) has short-range order only, softens over a range and is isotropic.
+\item \textbf{Four classes of crystal:} molecular (intermolecular forces; soft, low melting), ionic (electrostatic; hard,
+brittle, conduct when molten), metallic (ions in an electron sea; malleable, conducting) and covalent network (covalent
+bonds throughout; very hard, very high melting). Graphite is a network in two directions and conducts along its sheets.
+\item \textbf{Lattice and unit cell:} crystal \(=\) lattice \(+\) motif; the unit cell is fixed by \(a\), \(b\), \(c\),
+\(\alpha\), \(\beta\), \(\gamma\). Seven crystal systems (cubic, tetragonal, orthorhombic, hexagonal, rhombohedral,
+monoclinic, triclinic) and fourteen Bravais lattices; the cubic system has sc, bcc and fcc.
+\item \textbf{Counting:} corner \(\tfrac18\), edge \(\tfrac14\), face \(\tfrac12\), inside 1 (hexagonal prism corner
+\(\tfrac16\)); \(Z = 1\) (sc), 2 (bcc), 4 (fcc), 6 (hcp prism). The formula is the ratio of the counts.
+\item \textbf{Close packing:} hexagonal layers stacked ABAB (hcp) or ABCABC (ccp \(=\) fcc), CN 12, \(74.0\%\) of space
+filled in both; bcc has CN 8 and \(68.0\%\), simple cubic CN 6 and \(52.4\%\).
+\item \textbf{Voids:} \(N\) close-packed spheres have \(N\) octahedral and \(2N\) tetrahedral voids, fitting spheres of
+radius \(0.414r\) and \(0.225r\); in the fcc cell the octahedral voids are at the body centre and edge centres, the
+tetrahedral voids at the centres of the eight small cubes.
+\item \textbf{Geometry and density:} atoms touch along the edge (sc, \(a = 2r\)), the body diagonal (bcc, \(\sqrt3\,a =
+4r\)) or the face diagonal (fcc, \(\sqrt2\,a = 4r\)); \(\rho = ZM/(a^3N_\mathrm{A})\), with \(a\) in cm
+(\(1\ \mathrm{pm^3} = 10^{-30}\ \mathrm{cm^3}\)).
+\item \textbf{Ionic solids:} the radius ratio \(r_+/r_-\) sets the coordination number: \(0.225\)--\(0.414\) tetrahedral,
+\(0.414\)--\(0.732\) octahedral, above \(0.732\) cubic. NaCl (6:6, \(Z = 4\)), CsCl (8:8, simple cubic, \(Z = 1\)), ZnS
+(4:4), \(\mathrm{CaF_2}\) (8:4) and \(\mathrm{Na_2O}\) (4:8). The rule fails near the boundaries and for covalent salts.
+\item \textbf{Point defects:} unavoidable above \(0\ \mathrm{K}\) because they raise the entropy. Schottky (cation and
+anion vacancies, density falls; NaCl, KCl), Frenkel (cation to interstitial site, density unchanged; ZnS, AgCl; AgBr
+both), impurity (\(\mathrm{Sr^{2+}}\) in NaCl: one cation vacancy each), metal excess (F-centres, \(\mathrm{Zn_{1+x}O}\))
+and metal deficiency (\(\mathrm{Fe_{0.95}O}\), balanced by \(\mathrm{Fe^{3+}}\)).
+\end{itemize}
+
+\smallskip\noindent\textbf{What to carry forward.} A crystal is a repeated box, and almost every number in this
+chapter came from three facts: how many atoms the box owns, along which line they touch, and the diagonals of a cube.
+The intermolecular forces of \chref{ch:gases} and the ionic, covalent and metallic bonds of \chref{ch:bonding} decide
+which class a solid belongs to; the ionic radii of \chref{ch:periodic} decide how its ions arrange themselves; and the
+entropy of \chref{ch:thermo} guarantees that the arrangement is never perfect. \chref{ch:surface} turns to the atoms
+at the surface of a solid, which have lost some of the neighbours this chapter counted, and which therefore attract
+molecules from a gas or a solution; the porous, high-surface solids used as catalysts in \chref{ch:kinetics} are built
+on the same ideas. The F-centres and non-stoichiometric oxides met here reappear whenever the colour or conductivity of
+a solid matters, and the ionic mobility created by vacancies is what makes solid electrolytes work in the cells of
+\chref{ch:electrochem}.
+
+\section{Problem Types}\label{sec:solid-problem-types}
+
+\subsection*{Solids and Their Classes}
+
+\begin{archetype}{Classifying solids}\label{arch:solid-1}
+\tell The question describes a solid by its properties (melting, hardness, conduction, cleavage, isotropy) or names it,
+and asks whether it is crystalline or amorphous, or to which class it belongs.
+\method Decide crystalline or amorphous from melting (sharp or a range), fracture (cleavage or curved) and direction
+(anisotropic or isotropic). For the class, ask what melting must overcome: conduction in the solid means metallic (or
+graphite); conduction only when molten or dissolved means ionic; a low melting point means molecular; very high melting
+with no conduction means a covalent network.
+\trap Calling every covalent substance high melting (iodine and dry ice are molecular), or forgetting that graphite
+conducts although it is a covalent network.
+
+\prob{JEE Main}\label{prob:solid-1-1} Which of these is a covalent network solid? (a) solid iodine (b) silicon carbide
+(c) sodium chloride (d) sodium
+\sol (b). Every Si and C is covalently bonded to four neighbours through the whole crystal; iodine is molecular, NaCl
+ionic and sodium metallic.
+
+\prob{JEE Main}\label{prob:solid-1-2} Which observation shows that a solid is amorphous? (a) a sharp melting point
+(b) a refractive index that differs with direction (c) softening over a range of temperature (d) cleavage along flat
+planes
+\sol (c). An amorphous solid has varied local surroundings, so some particles break free before others; (a), (b) and
+(d) are properties of crystals.
+
+\prob{JEE Advanced}\label{prob:solid-1-3} Which statements are correct? (a) Quartz glass is isotropic. (b) Graphite
+conducts electricity much better along its layers than across them. (c) Solid carbon dioxide is a covalent network
+solid. (d) An amorphous solid has no short-range order.
+\sol (a) and (b). (a) A glass has no preferred direction. (b) The delocalised electrons move within the sheets. (c) is
+false: dry ice is a molecular solid of \(\mathrm{CO_2}\) molecules held by dispersion forces. (d) is false: each atom
+keeps its nearest neighbours; only long-range order is missing.
+\end{archetype}
+
+\subsection*{Lattices and Unit Cells}
+
+\begin{archetype}{Crystal systems and cell parameters}\label{arch:solid-2}
+\tell Cell parameters are given and the system is asked, or a system is named and its parameters or Bravais lattices
+are asked.
+\method Look at the angles first (all \(90^\circ\); \(\gamma = 120^\circ\); one angle different; all different; all equal
+but not \(90^\circ\)), then at which edges are equal, and match with Table~\ref{tab:solid-seven-systems}. Remember the
+numbers of Bravais lattices: cubic 3, tetragonal 2, orthorhombic 4, monoclinic 2, and one each for hexagonal,
+rhombohedral and triclinic (14 in all).
+\trap Treating \(a = b = c\) as proof of cubic (the rhombohedral cell has it too), or confusing which angle lies between
+which edges.
+
+\prob{JEE Main}\label{prob:solid-2-1} A crystal has \(a = b \neq c\), \(\alpha = \beta = 90^\circ\), \(\gamma = 120^\circ\).
+Name its system. \sol Hexagonal: two equal edges at \(120^\circ\), the third at right angles to both.
+
+\prob{JEE Main}\label{prob:solid-2-2} Which system has \(a \neq b \neq c\) and \(\alpha = \beta = \gamma = 90^\circ\), and
+how many Bravais lattices does it have? \sol Orthorhombic, with four (primitive, end-centred, body-centred and
+face-centred), the most of any system.
+
+\prob{JEE Advanced}\label{prob:solid-2-3} Which are correct? (a) Tetragonal: \(a = b \neq c\), \(\alpha = \beta = \gamma =
+90^\circ\). (b) Monoclinic: \(a \neq b \neq c\), \(\alpha = \beta = \gamma \neq 90^\circ\). (c) Rhombohedral: \(a = b = c\),
+\(\alpha = \beta = \gamma \neq 90^\circ\). (d) The triclinic system has two Bravais lattices.
+\sol (a) and (c). (b) describes no system: monoclinic has \(\alpha = \gamma = 90^\circ\) and only \(\beta\) different.
+(d) is false: triclinic has only the primitive lattice.
+\end{archetype}
+
+\begin{archetype}{Atoms per cell and the formula from positions}\label{arch:solid-3}
+\tell A cubic cell is described with atoms at corners, edge centres, face centres or the body centre, sometimes with
+some atoms removed, and the number of atoms per cell or the formula is asked.
+\method Weight each position by its share (corner \(\tfrac18\), edge \(\tfrac14\), face \(\tfrac12\), body 1), add for each
+kind of atom, and write the ratio in whole numbers. A removed atom removes only its share. Check the formula for charge
+balance where charges are known.
+\trap Counting a removed corner atom as a whole atom, or counting the 14 atoms drawn in an fcc cell as 14.
+
+\prob{JEE Main}\label{prob:solid-3-1} In a cubic cell, A atoms are at the corners and a B atom at the body centre. What is
+the formula? \sol A: \(8\times\tfrac18 = 1\); B: 1. Formula AB (the CsCl arrangement).
+
+\prob{JEE Main}\label{prob:solid-3-2} X atoms occupy the corners and face centres of a cube, and Y atoms the edge centres
+and the body centre. Find the formula. \sol X: \(8\times\tfrac18 + 6\times\tfrac12 = 4\); Y: \(12\times\tfrac14 + 1 = 4\).
+Formula XY, the rock-salt arrangement.
+
+\prob{JEE Advanced}\label{prob:solid-3-3} In perovskite, \(\mathrm{CaTiO_3}\), \(\mathrm{Ca^{2+}}\) is at the corners,
+titanium at the body centre and \(\mathrm{O^{2-}}\) at the face centres. If the oxide ions on two opposite faces were
+missing from every cell, what would the formula be, and what would the oxidation state of titanium have to be?
+\sol Ca: 1; Ti: 1; O: \(4\times\tfrac12 = 2\). Formula \(\mathrm{CaTiO_2}\). Neutrality: \(+2 + x - 4 = 0\), so titanium
+would be \(+2\).
+\end{archetype}
+
+\subsection*{Close Packing}
+
+\begin{archetype}{Voids and formulae from void occupancy}\label{arch:solid-4}
+\tell Atoms or ions form ccp or hcp, and the question asks how many voids there are, or gives the fraction of
+tetrahedral or octahedral voids filled by a second kind and asks for the formula or a charge.
+\method Per packed particle there is 1 octahedral and 2 tetrahedral void. Multiply by the fractions filled, write the
+ratio, clear fractions, and balance charges if asked.
+\trap Swapping the numbers of tetrahedral and octahedral voids, or forgetting to multiply the tetrahedral fraction by 2.
+
+\prob{JEE Main}\label{prob:solid-4-1} How many voids in all are there in \(0.20\ \mathrm{mol}\) of a ccp solid?
+\sol Atoms \(= 0.20\times6.022\times10^{23} = 1.204\times10^{23}\); voids \(= 3\times1.204\times10^{23} = 3.61\times10^{23}\)
+(one-third octahedral, two-thirds tetrahedral).
+
+\prob{JEE Main}\label{prob:solid-4-2} Atoms Y form ccp and atoms X fill two-thirds of the octahedral voids. Find the
+formula. \sol Per Y: X \(= 1\times\tfrac23\). X : Y \(= 2:3\), so \(\mathrm{X_2Y_3}\) (the corundum pattern, built on hcp
+in \(\mathrm{Al_2O_3}\)).
+
+\prob{JEE Advanced}\label{prob:solid-4-3} Oxide ions form ccp; cations X fill one-quarter of the tetrahedral voids and
+cations Y half the octahedral voids. Find the formula; if X is \(+2\), what is the charge on Y?
+\sol Per \(\mathrm{O^{2-}}\): X \(= 2\times\tfrac14 = \tfrac12\); Y \(= 1\times\tfrac12 = \tfrac12\). Ratio
+\(\tfrac12 : \tfrac12 : 1\), formula \(\mathrm{XYO_2}\). Neutrality: \(+2 + y - 4 = 0\), so Y is \(+2\).
+\end{archetype}
+
+\subsection*{The Geometry of Cubic Cells}
+
+\begin{archetype}{Edge length, radius and nearest neighbours}\label{arch:solid-5}
+\tell The cell type and one of \(a\), \(r\) or the nearest-neighbour distance are given, and another is asked, or the
+number of nearest neighbours.
+\method Identify where the atoms touch: edge (sc, \(a = 2r\)), body diagonal (bcc, \(\sqrt3\,a = 4r\)), face diagonal (fcc,
+\(\sqrt2\,a = 4r\)). The nearest-neighbour distance is \(2r\); the coordination numbers are 6, 8, 12.
+\trap Using \(a = 2r\) for bcc or fcc.
+
+\prob{JEE Main}\label{prob:solid-5-1} Silver is fcc with \(a = 408\ \mathrm{pm}\). Find the radius of a silver atom.
+\sol \(r = \sqrt2\,a/4 = \sqrt2\times408/4 = 144\ \mathrm{pm}\).
+
+\prob{JEE Main}\label{prob:solid-5-2} A bcc metal has atoms of radius \(124\ \mathrm{pm}\). Find the edge of its cell and
+the nearest-neighbour distance. \sol \(a = 4r/\sqrt3 = 4\times124/\sqrt3 = 286\ \mathrm{pm}\); nearest neighbours
+\(2r = 248\ \mathrm{pm}\) away (eight of them).
+
+\prob{JEE Advanced}\label{prob:solid-5-3} A metal can crystallise as bcc or fcc, with the same atomic radius in both.
+Find the ratio of the density of the fcc form to that of the bcc form.
+\sol \(\rho \propto Z/a^3\). fcc: \(4/(2\sqrt2\,r)^3 = 4/(16\sqrt2\,r^3)\); bcc: \(2/(4r/\sqrt3)^3 = 6\sqrt3/(64r^3)\). Ratio
+\(= [1/(4\sqrt2)]/[3\sqrt3/32] = 32/(12\sqrt6) = 1.09\), the same as the ratio of packing efficiencies, \(74.0/68.0\).
+\end{archetype}
+
+\begin{archetype}{Packing efficiency}\label{arch:solid-6}
+\tell The fraction of space filled (or left empty) by a given arrangement is asked, sometimes for an unfamiliar
+arrangement.
+\method Write \(a\) in terms of \(r\) from the line of contact, count \(Z\), and divide \(Z\times\tfrac43\pi r^3\) by \(a^3\).
+For a new arrangement, first decide which atoms touch; the cell may have to expand to make room.
+\trap Keeping the fcc relation \(\sqrt2\,a = 4r\) after extra atoms have been added that force the lattice apart.
+
+\prob{JEE Main}\label{prob:solid-6-1} What is the packing efficiency of a bcc metal? \sol \(\sqrt3\,\pi/8 = 0.680\), that
+is \(68.0\%\).
+
+\prob{JEE Main}\label{prob:solid-6-2} What percentage of the volume of a simple cubic crystal is empty?
+\sol \(100\% - 52.4\% = 47.6\%\), since \(\pi/6 = 0.524\).
+
+\prob{JEE Advanced}\label{prob:solid-6-3} Atoms X occupy the fcc lattice sites and also alternate tetrahedral voids of the
+same lattice (all atoms identical, touching their nearest neighbours). The packing efficiency is closest to (a) \(25\%\)
+(b) \(35\%\) (c) \(55\%\) (d) \(75\%\).
+\sol (b). \(Z = 4 + 4 = 8\). An atom in a tetrahedral void is \(\sqrt3\,a/4\) from its corner neighbour, and the two touch:
+\(\sqrt3\,a/4 = 2r\), so \(a = 8r/\sqrt3\) (the fcc atoms no longer touch one another). Efficiency
+\(= 8\times\tfrac43\pi r^3/(8r/\sqrt3)^3 = \sqrt3\,\pi/16 = 0.340\), \(34\%\): the diamond structure.
+\end{archetype}
+
+\begin{archetype}{Density from the unit cell}\label{arch:solid-7}
+\tell Three of \(\rho\), \(Z\), \(M\), \(a\) (and \(N_\mathrm{A}\)) are given and the fourth is asked, or a number of atoms in
+a mass of crystal.
+\method Use \(\rho = ZM/(a^3N_\mathrm{A})\) with \(a\) in cm (\(1\ \mathrm{pm} = 10^{-10}\ \mathrm{cm}\)); rearrange for the
+unknown. \(Z\) must come out near 1, 2 or 4 for a cubic metal. For a number of atoms, find the volume of the sample
+(\(m/\rho\)), the number of cells (volume \(/a^3\)) and multiply by \(Z\).
+\trap Leaving \(a\) in pm, or using \(Z = 1\) for every cubic cell.
+
+\prob{JEE Main}\label{prob:solid-7-1} A metal of molar mass \(50\ \mathrm{g\,mol^{-1}}\) is bcc with \(a = 290\ \mathrm{pm}\).
+Find its density. \sol \(\rho = 2\times50/[6.022\times10^{23}\times(2.90\times10^{-8})^3] = 100/14.69 = 6.81\
+\mathrm{g\,cm^{-3}}\).
+
+\prob{JEE Main}\label{prob:solid-7-2} A cubic metal (\(M = 60\ \mathrm{g\,mol^{-1}}\)) has density \(6.23\
+\mathrm{g\,cm^{-3}}\) and \(a = 400\ \mathrm{pm}\). What is its cell? \sol \(Z = \rho a^3N_\mathrm{A}/M = 6.23\times6.40\times
+10^{-23}\times6.022\times10^{23}/60 = 4.00\): face-centred cubic.
+
+\prob{JEE Advanced}\label{prob:solid-7-3} A crystalline solid of density \(8\ \mathrm{g\,cm^{-3}}\) has an fcc cell with
+\(a = 400\ \mathrm{pm}\). The number of atoms in \(256\ \mathrm{g}\) of it is \(N\times10^{24}\). Find \(N\).
+\sol Volume \(= 256/8 = 32\ \mathrm{cm^3}\); \(a^3 = 6.4\times10^{-23}\ \mathrm{cm^3}\); cells \(= 32/(6.4\times10^{-23}) =
+5.0\times10^{23}\); atoms \(= 4\times5.0\times10^{23} = 2.0\times10^{24}\). \(N = 2\). (No molar mass is needed.)
+\end{archetype}
+
+\subsection*{Ionic Solids}
+
+\begin{archetype}{Radius ratio and ionic structures}\label{arch:solid-8}
+\tell Ionic radii or a radius ratio are given and the coordination number or structure is asked, or an edge length or
+interionic distance in one of the five structures.
+\method Compare \(r_+/r_-\) with 0.155, 0.225, 0.414, 0.732. For distances: rock salt \(a = 2(r_+ + r_-)\); CsCl
+\(\sqrt3\,a = 2(r_+ + r_-)\); ZnS, \(\mathrm{CaF_2}\), \(\mathrm{Na_2O}\) \(\sqrt3\,a = 4(r_+ + r_-)\). \(Z\) is 4 formula units
+except for CsCl (1).
+\trap Calling CsCl body-centred cubic (and taking \(Z = 2\)), or using the rock-salt relation for CsCl.
+
+\prob{JEE Main}\label{prob:solid-8-1} A salt has \(r_+/r_- = 0.60\). Predict the coordination number of the cation and the
+arrangement of its anions. \sol \(0.414 < 0.60 < 0.732\): CN 6, octahedral (rock-salt type).
+
+\prob{JEE Main}\label{prob:solid-8-2} KBr has the rock-salt structure; \(r(\mathrm{K^+}) = 133\ \mathrm{pm}\),
+\(r(\mathrm{Br^-}) = 195\ \mathrm{pm}\). Predict the edge of its unit cell. \sol \(a = 2(133 + 195) = 656\ \mathrm{pm}\)
+(measured \(660\ \mathrm{pm}\)).
+
+\prob{JEE Advanced}\label{prob:solid-8-3} CsCl has \(a = 412.3\ \mathrm{pm}\). Find the shortest Cs--Cl distance, the
+shortest Cs--Cs distance, and the radius of \(\mathrm{Cs^+}\) if \(r(\mathrm{Cl^-}) = 181\ \mathrm{pm}\).
+\sol Cs--Cl \(= \sqrt3\,a/2 = 357.1\ \mathrm{pm}\); Cs--Cs \(= a = 412.3\ \mathrm{pm}\) (one cube centre to the next);
+\(r(\mathrm{Cs^+}) = 357.1 - 181 = 176\ \mathrm{pm}\), a few per cent above Pauling's six-coordinate \(169\ \mathrm{pm}\), as
+expected for eight-coordination.
+\end{archetype}
+
+\subsection*{Imperfections in Solids}
+
+\begin{archetype}{Stoichiometric and impurity defects}\label{arch:solid-9}
+\tell The question names a salt and asks which defect it shows, what the defect does to the density, or how many
+vacancies an aliovalent impurity creates.
+\method Schottky: cation and anion vacancies, ions of similar size, high CN, density falls (NaCl, KCl, CsCl). Frenkel:
+small cation moves to an interstitial site, density unchanged (ZnS, AgCl, AgI; AgBr both). Impurity: each
+\(\mathrm{M^{2+}}\) replacing \(\mathrm{M^+}\) creates one cation vacancy; convert mol\,\% to a fraction (divide by 100) and
+multiply by \(N_\mathrm{A}\).
+\trap Saying that Frenkel defects lower the density, or forgetting to divide a mol\,\% by 100.
+
+\prob{JEE Main}\label{prob:solid-9-1} Which defect leaves the density of a crystal unchanged? (a) Schottky (b) Frenkel
+(c) metal deficiency (d) F-centre \sol (b). The displaced ion stays inside the crystal; (a), (c) and (d) all involve
+vacant sites with mass removed.
+
+\prob{JEE Main}\label{prob:solid-9-2} Silver bromide shows (a) only Schottky defects (b) only Frenkel defects (c) both
+Schottky and Frenkel defects (d) neither \sol (c). \(\mathrm{Ag^+}\) is small and polarisable enough for Frenkel defects,
+and the salt is ionic enough for Schottky defects.
+
+\prob{JEE Advanced}\label{prob:solid-9-3} NaCl is doped with \(2\times10^{-3}\ \mathrm{mol\,\%}\) of \(\mathrm{SrCl_2}\).
+Find the number of cation vacancies per mole of NaCl.
+\sol \(\mathrm{SrCl_2}\) per mole of NaCl \(= 2\times10^{-3}/100 = 2\times10^{-5}\ \mathrm{mol}\); one vacancy per
+\(\mathrm{Sr^{2+}}\): \(2\times10^{-5}\times6.022\times10^{23} = 1.20\times10^{19}\).
+\end{archetype}
+
+\begin{archetype}{Non-stoichiometric compounds}\label{arch:solid-10}
+\tell A formula such as \(\mathrm{Fe_{0.95}O}\) is given and the fraction of a metal in a higher oxidation state is asked,
+or the cause of a colour (F-centres) or of a conductivity.
+\method Let \(x\) be the amount of the higher-charged ion per formula; write the charge balance; solve; express \(x\) as a
+fraction of all the metal. For colours: metal excess by anion vacancies gives F-centres, whose colour belongs to the host
+crystal.
+\trap Dividing \(x\) by 1 instead of by the total metal (0.95), or attributing the colour of an F-centre to the added
+metal.
+
+\prob{JEE Main}\label{prob:solid-10-1} KCl heated in potassium vapour turns violet. Why? \sol Excess potassium creates
+anion vacancies (\(\mathrm{Cl^-}\) migrates to the surface to meet the new \(\mathrm{K^+}\)), and the released electrons are
+trapped in them as F-centres, which absorb visible light; the colour is that of KCl's F-centres.
+
+\prob{JEE Main}\label{prob:solid-10-2} What percentage of the iron in \(\mathrm{Fe_{0.95}O}\) is \(\mathrm{Fe^{3+}}\)?
+\sol \(3x + 2(0.95 - x) = 2\) gives \(x = 0.10\); \(0.10/0.95 = 10.5\%\).
+
+\prob{JEE Advanced}\label{prob:solid-10-3} A nickel oxide has the formula \(\mathrm{Ni_{0.98}O}\). Find the fraction of the
+nickel present as \(\mathrm{Ni^{2+}}\), and the number of cation vacancies per oxide ion.
+\sol \(3x + 2(0.98 - x) = 2\), so \(x = 0.04\) (\(\mathrm{Ni^{3+}}\)) and \(\mathrm{Ni^{2+}} = 0.94\); fraction
+\(0.94/0.98 = 0.959\) (\(95.9\%\)). Vacancies per oxide ion \(= 1 - 0.98 = 0.02\), and \(0.04 = 2\times0.02\), two
+\(\mathrm{Ni^{3+}}\) per vacancy as required.
+\end{archetype}
+
+\section{Practice Problems}\label{sec:solid-practice}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item Give two observations that distinguish a crystalline solid from an amorphous one, and explain each from the
+arrangement of particles.
+\item Classify as molecular, ionic, metallic or covalent network: (a) \(\mathrm{P_4O_{10}}\); (b) graphite; (c) brass;
+(d) \(\mathrm{NH_4NO_3}\); (e) silicon.
+\item Name the three Bravais lattices of the cubic system and give the number of atoms per cell in each.
+\item In a cubic cell, X atoms are at the corners and Y atoms at the edge centres. Find the formula.
+\item How many atoms does the hexagonal prism of hcp contain? Show the count.
+\item How many octahedral and tetrahedral voids are there in one mole of a ccp metal?
+\item In corundum, \(\mathrm{Al_2O_3}\), the oxide ions are in hcp. What fraction of the octahedral voids do the
+\(\mathrm{Al^{3+}}\) ions fill?
+\item Gold is fcc with \(a = 407.8\ \mathrm{pm}\) and \(M = 196.97\ \mathrm{g\,mol^{-1}}\). Find the atomic radius and the
+density.
+\item Chromium is bcc with \(a = 288.5\ \mathrm{pm}\) and \(M = 52.00\ \mathrm{g\,mol^{-1}}\). Find the atomic radius and the
+density.
+\item Derive the packing efficiency of the simple cubic structure.
+\item Aluminium is fcc with density \(2.70\ \mathrm{g\,cm^{-3}}\) and \(M = 26.98\ \mathrm{g\,mol^{-1}}\). Find the edge
+of its unit cell.
+\item A salt has \(r_+ = 80\ \mathrm{pm}\) and \(r_- = 180\ \mathrm{pm}\). Predict the coordination number of the cation.
+\item Chloride ions (\(181\ \mathrm{pm}\)) are in ccp. What is the radius of the largest cation that fits an octahedral
+void without pushing them apart?
+\item CsBr has the caesium chloride structure. Predict the cell edge from \(r(\mathrm{Cs^+}) = 169\ \mathrm{pm}\) and
+\(r(\mathrm{Br^-}) = 195\ \mathrm{pm}\).
+\item Explain why Schottky defects lower the density of a crystal while Frenkel defects do not.
+\item AgCl is doped with \(10^{-4}\ \mathrm{mol\,\%}\) of \(\mathrm{CdCl_2}\). How many cation vacancies are there per mole
+of AgCl?
+\item What percentage of the iron in \(\mathrm{Fe_{0.96}O}\) is \(\mathrm{Fe^{3+}}\)?
+\item hcp and ccp both fill \(74\%\) of space. Explain why, and say how the two differ.
+\end{enumerate}
+
+\subsection*{Answers}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item Any two of: a crystal melts sharply (identical surroundings, every particle held equally), a glass softens over a
+range (varied surroundings); a crystal cleaves along planes, a glass fractures irregularly (no planes run through it); a
+crystal is anisotropic, a glass isotropic (no preferred direction).
+\item (a) molecular; (b) covalent network (layers); (c) metallic (an alloy of Cu and Zn); (d) ionic
+(\(\mathrm{NH_4^+}\) and \(\mathrm{NO_3^-}\)); (e) covalent network (the diamond structure).
+\item Simple cubic (1), body-centred cubic (2), face-centred cubic (4).
+\item X: \(8\times\tfrac18 = 1\); Y: \(12\times\tfrac14 = 3\); \(\mathrm{XY_3}\).
+\item \(12\times\tfrac16 + 2\times\tfrac12 + 3 = 6\).
+\item Octahedral \(6.022\times10^{23}\); tetrahedral \(1.204\times10^{24}\).
+\item Two-thirds: per \(\mathrm{O^{2-}}\) there is one octahedral void and \(\tfrac23\) of an \(\mathrm{Al^{3+}}\).
+\item \(r = \sqrt2\times407.8/4 = 144.2\ \mathrm{pm}\); \(\rho = 4\times196.97/[6.022\times10^{23}\times(4.078\times10^{-8})^3]
+= 19.3\ \mathrm{g\,cm^{-3}}\).
+\item \(r = \sqrt3\times288.5/4 = 124.9\ \mathrm{pm}\); \(\rho = 2\times52.00/[6.022\times10^{23}\times(2.885\times10^{-8})^3]
+= 7.19\ \mathrm{g\,cm^{-3}}\).
+\item \(Z = 1\), \(a = 2r\): \(\tfrac43\pi r^3/(2r)^3 = \pi/6 = 0.524\), that is \(52.4\%\).
+\item \(a^3 = 4\times26.98/(2.70\times6.022\times10^{23}) = 6.64\times10^{-23}\ \mathrm{cm^3}\); \(a = 4.05\times10^{-8}\
+\mathrm{cm} = 405\ \mathrm{pm}\).
+\item \(80/180 = 0.444\), between 0.414 and 0.732: CN 6, octahedral.
+\item \(0.414\times181 = 74.9\ \mathrm{pm}\).
+\item \(a = 2(169 + 195)/\sqrt3 = 420\ \mathrm{pm}\) (measured \(429\ \mathrm{pm}\); the short-fall is the eight-coordination
+effect on the radii).
+\item A Schottky defect removes a cation and an anion from the interior to the surface, so mass is lost from the cells at
+the same volume; a Frenkel defect only moves an ion from its site to an interstitial site inside the same crystal, so
+mass and volume are unchanged.
+\item \(10^{-4}/100 = 10^{-6}\ \mathrm{mol}\) of \(\mathrm{Cd^{2+}}\) per mole, one vacancy each:
+\(10^{-6}\times6.022\times10^{23} = 6.02\times10^{17}\).
+\item \(3x + 2(0.96 - x) = 2\) gives \(x = 0.08\); \(0.08/0.96 = 8.3\%\).
+\item In both every sphere sits in a hollow of three below and has three above, so each has 12 neighbours and the layers
+are equally close; they differ only in whether the third layer repeats the first (ABAB, hcp) or takes the third position
+(ABCABC, ccp).
+\end{enumerate}

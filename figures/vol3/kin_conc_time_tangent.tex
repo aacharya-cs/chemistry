@@ -1,0 +1,26 @@
+% fig:kin-conc-time-tangent: [N2O5] = 2.00 exp(-6.2e-4 t) and [O2] = (2.00 - [N2O5])/2; chord 0-1200 s, tangent at 600 s (slope -8.55e-4 M/s); cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=11cm,height=6.6cm,xmin=0,xmax=3600,ymin=0,ymax=2.2,
+  xlabel={time $t$ / s},ylabel={concentration / M},
+  xtick={0,600,1200,1800,2400,3000,3600},ytick={0,0.5,1.0,1.5,2.0},
+  yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=1,/pgf/number format/fixed zerofill},
+  scaled x ticks=false,xticklabel style={/pgf/number format/1000 sep={}},
+  axis lines=left,clip=false]
+\addplot[hlblue,very thick,domain=0:3600,samples=120]{2.0*exp(-6.2e-4*x)};
+\addplot[hlred,very thick,domain=0:3600,samples=120]{(2.0-2.0*exp(-6.2e-4*x))/2};
+\addplot[only marks,mark=*,mark size=1.3pt,cInk] coordinates {(0,2.000)(300,1.661)(600,1.379)(900,1.145)(1200,0.950)(1800,0.655)(2400,0.452)(3000,0.311)(3600,0.215)};
+% chord 0 to 1200
+\draw[cGrey,thick,densely dashed] (axis cs:0,2.000)--(axis cs:1200,0.950);
+% tangent at 600
+\draw[cCrim,thick] (axis cs:0,1.892)--(axis cs:1600,0.524);
+\fill[cCrim] (axis cs:600,1.379) circle (1.8pt);
+\draw[cCrim,densely dotted] (axis cs:0,1.892)--(axis cs:1600,1.892) (axis cs:1600,1.892)--(axis cs:1600,0.524);
+\node[font=\scriptsize,text=cCrim,anchor=south west] at (axis cs:1600,1.892){run $=1600$ s};
+\node[font=\scriptsize,text=cCrim,anchor=west,align=left] at (axis cs:1620,1.25){rise $=-1.368$ M};
+\node[font=\scriptsize,text=cCrim,anchor=south west,align=left] at (axis cs:700,0.04){tangent at 600 s:\\slope $=-8.55\times10^{-4}$ M\,s$^{-1}$};
+\node[font=\scriptsize,text=cGrey,anchor=west,align=left] (ch) at (axis cs:2000,1.62){chord 0--1200 s:\\slope $=-8.75\times10^{-4}$ M\,s$^{-1}$};
+\draw[cGrey] (ch.west)--(axis cs:800,1.30);
+\node[font=\scriptsize,text=hlblue,anchor=south west] at (axis cs:2450,0.47){$[\mathrm{N_2O_5}]$};
+\node[font=\scriptsize,text=hlred,anchor=south] at (axis cs:3000,0.87){$[\mathrm{O_2}]$};
+\end{axis}
+\end{tikzpicture}

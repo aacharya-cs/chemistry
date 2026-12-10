@@ -1,0 +1,36 @@
+% fig:echem-wheatstone: AC Wheatstone bridge with a conductivity cell in one arm
+\begin{tikzpicture}[circuit]
+% corners of the bridge
+\coordinate (T) at (0,2.2);
+\coordinate (L) at (-2.6,0);
+\coordinate (Rt) at (2.6,0);
+\coordinate (B) at (0,-2.2);
+\draw (L) to[R, l=$R_1$] (T);
+\draw (T) to[R, l=$R_2$] (Rt);
+\draw (L) to[vR, l_=$R_3$] (B);
+% the conductivity cell as the fourth arm
+\draw (B) -- (1.0,-1.35);
+\draw (Rt) -- (1.6,-0.77);
+\begin{scope}[shift={(1.3,-1.06)},rotate=40]
+\draw[cInk,line width=0.7pt,fill=hlbluebg] (-0.55,-0.55) rectangle (0.55,0.55);
+\fill[cSteel] (-0.38,-0.42) rectangle (-0.3,0.42);
+\fill[cSteel] (0.3,-0.42) rectangle (0.38,0.42);
+\end{scope}
+\node[font=\footnotesize,align=center] (cl) at (1.55,-2.62){conductivity cell,\\resistance $R$};
+\draw[leader,cSteel] (cl.north east) -- (1.6,-1.62);
+% detector across T--B
+\draw (T) to[short] (0,1.0);
+\draw (0,-1.0) to[short] (B);
+\draw[fill=white] (0,0) circle (0.38);
+\node at (0,0){D};
+\draw (0,1.0)--(0,0.38) (0,-0.38)--(0,-1.0);
+\node[font=\footnotesize,anchor=west,align=left] at (0.42,0.3){AC\\detector};
+% AC source across L--Rt below
+\draw (L) -- (-3.1,0) -- (-3.1,-3.3) -- (-0.4,-3.3);
+\draw (0.4,-3.3) -- (3.1,-3.3) -- (3.1,0) -- (Rt);
+\draw[fill=white] (0,-3.3) circle (0.4);
+\draw[line width=0.8pt] (-0.25,-3.3) .. controls (-0.12,-3.05) .. (0,-3.3) .. controls (0.12,-3.55) .. (0.25,-3.3);
+\node[font=\footnotesize,anchor=north] at (0,-3.75){AC source, about $1\ \mathrm{kHz}$};
+\foreach \p in {T,L,Rt,B}{\fill (\p) circle (1.6pt);}
+\node[font=\footnotesize,anchor=west] at (3.7,1.4){balance: $\dfrac{R}{R_3} = \dfrac{R_2}{R_1}$};
+\end{tikzpicture}

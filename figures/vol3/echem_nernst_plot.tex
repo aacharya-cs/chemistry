@@ -1,0 +1,21 @@
+% fig:echem-nernst-plot: E_cell against log Q for the Daniell cell (n = 2) and the Fe2+/Ag+ cell (n = 1), 298 K
+\begin{tikzpicture}
+\begin{axis}[bookplot, width=10.5cm, height=6.6cm,
+  xmin=-4.4, xmax=4.6, ymin=-0.3, ymax=1.4,
+  xtick={-4,-3,-2,-1,0,1,2,3,4}, ytick={-0.2,0,0.2,0.4,0.6,0.8,1.0,1.2},
+  yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=1},
+  xlabel={$\log Q$}, ylabel={$E_\mathrm{cell}$ / V},
+  xlabel style={at={(axis description cs:1.0,0.0)},anchor=west},
+  ylabel style={at={(axis description cs:0.0,1.0)},anchor=south,rotate=-90}]
+\addplot[zero line, dashed, domain=-4.4:4.4, samples=2] {0};
+\addplot[cPrim, domain=-4:4, samples=2] {1.10 - 0.02955*x};
+\addplot[cCrim, domain=-4:4, samples=2] {0.03 - 0.0591*x};
+\addplot[only marks, mark=*, mark size=1.8pt, cPrim] coordinates {(0,1.10)};
+\addplot[only marks, mark=*, mark size=1.8pt, cCrim] coordinates {(0,0.03) (0.508,0)};
+\node[cPrim, font=\footnotesize, anchor=south] at (axis cs:-1.6,1.19) {Daniell cell, $n=2$: slope $-0.0296\ \mathrm{V}$};
+\node[cPrim, font=\footnotesize, anchor=north west] at (axis cs:0.1,1.06) {$E^\circ_\mathrm{cell} = 1.10\ \mathrm{V}$};
+\node[cCrim, font=\footnotesize, anchor=south west, align=left] at (axis cs:-3.9,0.30) {$\mathrm{Fe^{2+} + Ag^+ \to Fe^{3+} + Ag}$, $n=1$:\\ slope $-0.0591\ \mathrm{V}$};
+\draw[cCrim, thin] (axis cs:0.508,0) -- (axis cs:1.6,0.18);
+\node[cCrim, font=\footnotesize, anchor=south west, align=left] at (axis cs:1.5,0.17) {$E_\mathrm{cell}=0$ at $\log Q = 0.51$;\\ beyond, the reaction reverses};
+\end{axis}
+\end{tikzpicture}

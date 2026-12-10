@@ -1,0 +1,37 @@
+% fig:echem-corrosion: rusting under a drop of water (differential aeration)
+\begin{tikzpicture}[font=\footnotesize]
+% iron
+\fill[cGrey!55] (-4.6,-1.3) rectangle (4.6,0);
+\draw[outline] (-4.6,-1.3) rectangle (4.6,0);
+\node[anchor=west] at (-4.5,-1.05){iron (the ``wire'')};
+% pit at the centre
+\fill[white] (-0.45,0) arc[start angle=180,end angle=360,x radius=0.45,y radius=0.3] -- cycle;
+\draw[cInk] (-0.45,0) arc[start angle=180,end angle=360,x radius=0.45,y radius=0.3];
+% water drop
+\fill[hlblue!18] (-3.4,0) arc[start angle=180,end angle=0,x radius=3.4,y radius=1.5] -- cycle;
+\draw[hlblue,thick] (-3.4,0) arc[start angle=180,end angle=0,x radius=3.4,y radius=1.5];
+% rust rings
+\fill[cAcc!70!cInk] (-2.4,0) rectangle (-1.7,0.12);
+\fill[cAcc!70!cInk] (1.7,0) rectangle (2.4,0.12);
+\node[text=cAcc!70!cInk,anchor=south] at (-2.05,0.15){rust};
+\node[text=cAcc!70!cInk,anchor=south] at (2.05,0.15){rust};
+% oxygen from the air into the edges
+\draw[-bookhead,thick,hlteal] (-4.3,1.3) -- (-3.1,0.35);
+\draw[-bookhead,thick,hlteal] (4.3,1.3) -- (3.1,0.35);
+\node[text=hlteal,anchor=south] at (-4.3,1.3){$\mathrm{O_2}$ (air)};
+\node[text=hlteal,anchor=south] at (4.3,1.3){$\mathrm{O_2}$ (air)};
+% Fe2+ moving outwards in the drop
+\draw[-bookhead,thick,hlgreen] (-0.4,0.55) -- (-1.5,0.55);
+\draw[-bookhead,thick,hlgreen] (0.4,0.55) -- (1.5,0.55);
+\node[text=hlgreen] at (0,0.95){$\mathrm{Fe^{2+}}$};
+% electrons through the iron
+\draw[-bookhead,very thick,hlamb] (-0.3,-0.55) -- (-2.8,-0.55);
+\draw[-bookhead,very thick,hlamb] (0.3,-0.55) -- (2.8,-0.55);
+\node[text=hlamb,anchor=north] at (-1.55,-0.6){e$^-$};
+\node[text=hlamb,anchor=north] at (1.55,-0.6){e$^-$};
+% labels
+\node[align=center,anchor=north] at (0,-1.4){\textbf{anode} (centre, little $\mathrm{O_2}$): $\mathrm{Fe \to Fe^{2+} + 2e^-}$};
+\node[align=center,anchor=north] at (0,-1.85){\textbf{cathode} (edge, plenty of $\mathrm{O_2}$): $\mathrm{O_2 + 4H^+ + 4e^- \to 2H_2O}$};
+\node[align=center,anchor=north] at (0,-2.3){then $\mathrm{Fe^{2+}} \xrightarrow{\ \mathrm{O_2},\ \mathrm{H_2O}\ } \mathrm{Fe_2O_3\cdot\mathit{x}H_2O}$ (rust)};
+\node[text=hlblue] at (0,1.85){water drop (electrolyte)};
+\end{tikzpicture}

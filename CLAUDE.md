@@ -12,9 +12,12 @@ from a few ideas rather than list facts, and be candid about where a model stops
   isomerism, electronic effects, purification and analysis, hydrocarbons, haloalkanes, alcohols,
   carbonyls, acids, amines, biomolecules, polymers and everyday chemistry (full JEE Advanced content, owner's
   decision 2026-12-06; not in JEE Main or NEET), the road map.
-- Planned, not yet written (owner's decision, 2026-12-06): Class 12 physical chemistry (solutions,
-  electrochemistry, kinetics) and inorganic chemistry (s-, p-, d-, f-block, coordination compounds,
-  hydrogen, metallurgy) as further volumes.
+- **Volume III, Physical Chemistry of Class 12** (5 chapters, parts A–B; written 2026-12-10, owner's request):
+  solutions, electrochemistry (builds on the electrode-potential introduction of Vol I ch07), chemical kinetics
+  (with catalysis), and, examined only in JEE Advanced, the solid state and surface chemistry (checked against
+  the JEE Advanced 2026 syllabus).
+- Planned, not yet written: inorganic chemistry (p-, d-, f-block, coordination compounds; for JEE Advanced also
+  hydrogen, s-block, metallurgy and qualitative analysis) and practical chemistry, as a further volume.
 
 **Origin.** Both volumes were converted (2026-12-06) from two pandoc-Markdown source books by
 `tools/convert/md2tex.py` (kept for reference; do not rerun it, it would overwrite the chapters).
@@ -56,14 +59,16 @@ standard library.
   volume, notation; no numbered boxes or figures), then `chapters/volN/chNN-slug.tex`.
 - Chapters start `\ncertchapter{n}{Title}\chlabel{ch:slug}`. A `\partdivider` is the first thing
   in the first chapter of its part. Volume I: A (ch01–03), B (ch04–05), C (ch06–08). Volume II:
-  A (ch01–04), B (ch05–06), C (ch07–10), D (ch11–13).
+  A (ch01–04), B (ch05–06), C (ch07–10), D (ch11–13). Volume III: A (ch01–03), B (ch04–05).
 - Chapter labels. Volume I: `ch:basic ch:atom ch:periodic ch:bonding ch:thermo ch:equilibrium
   ch:redox ch:gases`. Volume II: `ch:orgfound ch:isomerism ch:electronic ch:purification
   ch:hydrocarbons ch:halo ch:alcohols ch:carbonyl ch:acids ch:amines ch:biomolecules ch:polymers
-  ch:roadmap`. `\chref{ch:halo}` prints "Chapter~6" in its own volume and "Volume~II, Chapter~6"
+  ch:roadmap`. Volume III: `ch:solutions ch:electrochem ch:kinetics ch:solidstate ch:surface`.
+  `\chref{ch:halo}` prints "Chapter~6" in its own volume and "Volume~II, Chapter~6"
   from the other. **Never type a chapter, section, figure or problem number**: use `\ref`.
 - Each label prefix belongs to one chapter: Volume I `basic atom periodic bond thermo eqm redox gas`,
-  Volume II `found isomer elec purif hydro halo alc carbonyl acid amine bio poly roadmap`. Labels look
+  Volume II `found isomer elec purif hydro halo alc carbonyl acid amine bio poly roadmap`, Volume III
+  `soln echem kin solid surf`. Labels look
   like `sec:halo-sn2-mechanism`, `fig:halo-sn2-rates`, `arch:halo-3`, `prob:halo-3-2`, `ex:halo-...`,
   `tab:halo-...`. Labels must be unique book-wide (stylecheck reports duplicates).
 - Inside a chapter: `\section` = a part of the chapter (formerly the source's `##`), `\subsection` =

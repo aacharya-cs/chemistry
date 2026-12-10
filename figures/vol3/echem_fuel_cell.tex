@@ -1,0 +1,33 @@
+% fig:echem-fuel-cell: alkaline hydrogen-oxygen fuel cell
+\begin{tikzpicture}[font=\footnotesize]
+% container
+\fill[hlblue!10] (1.6,0) rectangle (4.4,3.2);
+\fill[hltealbg] (0,0) rectangle (1.3,3.2);
+\fill[hlambbg] (4.7,0) rectangle (6.0,3.2);
+\draw[outline] (0,0) rectangle (6.0,3.2);
+% porous electrodes
+\fill[cInk!45] (1.3,0) rectangle (1.6,3.2);
+\fill[cInk!45] (4.4,0) rectangle (4.7,3.2);
+\foreach \y in {0.3,0.7,...,2.9}{\fill[white] (1.45,\y) circle(0.05); \fill[white] (4.55,\y) circle(0.05);}
+% gases in and out
+\draw[-bookhead,thick,hlteal] (-1.0,2.6) -- (0,2.6); \node[anchor=east,text=hlteal] at (-1.0,2.6){$\mathrm{H_2}$ in};
+\draw[-bookhead,thick,hlteal] (0,0.6) -- (-1.0,0.6); \node[anchor=east,text=hlteal] at (-1.0,0.6){excess $\mathrm{H_2}$, $\mathrm{H_2O}$};
+\draw[-bookhead,thick,hlamb] (7.0,2.6) -- (6.0,2.6); \node[anchor=west,text=hlamb] at (7.0,2.6){$\mathrm{O_2}$ in};
+\draw[-bookhead,thick,hlamb] (6.0,0.6) -- (7.0,0.6); \node[anchor=west,text=hlamb] at (7.0,0.6){excess $\mathrm{O_2}$};
+\node[align=center] at (3.0,2.2){KOH(aq)};
+% hydroxide ions migrate to the anode
+\draw[-bookhead,thick,hlvio] (4.1,1.2) -- (1.9,1.2);
+\node[text=hlvio,anchor=south] at (3.0,1.25){$\mathrm{OH^-}$};
+% external circuit
+\draw[thick] (1.45,3.2) -- (1.45,4.0) -- (2.7,4.0);
+\draw[thick] (3.3,4.0) -- (4.55,4.0) -- (4.55,3.2);
+\draw[thick,fill=white] (3.0,4.0) circle(0.3);
+\draw[thick] (2.79,3.79)--(3.21,4.21) (2.79,4.21)--(3.21,3.79);
+\node[anchor=south] at (3.0,4.3){load};
+\draw[-bookhead,very thick,hlamb] (1.7,4.35) -- (2.6,4.35);
+\node[text=hlamb,anchor=south] at (2.1,4.4){e$^-$};
+% labels below
+\node[align=center,anchor=north] at (0.3,-0.1){\textbf{anode} ($-$)\\$\mathrm{2H_2 + 4OH^- \to 4H_2O + 4e^-}$};
+\node[align=center,anchor=north] at (5.8,-0.1){\textbf{cathode} ($+$)\\$\mathrm{O_2 + 2H_2O + 4e^- \to 4OH^-}$};
+\node[anchor=north,text=cSteel] at (3.0,-0.95){porous carbon electrodes with Pt catalyst};
+\end{tikzpicture}

@@ -1,0 +1,13 @@
+% fig:soln-solubility-temperature: approximate handbook solubilities (g per 100 g water) at 0, 20, 40, 60, 80, 100 C; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot,width=8.6cm,height=6.2cm,xmin=273,xmax=378,ymin=0,ymax=260,
+  xlabel={temperature / K},ylabel={solubility / g per 100 g water},
+  xtick={273,293,313,333,353,373},ytick={0,50,100,150,200,250}]
+\addplot[cCrim,very thick,smooth,mark=*,mark size=1.3pt] coordinates {(273,13.3) (293,31.6) (313,63.9) (333,110.0) (353,169.0) (373,246.0)};
+\addplot[cTeal,very thick,smooth,mark=*,mark size=1.3pt] coordinates {(273,29.4) (293,37.2) (313,45.8) (333,55.3) (353,65.6) (373,77.3)};
+\addplot[cPrim,very thick,smooth,mark=*,mark size=1.3pt] coordinates {(273,35.7) (293,36.0) (313,36.6) (333,37.3) (353,38.4) (373,39.8)};
+\node[cCrim,font=\small,anchor=west] at (axis cs:375,246){potassium nitrate};
+\node[cTeal,font=\small,anchor=west] at (axis cs:375,80){ammonium chloride};
+\node[cPrim,font=\small,anchor=west] at (axis cs:375,37){sodium chloride};
+\end{axis}
+\end{tikzpicture}

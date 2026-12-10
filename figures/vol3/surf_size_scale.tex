@@ -1,0 +1,24 @@
+% fig:surf-size-scale: particle size on a logarithmic scale from 0.1 nm to 100 micrometres; true solution below 1 nm, colloid 1--1000 nm, suspension above 1000 nm; typical examples; 2 cm per factor of ten; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+% x = 2*(log10(size/nm)+1) cm, so 0.1 nm -> 0, 1 nm -> 2, 1000 nm -> 8, 1e5 nm -> 12
+\fill[cPrim!15] (0,0) rectangle (2,0.8);
+\fill[cTeal!22] (2,0) rectangle (8,0.8);
+\fill[cAcc!20] (8,0) rectangle (12,0.8);
+\draw[outline] (0,0) rectangle (12,0.8);
+\draw[outline] (2,0) -- (2,0.8) (8,0) -- (8,0.8);
+\node at (1,0.4) {true solution};
+\node at (5,0.4) {colloid};
+\node at (10,0.4) {suspension};
+\foreach \x/\l in {0/0.1,2/1,4/10,6/100,8/1000,10/10^4,12/10^5} {
+  \draw[thin line] (\x,0) -- (\x,-0.12);
+  \node[anchor=north] at (\x,-0.12) {\(\l\)};}
+\node[anchor=north] at (6,-0.55) {particle diameter / nm (logarithmic scale: each step is a factor of ten)};
+% examples above the bar
+\foreach \x/\t/\h in {0.5/{\(\mathrm{Na^+}\), \(\mathrm{H_2O}\)}/1.5, 1.9/{sucrose}/2.2, 4.4/{gold sol,\\protein molecule}/2.3, 3.4/{soap micelle}/1.5, 6.6/{smoke, virus}/1.5, 8.8/{chalk particles}/1.5, 9.7/{red blood cell}/2.4, 10.9/{pollen grain}/1.5} {
+  \draw[leader,cSteel] (\x,0.8) -- (\x,\h);
+  \node[anchor=south,align=center,font=\scriptsize] at (\x,\h) {\t};}
+% properties below
+\node[align=center,font=\scriptsize,text=cInk] at (1,-1.75) {passes filter paper\\and parchment;\\invisible; no scattering};
+\node[align=center,font=\scriptsize,text=cInk] at (5,-1.75) {passes filter paper, not parchment;\\does not settle; scatters light (Tyndall);\\seen only under an ultramicroscope};
+\node[align=center,font=\scriptsize,text=cInk] at (10,-1.75) {held by filter paper;\\settles on standing;\\visible under a microscope};
+\end{tikzpicture}

@@ -1,0 +1,46 @@
+% fig:soln-osmosis: drawn 2026-12-10; three panels: osmosis with column h, piston at pi, reverse osmosis; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+% ---------- (a) osmosis: beaker of solvent, tube with membrane at bottom
+\begin{scope}
+\fill[cPrim!10] (0,0) rectangle (3,1.5);
+\draw[cInk,line width=0.8pt] (0,2.0)--(0,0)--(3,0)--(3,2.0);
+\fill[cGrey!35] (1.1,0.5) rectangle (1.9,3.6);
+\draw[cInk,line width=0.8pt] (1.1,4.3)--(1.1,0.5); \draw[cInk,line width=0.8pt] (1.9,4.3)--(1.9,0.5);
+\draw[cPlum,line width=1.6pt,dash pattern=on 2pt off 1pt] (1.1,0.5)--(1.9,0.5);
+\foreach \p in {(1.3,0.9),(1.65,1.4),(1.35,2.0),(1.7,2.6),(1.4,3.2)}{\fill[cGrey!80!cInk] \p circle (0.07);}
+\draw[cPrim,thick,-{Stealth[length=1.6mm]}] (1.5,0.12)--(1.5,0.78);
+\draw[cSteel,{Stealth[length=1.5mm]}-{Stealth[length=1.5mm]}] (2.25,1.5)--(2.25,3.6);
+\draw[cSteel,densely dotted] (1.9,3.6)--(2.4,3.6);
+\node[cSteel,anchor=west] at (2.3,2.55){$h$};
+\node[anchor=north] at (1.5,-0.1){(a) osmosis};
+\draw[cPlum] (-0.15,0.5)--(1.1,0.5);
+\node[cPlum,anchor=east] at (-0.15,0.5){membrane};
+\node[anchor=west] at (2.0,4.05){solution};
+\node[anchor=west] at (3.05,1.2){solvent};
+\end{scope}
+% ---------- (b) piston applies pi: U-tube with membrane in the middle
+\begin{scope}[xshift=5.0cm]
+\fill[cPrim!10] (0,0) rectangle (1.2,2.2);
+\fill[cGrey!35] (1.2,0) rectangle (2.4,2.2);
+\draw[cInk,line width=0.8pt] (0,3.6)--(0,0)--(2.4,0)--(2.4,3.6);
+\draw[cPlum,line width=1.6pt,dash pattern=on 2pt off 1pt] (1.2,0)--(1.2,3.0);
+\fill[cRock] (1.24,2.2) rectangle (2.38,2.42); \draw[cInk,line width=0.8pt] (1.81,2.42)--(1.81,3.3);
+\draw[cCrim,thick,-{Stealth[length=1.8mm]}] (1.81,3.75)--(1.81,3.35);
+\node[cCrim,anchor=south] at (1.81,3.75){$\pi$};
+\foreach \p in {(1.45,0.5),(2.05,0.9),(1.6,1.5),(2.15,1.85),(1.5,1.05)}{\fill[cGrey!80!cInk] \p circle (0.07);}
+\node[anchor=north,align=center] at (1.2,-0.1){(b) pressure $\pi$:\\no net flow};
+\end{scope}
+% ---------- (c) reverse osmosis
+\begin{scope}[xshift=9.0cm]
+\fill[cPrim!10] (0,0) rectangle (1.2,2.5);
+\fill[cGrey!35] (1.2,0) rectangle (2.4,1.8);
+\draw[cInk,line width=0.8pt] (0,3.6)--(0,0)--(2.4,0)--(2.4,3.6);
+\draw[cPlum,line width=1.6pt,dash pattern=on 2pt off 1pt] (1.2,0)--(1.2,3.0);
+\fill[cRock] (1.24,1.8) rectangle (2.38,2.02); \draw[cInk,line width=0.8pt] (1.81,2.02)--(1.81,3.3);
+\draw[cCrim,very thick,-{Stealth[length=1.8mm]}] (1.81,3.85)--(1.81,3.35);
+\node[cCrim,anchor=south] at (1.81,3.85){$p > \pi$};
+\foreach \p in {(1.45,0.45),(2.05,0.85),(1.6,1.4),(2.15,1.5),(1.5,0.95),(1.9,0.3)}{\fill[cGrey!80!cInk] \p circle (0.07);}
+\draw[cPrim,thick,-{Stealth[length=1.6mm]}] (1.5,0.75)--(0.8,0.75);
+\node[anchor=north,align=center] at (1.2,-0.1){(c) reverse osmosis:\\solvent forced out};
+\end{scope}
+\end{tikzpicture}

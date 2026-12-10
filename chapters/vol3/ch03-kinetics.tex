@@ -1,0 +1,2219 @@
+% Volume III, Chapter 3: Chemical Kinetics
+% Written 2026-12-10 for Volume III (NCERT Class 12 unit 3; JEE Main, NEET, JEE Advanced 2026)
+\ncertchapter{3}{Chemical Kinetics}\chlabel{ch:kinetics}
+
+A bottle of milk left on the kitchen table in May turns sour by the evening; the same bottle in a refrigerator
+keeps for days. A strip of magnesium dropped into dilute acid fizzes away in a minute, an iron gate takes years to
+rust, and a diamond, which by the Gibbs energies of \chref{ch:thermo} ought to turn into graphite, has not done so
+in a billion years and will not do so in yours. Thermodynamics answers the question ``can this reaction go, and
+how far?''. It says nothing about ``how fast?'', and for the chemist who makes a medicine, the engineer who designs
+a catalytic converter and the cook who puts milk in the fridge, the second question is often the one that
+matters. \textbf{Chemical kinetics} is the study of the rates of reactions: how to measure them, how they depend on
+concentration, temperature and catalysts, and what they reveal about the path a reaction takes from reactants to
+products.
+
+\begin{motivbox}{What this chapter does, and what it builds on}
+It starts by making ``speed of a reaction'' a number: the change of concentration per second, averaged over an
+interval or read at an instant from the slope of a graph, with no calculus needed. It then finds that the rate
+depends on concentrations through a \emph{rate law} with a rate constant \(k\) and an \emph{order}, separates
+order (found by experiment) from molecularity (a property of one step), and shows how a slow step controls a
+reaction of several steps. The rate law is the one Volume~I used without proof when it explained dynamic
+equilibrium and \(K_c = k_\mathrm{f}/k_\mathrm{b}\) (\chref{ch:equilibrium}, Section~\ref{sec:eqm-why-ratio}),
+and Volume~II used to tell the S\(_\mathrm{N}\)1 mechanism from the S\(_\mathrm{N}\)2
+(\chref{ch:halo}, Section~\ref{sec:halo-sn2-mechanism}). Next come the integrated rate laws, which say how much
+reactant is left after a given time, with the half-life, straight-line graphs, radioactive decay and the gas
+reaction followed by its pressure; the logarithms and the natural logarithm of \chref{ch:equilibrium}
+(Sections~\ref{sec:eqm-ln} and~\ref{sec:eqm-ph-scale}) are all the mathematics needed. The effect of temperature
+is explained by the Arrhenius equation, by the high-energy tail of the Maxwell--Boltzmann distribution of
+\chref{ch:gases} and by collision theory; it is the same mathematics as the van 't Hoff equation of
+\chref{ch:equilibrium}. The chapter ends with catalysis: homogeneous, heterogeneous and enzyme catalysts and how
+each lowers the activation energy. \chref{ch:surface} takes the surface step of heterogeneous catalysis, adsorption,
+further; and the kinetic ideas met here explain the reactivity orders of the whole of Volume~II.
+\end{motivbox}
+
+\section{Measuring the Speed of a Reaction}\label{sec:kin-part-rate}
+
+Class~10 sorted reactions into fast and slow and listed what makes them faster: heating, stirring, powdering a
+solid, a more concentrated solution. That is enough to keep milk fresh, but not enough to compare two reactions,
+to predict how long a reaction will take, or to test a theory of how it happens. For any of these we need a
+number. This part defines the rate of a reaction as a change of concentration per unit time, shows why the rate
+changes as the reaction proceeds, and then distinguishes the average rate over an interval from the rate at one
+instant, read from the slope of a graph. It ends with the bookkeeping needed when the reactants and products
+appear in the equation with different coefficients.
+
+\subsection{Average rate}\label{sec:kin-average-rate}
+
+How do we measure the speed of anything? A car's speed is the distance it covers divided by the time taken. For a
+reaction the natural measure of ``how far it has gone'' is how much reactant has been used, or how much product
+made, in each litre of the mixture: a change of concentration. Consider a reaction \(\mathrm{R \rightarrow P}\).
+Suppose that the concentration of R is \([\mathrm{R}]_1\) at time \(t_1\) and \([\mathrm{R}]_2\) at a later time
+\(t_2\). We write \(\Delta[\mathrm{R}] = [\mathrm{R}]_2 - [\mathrm{R}]_1\) for the change (negative, because R is
+used up) and \(\Delta t = t_2 - t_1\) for the interval (the toolkit on the symbol \(\Delta\) is in
+\chref{ch:thermo}).
+
+\begin{defbox}{Average rate of reaction}
+For \(\mathrm{R \rightarrow P}\), the average rate over the interval \(\Delta t\) is
+\[
+r_\mathrm{av} = -\frac{\Delta[\mathrm{R}]}{\Delta t} = +\frac{\Delta[\mathrm{P}]}{\Delta t}.
+\]
+The minus sign makes the rate positive, since \(\Delta[\mathrm{R}]\) is negative. The unit is a concentration
+divided by a time, usually \(\mathrm{mol\,L^{-1}\,s^{-1}}\) (written \(\mathrm{M\,s^{-1}}\)); slow reactions may
+be quoted per minute, per hour or per year. For a gas the concentration can be replaced by the partial pressure,
+which is proportional to it at a fixed temperature (\(p = (n/V)RT\)), giving a rate in \(\mathrm{bar\,s^{-1}}\)
+or \(\mathrm{atm\,s^{-1}}\).
+\end{defbox}
+
+\inwords{The average rate is how much the concentration has changed, divided by how long it took: a reaction's
+``kilometres per hour''. A rate is always quoted as a positive number, whether we watch a reactant disappear or a
+product appear.}
+
+To find a rate in practice, something that tracks the concentration is measured at a series of times: the colour
+of the mixture (with a colorimeter), the volume or pressure of a gas given off, the electrical conductance, the
+optical rotation, or the amount of acid found by titrating samples withdrawn and cooled (``quenched'') to stop the
+reaction. Table~\ref{tab:kin-n2o5-data} shows such a record for the decomposition of dinitrogen pentoxide
+dissolved in tetrachloromethane at \(318\ \mathrm{K}\),
+\[
+\mathrm{2N_2O_5 \longrightarrow 4NO_2 + O_2},
+\]
+a reaction we shall use several times in this chapter. (The nitrogen dioxide stays dissolved; the oxygen bubbles
+out, and its volume is one way of following the reaction.)
+
+\begin{tablebox}{Decomposition of dinitrogen pentoxide in tetrachloromethane at 318 K}
+\centering
+\begin{tabular}{@{}lccccccccc@{}}\toprule
+\(t\) / s & 0 & 300 & 600 & 900 & 1200 & 1800 & 2400 & 3000 & 3600 \\
+\midrule
+\([\mathrm{N_2O_5}]\) / M & 2.000 & 1.661 & 1.379 & 1.145 & 0.950 & 0.655 & 0.452 & 0.311 & 0.215 \\
+\bottomrule
+\end{tabular}
+\label{tab:kin-n2o5-data}
+\par\smallskip\footnotesize Concentrations calculated from the rate constant \(k = 6.2\times10^{-4}\ \mathrm{s^{-1}}\),
+close to the measured value at this temperature; a real run scatters by a few units in the last figure.
+\end{tablebox}
+
+\begin{exbox}{Average rates from a table}\label{ex:kin-average-rate}
+Use Table~\ref{tab:kin-n2o5-data} to find the average rate of disappearance of \(\mathrm{N_2O_5}\) over (a) the
+first \(600\ \mathrm{s}\), (b) the interval from \(600\) to \(1200\ \mathrm{s}\), (c) the interval from \(3000\) to
+\(3600\ \mathrm{s}\). What does the trend tell you?
+
+\emph{What we know.} The concentration at each of the times in the table.
+\emph{What we want.} \(-\Delta[\mathrm{N_2O_5}]/\Delta t\) over three intervals of equal length.
+\emph{Plan.} Subtract the concentrations (later minus earlier), divide by the interval, change the sign.
+
+\emph{Solve.} (a) \(-(1.379 - 2.000)/600 = 0.621/600 = 1.04\times10^{-3}\ \mathrm{M\,s^{-1}}\).
+(b) \(-(0.950 - 1.379)/600 = 0.429/600 = 7.15\times10^{-4}\ \mathrm{M\,s^{-1}}\).
+(c) \(-(0.215 - 0.311)/600 = 0.096/600 = 1.6\times10^{-4}\ \mathrm{M\,s^{-1}}\).
+
+\emph{Check.} Each rate is positive, as a rate must be, and the unit is a concentration per second. The rate
+falls as the reaction proceeds: in the last interval it is only about a sixth of what it was at the start. The
+reason is that the reaction slows as the \(\mathrm{N_2O_5}\) is used up, an observation the next part turns into a
+law.
+\end{exbox}
+
+\begin{misconception}
+``A reaction has one rate.'' Almost every reaction slows down as it goes, because its reactants are being used up;
+an average rate belongs to the interval it was measured over, and a different interval gives a different number.
+Always say which interval (or which instant) a rate refers to.
+\end{misconception}
+
+The average rate is a blunt tool for exactly that reason. Over the first \(600\ \mathrm{s}\) the rate falls
+continuously, so \(1.04\times10^{-3}\ \mathrm{M\,s^{-1}}\) is the rate at no particular moment. To compare
+reactions fairly, or to see how the rate depends on concentration, we want the rate \emph{at an instant}.
+
+\subsection{Instantaneous rate and the tangent}\label{sec:kin-instantaneous-rate}
+
+A car's speedometer shows the speed at this moment, not the average over the journey. How can a speed at a
+single instant be measured, when in no time at all no distance is covered? The trick is to take shorter and
+shorter intervals around the instant and watch what the average rate settles to. For a reaction, plot
+\([\mathrm{R}]\) against \(t\) (Figure~\ref{fig:kin-conc-time-tangent}). The average rate over any interval is
+the slope (rise divided by run, with the sign changed) of the straight line, called a \emph{chord}, joining the
+two points of the curve at the ends of the interval. Shrink the interval about a chosen moment and the chord
+swings round towards a line that just touches the curve at that moment without crossing it there: the
+\textbf{tangent}. Its slope is the rate at that instant.
+
+\begin{methodbox}{Maths toolkit: the slope of a curve, and the tangent}
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+\item \textbf{Slope of a straight line.} Pick two points on the line, \((x_1, y_1)\) and \((x_2, y_2)\); the slope
+  is \((y_2 - y_1)/(x_2 - x_1)\), rise over run. It is the same whichever two points are chosen. A line falling
+  to the right has a negative slope. (The straight line \(y = mx + c\) and its slope \(m\) are in \chref{ch:gases},
+  Section~\ref{sec:gas-gas-laws}.)
+\item \textbf{Slope of a curve.} A curve has a different steepness at each point. Its slope at a point P is the
+  slope of the tangent at P: the straight line through P that has the same direction as the curve there. Near P,
+  curve and tangent are almost indistinguishable.
+\item \textbf{Drawing the tangent.} Lay a ruler against the curve at P so that the curve bends away from the ruler
+  equally on both sides. Then read two well-separated points on the ruled line (not on the curve) and apply step 1.
+\item \textbf{Checking it by arithmetic.} The chord joining two points of the curve placed equally either side of
+  P has nearly the slope of the tangent, and the closer the two points, the better. A calculator and a table can
+  therefore find a tangent's slope without any drawing: compute chords of shrinking width centred on P and see
+  what number they approach. (In calculus this limit is the \emph{derivative}, written \(\mathrm{d}[\mathrm{R}]/\mathrm{d}t\);
+  you need only the picture.)
+\end{enumerate}
+\end{methodbox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{kin_conc_time_tangent}
+\figcaption{fig:kin-conc-time-tangent}{Concentration of \(\mathrm{N_2O_5}\) (blue) and of \(\mathrm{O_2}\) (red)
+against time, from Table~\ref{tab:kin-n2o5-data}. The grey chord from \(0\) to \(1200\ \mathrm{s}\) gives the
+average rate over that interval; the crimson tangent at \(600\ \mathrm{s}\) gives the instantaneous rate there.
+Notice that the curve of the reactant gets less steep as time passes: the reaction slows down. The product curve
+rises at half the rate at which the reactant curve falls, because two \(\mathrm{N_2O_5}\) give one
+\(\mathrm{O_2}\).}
+\end{figure}
+
+\begin{defbox}{Instantaneous rate}
+The instantaneous rate at time \(t\) is the average rate over an interval around \(t\) that is made smaller and
+smaller. Graphically it is minus the slope of the tangent to the curve of \([\mathrm{R}]\) against \(t\) at that
+time, or plus the slope of the tangent to the curve of \([\mathrm{P}]\). In calculus notation,
+\(r = -\mathrm{d}[\mathrm{R}]/\mathrm{d}t = +\mathrm{d}[\mathrm{P}]/\mathrm{d}t\). The rate at \(t = 0\) is the
+\textbf{initial rate}.
+\end{defbox}
+
+\inwords{The instantaneous rate is the steepness of the concentration--time graph at one moment. Where the curve is
+steep the reaction is fast; where it has flattened out the reaction has almost stopped.}
+
+\begin{exbox}{The rate at 600 s, by chords and by the tangent}\label{ex:kin-tangent}
+Find the instantaneous rate of disappearance of \(\mathrm{N_2O_5}\) at \(t = 600\ \mathrm{s}\) from
+Table~\ref{tab:kin-n2o5-data}, first from chords centred on \(600\ \mathrm{s}\), then from the tangent of
+Figure~\ref{fig:kin-conc-time-tangent}.
+
+\emph{What we know.} The table; the tangent drawn at \(600\ \mathrm{s}\) passes through
+\((0\ \mathrm{s},\ 1.892\ \mathrm{M})\) and \((1600\ \mathrm{s},\ 0.524\ \mathrm{M})\), read from the ruled line.
+\emph{What we want.} \(-\)(slope of the tangent) at \(600\ \mathrm{s}\).
+\emph{Plan.} Chords of width \(1200\ \mathrm{s}\) and \(600\ \mathrm{s}\), each centred on \(600\ \mathrm{s}\);
+then rise over run for the two points on the tangent.
+
+\emph{Solve.} Chord from \(0\) to \(1200\ \mathrm{s}\): \((2.000 - 0.950)/1200 = 8.75\times10^{-4}\ \mathrm{M\,s^{-1}}\).
+Chord from \(300\) to \(900\ \mathrm{s}\): \((1.661 - 1.145)/600 = 8.60\times10^{-4}\ \mathrm{M\,s^{-1}}\).
+The narrower chord gives a smaller value, and a still narrower one (from \(500\) to \(700\ \mathrm{s}\), which needs
+concentrations not in the table) gives \(8.56\times10^{-4}\); the values are settling near
+\(8.5\times10^{-4}\). The tangent: \(-(0.524 - 1.892)/(1600 - 0) = 1.368/1600 = 8.55\times10^{-4}\ \mathrm{M\,s^{-1}}\).
+
+\emph{Check.} The two routes agree. The instantaneous rate at \(600\ \mathrm{s}\) (\(8.55\times10^{-4}\)) is
+smaller than the average rate over the first \(600\ \mathrm{s}\) (\(1.04\times10^{-3}\), Example~\ref{ex:kin-average-rate}),
+as it must be: by \(600\ \mathrm{s}\) the reaction has already slowed below its average for the opening interval.
+\end{exbox}
+
+\begin{misconception}
+``The instantaneous rate is the concentration divided by the time'', \([\mathrm{R}]/t\). At \(600\ \mathrm{s}\) that
+would give \(1.379/600 = 2.3\times10^{-3}\ \mathrm{M\,s^{-1}}\), nearly three times too large, and at \(t = 0\) it
+would be infinite. A rate is a \emph{change} of concentration over a \emph{change} of time, a slope, never a
+ratio of the coordinates of one point.
+\end{misconception}
+
+The tangent method has a practical weakness: drawing a tangent by eye is imprecise, and two students reading the
+same graph may differ by ten per cent. The initial rate is the easiest to read well, because at the start the
+curve is nearly straight for a while; that is one reason the method of initial rates in
+Section~\ref{sec:kin-initial-rates} is popular. The integrated rate laws of Section~\ref{sec:kin-part-integrated}
+avoid tangents altogether by fitting the whole curve at once. First, one more piece of bookkeeping.
+
+\subsection{Rates for each species, and the rate of reaction}\label{sec:kin-stoichiometry}
+
+In \(\mathrm{2N_2O_5 \rightarrow 4NO_2 + O_2}\) the three substances change at different speeds. For every two
+molecules of \(\mathrm{N_2O_5}\) destroyed, four of \(\mathrm{NO_2}\) and one of \(\mathrm{O_2}\) are made; so in any
+interval \(\mathrm{NO_2}\) appears twice as fast as \(\mathrm{N_2O_5}\) disappears, and \(\mathrm{O_2}\) half as
+fast. Which of the three is ``the'' rate? To give a reaction a single rate whichever species is watched, each
+species' rate is divided by its coefficient in the balanced equation.
+
+\begin{keybox}{Rate of reaction for a balanced equation}
+For \(a\mathrm{A} + b\mathrm{B} \rightarrow c\mathrm{C} + d\mathrm{D}\),
+\[
+\text{rate of reaction} = -\frac{1}{a}\frac{\Delta[\mathrm{A}]}{\Delta t} = -\frac{1}{b}\frac{\Delta[\mathrm{B}]}{\Delta t}
+= +\frac{1}{c}\frac{\Delta[\mathrm{C}]}{\Delta t} = +\frac{1}{d}\frac{\Delta[\mathrm{D}]}{\Delta t},
+\]
+for average rates, and the same with tangents for instantaneous rates. Reactants carry a minus sign, products a
+plus sign.
+\end{keybox}
+
+\inwords{Divide each species' rate by its coefficient and every species tells the same story. The rate of reaction
+is the rate at which ``one equation's worth'' of reaction happens.}
+
+The rate of reaction depends on how the equation is written: for
+\(\mathrm{N_2O_5 \rightarrow 2NO_2 + \tfrac12O_2}\) it is twice as large as for the equation with whole numbers.
+That is no contradiction, since the reaction is counted in units half as big; it simply means that the equation
+must always be quoted with the rate.
+
+\begin{exbox}{Three species, one rate}\label{ex:kin-stoich-rates}
+At \(600\ \mathrm{s}\) in Table~\ref{tab:kin-n2o5-data}, \(\mathrm{N_2O_5}\) is disappearing at
+\(8.55\times10^{-4}\ \mathrm{M\,s^{-1}}\) (Example~\ref{ex:kin-tangent}). Find the rates of appearance of
+\(\mathrm{NO_2}\) and of \(\mathrm{O_2}\), and the rate of reaction for \(\mathrm{2N_2O_5 \rightarrow 4NO_2 + O_2}\).
+
+\emph{What we know.} \(-\Delta[\mathrm{N_2O_5}]/\Delta t = 8.55\times10^{-4}\ \mathrm{M\,s^{-1}}\); coefficients 2, 4, 1.
+\emph{What we want.} \(\Delta[\mathrm{NO_2}]/\Delta t\), \(\Delta[\mathrm{O_2}]/\Delta t\) and the rate of reaction.
+\emph{Plan.} Set each species' rate divided by its coefficient equal to the same number.
+
+\emph{Solve.} Rate of reaction \(= \tfrac12\times8.55\times10^{-4} = 4.28\times10^{-4}\ \mathrm{M\,s^{-1}}\). Then
+\(\Delta[\mathrm{NO_2}]/\Delta t = 4\times4.28\times10^{-4} = 1.71\times10^{-3}\ \mathrm{M\,s^{-1}}\) and
+\(\Delta[\mathrm{O_2}]/\Delta t = 1\times4.28\times10^{-4} = 4.28\times10^{-4}\ \mathrm{M\,s^{-1}}\).
+
+\emph{Check.} \(\mathrm{NO_2}\) appears twice as fast as \(\mathrm{N_2O_5}\) disappears (\(1.71\times10^{-3}\) against
+\(8.55\times10^{-4}\)), and \(\mathrm{O_2}\) half as fast, matching the four-to-two and one-to-two ratios of the
+equation. In Figure~\ref{fig:kin-conc-time-tangent} the \(\mathrm{O_2}\) curve rises half as steeply as the
+\(\mathrm{N_2O_5}\) curve falls.
+\end{exbox}
+
+\begin{misconception}
+``The rate of disappearance of \(\mathrm{H_2}\) in \(\mathrm{N_2 + 3H_2 \rightarrow 2NH_3}\) equals the rate of
+appearance of \(\mathrm{NH_3}\).'' Three molecules of \(\mathrm{H_2}\) vanish for every two of \(\mathrm{NH_3}\)
+made, so \(-\Delta[\mathrm{H_2}]/\Delta t = \tfrac32\,\Delta[\mathrm{NH_3}]/\Delta t\). Divide each rate by its own
+coefficient before comparing; never equate the raw rates of two species with different coefficients.
+\end{misconception}
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why is a minus sign put in front of \(\Delta[\mathrm{R}]/\Delta t\)? (Because \(\Delta[\mathrm{R}]\) is
+negative as R is used up, and a rate is quoted as a positive number.)
+\item In Table~\ref{tab:kin-n2o5-data}, is the average rate from \(1200\) to \(1800\ \mathrm{s}\) larger or smaller
+than from \(600\) to \(1200\ \mathrm{s}\)? (Smaller: \(0.295/600 = 4.9\times10^{-4}\) against \(7.15\times10^{-4}\ \mathrm{M\,s^{-1}}\).)
+\item What is the slope of the tangent to the \([\mathrm{R}]\) against \(t\) curve once the reaction is complete?
+(Zero: the curve is flat, and the rate is zero.)
+\item For \(\mathrm{2SO_2 + O_2 \rightarrow 2SO_3}\), \(\mathrm{SO_3}\) forms at \(0.040\ \mathrm{M\,s^{-1}}\). How fast is
+\(\mathrm{O_2}\) used? (\(0.020\ \mathrm{M\,s^{-1}}\); the rate of reaction is \(0.020\ \mathrm{M\,s^{-1}}\).)
+\end{enumerate}
+\end{remarkbox}
+
+We can now measure a rate, at any moment, for any species. The fact that the rate falls as the reactant is used
+up suggests that the rate depends on how much reactant is present. The next part makes that dependence exact.
+
+\section{What the Rate Depends On}\label{sec:kin-part-rate-law}
+
+Table~\ref{tab:kin-n2o5-data} showed a reaction slowing as its reactant is used up. That is one factor among
+several that Class~10 listed, and the first job of this part is to see why each of them works. The concentration
+factor is then made exact in the \emph{rate law}, which brings with it the rate constant, the order of a reaction
+and the units of \(k\). Order is easily confused with molecularity, the number of molecules that collide in a single
+step, and the difference leads to the idea of a reaction mechanism with a slow, rate-determining step. The part
+ends with the method of initial rates, the commonest way of finding a rate law from experiment.
+
+\subsection{Factors that affect the rate}\label{sec:kin-factors}
+
+Every factor on the Class~10 list can be traced to one picture, developed fully in
+Section~\ref{sec:kin-part-temperature}: molecules react only when they meet, and only a meeting with enough energy,
+in a suitable orientation, leads to reaction. Anything that makes useful meetings more frequent makes the reaction
+faster.
+
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{The nature of the reactants.} Reactions between oppositely charged ions in solution, such as
+  \(\mathrm{Ag^+ + Cl^- \rightarrow AgCl}\), are over as fast as the solutions can be mixed: no bond has to be
+  broken first. Reactions that must break strong covalent bonds, such as the burning of methane or the rusting of
+  iron, are slower. The more bonds that must be rearranged, the higher the energy barrier tends to be.
+\item \textbf{Concentration} (or the pressure of a gas). More molecules in each litre means more meetings each
+  second, so a faster reaction; that is why the reaction of Table~\ref{tab:kin-n2o5-data} slows as the reactant is
+  used. A splint that glows in air bursts into flame in pure oxygen, with five times the concentration of
+  \(\mathrm{O_2}\).
+\item \textbf{Temperature.} Hotter molecules meet a little more often but, far more important, a much larger
+  fraction of their meetings carry enough energy to react. Milk sours several times faster at \(303\ \mathrm{K}\)
+  than at \(278\ \mathrm{K}\) in a refrigerator. This factor gets its own part of the chapter.
+\item \textbf{Surface area of a solid.} Only the molecules at the surface of a solid can be reached; powdering
+  exposes more of them. A lump of chalk fizzes slowly in acid, the same mass of powder fizzes violently, and fine
+  flour or coal dust suspended in air can explode.
+\item \textbf{A catalyst.} A catalyst opens a different path with a lower energy barrier, without being used up
+  (Section~\ref{sec:kin-part-catalysis}).
+\item \textbf{Light.} Some reactions are started by light, which supplies the energy to break a bond: hydrogen
+  and chlorine mixed in the dark react slowly, but explode in sunlight; photosynthesis and the darkening of silver
+  halides in photography are other examples.
+\end{itemize}
+
+\begin{misconception}
+``A reaction that releases a lot of energy must be fast.'' The energy released, \(\Delta_\mathrm{r}H\), and the
+Gibbs energy change \(\Delta_\mathrm{r}G\) of \chref{ch:thermo} decide whether and how far a reaction can go; they
+say nothing about how fast it goes. Diamond turning into graphite has \(\Delta_\mathrm{r}G^\circ =
+-2.9\ \mathrm{kJ\,mol^{-1}}\) and does not happen at all at room temperature; a mixture of hydrogen and oxygen can
+stand for years. Thermodynamics and kinetics answer different questions.
+\end{misconception}
+
+\subsection{The rate law and the rate constant}\label{sec:kin-rate-law}
+
+How exactly does the rate depend on concentration? The answer cannot be guessed from the equation; it has to be
+measured. Experiment finds that for many reactions the rate is proportional to the concentration of each reactant
+raised to some power. Volume~II used this in \chref{ch:halo} (the Maths toolkit on reading an order from a
+doubling experiment, before Example~\ref{ex:halo-rate-data}); here it is stated in general.
+
+\begin{defbox}{Rate law, rate constant and order}
+For a reaction \(a\mathrm{A} + b\mathrm{B} \rightarrow\) products, the \textbf{rate law} (or rate equation) is
+the experimentally found relation
+\[
+\text{rate} = k[\mathrm{A}]^{x}[\mathrm{B}]^{y}.
+\]
+The constant \(k\) is the \textbf{rate constant} (or specific reaction rate): it is the rate when every
+concentration is \(1\ \mathrm{mol\,L^{-1}}\). It depends on the reaction and the temperature, and on a catalyst if
+one is present, but not on the concentrations. The power \(x\) is the \textbf{order} of the reaction with respect
+to A, \(y\) the order with respect to B, and \(x + y\) the \textbf{overall order}. Orders are found by experiment;
+they may be \(0\), whole numbers or fractions, and they need not equal the coefficients \(a\) and \(b\).
+\end{defbox}
+
+\inwords{The order tells you how sensitive the rate is to each reactant. Order zero: the rate ignores it. Order
+one: double it and the rate doubles. Order two: double it and the rate goes up four times.}
+
+Why should the rate follow powers of the concentrations at all? For a single step in which one A meets one B, the
+number of meetings per second in each litre is proportional to \([\mathrm{A}]\) and to \([\mathrm{B}]\), as
+Volume~I argued (\chref{ch:equilibrium}, Section~\ref{sec:eqm-why-ratio}); a step in which two A must meet goes as
+\([\mathrm{A}]^2\). A real reaction usually runs through several such steps, and the measured powers reflect the
+slowest of them, as Section~\ref{sec:kin-molecularity} shows. That is why the orders must be measured, and why
+they can be fractions. Table~\ref{tab:kin-rate-laws} gives some measured rate laws.
+
+\begin{tablebox}{Some measured rate laws}
+\centering
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.43\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}c@{}}\toprule
+Reaction & Rate law & Overall order \\
+\midrule
+\(\mathrm{2N_2O_5 \rightarrow 4NO_2 + O_2}\) & \(k[\mathrm{N_2O_5}]\) & 1 \\
+\(\mathrm{2NO(g) + O_2(g) \rightarrow 2NO_2(g)}\) & \(k[\mathrm{NO}]^2[\mathrm{O_2}]\) & 3 \\
+\(\mathrm{H_2(g) + I_2(g) \rightarrow 2HI(g)}\) & \(k[\mathrm{H_2}][\mathrm{I_2}]\) & 2 \\
+\(\mathrm{NO_2(g) + CO(g) \rightarrow NO(g) + CO_2(g)}\) (below 500 K) & \(k[\mathrm{NO_2}]^2\) & 2 \\
+\(\mathrm{2H_2O_2 \rightarrow 2H_2O + O_2}\) (catalysed by \(\mathrm{I^-}\)) & \(k[\mathrm{H_2O_2}][\mathrm{I^-}]\) & 2 \\
+\(\mathrm{CHCl_3 + Cl_2 \rightarrow CCl_4 + HCl}\) & \(k[\mathrm{CHCl_3}][\mathrm{Cl_2}]^{1/2}\) & \(\tfrac32\) \\
+\(\mathrm{CH_3CHO(g) \rightarrow CH_4(g) + CO(g)}\) & \(k[\mathrm{CH_3CHO}]^{3/2}\) & \(\tfrac32\) \\
+\(\mathrm{2NH_3(g) \rightarrow N_2(g) + 3H_2(g)}\) (hot platinum, high pressure) & \(k\) & 0 \\
+\(\mathrm{CH_3COOC_2H_5 + H_2O \rightarrow}\) \(\mathrm{CH_3COOH + C_2H_5OH}\) (acid) & \(k[\mathrm{CH_3COOC_2H_5}]\) & 1 (pseudo) \\
+\(\mathrm{CH_3Br + OH^- \rightarrow CH_3OH + Br^-}\) & \(k[\mathrm{CH_3Br}][\mathrm{OH^-}]\) & 2 \\
+\(\mathrm{(CH_3)_3CBr + OH^- \rightarrow (CH_3)_3COH + Br^-}\) & \(k[\mathrm{(CH_3)_3CBr}]\) & 1 \\
+\bottomrule
+\end{tabular}
+\label{tab:kin-rate-laws}
+\end{tablebox}
+
+Read the table against the equations. Only for \(\mathrm{H_2 + I_2}\), \(\mathrm{2NO + O_2}\) and the bromomethane
+substitution do the orders match the coefficients; for \(\mathrm{N_2O_5}\), with coefficient 2, the order is 1; for
+\(\mathrm{NO_2 + CO}\) the CO does not appear at all; and the iodide that catalyses the decomposition of hydrogen
+peroxide appears in the rate law although it is not in the overall equation.
+
+\begin{misconception}
+``The order with respect to each reactant is its coefficient in the balanced equation.'' The equation records
+how many molecules react overall; it says nothing about the steps by which they react. In
+\(\mathrm{2N_2O_5 \rightarrow 4NO_2 + O_2}\) the order is 1, not 2. Orders come from measurements, never from the
+equation (the exception, an elementary step, is the subject of the next subsection).
+\end{misconception}
+
+\begin{exbox}{Reading a rate law}\label{ex:kin-read-rate-law}
+A gas reaction \(\mathrm{A + 2B \rightarrow C}\) has the rate law \(\text{rate} = k[\mathrm{A}][\mathrm{B}]^2\). By
+what factor does the rate change when (a) \([\mathrm{B}]\) is doubled; (b) both concentrations are doubled; (c) the
+volume of the vessel is halved at constant temperature; (d) \([\mathrm{A}]\) is tripled and \([\mathrm{B}]\) is
+halved? (e) What are the orders?
+
+\emph{What we know.} The rate law; each change.
+\emph{What we want.} New rate divided by old rate.
+\emph{Plan.} Write the rate law for the new concentrations and divide by the old one; \(k\) and anything unchanged
+cancel (the doubling toolkit of \chref{ch:halo}).
+
+\emph{Solve.} (a) \((2)^2 = 4\) times. (b) \(2\times2^2 = 8\) times. (c) Halving the volume doubles every
+concentration (the same moles in half the space), so this is case (b): \(8\) times. (d) \(3\times(\tfrac12)^2 =
+\tfrac34\): the rate falls to \(0.75\) of its value. (e) First order in A, second order in B, third order overall.
+
+\emph{Check.} In (c) nothing was added, yet the rate rose eightfold: concentration, not amount, is what the rate
+law contains. In (d) one change raises and the other lowers the rate, and the squared factor wins.
+\end{exbox}
+
+\subsubsection{The units of the rate constant}\label{sec:kin-units-k}
+
+The rate always has the unit \(\mathrm{mol\,L^{-1}\,s^{-1}}\), but the concentrations multiplying \(k\) carry
+different powers of \(\mathrm{mol\,L^{-1}}\) for different orders, so \(k\) must carry whatever unit makes the two
+sides agree. For overall order \(n\),
+\[
+\text{unit of } k = \frac{\mathrm{mol\,L^{-1}\,s^{-1}}}{(\mathrm{mol\,L^{-1}})^{n}} = (\mathrm{mol\,L^{-1}})^{1-n}\,\mathrm{s^{-1}}
+= \mathrm{mol^{1-n}\,L^{n-1}\,s^{-1}}.
+\]
+The rules for powers of units are the Maths toolkit in \chref{ch:equilibrium} (Section~\ref{sec:eqm-units-k}).
+Table~\ref{tab:kin-units-k} applies the formula.
+
+\begin{tablebox}{Units of the rate constant for each overall order}
+\centering
+\begin{tabular}{@{}cll@{}}\toprule
+Order \(n\) & Unit of \(k\) (concentrations in mol L\(^{-1}\)) & With pressures in atm \\
+\midrule
+0 & \(\mathrm{mol\,L^{-1}\,s^{-1}}\) & \(\mathrm{atm\,s^{-1}}\) \\
+\(\tfrac12\) & \(\mathrm{mol^{1/2}\,L^{-1/2}\,s^{-1}}\) & \(\mathrm{atm^{1/2}\,s^{-1}}\) \\
+1 & \(\mathrm{s^{-1}}\) & \(\mathrm{s^{-1}}\) \\
+\(\tfrac32\) & \(\mathrm{mol^{-1/2}\,L^{1/2}\,s^{-1}}\) & \(\mathrm{atm^{-1/2}\,s^{-1}}\) \\
+2 & \(\mathrm{L\,mol^{-1}\,s^{-1}}\) & \(\mathrm{atm^{-1}\,s^{-1}}\) \\
+3 & \(\mathrm{L^{2}\,mol^{-2}\,s^{-1}}\) & \(\mathrm{atm^{-2}\,s^{-1}}\) \\
+\bottomrule
+\end{tabular}
+\label{tab:kin-units-k}
+\end{tablebox}
+
+\inwords{Only for a first-order reaction is \(k\) free of concentration units: it is simply ``per second''. That is
+why a first-order rate constant has the same value whether concentrations are measured in moles per litre, in
+pressure, or by counting molecules.}
+
+\begin{exbox}{The order from the units of \texorpdfstring{$k$}{k}}\label{ex:kin-units-k}
+Identify the overall order of each reaction from its rate constant: (a) \(k = 2.3\times10^{-5}\ \mathrm{L\,mol^{-1}\,s^{-1}}\);
+(b) \(k = 3.1\times10^{-4}\ \mathrm{s^{-1}}\); (c) \(k = 4.0\times10^{-3}\ \mathrm{mol\,L^{-1}\,s^{-1}}\);
+(d) \(k = 0.063\ \mathrm{L^{3/2}\,mol^{-3/2}\,s^{-1}}\).
+
+\emph{What we know.} The unit of \(k\) is \(\mathrm{mol^{1-n}\,L^{n-1}\,s^{-1}}\).
+\emph{What we want.} \(n\) for each.
+\emph{Plan.} Read the power of L (it equals \(n - 1\)); check it against the power of mol (\(1 - n\)).
+
+\emph{Solve.} (a) \(\mathrm{L^1}\): \(n - 1 = 1\), second order. (b) No concentration unit: \(n - 1 = 0\), first order.
+(c) \(\mathrm{L^{-1}}\): \(n - 1 = -1\), zero order. (d) \(\mathrm{L^{3/2}}\): \(n = \tfrac52\), order two and a half.
+
+\emph{Check.} In each case the power of mol is the negative of the power of L, as the formula requires: for (d),
+\(\mathrm{mol^{-3/2}}\) and \(1 - n = -\tfrac32\). Example~\ref{ex:kin-initial-rates-2} meets the rate constant of (d).
+\end{exbox}
+
+\subsection{Molecularity, mechanisms and the rate-determining step}\label{sec:kin-molecularity}
+
+Why are the orders so often different from the coefficients? Because most reactions do not happen in the single
+collision their equation seems to describe. Three molecules of \(\mathrm{H_2}\) and one of \(\mathrm{N_2}\) never
+meet all at once: a collision of four molecules is practically impossible. A balanced equation is a summary of
+the start and finish; the route between them, the \textbf{mechanism}, is a sequence of simple steps.
+
+\begin{defbox}{Elementary reaction and molecularity}
+An \textbf{elementary reaction} is a single step that happens exactly as written, in one encounter, through one
+transition state. Its \textbf{molecularity} is the number of reacting species (molecules, atoms or ions) that come
+together in that step: one (\emph{unimolecular}, a molecule falling apart or rearranging, such as
+\(\mathrm{NH_4NO_2 \rightarrow N_2 + 2H_2O}\)), two (\emph{bimolecular}, a collision, such as
+\(\mathrm{2HI \rightarrow H_2 + I_2}\)) or, rarely, three (\emph{termolecular}). A reaction that goes by more than one
+elementary step is a \textbf{complex reaction}.
+\end{defbox}
+
+Molecularity is a count of molecules in one step, so it is always a small whole number. Four or more particles
+almost never meet at the same instant, so molecularity above three is not found, and even termolecular steps are
+rare. For an elementary step, and only for one, the rate law can be written from the equation: a bimolecular step
+\(\mathrm{A + B \rightarrow}\) products has rate \(k[\mathrm{A}][\mathrm{B}]\), because the number of A--B
+collisions is proportional to both concentrations.
+
+\subsubsection{The rate-determining step}\label{sec:kin-rds}
+
+When a reaction goes in several steps, one of which is much slower than the rest, the slow step sets the pace.
+Think of a queue at a ticket counter followed by a fast walk to the platform: however quickly people walk, they
+reach the train at the rate the counter serves them. The slowest step of a mechanism is the
+\textbf{rate-determining step} (rds), and the rate law of the overall reaction is the rate law of that step,
+written in terms of the species present before it.
+
+Take \(\mathrm{NO_2 + CO \rightarrow NO + CO_2}\) below \(500\ \mathrm{K}\), whose measured rate law is
+\(k[\mathrm{NO_2}]^2\), with no CO in it. The accepted mechanism is
+\[
+\begin{aligned}
+&\text{step 1 (slow):} && \mathrm{NO_2 + NO_2 \longrightarrow NO_3 + NO}\\
+&\text{step 2 (fast):} && \mathrm{NO_3 + CO \longrightarrow NO_2 + CO_2}
+\end{aligned}
+\]
+Add the steps and cancel what appears on both sides (one \(\mathrm{NO_2}\) and the \(\mathrm{NO_3}\)): the overall
+equation is recovered. Step 1 is slow and bimolecular in \(\mathrm{NO_2}\), so the rate is
+\(k_1[\mathrm{NO_2}]^2\). CO reacts only in the fast second step, after the bottleneck, so changing its
+concentration cannot change the rate. \(\mathrm{NO_3}\), made in one step and used in the next, is a
+\textbf{reaction intermediate}: it never appears in the overall equation. The decomposition of hydrogen peroxide
+catalysed by iodide shows the opposite situation: the catalyst is used in the slow step and given back in the fast
+one,
+\[
+\begin{aligned}
+&\text{step 1 (slow):} && \mathrm{H_2O_2 + I^- \longrightarrow H_2O + IO^-}\\
+&\text{step 2 (fast):} && \mathrm{H_2O_2 + IO^- \longrightarrow H_2O + I^- + O_2}
+\end{aligned}
+\]
+so the rate law \(k[\mathrm{H_2O_2}][\mathrm{I^-}]\) contains the catalyst, and \(\mathrm{IO^-}\) is the intermediate.
+Volume~II met the same logic in the substitution reactions of haloalkanes: the S\(_\mathrm{N}\)2 reaction is a single
+bimolecular step, rate \(k[\mathrm{RX}][\mathrm{Nu^-}]\); the S\(_\mathrm{N}\)1 reaction has a slow unimolecular first
+step (ionisation to a carbocation) and so a rate that ignores the nucleophile (\chref{ch:halo},
+Section~\ref{sec:halo-sn1-mechanism}). Figure~\ref{fig:kin-two-step-profile} shows the energy profile of a two-step
+reaction: the step with the higher summit is the slow one.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{kin_two_step_profile}
+\figcaption{fig:kin-two-step-profile}{Energy profile of a two-step reaction such as \(\mathrm{NO_2 + CO}\). Each
+step passes over its own transition state (TS); the intermediate sits in the valley between them. The first
+transition state is the higher, so step 1 has the larger activation energy and is rate-determining. Notice that
+the intermediate, unlike a transition state, has a real (if short) lifetime.}
+\end{figure}
+
+\begin{exbox}{From a mechanism to a rate law}\label{ex:kin-mechanism}
+The reaction \(\mathrm{2NO(g) + Br_2(g) \rightarrow 2NOBr(g)}\) is thought to go by
+\[
+\begin{aligned}
+&\text{step 1 (fast, reversible):} && \mathrm{NO + Br_2 \rightleftharpoons NOBr_2}\\
+&\text{step 2 (slow):} && \mathrm{NOBr_2 + NO \longrightarrow 2NOBr}
+\end{aligned}
+\]
+(a) Show that the steps add up to the overall equation and name the intermediate. (b) Derive the rate law.
+(c) What are the molecularity of step 2 and the overall order?
+
+\emph{What we know.} Step 1 is fast in both directions, so it stays at equilibrium, with constant
+\(K = [\mathrm{NOBr_2}]/([\mathrm{NO}][\mathrm{Br_2}])\) (\chref{ch:equilibrium}). Step 2 is elementary and slow.
+\emph{What we want.} The rate in terms of the reactants NO and \(\mathrm{Br_2}\) only.
+\emph{Plan.} Write the rate of the slow step; replace the intermediate's concentration using the equilibrium of
+step 1.
+
+\emph{Solve.} (a) Adding: \(\mathrm{NO + Br_2 + NOBr_2 + NO \rightarrow NOBr_2 + 2NOBr}\); cancelling
+\(\mathrm{NOBr_2}\) leaves \(\mathrm{2NO + Br_2 \rightarrow 2NOBr}\). \(\mathrm{NOBr_2}\) is the intermediate.
+(b) Rate \(= k_2[\mathrm{NOBr_2}][\mathrm{NO}]\). From step 1, \([\mathrm{NOBr_2}] = K[\mathrm{NO}][\mathrm{Br_2}]\), so
+\[
+\text{rate} = k_2K[\mathrm{NO}]^2[\mathrm{Br_2}] = k[\mathrm{NO}]^2[\mathrm{Br_2}], \qquad k = k_2K.
+\]
+(c) Step 2 is bimolecular; the overall order is \(2 + 1 = 3\).
+
+\emph{Check.} The rate law contains only species in the overall equation, as a measured rate law must, and it
+agrees with experiment. A third-order rate law does not mean a three-body collision: here it arises from two
+bimolecular steps. Agreement with the rate law supports a mechanism but cannot prove it, since another mechanism
+might give the same law.
+\end{exbox}
+
+\begin{tablebox}{Order and molecularity compared}
+\centering
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.47\linewidth}>{\raggedright\arraybackslash}p{0.47\linewidth}@{}}\toprule
+Order & Molecularity \\
+\midrule
+sum of the powers in the measured rate law & number of species colliding in one elementary step \\
+found by experiment & a feature of a proposed mechanism \\
+may be 0, a fraction, or (rarely) negative & always a whole number, 1, 2 or (rarely) 3 \\
+defined for the overall reaction & defined only for an elementary step \\
+for a complex reaction, set by the slow step and any equilibrium before it & meaningless for the overall equation of a complex reaction \\
+\bottomrule
+\end{tabular}
+\label{tab:kin-order-molecularity}
+\end{tablebox}
+
+\begin{misconception}
+``The molecularity of \(\mathrm{2N_2O_5 \rightarrow 4NO_2 + O_2}\) is two'', or ``a zero-order reaction has
+molecularity zero''. Molecularity belongs only to an elementary step; an overall equation of a complex reaction
+has an order but no molecularity, and no step can involve zero molecules. Only for an elementary reaction do order
+and molecularity coincide.
+\end{misconception}
+
+\subsection{Pseudo-first-order reactions}\label{sec:kin-pseudo-first-order}
+
+Some reactions behave as if they were first order when they are not. Why? Consider the hydrolysis of ethyl ethanoate
+in dilute acid,
+\[
+\mathrm{CH_3COOC_2H_5 + H_2O \xrightarrow{H^+} CH_3COOH + C_2H_5OH}.
+\]
+The true rate law is \(k'[\mathrm{CH_3COOC_2H_5}][\mathrm{H_2O}]\), second order. But the water is also the
+solvent. One litre of water holds \(1000/18.02 = 55.5\ \mathrm{mol}\); if the ester is \(0.10\ \mathrm{M}\), the
+water used up by complete hydrolysis is \(0.10\ \mathrm{mol}\), only \(0.18\%\) of what is there. The water
+concentration is effectively constant, so it can be folded into the constant:
+\[
+\text{rate} = \underbrace{k'[\mathrm{H_2O}]}_{k}\,[\mathrm{CH_3COOC_2H_5}] = k[\mathrm{CH_3COOC_2H_5}].
+\]
+A reaction whose order is lowered in this way, because one reactant is present in large excess, is called
+\textbf{pseudo-first-order} (pseudo, ``false''). The second standard example is the \emph{inversion of cane sugar},
+which Volume~II met as the making of invert sugar (\chref{ch:biomolecules}, Example~\ref{ex:bio-invert-sugar}):
+\[
+\mathrm{\underset{sucrose}{C_{12}H_{22}O_{11}} + H_2O \xrightarrow{H^+} \underset{glucose}{C_6H_{12}O_6} + \underset{fructose}{C_6H_{12}O_6}},
+\qquad \text{rate} = k[\mathrm{C_{12}H_{22}O_{11}}].
+\]
+The acid is a catalyst, regenerated at the end, so its concentration is constant too and is likewise hidden in
+\(k\). The same device is used deliberately in the laboratory: to find the order in A of a reaction
+\(\mathrm{A + B}\), make B a hundred times more concentrated than A, so that only A's concentration changes.
+
+\begin{exbox}{How constant is the water?}\label{ex:kin-pseudo}
+\(0.50\ \mathrm{mol}\) of ethyl ethanoate is hydrolysed in \(1.00\ \mathrm{L}\) of dilute acid (treat the solution as
+\(55.5\ \mathrm{M}\) water). The pseudo-first-order rate constant is \(k = 4.5\times10^{-5}\ \mathrm{s^{-1}}\).
+(a) By what percentage does \([\mathrm{H_2O}]\) fall during complete hydrolysis? (b) Find the true second-order
+constant \(k'\).
+
+\emph{What we know.} \(k = k'[\mathrm{H_2O}]\); one water per ester.
+\emph{What we want.} The fractional change in \([\mathrm{H_2O}]\); \(k'\).
+\emph{Plan.} Moles of water used \(=\) moles of ester; divide \(k\) by \([\mathrm{H_2O}]\).
+
+\emph{Solve.} (a) \(0.50/55.5 = 0.0090\), a fall of \(0.90\%\): from \(55.5\) to \(55.0\ \mathrm{M}\).
+(b) \(k' = 4.5\times10^{-5}/55.5 = 8.1\times10^{-7}\ \mathrm{L\,mol^{-1}\,s^{-1}}\).
+
+\emph{Check.} Even a fairly concentrated ester changes the water by less than one per cent, while the ester
+itself falls from \(0.50\ \mathrm{M}\) to zero; treating \([\mathrm{H_2O}]\) as constant is an excellent
+approximation. The unit of \(k'\) is that of a second-order constant.
+\end{exbox}
+
+\begin{misconception}
+``Pseudo-first-order means that water does not take part.'' Water is a reactant: it appears in the equation and in
+the true rate law, and every ester molecule consumes one water molecule. It drops out of the \emph{observed} rate
+law only because its concentration hardly changes. In a mixed solvent with little water the reaction shows its
+true second order.
+\end{misconception}
+
+\subsection{Finding the rate law: the method of initial rates}\label{sec:kin-initial-rates}
+
+How are the orders found? The cleanest way is to measure the rate at the very start of the reaction, the
+\textbf{initial rate}, in a series of experiments that differ in one starting concentration at a time. At the
+start nothing has yet been used up, so the concentrations are exactly the ones put in, and no product is present to
+interfere (some products slow a reaction, or react backwards). Comparing two experiments in which only
+\([\mathrm{A}]\) differs, every other factor in the rate law cancels.
+
+\begin{methodbox}{Maths toolkit: an order from a ratio of rates}
+If only \([\mathrm{A}]\) changes between experiments 1 and 2,
+\[
+\frac{r_2}{r_1} = \left(\frac{[\mathrm{A}]_2}{[\mathrm{A}]_1}\right)^{x}.
+\]
+When the ratios are simple, recognise the power: concentration doubled and rate \(\times4\) gives \(x = 2\);
+concentration tripled and rate \(\times3\) gives \(x = 1\); concentration quadrupled and rate \(\times2\) gives
+\(x = \tfrac12\); rate unchanged gives \(x = 0\). When they are not simple, take logarithms of both sides (the rule
+\(\log a^x = x\log a\), \chref{ch:equilibrium}, Section~\ref{sec:eqm-ph-scale}):
+\[
+x = \frac{\log(r_2/r_1)}{\log([\mathrm{A}]_2/[\mathrm{A}]_1)}.
+\]
+For example, concentration \(\times1.5\) and rate \(\times2.25\): \(x = \log 2.25/\log 1.5 = 0.352/0.176 = 2\).
+\end{methodbox}
+
+\begin{exbox}{Initial rates for \texorpdfstring{$\mathrm{2NO + O_2}$}{2NO + O2}}\label{ex:kin-initial-rates-1}
+The initial rate of \(\mathrm{2NO(g) + O_2(g) \rightarrow 2NO_2(g)}\) was measured at a fixed temperature
+(illustrative values):
+
+\begin{center}
+\begin{tabular}{@{}cccc@{}}\toprule
+Experiment & \([\mathrm{NO}]_0\) / M & \([\mathrm{O_2}]_0\) / M & initial rate / \(\mathrm{M\,s^{-1}}\) \\
+\midrule
+1 & 0.020 & 0.010 & \(2.8\times10^{-5}\) \\
+2 & 0.040 & 0.010 & \(1.12\times10^{-4}\) \\
+3 & 0.020 & 0.020 & \(5.6\times10^{-5}\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+Find the rate law, the rate constant with its unit, and the initial rate when \([\mathrm{NO}]_0 = 0.060\ \mathrm{M}\)
+and \([\mathrm{O_2}]_0 = 0.030\ \mathrm{M}\).
+
+\emph{What we know.} Three experiments; each pair differs in one concentration.
+\emph{What we want.} \(x\) and \(y\) in \(\text{rate} = k[\mathrm{NO}]^x[\mathrm{O_2}]^y\); then \(k\).
+\emph{Plan.} Experiments 1 and 2 give \(x\); 1 and 3 give \(y\); any one experiment then gives \(k\).
+
+\emph{Solve.} 1 \(\to\) 2: \([\mathrm{NO}]\) doubled, rate \(\times(1.12\times10^{-4}/2.8\times10^{-5}) = \times4 = 2^2\),
+so \(x = 2\). 1 \(\to\) 3: \([\mathrm{O_2}]\) doubled, rate \(\times2\), so \(y = 1\). Rate \(= k[\mathrm{NO}]^2[\mathrm{O_2}]\).
+From experiment 1, \(k = 2.8\times10^{-5}/[(0.020)^2(0.010)] = 2.8\times10^{-5}/4.0\times10^{-6} =
+7.0\ \mathrm{L^2\,mol^{-2}\,s^{-1}}\). New rate \(= 7.0\times(0.060)^2\times0.030 = 7.6\times10^{-4}\ \mathrm{M\,s^{-1}}\).
+
+\emph{Check.} Experiment 3 gives the same \(k\): \(5.6\times10^{-5}/[(0.020)^2(0.020)] = 7.0\). The unit fits a
+third-order reaction (Table~\ref{tab:kin-units-k}). Here the orders happen to match the coefficients, but only the
+experiment could tell us so.
+\end{exbox}
+
+\begin{exbox}{Three reactants, a fractional order}\label{ex:kin-initial-rates-2}
+For a reaction \(\mathrm{A + B + C \rightarrow}\) products the following initial rates were found (illustrative
+values). Find the rate law and \(k\).
+
+\begin{center}
+\begin{tabular}{@{}ccccc@{}}\toprule
+Experiment & \([\mathrm{A}]_0\) / M & \([\mathrm{B}]_0\) / M & \([\mathrm{C}]_0\) / M & initial rate / \(\mathrm{M\,s^{-1}}\) \\
+\midrule
+1 & 0.10 & 0.10 & 0.10 & \(2.0\times10^{-4}\) \\
+2 & 0.30 & 0.10 & 0.10 & \(1.8\times10^{-3}\) \\
+3 & 0.10 & 0.25 & 0.10 & \(2.0\times10^{-4}\) \\
+4 & 0.10 & 0.10 & 0.40 & \(4.0\times10^{-4}\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{What we know.} Each of experiments 2, 3 and 4 differs from experiment 1 in one concentration only.
+\emph{What we want.} The three orders and \(k\).
+\emph{Plan.} Compare each with experiment 1, using the toolkit above.
+
+\emph{Solve.} A: \(\times3\) gives rate \(\times9 = 3^2\), order 2. B: \(\times2.5\) leaves the rate unchanged, order 0.
+C: \(\times4\) gives rate \(\times2 = 4^{1/2}\), order \(\tfrac12\). Rate \(= k[\mathrm{A}]^2[\mathrm{C}]^{1/2}\), overall order
+\(\tfrac52\). From experiment 1, \(k = 2.0\times10^{-4}/[(0.10)^2(0.10)^{1/2}] = 2.0\times10^{-4}/(0.010\times0.316) =
+0.063\ \mathrm{L^{3/2}\,mol^{-3/2}\,s^{-1}}\).
+
+\emph{Check.} With logarithms, the C order is \(\log2/\log4 = 0.301/0.602 = 0.5\). The unit is that of order
+\(\tfrac52\) (Example~\ref{ex:kin-units-k}(d)). B is a reactant but is zero order: it must react after the
+rate-determining step.
+\end{exbox}
+
+\begin{misconception}
+``If B is zero order, B does not react.'' A zero order means only that the rate does not depend on how much B there
+is; B may well be consumed, in a fast step after the slow one, as CO is in the \(\mathrm{NO_2 + CO}\) reaction. A
+zero order is not a zero rate either: a zero-order reaction goes at a steady, non-zero rate \(k\).
+\end{misconception}
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item The rate law of \(\mathrm{2A + B \rightarrow C}\) is \(k[\mathrm{A}][\mathrm{B}]\). What happens to the rate when
+\([\mathrm{A}]\) is doubled? (It doubles; the coefficient 2 is irrelevant.)
+\item What is the unit of \(k\) for a second-order reaction with pressures in bar? (\(\mathrm{bar^{-1}\,s^{-1}}\).)
+\item Can a reaction have order \(\tfrac32\)? Can a step have molecularity \(\tfrac32\)? (Yes; no.)
+\item Why is the acid hydrolysis of an ester first order in practice? (Water is in such excess that its
+concentration is constant; the acid is a catalyst.)
+\item In a rate study, doubling \([\mathrm{X}]\) multiplies the initial rate by \(2.83\). What is the order in X?
+(\(\log2.83/\log2 = 1.5\).)
+\end{enumerate}
+\end{remarkbox}
+
+The rate law tells us how fast a reaction goes at given concentrations. As the reaction runs those concentrations
+change, so the rate changes too. The next part adds up the changes to find how much reactant is left after any
+time, and turns that into a second, very practical way of finding the order.
+
+\section{Concentration and Time: the Integrated Rate Laws}\label{sec:kin-part-integrated}
+
+The rate law answers ``how fast, at these concentrations?''. The questions people actually ask are different: how
+much drug is left in the blood after six hours? how long until 99\% of a pollutant has gone? how old is this piece
+of charcoal? Each needs the concentration as a function of time, which means adding up the rate over many small
+intervals, during which the concentration, and so the rate, keeps changing. That adding-up is what calculus calls
+integration, and its results are the \textbf{integrated rate laws}. This part finds them for zero-order and
+first-order reactions without calculus, defines the half-life, turns each law into a straight-line graph that
+reveals the order, and then applies the first-order law to radioactive decay and to gas reactions followed by
+their pressure.
+
+\subsection{Zero-order reactions}\label{sec:kin-zero-order}
+
+Start with the simplest case, a reaction whose rate does not depend on the concentration at all. Why would that ever
+happen? Think of the decomposition of ammonia on a hot platinum (or tungsten) wire at high pressure,
+\(\mathrm{2NH_3(g) \rightarrow N_2(g) + 3H_2(g)}\). The reaction happens only on the metal surface, and at high
+pressure every site on the surface is already occupied by an ammonia molecule. Adding more gas cannot make the
+surface any fuller, so the rate is fixed by the number of sites, not by the pressure, until the gas becomes so thin
+that sites start to stand empty. The same happens in an enzyme saturated with substrate
+(Section~\ref{sec:kin-enzymes}) and in a reaction driven by light, whose rate is set by the intensity of the lamp.
+
+\begin{derivbox}{The zero-order integrated rate law, without calculus}
+For \(\mathrm{R \rightarrow P}\) with rate \(= k[\mathrm{R}]^0 = k\), the concentration falls by the same amount
+\(k\) in every second. This is uniform change, like a car at constant speed:
+\[
+\text{fall in } [\mathrm{R}] \text{ after time } t = k\times t, \qquad\text{so}\qquad [\mathrm{R}] = [\mathrm{R}]_0 - kt .
+\]
+On a graph of \([\mathrm{R}]\) against \(t\) this is a straight line of slope \(-k\) and intercept \([\mathrm{R}]_0\).
+The half-life \(t_{1/2}\), the time for the concentration to fall to half its starting value, follows by putting
+\([\mathrm{R}] = \tfrac12[\mathrm{R}]_0\):
+\[
+\tfrac12[\mathrm{R}]_0 = [\mathrm{R}]_0 - kt_{1/2} \qquad\Rightarrow\qquad t_{1/2} = \frac{[\mathrm{R}]_0}{2k}.
+\]
+\end{derivbox}
+
+\inwords{A zero-order reaction marches down at a steady pace, like sand running through an hourglass, and stops
+abruptly when the reactant is gone, at \(t = [\mathrm{R}]_0/k\). Its half-life is longer the more you start with,
+because there is more to get through at the same speed.}
+
+\begin{exbox}{Ammonia on a hot wire}\label{ex:kin-zero-order}
+The decomposition of ammonia on hot tungsten is zero order, with \(k = 2.5\times10^{-4}\ \mathrm{mol\,L^{-1}\,s^{-1}}\)
+(for the rate of disappearance of \(\mathrm{NH_3}\)). The starting concentration is \(0.040\ \mathrm{M}\). Find (a) the
+concentration after \(60\ \mathrm{s}\); (b) the time for it to fall to \(0.010\ \mathrm{M}\); (c) the half-life; (d) the
+rate of formation of \(\mathrm{H_2}\).
+
+\emph{What we know.} \([\mathrm{NH_3}] = [\mathrm{NH_3}]_0 - kt\), \(k = 2.5\times10^{-4}\ \mathrm{M\,s^{-1}}\),
+\([\mathrm{NH_3}]_0 = 0.040\ \mathrm{M}\); \(\mathrm{2NH_3 \rightarrow N_2 + 3H_2}\).
+\emph{What we want.} A concentration, two times and a rate.
+\emph{Plan.} Substitute into the straight-line law and the half-life formula; use the coefficients for (d).
+
+\emph{Solve.} (a) \(0.040 - 2.5\times10^{-4}\times60 = 0.040 - 0.015 = 0.025\ \mathrm{M}\).
+(b) \(t = (0.040 - 0.010)/2.5\times10^{-4} = 120\ \mathrm{s}\).
+(c) \(t_{1/2} = 0.040/(2\times2.5\times10^{-4}) = 80\ \mathrm{s}\).
+(d) \(\mathrm{H_2}\) forms \(\tfrac32\) times as fast as \(\mathrm{NH_3}\) disappears: \(3.75\times10^{-4} \approx
+3.8\times10^{-4}\ \mathrm{M\,s^{-1}}\).
+
+\emph{Check.} The next \(80\ \mathrm{s}\) after the half-life would take the concentration from \(0.020\) to zero: the
+second ``half-life'' finishes the reaction, which is the mark of zero order. The rate in (d) is constant, as for any
+zero-order reaction.
+\end{exbox}
+
+A zero order never lasts for ever. As the reactant runs out, the surface (or the enzyme) is no longer saturated and
+the rate begins to depend on the concentration; the straight line bends over into a curve near the end. Zero order
+is a description of a reaction under particular conditions, not a fixed property of the reaction.
+
+\subsection{First-order reactions}\label{sec:kin-first-order}
+
+Most of the reactions in this chapter are first order: the decomposition of \(\mathrm{N_2O_5}\), the hydrolysis of
+esters and sucrose (pseudo-first-order), the S\(_\mathrm{N}\)1 reactions of Volume~II, every radioactive decay. Here
+the rate falls as the reactant is used, so the concentration does not fall by equal amounts in equal times, and a
+straight line will not do. What does it fall by?
+
+\subsubsection{Equal times, equal fractions}
+
+Rate \(= k[\mathrm{R}]\) says that in a short interval \(\Delta t\) the concentration falls by
+\(k[\mathrm{R}]\Delta t\), so the \emph{fraction} of the reactant used in that interval is
+\[
+\frac{\text{fall}}{[\mathrm{R}]} = \frac{k[\mathrm{R}]\Delta t}{[\mathrm{R}]} = k\,\Delta t,
+\]
+the same whatever the concentration. In every short interval the same fraction of what is left reacts. With
+\(k = 0.10\ \mathrm{min^{-1}}\) and steps of \(0.01\ \mathrm{min}\), each step removes \(0.1\%\) of what remains, at
+the start and at the end alike. This one observation contains the whole first-order law.
+
+\begin{derivbox}{The first-order integrated rate law, without calculus}
+\stepn{1} \textbf{Short steps.} Divide the time \(t\) into \(N\) equal steps of length \(\Delta t = t/N\). In each,
+the concentration is multiplied by \((1 - k\Delta t)\), as just shown. After \(N\) steps
+\[
+[\mathrm{R}] = [\mathrm{R}]_0\left(1 - \frac{kt}{N}\right)^{N}.
+\]
+\stepn{2} \textbf{Shrink the steps.} The steps must be short for the rate to be nearly constant within each, so let
+\(N\) grow. The bracket raised to the power \(N\) settles down to a fixed number, which a calculator shows for
+\(kt = 1\): \(N = 10\) gives \(0.9^{10} = 0.349\); \(N = 100\) gives \(0.366\); \(N = 1000\) gives \(0.3677\); \(N =
+10\,000\) gives \(0.3679\). The limit is \(e^{-1} = 0.3679\), and for any \(kt\) the limit is \(e^{-kt}\) (stated
+without proof, because showing it in general needs calculus; Example~\ref{ex:kin-small-steps} checks it for another
+value). Hence
+\[
+[\mathrm{R}] = [\mathrm{R}]_0\,e^{-kt}.
+\]
+\stepn{3} \textbf{The logarithmic form.} Take natural logarithms of both sides (\(\ln e^{y} = y\) and \(\ln(ab) =
+\ln a + \ln b\), \chref{ch:equilibrium}, Section~\ref{sec:eqm-ln}):
+\[
+\ln[\mathrm{R}] = \ln[\mathrm{R}]_0 - kt, \qquad\text{or}\qquad k = \frac{1}{t}\ln\frac{[\mathrm{R}]_0}{[\mathrm{R}]} = \frac{2.303}{t}\log\frac{[\mathrm{R}]_0}{[\mathrm{R}]}.
+\]
+\stepn{4} \textbf{A second route.} The same result comes from adding up the small fractional changes:
+\(\Delta[\mathrm{R}]/[\mathrm{R}] = -k\Delta t\) in each step, and the sum of the steps \(\Delta[\mathrm{R}]/[\mathrm{R}]\)
+from \([\mathrm{R}]_0\) to \([\mathrm{R}]\) is \(\ln([\mathrm{R}]/[\mathrm{R}]_0)\), exactly as the sum of
+\(\Delta T/T\) was \(\ln(T_2/T_1)\) in the Maths toolkit on adding up many small steps in \chref{ch:thermo}
+(Section~\ref{sec:thermo-entropy-qrev}). The sum of the steps \(-k\Delta t\) is \(-kt\). So
+\(\ln([\mathrm{R}]/[\mathrm{R}]_0) = -kt\), as before.
+\end{derivbox}
+
+\begin{keybox}{Integrated rate law of a first-order reaction}
+\[
+[\mathrm{R}] = [\mathrm{R}]_0\,e^{-kt}, \qquad \ln\frac{[\mathrm{R}]_0}{[\mathrm{R}]} = kt, \qquad
+k = \frac{2.303}{t}\log\frac{[\mathrm{R}]_0}{[\mathrm{R}]}.
+\]
+Only the \emph{ratio} \([\mathrm{R}]_0/[\mathrm{R}]\) appears, so any quantity proportional to the concentration
+(a pressure, an absorbance, a count rate, a titre) can be used in its place.
+\end{keybox}
+
+\inwords{A first-order reactant decays by the same fraction in every equal interval of time, like money losing a
+fixed percentage of its value each year. The concentration never quite reaches zero; it just keeps shrinking by the
+same factor.}
+
+\begin{exbox}{Checking the law by brute force}\label{ex:kin-small-steps}
+A first-order reaction has \(k = 0.10\ \mathrm{min^{-1}}\) and \([\mathrm{R}]_0 = 1.00\ \mathrm{M}\). Estimate
+\([\mathrm{R}]\) after \(20\ \mathrm{min}\) by multiplying out short steps, and compare with \([\mathrm{R}]_0e^{-kt}\).
+
+\emph{What we know.} Each step of length \(\Delta t\) multiplies \([\mathrm{R}]\) by \(1 - k\Delta t\); \(kt = 2.0\).
+\emph{What we want.} \([\mathrm{R}]\) at \(20\ \mathrm{min}\), two ways.
+\emph{Plan.} Steps of \(1\ \mathrm{min}\) (\(N = 20\)), of \(0.1\ \mathrm{min}\) (\(N = 200\)) and of
+\(0.01\ \mathrm{min}\) (\(N = 2000\)); then \(e^{-2.0}\).
+
+\emph{Solve.} \(N = 20\): \(0.90^{20} = 0.122\ \mathrm{M}\). \(N = 200\): \(0.990^{200} = 0.134\ \mathrm{M}\).
+\(N = 2000\): \(0.9990^{2000} = 0.1352\ \mathrm{M}\). Formula: \(1.00\times e^{-2.0} = 0.1353\ \mathrm{M}\).
+
+\emph{Check.} The step-by-step estimate creeps up towards the formula as the steps shrink (the coarse steps
+overestimate how much reacts, because they use the high rate at the start of each step for the whole step). With
+2000 steps the two agree to three figures: the integrated law is simply the limit of honest arithmetic.
+\end{exbox}
+
+\begin{exbox}{The rate constant from the \texorpdfstring{$\mathrm{N_2O_5}$}{N2O5} data}\label{ex:kin-first-order-k}
+Show that the data of Table~\ref{tab:kin-n2o5-data} fit a first-order law, find \(k\), and find how long it takes for
+\(90\%\) and for \(99\%\) of the \(\mathrm{N_2O_5}\) to decompose.
+
+\emph{What we know.} \([\mathrm{R}]_0 = 2.000\ \mathrm{M}\); \([\mathrm{R}] = 0.950\ \mathrm{M}\) at \(1200\ \mathrm{s}\) and
+\(0.215\ \mathrm{M}\) at \(3600\ \mathrm{s}\).
+\emph{What we want.} \(k\) from two different times (equal values confirm first order), then two times.
+\emph{Plan.} \(k = (2.303/t)\log([\mathrm{R}]_0/[\mathrm{R}])\); for \(90\%\) decomposed, \([\mathrm{R}]_0/[\mathrm{R}] = 10\);
+for \(99\%\), \(100\).
+
+\emph{Solve.} At \(1200\ \mathrm{s}\): \(k = (2.303/1200)\log(2.000/0.950) = (2.303/1200)(0.3233) = 6.20\times10^{-4}\ \mathrm{s^{-1}}\).
+At \(3600\ \mathrm{s}\): \(k = (2.303/3600)\log(9.302) = (2.303/3600)(0.9686) = 6.20\times10^{-4}\ \mathrm{s^{-1}}\). Then
+\(t_{90\%} = 2.303\log10/k = 2.303/6.20\times10^{-4} = 3.71\times10^{3}\ \mathrm{s}\) (about an hour) and
+\(t_{99\%} = 2.303\times2/k = 7.43\times10^{3}\ \mathrm{s}\).
+
+\emph{Check.} The same \(k\) from two widely separated times is the test of first order. \(t_{99\%}\) is exactly twice
+\(t_{90\%}\): each further factor of ten costs the same time, a property of the logarithm.
+\end{exbox}
+
+\begin{misconception}
+``Mixing \(\ln\) and \(\log\) does not matter.'' It matters by a factor of \(2.303\). Either write
+\(k = (1/t)\ln([\mathrm{R}]_0/[\mathrm{R}])\) or \(k = (2.303/t)\log([\mathrm{R}]_0/[\mathrm{R}])\); never
+\((1/t)\log\) or \((2.303/t)\ln\). A quick check: with \([\mathrm{R}]_0/[\mathrm{R}] = 2\), both forms must give
+\(kt = 0.693\).
+\end{misconception}
+
+\subsection{Half-life}\label{sec:kin-half-life}
+
+The ``equal times, equal fractions'' property has a striking consequence. The time to lose half of whatever is
+present, the \textbf{half-life}, must be the same at every stage of a first-order reaction: from \(1.00\) to
+\(0.50\ \mathrm{M}\), from \(0.50\) to \(0.25\ \mathrm{M}\), or from \(0.010\) to \(0.005\ \mathrm{M}\). Putting
+\([\mathrm{R}]_0/[\mathrm{R}] = 2\) into the integrated law gives its value.
+
+\begin{keybox}{Half-lives of zero- and first-order reactions}
+\[
+\text{first order:}\quad t_{1/2} = \frac{\ln 2}{k} = \frac{0.693}{k}\ \ (\text{independent of }[\mathrm{R}]_0);
+\qquad
+\text{zero order:}\quad t_{1/2} = \frac{[\mathrm{R}]_0}{2k}.
+\]
+After \(n\) half-lives of a first-order reaction the fraction left is \((\tfrac12)^n\).
+\end{keybox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{kin_half_life}
+\figcaption{fig:kin-half-life}{A first-order reaction (blue) halves its concentration in every half-life: after one,
+two, three and four half-lives the fraction left is \(\tfrac12\), \(\tfrac14\), \(\tfrac18\), \(\tfrac1{16}\), and it
+never reaches zero. A zero-order reaction (red) with the same first half-life falls in a straight line and is
+finished after two. Notice that the first-order curve falls fastest at the start, when there is most reactant.}
+\end{figure}
+
+Figure~\ref{fig:kin-half-life} shows the repeated halving. Seven half-lives leave \(1/128\), under \(1\%\); ten leave
+\(1/1024\), about \(0.1\%\). A useful rule of thumb, which the example below checks, is that a first-order reaction is
+practically complete (99.9\%) after ten half-lives.
+
+\begin{exbox}{Half-lives and fractions}\label{ex:kin-half-life}
+(a) A first-order reaction has \(t_{1/2} = 30.0\ \mathrm{min}\). Find \(k\), the fraction left after \(2.00\ \mathrm{h}\),
+and the time for \(99.9\%\) completion. (b) Another first-order reaction is \(20.0\%\) complete in \(10.0\ \mathrm{min}\).
+How long does it take to be \(75.0\%\) complete?
+
+\emph{What we know.} \(t_{1/2} = 0.693/k\); \(k = (1/t)\ln([\mathrm{R}]_0/[\mathrm{R}])\).
+\emph{What we want.} (a) \(k\), a fraction, a time; (b) a time.
+\emph{Plan.} (a) Count half-lives where the time is a whole number of them; use the logarithm otherwise.
+(b) Find \(k\) from the \(20\%\) data (\([\mathrm{R}]_0/[\mathrm{R}] = 1/0.800\)), then note that \(75\%\) complete is two
+half-lives.
+
+\emph{Solve.} (a) \(k = 0.693/30.0 = 0.0231\ \mathrm{min^{-1}}\). Two hours is \(120/30.0 = 4\) half-lives, so the
+fraction left is \((\tfrac12)^4 = \tfrac1{16} = 0.0625\). For \(99.9\%\), \([\mathrm{R}]_0/[\mathrm{R}] = 1000\):
+\(t = \ln1000/k = 6.908/0.0231 = 299\ \mathrm{min}\), or \(9.97\) half-lives.
+(b) \(k = \ln(1/0.800)/10.0 = 0.2231/10.0 = 0.02231\ \mathrm{min^{-1}}\). \(75\%\) complete leaves \(\tfrac14\), two
+half-lives: \(t = 2\times0.693/0.02231 = 62.1\ \mathrm{min}\).
+
+\emph{Check.} (a) confirms the ten-half-life rule (\(9.97\)). In (b), \(20\%\) in the first \(10\ \mathrm{min}\) but
+\(75\%\) only after \(62\ \mathrm{min}\), not \(37.5\ \mathrm{min}\) as a steady rate would give: the reaction slows as it
+goes.
+\end{exbox}
+
+\begin{misconception}
+``After two half-lives the reaction is over.'' Two half-lives leave a quarter of a first-order reactant, not none:
+the second half-life removes half of what is \emph{left}, not the second half of what was there. Only a zero-order
+reaction finishes in two half-lives (Figure~\ref{fig:kin-half-life}).
+\end{misconception}
+
+\begin{beyondbox}{Second-order reactions and the general half-life}
+For a reaction \(\mathrm{2R \rightarrow P}\) (or \(\mathrm{A + B}\) with equal concentrations) with rate \(k[\mathrm{R}]^2\),
+the integrated law (stated without proof, because it needs calculus) is \(1/[\mathrm{R}] = 1/[\mathrm{R}]_0 + kt\): a plot of
+\(1/[\mathrm{R}]\) against \(t\) is a straight line of slope \(k\), and \(t_{1/2} = 1/(k[\mathrm{R}]_0)\). Comparing the three
+cases, \(t_{1/2} \propto [\mathrm{R}]_0^{\,1-n}\) for order \(n\): doubling the starting concentration doubles the half-life
+of a zero-order reaction, leaves that of a first-order reaction unchanged, and halves that of a second-order one. That
+gives the \emph{half-life method} of finding an order, used in Section~\ref{sec:kin-graph-method}. JEE Advanced
+occasionally uses the second-order law; NCERT and NEET do not.
+\end{beyondbox}
+
+\subsection{Straight-line plots and finding the order from one run}\label{sec:kin-graph-method}
+
+Section~\ref{sec:kin-initial-rates} found orders from many experiments, each giving one initial rate. A single run,
+followed from start to finish, holds the same information if we know what shape to expect. Each integrated rate law
+can be rearranged to a straight line \(y = mx + c\):
+\[
+\text{zero order: } [\mathrm{R}] = -kt + [\mathrm{R}]_0; \qquad
+\text{first order: } \ln[\mathrm{R}] = -kt + \ln[\mathrm{R}]_0, \quad\text{or}\quad \log\frac{[\mathrm{R}]_0}{[\mathrm{R}]} = \frac{k}{2.303}\,t .
+\]
+So plot the data three ways, against time: \([\mathrm{R}]\), \(\ln[\mathrm{R}]\) (or \(\log[\mathrm{R}]\)) and, if
+neither is straight, \(1/[\mathrm{R}]\). Whichever plot is straight reveals the order, and its slope gives \(k\)
+(Figure~\ref{fig:kin-straight-lines}). Table~\ref{tab:kin-zero-first-summary} collects the results.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{kin_straight_lines}
+\figcaption{fig:kin-straight-lines}{The straight-line test for order. (a) A zero-order reaction (ammonia on hot
+tungsten, Example~\ref{ex:kin-zero-order}): \([\mathrm{R}]\) against \(t\) is straight, with slope \(-k\). (b) A
+first-order reaction (\(\mathrm{N_2O_5}\), Table~\ref{tab:kin-n2o5-data}): \(\ln[\mathrm{R}]\) against \(t\) is straight,
+with slope \(-k = -6.2\times10^{-4}\ \mathrm{s^{-1}}\) and intercept \(\ln[\mathrm{R}]_0 = \ln2.000\). Notice that a
+concentration below \(1\ \mathrm{M}\) has a negative logarithm.}
+\end{figure}
+
+\begin{tablebox}{Zero-order and first-order reactions compared}
+\centering
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}>{\raggedright\arraybackslash}p{0.4\linewidth}@{}}\toprule
+ & Zero order & First order \\
+\midrule
+rate law & rate \(= k\) & rate \(= k[\mathrm{R}]\) \\
+integrated law & \([\mathrm{R}] = [\mathrm{R}]_0 - kt\) & \([\mathrm{R}] = [\mathrm{R}]_0e^{-kt}\); \(\ln([\mathrm{R}]_0/[\mathrm{R}]) = kt\) \\
+straight-line plot & \([\mathrm{R}]\) against \(t\), slope \(-k\) & \(\ln[\mathrm{R}]\) against \(t\), slope \(-k\) (\(\log[\mathrm{R}]\) against \(t\), slope \(-k/2.303\)) \\
+half-life & \([\mathrm{R}]_0/2k\), proportional to \([\mathrm{R}]_0\) & \(0.693/k\), independent of \([\mathrm{R}]_0\) \\
+unit of \(k\) & \(\mathrm{mol\,L^{-1}\,s^{-1}}\) & \(\mathrm{s^{-1}}\) \\
+reaches completion & yes, at \(t = [\mathrm{R}]_0/k\) & never exactly \\
+examples & \(\mathrm{NH_3}\) or HI on a hot metal; saturated enzyme & \(\mathrm{N_2O_5}\); ester and sucrose hydrolysis; radioactivity \\
+\bottomrule
+\end{tabular}
+\label{tab:kin-zero-first-summary}
+\end{tablebox}
+
+\begin{exbox}{Which order? Testing one run}\label{ex:kin-graph-order}
+Hydrogen peroxide decomposing on a catalyst gave these concentrations (illustrative values). Find the order, \(k\)
+and the half-life.
+
+\begin{center}
+\begin{tabular}{@{}lccccc@{}}\toprule
+\(t\) / min & 0 & 10 & 20 & 30 & 40 \\
+\midrule
+\([\mathrm{H_2O_2}]\) / M & 0.200 & 0.150 & 0.1125 & 0.0844 & 0.0633 \\
+\(\ln[\mathrm{H_2O_2}]\) & \(-1.609\) & \(-1.897\) & \(-2.185\) & \(-2.472\) & \(-2.760\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{What we know.} Five concentrations at equal intervals, and their natural logarithms.
+\emph{What we want.} Which of \([\mathrm{R}]\) and \(\ln[\mathrm{R}]\) falls linearly; then \(k\) and \(t_{1/2}\).
+\emph{Plan.} With equal time steps, a straight line means equal \emph{differences} in successive values. Check the
+differences of \([\mathrm{R}]\) and of \(\ln[\mathrm{R}]\).
+
+\emph{Solve.} Differences in \([\mathrm{R}]\): \(0.050\), \(0.0375\), \(0.0281\), \(0.0211\): shrinking, so not zero
+order. Differences in \(\ln[\mathrm{R}]\): \(0.288\), \(0.288\), \(0.287\), \(0.288\): constant, so first order (each
+\(10\ \mathrm{min}\) multiplies the concentration by \(0.750\)). Slope \(= -0.288/10 = -0.0288\ \mathrm{min^{-1}}\), so
+\(k = 0.0288\ \mathrm{min^{-1}}\) and \(t_{1/2} = 0.693/0.0288 = 24.1\ \mathrm{min}\).
+
+\emph{Check.} From the first and last points, \(k = \ln(0.200/0.0633)/40 = 1.151/40 = 0.0288\ \mathrm{min^{-1}}\). Between
+\(20\) and \(40\ \mathrm{min}\) the concentration fell from \(0.1125\) to \(0.0633\), a little more than halving in
+\(20\ \mathrm{min}\) (\(\tfrac{0.0633}{0.1125} = 0.563\)), consistent with a half-life a little over \(20\ \mathrm{min}\).
+\end{exbox}
+
+\begin{methodbox}{Finding the order of a reaction}
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+\item \textbf{Initial rates} (several runs): vary one starting concentration at a time; \(r_2/r_1 =
+  ([\mathrm{A}]_2/[\mathrm{A}]_1)^x\) (Section~\ref{sec:kin-initial-rates}).
+\item \textbf{Graphs} (one run): \([\mathrm{R}]\), \(\ln[\mathrm{R}]\), \(1/[\mathrm{R}]\) against \(t\); the straight one
+  gives the order 0, 1 or 2. With equal time steps, look for equal differences (zero order) or equal ratios (first
+  order).
+\item \textbf{Integrated-law substitution}: compute \(k\) from each data point with the zero-order and the first-order
+  formula; the formula that gives a constant \(k\) is the right one (Example~\ref{ex:kin-first-order-k}).
+\item \textbf{Half-lives}: measure \(t_{1/2}\) from two different starting concentrations. Constant: first order;
+  proportional to \([\mathrm{R}]_0\): zero order; inversely proportional: second order.
+\item \textbf{Isolation}: with every reactant but one in large excess, the reaction is pseudo-order in the one
+  (Section~\ref{sec:kin-pseudo-first-order}); repeat for each reactant.
+\end{enumerate}
+\end{methodbox}
+
+The first-order law has two applications important enough to have their own subsections: the decay of radioactive
+nuclei, and gas reactions whose progress is read from a pressure gauge.
+
+\subsection{Radioactive decay: a first-order process}\label{sec:kin-radioactive}
+
+Why does a radioactive sample decay by first-order kinetics? Each unstable nucleus has a fixed chance of decaying
+in the next second, which does not depend on how many other nuclei are around or on how long it has already
+existed. So the number decaying per second is proportional to the number present, \(N\): that is a first-order rate
+law, with the number of nuclei in place of a concentration. Writing the rate constant as \(\lambda\), the
+\textbf{decay constant} (here \(\lambda\) has nothing to do with a wavelength),
+\[
+\text{activity } A = \lambda N, \qquad N = N_0\,e^{-\lambda t}, \qquad t_{1/2} = \frac{0.693}{\lambda}.
+\]
+The \textbf{activity}, the number of decays per second (unit the becquerel, \(1\ \mathrm{Bq} = 1\ \mathrm{s^{-1}}\)),
+is proportional to \(N\), so it falls with the same half-life and can stand in for \(N\) in the integrated law. Volume~I
+met carbon-14, half-life \(5730\) years, as a way of dating wood and bone (\chref{ch:atom}). Unlike a chemical rate
+constant, \(\lambda\) is unaffected by temperature, pressure or chemical combination, because the nucleus is
+untouched by anything that happens to the electrons.
+
+\begin{exbox}{Radiocarbon dating}\label{ex:kin-radiocarbon}
+Living wood has a \(^{14}\mathrm{C}\) activity of \(15.3\) decays per minute per gram of carbon. Charcoal from an
+ancient hearth gives (a) \(3.8\), (b) \(9.2\) decays per minute per gram. How old is each sample?
+(\(t_{1/2} = 5730\) years.)
+
+\emph{What we know.} Activity is proportional to \(N\); \(\lambda = 0.693/5730 = 1.209\times10^{-4}\ \mathrm{y^{-1}}\).
+\emph{What we want.} \(t = (1/\lambda)\ln(A_0/A)\).
+\emph{Plan.} (a) The ratio is close to 4, so count half-lives, then confirm with the formula; (b) use the formula.
+
+\emph{Solve.} (a) \(A_0/A = 15.3/3.8 = 4.03\), almost exactly two half-lives: \(t = \ln4.03/1.209\times10^{-4} =
+1.393/1.209\times10^{-4} = 1.15\times10^{4}\) years (\(11\,500\) years). (b) \(A_0/A = 15.3/9.2 = 1.663\);
+\(t = \ln1.663/1.209\times10^{-4} = 0.5087/1.209\times10^{-4} = 4.2\times10^{3}\) years.
+
+\emph{Check.} Sample (b) has more than half the living activity, so it is less than one half-life old, as found. The
+method assumes that the \(^{14}\mathrm{C}\) content of the air was the same when the tree grew as it is today; small
+variations are corrected by comparison with tree rings.
+\end{exbox}
+
+\begin{misconception}
+``Heating a radioactive sample, or dissolving it in acid, makes it decay faster.'' Chemical changes and temperature
+rearrange electrons, which are far outside the nucleus; the decay constant is fixed by the nucleus alone. That is
+exactly why radioactive decay makes a reliable clock, and why radioactive waste cannot be made safe by burning it.
+\end{misconception}
+
+\subsection{Following a first-order reaction by pressure and other properties}\label{sec:kin-gas-pressure}
+
+Withdrawing samples for analysis is slow and disturbs a gas reaction. If the reaction changes the number of moles of
+gas, a pressure gauge on the sealed vessel follows it continuously. The catch is that the gauge reads the
+\emph{total} pressure, of reactant and products together, while the rate law needs the reactant's partial pressure.
+At constant volume and temperature each partial pressure is proportional to the amount of that gas (\(p = nRT/V\),
+\chref{ch:gases}), so pressures can be used in a before--change--after table exactly as amounts are (the Maths
+toolkit on the before--change--after table is in \chref{ch:basic}).
+
+\begin{derivbox}{Reactant pressure from the total pressure}
+For \(\mathrm{A(g) \rightarrow B(g) + C(g)}\) started with pure A at pressure \(p_0\), let the partial pressure of A fall
+by \(x\) by time \(t\):
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}\toprule
+ & A & B & C & total \\
+\midrule
+start & \(p_0\) & 0 & 0 & \(p_0\) \\
+at time \(t\) & \(p_0 - x\) & \(x\) & \(x\) & \(p_t = p_0 + x\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+So \(x = p_t - p_0\) and \(p_\mathrm{A} = p_0 - x = 2p_0 - p_t\). Since the first-order law holds for any quantity
+proportional to concentration,
+\[
+k = \frac{2.303}{t}\log\frac{p_0}{p_\mathrm{A}} = \frac{2.303}{t}\log\frac{p_0}{2p_0 - p_t}.
+\]
+For other stoichiometries the table changes but the method does not: for \(\mathrm{A \rightarrow 2B + C}\),
+\(p_t = p_0 + 2x\) and \(p_\mathrm{A} = (3p_0 - p_t)/2\); for \(\mathrm{2A \rightarrow 4B + C}\) (\(\mathrm{N_2O_5}\) as a
+gas), \(p_t = p_0 + \tfrac32 x\) where \(x\) is the fall in \(p_\mathrm{A}\).
+\end{derivbox}
+
+\begin{exbox}{Sulphuryl chloride by its pressure}\label{ex:kin-total-pressure}
+Sulphuryl chloride decomposes in a sealed vessel at constant volume, \(\mathrm{SO_2Cl_2(g) \rightarrow SO_2(g) +
+Cl_2(g)}\), by first-order kinetics. Starting with pure \(\mathrm{SO_2Cl_2}\) at \(0.40\ \mathrm{atm}\), the total
+pressure after \(200\ \mathrm{s}\) is \(0.48\ \mathrm{atm}\). Find \(k\), the half-life, and the rate of the reaction
+when the total pressure reaches \(0.60\ \mathrm{atm}\).
+
+\emph{What we know.} \(p_0 = 0.40\ \mathrm{atm}\), \(p_t = 0.48\ \mathrm{atm}\) at \(t = 200\ \mathrm{s}\); one mole of gas
+gives two.
+\emph{What we want.} \(k\), \(t_{1/2}\), and \(k\,p_{\mathrm{SO_2Cl_2}}\) at \(p_t = 0.60\ \mathrm{atm}\).
+\emph{Plan.} \(p_{\mathrm{SO_2Cl_2}} = 2p_0 - p_t\); then the first-order law.
+
+\emph{Solve.} At \(200\ \mathrm{s}\), \(p_{\mathrm{SO_2Cl_2}} = 0.80 - 0.48 = 0.32\ \mathrm{atm}\).
+\(k = (2.303/200)\log(0.40/0.32) = (2.303/200)(0.0969) = 1.12\times10^{-3}\ \mathrm{s^{-1}}\).
+\(t_{1/2} = 0.693/k = 0.693/1.116\times10^{-3} = 621\ \mathrm{s}\). At \(p_t = 0.60\ \mathrm{atm}\), \(p_{\mathrm{SO_2Cl_2}} = 0.80 - 0.60 =
+0.20\ \mathrm{atm}\), so rate \(= 1.12\times10^{-3}\times0.20 = 2.2\times10^{-4}\ \mathrm{atm\,s^{-1}}\).
+
+\emph{Check.} \(p_t = 0.60\ \mathrm{atm}\) means half the \(\mathrm{SO_2Cl_2}\) has gone, so it should be reached at one
+half-life, \(621\ \mathrm{s}\); and the final total pressure, when all has decomposed, is \(2p_0 = 0.80\ \mathrm{atm}\).
+\end{exbox}
+
+\begin{misconception}
+``Use the total pressure in the first-order formula.'' The gauge reading rises as the reaction goes, while the
+reactant's pressure falls; putting \(p_0/p_t\) into the formula gives a ratio below 1 and a negative \(k\). Always
+convert the total pressure into the reactant's partial pressure with a before--change--after table first.
+\end{misconception}
+
+\subsubsection{Other measurable properties}
+
+The same idea works for any property that changes in proportion to the extent of reaction: the volume of a gas
+evolved, the volume of alkali needed to titrate the acid formed, an absorbance, or the angle of optical rotation. If
+the property reads \(x_0\) at the start, \(x_t\) at time \(t\) and \(x_\infty\) at the end, the amount of reactant left is
+proportional to \(x_\infty - x_t\) (how far the property still has to go), and the starting amount to \(x_\infty - x_0\):
+\[
+k = \frac{2.303}{t}\log\frac{x_\infty - x_0}{x_\infty - x_t}.
+\]
+For the acid hydrolysis of an ester, \(x\) is the titre of alkali, which rises as ethanoic acid forms (the catalysing
+acid gives the starting titre \(x_0\)). For the inversion of sucrose, \(x\) is the optical rotation: dextrorotatory
+sucrose gives way to the laevorotatory mixture of glucose and fructose, so the rotation falls through zero to a
+negative final value, and the formula works with the signs kept.
+
+\begin{exbox}{Following the inversion of sugar with a polarimeter}\label{ex:kin-sucrose-rotation}
+In the acid-catalysed inversion of a sucrose solution at \(298\ \mathrm{K}\), the optical rotation was
+\(+24.0^\circ\) at the start, \(+12.0^\circ\) after \(30.0\ \mathrm{min}\) and \(-7.5^\circ\) when the reaction was
+complete. Find the pseudo-first-order rate constant and the half-life.
+
+\emph{What we know.} \(r_0 = +24.0^\circ\), \(r_t = +12.0^\circ\) at \(30.0\ \mathrm{min}\), \(r_\infty = -7.5^\circ\).
+\emph{What we want.} \(k\) and \(t_{1/2}\).
+\emph{Plan.} Sucrose left is proportional to \(r_t - r_\infty\), sucrose at the start to \(r_0 - r_\infty\).
+
+\emph{Solve.} \(r_0 - r_\infty = 24.0 - (-7.5) = 31.5^\circ\); \(r_t - r_\infty = 12.0 + 7.5 = 19.5^\circ\).
+\(k = (2.303/30.0)\log(31.5/19.5) = (2.303/30.0)(0.2083) = 0.0160\ \mathrm{min^{-1}}\);
+\(t_{1/2} = 0.693/0.0160 = 43\ \mathrm{min}\).
+
+\emph{Check.} The rotation has fallen by \(12.0^\circ\) of a total fall of \(31.5^\circ\), so \(38\%\) of the sucrose has
+reacted in \(30\ \mathrm{min}\), less than half, consistent with a half-life longer than \(30\ \mathrm{min}\). The final
+rotation is negative and about a third of the starting one in size, as the specific rotations of sucrose
+(\(+66.5^\circ\)), glucose (\(+52.7^\circ\)) and fructose (\(-92.4^\circ\)) quoted in Volume~II predict.
+\end{exbox}
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item A zero-order reaction has \(t_{1/2} = 50\ \mathrm{s}\) when \([\mathrm{R}]_0 = 0.20\ \mathrm{M}\). What is it when
+\([\mathrm{R}]_0 = 0.40\ \mathrm{M}\)? (\(100\ \mathrm{s}\); it is proportional to \([\mathrm{R}]_0\).)
+\item What fraction of a first-order reactant is left after five half-lives? (\(1/32\), about \(3\%\).)
+\item A plot of \(\log[\mathrm{R}]\) against \(t\) is straight with slope \(-0.0010\ \mathrm{s^{-1}}\). Find \(k\).
+(\(2.303\times0.0010 = 2.3\times10^{-3}\ \mathrm{s^{-1}}\).)
+\item Why does the activity of a radioactive sample fall with the same half-life as the number of nuclei? (Activity
+\(= \lambda N\), proportional to \(N\).)
+\item For \(\mathrm{A(g) \rightarrow B(g) + C(g)}\), what is the total pressure when the reaction is complete? (\(2p_0\).)
+\end{enumerate}
+\end{remarkbox}
+
+Every rate constant so far has been a fixed number. But a reaction in a refrigerator is slower than the same reaction
+on the kitchen table: \(k\) itself depends on temperature, and strongly. Why it does, and by how much, is the subject
+of the next part.
+
+\section{Temperature and the Rate of Reaction}\label{sec:kin-part-temperature}
+
+Cooking, refrigeration and the body's own fever all rely on one fact: reactions speed up a great deal when they are
+warmed. The rate constant of the \(\mathrm{N_2O_5}\) decomposition nearly quadruples between \(298\) and
+\(308\ \mathrm{K}\), although the absolute temperature has risen by only \(3\%\). This part explains why. It starts with
+the observation and the old rule of thumb; introduces the activation energy and the energy profile; uses the
+Maxwell--Boltzmann distribution of \chref{ch:gases} to see why a small warming makes so many more molecules able to
+climb the barrier; turns that into the Arrhenius equation and its straight-line plot, from which activation energies
+are measured; and ends with collision theory, which pictures what the two constants of the Arrhenius equation mean.
+
+\subsection{How much faster? The temperature coefficient}\label{sec:kin-temperature-coefficient}
+
+The effect of temperature is usually quoted as the \textbf{temperature coefficient}, the ratio of the rate constants
+at two temperatures \(10\ \mathrm{K}\) apart, usually \(k_{308}/k_{298}\). A rule of thumb, widely quoted, says that it
+is about \(2\) to \(3\) for most reactions near room temperature: \emph{the rate roughly doubles for every
+\(10\ \mathrm{K}\) rise}. Table~\ref{tab:kin-n2o5-arrhenius} gives measured rate constants for the decomposition of
+gaseous \(\mathrm{N_2O_5}\); between \(298\) and \(308\ \mathrm{K}\) the ratio is \(1.35\times10^{-4}/3.46\times10^{-5} =
+3.9\), and between \(328\) and \(338\ \mathrm{K}\) it is \(3.2\). So the rule gives the right size of effect but is far from
+exact, and the coefficient itself changes with temperature. Section~\ref{sec:kin-arrhenius} explains when the rule holds
+and when it fails badly.
+
+\begin{tablebox}{Rate constant of the decomposition of gaseous \texorpdfstring{$\mathrm{N_2O_5}$}{N2O5} at six temperatures}
+\centering
+\begin{tabular}{@{}lcccccc@{}}\toprule
+\(T\) / K & 273 & 298 & 308 & 318 & 328 & 338 \\
+\midrule
+\(k\) / \(\mathrm{s^{-1}}\) & \(7.87\times10^{-7}\) & \(3.46\times10^{-5}\) & \(1.35\times10^{-4}\) & \(4.98\times10^{-4}\) & \(1.50\times10^{-3}\) & \(4.87\times10^{-3}\) \\
+\(10^3\,\mathrm{K}/T\) & 3.663 & 3.356 & 3.247 & 3.145 & 3.049 & 2.959 \\
+\(\ln(k/\mathrm{s^{-1}})\) & \(-14.06\) & \(-10.27\) & \(-8.91\) & \(-7.60\) & \(-6.50\) & \(-5.32\) \\
+\bottomrule
+\end{tabular}
+\label{tab:kin-n2o5-arrhenius}
+\par\smallskip\footnotesize Measured values for the gas-phase reaction \(\mathrm{2N_2O_5 \rightarrow 4NO_2 + O_2}\)
+(first order); the rows of \(1/T\) and \(\ln k\) are for the Arrhenius plot of Figure~\ref{fig:kin-arrhenius-plot}.
+\end{tablebox}
+
+\subsection{Activation energy and the energy profile}\label{sec:kin-activation-energy}
+
+Why should a reaction need warming at all, when it releases energy? Because the old bonds must be stretched and
+partly broken before the new ones can form, and stretching bonds costs energy. Volume~I described this as a hill
+between reactants and products (\chref{ch:equilibrium}, Section~\ref{sec:eqm-catalysts}), and Volume~II used it to
+compare mechanisms (\chref{ch:electronic}, Section~\ref{sec:elec-energy-profiles-one}). Take the reaction
+\(\mathrm{H_2 + I_2 \rightarrow 2HI}\). As an \(\mathrm{H_2}\) molecule and an \(\mathrm{I_2}\) molecule collide, the H--H
+and I--I bonds lengthen while new H--I bonds begin to form. Somewhere in between is an arrangement of highest energy,
+with all four atoms loosely bound together; it is called the \textbf{activated complex} or \textbf{transition state}.
+From there the atoms can fall either way: back to \(\mathrm{H_2 + I_2}\) or on to \(\mathrm{2HI}\).
+
+\begin{defbox}{Activation energy}
+The \textbf{activation energy} \(E_a\) of a step is the minimum extra energy, above the average energy of the
+reactants, that the colliding molecules must have to reach the activated complex and so to react. It is the height of
+the barrier on the energy profile, measured from the reactants. For a reversible step,
+\[
+\Delta_\mathrm{r}H \approx E_{a,\mathrm{f}} - E_{a,\mathrm{b}},
+\]
+where \(E_{a,\mathrm{f}}\) and \(E_{a,\mathrm{b}}\) are the activation energies of the forward and backward reactions.
+\end{defbox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{kin_energy_profile}
+\figcaption{fig:kin-energy-profile}{Energy profile of a one-step exothermic reaction. The activated complex sits at the
+top of the barrier. The forward activation energy \(E_{a,\mathrm{f}}\) is measured from the reactants, the backward
+one \(E_{a,\mathrm{b}}\) from the products, and their difference is \(\Delta_\mathrm{r}H\). Notice that an exothermic
+reaction has the larger barrier in the backward direction.}
+\end{figure}
+
+Figure~\ref{fig:kin-energy-profile} shows why the relation holds: going up the forward side and down the backward side
+leaves the system lower by exactly \(\Delta_\mathrm{r}H\). (Strictly the energies on the profile are internal energies;
+the difference from enthalpies is small and is ignored in this syllabus.) A large activation energy means a slow
+reaction at a given temperature, whatever the value of \(\Delta_\mathrm{r}H\): that is why the mixture of hydrogen and
+oxygen of the misconception in Section~\ref{sec:kin-factors} survives.
+
+\begin{exbox}{Reading the barriers both ways}\label{ex:kin-reverse-ea}
+For the elementary reaction \(\mathrm{A \rightleftharpoons B}\), \(E_{a,\mathrm{f}} = 85\ \mathrm{kJ\,mol^{-1}}\) and
+\(\Delta_\mathrm{r}H = -35\ \mathrm{kJ\,mol^{-1}}\). (a) Find \(E_{a,\mathrm{b}}\). (b) Which direction is faster when A
+and B are at equal concentrations, and why? (c) A second reaction has \(E_{a,\mathrm{f}} = 40\) and
+\(E_{a,\mathrm{b}} = 70\ \mathrm{kJ\,mol^{-1}}\). Is it exothermic or endothermic?
+
+\emph{What we know.} \(\Delta_\mathrm{r}H = E_{a,\mathrm{f}} - E_{a,\mathrm{b}}\).
+\emph{What we want.} The backward barrier; a comparison; the sign of \(\Delta_\mathrm{r}H\).
+\emph{Plan.} Rearrange the relation; compare barrier heights (a lower barrier means a faster step, other things being
+equal).
+
+\emph{Solve.} (a) \(E_{a,\mathrm{b}} = E_{a,\mathrm{f}} - \Delta_\mathrm{r}H = 85 - (-35) = 120\ \mathrm{kJ\,mol^{-1}}\).
+(b) The forward reaction has the lower barrier (\(85\) against \(120\)), so it is faster: B accumulates, as expected for
+an exothermic reaction. (c) \(\Delta_\mathrm{r}H = 40 - 70 = -30\ \mathrm{kJ\,mol^{-1}}\): exothermic.
+
+\emph{Check.} For an exothermic reaction the backward barrier must be the larger, which both answers satisfy. For an
+endothermic reaction \(E_{a,\mathrm{f}}\) must be at least \(\Delta_\mathrm{r}H\), since the products lie higher than
+the reactants.
+\end{exbox}
+
+\subsection{Why warming helps so much: the energy distribution}\label{sec:kin-maxwell-energy}
+
+If every molecule had the average energy, a reaction with a barrier much larger than the average energy would not go
+at all; and a reaction whose barrier was below the average would go at once. Neither happens: reactions go at all
+sorts of rates and speed up smoothly on warming. The reason is that molecules do not all have the same energy.
+\chref{ch:gases} described the distribution of molecular speeds in a gas (Section~\ref{sec:gas-maxwell-curve}): a few
+slow molecules, many of middling speed, and a long tail of fast ones. The kinetic energies follow a similar curve,
+the \textbf{Maxwell--Boltzmann distribution of energies} (Figure~\ref{fig:kin-maxwell-energy}). Only collisions in
+which the energy is at least \(E_a\) can lead to reaction, and the fraction of molecules with such energies is the
+area of the tail beyond \(E_a\).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{kin_maxwell_energy}
+\figcaption{fig:kin-maxwell-energy}{Distribution of molecular kinetic energies in a gas at two temperatures (computed
+from the Maxwell--Boltzmann formula, drawn with a small \(E_a\) so that the tail can be seen). The total area under each
+curve is the same, all the molecules. On warming, the peak moves to higher energy and flattens, and the shaded area
+beyond \(E_a\) (magnified in the inset), the fraction of molecules able to react, roughly doubles, although the average energy has risen by
+only about \(13\%\).}
+\end{figure}
+
+The tail is the key. Its area shrinks steeply as \(E_a\) grows, and grows steeply as \(T\) rises, because the tail lies
+far from the peak, where the curve is falling fast. For energies large compared with \(RT\) (about
+\(2.5\ \mathrm{kJ\,mol^{-1}}\) at \(298\ \mathrm{K}\), while activation energies are typically \(50\) to
+\(200\ \mathrm{kJ\,mol^{-1}}\)), the fraction of collisions with at least \(E_a\) is proportional to
+\[
+f = e^{-E_a/RT},
+\]
+stated without proof, because the proof needs the full distribution and calculus. This is the Boltzmann factor that
+made high speeds rare in \chref{ch:gases}, and the same factor made the vapour pressure of a liquid rise so steeply with
+temperature there (the Maths toolkit on exponentials of \(-a/T\), in Section~\ref{sec:gas-liquid-state}).
+
+\inwords{Only the rare, unusually energetic collisions can get over the barrier. Warming a little does not change the
+typical collision much, but it multiplies the number of rare ones, and the rare ones are all that count.}
+
+\begin{exbox}{The fraction of molecules above the barrier}\label{ex:kin-fraction-above}
+A reaction has \(E_a = 50.0\ \mathrm{kJ\,mol^{-1}}\). Find \(f = e^{-E_a/RT}\) at \(298\) and at \(308\ \mathrm{K}\), and
+compare the increase in \(f\) with the increase in the collision frequency, which is proportional to the average speed
+and so to \(\sqrt{T}\).
+
+\emph{What we know.} \(R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}\); \(E_a = 50\,000\ \mathrm{J\,mol^{-1}}\).
+\emph{What we want.} Two fractions and two ratios.
+\emph{Plan.} Compute \(E_a/RT\) at each temperature, take \(e^{-x}\) (the \(e^x\) key), and divide.
+
+\emph{Solve.} At \(298\ \mathrm{K}\), \(E_a/RT = 50\,000/(8.314\times298) = 20.18\), so \(f = e^{-20.18} = 1.72\times10^{-9}\):
+fewer than two collisions in a billion. At \(308\ \mathrm{K}\), \(E_a/RT = 19.53\) and \(f = 3.31\times10^{-9}\). Ratio
+\(3.31/1.72 = 1.93\). The collision frequency rises by \(\sqrt{308/298} = 1.017\), less than \(2\%\).
+
+\emph{Check.} The fraction of energetic collisions almost doubles, which is the ``rule of thumb'' doubling, while the
+number of collisions hardly changes. Warming speeds a reaction by making collisions more energetic, not by making them
+more frequent.
+\end{exbox}
+
+\begin{misconception}
+``Heating speeds up a reaction because the molecules collide more often.'' They do, but only by about \(2\%\) for a
+\(10\ \mathrm{K}\) rise near room temperature, while the rate often doubles. The real cause is the large increase in
+the fraction of collisions with energy above \(E_a\). Heating also does not lower the activation energy: \(E_a\) is a
+property of the reaction path; only a catalyst, which changes the path, lowers it.
+\end{misconception}
+
+\subsection{The Arrhenius equation}\label{sec:kin-arrhenius}
+
+In 1889 Svante Arrhenius found that the rate constants of many reactions fitted a single formula, which the
+energy-distribution picture now explains: the rate constant is proportional to the fraction of collisions energetic
+enough to react.
+
+\begin{keybox}{The Arrhenius equation}
+\[
+k = A\,e^{-E_a/RT}, \qquad \ln k = \ln A - \frac{E_a}{R}\cdot\frac{1}{T}, \qquad
+\log k = \log A - \frac{E_a}{2.303\,R}\cdot\frac{1}{T}.
+\]
+\(A\) is the \textbf{pre-exponential factor} (or frequency factor), with the same unit as \(k\); \(E_a\) is the activation
+energy; \(R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}\), so \(E_a\) must be in \(\mathrm{J\,mol^{-1}}\).
+\end{keybox}
+
+\inwords{The rate constant is ``how often molecules try'' (\(A\)) times ``what fraction of tries succeed in climbing the
+barrier'' (\(e^{-E_a/RT}\)). A higher barrier or a lower temperature makes the fraction, and so \(k\), smaller.}
+
+\subsubsection{The Arrhenius plot}
+
+The logarithmic form has the shape \(y = mx + c\) with \(y = \ln k\) and \(x = 1/T\): a plot of \(\ln k\) against \(1/T\)
+is a straight line with slope \(-E_a/R\) and intercept \(\ln A\) (Figure~\ref{fig:kin-arrhenius-plot}). This is the
+standard way of measuring an activation energy: measure \(k\) at several temperatures, plot, and read the slope. It is
+the same graph as the van 't Hoff plot of \(\ln K\) against \(1/T\) in \chref{ch:equilibrium}
+(Section~\ref{sec:eqm-changing-temperature}, Figure~\ref{fig:eqm-van-t-hoff}), and the resemblance is no accident.
+For a reversible elementary reaction \(K = k_\mathrm{f}/k_\mathrm{b}\) (Section~\ref{sec:eqm-why-ratio}), so
+\[
+\ln K = \ln k_\mathrm{f} - \ln k_\mathrm{b} = \ln\frac{A_\mathrm{f}}{A_\mathrm{b}} - \frac{E_{a,\mathrm{f}} - E_{a,\mathrm{b}}}{R}\cdot\frac1T
+= \text{constant} - \frac{\Delta_\mathrm{r}H}{R}\cdot\frac1T,
+\]
+which is the van 't Hoff equation: the slope of the equilibrium plot is the difference of the slopes of the two rate
+plots. Heating speeds up both directions, but the one with the larger barrier more, which is Le Chatelier's temperature
+rule seen from the inside.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{kin_arrhenius_plot}
+\figcaption{fig:kin-arrhenius-plot}{Arrhenius plot for the decomposition of \(\mathrm{N_2O_5}\), from
+Table~\ref{tab:kin-n2o5-arrhenius}. The points lie on a straight line of slope \(-E_a/R = -1.24\times10^{4}\ \mathrm{K}\),
+so \(E_a = 103\ \mathrm{kJ\,mol^{-1}}\). Remember that the horizontal axis is \(1/T\): high temperatures are on the
+left.}
+\end{figure}
+
+\begin{exbox}{Activation energy and \texorpdfstring{$A$}{A} from the Arrhenius plot}\label{ex:kin-arrhenius-plot}
+From the best straight line through the points of Figure~\ref{fig:kin-arrhenius-plot}, \(\ln k = -5.86\) at
+\(10^3\,\mathrm{K}/T = 3.00\) and \(\ln k = -13.28\) at \(10^3\,\mathrm{K}/T = 3.60\). Find \(E_a\) and \(A\).
+
+\emph{What we know.} Two points on the line, read from the line rather than from two data points (so that all six
+measurements are used).
+\emph{What we want.} Slope \(= -E_a/R\); intercept \(\ln A\).
+\emph{Plan.} Rise over run with \(1/T\) in \(\mathrm{K^{-1}}\); then \(\ln A = \ln k + (E_a/R)(1/T)\) at either point.
+
+\emph{Solve.} Slope \(= (-13.28 - (-5.86))/(3.60\times10^{-3} - 3.00\times10^{-3}) = -7.42/(6.0\times10^{-4}) =
+-1.237\times10^{4}\ \mathrm{K}\). So \(E_a = 8.314\times1.237\times10^{4} = 1.03\times10^{5}\ \mathrm{J\,mol^{-1}} =
+103\ \mathrm{kJ\,mol^{-1}}\). Then \(\ln A = -5.86 + 1.237\times10^{4}\times3.00\times10^{-3} = -5.86 + 37.11 = 31.25\), so
+\(A = e^{31.25} = 3.7\times10^{13}\ \mathrm{s^{-1}}\).
+
+\emph{Check.} At \(298\ \mathrm{K}\) the fitted line gives \(\ln k = 31.25 - 1.237\times10^{4}/298 = -10.26\), so
+\(k = 3.5\times10^{-5}\ \mathrm{s^{-1}}\), against the measured \(3.46\times10^{-5}\). The slope has the unit kelvin, because
+\(1/T\) is in \(\mathrm{K^{-1}}\) and \(\ln k\) has no unit.
+\end{exbox}
+
+\subsubsection{Two temperatures}
+
+Often only two rate constants are known. Write the logarithmic form at each temperature and subtract, exactly as for
+the van 't Hoff equation; \(\ln A\) cancels.
+
+\begin{derivbox}{The two-temperature form of the Arrhenius equation}
+At \(T_1\) and \(T_2\):
+\[
+\ln k_2 = \ln A - \frac{E_a}{RT_2}, \qquad \ln k_1 = \ln A - \frac{E_a}{RT_1}.
+\]
+Subtract the second from the first, using \(\ln k_2 - \ln k_1 = \ln(k_2/k_1)\):
+\[
+\ln\frac{k_2}{k_1} = \frac{E_a}{R}\left(\frac{1}{T_1} - \frac{1}{T_2}\right), \qquad\text{or}\qquad
+\log\frac{k_2}{k_1} = \frac{E_a}{2.303\,R}\left(\frac{T_2 - T_1}{T_1T_2}\right).
+\]
+If \(T_2 > T_1\) the bracket is positive, so \(k_2 > k_1\) for any positive \(E_a\): every reaction with a barrier speeds
+up on heating, and the larger \(E_a\), the more it speeds up.
+\end{derivbox}
+
+\begin{exbox}{Activation energy from two rate constants}\label{ex:kin-ea-two-temps}
+Use the rate constants of \(\mathrm{N_2O_5}\) at \(298\ \mathrm{K}\) (\(3.46\times10^{-5}\ \mathrm{s^{-1}}\)) and
+\(308\ \mathrm{K}\) (\(1.35\times10^{-4}\ \mathrm{s^{-1}}\)) to find \(E_a\).
+
+\emph{What we know.} \(k_1\), \(T_1\), \(k_2\), \(T_2\); \(R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}\).
+\emph{What we want.} \(E_a\).
+\emph{Plan.} Two-temperature form, solved for \(E_a\).
+
+\emph{Solve.} \(k_2/k_1 = 3.902\); \(\ln 3.902 = 1.361\). \(1/298 - 1/308 = 1.0895\times10^{-4}\ \mathrm{K^{-1}}\). So
+\(E_a = 8.314\times1.361/1.0895\times10^{-4} = 1.04\times10^{5}\ \mathrm{J\,mol^{-1}} = 104\ \mathrm{kJ\,mol^{-1}}\).
+
+\emph{Check.} It agrees with the \(103\ \mathrm{kJ\,mol^{-1}}\) from the plot of all six points; two points are quicker but
+more sensitive to error in either one. With \(\log\): \(E_a = 2.303\times8.314\times0.5913/1.0895\times10^{-4} =
+1.04\times10^{5}\ \mathrm{J\,mol^{-1}}\), the same.
+\end{exbox}
+
+\begin{exbox}{Why milk keeps in the refrigerator}\label{ex:kin-milk}
+Milk keeps about \(96\ \mathrm{h}\) in a refrigerator at \(278\ \mathrm{K}\) but sours in about \(12\ \mathrm{h}\) on a
+summer table at \(303\ \mathrm{K}\) (illustrative figures). Treating souring as one reaction, estimate its activation
+energy.
+
+\emph{What we know.} The same extent of reaction (``sour'') is reached in \(96\ \mathrm{h}\) at \(278\ \mathrm{K}\) and
+\(12\ \mathrm{h}\) at \(303\ \mathrm{K}\).
+\emph{What we want.} \(E_a\).
+\emph{Plan.} For the same extent of reaction, \(kt\) is the same (for any order, the integrated law relates the extent to
+\(kt\)), so \(k_2/k_1 = t_1/t_2\). Then the two-temperature form.
+
+\emph{Solve.} \(k_{303}/k_{278} = 96/12 = 8.0\); \(\ln 8.0 = 2.079\). \(1/278 - 1/303 = 2.968\times10^{-4}\ \mathrm{K^{-1}}\).
+\(E_a = 8.314\times2.079/2.968\times10^{-4} = 5.8\times10^{4}\ \mathrm{J\,mol^{-1}} = 58\ \mathrm{kJ\,mol^{-1}}\).
+
+\emph{Check.} A typical value for the enzyme-driven processes of food spoilage. The ratio of times, not the times
+themselves, is what matters: a rate constant is inversely proportional to the time taken to reach a given stage.
+\end{exbox}
+
+\begin{exbox}{Testing the doubling rule}\label{ex:kin-ten-degree}
+(a) What activation energy makes a rate exactly double between \(298\) and \(308\ \mathrm{K}\)? (b) What activation
+energy is needed for the same doubling between \(1000\) and \(1010\ \mathrm{K}\)? (c) What does the rule predict for
+\(\mathrm{N_2O_5}\) (\(E_a = 103\ \mathrm{kJ\,mol^{-1}}\)) between \(298\) and \(308\ \mathrm{K}\)?
+
+\emph{What we know.} \(\ln(k_2/k_1) = (E_a/R)(1/T_1 - 1/T_2)\).
+\emph{What we want.} \(E_a\) for \(k_2/k_1 = 2\) at two temperatures; then \(k_2/k_1\) for a given \(E_a\).
+\emph{Plan.} Solve for \(E_a = R\ln2/(1/T_1 - 1/T_2)\).
+
+\emph{Solve.} (a) \(1/298 - 1/308 = 1.0895\times10^{-4}\); \(E_a = 8.314\times0.693/1.0895\times10^{-4} =
+5.3\times10^{4}\ \mathrm{J\,mol^{-1}} = 53\ \mathrm{kJ\,mol^{-1}}\). (b) \(1/1000 - 1/1010 = 9.90\times10^{-6}\);
+\(E_a = 8.314\times0.693/9.90\times10^{-6} = 5.8\times10^{5}\ \mathrm{J\,mol^{-1}} = 582\ \mathrm{kJ\,mol^{-1}}\).
+(c) \(\ln(k_2/k_1) = (103\,000/8.314)(1.0895\times10^{-4}) = 1.350\), so \(k_2/k_1 = 3.9\), not 2.
+
+\emph{Check.} The rule holds only for activation energies near \(50\ \mathrm{kJ\,mol^{-1}}\) and temperatures near room
+temperature. A larger barrier gives a bigger factor (\(3.9\) for \(\mathrm{N_2O_5}\), as measured), and at high
+temperatures the same \(10\ \mathrm{K}\) is a much smaller relative change, so even large barriers give a factor near 1.
+\end{exbox}
+
+\begin{misconception}
+``The rate always doubles for every \(10\ \mathrm{K}\).'' The factor is \(e^{(E_a/R)(1/T_1 - 1/T_2)}\), which depends on
+both \(E_a\) and \(T\). It is about 2 only for \(E_a \approx 50\ \mathrm{kJ\,mol^{-1}}\) near room temperature; for a
+barrier of \(100\ \mathrm{kJ\,mol^{-1}}\) it is nearly 4, and at \(1000\ \mathrm{K}\) a barrier of
+\(100\ \mathrm{kJ\,mol^{-1}}\) gives a factor of only \(1.13\). Use the rule for estimates, never for an answer.
+\end{misconception}
+
+\begin{exbox}{A rate constant at a new temperature}\label{ex:kin-k-new-temp}
+The decomposition of \(\mathrm{N_2O_5}\) has \(k = 4.98\times10^{-4}\ \mathrm{s^{-1}}\) at \(318\ \mathrm{K}\) and
+\(E_a = 103\ \mathrm{kJ\,mol^{-1}}\). Find \(k\) and the half-life at \(348\ \mathrm{K}\).
+
+\emph{What we know.} \(k_1\), \(T_1\), \(E_a\), \(T_2\).
+\emph{What we want.} \(k_2\), then \(t_{1/2} = 0.693/k_2\).
+\emph{Plan.} Two-temperature form, solved for \(k_2/k_1\).
+
+\emph{Solve.} \(1/318 - 1/348 = 2.711\times10^{-4}\ \mathrm{K^{-1}}\);
+\(\ln(k_2/k_1) = (103\,000/8.314)\times2.711\times10^{-4} = 3.358\), so \(k_2/k_1 = e^{3.358} = 28.7\) and
+\(k_2 = 28.7\times4.98\times10^{-4} = 1.43\times10^{-2}\ \mathrm{s^{-1}}\). \(t_{1/2} = 0.693/1.43\times10^{-2} = 48\ \mathrm{s}\).
+
+\emph{Check.} Thirty kelvin is three steps of ten; at roughly a factor of 3 per step we expect about \(3^3 = 27\), close
+to \(28.7\). At \(318\ \mathrm{K}\) the half-life was \(0.693/4.98\times10^{-4} = 1392\ \mathrm{s}\), about 23 minutes; at
+\(348\ \mathrm{K}\) it is under a minute.
+\end{exbox}
+
+The Arrhenius equation has limits. Over a very wide range of temperature the plot curves slightly, because \(A\)
+depends a little on temperature (it contains the collision frequency, proportional to \(\sqrt{T}\)); for reactions of
+several steps, the measured \(E_a\) is a combination of the activation energies of the steps and of the enthalpies of
+any equilibria before the slow step, and can even be negative. Enzyme reactions show an optimum temperature, because
+the enzyme itself is destroyed by heat (Section~\ref{sec:kin-enzymes}). Within these limits it is one of the most
+reliable relations in chemistry.
+
+\subsection{Collision theory}\label{sec:kin-collision-theory}
+
+What do \(A\) and \(e^{-E_a/RT}\) mean, molecule by molecule? Collision theory, developed by Max Trautz and William
+Lewis around 1916--18, pictures the molecules of a gas as hard spheres and asks how many of their collisions lead to
+reaction, for a bimolecular step \(\mathrm{A + B \rightarrow}\) products.
+
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{Molecules must collide.} The number of A--B collisions per second in each unit volume is the
+  \textbf{collision frequency} \(Z_\mathrm{AB}\). It is proportional to the concentrations of A and B, to the target
+  area of the molecules and to their average relative speed (the mean free path and collision frequency of one
+  molecule are in \chref{ch:gases}, Section~\ref{sec:gas-mean-free-path}). In air at room temperature each molecule
+  collides about \(7\times10^{9}\) times a second.
+\item \textbf{The collision must be energetic enough.} Only the fraction \(e^{-E_a/RT}\) of collisions brings in at least
+  \(E_a\) (Section~\ref{sec:kin-maxwell-energy}).
+\item \textbf{The collision must be suitably oriented.} The atoms that are to be bonded must meet. When hydroxide ion
+  meets bromomethane, only an approach to the carbon from the side opposite the bromine leads to substitution
+  (the backside attack of the S\(_\mathrm{N}\)2 reaction, \chref{ch:halo}); a collision on the bromine end bounces off
+  (Figure~\ref{fig:kin-collision-orientation}). The fraction of collisions with a suitable orientation is the
+  \textbf{steric factor} (or probability factor) \(P\), between 0 and 1.
+\end{itemize}
+
+\begin{keybox}{Collision theory}
+\[
+\text{rate} = P\,Z_\mathrm{AB}\,e^{-E_a/RT}.
+\]
+Comparing with \(k = Ae^{-E_a/RT}\), the pre-exponential factor \(A\) is \(P\) times the collision frequency at unit
+concentrations. Stated without derivation; the formula for \(Z_\mathrm{AB}\) comes from the kinetic theory of gases.
+\end{keybox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{kin_collision_orientation}
+\figcaption{fig:kin-collision-orientation}{Orientation matters. (a) A hydroxide ion that strikes bromomethane on the
+carbon, opposite the bromine, can form the C--O bond as the C--Br bond breaks: an effective collision. (b) The same ion
+striking the bromine end, even with plenty of energy, cannot form a C--O bond and bounces away: an ineffective
+collision. The steric factor \(P\) is the fraction of collisions with a suitable orientation.}
+\end{figure}
+
+\begin{exbox}{How many collisions succeed?}\label{ex:kin-collision}
+In a gas at \(300\ \mathrm{K}\) and \(1\ \mathrm{bar}\) (\(0.040\ \mathrm{mol\,L^{-1}}\) of molecules), the molecules collide
+with one another about \(1.4\times10^{8}\ \mathrm{mol\,L^{-1}\,s^{-1}}\) times (in moles of collisions). (a) If every
+collision between two molecules destroyed both of them, roughly how long would the gas last? (b) For a reaction with
+\(E_a = 100\ \mathrm{kJ\,mol^{-1}}\) and \(P = 1\), what is the rate of reaction?
+
+\emph{What we know.} Collision rate \(Z = 1.4\times10^{8}\ \mathrm{mol\,L^{-1}\,s^{-1}}\); \(c = 0.040\ \mathrm{M}\);
+\(f = e^{-E_a/RT}\).
+\emph{What we want.} A time and a rate.
+\emph{Plan.} (a) Each collision uses two molecules, so the gas is used at \(2Z\); time \(\approx c/2Z\).
+(b) Rate \(= Z\times f\) in moles of reacting collisions, each using two molecules.
+
+\emph{Solve.} (a) \(0.040/(2\times1.4\times10^{8}) = 1.4\times10^{-10}\ \mathrm{s}\), about a tenth of a nanosecond.
+(b) \(E_a/RT = 100\,000/(8.314\times300) = 40.1\); \(f = e^{-40.1} = 3.9\times10^{-18}\). Rate of loss of molecules
+\(= 2\times1.4\times10^{8}\times3.9\times10^{-18} = 1.1\times10^{-9}\ \mathrm{mol\,L^{-1}\,s^{-1}}\).
+
+\emph{Check.} At that rate the \(0.040\ \mathrm{M}\) of gas would last about \(0.040/1.1\times10^{-9} = 4\times10^{7}\ \mathrm{s}\),
+more than a year. The barrier alone turns a reaction that would be over in a fraction of a nanosecond into one that
+takes a year; only about four collisions in \(10^{18}\) succeed.
+\end{exbox}
+
+Collision theory gives about the right \(A\) for reactions between simple atoms and small molecules, with \(P\) close to
+1. For larger molecules the measured \(A\) is often far smaller than the collision frequency, and \(P\) has to be made
+small to fit, which is a confession that the theory has no way of calculating it: it counts collisions but knows nothing
+of the shapes and electron clouds of the molecules. It also does not apply as it stands to reactions in solution, where
+molecules are hemmed in by solvent. The more complete transition-state theory, which treats the activated complex as a
+species in equilibrium with the reactants, is beyond the syllabus.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item What is the slope of a plot of \(\log k\) against \(1/T\)? (\(-E_a/2.303R\).)
+\item A reaction has \(E_a = 0\). How does its rate constant depend on temperature, according to Arrhenius? (Not at all:
+\(k = A\).)
+\item Why does a catalyst not change \(\Delta_\mathrm{r}H\)? (It lowers \(E_{a,\mathrm{f}}\) and \(E_{a,\mathrm{b}}\) by the
+same amount; their difference is unchanged.)
+\item Name the three conditions of collision theory for a reaction. (A collision; energy at least \(E_a\); a suitable
+orientation.)
+\item Two reactions have \(E_a = 40\) and \(120\ \mathrm{kJ\,mol^{-1}}\). Which is more sensitive to temperature? (The
+one with \(120\); the slope of its Arrhenius plot is three times as steep.)
+\end{enumerate}
+\end{remarkbox}
+
+The last way to speed up a reaction is not to supply more energy, but to lower the barrier. That is what a catalyst
+does, and it is the subject of the last part.
+
+\section{Catalysis}\label{sec:kin-part-catalysis}
+
+Nearly every chemical made in industry, and every reaction in a living cell, passes through a catalyst. Heating is a
+crude way to speed a reaction: it costs fuel, it speeds unwanted side reactions too, and it cannot be used on a reaction
+that is exothermic and reversible without lowering the yield, as the Haber process showed in \chref{ch:equilibrium}.
+A catalyst speeds the reaction at a fixed temperature by giving it a different path. This part says what a catalyst
+does to the energy profile, then looks at the three kinds the syllabus names: homogeneous catalysts, which share a phase
+with the reactants; heterogeneous catalysts, usually solids with gases or liquids, with their two key properties,
+activity and selectivity; and enzymes, the catalysts of life.
+
+\subsection{What a catalyst does}\label{sec:kin-catalyst-action}
+
+\begin{defbox}{Catalyst}
+A \textbf{catalyst} is a substance that increases the rate of a reaction without itself being used up: it is recovered
+chemically unchanged at the end, though it may change physically (a lump becoming powder). It works by providing an
+alternative reaction path, usually through an intermediate compound with the catalyst, whose highest barrier is lower
+than that of the uncatalysed reaction.
+\end{defbox}
+
+Figure~\ref{fig:kin-catalyst-profile} shows the idea. The uncatalysed reaction climbs one high barrier. In the catalysed
+path the reactant first combines with the catalyst (step 1), and the intermediate then gives the product and releases
+the catalyst (step 2); each step has a lower barrier than the uncatalysed one. The decomposition of hydrogen peroxide by
+iodide (Section~\ref{sec:kin-rds}) is exactly this, with \(\mathrm{IO^-}\) as the intermediate. Because \(E_a\) sits in an
+exponent, a modest lowering gives an enormous speeding-up; the reactants and products are unchanged, so
+\(\Delta_\mathrm{r}H\) and \(\Delta_\mathrm{r}G^\circ\) are unchanged, and both directions are lowered by the same amount, so
+\(K\) is unchanged too (Volume~I, \chref{ch:equilibrium}, Section~\ref{sec:eqm-catalysts}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{kin_catalyst_profile}
+\figcaption{fig:kin-catalyst-profile}{Uncatalysed (dark) and catalysed (blue) paths for the same reaction. The catalysed
+path runs through an intermediate with the catalyst and has two smaller barriers; its highest point is far lower than
+the summit of the uncatalysed path. The start and finish are the same, so \(\Delta_\mathrm{r}H\) is unchanged.}
+\end{figure}
+
+\begin{exbox}{How much faster? Lowering the barrier}\label{ex:kin-catalyst-factor}
+The decomposition of hydrogen peroxide has \(E_a \approx 75\ \mathrm{kJ\,mol^{-1}}\) uncatalysed and about
+\(56\ \mathrm{kJ\,mol^{-1}}\) with iodide. (a) Assuming the same \(A\), by what factor does iodide speed the reaction at
+\(298\ \mathrm{K}\)? (b) To what temperature would the uncatalysed reaction have to be heated to go as fast as the
+catalysed one at \(298\ \mathrm{K}\)?
+
+\emph{What we know.} \(k = Ae^{-E_a/RT}\), the same \(A\) for both paths.
+\emph{What we want.} \(k_\mathrm{cat}/k_\mathrm{uncat}\) at \(298\ \mathrm{K}\); a temperature \(T'\).
+\emph{Plan.} (a) The ratio is \(e^{(E_{a,\mathrm{uncat}} - E_{a,\mathrm{cat}})/RT}\). (b) Equal \(k\) needs equal
+\(E_a/RT\).
+
+\emph{Solve.} (a) \(\Delta E_a/RT = 19\,000/(8.314\times298) = 7.67\); \(e^{7.67} = 2.1\times10^{3}\): about two thousand
+times faster. (b) \(75\,000/T' = 56\,000/298\), so \(T' = 298\times75/56 = 399\ \mathrm{K}\).
+
+\emph{Check.} A \(25\%\) cut in the barrier is worth the same as \(100\ \mathrm{K}\) of heating, with none of the cost of the
+heat. Real values of \(A\) differ somewhat between the two paths, so the factor is an estimate.
+\end{exbox}
+
+\begin{misconception}
+``A catalyst is not involved in the reaction'', or ``a catalyst increases the yield''. A catalyst takes part, often in the
+rate-determining step (it appears in the rate law of the iodide reaction), and is regenerated afterwards. It cannot
+change the position of equilibrium, so it gives the same yield sooner; nor can it make a reaction with a positive
+\(\Delta_\mathrm{r}G\) go.
+\end{misconception}
+
+Two terms complete the vocabulary. A \textbf{promoter} is a substance that increases the activity of a catalyst
+without being a catalyst itself: molybdenum, or potassium and aluminium oxides, promote the iron of the Haber process.
+A \textbf{poison} is a substance that destroys the activity, usually by binding firmly to the active sites: arsenic
+poisons the platinum of the old contact process, and lead poisons the catalytic converter of a car, which is why
+converters need unleaded petrol.
+
+\subsection{Homogeneous catalysis}\label{sec:kin-homogeneous}
+
+In \textbf{homogeneous catalysis} the catalyst is in the same phase as the reactants, usually dissolved with them or
+mixed as a gas. The catalyst forms an intermediate compound in one step and is given back in a later step (the
+\emph{intermediate compound theory}). Three examples:
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item the acid (\(\mathrm{H^+}\)) catalysed hydrolysis of esters and of sucrose (Section~\ref{sec:kin-pseudo-first-order}):
+  protonation of the carbonyl oxygen makes the carbon more open to attack by water (\chref{ch:acids});
+\item the decomposition of hydrogen peroxide catalysed by iodide ions, through \(\mathrm{IO^-}\) (Section~\ref{sec:kin-rds});
+\item the old lead-chamber process for sulphuric acid, in which nitrogen monoxide catalyses the oxidation of sulphur
+  dioxide:
+  \(\mathrm{2NO + O_2 \rightarrow 2NO_2}\), then \(\mathrm{NO_2 + SO_2 \rightarrow SO_3 + NO}\); the NO is returned and the
+  two steps add to \(\mathrm{2SO_2 + O_2 \rightarrow 2SO_3}\).
+\end{itemize}
+Homogeneous catalysts act on every reactant molecule they meet and can be very selective, but they are hard to separate
+from the product, which is the main reason industry prefers solids.
+
+\subsection{Heterogeneous catalysis: activity and selectivity}\label{sec:kin-heterogeneous}
+
+In \textbf{heterogeneous catalysis} the catalyst is in a different phase, almost always a solid with gaseous or liquid
+reactants. The reaction happens on the surface, and the accepted picture, the \emph{adsorption theory}, has five steps:
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+\item diffusion of the reactants to the surface;
+\item \textbf{adsorption} of the reactants on the surface, at particular \emph{active sites}, forming weak chemical bonds
+  with the surface atoms (this \emph{chemisorption} stretches and weakens the bonds within the reactant);
+\item reaction between adsorbed species, through an intermediate on the surface;
+\item \textbf{desorption} of the products, freeing the sites;
+\item diffusion of the products away.
+\end{enumerate}
+Adsorption itself, and the difference between weak physisorption and the chemisorption of step 2, is the subject of
+\chref{ch:surface} (Section~\ref{sec:surf-physi-chemi}, with the energy curves of Figure~\ref{fig:surf-energy-curves};
+Section~\ref{sec:surf-applications} surveys catalysts among the uses of adsorption), so it is not repeated here. Here the important consequence is kinetic: if the surface is
+saturated, the rate is fixed by the number of sites, and the reaction is zero order (Section~\ref{sec:kin-zero-order});
+finely divided metals and porous supports are used because they offer more surface, and so more sites, per gram.
+Table~\ref{tab:kin-industrial-catalysts} lists the industrial examples the syllabus expects.
+
+\begin{tablebox}{Some industrial heterogeneous catalysts}
+\centering
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.4\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}\toprule
+Process & Reaction & Catalyst \\
+\midrule
+Haber process (ammonia) & \(\mathrm{N_2 + 3H_2 \rightleftharpoons 2NH_3}\) & iron, promoted by Mo or by \(\mathrm{K_2O}\) and \(\mathrm{Al_2O_3}\) \\
+Contact process (sulphuric acid) & \(\mathrm{2SO_2 + O_2 \rightleftharpoons 2SO_3}\) & \(\mathrm{V_2O_5}\) (formerly platinum) \\
+Ostwald process (nitric acid) & \(\mathrm{4NH_3 + 5O_2 \rightarrow 4NO + 6H_2O}\) & platinum--rhodium gauze \\
+Hydrogenation of vegetable oils & \(\mathrm{{>}C{=}C{<} + H_2 \rightarrow {>}CH{-}CH{<}}\) & finely divided nickel \\
+Methanol synthesis & \(\mathrm{CO + 2H_2 \rightarrow CH_3OH}\) & \(\mathrm{Cu/ZnO{-}Cr_2O_3}\) \\
+Catalytic converter & \(\mathrm{2CO + O_2 \rightarrow 2CO_2}\); \(\mathrm{2NO + 2CO \rightarrow N_2 + 2CO_2}\) & Pt, Pd, Rh on a ceramic support \\
+\bottomrule
+\end{tabular}
+\label{tab:kin-industrial-catalysts}
+\end{tablebox}
+
+\subsubsection{Activity}
+
+The \textbf{activity} of a catalyst is its ability to speed a reaction, and it depends above all on how strongly the
+reactants are chemisorbed. Too weak an adsorption and the reactant's bonds are hardly loosened, so little happens; too
+strong and the products cannot leave, so the sites are blocked. The best catalysts bind with intermediate strength. For
+the hydrogenation of alkenes on metals, activity rises from the metals of group 5 to those of group 11, with the
+maximum around groups 7 to 9 (iron, ruthenium, cobalt, rhodium, nickel and platinum near the top); this is why the
+transition metals, with partly filled d orbitals able to form bonds of moderate strength, dominate industrial catalysis.
+The activity of platinum is dramatic: a mixture of hydrogen and oxygen that can stand for years explodes when platinum
+is added, \(\mathrm{2H_2(g) + O_2(g) \xrightarrow{Pt} 2H_2O(l)}\).
+
+\subsubsection{Selectivity}
+
+The \textbf{selectivity} of a catalyst is its ability to direct a reaction towards one product when several are possible.
+The same two gases give different products on different catalysts:
+\[
+\begin{aligned}
+&\mathrm{CO(g) + 3H_2(g) \xrightarrow{Ni} CH_4(g) + H_2O(g)},\\
+&\mathrm{CO(g) + 2H_2(g) \xrightarrow{Cu/ZnO{-}Cr_2O_3} CH_3OH(g)},\\
+&\mathrm{CO(g) + H_2(g) \xrightarrow{Cu} HCHO(g)}.
+\end{aligned}
+\]
+A catalyst is selective because it speeds one path far more than the others; it does not create a product that the
+reactants could not form anyway. \textbf{Shape-selective} catalysts carry selectivity further. The zeolites are
+aluminosilicates with a honeycomb of pores of molecular size; only molecules that fit the pores can enter, react and leave.
+The zeolite ZSM-5, used in the petroleum industry, converts alcohols directly into petrol by dehydrating them to a
+mixture of hydrocarbons of the right size.
+
+\begin{exbox}{Choosing a catalyst}\label{ex:kin-selectivity}
+A plant has a supply of carbon monoxide and hydrogen. Which catalyst and mole ratio should it use to make (a) methanol,
+(b) methane? (c) A chemist claims that a new catalyst will raise the equilibrium yield of methanol at \(500\ \mathrm{K}\)
+and \(50\ \mathrm{bar}\). Comment.
+
+\emph{What we know.} The three reactions above; a catalyst changes rates, not \(K\).
+\emph{What we want.} A catalyst and a ratio for each product; a judgement on the claim.
+\emph{Plan.} Match each product with its selective catalyst; read the ratio from the balanced equation.
+
+\emph{Solve.} (a) \(\mathrm{Cu/ZnO{-}Cr_2O_3}\), with \(\mathrm{CO : H_2} = 1:2\). (b) Nickel, with \(1:3\). (c) Impossible as
+stated: at fixed temperature and pressure the equilibrium yield is set by \(K\). A better catalyst can only bring the
+mixture to equilibrium faster, or favour methanol over other possible products (selectivity), which may raise the amount
+of methanol obtained in a given time.
+
+\emph{Check.} Each ratio balances its equation: \(\mathrm{CO + 2H_2}\) has one C, one O, four H, as \(\mathrm{CH_3OH}\) does.
+\end{exbox}
+
+\subsection{Enzyme catalysis}\label{sec:kin-enzymes}
+
+Enzymes, the protein catalysts of living things, were described in Volume~II (\chref{ch:biomolecules},
+Section~\ref{sec:bio-enzymes}): a globular protein whose folded chain creates an \emph{active site} that binds one
+substrate. Here we look at their kinetics. Table~\ref{tab:kin-enzymes} gives the examples NCERT lists.
+
+\begin{tablebox}{Some enzyme-catalysed reactions}
+\centering
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.74\linewidth}@{}}\toprule
+Enzyme & Reaction catalysed \\
+\midrule
+invertase & sucrose \(+\) water \(\rightarrow\) glucose \(+\) fructose \\
+zymase (yeast) & glucose \(\rightarrow\) ethanol \(+\) carbon dioxide \\
+diastase (malt) & starch \(+\) water \(\rightarrow\) maltose \\
+maltase & maltose \(+\) water \(\rightarrow\) glucose \\
+urease (soya bean) & urea \(+\) water \(\rightarrow\) ammonia \(+\) carbon dioxide \\
+pepsin (stomach) & proteins \(\rightarrow\) peptides (amino acids, with trypsin in the intestine) \\
+\bottomrule
+\end{tabular}
+\label{tab:kin-enzymes}
+\end{tablebox}
+
+\subsubsection{The mechanism: lock and key}
+
+An enzyme E and its substrate S combine to an \textbf{enzyme--substrate complex} ES, which reacts on the enzyme and
+releases the product P and the unchanged enzyme:
+\[
+\mathrm{E + S \rightleftharpoons ES}\ \ (\text{fast}), \qquad \mathrm{ES \longrightarrow E + P}\ \ (\text{slower}).
+\]
+The fit of substrate to active site was pictured by Emil Fischer as a \textbf{lock and key}: only a key of the right
+shape opens the lock, which is why an enzyme acts on one substrate, or one kind of bond, and not on others. The modern
+refinement, \emph{induced fit}, has the site close slightly round the substrate as it binds. Held in the site, the
+substrate is strained towards the shape of the transition state and surrounded by acidic and basic groups placed exactly
+where they are needed, so the barrier is very much lower. Enzymes are unmatched in efficiency: one molecule can turn over
+a million substrate molecules a minute, and rate enhancements of \(10^{10}\) or more are common.
+
+\subsubsection{Saturation: the Michaelis--Menten picture}
+
+How does the rate of an enzyme reaction depend on the substrate concentration? At low \([\mathrm{S}]\) most enzyme
+molecules are free, and doubling \([\mathrm{S}]\) doubles the number of ES complexes formed each second: the rate is first
+order in S. At high \([\mathrm{S}]\) almost every enzyme molecule is already holding a substrate; adding more substrate
+makes no difference, just as more ammonia makes no difference to a saturated platinum surface, and the rate levels off at a
+maximum \(V_\mathrm{max}\): zero order in S. In between the curve bends smoothly
+(Figure~\ref{fig:kin-michaelis-menten}). The substrate concentration that gives half the maximum rate is the
+\textbf{Michaelis constant} \(K_\mathrm{M}\); a small \(K_\mathrm{M}\) means an enzyme that binds its substrate tightly. This is
+the Michaelis--Menten picture (1913), described here qualitatively. The maximum rate is proportional to the total
+amount of enzyme, so at saturation the rate is first order in the enzyme.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{kin_michaelis_menten}
+\figcaption{fig:kin-michaelis-menten}{Rate of an enzyme-catalysed reaction against substrate concentration, for a fixed
+amount of enzyme (drawn with \(V_\mathrm{max} = 4.0\) and \(K_\mathrm{M} = 2.0\) in arbitrary units). At low \([\mathrm{S}]\)
+the rate rises in proportion (first order); at high \([\mathrm{S}]\) the enzyme is saturated and the rate levels off at
+\(V_\mathrm{max}\) (zero order). Half the maximum rate is reached at \([\mathrm{S}] = K_\mathrm{M}\).}
+\end{figure}
+
+\begin{beyondbox}{The Michaelis--Menten equation}
+For the mechanism above the rate is \(V_\mathrm{max}[\mathrm{S}]/(K_\mathrm{M} + [\mathrm{S}])\) (stated without proof). When
+\([\mathrm{S}] \ll K_\mathrm{M}\) the denominator is nearly \(K_\mathrm{M}\) and the rate is \((V_\mathrm{max}/K_\mathrm{M})[\mathrm{S}]\),
+first order; when \([\mathrm{S}] \gg K_\mathrm{M}\) it is nearly \(V_\mathrm{max}\), zero order; at \([\mathrm{S}] = K_\mathrm{M}\) it is
+exactly \(V_\mathrm{max}/2\). It is not in the NCERT, NEET or JEE syllabi as an equation.
+\end{beyondbox}
+
+\begin{exbox}{Reading an enzyme rate curve}\label{ex:kin-enzyme-saturation}
+For a fixed amount of an enzyme the initial rates were (arbitrary units): \([\mathrm{S}] = 0.5\), rate \(0.80\); \(1.0\),
+\(1.33\); \(2.0\), \(2.00\); \(8.0\), \(3.20\); \(40\), \(3.81\). (a) What is the order in S at the lowest and the highest
+concentrations? (b) Estimate \(V_\mathrm{max}\) and \(K_\mathrm{M}\). (c) What happens to the rate at \([\mathrm{S}] = 40\) if the
+amount of enzyme is doubled?
+
+\emph{What we know.} The table; \(K_\mathrm{M}\) is the \([\mathrm{S}]\) at half the maximum rate.
+\emph{What we want.} Two orders, two constants, a prediction.
+\emph{Plan.} Compare rate ratios with concentration ratios at each end; read the plateau and its half.
+
+\emph{Solve.} (a) From \(0.5\) to \(1.0\) (doubling), the rate rises by \(1.33/0.80 = 1.66\), close to 2: nearly first order.
+From \(8.0\) to \(40\) (five times), the rate rises by only \(3.81/3.20 = 1.19\): close to zero order. (b) The rates level
+off a little above \(3.8\); \(V_\mathrm{max} \approx 4.0\). Half of that, \(2.0\), occurs at \([\mathrm{S}] = 2.0\), so
+\(K_\mathrm{M} \approx 2.0\). (c) Near saturation the rate is proportional to the amount of enzyme: it doubles, to about \(7.6\).
+
+\emph{Check.} The data are those of Figure~\ref{fig:kin-michaelis-menten}. Doubling the substrate at \([\mathrm{S}] = 40\) would
+barely change the rate; doubling the enzyme doubles it: at saturation the enzyme, not the substrate, is in short supply.
+\end{exbox}
+
+\subsubsection{Characteristics of enzyme catalysis}
+
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{Efficiency}: tiny amounts suffice, because each enzyme molecule is used again and again.
+\item \textbf{Specificity}: each enzyme catalyses one reaction or one kind of bond (lock and key); urease hydrolyses urea
+  and nothing else.
+\item \textbf{Optimum temperature}: the rate rises with temperature, as Arrhenius predicts, up to about \(298\)--\(310\ \mathrm{K}\);
+  above that the weak forces holding the active site fail (denaturation) and the rate collapses. Enzymes stop working
+  but survive in the cold, which is why food is frozen and not boiled for storage.
+\item \textbf{Optimum pH}: the acidic and basic groups of the site must be in the right state of protonation, so each
+  enzyme works in a narrow pH range, usually 5 to 7 (pepsin, in the stomach, near pH 2).
+\item \textbf{Activators and inhibitors}: some enzymes need metal ions (\(\mathrm{Na^+}\), \(\mathrm{Mn^{2+}}\), \(\mathrm{Co^{2+}}\),
+  \(\mathrm{Cu^{2+}}\)) or small molecules (coenzymes) to work; others are blocked by molecules that occupy the active
+  site, which is how many drugs and poisons act.
+\end{itemize}
+
+\begin{misconception}
+``Raising the temperature always speeds an enzyme reaction'', or ``adding more substrate always speeds it''. Both work
+only up to a point. Above the optimum temperature the enzyme is denatured and the rate falls; above saturation more
+substrate changes nothing. An enzyme reaction is the clearest case in this chapter of a rate law that changes its order
+with the conditions.
+\end{misconception}
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Does a catalyst change \(E_{a,\mathrm{b}}\)? (Yes, it lowers it by the same amount as \(E_{a,\mathrm{f}}\).)
+\item Classify the acid hydrolysis of an ester and the Haber process. (Homogeneous; heterogeneous.)
+\item Why is a heterogeneous catalyst used as a fine powder or on a porous support? (More surface, more active sites.)
+\item What does ``selectivity'' mean, in one sentence? (The ability to speed one of several possible reactions far more
+than the others, so that one product predominates.)
+\item Why is an enzyme reaction zero order in substrate at high \([\mathrm{S}]\)? (Every enzyme molecule is occupied; the
+rate is set by the amount of enzyme.)
+\end{enumerate}
+\end{remarkbox}
+
+Kinetics now joins thermodynamics. Thermodynamics, through \(\Delta G\) and \(K\), says where a reaction is going; kinetics,
+through \(k\), \(E_a\) and the mechanism, says how fast it gets there and by which road. A chemist needs both.
+
+\section{Summary}\label{sec:kin-summary}
+
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Rate:} the change of concentration per unit time, positive by convention. The average rate
+\(-\Delta[\mathrm{R}]/\Delta t\) belongs to an interval; the instantaneous rate is minus the slope of the tangent to the
+\([\mathrm{R}]\)--\(t\) curve (the limit of chords of shrinking width). For \(a\mathrm{A} + b\mathrm{B} \rightarrow c\mathrm{C}\),
+rate of reaction \(= -\frac1a\Delta[\mathrm{A}]/\Delta t = -\frac1b\Delta[\mathrm{B}]/\Delta t = +\frac1c\Delta[\mathrm{C}]/\Delta t\).
+\item \textbf{Factors:} the nature of the reactants, concentration (or pressure), temperature, surface area, catalysts and
+light. All act by changing how many collisions are energetic and suitably oriented.
+\item \textbf{Rate law:} rate \(= k[\mathrm{A}]^x[\mathrm{B}]^y\), found by experiment; orders \(x, y\) may be zero or fractional and
+need not equal the coefficients. Unit of \(k\): \((\mathrm{mol\,L^{-1}})^{1-n}\,\mathrm{s^{-1}}\) for overall order \(n\) (zero
+order \(\mathrm{mol\,L^{-1}\,s^{-1}}\), first \(\mathrm{s^{-1}}\), second \(\mathrm{L\,mol^{-1}\,s^{-1}}\)).
+\item \textbf{Molecularity and mechanism:} molecularity (1, 2, rarely 3) belongs to an elementary step, order to the measured
+rate law. The slow, rate-determining step fixes the rate law, with a fast pre-equilibrium substituted through its \(K\);
+intermediates do not appear in it, catalysts may. A reactant in large excess (water in ester and sucrose hydrolysis)
+gives a pseudo-first-order reaction.
+\item \textbf{Finding the order:} initial rates (\(r_2/r_1 = (c_2/c_1)^x\), with logarithms when the ratio is not simple), the
+straight-line plots (\([\mathrm{R}]\), \(\ln[\mathrm{R}]\) against \(t\)), constancy of \(k\) in an integrated law, and the
+dependence of the half-life on \([\mathrm{R}]_0\).
+\item \textbf{Integrated laws:} zero order \([\mathrm{R}] = [\mathrm{R}]_0 - kt\), \(t_{1/2} = [\mathrm{R}]_0/2k\); first order
+\([\mathrm{R}] = [\mathrm{R}]_0e^{-kt}\), \(k = (2.303/t)\log([\mathrm{R}]_0/[\mathrm{R}])\), \(t_{1/2} = 0.693/k\), independent of
+\([\mathrm{R}]_0\); equal fractions in equal times, \((\frac12)^n\) left after \(n\) half-lives, \(99.9\%\) gone after about ten.
+\item \textbf{Applications of first order:} radioactive decay (\(N = N_0e^{-\lambda t}\), activity \(\lambda N\), unaffected by
+temperature or chemistry); gas reactions followed by total pressure (for \(\mathrm{A \rightarrow B + C}\),
+\(p_\mathrm{A} = 2p_0 - p_t\)); any property linear in the extent, \(k = (2.303/t)\log[(x_\infty - x_0)/(x_\infty - x_t)]\).
+\item \textbf{Temperature:} \(k = Ae^{-E_a/RT}\); \(\ln k\) against \(1/T\) is a straight line of slope \(-E_a/R\) (the kinetic twin
+of the van 't Hoff plot); \(\ln(k_2/k_1) = (E_a/R)(1/T_1 - 1/T_2)\). The ``doubling per \(10\ \mathrm{K}\)'' rule fits only
+\(E_a \approx 50\ \mathrm{kJ\,mol^{-1}}\) near room temperature. \(\Delta_\mathrm{r}H = E_{a,\mathrm{f}} - E_{a,\mathrm{b}}\).
+\item \textbf{Energy distribution and collisions:} warming hardly changes the collision frequency but greatly enlarges the
+Maxwell--Boltzmann tail beyond \(E_a\), the fraction \(\approx e^{-E_a/RT}\). Collision theory: rate \(= PZ_\mathrm{AB}e^{-E_a/RT}\),
+needing a collision, enough energy and the right orientation (steric factor \(P\)).
+\item \textbf{Catalysis:} a catalyst opens a path of lower \(E_a\), is regenerated, and leaves \(\Delta_\mathrm{r}H\), \(\Delta_\mathrm{r}G^\circ\)
+and \(K\) unchanged. Homogeneous (same phase, intermediate compounds); heterogeneous (adsorption on active sites; activity
+best at intermediate adsorption strength; selectivity, including shape-selective zeolites); enzymes (lock and key,
+\(\mathrm{E + S \rightleftharpoons ES \rightarrow E + P}\), first order at low \([\mathrm{S}]\), zero order at saturation,
+optimum temperature and pH).
+\end{itemize}
+
+\smallskip\noindent\textbf{What to carry forward.} Kinetics completes the picture that thermodynamics began in
+\chref{ch:thermo} and \chref{ch:equilibrium}: \(\Delta G^\circ\) and \(K\) say where a reaction ends, \(k\), \(E_a\) and the
+mechanism say how fast and by which road, and the two meet in \(K = k_\mathrm{f}/k_\mathrm{b}\) and in the matching shapes of
+the Arrhenius and van 't Hoff plots. The surface step of heterogeneous catalysis, adsorption, is taken further in
+\chref{ch:surface}. Throughout Volume~II the same ideas decide which product forms: the slow step and its rate law
+separate S\(_\mathrm{N}\)1 from S\(_\mathrm{N}\)2 (\chref{ch:halo}), barrier heights explain the selectivity of halogenation
+(\chref{ch:hydrocarbons}), and enzymes, the most selective catalysts of all, run the chemistry of
+\chref{ch:biomolecules}.
+
+\section{Problem Types}\label{sec:kin-problem-types}
+
+\begin{archetype}{Rates of different species}\label{arch:kin-1}
+\tell A balanced equation and the rate of change of one species; the question asks for another species' rate or the rate
+of reaction.
+\method Divide each species' rate by its coefficient: the result is the same number, the rate of reaction. Reactants
+disappear (minus sign), products appear. If amounts in moles per unit time are given, divide by the volume first.
+\trap Equating raw rates of species with different coefficients, or forgetting the volume.
+
+\prob{NEET}\label{prob:kin-1-1} For \(\mathrm{N_2 + 3H_2 \rightarrow 2NH_3}\), \(\mathrm{N_2}\) is used at
+\(0.020\ \mathrm{M\,min^{-1}}\). The rate of formation of \(\mathrm{NH_3}\) is (a) \(0.010\) (b) \(0.020\) (c) \(0.040\)
+(d) \(0.060\ \mathrm{M\,min^{-1}}\).
+\sol (c): two \(\mathrm{NH_3}\) form for each \(\mathrm{N_2}\), so \(2\times0.020 = 0.040\ \mathrm{M\,min^{-1}}\).
+
+\prob{JEE Main}\label{prob:kin-1-2} For \(\mathrm{4NH_3 + 5O_2 \rightarrow 4NO + 6H_2O}\), NO forms at
+\(3.6\times10^{-3}\ \mathrm{M\,s^{-1}}\). Find the rates of disappearance of \(\mathrm{O_2}\) and of formation of water.
+\sol Rate of reaction \(= 3.6\times10^{-3}/4 = 9.0\times10^{-4}\ \mathrm{M\,s^{-1}}\). \(\mathrm{O_2}\): \(5\times9.0\times10^{-4} =
+4.5\times10^{-3}\ \mathrm{M\,s^{-1}}\); water: \(6\times9.0\times10^{-4} = 5.4\times10^{-3}\ \mathrm{M\,s^{-1}}\).
+
+\prob{JEE Advanced}\label{prob:kin-1-3} In a \(2.0\ \mathrm{L}\) vessel the reaction \(\mathrm{2A + B \rightarrow 3C}\) consumes
+B at \(0.030\ \mathrm{mol\,min^{-1}}\). Find the rate of reaction, \(-\Delta[\mathrm{A}]/\Delta t\), and the rate of formation of
+C in \(\mathrm{mol\,min^{-1}}\).
+\sol \(-\Delta[\mathrm{B}]/\Delta t = 0.030/2.0 = 0.015\ \mathrm{M\,min^{-1}}\), which is the rate of reaction (coefficient 1).
+\(-\Delta[\mathrm{A}]/\Delta t = 2\times0.015 = 0.030\ \mathrm{M\,min^{-1}}\); \(\Delta[\mathrm{C}]/\Delta t = 3\times0.015 =
+0.045\ \mathrm{M\,min^{-1}}\), that is \(0.045\times2.0 = 0.090\ \mathrm{mol\,min^{-1}}\).
+\end{archetype}
+
+\begin{archetype}{Order and the units of \texorpdfstring{$k$}{k}}\label{arch:kin-2}
+\tell A rate law or the unit of \(k\) is given, and the question asks for the order, a unit, or the effect of changing
+concentrations.
+\method Unit of \(k\) \(= (\mathrm{mol\,L^{-1}})^{1-n}\,\mathrm{s^{-1}}\), or \((\text{pressure})^{1-n}\,\mathrm{s^{-1}}\); read \(n\) from
+the power of L. For a change of concentrations, multiply the factor for each reactant raised to its order.
+\trap Taking the order from the coefficients, or forgetting that only a first-order \(k\) is independent of the
+concentration unit.
+
+\prob{NEET}\label{prob:kin-2-1} A rate constant is \(3.0\times10^{-4}\ \mathrm{L\,mol^{-1}\,s^{-1}}\). The order is (a) 0
+(b) 1 (c) 2 (d) 3.
+\sol (c): \(\mathrm{L^1}\) means \(n - 1 = 1\).
+
+\prob{JEE Main}\label{prob:kin-2-2} What is the unit of \(k\) for a reaction of order \(\tfrac32\) with pressures in atm?
+\sol \(\mathrm{atm^{1-3/2}\,s^{-1}} = \mathrm{atm^{-1/2}\,s^{-1}}\).
+
+\prob{JEE Advanced}\label{prob:kin-2-3} Convert (a) a first-order \(k = 0.0231\ \mathrm{min^{-1}}\) to \(\mathrm{s^{-1}}\);
+(b) a second-order \(k = 2.0\ \mathrm{L\,mol^{-1}\,s^{-1}}\) to \(\mathrm{cm^3\,molecule^{-1}\,s^{-1}}\).
+\sol (a) \(0.0231/60 = 3.85\times10^{-4}\ \mathrm{s^{-1}}\). (b) \(2.0\ \mathrm{L} = 2.0\times10^{3}\ \mathrm{cm^3}\), and one mole is
+\(6.022\times10^{23}\) molecules: \(2.0\times10^{3}/6.022\times10^{23} = 3.3\times10^{-21}\ \mathrm{cm^3\,molecule^{-1}\,s^{-1}}\).
+\end{archetype}
+
+\begin{archetype}{The method of initial rates}\label{arch:kin-3}
+\tell A table of initial rates for several starting concentrations; find the rate law and \(k\).
+\method Pick pairs of experiments that differ in one concentration only; \(r_2/r_1 = (c_2/c_1)^x\). Recognise simple powers or
+use \(x = \log(r_2/r_1)/\log(c_2/c_1)\). Then \(k\) from any experiment, with its unit; check with a second experiment.
+\trap Comparing two experiments in which two concentrations changed at once.
+
+\prob{NEET}\label{prob:kin-3-1} Doubling [A] quadruples the rate; doubling [B] leaves it unchanged. The rate law is
+(a) \(k[\mathrm{A}][\mathrm{B}]\) (b) \(k[\mathrm{A}]^2\) (c) \(k[\mathrm{A}]^2[\mathrm{B}]\) (d) \(k[\mathrm{B}]^2\).
+\sol (b): order 2 in A (\(2^2 = 4\)) and 0 in B.
+
+\prob{JEE Main}\label{prob:kin-3-2} For \(\mathrm{A + B \rightarrow}\) products: \([\mathrm{A}]_0, [\mathrm{B}]_0\) (M) and initial
+rate (\(\mathrm{M\,s^{-1}}\)) are \(0.10, 0.10, 3.0\times10^{-3}\); \(0.20, 0.10, 6.0\times10^{-3}\); \(0.10, 0.30,
+2.7\times10^{-2}\). Find the rate law and \(k\).
+\sol A doubled, rate doubled: order 1. B tripled, rate \(\times9\): order 2. Rate \(= k[\mathrm{A}][\mathrm{B}]^2\);
+\(k = 3.0\times10^{-3}/(0.10\times0.010) = 3.0\ \mathrm{L^2\,mol^{-2}\,s^{-1}}\).
+
+\prob{JEE Advanced}\label{prob:kin-3-3} Raising \([\mathrm{A}]_0\) from \(0.10\) to \(0.25\ \mathrm{M}\), all else fixed, raises the
+initial rate from \(1.00\times10^{-3}\) to \(3.95\times10^{-3}\ \mathrm{M\,s^{-1}}\). Find the order in A.
+\sol \(x = \log3.95/\log2.5 = 0.5966/0.3979 = 1.50\): order \(\tfrac32\) (check: \(2.5^{1.5} = 3.95\)).
+\end{archetype}
+
+\begin{archetype}{Mechanisms, molecularity and the slow step}\label{arch:kin-4}
+\tell A mechanism of elementary steps is given; find the rate law, the intermediate, a molecularity or the order.
+\method Write the rate of the slow step from its equation (elementary, so coefficients are orders). If it contains an
+intermediate formed in a fast equilibrium before it, replace the intermediate's concentration using that step's
+\(K\). Species used only after the slow step do not appear.
+\trap Writing the rate law from the overall equation, or leaving an intermediate in the final rate law.
+
+\prob{NEET}\label{prob:kin-4-1} Which statement is correct? (a) Molecularity can be zero. (b) Order can be fractional.
+(c) Molecularity is defined for a complex reaction as a whole. (d) Order is always equal to molecularity.
+\sol (b): orders are experimental and can be fractions; molecularity is a whole number belonging to one elementary step.
+
+\prob{JEE Main}\label{prob:kin-4-2} \(\mathrm{2A + B \rightarrow A_2B}\) goes by \(\mathrm{A + B \rightarrow AB}\) (slow) and
+\(\mathrm{AB + A \rightarrow A_2B}\) (fast). Find the rate law and the intermediate.
+\sol Rate \(= k[\mathrm{A}][\mathrm{B}]\), from the slow bimolecular step; AB is the intermediate. The second A reacts after the
+slow step and does not appear.
+
+\prob{JEE Advanced}\label{prob:kin-4-3} For \(\mathrm{2NO + O_2 \rightarrow 2NO_2}\) the proposed mechanism is
+\(\mathrm{2NO \rightleftharpoons N_2O_2}\) (fast, equilibrium constant \(K\)) then \(\mathrm{N_2O_2 + O_2 \rightarrow 2NO_2}\) (slow,
+\(k_2\)). Derive the rate law and give the overall order.
+\sol Rate \(= k_2[\mathrm{N_2O_2}][\mathrm{O_2}]\) and \([\mathrm{N_2O_2}] = K[\mathrm{NO}]^2\), so rate \(= k_2K[\mathrm{NO}]^2[\mathrm{O_2}]\):
+third order, as measured (Table~\ref{tab:kin-rate-laws}), from two bimolecular steps.
+\end{archetype}
+
+\begin{archetype}{Zero- and first-order integrated laws and half-lives}\label{arch:kin-5}
+\tell Concentrations, fractions or times for a reaction of known order; find \(k\), a time, a concentration or \(t_{1/2}\).
+\method Zero order: \([\mathrm{R}] = [\mathrm{R}]_0 - kt\), \(t_{1/2} = [\mathrm{R}]_0/2k\). First order: \(k =
+(2.303/t)\log([\mathrm{R}]_0/[\mathrm{R}])\), \(t_{1/2} = 0.693/k\); for ``\(x\%\) complete'', \([\mathrm{R}]_0/[\mathrm{R}] = 100/(100 - x)\);
+whole numbers of half-lives can be counted.
+\trap Using \([\mathrm{R}]_0/[\mathrm{R}] = 100/x\) for ``\(x\%\) complete'', or mixing \(\ln\) with \(2.303\).
+
+\prob{NEET}\label{prob:kin-5-1} A first-order reaction has \(t_{1/2} = 69.3\ \mathrm{s}\). Its rate constant is (a) \(0.01\)
+(b) \(0.1\) (c) \(0.693\) (d) \(10\ \mathrm{s^{-1}}\).
+\sol (a): \(k = 0.693/69.3 = 0.0100\ \mathrm{s^{-1}}\).
+
+\prob{JEE Main}\label{prob:kin-5-2} A first-order reaction is \(50\%\) complete in \(40\ \mathrm{min}\). How long does \(99.9\%\)
+completion take?
+\sol \(t = (t_{1/2}/0.693)\ln1000 = 40\times6.908/0.693 = 399\ \mathrm{min}\), almost exactly ten half-lives.
+
+\prob{JEE Advanced}\label{prob:kin-5-3} Reactions P (first order) and Q (zero order) both start at \(1.00\ \mathrm{M}\) and both
+have \(t_{1/2} = 10.0\ \mathrm{min}\). Find each concentration at \(15.0\) and at \(20.0\ \mathrm{min}\).
+\sol P: \(k = 0.0693\ \mathrm{min^{-1}}\); \(1.00\,e^{-1.04} = 0.354\ \mathrm{M}\) at \(15\ \mathrm{min}\), \(0.250\ \mathrm{M}\) at
+\(20\ \mathrm{min}\). Q: \(k = [\mathrm{R}]_0/2t_{1/2} = 0.0500\ \mathrm{M\,min^{-1}}\); \(1.00 - 0.75 = 0.25\ \mathrm{M}\) at \(15\ \mathrm{min}\),
+and \(0\) at \(20\ \mathrm{min}\) (complete). The zero-order reaction is behind at first but finishes first.
+\end{archetype}
+
+\begin{archetype}{Following a first-order gas reaction by its total pressure}\label{arch:kin-6}
+\tell A gas reaction at constant volume and temperature; total pressures at two times; find \(k\) or \(t_{1/2}\).
+\method Build a before--change--after table in pressures; express the reactant's partial pressure in terms of \(p_0\) and
+\(p_t\); then \(k = (2.303/t)\log(p_0/p_\mathrm{A})\).
+\trap Putting the total pressure into the formula as if it were the reactant's pressure.
+
+\prob{NEET}\label{prob:kin-6-1} \(\mathrm{A(g) \rightarrow B(g) + C(g)}\) starts with pure A at \(0.30\ \mathrm{atm}\). The total
+pressure when the reaction is complete is (a) \(0.15\) (b) \(0.30\) (c) \(0.45\) (d) \(0.60\ \mathrm{atm}\).
+\sol (d): each mole of gas becomes two, so \(2\times0.30 = 0.60\ \mathrm{atm}\).
+
+\prob{JEE Main}\label{prob:kin-6-2} \(\mathrm{N_2O_5(g) \rightarrow 2NO_2(g) + \tfrac12O_2(g)}\), first order, at constant volume:
+\(p_t = 0.500\ \mathrm{atm}\) at \(t = 0\) and \(0.512\ \mathrm{atm}\) at \(100\ \mathrm{s}\). Find \(k\).
+\sol If \(p_{\mathrm{N_2O_5}}\) falls by \(y\), \(p_t = 0.500 + \tfrac32y\), so \(y = 0.008\ \mathrm{atm}\) and
+\(p_{\mathrm{N_2O_5}} = 0.492\ \mathrm{atm}\). \(k = (2.303/100)\log(0.500/0.492) = 1.6\times10^{-4}\ \mathrm{s^{-1}}\).
+
+\prob{JEE Advanced}\label{prob:kin-6-3} Di-\textit{tert}-butyl peroxide decomposes by first-order kinetics,
+\(\mathrm{(CH_3)_3COOC(CH_3)_3(g) \rightarrow 2CH_3COCH_3(g) + C_2H_6(g)}\). From \(p_0 = 20.0\ \mathrm{kPa}\) the total pressure
+is \(26.0\ \mathrm{kPa}\) after \(30.0\ \mathrm{min}\) (illustrative values). Find \(k\), \(t_{1/2}\), and the total pressure at
+\(t_{1/2}\).
+\sol \(p_t = p_0 + 2x\), so \(x = 3.0\) and \(p_\mathrm{A} = 17.0\ \mathrm{kPa}\) (that is, \((3p_0 - p_t)/2\)).
+\(k = \ln(20.0/17.0)/30.0 = 5.42\times10^{-3}\ \mathrm{min^{-1}}\); \(t_{1/2} = 128\ \mathrm{min}\); at \(t_{1/2}\), \(x = 10.0\) and
+\(p_t = 20.0 + 20.0 = 40.0\ \mathrm{kPa}\).
+\end{archetype}
+
+\begin{archetype}{Radioactive decay}\label{arch:kin-7}
+\tell A half-life and a fraction, activity or time; find the missing one.
+\method First order: \(\lambda = 0.693/t_{1/2}\), \(t = (1/\lambda)\ln(N_0/N) = (1/\lambda)\ln(A_0/A)\); count half-lives when
+the fraction is a power of \(\tfrac12\).
+\trap Assuming that two half-lives finish the decay, or that temperature changes \(\lambda\).
+
+\prob{NEET}\label{prob:kin-7-1} The fraction of a radioactive sample left after three half-lives is (a) \(\tfrac13\)
+(b) \(\tfrac16\) (c) \(\tfrac18\) (d) \(\tfrac19\).
+\sol (c): \((\tfrac12)^3 = \tfrac18\).
+
+\prob{JEE Main}\label{prob:kin-7-2} \(^{32}\mathrm{P}\) has \(t_{1/2} = 14.3\) days. How long until its activity falls to \(10\%\)?
+\sol \(t = (14.3/0.693)\ln10 = 20.6\times2.303 = 47.5\) days.
+
+\prob{JEE Advanced}\label{prob:kin-7-3} A mixture contains isotopes X (\(t_{1/2} = 2.0\ \mathrm{h}\)) and Y (\(t_{1/2} = 6.0\ \mathrm{h}\))
+with equal activities at \(t = 0\). Find the ratio of the activity of Y to that of X after \(12\ \mathrm{h}\).
+\sol X has passed six half-lives (\(\tfrac1{64}\) of its activity left), Y two (\(\tfrac14\) left). Ratio \(=
+(\tfrac14)/(\tfrac1{64}) = 16\).
+\end{archetype}
+
+\begin{archetype}{The Arrhenius equation}\label{arch:kin-8}
+\tell Rate constants at two temperatures, or \(E_a\) and one \(k\); or a plot of \(\ln k\) against \(1/T\).
+\method \(\ln(k_2/k_1) = (E_a/R)(1/T_1 - 1/T_2)\) with \(E_a\) in J, \(R = 8.314\); for the same extent of reaction,
+\(k_2/k_1 = t_1/t_2\). Slope of \(\ln k\) against \(1/T\) is \(-E_a/R\) (of \(\log k\), \(-E_a/2.303R\)).
+\trap \(E_a\) in kJ with \(R\) in J, temperatures in \(^\circ\mathrm{C}\), or the factor 2.303 dropped.
+
+\prob{NEET}\label{prob:kin-8-1} The slope of a plot of \(\ln k\) against \(1/T\) is (a) \(E_a/R\) (b) \(-E_a/R\)
+(c) \(-E_a/2.303R\) (d) \(\ln A\).
+\sol (b): from \(\ln k = \ln A - (E_a/R)(1/T)\).
+
+\prob{JEE Main}\label{prob:kin-8-2} A rate constant doubles from \(300\) to \(310\ \mathrm{K}\). Find \(E_a\).
+\sol \(E_a = R\ln2/(1/300 - 1/310) = 8.314\times0.693/1.075\times10^{-4} = 53.6\ \mathrm{kJ\,mol^{-1}}\).
+
+\prob{JEE Advanced}\label{prob:kin-8-3} Reaction 1 has \(E_a = 40\ \mathrm{kJ\,mol^{-1}}\); reaction 2 has
+\(E_a = 60\ \mathrm{kJ\,mol^{-1}}\) and a pre-exponential factor 100 times larger. (a) Find \(k_1/k_2\) at \(300\ \mathrm{K}\).
+(b) At what temperature are the rate constants equal?
+\sol (a) \(k_1/k_2 = (1/100)e^{20\,000/(8.314\times300)} = 3037/100 = 30\). (b) Equal when \(e^{20\,000/RT} = 100\):
+\(T = 20\,000/(8.314\ln100) = 522\ \mathrm{K}\); above that reaction 2 is faster.
+\end{archetype}
+
+\begin{archetype}{Energy profiles and catalysts}\label{arch:kin-9}
+\tell Activation energies and \(\Delta_\mathrm{r}H\), or a catalyst's lowering of \(E_a\); find a barrier, a rate factor or a
+temperature.
+\method \(\Delta_\mathrm{r}H = E_{a,\mathrm{f}} - E_{a,\mathrm{b}}\); a catalyst lowers both barriers equally. Rate factor from a lowering
+\(\delta\): \(e^{\delta/RT}\) (same \(A\)). Equal rates need equal \(E_a/T\).
+\trap Thinking that a catalyst changes \(\Delta_\mathrm{r}H\), \(K\) or the yield, or lowers only the forward barrier.
+
+\prob{NEET}\label{prob:kin-9-1} A catalyst (a) lowers \(\Delta_\mathrm{r}H\) (b) increases \(K\) (c) lowers the activation
+energy of the forward and backward reactions (d) is consumed in the reaction.
+\sol (c): it provides a lower path for both directions and is regenerated.
+
+\prob{JEE Main}\label{prob:kin-9-2} For a reaction, \(E_{a,\mathrm{f}} = 150\ \mathrm{kJ\,mol^{-1}}\) and \(\Delta_\mathrm{r}H =
++50\ \mathrm{kJ\,mol^{-1}}\). Find \(E_{a,\mathrm{b}}\), and both barriers when a catalyst lowers \(E_{a,\mathrm{f}}\) to \(110\).
+\sol \(E_{a,\mathrm{b}} = 150 - 50 = 100\ \mathrm{kJ\,mol^{-1}}\). With the catalyst, \(110\) and \(60\ \mathrm{kJ\,mol^{-1}}\) (both
+lowered by 40).
+
+\prob{JEE Advanced}\label{prob:kin-9-3} A catalyst lowers \(E_a\) from \(80\) to \(60\ \mathrm{kJ\,mol^{-1}}\) (same \(A\)). (a) By
+what factor does it speed the reaction at \(300\ \mathrm{K}\)? (b) At what temperature would the uncatalysed reaction match the
+catalysed rate at \(300\ \mathrm{K}\)?
+\sol (a) \(e^{20\,000/(8.314\times300)} = e^{8.02} = 3.0\times10^{3}\). (b) \(80\,000/T = 60\,000/300\), so \(T = 400\ \mathrm{K}\).
+\end{archetype}
+
+\begin{archetype}{Heterogeneous and enzyme catalysis}\label{arch:kin-10}
+\tell A question on adsorption steps, activity, selectivity, or the dependence of an enzyme rate on substrate,
+temperature or pH.
+\method Surface catalysis: adsorption, reaction, desorption; saturation gives zero order. Selectivity: the catalyst picks
+one of several paths. Enzymes: \(\mathrm{E + S \rightleftharpoons ES \rightarrow E + P}\); first order in S at low \([\mathrm{S}]\),
+zero order at saturation; rate \(\propto\) amount of enzyme; optimum temperature and pH.
+\trap Assuming the rate always rises with \([\mathrm{S}]\) or with temperature.
+
+\prob{NEET}\label{prob:kin-10-1} At very high substrate concentration an enzyme reaction is (a) zero order in substrate
+(b) first order (c) second order (d) stopped.
+\sol (a): every enzyme molecule is occupied, so extra substrate has no effect.
+
+\prob{JEE Main}\label{prob:kin-10-2} Name the product of \(\mathrm{CO + H_2}\) over (a) Ni, (b) \(\mathrm{Cu/ZnO{-}Cr_2O_3}\),
+(c) Cu, and say which property of catalysts this shows.
+\sol (a) \(\mathrm{CH_4}\) (with water); (b) \(\mathrm{CH_3OH}\); (c) HCHO. Selectivity.
+
+\prob{JEE Advanced}\label{prob:kin-10-3} An enzyme reaction obeys \(V_\mathrm{max}[\mathrm{S}]/(K_\mathrm{M} + [\mathrm{S}])\). What
+fraction of \(V_\mathrm{max}\) is reached at \([\mathrm{S}] = K_\mathrm{M}/3\), and what happens to the rate at
+\([\mathrm{S}] = 100K_\mathrm{M}\) if the substrate is doubled?
+\sol At \(K_\mathrm{M}/3\): \((1/3)/(1 + 1/3) = \tfrac14\) of \(V_\mathrm{max}\). At \(100K_\mathrm{M}\) the rate is \(0.990V_\mathrm{max}\);
+at \(200K_\mathrm{M}\), \(0.995V_\mathrm{max}\): practically unchanged (zero order).
+\end{archetype}
+
+\section{Practice Problems}\label{sec:kin-practice}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item For \(\mathrm{2A \rightarrow B}\), [A] falls from \(0.80\) to \(0.50\ \mathrm{M}\) in \(10\ \mathrm{min}\). Find the average rate
+of disappearance of A and the average rate of reaction.
+\item State the overall order and the unit of \(k\) for rate \(= k[\mathrm{A}]^{1/2}[\mathrm{B}]^2\).
+\item For rate \(= k[\mathrm{A}][\mathrm{B}]^2\), [A] is halved and [B] doubled. By what factor does the rate change?
+\item What are the order and the molecularity of \(\mathrm{2N_2O_5 \rightarrow 4NO_2 + O_2}\)?
+\item A first-order reaction has \(k = 1.15\times10^{-3}\ \mathrm{s^{-1}}\). Find its half-life.
+\item A zero-order reaction starts at \(0.50\ \mathrm{M}\) with \(k = 0.010\ \mathrm{M\,min^{-1}}\). When is it half over, and when
+complete?
+\item A first-order reaction is \(30\%\) complete in \(20\ \mathrm{min}\). Find \(k\) and \(t_{1/2}\).
+\item Why is the inversion of sucrose in dilute acid first order, although water is a reactant?
+\item Initial rates for \(\mathrm{A + B}\), as \([\mathrm{A}]_0\) (M), \([\mathrm{B}]_0\) (M), rate (\(\mathrm{M\,s^{-1}}\)):
+\(0.20, 0.20, 1.6\times10^{-4}\); \(0.40, 0.20, 6.4\times10^{-4}\); \(0.20, 0.40, 1.6\times10^{-4}\). Find the rate law, \(k\), and
+the initial rate for \([\mathrm{A}]_0 = 0.60\ \mathrm{M}\), \([\mathrm{B}]_0 = 0.10\ \mathrm{M}\).
+\item Wood from a tomb has one-eighth of the \(^{14}\mathrm{C}\) activity of living wood. How old is it?
+\item \(k = 2.0\times10^{-3}\ \mathrm{s^{-1}}\) at \(300\ \mathrm{K}\) and \(8.0\times10^{-3}\ \mathrm{s^{-1}}\) at \(320\ \mathrm{K}\). Find \(E_a\).
+\item What activation energy makes a rate triple between \(298\) and \(308\ \mathrm{K}\)?
+\item \(\mathrm{A(g) \rightarrow 2B(g)}\), first order, starts with pure A at \(0.60\ \mathrm{atm}\); after \(15\ \mathrm{min}\) the total
+pressure is \(0.84\ \mathrm{atm}\). Find \(k\).
+\item \(E_{a,\mathrm{f}} = 90\) and \(E_{a,\mathrm{b}} = 60\ \mathrm{kJ\,mol^{-1}}\). Is the reaction exo- or endothermic? A catalyst lowers
+\(E_{a,\mathrm{f}}\) by \(25\ \mathrm{kJ\,mol^{-1}}\): give both new barriers.
+\item For \(E_a = 60\ \mathrm{kJ\,mol^{-1}}\), by what factor does \(e^{-E_a/RT}\) grow from \(300\) to \(310\ \mathrm{K}\)? Compare with the
+growth in collision frequency.
+\item In the inversion of sucrose the rotation is \(+30^\circ\) at the start, \(+10^\circ\) after \(20\ \mathrm{min}\) and \(-10^\circ\) at the
+end. Find \(t_{1/2}\) and \(k\).
+\item A substance decays by two first-order paths at once, \(\mathrm{A \rightarrow B}\) (\(k_1 = 1.0\times10^{-3}\ \mathrm{s^{-1}}\)) and
+\(\mathrm{A \rightarrow C}\) (\(k_2 = 3.0\times10^{-3}\ \mathrm{s^{-1}}\)). Find the half-life of A and the percentage of B among the
+products.
+\end{enumerate}
+
+\subsection*{Answers}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item \(-\Delta[\mathrm{A}]/\Delta t = 0.30/10 = 0.030\ \mathrm{M\,min^{-1}}\); rate of reaction \(= 0.015\ \mathrm{M\,min^{-1}}\).
+\item Order \(\tfrac52\); unit \((\mathrm{mol\,L^{-1}})^{-3/2}\,\mathrm{s^{-1}} = \mathrm{L^{3/2}\,mol^{-3/2}\,s^{-1}}\).
+\item \(\tfrac12\times2^2 = 2\): the rate doubles.
+\item Order 1 (measured). Molecularity is not defined: the equation is not an elementary step.
+\item \(t_{1/2} = 0.693/1.15\times10^{-3} = 603\ \mathrm{s}\) (about 10 min).
+\item \(t_{1/2} = 0.50/(2\times0.010) = 25\ \mathrm{min}\); complete at \(0.50/0.010 = 50\ \mathrm{min}\).
+\item \(k = \ln(1/0.70)/20 = 0.0178\ \mathrm{min^{-1}}\); \(t_{1/2} = 0.693/0.0178 = 39\ \mathrm{min}\).
+\item Water is in such excess that its concentration hardly changes, and the acid is a catalyst; both are absorbed into
+\(k\), leaving rate \(= k[\text{sucrose}]\) (pseudo-first-order).
+\item A doubled, rate \(\times4\): order 2; B doubled, rate unchanged: order 0. Rate \(= k[\mathrm{A}]^2\),
+\(k = 1.6\times10^{-4}/0.040 = 4.0\times10^{-3}\ \mathrm{L\,mol^{-1}\,s^{-1}}\); new rate \(= 4.0\times10^{-3}\times0.60^2 =
+1.4\times10^{-3}\ \mathrm{M\,s^{-1}}\).
+\item Three half-lives: \(3\times5730 = 17\,190\) years (about \(1.7\times10^{4}\) years).
+\item \(E_a = 8.314\ln4/(1/300 - 1/320) = 55\ \mathrm{kJ\,mol^{-1}}\).
+\item \(E_a = 8.314\ln3/1.0895\times10^{-4} = 84\ \mathrm{kJ\,mol^{-1}}\).
+\item \(p_\mathrm{A} = 2p_0 - p_t = 0.36\ \mathrm{atm}\); \(k = \ln(0.60/0.36)/15 = 0.034\ \mathrm{min^{-1}}\).
+\item \(\Delta_\mathrm{r}H = 90 - 60 = +30\ \mathrm{kJ\,mol^{-1}}\), endothermic; new barriers \(65\) (forward) and \(35\) (backward)
+\(\mathrm{kJ\,mol^{-1}}\).
+\item \(e^{(60\,000/8.314)(1/300 - 1/310)} = 2.17\); the collision frequency grows by \(\sqrt{310/300} = 1.017\), under \(2\%\).
+\item Sucrose left \(\propto r_t - r_\infty\): \(20/40 = \tfrac12\) at \(20\ \mathrm{min}\), so \(t_{1/2} = 20\ \mathrm{min}\) and
+\(k = 0.693/20 = 0.035\ \mathrm{min^{-1}}\).
+\item A disappears with rate \((k_1 + k_2)[\mathrm{A}]\), first order with \(k = 4.0\times10^{-3}\ \mathrm{s^{-1}}\), so \(t_{1/2} =
+0.693/4.0\times10^{-3} = 173\ \mathrm{s}\). At every instant B and C form in the ratio \(k_1 : k_2 = 1 : 3\), so B is \(25\%\) of the
+products.
+\end{enumerate}
