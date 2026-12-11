@@ -78,6 +78,10 @@ standard library.
   `tab:halo-...`. Labels must be unique book-wide (stylecheck reports duplicates).
 - Inside a chapter: `\section` = a part of the chapter (formerly the source's `##`), `\subsection` =
   a numbered topic (formerly `### N.`), `\subsubsection` = a run-in topic.
+- **Revision sheets** (back matter, after Volume IV; added 2026-12-11): `chapters/revision/vN-chNN.tex`, one per
+  chapter, `\begin{revisionsheet}{ch:label}` with `\revhead{...}` sections (Key ideas, Key equations or Key reactions,
+  Data to remember, always ending with Common traps). Each must stay **one page**; every fact must match its chapter, so
+  when you change a value in a chapter, grep its sheet too. Check with the `main.toc` page numbers after a full build.
 - **Every chapter ends in this order**: `\section{Summary}`, `\section{Problem Types}`,
   `\section{Practice Problems}` (an `enumerate`, then `\subsection*{Answers}` with an `enumerate` of
   the same length), and optionally `\section{Challenge Problems}`.

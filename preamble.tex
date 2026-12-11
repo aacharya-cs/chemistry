@@ -58,6 +58,9 @@
 \usepackage[section]{placeins}
 \usepackage{emptypage}
 \usepackage[expansion=false]{microtype}
+% the back-of-book index (entries are \index{...} at the place a term is defined or treated)
+\usepackage{imakeidx}
+\makeindex[columns=2,intoc,title=Index]
 \usepackage{hyperref}
 
 % ------------------------------------------------------- native figures ---
@@ -440,6 +443,26 @@
 \newcommand{\ncertchapter}[2]{%
   \setcounter{chapter}{\numexpr#1-1\relax}%
   \chapter{#2}}
+
+% --- revision sheets (back matter) -----------------------------------------
+% \revisionsheets starts the collection; each chapter's one-page sheet is
+% \begin{revisionsheet}{ch:label} ... \end{revisionsheet}, in two columns, small type,
+% headed by the chapter's title and a link to it. \revhead{Key ideas} etc. inside.
+\newcommand{\revisionsheets}{%
+  \cleardoublepage
+  \def\currvol{R}\def\chapterword{revision}%
+  \chapter*{Revision Sheets}\markboth{Revision Sheets}{Revision Sheets}%
+  \addcontentsline{toc}{chapter}{Revision Sheets}}
+\newenvironment{revisionsheet}[1]{%
+  \clearpage\phantomsection
+  \addcontentsline{toc}{section}{\protect\nameref{#1}}%
+  \markboth{Revision Sheets}{\nameref{#1}}%
+  \noindent{\large\bfseries\nameref{#1}}\hfill{\small\chref{#1}}\par
+  \vspace{1mm}\hrule\vspace{2.5mm}%
+  \small\setlength{\columnsep}{6mm}%
+  \begin{multicols}{2}\raggedcolumns\setlength{\parindent}{0pt}}
+  {\end{multicols}}
+\newcommand{\revhead}[1]{\par\smallskip\noindent{\bfseries\color{black}#1}\par\nopagebreak[4]\vspace{0.5mm}}
 
 % \partdivider{Letter}{Title}{thesis}{chapter list}
 \newcommand{\partdivider}[4]{%
