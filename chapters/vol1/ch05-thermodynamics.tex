@@ -770,7 +770,7 @@ every instant it is only infinitesimally below the gas pressure, \(p_\mathrm{ext
 \(w = -p_\mathrm{ext}\Delta V\) can be used only for each tiny step, and adding infinitely many tiny steps needs
 one new mathematical idea.
 
-\begin{methodbox}{Maths toolkit: area under a curve and the natural logarithm}
+\begin{methodbox}{Maths toolkit: area under a curve and the natural logarithm}\label{tk:thermo-ln-area}
 \begin{enumerate}
 \tightlist
 \item \textbf{Work is an area.} On a graph of \(p\) against \(V\), \(p\,\Delta V\) for one stage is the area of
@@ -778,7 +778,7 @@ one new mathematical idea.
   infinitely many thin strips, it is the area under the curve. Adding up infinitely many thin strips is called
   \emph{integration}, written \(\int\); you need only the picture of strips under a curve, not the technique.
 \item \textbf{One result, stated without proof} (it needs calculus, met in Class~12 mathematics): the area under the
-  curve \(y = 1/x\) between \(x = a\) and \(x = b\) is \(\ln(b/a)\), the \emph{natural logarithm} of the ratio.
+  curve \(y = 1/x\) between \(x = a\) and \(x = b\) is \(\ln(b/a)\), the \emph{natural logarithm}\index{natural logarithm} of the ratio.
 \item \textbf{Using \(\ln\).} It is a key on a scientific calculator: \(\ln 2 = 0.693\), \(\ln 1 = 0\), and
   \(\ln x\) is positive for \(x > 1\), negative for \(x < 1\). Doubling the volume always gives \(\ln 2\), whatever
   the starting volume, because only the ratio matters.
@@ -1405,8 +1405,9 @@ expands.}
 \(C_p - C_V = R\). The ratio\index{heat capacity!Cp - CV@$C_p - C_V$}\index{heat capacity!ratio, gamma@ratio, $\gamma$} \(\gamma = C_p/C_V\) is always greater than \(1\). For a monatomic gas (He, Ar),
 whose molecules have only translational kinetic energy, \(C_V = \tfrac32R\), \(C_p = \tfrac52R\),
 \(\gamma = \tfrac53 \approx 1.67\); for a diatomic gas (\(\mathrm{N_2}\), \(\mathrm{O_2}\)) near room temperature,
-rotation adds to the energy store: \(C_V = \tfrac52R\), \(C_p = \tfrac72R\), \(\gamma = \tfrac75 = 1.40\). (These
-values come from the kinetic theory of \chref{ch:gases} and are stated here without proof.)
+rotation adds to the energy store: \(C_V = \tfrac52R\), \(C_p = \tfrac72R\), \(\gamma = \tfrac75 = 1.40\). (The monatomic
+value follows from the kinetic-theory result of \chref{ch:gases} that the translational energy is \(\tfrac32RT\)
+per mole; the diatomic value, with rotation added, is stated here without proof.)
 \end{keybox}
 
 The extra heat capacity at constant pressure is precisely the energy diverted into expansion work: per mole and
@@ -1657,7 +1658,7 @@ rises to \(304.8\ \mathrm{K}\). Find the enthalpy of neutralisation. Take the so
 
 \textbf{What we know.} Total mass \(100\ \mathrm{g}\) (both solutions, density about \(1\ \mathrm{g\,mL^{-1}}\)),
 \(c = 4.18\ \mathrm{J\,g^{-1}\,K^{-1}}\), \(\Delta T = 304.8 - 298.0 = 6.8\ \mathrm{K}\); amounts
-\(n = cV = (1.00)(0.0500) = 0.0500\ \mathrm{mol}\) of each.
+\(n = (1.00\ \mathrm{mol\,L^{-1}})(0.0500\ \mathrm{L}) = 0.0500\ \mathrm{mol}\) of each.
 
 \textbf{What we want.} \(\Delta H\) per mole of water formed, \(\mathrm{H^+(aq) + OH^-(aq) \to H_2O(l)}\).
 
@@ -1730,10 +1731,10 @@ reaction without running it.
 
 \section{Thermochemistry}\label{sec:thermo-part-thermochemistry}
 
-Class 10 sorted reactions into two kinds: \emph{exothermic} ones that give out heat (burning, respiration,
-neutralisation) and \emph{endothermic} ones that take it in (the decomposition of calcium carbonate, the
-electrolysis of water). It did not ask \emph{how much} heat, or how one could predict the amount without
-doing the experiment. That is the question of this part.
+Section~\ref{sec:thermo-exothermic-endothermic-processes} turned the Class~10 words \emph{exothermic} and
+\emph{endothermic} into the sign of \(\Delta H\), and calorimetry has just measured its size. What Class~10 never
+asked is how one could predict \emph{how much} heat a reaction gives without doing the experiment. That is the
+question of this part.
 
 Calorimetry gives the enthalpy change of one reaction at a time. There are millions of reactions, and many
 cannot be run cleanly in a calorimeter. Because \(H\) is a state function, a short table of standard values is
@@ -1993,7 +1994,7 @@ turn to the bonds themselves.
 
 \subsection{Bond enthalpies and reaction enthalpy}\label{sec:thermo-bond-enthalpies-reaction}
 
-Class 10 described a covalent bond as a shared pair of electrons holding two atoms together. A chemical
+Class~10 described a covalent bond as a shared pair of electrons holding two atoms together. A chemical
 reaction rearranges which atoms are bonded to which, so its energy change should be the energy of the old bonds
 broken against the energy of the new bonds made. When formation data are not available, a reaction enthalpy
 can be estimated in exactly this way. \chref{ch:bonding} defined the \textbf{bond enthalpy}\index{bond enthalpy!reaction enthalpy from} as the enthalpy
@@ -2103,8 +2104,8 @@ with water vapour. Condensing two moles of steam releases \(2 \times 44.0 = 88\ 
 \(-804 - 88 = -892\ \mathrm{kJ\,mol^{-1}}\) with liquid water.
 
 \textbf{Check.} Formation enthalpies give \(-802.3\) (vapour) and \(-890.3\) (liquid). The bond method works
-only for gases; forgetting the condensation step would have left an error of \(88\ \mathrm{kJ}\), ten times
-larger than the error of the averages themselves.
+only for gases; forgetting the condensation step would have left an error of \(88\ \mathrm{kJ}\), about fifty
+times larger than the error of the averages themselves (under \(2\ \mathrm{kJ}\) here).
 \end{exbox}
 
 \begin{misconception}
@@ -2196,7 +2197,7 @@ Section~\ref{sec:sblk-contest}).
 \textbf{Neutralisation}\index{enthalpy!of neutralisation}\index{enthalpy of neutralisation} \(\Delta_\mathrm{neut}H\): one mole of water formed from an acid and a base in dilute
 solution. For any strong acid with any strong base it is about \(-57.1\ \mathrm{kJ\,mol^{-1}}\), because the
 reaction is always the same, \(\mathrm{H^+(aq) + OH^-(aq) \to H_2O(l)}\) (the other ions are spectators). With
-a weak acid or base the value is less negative, because some energy is first spent ionising it. Class 10 called
+a weak acid or base the value is less negative, because some energy is first spent ionising it. Class~10 called
 neutralisation exothermic; this is the number behind that word.
 
 \begin{misconception}
@@ -2581,7 +2582,7 @@ We now need a quantity that measures ``number of ways''. The number \(W\) itself
 and their numbers of ways \emph{multiply}, \(W = W_1 W_2\), whereas a property like energy or mass simply
 \emph{adds}. The function that turns multiplying into adding is the logarithm.
 
-\begin{methodbox}{Maths toolkit: the logarithm turns products into sums}
+\begin{methodbox}{Maths toolkit: the logarithm turns products into sums}\label{tk:thermo-ln-sums}
 The natural logarithm was met as an area in Section~\ref{sec:thermo-pressure-volume-work}. Two more facts are
 needed here.
 \begin{enumerate}
@@ -2597,7 +2598,7 @@ needed here.
 \begin{defbox}{Entropy}
 \textbf{Entropy}\index{entropy} \(S\) is a measure of the number of microscopic ways \(W\) in which a system's energy and matter
 can be arranged while it remains in the same macroscopic state. Boltzmann's equation\index{Boltzmann equation for entropy} makes this exact:
-\(S = k_\mathrm{B}\ln W\), where \(k_\mathrm{B} = R/N_\mathrm{A} = 1.381\times10^{-23}\ \mathrm{J\,K^{-1}}\) is the
+\(S = k_\mathrm{B}\ln W\), where \(k_\mathrm{B} = R/N_A = 1.381\times10^{-23}\ \mathrm{J\,K^{-1}}\) is the
 Boltzmann constant. More accessible arrangements means higher entropy. Entropy is a state function and is
 extensive; molar entropies are in \(\mathrm{J\,K^{-1}\,mol^{-1}}\).
 \end{defbox}
@@ -2614,11 +2615,11 @@ four particles are a minute system.
 
 Counting gives a real, measurable number when applied to a mole. Let one mole of an ideal gas expand into twice
 its volume. Each molecule now has twice as many places to be, so \(W\) is multiplied by \(2\) for every molecule,
-by \(2^{N_\mathrm{A}}\) in all. The entropy rises by
+by \(2^{N_A}\) in all. The entropy rises by
 \[
-\Delta S = k_\mathrm{B}\ln 2^{N_\mathrm{A}} = N_\mathrm{A}k_\mathrm{B}\ln 2 = R\ln 2 = 5.76\ \mathrm{J\,K^{-1}\,mol^{-1}},
+\Delta S = k_\mathrm{B}\ln 2^{N_A} = N_Ak_\mathrm{B}\ln 2 = R\ln 2 = 5.76\ \mathrm{J\,K^{-1}\,mol^{-1}},
 \]
-using \(\ln(a^n) = n\ln a\) and \(N_\mathrm{A}k_\mathrm{B} = R\). The next subsection obtains exactly this value
+using \(\ln(a^n) = n\ln a\) and \(N_Ak_\mathrm{B} = R\). The next subsection obtains exactly this value
 from measurements of heat, with no counting at all.
 
 The qualitative rules follow from counting:
@@ -3284,7 +3285,7 @@ build up, the push weakens, until at one particular composition it vanishes. Tha
   \(\mathrm{d}G = V\,\mathrm{d}p - S\,\mathrm{d}T\). At constant \(T\), \(\mathrm{d}G = V\,\mathrm{d}p\).
 \item For one mole of ideal gas \(V = RT/p\), so \(\mathrm{d}G = RT\,\mathrm{d}p/p\). Adding the steps from the
   standard pressure \(p^\circ = 1\ \mathrm{bar}\) to \(p\) (the same \(\int\mathrm{d}p/p\) as in the isothermal
-  work):
+  work), the molar Gibbs energy is
   \(G_\mathrm{m}(p) = G_\mathrm{m}^\circ + RT\ln(p/p^\circ)\), or, with \(p\) in bar,
   \(G_\mathrm{m} = G_\mathrm{m}^\circ + RT\ln p\).
 \item \textbf{For the reaction}, \(\Delta_\mathrm{r}G = cG_\mathrm{m}(\mathrm{C}) + dG_\mathrm{m}(\mathrm{D}) -
@@ -3557,7 +3558,7 @@ work is done \emph{by} the system? \sol \(\Delta U = 0\), so \(w = -q = -500\ \m
 \prob{JEE Advanced}\label{prob:thermo-5-3} \(1.00\ \mathrm{mol}\) of an ideal gas at \(300\ \mathrm{K}\) is compressed
 isothermally from \(2.0\ \mathrm{bar}\) to \(4.0\ \mathrm{bar}\), (a) reversibly, (b) in one step against a constant
 \(4.0\ \mathrm{bar}\). Find \(w\) for each. \sol (a) \(w = -nRT\ln(p_1/p_2) = -(8.314)(300)\ln(0.5) = +1729\ \mathrm{J}\).
-(b) \(V_1 = RT/p_1 = (0.0831)(300)/2.0 = 12.5\ \mathrm{L}\), \(V_2 = 6.23\ \mathrm{L}\);
+(b) \(V_1 = RT/p_1 = (0.0831)(300)/2.0 = 12.47\ \mathrm{L}\), \(V_2 = 6.23\ \mathrm{L}\);
 \(w = -(4.0)(6.23 - 12.47) = +24.9\ \mathrm{L\,bar} = +2.49\ \mathrm{kJ}\). The one-step compression needs more work: the
 reversible path needs the minimum.
 \end{archetype}
@@ -4128,7 +4129,8 @@ shows only the order of magnitude.)
 \item
   \(\Delta_\mathrm{r}H^\circ = (-635.1) + (-393.5) - (-1206.9) = +178.3\ \mathrm{kJ\,mol^{-1}}\);
   \(\Delta_\mathrm{r}S^\circ = 39.8 + 213.7 - 92.9 = +160.6\ \mathrm{J\,K^{-1}\,mol^{-1}}\);
-  \(T > 178\,300/160.6 = 1110\ \mathrm{K}\).
+  \(T > 178\,300/160.6 = 1110\ \mathrm{K}\) (Example~\ref{ex:thermo-limestone}, with the values rounded to \(178\)
+  and \(161\), gives \(1106\ \mathrm{K}\)).
 \item
   \(K = e^{-10\,000/(8.314 \times 298)} = e^{-4.04} = 0.018\). Yes: \(K < 1\) means reactants predominate at equilibrium,
   but some product is always present.

@@ -1,7 +1,7 @@
 % Volume I, Chapter 6: Equilibrium
 % Converted from the Physical Chemistry source by tools/convert/md2tex.py; reviewed and upgraded 2026-12-06
 % (review log: reviews/vol1-ch06.md)
-\partdivider{C}{Equilibrium, Electron Transfer and the Gaseous State}{Reactions that stop part-way, reactions that move electrons, and the simplest state of matter, the gas, whose laws underlie the rest.}{\chref{ch:equilibrium} Equilibrium\\[1.2mm]
+\partdivider{C}{Equilibrium, Electron Transfer, Gases and Liquids}{Reactions that stop part-way, reactions that move electrons, and the fluid states of matter: the gas, the simplest, whose laws underlie the rest, and the liquid it becomes when cooled and squeezed.}{\chref{ch:equilibrium} Equilibrium\\[1.2mm]
 \chref{ch:redox} Redox Reactions\\[1.2mm]
 \chref{ch:gases} States of Matter: Gases and Liquids}
 
@@ -27,7 +27,7 @@ dissociation, the reaction quotient \(Q\), and Le Chatelier's principle. The Gib
 \chref{ch:thermo} explains \emph{why} \(K\) exists, through \(\Delta G^\circ = -RT\ln K\), and why it changes
 with temperature. The second half applies the same law to ions in water: acids and bases (the Lewis picture
 uses the lone pairs and incomplete octets of \chref{ch:bonding}), the ionic product of water and the pH scale
-(with a short refresher on logarithms), weak acids and bases, polyprotic acids, salt hydrolysis, the
+(with a short introduction to logarithms), weak acids and bases, polyprotic acids, salt hydrolysis, the
 common-ion effect, buffers, titration curves and indicators, and the solubility product with precipitation. \chref{ch:redox} carries \(K\) into electrode potentials, and
 in Volume~II the acid dissociation constants met here, as p\(K_a\), measure the acidity of alcohols,
 phenols and carboxylic acids and the basicity of amines (\chref{ch:electronic}, \chref{ch:acids},
@@ -1038,11 +1038,12 @@ It is built by exactly the same recipe as \(K_c\); only the measure of crowding 
 \(\mathrm{N_2O_4(g) \rightleftharpoons 2NO_2(g)}\), for example, \(K_p = p_{\mathrm{NO_2}}^2/p_{\mathrm{N_2O_4}}\).
 
 The two constants must be related, because pressure and concentration are two measures of the same
-crowding. Rearranging \(pV = nRT\) for one gas,
+crowding. Rearranging \(pV = nRT\) for one gas X,
 \[
-p = \frac{n}{V}\,RT = cRT,
+p_\mathrm{X} = \frac{n_\mathrm{X}}{V}\,RT = [\mathrm{X}]\,RT,
 \]
-where \(c = n/V\) is the molar concentration. At a fixed temperature the pressure of a gas is simply its
+where \([\mathrm{X}] = n_\mathrm{X}/V\) is its molar concentration (written with square brackets here, because
+the letter \(c\) is already the coefficient of C in the general equation). At a fixed temperature the pressure of a gas is simply its
 concentration multiplied by the constant \(RT\). Substituting this into \(K_p\) gives the connection.
 
 \begin{derivbox}{\texorpdfstring{$K_p = K_c(RT)^{\Delta n_g}$}{Kp = Kc (RT)^Delta n}}
@@ -1068,7 +1069,7 @@ K_p = K_c\,(RT)^{\Delta n_g}.
 \[
 K_p = K_c\,(RT)^{\Delta n_g}, \qquad \Delta n_g = (\text{moles of gaseous products}) - (\text{moles of gaseous reactants}).
 \]
-With \(p\) in bar and \(c\) in \(\mathrm{mol\,L^{-1}}\), use \(R = 0.0831\ \mathrm{L\,bar\,mol^{-1}\,K^{-1}}\)
+With pressures in bar and concentrations in \(\mathrm{mol\,L^{-1}}\), use \(R = 0.0831\ \mathrm{L\,bar\,mol^{-1}\,K^{-1}}\)
 (with \(p\) in atm, \(R = 0.0821\ \mathrm{L\,atm\,mol^{-1}\,K^{-1}}\)). \(T\) is in kelvin.
 
 \end{keybox}
@@ -1345,12 +1346,13 @@ the direction of a reaction, and why a reaction stops part-way at all.
 
 \subsubsection{Natural logarithms}\label{sec:eqm-ln}
 
-The equations in this section use the \textbf{natural logarithm}\index{natural logarithm}, written \(\ln\). For now one property is
-all we need: \(\ln x\) is negative when \(x\) is less than 1, zero when \(x = 1\), and positive when \(x\) is
+The equations in this section use the natural logarithm, \(\ln\), which \chref{ch:thermo} introduced as an area
+(Method~\ref{tk:thermo-ln-area}) and then as the power of \(e = 2.718\ldots\) that turns products into sums
+(Method~\ref{tk:thermo-ln-sums}). One property is all we need here: \(\ln x\) is negative when \(x\) is less than 1, zero when \(x = 1\), and positive when \(x\) is
 greater than 1, and it grows steadily with \(x\) (for example \(\ln 0.01 = -4.6\), \(\ln 1 = 0\),
 \(\ln 100 = +4.6\)). Its inverse is \(e^x\) (the ``\(e^x\)'' key on a calculator), so \(\ln K = y\) means
-\(K = e^{y}\). The natural logarithm is related to the ordinary logarithm to base ten by \(\ln x = 2.303\log
-x\); the base-ten logarithm, and the rules for working with logarithms, are explained in full in
+\(K = e^{y}\). What is new in this chapter is the ordinary logarithm to base ten, related to the natural one by
+\(\ln x = 2.303\log x\); it, and the rules for working with logarithms, are explained in full in
 Section~\ref{sec:eqm-ph-scale}, where pH needs them.
 
 \subsubsection{From \texorpdfstring{$\Delta G$}{Delta G} to \texorpdfstring{$K$}{K}}\label{sec:eqm-dg-to-k}
@@ -1858,7 +1860,7 @@ further difference. At the same concentration, a solution of hydrochloric acid m
 while one of acetic (ethanoic) acid, the acid of vinegar, makes it glow only dimly. Both solutions contain
 the same number of acid molecules per litre, so the difference must be in how many of those molecules have
 broken into ions. HCl is ionised almost completely, a \textbf{strong electrolyte}\index{electrolyte!strong}\index{strong electrolyte}; ethanoic acid is only
-slightly ionised (about 1 molecule in 75 at \(0.1\ \mathrm{M}\), as Example~\ref{ex:eqm-weak-acid} will
+slightly ionised (about 1 molecule in 76 at \(0.1\ \mathrm{M}\), as Example~\ref{ex:eqm-weak-acid} will
 show), a \textbf{weak electrolyte}\index{electrolyte!weak}\index{weak electrolyte}. (How conductivity is measured, and how it tells the two kinds apart
 quantitatively, is in \chref{ch:electrochem}, Section~\ref{sec:echem-part-conductance}.)
 

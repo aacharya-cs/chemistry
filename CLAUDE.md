@@ -314,11 +314,11 @@ enrichment** (why-first openings from Class 9-10, `\inwords` glosses, small-step
 method boxes, worked examples laid out as know/want/plan/solve/check, misconceptions, limits, and a
 `remarkbox{Check your understanding}` with an `enumerate` at the end of every section); the book is about 1030
 pages, 0 errors, every chapter PASS. Keep that manner in new text, and cross-reference an existing toolkit
-(grep "Maths toolkit") rather than writing a second one. All 21 chapters have had the full review pass and the book-wide
+(grep "Maths toolkit") rather than writing a second one. All 21 chapters of the original two volumes had the full review pass and the book-wide
 consistency pass (`reviews/book-consistency.md`), 2026-12-06: 596 pages, 0 errors, 0 undefined
 references, every chapter PASS. Pilot upgrades (2026-12-06, under the earlier, lighter brief): Vol I
 ch07, Vol II ch06; both get the full review pass too. Owner's decisions (2026-12-06): STP molar volume
 22.7 L; Vol I ch07 gives a basic introduction to electrode potentials and \(\Delta G^\circ=-nFE^\circ\)
-(before the Class 12 electrochemistry volume). Owner's decisions (2026-12-11): Vol I ch12 (solid state) leaves out band theory, n/p doping and magnetic properties of solids (in no 2026 syllabus); Vol II ch11 keeps the measured glucose rotations (+112, +18.7, +52.7) with NCERT's +52.5 noted. Policy for NCERT-versus-measured data (e.g. C-Cl in
+(before the Class 12 electrochemistry chapter, now Vol I ch10). Owner's decisions (2026-12-11): Vol I ch12 (solid state) leaves out band theory, n/p doping and magnetic properties of solids (in no 2026 syllabus); Vol II ch11 keeps the measured glucose rotations (+112, +18.7, +52.7) with NCERT's +52.5 noted. Policy for NCERT-versus-measured data (e.g. C-Cl in
 chlorobenzene 169 pm in NCERT): use the NCERT value in exam-facing text and give the measured value in
 a note.

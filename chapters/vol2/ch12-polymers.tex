@@ -909,7 +909,7 @@ are the families and monomer units the people. The tool for both averages is the
 statistics.
 
 \begin{methodbox}{Maths toolkit: weighted averages}
-The weighted average of Volume~I (\chref{ch:basic}, Method~\ref{tk:basic-weighted-average}) uses weights that are
+The weighted average of \chref{ch:basic} (Method~\ref{tk:basic-weighted-average}) uses weights that are
 fractions adding up to 1. Polymer averages need the general form, in which the weights \(w_i\) are any positive
 numbers (frequencies, amounts in moles, masses in grams) and are divided by their total:
 \[\text{weighted mean} = \frac{\sum w_ix_i}{\sum w_i}.\]
@@ -940,14 +940,14 @@ weights: every chain gets one vote. \(\bar{M}_\mathrm{w}\) uses the mass of each
 gets one vote, so the heavy chains, which hold most of the grams, count for more.}
 
 \begin{derivbox}{Where the two averages come from, and why \texorpdfstring{$\bar{M}_\mathrm{w}\ge\bar{M}_\mathrm{n}$}{Mw >= Mn}}
-\emph{Number average.} The \(N_i\) molecules of molar mass \(M_i\) have mass \(N_iM_i/N_\mathrm{A}\). The total mass
-divided by the total amount, \(\sum N_i/N_\mathrm{A}\), is \(\sum N_iM_i/\sum N_i\): the ordinary mean of \(M\)
+\emph{Number average.} The \(N_i\) molecules of molar mass \(M_i\) have mass \(N_iM_i/N_A\). The total mass
+divided by the total amount, \(\sum N_i/N_A\), is \(\sum N_iM_i/\sum N_i\): the ordinary mean of \(M\)
 over the molecules, each molecule counted once.
 
 \emph{Mass average.} Pick one monomer unit from the sample at random and ask the molar mass of the chain it belongs
 to. A long chain holds more units, so it is more likely to be picked: the chance of landing in a chain of molar
 mass \(M_i\) is the mass fraction \(m_i/\sum m_i\). The mean molar mass found this way is
-\(\sum m_iM_i/\sum m_i\), and since \(m_i = N_iM_i/N_\mathrm{A}\), this is \(\sum N_iM_i^2/\sum N_iM_i\).
+\(\sum m_iM_i/\sum m_i\), and since \(m_i = N_iM_i/N_A\), this is \(\sum N_iM_i^2/\sum N_iM_i\).
 
 \emph{The inequality.} Measure how much the molar masses spread about \(\bar{M}_\mathrm{n}\) by the mean square
 deviation, which can never be negative:
@@ -1610,32 +1610,18 @@ hydration of any dissolved ion. The tail can form no hydrogen bonds at all. The 
 next to it cannot hydrogen-bond to the tail, so to keep as many hydrogen bonds as possible they line up into an
 ordered cage around it, and order costs entropy.
 
-\textbf{Micelles: why the tails hide.} Above a small concentration (the \emph{critical micelle
-concentration}\index{critical micelle concentration}, CMC) the anions in water cluster into spherical \textbf{micelles}\index{micelle}: tails inward, away from the
-water, heads outward (Figure~\ref{fig:poly-micelle-formation}). The driving force is not an attraction between
-the tails, which is real but modest; it is the water. When fifty or a hundred tails gather into one oily core,
-the ordered cages around each of them are released, and those water molecules go back to moving freely: the
-entropy of the water rises a great deal, while the enthalpy changes little. In the language of
-\chref{ch:thermo}, \(\Delta G = \Delta H - T\Delta S\) is negative because \(\Delta S\) of the whole system is
-positive. The same effect, often called the \emph{hydrophobic effect}, folds proteins with their nonpolar side
-chains inside (\chref{ch:biomolecules}).
+\textbf{Micelles (recap).} Why these ions gather into \textbf{micelles}\index{micelle}, tails inward and heads
+outward, was explained in \chref{ch:surface} (Sections~\ref{sec:surf-classification} and~\ref{sec:surf-surfactants}); in brief,
+the driving force is the water, which is freed from its ordered cages when the tails hide in an oily core (an
+entropy gain, the \emph{hydrophobic effect} that also folds proteins with their nonpolar side chains inside,
+\chref{ch:biomolecules}), and the like charges of the crowded heads limit the size. In very dilute solution the
+ions stand at the surface, heads in the water and tails in the air, and lower the surface tension
+(Figure~\ref{fig:poly-micelle-formation}a); only above the critical micelle concentration (CMC) do micelles form
+(Figure~\ref{fig:poly-micelle-formation}b). What matters for cleaning is the arrangement this gives: an oily core
+that can take up grease, inside a shell of charges that keeps it in the water.
 
 \inwords{Water pushes oily tails together because it is freer when they are out of its way; the charged heads
 stay outside because they are happiest surrounded by water.}
-
-Two questions follow at once: why does a micelle stop growing, and why do micelles appear only above a certain
-concentration? A micelle stops growing because its heads all carry the same charge: packing more of them on the
-surface increases their mutual repulsion, so the micelle settles at a size that balances the gain from hiding
-tails against the cost of crowding heads, a few nanometres across, about twice the length of one stretched-out
-ion. Micelles need a minimum concentration because they form from many ions at once: in very dilute solution the
-few ions present first go to the surface (Figure~\ref{fig:poly-micelle-formation}a), heads in the water and
-tails in the air, which is how they lower the surface tension (\chref{ch:gases},
-Section~\ref{sec:gas-surface-tension}). Once the surface is full, extra ions have nowhere to hide their tails
-except in each other, and micelles form (Figure~\ref{fig:poly-micelle-formation}b). Above the CMC, almost all
-added soap goes into micelles and the concentration of single ions stays close to the CMC. A micelle is an
-example of what is called an \emph{association colloid}: a cluster that forms and breaks up reversibly as the
-concentration changes (colloids of this kind are classified in \chref{ch:surface},
-Section~\ref{sec:surf-classification}, and surfactants in Section~\ref{sec:surf-surfactants}).
 
 \begin{figure}[htbp]
 \centering
@@ -1681,7 +1667,7 @@ Why does the reaction remove calcium so completely? It is a precipitation, and \
 \(\mathrm{AB_2}\), so in a saturated solution
 \[K_\mathrm{sp} = [\mathrm{Ca^{2+}}][\mathrm{C_{17}H_{35}COO^-}]^2 .\]
 A solid forms whenever the ionic product \(Q_\mathrm{sp}\), the same expression with the concentrations actually
-present, exceeds \(K_\mathrm{sp}\) (Section~\ref{sec:eqm-common-ion-effect-28}). Calcium stearate is so
+present, exceeds \(K_\mathrm{sp}\) (\chref{ch:equilibrium}, Section~\ref{sec:eqm-common-ion-effect-28}). Calcium stearate is so
 insoluble that its \(K_\mathrm{sp}\) is hard to measure; the reported solubility, about 0.04 g per litre, is an
 upper estimate and gives \(K_\mathrm{sp}\) of order \(10^{-12}\). The real value may be smaller still, which only
 strengthens every conclusion below.
@@ -1772,7 +1758,7 @@ film.
 \end{misconception}
 
 The same idea suggests the cure. Adding washing soda, \(\mathrm{Na_2CO_3}\), before the soap removes calcium as
-calcium carbonate (\(K_\mathrm{sp} = 2.8\times10^{-9}\), Table~\ref{tab:eqm-ksp-values}), which is a harmless
+calcium carbonate (\(K_\mathrm{sp} = 2.8\times10^{-9}\), \chref{ch:equilibrium}, Table~\ref{tab:eqm-ksp-values}), which is a harmless
 powder rather than a sticky scum. A better cure is a cleansing agent whose head does not precipitate at all.
 
 \textbf{Synthetic detergents}\index{detergent} have the same head-and-tail design, but their heads do not form insoluble salts
@@ -1927,7 +1913,7 @@ The neutralising antacids are Class~10 acid--base chemistry:
 \[\mathrm{Mg(OH)_2 + 2\,HCl \to MgCl_2 + 2\,H_2O} \qquad \mathrm{Al(OH)_3 + 3\,HCl \to AlCl_3 + 3\,H_2O}\]
 \[\mathrm{NaHCO_3 + HCl \to NaCl + H_2O + CO_2}.\]
 The hydroxides are better for regular use because they are sparingly soluble. Magnesium hydroxide has
-\(K_\mathrm{sp} = 1.8\times10^{-11}\) (Table~\ref{tab:eqm-ksp-values}), so even a saturated suspension holds only
+\(K_\mathrm{sp} = 1.8\times10^{-11}\) (\chref{ch:equilibrium}, Table~\ref{tab:eqm-ksp-values}), so even a saturated suspension holds only
 \(3.3\times10^{-4}\ \mathrm{M}\) hydroxide (pH about 10.5); the solid dissolves only as fast as acid removes the
 hydroxide, so it neutralises without ever making the stomach strongly alkaline. The two hydroxides are often
 mixed because magnesium salts act as a laxative and aluminium salts cause constipation, and the two effects
@@ -1976,7 +1962,7 @@ effects on the rhythm of the heart, a reminder that a drug can bind more than on
 neurotransmitters that regulate mood; if its level is low, the signal it carries is weak and the person may be
 depressed. Antidepressants such as iproniazid and phenelzine inhibit the enzyme that breaks noradrenaline down,
 so the messenger survives longer and its signal is restored: an enzyme inhibitor used to raise the level of a
-messenger. Chlordiazepoxide and meprobamate are mild tranquillisers that relieve anxiety; equanil (meprobamate)
+messenger. Chlordiazepoxide and meprobamate are mild tranquillisers that relieve anxiety; Equanil (meprobamate)
 is also used against depression and hypertension; barbiturates\index{barbiturate} are hypnotics, which induce sleep.
 Chlordiazepoxide, diazepam and the barbiturates work on the receptor for GABA, the brain's main ``calming''
 messenger: they bind at a site of their own on that receptor, not GABA's site, and make GABA act more strongly.
@@ -2066,7 +2052,7 @@ the preservative is present as the acid depends on the pH of the food and on the
 \begin{methodbox}{Maths toolkit: the fraction of a weak acid left un-ionised}
 This is the acid form of the weak-base toolkit of \chref{ch:carbonyl} (Method~\ref{tk:carbonyl-free-base}): the
 ratio \([\mathrm{A^-}]/[\mathrm{HA}] = K_a/[\mathrm{H^+}] = 10^{\,\mathrm{pH} - \mathrm{p}K_a}\) (Henderson--Hasselbalch,
-Section~\ref{sec:eqm-buffer-solutions-henderson}), turned into a fraction as in Method~\ref{tk:carbonyl-ratio-fraction}.
+\chref{ch:equilibrium}, Section~\ref{sec:eqm-buffer-solutions-henderson}), turned into a fraction as in Method~\ref{tk:carbonyl-ratio-fraction}.
 \begin{enumerate}
 \tightlist
 \item Find the difference \(\mathrm{pH} - \mathrm{p}K_a\).
@@ -2367,8 +2353,8 @@ growing chain meets another radical (and stops) sooner: the same monomer is shar
 \tell The question gives the numbers or masses of chains of different molar mass and asks for
 \(\bar{M}_\mathrm{n}\), \(\bar{M}_\mathrm{w}\) or the PDI; or it gives a conversion, a monomer ratio or a target
 molar mass for a step-growth polymer.
-\method For averages, first turn everything into numbers (moles) of chains, \(N_i\), and masses, \(m_i\), with
-\(m_i = N_iM_i\) per mole. Then \(\bar{M}_\mathrm{n} = \sum m_i/\sum N_i\) and
+\method For averages, first turn everything into numbers of chains, \(N_i\) (counted in moles if convenient, since
+only ratios matter), and masses, \(m_i\), with \(m_i = N_iM_i\) when \(N_i\) is in moles. Then \(\bar{M}_\mathrm{n} = \sum m_i/\sum N_i\) and
 \(\bar{M}_\mathrm{w} = \sum m_iM_i/\sum m_i\). For step growth, \(\bar{X}_\mathrm{n} = 1/(1-\phi)\) counts monomer
 residues; convert to molar mass with the mean residue mass (half the repeat unit for an AA--BB polymer such as
 nylon-6,6). With unequal groups, count molecules directly: each link made removes one molecule.
