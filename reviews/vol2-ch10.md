@@ -89,8 +89,8 @@ misconceptions 6 + 1 trapbox, motivbox 1, figures 9 (8 floats + 1 figbox in a me
 
 | # | where | problem | fix | status |
 |---|---|---|---|---|
-| 48 | ch03 Section on basicity of amines | ch03 and ch10 now both tabulate alkylamine pKb values (identical numbers). Recommendation: keep both (ch03 introduces, ch10 extends), or let ch03 point forward to Table tab:amine-alkyl-data and Fig. amine-basicity-gas-water | none (other chapter) | owner |
-| 49 | Fig. amine-basicity-gas-water | Gas-phase proton affinities are NIST values, not NCERT data (beyond syllabus, used only to show the trend). Recommendation: keep, as the caption flags the axis | none | owner |
+| 48 | ch03 Section on basicity of amines | ch03 and ch10 now both tabulate alkylamine pKb values (identical numbers). Recommendation: keep both (ch03 introduces, ch10 extends), or let ch03 point forward to Table tab:amine-alkyl-data and Fig. amine-basicity-gas-water | none (other chapter) Resolved 2026-12-11: both tables kept with identical values; ch03 points forward to Table tab:amine-alkyl-data and Fig. amine-basicity-gas-water. | fixed (already resolved) |
+| 49 | Fig. amine-basicity-gas-water | Gas-phase proton affinities are NIST values, not NCERT data (beyond syllabus, used only to show the trend). Recommendation: keep, as the caption flags the axis | none Resolved 2026-12-11: kept as recommended; values (854, 899, 930, 949 kJ/mol) checked against NIST; caption flags the truncated axis. | fixed (already resolved) |
 
 ## Class-10-ready enrichment of the whole main text (2026-12-09)
 

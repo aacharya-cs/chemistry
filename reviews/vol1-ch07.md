@@ -56,7 +56,7 @@ Gate: `python3 tools/qualitygate.py chapters/vol1/ch07-redox.tex` PASS; build 0 
 | 2 | Captions and figures | Bare n for the n-factor collided with amount n and the n of nFE | "n-factor" spelled out; n in nFE defined as moles of electrons per mole of reaction | fixed |
 | 3 | Whole chapter | \text{cell}, \Delta G^\circ, \Delta_r G^\circ mixed | E^\circ_\mathrm{cell}, \Delta_\mathrm{r}G^\circ throughout | fixed |
 | 4 | Whole chapter | Electron sometimes italic e⁻ in maths | Upright \mathrm{e}^- in chapter and figures | fixed |
-| 5 | Titration relation | N means normality here, but the book notation reserves N for number of particles | Defined locally ("in this chapter N always means normality"), as ch01 uses it | owner: recommend keeping N for normality in the titration context in ch01 and ch07 only |
+| 5 | Titration relation | N means normality here, but the book notation reserves N for number of particles | Defined locally ("in this chapter N always means normality"), as ch01 uses it | fixed (already resolved, 2026-12-11: CLAUDE.md defines N as normality only in titration passages, locally) |
 | 6 | STP | 22.4 | 22.7 L mol⁻¹ (see Correctness 1) | fixed |
 
 ## Coherence
@@ -67,8 +67,8 @@ Gate: `python3 tools/qualitygate.py chapters/vol1/ch07-redox.tex` PASS; build 0 
 | 2 | Ends of Parts 1 to 3 | Parts stopped without leading into the next | One linking sentence at each part boundary | fixed |
 | 3 | Fig. nitrogen ladder ↔ Section cell potential | Disproportionation said to be "possible" in Part 1 but never decided | Caption and ex:redox-copper-disproportionation link the ladder to the E° criterion | fixed |
 | 4 | Summary | No item on cells or potentials | Items "Galvanic cells" and "Feasibility" rewritten; carry-forward points to the Class 12 volume | fixed |
-| 5 | ch01 (not this chapter) | ch01 volume-strength text and problems still use 22.4 (x/11.2, x/5.6), so the two chapters now disagree | Left for the ch01 pass (outside my files) | owner: ch01 must switch to 22.7 |
-| 6 | ch05 (not this chapter) | ch05 never states that −ΔG is the maximum non-expansion work; ch07 now derives it in a derivbox | ch07 is self-contained; ch05 could forward-reference this derivation | owner: optional |
+| 5 | ch01 (not this chapter) | ch01 volume-strength text and problems still use 22.4 (x/11.2, x/5.6), so the two chapters now disagree | Left for the ch01 pass (outside my files) | fixed (already resolved, 2026-12-11: ch01 uses 22.7 L throughout) |
+| 6 | ch05 (not this chapter) | ch05 never states that −ΔG is the maximum non-expansion work; ch07 now derives it in a derivbox | ch07 is self-contained; ch05 could forward-reference this derivation | fixed (already resolved, 2026-12-11: ch05 defines maximum non-expansion work) |
 
 ## Problems
 

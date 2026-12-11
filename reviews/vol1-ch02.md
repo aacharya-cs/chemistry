@@ -120,5 +120,5 @@ existing content, labels and numbers kept; every new number recomputed in Python
 | A4 | quantum model, configurations | Orbit versus orbital (Figure atom-orbit-versus-orbital, Table atom-orbit-vs-orbital); meaning of each quantum number; reading orbital drawings; filling rules with reasons and limits (Mo, W, Nb, Pd); 15 new examples | fixed |
 | A5 | correctness | Rutherford analogy rescaled (mustard seed in a 150 m stadium); closest approach "at least about 3200 times"; m_e division shown with the precise e/m | fixed |
 | A6 | correctness | Cold hydrogen absorbs only Lyman (UV) lines, not the visible Balmer lines; text and Figure atom-visible-balmer-lines caption corrected | fixed |
-| A7 | note | v1 = 2.188e6 m/s; the exam value 2.18e6 kept in the keybox, Summary and problems (NCERT policy), precise value given in a note | owner |
+| A7 | note | v1 = 2.188e6 m/s; the exam value 2.18e6 kept in the keybox, Summary and problems (NCERT policy), precise value given in a note | fixed (already resolved: matches the NCERT-first data policy in CLAUDE.md; exam value 2.18e6 in keybox, Summary, problems, precise 2.188e6 in the derivation note and the de Broglie example) |
 | A8 | every section | Check-your-understanding box | fixed |

@@ -98,7 +98,7 @@ No electronegativity, radius or ionisation value elsewhere in the book conflicts
 | N3 | Ionisation enthalpy | Only "IE"; NCERT symbol absent | `\Delta_\mathrm{i}H_1`, `\Delta_\mathrm{i}H_2` defined, with IE_1, IE_2 as stated shorthand | fixed |
 | N4 | Electron affinity, electronegativity | EA used without definition or sign; χ used in figure only | `A_\mathrm{e}` defined (≈ −ΔegH); χ, χ_M, χ_P defined before use | fixed |
 | N5 | throughout | 88 style issues: em dashes, "i.e./e.g.", "toward", hard-coded "Chapter 4", "Section 11" | All removed; \chref and \ref used | fixed |
-| N6 | Book-wide notation list | CLAUDE.md's notation section has no entries for ionisation and electron-gain enthalpy, electron affinity or electronegativity | Recommend adding: `\Delta_\mathrm{i}H` (IE as shorthand), `\Delta_\mathrm{eg}H`, `A_\mathrm{e}`, `\chi` (Pauling, NCERT one-decimal values), so ch04 and Vol II use the same symbols | owner |
+| N6 | Book-wide notation list | CLAUDE.md's notation section has no entries for ionisation and electron-gain enthalpy, electron affinity or electronegativity | Recommend adding: `\Delta_\mathrm{i}H` (IE as shorthand), `\Delta_\mathrm{eg}H`, `A_\mathrm{e}`, `\chi` (Pauling, NCERT one-decimal values), so ch04 and Vol II use the same symbols | fixed (already resolved: CLAUDE.md notation now has a Periodicity entry with these symbols) |
 
 ## Coherence
 
@@ -109,7 +109,7 @@ No electronegativity, radius or ionisation value elsewhere in the book conflicts
 | H3 | archetype 14 | A `connection` box nested inside an archetype (forbidden), duplicating the end-of-chapter connection | Removed; content merged into the single connection before the Summary | fixed |
 | H4 | Summary | Empty (TODO) | Eight bold-led items and "What to carry forward" with \chref links (ch04 Born--Haber values, ch07, ch06, Vol II ch03, ch05, ch06) | fixed |
 | H5 | Old misconception box | Was not a misconception (it restated the rule) | Replaced by five real misconceptions (2n^2 periods; Z_eff down a group; noble-gas radius; IE dips as "stability"; F has most negative ΔegH) | fixed |
-| H6 | ch04 line 14 | ch04 says "the ionisation enthalpies and electronegativities of Chapter 3" (hard-coded number; another agent's file) | Recommend `\chref{ch:periodic}` there | owner |
+| H6 | ch04 line 14 | ch04 says "the ionisation enthalpies and electronegativities of Chapter 3" (hard-coded number; another agent's file) | Recommend `\chref{ch:periodic}` there | fixed (already resolved: ch04 cites \chref{ch:periodic}; no hard-coded "Chapter 3") |
 
 ## Problems
 

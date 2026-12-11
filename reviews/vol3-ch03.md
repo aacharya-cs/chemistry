@@ -50,9 +50,9 @@ nothing missing.
 | **Notation** | | | | |
 | 11 | Ex. kin-sucrose-rotation; practice answer 16 | Rotation angles written r0, rt, r_inf while r is the chapter's symbol for a rate (r_av, r2/r1) | renamed alpha_0, alpha_t, alpha_inf (the book's symbol for rotation, as [alpha]_D in Vol II ch11) | fixed |
 | 12 | Sec. kin-radioactive | Activity A and the Arrhenius factor A share a symbol in one chapter | one-sentence note that the activity A is not the Arrhenius A | fixed |
-| 13 | Book-wide | Activation energy is italic E_a here and in Vol II ch03, ch05, ch08, ch09 but upright E_\mathrm{a} in Vol III ch05 (surface, 3 places) and Vol II ch11 (1 place) | not in this chapter; recommend E_a (italic) throughout, editing ch05-surface and Vol II ch11 | owner |
+| 13 | Book-wide | Activation energy is italic E_a here and in Vol II ch03, ch05, ch08, ch09 but upright E_\mathrm{a} in Vol III ch05 (surface, 3 places) and Vol II ch11 (1 place) | Already resolved: no upright E_\mathrm{a} left anywhere in chapters/vol*/; Vol III ch05 and Vol II ch11 use italic E_a | fixed (already resolved) |
 | **Coherence** | | | | |
 | 14 | Whole chapter | Opening hook, motivbox with links back (Vol I thermo, equilibrium, gases; Vol II halo) and forward (surface); each section opens with why and closes leading on; no contradictions with other chapters found | none | fixed |
 | **Problems** | | | | |
 | 15 | All 10 problem types and 17 practice problems | Each answer recomputed; letters match reasons; one defensible answer each; levels in order; answers in the same order as questions | none | fixed |
-| 16 | prob:kin-1-3 (JEE Advanced) | Honest within its type (hardest of the three) but closer to JEE Main difficulty | left; owner may relabel or replace with a harder stoichiometry-plus-volume problem | owner |
+| 16 | prob:kin-1-3 (JEE Advanced) | Honest within its type (hardest of the three) but closer to JEE Main difficulty | Already resolved: prob:kin-1-3 is now labelled JEE Main (levels NEET, JEE Main, JEE Main) | fixed (already resolved) |

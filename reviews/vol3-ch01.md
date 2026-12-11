@@ -47,4 +47,4 @@ ch04; K_H values and 10.7 mg/L O2, Vol IV ch10). All nine figures rendered at 15
 | | **Coherence** | | | |
 | 14 | cross-chapter data | No disagreements found with other chapters | none | fixed |
 | | **Problems** | | | |
-| 15 | arch:soln-3, arch:soln-9 | Problems 3-2 (JEE Main) and 9-3 (JEE Advanced) are one-step continuations, easy for their labels | Kept (they chain from the earlier part); owner may wish to harden 9-3 | owner |
+| 15 | arch:soln-3, arch:soln-9 | Problems 3-2 (JEE Main) and 9-3 (JEE Advanced) are one-step continuations, easy for their labels | Already resolved: 9-3 now has a hard part (b), fraction of water frozen out at -0.500 C (62.8%, rechecked); 3-2 has the inverse vapour-composition part (b) | fixed (already resolved) |

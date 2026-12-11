@@ -127,10 +127,10 @@ Gate: `qualitygate.py` FAIL (about 90 reasons) → PASS. Stylecheck: 210 issues 
 
 | # | Where | Issue | Recommendation | Status |
 |---|---|---|---|---|
-| O1 | ch05 thermodynamics, problem using O=O 499 and O–H 463 kJ mol⁻¹ | This chapter uses NCERT's O=O 498 and mean O–H 464.5 | Change ch05 to 498 and 464.5 (or keep, since the data are given in the problem) | owner |
-| O2 | Vol II ch05, "C–H about 413" | This chapter and ch05 use 414 | Harmless ("about"); align to 414 when ch05 of Vol II is next edited | owner |
-| O3 | MO labels | Figures write σ2p_z on one line (NCERT style) to keep text ≥ 6.5 pt; the text uses σ_{2p_z} subscripts | Keep both; it is the same notation at two sizes | owner |
-| O4 | London forces | Now defined in `sec:bond-van-der-waals` | Vol II ch01, ch02 and ch07 (and Vol I ch08) can cite it with `\chref{ch:bonding}, Section~\ref{sec:bond-van-der-waals}` | owner |
+| O1 | ch05 thermodynamics, problem using O=O 499 and O–H 463 kJ mol⁻¹ | This chapter uses NCERT's O=O 498 and mean O–H 464.5 | Change ch05 to 498 and 464.5 (or keep, since the data are given in the problem) | fixed (already resolved: ch05 table and examples use O=O 498, O-H 464.5) |
+| O2 | Vol II ch05, "C–H about 413" | This chapter and ch05 use 414 | Harmless ("about"); align to 414 when ch05 of Vol II is next edited | fixed (already resolved: Vol II ch05 uses mean C-H 414; the remaining "about 413" are the secondary C-H bond-dissociation enthalpy, deliberately distinct, consistent with Vol II ch03 423/413/400) |
+| O3 | MO labels | Figures write σ2p_z on one line (NCERT style) to keep text ≥ 6.5 pt; the text uses σ_{2p_z} subscripts | Keep both; it is the same notation at two sizes | fixed (recommendation applied: kept both, same notation at two sizes; no change) |
+| O4 | London forces | Now defined in `sec:bond-van-der-waals` | Added `\chref{ch:bonding}, Section~\ref{sec:bond-van-der-waals}` at the first London-force mention in Vol II ch01 (homologous series), ch02 (chain isomers) and ch07 (alcohol boiling points); Vol I ch08 and Vol IV ch05 already cite it | fixed |
 
 ## Class-10-ready enrichment of the whole main text (2026-12-09)
 

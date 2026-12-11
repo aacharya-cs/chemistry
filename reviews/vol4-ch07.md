@@ -44,12 +44,12 @@ checked position by position. All 12 figures rendered at 150 dpi and inspected.
 | 10 | fig:coord-carbonyls | The right CO of [Cr(CO)6] and the left CO of [Mn2(CO)10] ran together ("CO CO"); the bridging carbons of [Co2(CO)8] were unlabelled vertices. | Cr and Mn horizontal bonds shortened, Mn2 and Co2 panels respaced; bridging C labelled. Re-rendered, clear; counts checked (Mn 5+5, Co 3+3+2 bridging). | fixed |
 | 11 | other 10 figures | Rendered and checked: ring sizes (en, ox 5-membered), EDTA donors, geometries and wedges, cis/trans and fac/mer positions, MABCD trans partners, enantiomer arcs (mirror images exact), box diagrams, splitting to scale (0.6/0.4, Δt/Δo = 0.44), Δo 156 vs 274 drawn in proportion, colour wheel opposites, Ti³⁺ λmax at 498 nm, π* phases and larger C lobe. | none | fixed |
 | **Notation** | | | | |
-| 12 | Vol IV ch09 line ~535 (not this chapter) | ch09 writes the formation constant of [Ag(NH3)2]⁺ as \(K_\mathrm{f}\); ch07 uses \(\beta\) and says why (to avoid the cryoscopic \(K_\mathrm{f}\)). | Recommend ch09 write \(\beta_2\). | owner |
+| 12 | Vol IV ch09 line ~535 (not this chapter) | ch09 writes the formation constant of [Ag(NH3)2]⁺ as \(K_\mathrm{f}\); ch07 uses \(\beta\) and says why (to avoid the cryoscopic \(K_\mathrm{f}\)). | Already resolved: ch09 writes K = K_sp beta_2 and explains the symbol | fixed (already resolved) |
 | **Coherence** | | | | |
 | 13 | cross-book data | Ksp (AgCl, AgBr, AgI) agree with Vol I ch06; ionic radii F⁻ 136, Cl⁻ 181, Al³⁺ 50 pm agree with Vol I ch03, Vol III ch04, Vol IV ch01/ch03; Mond temperatures and log β₂ ≈ 38 for [Au(CN)2]⁻ agree with ch08; CO 112.8 pm agrees with ch03 (113). | none | fixed |
 | **Problems** | | | | |
 | 14 | all problem types and practice | Each answer recomputed; letters match solutions; levels in order; 20 practice answers in order. | none | fixed |
-| 15 | prob:coord-2-3 | Labelled JEE Advanced but routine (pick the non-chelating ligand). Order still honest. | Recommend relabelling JEE Main or adding a part (for example ring count in [Co(gly)3]). | owner |
+| 15 | prob:coord-2-3 | Labelled JEE Advanced but routine (pick the non-chelating ligand). Order still honest. | Already resolved: prob:coord-2-3 relabelled JEE Main | fixed (already resolved) |
 | **Syllabus** | | | | |
 | 16 | scope | JEE Advanced 2026 coordination text and NCERT unit fully covered (Werner, naming, all isomerism types, VBT, CFT oct/tet, spin-only, colour, spectrochemical series, stability, applications, carbonyls). | none | fixed |
 

@@ -44,7 +44,7 @@ was misplaced and no worked or problem answer was wrong. Data agree with the res
 | | **Notation** | | | |
 | 9 | whole chapter | no issues found (rho with "some books write d" noted; pressure not used; k_B defined at use) | none | fixed |
 | | **Coherence** | | | |
-| 10 | Syllabus | JEE Advanced 2026 list (classification, seven systems, close packing, fcc/bcc/hcp packing, nearest neighbours, ionic radii, radius ratio, point defects) fully covered. The old NCERT chapter's electrical and magnetic properties of solids (band picture, n/p doping, ferro-/antiferromagnetism) are not covered and are not in the 2026 list | recommend leaving them out (outside every 2026 syllabus); add a beyondbox later only if the owner wants old-NCERT completeness | owner |
+| 10 | Syllabus | JEE Advanced 2026 list (classification, seven systems, close packing, fcc/bcc/hcp packing, nearest neighbours, ionic radii, radius ratio, point defects) fully covered. The old NCERT chapter's electrical and magnetic properties of solids (band picture, n/p doping, ferro-/antiferromagnetism) are not covered and are not in the 2026 list | Owner: agree to leave band theory, doping and magnetic properties out (outside every 2026 syllabus)? Recommend yes | owner |
 | | **Problems** | | | |
 | 11 | all 30 problem-type problems and 18 practice answers | recomputed; one defensible answer each; letters match reasons; JEE Main before JEE Advanced in every type; answers in order and same count | none | fixed |
 

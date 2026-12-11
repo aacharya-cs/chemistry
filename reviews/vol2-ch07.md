@@ -108,7 +108,7 @@ were renumbered.
 
 | # | where | problem | fix | status |
 |---|---|---|---|---|
-| 1 | Picric acid pKa (this chapter, and ch03) | The book uses 0.4 (ch03, so here too, for consistency). NCERT gives 0.71. The book's policy is the NCERT value in exam-facing text with the measured value in a note | Table tab:alc-acidity has a note giving NCERT's 0.71 and the 0.3--0.7 range. Recommendation: change ch03 and this chapter together to 0.71 in the text, keeping 0.4 as the measured value in a note; the conclusions (stronger than carbonic acid, liberates CO2) do not change | owner |
+| 1 | Picric acid pKa (this chapter, and ch03) | The book uses 0.4 (ch03, so here too, for consistency). NCERT gives 0.71. The book's policy is the NCERT value in exam-facing text with the measured value in a note | Table tab:alc-acidity has a note giving NCERT's 0.71 and the 0.3--0.7 range. Recommendation: change ch03 and this chapter together to 0.71 in the text, keeping 0.4 as the measured value in a note; the conclusions (stronger than carbonic acid, liberates CO2) do not change Resolved 2026-12-11: ch03, ch07 and ch09 all use NCERT 0.71 in text, tables and problems; ch07 note gives the measured ~0.4. No other volume quotes picric acid. | fixed (already resolved) |
 
 ## Class-10-ready enrichment of the whole main text (2026-12-09)
 

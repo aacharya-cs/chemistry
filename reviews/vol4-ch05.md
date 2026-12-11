@@ -44,7 +44,7 @@ figure rendered at 150 dpi and inspected; data grepped against Volumes I to IV.
 | | **Notation** | | | |
 | 16 | whole chapter | stylecheck 0 issues; pressure \(p\), 22.7 L, \(\Delta_\mathrm{i}H\), \(\Delta_\mathrm{eg}H\), p\(K_a\) as required. | none needed | fixed |
 | | **Coherence** | | | |
-| 17 | Cross-chapter data (report only) | Cl--Cl bond length 198 pm in Vol I ch03 (`ch03-periodicity.tex` lines 829, 851) against 199 pm in Vol I ch04, here and in NCERT. | Recommend changing Vol I ch03 to 199 pm (the covalent radius 99 pm there already implies it). | owner |
+| 17 | Cross-chapter data (report only) | Cl--Cl bond length 198 pm in Vol I ch03 (`ch03-periodicity.tex` lines 829, 851) against 199 pm in Vol I ch04, here and in NCERT. | Already resolved: Vol I ch03 text, example, caption and figure now give 199 pm (r = 99 pm; book-consistency A4) | fixed (already resolved) |
 | 18 | Cross-chapter data (report only) | F ionisation enthalpy 1681 (Vol I ch03, Vol IV ch01) against NCERT Class 12's 1680 here; X--X bond enthalpies rounded (158, 242, 193, 151) elsewhere against NCERT's 158.8, 242.6, 192.8, 151.1 here. | Both differences are rounding; noted in the table note; no change recommended. | fixed |
 | | **Problems** | | | |
 | 19 | All 30 problem-type problems and 20 practice problems | Each re-solved: one defensible answer, letter matches reason, levels in order, answers in order. Only practice 16 needed a change (row 4). | none further | fixed |

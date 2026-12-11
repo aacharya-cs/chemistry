@@ -109,8 +109,8 @@ All numbers recomputed in Python (standard library); vdW curves, Maxwell constru
 
 | # | where | problem | recommendation | status |
 |---|---|---|---|---|
-| O1 | `chapters/vol1/ch01-basic-concepts.tex` ~line 325 (not my file) | Says that if a problem says only "STP" with no value, "22.4 L remains the exam default", contradicting the owner's 22.7 L decision that this chapter now follows; ch01 problems at lines ~611 and ~913 also use 22.4 | Align ch01 with the decision (22.7 L at 273.15 K, 1 bar, with the one-sentence note on 22.4 L at 1 atm), or confirm that ch01's exam-default sentence is intended | owner |
-| O2 | syllabus note in this chapter | States that NCERT dropped the unit (2023) and JEE Main/NEET chemistry followed (2024), JEE Advanced keeps it; the Vol I opening says only "no longer in the rationalised CBSE syllabus" | Confirm against the current official syllabi and make the opening (`chapters/vol1/opening.tex`) consistent | owner |
+| O1 | `chapters/vol1/ch01-basic-concepts.tex` ~line 325 (not my file) | Says that if a problem says only "STP" with no value, "22.4 L remains the exam default", contradicting the owner's 22.7 L decision that this chapter now follows; ch01 problems at lines ~611 and ~913 also use 22.4 | Align ch01 with the decision (22.7 L at 273.15 K, 1 bar, with the one-sentence note on 22.4 L at 1 atm), or confirm that ch01's exam-default sentence is intended | fixed (already resolved: ch01 uses 22.7 L throughout with the 22.4 L / 1 atm note; no "exam default" sentence remains) |
+| O2 | syllabus note in this chapter | States that NCERT dropped the unit (2023) and JEE Main/NEET chemistry followed (2024), JEE Advanced keeps it; the Vol I opening says only "no longer in the rationalised CBSE syllabus" | Confirm against the current official syllabi and make the opening (`chapters/vol1/opening.tex`) consistent | fixed (already resolved: Vol I opening now dated December 2026 and consistent with the ch08 scopebox: NCERT 2022-23, JEE Main 2024, not in NEET 2026, still in JEE Advanced 2026) |
 
 ## Class-10-ready enrichment of the whole main text (2026-12-08)
 

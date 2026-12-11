@@ -46,7 +46,7 @@ equation checked for atom and charge balance (all 60-odd balance); every figure 
 | 18 | Ex. hgen-fuel-energy | Octane Δ\(_c\)H° −5470 vs −5471 in Vol II ch05 | Changed to −5471 (results unchanged) | fixed |
 | 19 | Table hgen-water-d2o | NCERT D\(_2\)O values (density 1.106, b.p. 374.4 K) differ from measured (1.104; 374.6 K, the value in Vol I ch02) | Note added after table with the measured values, per book policy | fixed |
 | **Coherence** | | | | |
-| 20 | Book-wide | Haber Δ\(_r\)H° is −92.2 kJ (Vol I ch05, this chapter) but −92.4 kJ in Vol I ch06 and Vol IV ch04 | Recommend one value book-wide (−92.2, matching ch05's ΔfH(NH\(_3\)) = −46.1) | owner |
-| 21 | Book-wide | Vol IV ch04 water-row table gives O–H 463 kJ; the rest of the book (Vol I ch04, ch05, Vol II) uses 464.5 | Recommend 464.5 in ch04 | owner |
+| 20 | Book-wide | Haber Δ\(_r\)H° is −92.2 kJ (Vol I ch05, this chapter) but −92.4 kJ in Vol I ch06 and Vol IV ch04 | Already resolved: -92.2 kJ everywhere (Vol I ch05, ch06, Vol IV ch01, ch04); Vol I ch06 notes NCERT quotes -92.4 | fixed (already resolved) |
+| 21 | Book-wide | Vol IV ch04 water-row table gives O–H 463 kJ; the rest of the book (Vol I ch04, ch05, Vol II) uses 464.5 | Already resolved: Vol IV ch04 table keeps NCERT 463 with a footnote that Vol I ch05 uses the mean 464.5 (NCERT-first policy); all other chapters use 464.5 | fixed (already resolved) |
 | **Problems** | | | | |
 | 22 | All 10 problem types, 17 practice problems | Each has one defensible answer; letters match solutions; JEE Main before JEE Advanced; answers in order (17/17) | No change | fixed (none needed) |

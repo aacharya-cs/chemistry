@@ -37,11 +37,11 @@ plot points 1/88 ... 1/18 s^-1 correct; the four flow charts agree with the text
 | | **Explanation** | | | |
 | 9 | Ex. "Reading a flame test" | List of possible cations for a faint-yellow flame read as exhaustive. | "may be, for example, ...". | fixed |
 | 10 | Iodoform paragraph | "the first four iodine molecules do two jobs" (there are only four). | "the four iodine molecules". | fixed |
-| 11 | Sec. group II, "dilute nitric acid (about 50%)" | 50% HNO3 is NCERT's wording but hardly "dilute". | Left as is (NCERT usage); owner may prefer "nitric acid diluted 1:1". | owner |
+| 11 | Sec. group II, "dilute nitric acid (about 50%)" | 50% HNO3 is NCERT's wording but hardly "dilute". | Now reads "nitric acid diluted 1:1 with water (about 50%, NCERT's ``dilute nitric acid'')" | fixed |
 | | **Notation** | | | |
 | 12 | Colour paragraph | "Zn2+ and Hg2+ (d10) and Ag+ (d10)" clumsy. | "Zn2+, Hg2+ and Ag+ (all d10)". | fixed |
 | | **Coherence** (cross-chapter data) | | | |
-| 13 | NH3 Kb | This chapter and Vol I ch06 use 1.77e-5; Vol IV ch04 (groups 15-16, line ~510) uses 1.8e-5 (same pKb 4.75). | Not in this chapter; recommend ch04 use 1.77e-5. | owner |
+| 13 | NH3 Kb | This chapter and Vol I ch06 use 1.77e-5; Vol IV ch04 (groups 15-16, line ~510) uses 1.8e-5 (same pKb 4.75). | Already resolved: Vol IV ch04 now uses K_b = 1.77e-5 (pK_b 4.75) | fixed (already resolved) |
 | 14 | All other data checked against the book | E° (Cl2 1.36, Br2 1.09, I2 0.54, Cr2O7 1.33, MnO4- 1.51, Fe3+/Fe2+ 0.77), H2S Ka1/Ka2, carbonic pKa 6.37/10.33, Ksp (AgX, BaSO4, CaCO3, Fe(OH)3, Mg(OH)2), Kf [Ag(NH3)2]+ 1.6e7, AgX-in-NH3 solubilities (Vol IV ch07), indicator ranges, -57.1 and -55.2 kJ/mol, phenol 10.0, benzoic 4.20: all agree. | none needed | fixed |
 | | **Problems** | | | |
 | 15 | Problem qual-10-3 solution | "New rate = 0.010 x 0.010 x 0.030": first factor is k but unlabelled. | Written k x 0.010 x 0.030 = (1.0e-2)(0.010)(0.030). | fixed |

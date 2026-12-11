@@ -30,7 +30,7 @@ All numbers recomputed in Python (standard library).
 | C9 | allyl/benzyl ≈ 2°/3° | Presented as fact; measurements place benzyl slightly below t-Bu, allyl slightly below i-Pr | kept the exam comparison, labelled approximate, and stated the measured relation in the ladder caption | fixed |
 | C10 | ortho effect misconception | Explanation garbled ("conjugation ... slightly destabilises the carboxylate") | rewritten: ring donates into C=O, stabilising the neutral acid more than the anion; twisting removes it (steric inhibition of resonance); p-toluic 4.37 added for contrast | fixed |
 | C11 | carbene/nitrene | Carbene geometry "sp2 or sp, bent"; nitrene in Hofmann stated as fact | singlet carbene sp2, bent, empty p, electrophilic; nitrene "often drawn", migration concerted with loss of bromide | fixed |
-| C12 | pKa consistency | Ethanoic acid 4.76 here and in ch09; Vol I ch06 uses Ka 1.8e-5 → 4.74 | kept 4.76 (measured, matches ch09) and added a sentence reconciling it with Vol I's rounded Ka | owner (see O1) |
+| C12 | pKa consistency | Ethanoic acid 4.76 here and in ch09; Vol I ch06 uses Ka 1.8e-5 → 4.74 | kept 4.76 (measured, matches ch09) and added a sentence reconciling it with Vol I's rounded Ka | fixed (already resolved, 2026-12-11: Vol I ch06 now uses Ka 1.74e-5, pKa 4.76) |
 | C13 | all data | Checked: carbonate 129 pm, ethanoate 127 pm, hydrogenation −120/−208 (difference 152), alkene table, chloroacid table, phenol table, amine pKb (NCERT Table values), BDEs 439/423/413/400, guanidinium 13.6, pKb conversions 10.62, 4.62, pyridine 8.8, pyrrole ≈18 | values agree with ch05, ch06, ch07, ch09, ch10 and NCERT; conversions recomputed | fixed |
 | C14 | °C | "pKa + pKb = 14 at 25 °C" mixed units with 298 K data elsewhere | 298 K | fixed |
 
@@ -114,8 +114,8 @@ All numbers recomputed in Python (standard library).
 
 | # | item | recommendation | status |
 |---|---|---|---|
-| O1 | Ethanoic acid pKa: Vol I ch06 uses Ka = 1.8e-5 (pKa 4.74) in problems; Vol II ch03 and ch09 use the measured 4.76 (Ka 1.75e-5) | keep both: add one sentence in Vol I ch06 (sec:eqm-acid-base-ionisation) that the measured value is 4.76 and the problems round Ka. This chapter already says so from its side. | owner |
-| O2 | −I order: this chapter now puts −F above −COOH (supported by pKa data); some JEE coaching lists put −COOH first | accept the data-based order; if the owner prefers to match coaching lists, keep the note that books differ | owner |
+| O1 | Ethanoic acid pKa: Vol I ch06 uses Ka = 1.8e-5 (pKa 4.74) in problems; Vol II ch03 and ch09 use the measured 4.76 (Ka 1.75e-5) | keep both: add one sentence in Vol I ch06 (sec:eqm-acid-base-ionisation) that the measured value is 4.76 and the problems round Ka. This chapter already says so from its side. Resolved 2026-12-11: Vol I ch06 now uses Ka 1.74e-5, pKa 4.76 throughout (reviews/vol1-ch06.md C3); this chapter says 1.8e-5/4.74 only for "some older books". | fixed (already resolved) |
+| O2 | −I order: this chapter now puts −F above −COOH (supported by pKa data); some JEE coaching lists put −COOH first | accept the data-based order; if the owner prefers to match coaching lists, keep the note that books differ Resolved 2026-12-11: keybox gives the data-based order (−F > −Cl > −Br > −I ≈ −COOH) and the text notes that some books put −COOH above −F, with the malonic-acid evidence. | fixed (already resolved) |
 
 ## Class-10-ready enrichment of the whole main text (2026-12-09)
 

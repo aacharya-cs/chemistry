@@ -48,8 +48,8 @@ Vol III ch02 and Vol IV ch09, ch10. Coverage checked against the JEE Advanced 20
 | 20 | other figures (P allotropes, P and S oxoacids, contact curve, N oxides structures) | atom, lone-pair, charge and electron counts checked (N2O 16, NO 11, NO2 17, N2O3 28, N2O4 34, N2O5 40) | correct as drawn | fixed |
 | | **Notation / consistency** | | | |
 | 21 | Tab. pno-hydrides | O-H 463 kJ/mol (NCERT) vs book's 464.5 (Vol I ch05) | NCERT value kept, note added | fixed |
-| 22 | O2- second electron gain | book uses +780 (Vol I ch03, ch04); NCERT Class 12 quotes +702 | chapter follows the book; recommend the owner decide whether Vol I should note NCERT's 702 | owner |
-| 23 | N-N single bond | this chapter and Vol I "about 160"; Vol II ch01 line 183 gives 163 | no change here; harmless, Vol II could say "about 160" | owner |
+| 22 | O2- second electron gain | book uses +780 (Vol I ch03, ch04); NCERT Class 12 quotes +702 | Already resolved: Vol I ch03 keeps +780 and states that NCERT Class 12 quotes +702 | fixed (already resolved) |
+| 23 | N-N single bond | this chapter and Vol I "about 160"; Vol II ch01 line 183 gives 163 | Already resolved: Vol II ch01 now says N--N about 160, as Vol I and this chapter | fixed (already resolved) |
 | | **Problems** | | | |
 | 24 | Prob. pno-9-3 | identical to worked example ex:pno-h2so4-ph (0.010 M H2SO4) | changed to 0.050 M: x = 8.5e-3 M, [H+] 0.0585 M, pH 1.23 (not 1.00) | fixed |
 | 25 | Practice 17 | identical to Prob. pno-3-3 (0.10 M H2Se) | replaced by 0.050 M H2Te: approximation fails (21%), quadratic x = 9.6e-3 M, pH 2.02 | fixed |

@@ -79,7 +79,7 @@ practice problems 8 -> 12. Build: 0 errors, no overfull box over 1 pt; qualityga
 | H1 | Section openings | Sections began without saying why they come next | Linking sentences at the start of each part and between subsections (purify -> which elements -> how much -> formula) | fixed |
 | H2 | Summary | Empty (TODO) | Nine bold-led items and a "What to carry forward" paragraph with chref links | fixed |
 | H3 | Practice answers | Answer 1 was a broken nested enumerate | Single line (a)(b)(c) | fixed |
-| H4 | Other chapters | Vol I ch01 text says "molar volume 22.7" but its own Section 1 says 22.4 remains the exam default when unstated, and an archetype there uses 22.4 for an STP volume (ch01 line ~913) | Not my file; this chapter uses 22.7 throughout and explains the 22.4 convention in a remark | owner |
+| H4 | Other chapters | Vol I ch01 text says "molar volume 22.7" but its own Section 1 says 22.4 remains the exam default when unstated, and an archetype there uses 22.4 for an STP volume (ch01 line ~913) | Not my file; this chapter uses 22.7 throughout and explains the 22.4 convention in a remark Resolved 2026-12-11: Vol I ch01 now uses 22.7 L at STP (273.15 K, 1 bar) throughout; 22.4 L appears only as the older-books convention and in traps (reviews/vol1-ch01.md rows 1-4). | fixed (already resolved) |
 
 ## Problems
 

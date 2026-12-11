@@ -51,7 +51,7 @@ JEE Advanced 2026 syllabus text.
 | # | where | problem | fix | status |
 |---|---|---|---|---|
 | 16 | fig:pbc-bf3-al2cl6 (b) | "206 pm (terminal)" leader ran across the lower-left terminal Cl label | leader moved to the bond midpoint, label clear | fixed |
-| 17 | fig:pbc-co-bonding (b) | CO \(\pi^*\) lobes drawn without phase shading (not wrong, but the bonding overlap with the shaded metal \(d\) lobe is not shown) | none; recommend adding phase shading to the \(\pi^*\) lobes in a later figure pass | owner |
+| 17 | fig:pbc-co-bonding (b) | CO \(\pi^*\) lobes drawn without phase shading (not wrong, but the bonding overlap with the shaded metal \(d\) lobe is not shown) | Already resolved: figure file now shades the pi* lobes (C upper/O lower shaded) in phase with the shaded metal d lobe; rendered and checked | fixed (already resolved) |
 | 18 | the other eight figures | data, atom counts, lone pairs, geometry, labels checked on the rendered page | correct and legible | fixed |
 
 **Notation**
@@ -64,7 +64,7 @@ JEE Advanced 2026 syllabus text.
 
 | # | where | problem | fix | status |
 |---|---|---|---|---|
-| 20 | sec:pbc-co vs Vol IV ch07 (coordination, line ~1766) | CO binds haemoglobin "about 300 times" here and in ch10, "about 200 times" in ch07 | this chapter keeps 300 (NCERT); recommend ch07 say 300 (measured affinity ratio 200--250) | owner |
+| 20 | sec:pbc-co vs Vol IV ch07 (coordination, line ~1766) | CO binds haemoglobin "about 300 times" here and in ch10, "about 200 times" in ch07 | Already resolved: Vol IV ch07 says about 300 times (the NCERT figure; measured 200--250) | fixed (already resolved) |
 | 21 | Si--Si bond enthalpy | 297 (NCERT) here, 226 in Vol II ch01 | already noted in the text; no change | fixed |
 | 22 | syllabus coverage | "preparation" of silicates/zeolites and of silica gel, and a CO\(_2\) use (urea), missing | one sentence each added (zeolite A from aluminate and silicate; silica gel from sodium silicate; urea) | fixed |
 

@@ -112,7 +112,7 @@ Every figure rendered at 150 dpi and checked against its caption and the text.
 | H3 | connection box inside archetype 27 | A box nested in a box | Content moved into "What to carry forward" | fixed |
 | H4 | Summary | Missing (TODO) | Ten bold-led items and a "What to carry forward" paragraph with \chref links to ch05, ch07, ch08 and Vol II | fixed |
 | H5 | ch05 link | Delta G = Delta G° + RT ln Q is used in ch06 but stated in ch05 only inside a problem type | ch06 now states it (without proof) and refers to sec:thermo-gibbs-energy-equilibrium for Delta G° = -RT ln K | fixed |
-| H6 | ch05 data | The CaCO3 decomposition temperature (p(CO2) = 1 bar) is estimated in ch05 at 1106 K from 298 K data; the measured value is about 1170 K. ch06 says "roughly 1100 K, the crossover estimated in ch05" | Recommend that ch05 add "measured: about 1170 K" so that both chapters stay consistent | owner |
+| H6 | ch05 data | The CaCO3 decomposition temperature (p(CO2) = 1 bar) is estimated in ch05 at 1106 K from 298 K data; the measured value is about 1170 K. ch06 says "roughly 1100 K, the crossover estimated in ch05" | Recommend that ch05 add "measured: about 1170 K" so that both chapters stay consistent | fixed (already resolved: ch05 Example thermo-limestone gives 1106 K and "measured about 1170 K"; ch06 quotes both) |
 
 ## Problems
 
@@ -140,8 +140,8 @@ summary items 10 -> 11).
 | T2 | Beyond box "Salts that are not neutral" | 0.1 M Na2CO3 "pH about 11.6": with Ka2 = 4.7e-11 the quadratic gives 11.65 | "about 11.7" | fixed |
 | T3 | Acids and Bases intro | "sharpened three times in fifty years": Arrhenius 1884 to Brønsted/Lewis 1923 is about forty years, three definitions | "three successive definitions ... within forty years" | fixed |
 | T4 | Arrhenius paragraph | Heat of neutralisation "about -57" while ch05 measures -57.1 | -57.1 kJ/mol with \chref{ch:thermo} | fixed |
-| T5 | Magnitude of K | H2 + Cl2 at 300 K, Kc 4e-31 is the NCERT value; Delta_f G°(HCl) = -95.3 kJ/mol gives about 2e33 | Kept the NCERT value (NCERT-first policy) | owner (recommend a one-line note with the thermodynamic value) |
-| T6 | Acid strength and structure | H-I bond enthalpy 299 kJ/mol (matches ch03) but ch04 gives 298 | ch06 left at 299 | owner (recommend harmonising ch04 to 299) |
+| T5 | Magnitude of K | H2 + Cl2 at 300 K, Kc 4e-31 is the NCERT value; Delta_f G°(HCl) = -95.3 kJ/mol gives about 2e33 | Kept the NCERT value (NCERT-first policy) | fixed (2026-12-11: note added giving the thermodynamic value, about 1e33) |
+| T6 | Acid strength and structure | H-I bond enthalpy 299 kJ/mol (matches ch03) but ch04 gives 298 | ch06 left at 299 | fixed (already resolved, 2026-12-11: no 298 for H-I remains; 299 book-wide) |
 
 ### Explanation and foundations
 

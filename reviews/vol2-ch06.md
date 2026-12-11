@@ -45,7 +45,7 @@ After: exbox 9, ideabox 3, mechbox 4, tablebox 4, derivbox 1, methodbox 1, figur
 | 24 | E2 mechbox (new) | first render at atom sep 2.0em: the hashed CH3 and the H labels overlapped and the arrows were cramped | atom sep 2.8em, substituents at ±45°/±135°; re-rendered | fixed |
 | 25 | All six figures and four mechboxes | Audited at 150 dpi against captions: rates (bars, tick labels on two lines, log axis), energy profiles (species labels clear of axes and curve), comparison panel, Meisenheimer (ring bonds and charges per structure), racemisation, chlorobenzene resonance | nothing further found | fixed |
 | 26 | Mechbox headers | A mechbox title was orphaned at the bottom of a page | `\needspace{10\baselineskip}` before each mechbox | fixed |
-| 27 | Figs. Meisenheimer and chlorobenzene resonance | Ring charges drawn as ⊖ (\ominus). CLAUDE.md reserves `^\ominus` against use as the standard-state sign, but here it is a charge, the usual organic convention, and a plain "−" at a ring vertex was too small to see | Kept ⊖; both captions say it is a negative charge | owner |
+| 27 | Figs. Meisenheimer and chlorobenzene resonance | Ring charges drawn as ⊖ (\ominus). CLAUDE.md reserves `^\ominus` against use as the standard-state sign, but here it is a charge, the usual organic convention, and a plain "−" at a ring vertex was too small to see | Kept ⊖; both captions say it is a negative charge Resolved 2026-12-11: CLAUDE.md notation now explicitly allows ⊖/⊕ for charges drawn on structures; ^\circ stays the standard-state mark. | fixed (already resolved) |
 
 ## Notation
 
@@ -64,7 +64,7 @@ After: exbox 9, ideabox 3, mechbox 4, tablebox 4, derivbox 1, methodbox 1, figur
 | 33 | 6.1.3 end | Part 1 ended abruptly | A closing sentence leads into Part 2 | fixed |
 | 34 | 6.2 opening | Did not say that elimination and the four-factor choice were coming | Signposts Section 6.2.4 and the new 6.2.5 | fixed |
 | 35 | 6.1.1 | The bond paragraph started without saying why polarity and strength matter | An opening question and the "where / how fast" framing | fixed |
-| 36 | Cross-chapter | Vol II ch03 (prob:elec-3-4) gives chloromethane C--Cl as 177 pm; this chapter and NCERT's table give 178 pm | Not editable here; recommend ch03 change 177 to 178 | owner |
+| 36 | Cross-chapter | Vol II ch03 (prob:elec-3-4) gives chloromethane C--Cl as 177 pm; this chapter and NCERT's table give 178 pm | Not editable here; recommend ch03 change 177 to 178 Resolved 2026-12-11: prob:elec-3-4 now reads chloromethane 178 pm (NCERT), matching this chapter and Vol I ch04. | fixed (already resolved) |
 | 37 | Cross-chapter | ch03 already has a generic one-step/two-step energy-profile figure | This chapter's profile figure is specific (actual species) and the text cites ch03's section; no duplication of text | fixed |
 
 ## Problems

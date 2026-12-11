@@ -52,4 +52,4 @@ Vol III ch04 and Vol IV ch10; Zr/Hf 160/159 pm with Vol I ch03; spin-only values
 | 18 | cross-references | all \ref/\chref targets exist book-wide (two are figcaption labels in Vol I) | none | fixed |
 | | **Problems** | | | |
 | 19 | all 30 problem-type problems, 20 practice answers | each recomputed; letters match reasons; levels honest; answers in order | none | fixed |
-| 20 | Practice problems order | problem 16 (chromate pH) is harder than 17–19; grading not strictly monotonic | owner: optionally move it to the end (answers must move with it) | owner |
+| 20 | Practice problems order | problem 16 (chromate pH) is harder than 17–19; grading not strictly monotonic | Already resolved: the chromate-pH problem is now the last practice problem (20), answer moved with it | fixed (already resolved) |
