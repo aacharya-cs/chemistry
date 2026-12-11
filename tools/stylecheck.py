@@ -49,6 +49,16 @@ def strip_comment(line):
     return re.sub(r'(?<!\\)%.*', '', line)
 
 
+INDEX = re.compile(r'\\index\{((?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*)\}')
+
+
+def strip_sort_keys(text):
+    """Drop the plain sort keys of \\index{key@printed!key@printed}: they are not printed."""
+    def fix(m):
+        return '\\index{' + '!'.join(lvl.split('@', 1)[-1] for lvl in m.group(1).split('!')) + '}'
+    return INDEX.sub(fix, text)
+
+
 def files(args):
     paths = [ROOT / a for a in args] or [ROOT / 'chapters']
     out = []
@@ -62,7 +72,7 @@ def main():
     n = 0
     for f in targets:
         for i, line in enumerate(f.read_text().splitlines(), 1):
-            text = strip_comment(line)
+            text = strip_sort_keys(strip_comment(line))
             if 'stylecheck: ok' in line:      # deliberate, e.g. quoting a format
                 continue
             for name, rx in CHECKS:

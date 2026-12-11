@@ -60,7 +60,9 @@
 \usepackage[expansion=false]{microtype}
 % the back-of-book index (entries are \index{...} at the place a term is defined or treated)
 \usepackage{imakeidx}
-\makeindex[columns=2,intoc,title=Index]
+\makeindex[columns=2,intoc,title=Index,options=-s index.ist]
+% letter headings in the index (index.ist writes \indexgroup{A} before each group)
+\newcommand{\indexgroup}[1]{\par\pagebreak[2]\bigskip{\large\bfseries #1}\par\nopagebreak\smallskip}
 \usepackage{hyperref}
 
 % ------------------------------------------------------- native figures ---

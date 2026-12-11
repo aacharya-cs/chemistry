@@ -82,6 +82,14 @@ standard library.
   chapter, `\begin{revisionsheet}{ch:label}` with `\revhead{...}` sections (Key ideas, Key equations or Key reactions,
   Data to remember, always ending with Common traps). Each must stay **one page**; every fact must match its chapter, so
   when you change a value in a chapter, grep its sheet too. Check with the `main.toc` page numbers after a full build.
+- **Index** (added 2026-12-11; about 3600 entries): `\index{...}` right after the indexed word, where a term is
+  defined or mainly treated (one to three places per chapter), only in teaching text: never in titles, box-title arguments,
+  captions, maths, `\ce`/`\mathrm`, or the Summary and problem sections. Headwords lower-case unless a proper name,
+  singular, compounds by name not formula, one level of subentry (`defect!Schottky`); a plain sort key before `@` for any
+  maths, accent or italic (`pKa@p$K_a$`, `Huckel's rule@Hückel's rule`, `meta director@\emph{meta} director`). Use the
+  forms already in the index (grep `\index{term` first). Synonyms and older names go in `chapters/index-xrefs.tex` as
+  `|see{...}` (alias not itself indexed) or `|seealso{...}`, never in a chapter. Letter headings come from `index.ist`.
+  stylecheck ignores sort keys.
 - **Every chapter ends in this order**: `\section{Summary}`, `\section{Problem Types}`,
   `\section{Practice Problems}` (an `enumerate`, then `\subsection*{Answers}` with an `enumerate` of
   the same length), and optionally `\section{Challenge Problems}`.
