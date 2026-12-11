@@ -1,51 +1,50 @@
-# Review log: Volume III, Chapter 5, Surface Chemistry
+# Review log: Volume IV, Chapter 5, Groups 17 and 18: the Halogens and Noble Gases
 
-Written 2026-12-10 from scratch (owner's request: add the Class 12 physical chemistry the book lacked), to the
-book's Class-10-ready manner (why-first openings, `\inwords` glosses, small-step derivations, Maths toolkits,
-plan/table/check worked examples, misconceptions, limits, a check-your-understanding box per section) and to
-CLAUDE.md. Coverage checked against the NCERT Class 12 textbook and the JEE Main, NEET (UG) and JEE Advanced
-2026 syllabi (Part B chapters: JEE Advanced 2026 syllabus only, quoted in the chapter's syllabus note).
+Written 2026-12-10 from scratch (owner's request: add the inorganic and practical chemistry the book lacked), to the
+book's Class-10-ready manner and to CLAUDE.md, with the volume's organising rule: every fact predicted from periodic
+properties first, then where the prediction fails and why. Coverage checked against the JEE Advanced 2026 syllabus
+(quoted in the chapter's syllabus note) and the JEE Main and NEET (UG) 2026 syllabi.
 
-Contents: 22 worked examples, 18 misconceptions, 8 figures, 7 problem types, 17 practice problems. Every number recomputed in Python (standard library). Single-chapter build 0 errors, 0 overfull
-boxes; stylecheck 0 issues; qualitygate PASS. Every figure rendered and checked.
+Contents: 31 worked examples, 15 misconceptions, 8 figures, 10 problem types, 20 practice problems. Every number recomputed and every equation checked for atoms and charge in Python (standard library).
+Single-chapter build 0 errors, 0 overfull boxes; stylecheck 0 issues; qualitygate PASS. Every figure rendered and
+checked.
 
-Data quoted from standard references rather than derived (spot-checked by the integrator): charcoal adsorption volumes at 288 K, Hardy–Schulze coagulating values for As2S3 sol, gold numbers, physisorption and chemisorption enthalpy ranges (older NCERT).
+Data quoted from standard references rather than the book (spot-checked by the integrator): atomisation and hydration enthalpies of the halogens, Xe–F bond energy, oxoacid pKa values (HOCl 7.5, HOBr 8.6, HOI 10.6), gold and nitrate potentials; HF pKa: book 3.46, NCERT 3.2, both noted.
 
 | # | where | finding | fix | status |
 |---|---|---|---|---|
 | 1 | whole chapter | new chapter | written and checked as above | fixed |
-| 2 | Figure surf-energy-curves | annotation sat on the dashed chemisorption curve | moved below the curve | fixed |
 
 ## Independent review (2026-12-10)
 
-Every number in the text, examples, tables, problem solutions and practice answers was recomputed in Python (script
-kept in the reviewer's scratch folder): area of subdivision, ΔG and crossover temperatures, Freundlich fits (the
-five-point data fit by least squares gives slope 0.4001, intercept −0.3009), ethanoic-acid isotherms, gold-particle
-atom count and "molar mass", freezing-point comparison, coagulating values and ratios, gold numbers. All were right.
-The four reactions of the preparation reactionbox balance (atoms and charge). Every `\ref`/`\chref` resolves to a
-label elsewhere in the book. Data cross-checked against the book: T_c (Vol I ch08: NH3 405.4, CO2 304.1, N2 126.2,
-He 5.2 K), K_f of water 1.86 (Vol III ch01), density of gold 19.3 g cm^-3 (Vol III ch04), Hardy–Schulze and alum
-statements (Vol IV ch03, ch09), CMC and micelles (Vol II ch12): no disagreements.
+Every number recomputed in Python (script kept in the reviewer's scratch folder, `r4c05/check.py`); 61 equations
+checked for atoms and charge by a counter (all balance); every problem solution and practice answer re-derived; every
+figure rendered at 150 dpi and inspected; data grepped against Volumes I to IV.
 
 | # | where | problem | fix | status |
 |---|---|---|---|---|
-| **Correctness** | | | | |
-| 1 | Sec. emulsions, examples of w/o | cod-liver oil preparations listed as water-in-oil; medicinal cod-liver oil emulsions are oil-in-water | replaced by "many ointments"; added a sentence that cod-liver oil emulsions are o/w | fixed |
-| 2 | Sec. Brownian movement | "struck by billions of molecules each second" understates the rate by about ten orders of magnitude | now "roughly 10^19 for a particle a micrometre across in water" (n·v̄/4 × area, computed) | fixed |
-| 3 | Table surf-charge-sols vs Sec. around us / Ex. surf-around-us | haemoglobin listed as a positive sol (NCERT), while the text says alum stops bleeding by coagulating *negative* blood proteins: an unexplained contradiction | added a paragraph after the table: protein charge depends on pH vs isoelectric point; haemoglobin (pI ≈ 7) carries little net charge in blood, the plasma proteins are negative; kept the NCERT entry | fixed |
-| **Explanation** | | | | |
-| 4 | keybox Thermodynamics of adsorption | "ΔH becomes less negative until ΔH = TΔS" is NCERT's simplified argument (strictly the equilibrium condition is on the molar ΔG at the given coverage, not on ΔG°) | kept, as it is the exam-facing NCERT statement; worked example already says the crossover is gradual | fixed (kept, as recommended, 2026-12-11) |
-| **Figures** | | | | |
-| 5 | Fig. surf-freundlich-log | intercept label's second line ("so k = 10^-0.301") touched the dashed run line of the slope triangle | label moved up | fixed |
-| 6 | Fig. surf-size-scale | tick labels 10^4 and 10^5 sat lower than 0.1–1000 (superscripts shift the north anchor) | fixed text height and depth for all tick labels | fixed |
-| 7 | all 8 figures | rendered at 150 dpi (double layer also at 250 dpi): charge balance in double layer 16 I^- = 12 fixed K^+ + 4 net diffuse; emulsifier orientation correct in both panels; energy curves, isobars, isotherms agree with captions | none needed | fixed |
-| **Notation** | | | | |
-| 8 | whole chapter | stylecheck 0 issues; p lower-case, units spaced, British spelling | none | fixed |
-| **Coherence** | | | | |
-| 9 | syllabus note vs JEE Advanced 2026 text | quoted wording matches the syllabus file exactly; all items covered (physi/chemisorption, Freundlich, colloid types, preparation, general properties, emulsions, surfactants, micelles) | none | fixed |
-| **Problems** | | | | |
-| 10 | prob:surf-4-4 | labelled JEE Advanced but was a one-step x/m calculation, easier than the JEE Main problems before it | extended to two flasks: find x/m for each and 1/n = 0.50, k = 0.47 from equilibrium concentrations (recomputed) | fixed |
-| 11 | prob:surf-6-4 | labelled JEE Advanced but was a one-step sign question | extended: direction of electro-osmosis and the better coagulant (Na2SO4 vs AlCl3) for the positive AgI/Ag+ sol | fixed |
-| 12 | all problems and practice answers | each has one defensible answer; letters match reasons; 17 answers in order | none | fixed |
-
-Final: `tools/chapter.sh vol3/ch05-surface` 0 errors, 0 overfull boxes (33 pages); stylecheck 0 issues; qualitygate PASS.
+| | **Correctness** | | | |
+| 1 | Syllabus note (scopebox) | Claimed NEET and JEE Main follow NCERT Class 12 "The p-Block Elements" for chlorine, HCl, interhalogens, oxoacids and xenon compounds. That chapter was removed from NCERT Class 12 in the 2022--23 rationalisation; NEET (UG) 2026 and JEE Main 2026 list only the general trends and first-member anomalies for groups 13--18 (as the sibling chapter ch04 correctly says). | Rewritten: states the removal, says which sections matter for NEET/JEE Main, and that "NCERT" in this chapter means the pre-2023 Class 12 text; JEE Advanced quotation kept. | fixed |
+| 2 | Ex. helium against hydrogen (`ex:phx-helium-lift`) | Ratio of lifts given as 0.927; 24.957/26.944 = 0.9263. | 0.926. | fixed |
+| 3 | Ex. gas from XeF\(_2\) (`ex:phx-xef2-gas`) | \(0.169/169.3 = 9.98\times10^{-4}\), not \(1.00\times10^{-3}\); the 22.4 L comparison then gives 33.5 mL, not 33.6. | Intermediate values shown to 4 s.f.; 33.5 mL. (34.0 mL at 22.7 L unchanged.) | fixed |
+| 4 | Practice 16 answer | \(4.90/122.55 \times \tfrac34 \times 138.55 = 4.155\) g, printed as 4.16 g (rounded intermediate). | 4.15 g. | fixed |
+| 5 | Table `tab:phx-fluorine-anomaly` | "HF is a liquid (b.p. 293 K); HCl, HBr, HI are gases": at the book's room temperature (298 K) HF is just above its boiling point. | "HF boils at 293 K, a liquid on a cool day; HCl, HBr, HI boil below 240 K". | fixed |
+| 6 | Uses of HCl | "Gastric juice is about 0.1 M in HCl" overstates it (pH 1.5--3.5 is typical). | Reworded to the pH range. | fixed |
+| 7 | Table `tab:phx-group17-data` lead-in and note | Said ionisation enthalpies are "those of ch:periodic"; ch:periodic (and ch:hydrogen) use 1681 for F, the table uses NCERT's 1680, and ch:periodic gives no Br/I values. Also silent that NCERT Class 12 lists \(\chi\) 3.2, 3.0, 2.7 for Cl, Br, I. | Sources stated accurately; note added on 1681 and on the Class 12 electronegativities (book keeps Class 11 values). | fixed |
+| 8 | Note to `tab:phx-hx-data` | Said HX bond lengths come from ch:bonding and ch:equilibrium; they appear in neither. | Note now cites only the bond enthalpies (ch:periodic, ch:equilibrium), which agree. | fixed |
+| 9 | All other numbers | Energy cycles (F \(-764\), Cl \(-608\), Br \(-560\), I \(-493\)), \(\Delta E^\circ\) estimates, HX \(\Delta_\mathrm{f}H\) from bond enthalpies, Nernst for MnO\(_2\)/12 M HCl (+0.06 V), aqua regia potentials, I\(_2\)O\(_5\)/CO, chlorination dose, UF\(_6\), available chlorine (55.8%, 35.0%, 14.2%), argon in a room, XeF\(_2\)/KrF\(_2\) bond enthalpies, XeF\(_4\) and XeF\(_6\) hydrolysis masses, HF pH 2.24, all practice answers | recomputed: correct. | fixed |
+| | **Explanation** | | | |
+| 10 | Xenon compounds | The part predicts states +2, +4, +6, +8 but never shows +8. | Short addition: perxenate from XeO\(_3\) in alkali, XeO\(_4\) (tetrahedral, explosive), flagged as beyond NCERT. | fixed |
+| 11 | Ex. water works chlorination | 2.0 mg L\(^{-1}\) dose could be read as contradicting Vol II ch12 (0.2--0.4 ppm in drinking water). | One sentence: dose versus residual free chlorine, with `\chref{ch:polymers}`. | fixed |
+| | **Figures** | | | |
+| 12 | `phx_chlorine_prep` | Caption says the delivery tube reaches the bottom of the gas jar, but the jar's fill was drawn over the tube, so the tube stopped at the lid; the jar's cover was fully closed, leaving the displaced air nowhere to go; the flask's delivery tube began on top of the stopper. | Tube redrawn to the bottom of the jar; cover left ajar on the side of the "air pushed up" arrow; flask tube passes through the stopper. Re-rendered. | fixed |
+| 13 | `phx_noble_ie` | The Kr value label (1351) sat on the dashed O\(_2\) line. | Labels placed above the bars that rise above the line, inside those below it; no label crosses the line. Re-rendered. | fixed |
+| 14 | `phx_halogen_colour` | \(\pi^*\) level drawn with two electrons; the filled \(\pi^*\) pair holds four. | Four electrons drawn; caption says the level stands for the two \(\pi^*\) orbitals. Re-rendered. | fixed |
+| 15 | `phx_halogen_trends`, `phx_oxidising_cycle`, `phx_interhalogen_shapes`, `phx_chlorine_oxoacids`, `phx_xenon_shapes` | Checked values, level positions, atom and lone-pair counts (ClF\(_3\) 2, I\(_3^-\) 3, ICl\(_4^-\) 2, IF\(_7\) 7 F, XeF\(_6\) 6 F + 1 lone pair, HOCl/HClO\(_2\)/HClO\(_3\) 3/2/1 lone pairs on Cl), labels and overlaps. | No fault found. | fixed |
+| | **Notation** | | | |
+| 16 | whole chapter | stylecheck 0 issues; pressure \(p\), 22.7 L, \(\Delta_\mathrm{i}H\), \(\Delta_\mathrm{eg}H\), p\(K_a\) as required. | none needed | fixed |
+| | **Coherence** | | | |
+| 17 | Cross-chapter data (report only) | Cl--Cl bond length 198 pm in Vol I ch03 (`ch03-periodicity.tex` lines 829, 851) against 199 pm in Vol I ch04, here and in NCERT. | Already resolved: Vol I ch03 text, example, caption and figure now give 199 pm (r = 99 pm; book-consistency A4) | fixed (already resolved) |
+| 18 | Cross-chapter data (report only) | F ionisation enthalpy 1681 (Vol I ch03, Vol IV ch01) against NCERT Class 12's 1680 here; X--X bond enthalpies rounded (158, 242, 193, 151) elsewhere against NCERT's 158.8, 242.6, 192.8, 151.1 here. | Both differences are rounding; noted in the table note; no change recommended. | fixed |
+| | **Problems** | | | |
+| 19 | All 30 problem-type problems and 20 practice problems | Each re-solved: one defensible answer, letter matches reason, levels in order, answers in order. Only practice 16 needed a change (row 4). | none further | fixed |

@@ -3,20 +3,19 @@
 A LaTeX chemistry textbook, the companion to the *Physics* book and built the same way, published
 as one PDF in volumes:
 
-- **Volume I, Physical Chemistry**: 8 chapters in three parts. Basic concepts and the mole, the
-  structure of the atom, periodicity, chemical bonding, thermodynamics, equilibrium, redox
-  reactions, gases and liquids.
+- **Volume I, Physical Chemistry** (Classes 11 and 12): 13 chapters in five parts. Basic concepts and
+  the mole, the structure of the atom, periodicity, chemical bonding, thermodynamics, equilibrium, redox
+  reactions, gases and liquids; solutions, electrochemistry, chemical kinetics (with catalysis); and, for
+  JEE Advanced, the solid state and surface chemistry.
 - **Volume II, Organic Chemistry**: 13 chapters in four parts. Foundations and nomenclature,
   isomerism, electronic effects, purification and analysis, hydrocarbons, haloalkanes, alcohols,
   phenols and ethers, aldehydes and ketones, carboxylic acids, amines, biomolecules, polymers, and a
   road map of every conversion.
-
-- **Volume III, Physical Chemistry of Class 12**: 5 chapters in two parts. Solutions, electrochemistry,
-  chemical kinetics (with catalysis), and, for JEE Advanced, the solid state and surface chemistry.
-
-- **Volume IV, Inorganic Chemistry**: 10 chapters in three parts. Hydrogen, the s-block, groups 13–18, the d- and
+- **Volume III, Inorganic Chemistry**: 10 chapters in three parts. Hydrogen, the s-block, groups 13–18, the d- and
   f-block elements, coordination compounds, the isolation of metals, qualitative analysis and practical chemistry,
   and environmental chemistry.
+
+The back matter has a one-page **revision sheet** for every chapter and a full **index**.
 
 **Read online:** https://aacharya-cs.github.io/chemistry/Chemistry.pdf (opens in the browser)<br>
 **Download:** https://github.com/aacharya-cs/chemistry/releases/latest/download/Chemistry.pdf

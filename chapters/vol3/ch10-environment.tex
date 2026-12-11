@@ -1,0 +1,2125 @@
+% Volume III, Chapter 10: Environmental Chemistry
+% Written 2026-12-10 for the JEE Advanced syllabus (environmental chemistry); every number recomputed in Python.
+\ncertchapter{10}{Environmental Chemistry}\chlabel{ch:environment}
+
+Every November the sky over Delhi turns a dirty yellow-grey, schools close, and the air-quality index climbs past
+the top of its scale. Two hundred kilometres away the white marble of the Taj Mahal has been yellowing for
+decades, and over Antarctica, every southern spring since the late 1970s, a third or more of the ozone in the
+stratosphere has vanished within a few weeks and then slowly returned. These look like three unrelated stories,
+one about health, one about a building and one about a remote continent. They are one story, told in the
+language of this book: molecules made in one place travel, react and end up where nobody meant them to go. The
+yellow-grey haze is a mixture of particles, oxides of nitrogen and ozone made by sunlight; the marble is
+dissolving in an acid whose pH the equilibria of Volume~I can calculate; the ozone is destroyed by a chain
+reaction of chlorine atoms, the same kind of free-radical chain that chlorinates methane. This chapter reads
+the environment as a chemist does: by asking which reactions happen, why they happen there, how fast, and how
+much.
+
+\scopebox{\textbf{Status, checked December 2026.} This chapter is examined in \textbf{JEE Advanced} only. The JEE
+(Advanced) 2026 syllabus lists under \emph{Environmental Chemistry}: ``Atmospheric pollution; water pollution;
+soil pollution; industrial waste; strategies to control environmental pollution; green chemistry.'' The NCERT
+chapter on environmental chemistry was removed from the Class~11 textbook in the rationalisation of 2022--23,
+and the topic is not in the JEE Main 2026 or NEET (UG) 2026 syllabi. The chapter treats every listed heading at
+JEE Advanced depth, together with what questions on them assume: the reactions of acid rain, smog and ozone
+depletion, the infrared activity of greenhouse gases, the oxygen demand of water (BOD and COD) as calculations,
+and atom economy. Its problem types are graded JEE Main and JEE Advanced as a measure of difficulty. Check the
+current information brochure of your examination.}
+
+\begin{motivbox}{What this chapter does, and what it builds on}
+It starts from Class~10's ``Our environment'' (the ozone layer, and garbage that does or does not break down)
+and adds the chemistry. Air pollution is read through ideas the book already has: the oxides of sulphur,
+nitrogen and carbon and the reasons they form (bond enthalpies of \chref{ch:bonding}, the Gibbs energy and
+equilibrium constants of \chref{ch:thermo} and \chref{ch:equilibrium}); acid rain through the pH of
+\chref{ch:equilibrium} and the solubility of gases (Henry's law) of \chref{ch:solutions}; smog through the
+photochemistry of \chref{ch:atom} (\(E = h\nu\)); the greenhouse effect through the dipole moments of
+\chref{ch:bonding}; and the destruction of stratospheric ozone through the free radicals and chain reactions of
+\chref{ch:electronic} and \chref{ch:hydrocarbons}, first met for freons in \chref{ch:halo}. Water pollution
+brings in the redox titrations of \chref{ch:redox} (chemical oxygen demand), the first-order kinetics of
+\chref{ch:kinetics} (biochemical oxygen demand) and the detergents of \chref{ch:polymers} (eutrophication). Soil
+pollution returns to DDT and biomagnification (\chref{ch:halo}); the strategies of control use the catalysis of
+\chref{ch:surface} and the oxides of \chref{ch:pblock-no} and \chref{ch:pblock-bc}; and green chemistry turns
+the stoichiometry of \chref{ch:basic} into a measure of waste, the atom economy. Nothing later in the book
+depends on this chapter; it is where the whole book is put to use.
+\end{motivbox}
+
+\section{The Environment as a Chemical System}\label{sec:envir-part-system}
+
+Class~10 described an ecosystem as living things and their surroundings, linked by food chains and by the flow
+of energy, and it raised two warnings: the ozone layer was being thinned by chlorofluorocarbons, and
+non-biodegradable garbage was piling up. Both warnings were stated without the chemistry, because the chemistry
+had not yet been learned. This part sets up the vocabulary the rest of the chapter needs: what counts as a
+pollutant, how the atmosphere is layered, and how small concentrations are measured.
+
+\subsection{What Class~10 said, and what this chapter adds}\label{sec:envir-class10}
+
+Class~10 sorted waste into two kinds. \textbf{Biodegradable}\index{biodegradable pollutant} substances (vegetable peels, paper, cotton, dung)
+are broken down by bacteria and fungi; \textbf{non-biodegradable}\index{non-biodegradable pollutant} ones (polythene, many plastics, DDT, glass)
+are not, and they persist. It also explained that ozone, \(\mathrm{O_3}\), high in the atmosphere absorbs the
+ultraviolet radiation of the Sun, and that its amount had begun to fall in the 1980s because of CFCs.
+
+Those statements raise questions that only chemistry can answer. \emph{Why} does a bacterium digest cellulose but
+not polythene? (The enzymes of a bacterium cut particular bonds, such as the glycosidic links of cellulose and
+the ester links of the biodegradable polymers of \chref{ch:polymers}; a chain of C--C and C--H bonds offers them
+nothing to cut.) \emph{Why} does ozone collect at 15--35 km, and not at the ground? \emph{How} can a refrigerant
+that is famous for being unreactive destroy ozone? And if biodegradable waste is broken down, why does sewage,
+which is entirely biodegradable, kill the fish in a river? The chapter answers each of these.
+
+\begin{defbox}{Pollution, pollutant and sink}
+\textbf{Environmental pollution}\index{environmental pollution} is an undesirable change in the physical, chemical or biological
+characteristics of air, water or soil that harms living things. A \textbf{pollutant}\index{pollutant} is a substance present in a
+concentration high enough to cause such harm; it may be natural (volcanic sulphur dioxide) or made by people
+(CFCs). A \textbf{sink}\index{sink (pollutant)} is a part of the environment that removes a pollutant (the oceans for carbon dioxide,
+the soil for carbon monoxide). A pollutant is \textbf{primary}\index{pollutant!primary} if it is emitted as such (\(\mathrm{SO_2}\) from
+a chimney) and \textbf{secondary}\index{pollutant!secondary} if it forms in the environment from primary pollutants (ozone in a city,
+made by sunlight from oxides of nitrogen).
+\end{defbox}
+
+\inwords{A pollutant is not a special kind of molecule but a molecule in the wrong place at the wrong
+concentration. Ozone protects us 25 km up and harms our lungs at street level.}
+
+The definition already contains the central idea of the chapter: what matters is a \emph{concentration} in a
+particular place, and that is set by a balance between how fast a substance is added and how fast a sink
+removes it. A pollutant that a sink removes in days (sulphur dioxide is washed out by rain) causes local
+trouble; one that no sink touches for a century (a CFC) spreads over the whole planet.
+
+\subsection{The layers of the atmosphere}\label{sec:envir-layers}
+
+Most of the chapter happens in the lowest two layers of the atmosphere, and the two behave so differently that
+the reason is worth seeing first. Figure~\ref{fig:envir-atmosphere-layers} plots the temperature of the air
+against height. In the \textbf{troposphere}\index{troposphere}, from the ground to about 11 km (less at the poles, more at the
+equator), the air is heated from below by the warm ground, so it gets colder with height, about 6.5 K for every
+kilometre. Warm air below cold air rises, so the troposphere is constantly stirred: clouds, rain and weather all
+happen here, and so does almost all pollution, which the stirring carries up and the rain washes out.
+
+Above the troposphere the temperature stops falling and then \emph{rises}, to about 271 K at 50 km. This is the
+\textbf{stratosphere}\index{stratosphere}. Something must be heating it, and that something is ozone: it absorbs solar ultraviolet
+light and turns the energy into heat (Section~\ref{sec:envir-ozone-formation}). Warm air above cold air does not
+rise, so the stratosphere is stable and layered, with almost no vertical mixing and no rain. A molecule that
+reaches it stays for years. Above the stratosphere lie the mesosphere\index{mesosphere} and the thermosphere, too thin to matter
+here.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{envir_atmosphere_layers}
+\figcaption{fig:envir-atmosphere-layers}{Temperature against height in the atmosphere (the standard mid-latitude profile). The temperature falls with height in the troposphere, which is heated from the ground, and rises in the stratosphere, which is heated by ozone absorbing ultraviolet light; the ozone layer (shaded) lies at about 15--35 km. The direction of the slope decides whether a layer mixes: the troposphere churns, the stratosphere does not.}
+\end{figure}
+
+\begin{misconception}
+``The ozone layer is a layer of nearly pure ozone.'' Even where its share of the air is greatest, near 30 km, ozone is only about 10 molecules
+in every million. If all the ozone above one square metre of ground were brought down to \(273\ \mathrm{K}\) and
+\(1\ \mathrm{atm}\), it would form a layer about 3 mm thick (Example~\ref{ex:envir-dobson}). The ``layer'' is the
+height range where this trace gas is most concentrated.
+\end{misconception}
+
+Because the troposphere is where pollutants are emitted and breathed, and the stratosphere is where ozone is
+made and destroyed, the chapter treats them in turn: tropospheric pollution in Section~\ref{sec:envir-part-troposphere},
+the greenhouse effect (which involves the whole lower atmosphere) in Section~\ref{sec:envir-part-greenhouse},
+and stratospheric ozone in Section~\ref{sec:envir-part-ozone}. First, a unit.
+
+\subsection{Measuring small concentrations in air}\label{sec:envir-ppm}
+
+Pollutants matter at concentrations far too small for percentages. \chref{ch:basic}
+(Section~\ref{sec:basic-percentage-ppm-mole}) defined \textbf{parts per million}\index{parts per million} (ppm) for solutions as a
+ratio of \emph{masses}: grams of solute per million grams of solution. For a gas the convention is different,
+and the difference costs marks.
+
+\begin{defbox}{ppm in air, and mass concentration}
+For a gas in air, \textbf{ppm}\index{ppm} means parts per million \emph{by volume}, which for ideal gases is the same as by
+amount (Avogadro's law): 1 ppm of \(\mathrm{SO_2}\) means 1 molecule of \(\mathrm{SO_2}\) in every \(10^6\)
+molecules of air, or a mole fraction of \(10^{-6}\), or a partial pressure of \(10^{-6}\) of the total. ppb
+(parts per billion) is \(10^{-9}\). Air-quality standards are usually given instead as a \textbf{mass
+concentration}, in micrograms per cubic metre (\(\mu\mathrm{g\,m^{-3}}\)).
+\end{defbox}
+
+The two are linked by the ideal-gas equation \(pV = nRT\) of \chref{ch:gases}. At \(298\ \mathrm{K}\) and
+\(1\ \mathrm{bar}\) one mole of any gas occupies \(RT/p = 0.08314 \times 298 = 24.78\ \mathrm{L}\), so a cubic
+metre (\(1000\ \mathrm{L}\)) of air holds \(1000/24.78 = 40.4\ \mathrm{mol}\) of molecules. A pollutant at
+\(x\) ppm is \(x\times10^{-6}\) of these moles, and multiplying by its molar mass gives its mass.
+
+\begin{exbox}{From ppm to micrograms per cubic metre}\label{ex:envir-ppm-mass}
+City air contains \(0.10\ \mathrm{ppm}\) of sulphur dioxide at \(298\ \mathrm{K}\) and \(1\ \mathrm{bar}\). Express
+this as a mass concentration, and compare it with India's 24-hour standard for \(\mathrm{SO_2}\),
+\(80\ \mu\mathrm{g\,m^{-3}}\).
+
+\emph{What we know.} \(x = 0.10\times10^{-6}\) (by amount); \(M(\mathrm{SO_2}) = 32.06 + 2(16.00) =
+64.06\ \mathrm{g\,mol^{-1}}\); molar volume \(RT/p = 0.08314\times298 = 24.78\ \mathrm{L\,mol^{-1}}\).
+\emph{What we want.} Micrograms of \(\mathrm{SO_2}\) in \(1\ \mathrm{m^3}\).
+\emph{Plan.} Moles of air in \(1\ \mathrm{m^3}\), times \(x\), times \(M\).
+
+\emph{Solve.} Air in \(1\ \mathrm{m^3}\): \(1000/24.78 = 40.4\ \mathrm{mol}\). \(\mathrm{SO_2}\):
+\(40.4\times0.10\times10^{-6} = 4.04\times10^{-6}\ \mathrm{mol}\). Mass: \(4.04\times10^{-6}\times64.06 =
+2.59\times10^{-4}\ \mathrm{g} = 259\ \mu\mathrm{g}\). So \(0.10\ \mathrm{ppm} = 259\ \mu\mathrm{g\,m^{-3}}\),
+more than three times the standard.
+\emph{Check.} A heavier gas gives more micrograms for the same ppm: \(0.10\ \mathrm{ppm}\) of CO (\(M = 28.01\))
+would be only \(113\ \mu\mathrm{g\,m^{-3}}\). The conversion depends on \(T\) and \(p\), which is why a
+standard quoted in \(\mu\mathrm{g\,m^{-3}}\) states its reference conditions.
+\ans{\(259\ \mu\mathrm{g\,m^{-3}}\), about 3.2 times the standard}
+\end{exbox}
+
+\begin{misconception}
+``1 ppm of a gas in air means 1 g in a million grams of air.'' For gases, ppm is by volume (by amount of
+substance), not by mass. 1 ppm of \(\mathrm{SO_2}\) (\(M = 64\)) is about 2.2 ppm by mass, because an
+\(\mathrm{SO_2}\) molecule is more than twice as heavy as an average air molecule (\(M \approx 29\)). For
+solutions in water, ppm is by mass. Read which is meant from the context: air or water.
+\end{misconception}
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Is ozone made in a city on a sunny afternoon a primary or a secondary pollutant? (Secondary: it is made in
+the air from oxides of nitrogen and oxygen, not emitted.)
+\item Why does pollution emitted at the ground stay mostly in the troposphere? (The stratosphere above is warmer
+than the top of the troposphere, so air does not rise into it; the troposphere mixes and is washed by rain.)
+\item What is the mole fraction of a gas present at 400 ppm? (\(4.00\times10^{-4}\).)
+\item Which is larger in \(\mu\mathrm{g\,m^{-3}}\): 1 ppm of \(\mathrm{NO_2}\) or 1 ppm of NO? (\(\mathrm{NO_2}\),
+\(M = 46\) against 30.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Tropospheric Pollution}\label{sec:envir-part-troposphere}
+
+The troposphere receives almost everything we burn. Fuels are compounds of carbon and hydrogen with a little
+sulphur and nitrogen; burned in air, which is mostly nitrogen, they give water and carbon dioxide and, as
+by-products, the oxides of sulphur, nitrogen and carbon, unburnt hydrocarbons and particles. The periodic table
+predicts the main products: carbon and sulphur are non-metals whose oxides are acidic, and the highest oxidation
+states, \(+4\) for carbon and \(+6\) for sulphur, are reached only with plenty of oxygen. Nitrogen is the
+puzzle, because \(\mathrm{N_2}\) is famously unreactive; Section~\ref{sec:envir-nox} shows why it reacts in a
+flame all the same. This part takes the gaseous pollutants one family at a time, then the particles, and then
+the two things they do together: acid rain and smog.
+
+\subsection{Oxides of sulphur}\label{sec:envir-sox}
+
+Sulphur is present in coal (typically 0.5--3\% by mass, as pyrite \(\mathrm{FeS_2}\) and organic sulphur) and in
+crude oil, and sulphide ores are roasted in the extraction of copper, zinc and lead (\chref{ch:metallurgy}, Section~\ref{sec:metal-calcination-roasting}). All
+of it leaves as sulphur dioxide\index{sulphur dioxide!as pollutant}:
+\[
+\mathrm{S(s) + O_2(g) \to SO_2(g)}, \qquad \mathrm{2ZnS(s) + 3O_2(g) \to 2ZnO(s) + 2SO_2(g)}.
+\]
+\(\mathrm{SO_2}\) is a colourless, choking gas. Even a low concentration irritates the respiratory tract and
+causes breathing difficulties, asthma and bronchitis, and it damages the leaves of plants, which lose their
+chlorophyll and turn yellow (chlorosis).
+
+Why does burning give \(\mathrm{SO_2}\) and not \(\mathrm{SO_3}\), when \(\mathrm{SO_3}\) is the more stable
+oxide at room temperature? The oxidation \(\mathrm{2SO_2 + O_2 \rightleftharpoons 2SO_3}\) is exothermic, so
+by Le Chatelier's principle its equilibrium constant falls as the temperature rises (\chref{ch:equilibrium}); at
+flame temperatures \(\mathrm{SO_2}\) is favoured. It is also slow without a catalyst, which is why the contact
+process of \chref{ch:pblock-no}, Section~\ref{sec:pno-sulphuric-acid} needs vanadium(V) oxide. In the air, however, \(\mathrm{SO_2}\) meets catalysts
+and oxidants: particles of soot and metal oxides catalyse the reaction with oxygen, and ozone and hydrogen
+peroxide oxidise it directly,
+\begin{gather*}
+\mathrm{2SO_2(g) + O_2(g) \xrightarrow{particulates} 2SO_3(g)},\\
+\mathrm{SO_2(g) + O_3(g) \to SO_3(g) + O_2(g)}, \qquad
+\mathrm{SO_2(g) + H_2O_2(aq) \to H_2SO_4(aq)}.
+\end{gather*}
+Sulphur trioxide\index{sulphur trioxide} dissolves at once in water droplets to give sulphuric acid, and so sulphur from coal ends up as
+the main acid of acid rain (Section~\ref{sec:envir-acid-rain}).
+
+\subsection{Oxides of nitrogen}\label{sec:envir-nox}
+
+Air is 78\% nitrogen and 21\% oxygen, and the two do not react at room temperature. Yet every car engine and
+power station emits nitric oxide\index{nitrogen!oxides of}, NO, made from nothing but air. The puzzle is solved by the thermodynamics of
+\chref{ch:thermo}. The triple bond of \(\mathrm{N_2}\) (946 \(\mathrm{kJ\,mol^{-1}}\), the strongest bond in
+\chref{ch:bonding}) makes the reaction endothermic,
+\[
+\mathrm{N_2(g) + O_2(g) \rightleftharpoons 2NO(g)}, \qquad \Delta_\mathrm{r}H^\circ = +180.6\ \mathrm{kJ\,mol^{-1}},
+\]
+and an endothermic reaction has an equilibrium constant that \emph{rises} with temperature. At room temperature
+\(K\) is about \(10^{-31}\) (\chref{ch:equilibrium}, Section~\ref{sec:eqm-magnitude}), and there is no NO; in the
+2000 K of an engine cylinder \(K\) is a few times \(10^{-4}\), and a useful amount forms
+(Example~\ref{ex:eqm-ice-small-k} of \chref{ch:equilibrium} calculated how much). Lightning does the same
+naturally. The next example shows where the factor of \(10^{27}\) comes from.
+
+\begin{exbox}{Why engines make nitric oxide}\label{ex:envir-no-temperature}
+For \(\mathrm{N_2(g) + O_2(g) \rightleftharpoons 2NO(g)}\), \(\Delta_\mathrm{r}H^\circ = 2(+90.3) =
++180.6\ \mathrm{kJ\,mol^{-1}}\) and the standard entropies are \(\mathrm{N_2}\) 191.6, \(\mathrm{O_2}\) 205.1
+and NO \(210.8\ \mathrm{J\,K^{-1}\,mol^{-1}}\). Treating \(\Delta_\mathrm{r}H^\circ\) and \(\Delta_\mathrm{r}S^\circ\)
+as constant, find \(K\) at \(298\ \mathrm{K}\) and at \(2000\ \mathrm{K}\).
+
+\emph{What we know.} \(\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ\) and \(\Delta G^\circ = -RT\ln K\)
+(\chref{ch:thermo}, \chref{ch:equilibrium}); \(R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}\).
+\emph{What we want.} \(K\) at two temperatures.
+\emph{Plan.} \(\Delta_\mathrm{r}S^\circ\) from the entropies; \(\Delta_\mathrm{r}G^\circ\) at each \(T\); then
+\(K = e^{-\Delta G^\circ/RT}\).
+
+\emph{Solve.} \(\Delta_\mathrm{r}S^\circ = 2(210.8) - 191.6 - 205.1 = +24.9\ \mathrm{J\,K^{-1}\,mol^{-1}}\).
+\begin{center}
+\begin{tabular}{@{}lccc@{}}\toprule
+\(T\) / K & \(\Delta_\mathrm{r}G^\circ\) / \(\mathrm{kJ\,mol^{-1}}\) & \(-\Delta_\mathrm{r}G^\circ/RT\) & \(K\) \\\midrule
+298 & \(180.6 - 298(0.0249) = 173.2\) & \(-69.9\) & \(4\times10^{-31}\) \\
+2000 & \(180.6 - 2000(0.0249) = 130.8\) & \(-7.87\) & \(3.8\times10^{-4}\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+\emph{Check.} Both values agree with those used in \chref{ch:equilibrium} (\(5\times10^{-31}\) and
+\(4.0\times10^{-4}\)) to the precision of the data. The rise by a factor of about \(10^{27}\) is the van 't Hoff
+behaviour of an endothermic reaction; the small positive \(\Delta S^\circ\) (two moles of gas give two) barely
+helps, so it is the shrinking weight of \(\Delta H^\circ/T\) that lets NO form.
+\ans{\(4\times10^{-31}\) at 298 K; \(3.8\times10^{-4}\) at 2000 K}
+\end{exbox}
+
+Once the hot gas leaves the cylinder it cools so fast that the NO has no time to decompose back to
+\(\mathrm{N_2}\) and \(\mathrm{O_2}\) (the reverse reaction, too, needs the high temperature to be fast): the
+mixture is ``frozen'' with an NO concentration far above its room-temperature equilibrium value. In the air NO
+is oxidised to the brown, sharp-smelling nitrogen dioxide\index{nitrogen dioxide}, slowly by oxygen and quickly by ozone:
+\[
+\mathrm{2NO(g) + O_2(g) \to 2NO_2(g)}, \qquad \mathrm{NO(g) + O_3(g) \to NO_2(g) + O_2(g)}.
+\]
+Oxides of nitrogen together are written \(\mathrm{NO}_x\). \(\mathrm{NO_2}\) irritates the lungs and, at high
+concentration, damages the leaves of plants and slows photosynthesis; it is also the gas that absorbs sunlight
+to start photochemical smog (Section~\ref{sec:envir-smog}). Nitrous oxide, \(\mathrm{N_2O}\), from soil bacteria
+acting on fertiliser, is a greenhouse gas (Section~\ref{sec:envir-ghg}).
+
+\subsection{Oxides of carbon}\label{sec:envir-cox}
+
+\textbf{Carbon monoxide}\index{carbon monoxide!toxicity} is the product of burning carbon compounds in too little oxygen: in car engines
+(especially when idling or cold), in kitchen stoves and charcoal braziers, in forest fires and in the blast
+furnace of \chref{ch:metallurgy}, Section~\ref{sec:metal-iron}. It is colourless and odourless, which is what makes it dangerous. It is
+poisonous because it binds to the iron(II) of haemoglobin, the protein that carries oxygen in the blood, in the
+same place as oxygen but far more strongly. The competition is an equilibrium,
+\[
+\mathrm{HbO_2 + CO \rightleftharpoons HbCO + O_2}, \qquad
+K = \frac{[\mathrm{HbCO}]\,p_{\mathrm{O_2}}}{[\mathrm{HbO_2}]\,p_{\mathrm{CO}}},
+\]
+where HbCO is \textbf{carboxyhaemoglobin}\index{carboxyhaemoglobin}. NCERT describes \(K\) by saying that carboxyhaemoglobin is about 300
+times more stable than the oxygen complex. Why does CO bind so strongly? It is isoelectronic with \(\mathrm{N_2}\)
+and, like the CO ligand of the metal carbonyls (\chref{ch:coordination}, Section~\ref{sec:coord-synergic}), it both donates a lone pair from carbon
+to the metal and accepts electron density back from the metal's d orbitals into its empty \(\pi^*\) orbitals;
+\(\mathrm{O_2}\) is a much weaker \(\sigma\) donor.
+
+\begin{exbox}{How much haemoglobin does polluted air block?}\label{ex:envir-carboxyhaemoglobin}
+Air in a traffic jam contains \(50\ \mathrm{ppm}\) of CO and 21\% oxygen. Taking \(K = 300\) for
+\(\mathrm{HbO_2 + CO \rightleftharpoons HbCO + O_2}\), find the fraction of the blood's haemoglobin (counting only
+HbO\(_2\) and HbCO) present as carboxyhaemoglobin once equilibrium is reached.
+
+\emph{What we know.} \(p_{\mathrm{CO}}/p = 50\times10^{-6}\), \(p_{\mathrm{O_2}}/p = 0.21\); \(K = 300\).
+\emph{What we want.} \([\mathrm{HbCO}]/([\mathrm{HbCO}]+[\mathrm{HbO_2}])\).
+\emph{Plan.} Rearrange \(K\) for the ratio \([\mathrm{HbCO}]/[\mathrm{HbO_2}]\), then turn the ratio into a
+fraction.
+
+\emph{Solve.} \(\dfrac{[\mathrm{HbCO}]}{[\mathrm{HbO_2}]} = K\dfrac{p_{\mathrm{CO}}}{p_{\mathrm{O_2}}} =
+300\times\dfrac{50\times10^{-6}}{0.21} = 0.0714\). Fraction \(= 0.0714/(1 + 0.0714) = 0.067\), that is,
+\(6.7\%\).
+\emph{Check.} A gas present at only 50 parts per million ties up nearly 7\% of the haemoglobin, because \(K\) is
+large; at 3--4\% carboxyhaemoglobin the oxygen-carrying capacity is already noticeably reduced, and higher
+levels cause headache, poor vision, nervousness and heart strain. Le Chatelier's principle gives the treatment:
+raising \(p_{\mathrm{O_2}}\) (breathing pure oxygen) pushes the equilibrium to the left. (Measured values of
+\(K\) for human blood are nearer 220, which gives \(5.0\%\); the conclusion is the same.)
+\ans{about 6.7\%}
+\end{exbox}
+
+\textbf{Carbon dioxide}\index{carbon dioxide!as pollutant} is not poisonous at the concentrations in air, and it is not a pollutant in the usual
+sense: it is the product of respiration and of complete combustion, and plants remove it by photosynthesis. It
+becomes a problem by its amount. Burning fossil fuels and clearing forests have raised its concentration from
+about 280 ppm before 1800 to more than 420 ppm today, and carbon dioxide absorbs infrared radiation. That is the
+subject of Section~\ref{sec:envir-part-greenhouse}.
+
+\subsection{Hydrocarbons and particulates}\label{sec:envir-particulates}
+
+\textbf{Hydrocarbons}\index{hydrocarbon!as pollutants} reach the air as unburnt fuel from engines, as petrol vapour at filling stations and as
+methane from rice paddies, cattle and landfills. Some (benzene, and the polycyclic aromatic hydrocarbons of soot)
+cause cancer. Their main harm in a city, however, is indirect: they are the fuel of photochemical smog
+(Section~\ref{sec:envir-smog}).
+
+\textbf{Particulate pollutants}\index{particulate pollutant} are minute solid particles or liquid droplets suspended in air. \emph{Viable}
+particulates are living (bacteria, fungi, moulds, pollen); \emph{non-viable} ones are not, and are classified by
+how they form:
+\begin{itemize}[itemsep=1pt]
+\item \textbf{smoke}\index{smoke}: solid or mixed solid-and-liquid particles from burning organic matter (soot, ash, tar);
+\item \textbf{dust}\index{dust}: fine solid particles (over about 1 \(\mu\)m) from crushing and grinding, sand, fly ash;
+\item \textbf{mists}\index{mist}: droplets of liquid formed when a vapour condenses or a spray is broken up (sulphuric acid
+mist, herbicide and insecticide sprays);
+\item \textbf{fumes}\index{fumes}: condensed vapours, such as the metal oxide fumes of smelting and the organic solvent
+fumes of industry.
+\end{itemize}
+What decides the harm is the \emph{size}. Particles are reported as \(\mathrm{PM_{10}}\) and \(\mathrm{PM_{2.5}}\),
+the mass per cubic metre of particles with diameters below 10 and 2.5 micrometres. Large particles are caught in
+the nose and throat; those below about 2.5 \(\mu\)m reach the deepest air sacs of the lungs, and the finest pass
+into the blood. Fine particles also scatter light (the haze of a polluted city) and, because they have a huge
+surface area, carry adsorbed toxic substances and catalyse reactions such as the oxidation of \(\mathrm{SO_2}\).
+Lead, once added to petrol as tetraethyllead and now banned in India and almost everywhere else, entered the air
+as fine particles of lead halides and interfered with the development of red blood cells.
+
+\begin{connection}
+The November smog of north India combines nearly everything in this part: smoke from burning crop stubble, dust
+from roads and construction, oxides of nitrogen and sulphur from traffic and power stations, all trapped near
+the ground because cold, still winter air lies beneath warmer air above (a temperature inversion, a small,
+temporary copy of the stratosphere's stable layering). The particles are what the air-quality index mostly
+measures.
+\end{connection}
+
+The oxides of sulphur and nitrogen do not stay as gases for long. Both are washed out by rain, and they leave as
+acids.
+
+\subsection{Acid rain}\label{sec:envir-acid-rain}
+
+Before asking what makes rain acidic we need to know what ``normal'' rain is, and the answer surprises most
+students: clean rain is \emph{not} neutral. Raindrops are in contact with air containing carbon dioxide, which
+dissolves and reacts with the water to form carbonic acid, a weak acid:
+\[
+\mathrm{CO_2(g) + H_2O(l) \rightleftharpoons H_2CO_3(aq)}, \qquad
+\mathrm{H_2CO_3(aq) \rightleftharpoons H^+(aq) + HCO_3^-(aq)}.
+\]
+The pH this produces can be calculated with two laws the book already has: Henry's law
+(\chref{ch:solutions}, Section~\ref{sec:soln-henry}) for how much carbon dioxide dissolves, and the weak-acid
+approximation of \chref{ch:equilibrium} for how much it ionises.
+
+\begin{derivbox}{The pH of clean rain}
+\stepn{1} \textbf{How much \(\mathrm{CO_2}\) dissolves.} Henry's law, \(p = K_\mathrm{H}x\), with
+\(K_\mathrm{H}(\mathrm{CO_2}) = 1.67\ \mathrm{kbar}\) at \(298\ \mathrm{K}\)
+(Table~\ref{tab:soln-henry-constants}). With 420 ppm of \(\mathrm{CO_2}\) in air at \(1\ \mathrm{bar}\),
+\(p_{\mathrm{CO_2}} = 4.20\times10^{-4}\ \mathrm{bar}\), so
+\[
+x_{\mathrm{CO_2}} = \frac{4.20\times10^{-4}}{1.67\times10^{3}} = 2.51\times10^{-7}.
+\]
+\stepn{2} \textbf{As a concentration.} A litre of water is \(1000/18.02 = 55.5\ \mathrm{mol}\), so the dissolved
+carbon dioxide (written as \(\mathrm{H_2CO_3}\), whatever its exact form) is
+\(c = 2.51\times10^{-7}\times55.5 = 1.40\times10^{-5}\ \mathrm{M}\).
+\stepn{3} \textbf{How much ionises.} Carbonic acid is a weak acid with \(K_{a1} = 4.3\times10^{-7}\)
+(\chref{ch:equilibrium}); its second ionisation is negligible. With no other acid present,
+\([\mathrm{H^+}] = [\mathrm{HCO_3^-}]\), so \(K_{a1} = [\mathrm{H^+}]^2/c\) and \([\mathrm{H^+}] = \sqrt{K_{a1}c}\),
+\[
+[\mathrm{H^+}] = \sqrt{4.3\times10^{-7}\times1.40\times10^{-5}} = 2.45\times10^{-6}\ \mathrm{M}, \qquad
+\mathrm{pH} = -\log(2.45\times10^{-6}) = 5.61.
+\]
+\stepn{4} \textbf{Why no quadratic is needed.} The ionised fraction is \(2.45\times10^{-6}/1.40\times10^{-5} =
+18\%\), above the usual 5\% limit, and yet step 3 is exact. A raindrop is open to the air: every carbon dioxide
+molecule that ionises is replaced from the air, so the un-ionised acid stays at the Henry's-law value \(c\), and
+\([\mathrm{H^+}]^2 = K_{a1}c\) holds without approximation. (The closed-flask quadratic of \chref{ch:equilibrium},
+which subtracts the ionised part from \(c\), would wrongly give pH 5.65.) Water's own \(\mathrm{H^+}\) changes the
+result by less than 0.01. Before 1800, with 280 ppm of \(\mathrm{CO_2}\), the same calculation gives 5.70. The textbook value, used from here on, is the round
+figure: \textbf{clean rain has a pH of about 5.6}\index{rain!pH of clean}.
+\end{derivbox}
+
+\inwords{Rain is a very dilute solution of carbonic acid, so even the cleanest rain is slightly acidic, about
+pH 5.6. Rain counts as acid rain\index{acid rain} only when its pH falls below 5.6, and then something other than carbon dioxide
+is responsible.}
+
+\begin{keybox}{Acid rain}
+Rain with \(\mathrm{pH} < 5.6\) is \textbf{acid rain}. The extra acidity comes from sulphuric and nitric acids
+formed from \(\mathrm{SO_2}\) and \(\mathrm{NO}_x\) in the air:
+\[
+\mathrm{2SO_2(g) + O_2(g) + 2H_2O(l) \to 2H_2SO_4(aq)}, \qquad
+\mathrm{4NO_2(g) + O_2(g) + 2H_2O(l) \to 4HNO_3(aq)}.
+\]
+Roughly two-thirds of the acidity is usually from sulphuric acid and one-third from nitric acid; hydrochloric
+acid contributes near some industries.
+\end{keybox}
+
+Note why the sulphur and nitrogen oxides are so much worse than carbon dioxide. Carbonic acid is weak
+(p\(K_a\) 6.37) and dissolves only sparingly; sulphuric and nitric acids are strong, fully ionised, and are
+formed from very soluble oxides. A little \(\mathrm{SO_2}\) therefore lowers the pH far more than a lot of
+\(\mathrm{CO_2}\). Acid rain falls far from its source, because the oxides travel for days in the troposphere
+before they are washed out; acid deposition also arrives dry, as gases and particles that settle on surfaces and
+form acid when they get wet.
+
+\begin{exbox}{How much more acidic?}\label{ex:envir-acid-ratio}
+Rain near an industrial area has a pH of 4.2. How many times greater is its hydrogen-ion concentration than that
+of clean rain (pH 5.6)? What concentration of sulphuric acid, fully ionised, would supply the extra
+\(\mathrm{H^+}\)?
+
+\emph{What we know.} \([\mathrm{H^+}] = 10^{-\mathrm{pH}}\) (\chref{ch:equilibrium}, Section~\ref{sec:eqm-ph-scale}).
+\emph{What we want.} The ratio of \([\mathrm{H^+}]\); the concentration of \(\mathrm{H_2SO_4}\).
+\emph{Plan.} Each pH unit is a factor of ten, so the ratio is \(10^{\Delta\mathrm{pH}}\). Each
+\(\mathrm{H_2SO_4}\) gives two \(\mathrm{H^+}\).
+
+\emph{Solve.} Ratio \(= 10^{5.6-4.2} = 10^{1.4} = 25\). \([\mathrm{H^+}]\) at pH 4.2 is \(6.3\times10^{-5}\ \mathrm{M}\)
+and at pH 5.6 is \(2.5\times10^{-6}\ \mathrm{M}\); the extra is \(6.1\times10^{-5}\ \mathrm{M}\), so
+\([\mathrm{H_2SO_4}] = 3.0\times10^{-5}\ \mathrm{M}\) (about 3 mg per litre).
+\emph{Check.} A drop of 1.4 pH units is a 25-fold rise, not a 1.4-fold one. (Strictly, the added strong acid also
+suppresses the ionisation of carbonic acid, the common-ion effect; at pH 4.2 almost all of the \(\mathrm{H^+}\)
+comes from the strong acid, so the estimate stands.)
+\ans{25 times; about \(3.0\times10^{-5}\ \mathrm{M}\)}
+\end{exbox}
+
+\begin{misconception}
+``Natural rain is neutral, pH 7, so any rain below 7 is acid rain.'' Clean rain is in equilibrium with the
+carbon dioxide of the air and has pH about 5.6. Acid rain is rain below 5.6; rain of pH 6 is not acid rain.
+\end{misconception}
+
+\textbf{Effects of acid rain.} Every effect is an acid--base or redox reaction from earlier chapters.
+\begin{itemize}[itemsep=1pt]
+\item \emph{Buildings and statues.} Marble\index{acid rain!effect on marble} and limestone are calcium carbonate, which acids dissolve,
+\[
+\mathrm{CaCO_3(s) + H_2SO_4(aq) \to CaSO_4(s) + H_2O(l) + CO_2(g)};
+\]
+calcium sulphate is more than a hundred times more soluble than the carbonate, and its crust flakes away. The yellowing and pitting of the Taj Mahal\index{Taj Mahal} has been blamed on the acidic and sooty air of the
+industries around Agra and Mathura, and coal-burning units near it have been restricted by court order.
+\item \emph{Metals.} Acids corrode iron, and the steel of bridges and railings (the corrosion of \chref{ch:electrochem}, Section~\ref{sec:echem-corrosion}).
+\item \emph{Soil and lakes.} Acid leaches the nutrient ions \(\mathrm{Ca^{2+}}\), \(\mathrm{Mg^{2+}}\) and
+\(\mathrm{K^+}\) out of soil, and dissolves aluminium from clay minerals as \(\mathrm{Al^{3+}}\), which is toxic to
+fish and to the roots of trees. Lakes on granite, with no limestone to neutralise the acid, are worst affected;
+below about pH 5 most fish cannot breed.
+\item \emph{Health.} The acid aerosols that accompany acid rain irritate the respiratory tract.
+\end{itemize}
+
+\begin{exbox}{Marble dissolved by acid rain}\label{ex:envir-marble}
+Rain of pH 4.0 falls on a marble statue. Assuming all its acidity reacts with the marble, what mass of
+calcium carbonate does \(1.0\ \mathrm{L}\) of the rain dissolve? A city receives \(800\ \mathrm{mm}\) of such rain
+a year; what mass of marble could be lost from each square metre of exposed surface in a year?
+
+\emph{What we know.} \([\mathrm{H^+}] = 1.0\times10^{-4}\ \mathrm{M}\);
+\(\mathrm{CaCO_3 + 2H^+ \to Ca^{2+} + H_2O + CO_2}\); \(M(\mathrm{CaCO_3}) = 100.09\ \mathrm{g\,mol^{-1}}\).
+\emph{What we want.} Mass of \(\mathrm{CaCO_3}\) per litre, and per square metre per year.
+\emph{Plan.} Moles of \(\mathrm{H^+}\), halve for \(\mathrm{CaCO_3}\), then scale by the volume of rain on
+\(1\ \mathrm{m^2}\) (\(0.800\ \mathrm{m}\times1\ \mathrm{m^2} = 0.800\ \mathrm{m^3} = 800\ \mathrm{L}\)).
+
+\emph{Solve.} Per litre: \(n(\mathrm{CaCO_3}) = 1.0\times10^{-4}/2 = 5.0\times10^{-5}\ \mathrm{mol}\), mass
+\(= 5.0\times10^{-5}\times100.09 = 5.0\times10^{-3}\ \mathrm{g} = 5.0\ \mathrm{mg}\). Per square metre per year:
+\(800\times5.0\ \mathrm{mg} = 4.0\ \mathrm{g}\).
+\emph{Check.} Four grams a year sounds small, but it is lost from the surface, where the carving is; over a century
+it removes a layer about 0.15 mm deep (marble's density is about \(2.7\ \mathrm{g\,cm^{-3}}\)). Using the excess
+acid only would subtract clean rain's \(2.5\times10^{-6}\ \mathrm{M}\), a 2.5\% correction; carbonic acid also
+dissolves carbonate slowly, which is why even clean rain weathers limestone.
+\ans{5.0 mg per litre; about 4.0 g per square metre per year}
+\end{exbox}
+
+Acid rain is the result of the oxides meeting water. When they meet sunlight instead, and are trapped near the
+ground, the result is smog.
+
+\subsection{Smog: classical and photochemical}\label{sec:envir-smog}
+
+The word smog was coined from smoke and fog, and it fits the first kind exactly. The second kind, discovered in
+Los Angeles in the 1940s, has nothing to do with either: it forms in dry, sunny weather. The two are opposite in
+their chemistry, one reducing and one oxidising, and comparing them is the clearest way to understand both.
+
+\textbf{Classical smog}\index{smog!classical} forms in cool, damp climates when smoke and sulphur dioxide from burning coal mix with
+fog. The soot particles are nuclei on which fog droplets condense, the \(\mathrm{SO_2}\) dissolves in them, and the
+mixture lies over the city under a temperature inversion. Chemically it is a \textbf{reducing}\index{smog!reducing} mixture: sulphur
+in the \(+4\) state (sulphur dioxide, sulphurous acid) is a reducing agent, and the smoke contains unburnt carbon.
+London's smog of December 1952, which lasted five days, killed about 4000 people at the time and many more in the
+months that followed, and it led to Britain's Clean Air Act of 1956.
+
+\textbf{Photochemical smog}\index{smog!photochemical} forms in warm, dry, sunny weather in cities with heavy traffic. Its primary pollutants
+are nitric oxide and unburnt hydrocarbons from vehicle exhausts. On their own they do little; sunlight turns them
+into a brown, eye-stinging haze of ozone, nitrogen dioxide and organic irritants. It is an \textbf{oxidising}\index{smog!oxidising}
+mixture, and the oxidant is ozone. The chemistry is a sequence started by one photochemical step.
+
+\begin{reactionbox}{The reactions of photochemical smog}
+\textbf{1. Sunlight splits nitrogen dioxide} (visible and near-ultraviolet light, wavelengths below about 400 nm):
+\[
+\mathrm{NO_2(g)} \xrightarrow{h\nu} \mathrm{NO(g) + O(g)}
+\]
+\textbf{2. The oxygen atom makes ozone:}\index{ozone!tropospheric}
+\(\mathrm{O(g) + O_2(g) \rightleftharpoons O_3(g)}\).
+\textbf{3. Ozone and nitric oxide react back} (fast):
+\(\mathrm{NO(g) + O_3(g) \to NO_2(g) + O_2(g)}\).
+
+\textbf{4. Hydrocarbons break the balance.} Radicals formed from hydrocarbons (through reactions with O atoms and
+OH radicals) convert NO into \(\mathrm{NO_2}\) \emph{without} using up ozone, so ozone accumulates. Ozone and
+\(\mathrm{NO_2}\) then oxidise hydrocarbons further to aldehydes, such as methanal (formaldehyde) and propenal
+(acrolein, \(\mathrm{CH_2{=}CHCHO}\)), and to \textbf{peroxyacetyl nitrate}\index{peroxyacetyl nitrate} (PAN),
+\(\mathrm{CH_3C({=}O)OONO_2}\). NCERT summarises the oxidation of the simplest hydrocarbon as
+\[
+\mathrm{3CH_4(g) + 2O_3(g) \to 3HCHO(g) + 3H_2O(g)}.
+\]
+\end{reactionbox}
+
+The logic of steps 1--3 is worth seeing clearly. Steps 1 and 3 are opposite: step 1 turns \(\mathrm{NO_2}\) into
+NO and makes an ozone (through step 2); step 3 turns NO back into \(\mathrm{NO_2}\) and destroys an ozone. On
+their own they form a cycle that makes no net ozone at all, only a small steady amount set by the brightness of
+the sunlight. What allows ozone to pile up is step 4: the hydrocarbon radicals take over the job of oxidising NO,
+so step 3 no longer removes the ozone that step 2 made. That is why photochemical smog needs \emph{both} oxides of
+nitrogen \emph{and} hydrocarbons, and sunlight.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{envir_smog_daily}
+\figcaption{fig:envir-smog-daily}{How the pollutants of photochemical smog rise and fall through a sunny day (schematic, after measurements in Los Angeles). Nitric oxide and hydrocarbons peak with the morning traffic; nitrogen dioxide peaks a few hours later, as NO is oxidised; ozone peaks in the early afternoon, when sunlight is strongest and NO has been used up, and falls in the evening as fresh NO from traffic removes it.}
+\end{figure}
+
+\begin{exbox}{Reading the smog cycle}\label{ex:envir-smog-timing}
+In Figure~\ref{fig:envir-smog-daily}, explain (a) why the ozone peak comes several hours after the nitric oxide
+peak, and (b) why ozone in a city centre is often \emph{lower} at night than in surrounding rural areas downwind.
+
+\emph{What to look for.} Which reaction makes each species and which removes it; what needs light.
+\emph{Reasoning.} (a) Ozone is a secondary pollutant. It needs \(\mathrm{NO_2}\) (made from NO, which takes hours
+in air) and sunlight to split the \(\mathrm{NO_2}\), and it accumulates only after the hydrocarbon radicals have
+used up the NO that would otherwise destroy it by step 3. The morning NO must first become \(\mathrm{NO_2}\),
+and the sunlight is strongest around midday, so ozone peaks in the early afternoon. (b) At night step 1 stops
+(no light), so no ozone is made, while fresh NO from traffic keeps destroying ozone by step 3. In the city centre,
+where NO is emitted, this removes ozone fast; downwind, where there is little fresh NO, ozone made during the day
+survives the night.
+\emph{Answer.} (a) Ozone is made from \(\mathrm{NO_2}\) and light, after NO has been converted; (b) NO from traffic
+titrates ozone away by \(\mathrm{NO + O_3 \to NO_2 + O_2}\) once the light-driven production stops.
+\emph{Check.} The explanation predicts that a city's worst ozone is often in its suburbs and the countryside
+downwind, which is what monitoring stations find.
+\end{exbox}
+
+\textbf{Effects of photochemical smog.} Ozone and PAN are powerful eye irritants; ozone and nitric oxide irritate
+the nose and throat and cause headache, chest pain and coughing; methanal and propenal irritate the eyes. Ozone
+cracks rubber and damages plants, and smog corrodes metals, stone and paint. Control follows from the reactions:
+remove either ingredient, the \(\mathrm{NO}_x\) or the hydrocarbons, and the chain cannot run. Catalytic
+converters on cars (Section~\ref{sec:envir-control-air}) remove both, and certain plants (\emph{Pinus},
+\emph{Juniperus}, \emph{Quercus}, \emph{Pyrus}, \emph{Vitis}) can metabolise nitrogen oxide and are planted for
+the purpose. Table~\ref{tab:envir-smog} sets the two kinds of smog side by side.
+
+\begin{tablebox}{Classical and photochemical smog compared}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.36\textwidth}>{\raggedright\arraybackslash}p{0.38\textwidth}@{}}\toprule
+ & \textbf{Classical (London) smog}\index{London smog} & \textbf{Photochemical (Los Angeles) smog}\index{Los Angeles smog}\\\midrule
+Climate & cool, humid, foggy & warm, dry, sunny\\
+Primary pollutants & smoke and \(\mathrm{SO_2}\) from coal & NO and hydrocarbons from vehicles\\
+Main harmful species & \(\mathrm{SO_2}\), sulphurous and sulphuric acid droplets, soot & \(\mathrm{O_3}\), \(\mathrm{NO_2}\), PAN, methanal, propenal\\
+Chemical character & reducing (S in the \(+4\) state, carbon) & oxidising (ozone)\\
+Needs light? & no; worst on winter mornings & yes; worst on summer afternoons\\
+Why & fog droplets dissolve \(\mathrm{SO_2}\); inversion traps them & \(h\nu\) splits \(\mathrm{NO_2}\); hydrocarbons let \(\mathrm{O_3}\) accumulate\\
+\bottomrule
+\end{tabular}
+\label{tab:envir-smog}
+\end{tablebox}
+
+\begin{misconception}
+``Photochemical smog is just a thick classical smog.'' The two are chemically opposite. Classical smog is reducing
+and needs fog and coal smoke; photochemical smog is oxidising, needs sunlight, and forms in dry air. A remedy for
+one (replacing coal) does nothing for the other (which comes from traffic).
+\end{misconception}
+
+The gases of this part harm us because they are reactive. The next part is about a gas that does no chemical harm
+at all, carbon dioxide, and about how it can change the temperature of a planet.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does nitric oxide form in a car engine but not in the air around it? (The reaction of \(\mathrm{N_2}\)
+with \(\mathrm{O_2}\) is strongly endothermic, so \(K\) is tiny at room temperature and rises steeply with
+temperature; at about 2000 K it is near \(4\times10^{-4}\).)
+\item Why is the pH of clean rain 5.6 and not 7? (Dissolved carbon dioxide forms carbonic acid, a weak acid.)
+\item Write the equation for the formation of nitric acid in acid rain from \(\mathrm{NO_2}\). (\(\mathrm{4NO_2 +
+O_2 + 2H_2O \to 4HNO_3}\).)
+\item Which kind of smog is oxidising, and what is the oxidant? (Photochemical smog; ozone.)
+\item Why is CO dangerous at a concentration of only tens of ppm? (It binds haemoglobin about 300 times more
+strongly than oxygen, so a small partial pressure ties up a large share of it.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{The Greenhouse Effect and Global Warming}\label{sec:envir-part-greenhouse}
+
+Carbon dioxide is not toxic in the air, does not form smog and makes rain only slightly acidic. It matters for a
+different reason, which has nothing to do with reactions: it absorbs infrared radiation. To see why that warms a
+planet, and why carbon dioxide, methane and water vapour do it while nitrogen and oxygen, which make up 99\% of
+the air, do not, we need two ideas: what kinds of light the Sun and the Earth give out, and what it takes for a
+molecule to absorb infrared light.
+
+\subsection{Why the Earth is warmer than it would otherwise be}\label{sec:envir-energy-balance}
+
+Every warm body gives out electromagnetic radiation (\chref{ch:atom}), and the hotter the body, the shorter the
+wavelength at which it emits most strongly. The Sun's surface, at about 5800 K, emits mostly visible light; the
+Earth's surface, at about 288 K, emits only infrared. The rule connecting the two is \textbf{Wien's law}\index{Wien's law},
+stated here without proof because its derivation needs the quantum theory of radiation beyond this book:
+\[
+\lambda_\mathrm{max}T = 2.898\times10^{-3}\ \mathrm{m\,K}.
+\]
+
+\begin{exbox}{Sunlight in, infrared out}\label{ex:envir-wien}
+Use Wien's law to find the wavelength of strongest emission for the Sun (5800 K) and for the Earth's surface
+(288 K). What is the energy, in \(\mathrm{kJ\,mol^{-1}}\), of photons at each wavelength?
+
+\emph{What we know.} \(\lambda_\mathrm{max} = 2.898\times10^{-3}/T\); \(E = hc/\lambda\) per photon, times \(N_A\)
+per mole (the toolkit of \chref{ch:hydrocarbons}, \(h = 6.626\times10^{-34}\ \mathrm{J\,s}\),
+\(c = 3.0\times10^{8}\ \mathrm{m\,s^{-1}}\)).
+\emph{What we want.} Two wavelengths and two molar photon energies.
+\emph{Plan.} Divide; then \(E_\mathrm{m} = N_Ahc/\lambda\).
+
+\emph{Solve.} Sun: \(\lambda_\mathrm{max} = 2.898\times10^{-3}/5800 = 5.0\times10^{-7}\ \mathrm{m} = 500\ \mathrm{nm}\)
+(green, the middle of the visible range); \(E_\mathrm{m} = (6.022\times10^{23})(6.626\times10^{-34})(3.0\times10^8)/
+(5.0\times10^{-7}) = 2.39\times10^{5}\ \mathrm{J\,mol^{-1}} = 239\ \mathrm{kJ\,mol^{-1}}\). Earth:
+\(\lambda_\mathrm{max} = 2.898\times10^{-3}/288 = 1.01\times10^{-5}\ \mathrm{m} = 10.1\ \mu\mathrm{m}\) (thermal
+infrared); \(E_\mathrm{m} = 11.9\ \mathrm{kJ\,mol^{-1}}\).
+\emph{Check.} The Earth's radiation has twenty times the wavelength and one-twentieth the energy per photon. At
+\(12\ \mathrm{kJ\,mol^{-1}}\) it cannot break or even electronically excite any bond (bond enthalpies are hundreds of
+\(\mathrm{kJ\,mol^{-1}}\)); it can only make molecules vibrate, which is the subject of the next subsection.
+\ans{Sun 500 nm, \(239\ \mathrm{kJ\,mol^{-1}}\); Earth \(10.1\ \mu\mathrm{m}\), \(11.9\ \mathrm{kJ\,mol^{-1}}\)}
+\end{exbox}
+
+The atmosphere treats these two kinds of radiation very differently. Its main gases do not absorb visible light,
+so most sunlight passes through and is absorbed by the ground and the oceans, which warm up. The warm surface
+radiates infrared, and a few gases in the air absorb much of that infrared and re-emit it in all directions,
+partly back down. The surface therefore receives energy both from the Sun and from the air above it, and it
+settles at a higher temperature than it would with a transparent atmosphere. This trapping of the Earth's
+outgoing infrared by gases in the air is the \textbf{greenhouse effect}\index{greenhouse effect}, and the gases are \textbf{greenhouse
+gases}.
+
+\begin{beyondbox}{How much warmer? The 33 K of the natural greenhouse effect}
+A planet in balance radiates as much energy as it absorbs. The Earth absorbs sunlight of intensity
+\(S = 1361\ \mathrm{W\,m^{-2}}\) on its cross-section \(\pi r^2\), less the 30\% reflected by clouds, ice and
+ground; it radiates from its whole surface \(4\pi r^2\) at a rate \(\sigma T^4\) per square metre
+(Stefan\index{Stefan--Boltzmann law}--Boltzmann law, \(\sigma = 5.67\times10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}\)). Setting the two equal,
+\(\sigma T^4 = S(1-0.30)/4\), so \(T = [1361\times0.70/(4\times5.67\times10^{-8})]^{1/4} = 255\ \mathrm{K}\). The
+measured mean surface temperature is about 288 K. The 33 K difference is the natural greenhouse effect, mostly
+from water vapour and carbon dioxide. Without it the oceans would freeze.
+\end{beyondbox}
+
+\begin{misconception}
+``The greenhouse effect is pollution and should be eliminated.'' The natural greenhouse effect keeps the Earth's
+surface about 33 K warmer than it would otherwise be and makes it habitable. The problem is the
+\emph{enhanced} greenhouse effect: the extra warming from the extra greenhouse gases added since about 1800, which
+is called \textbf{global warming}\index{global warming}.
+\end{misconception}
+
+The name comes from a glass greenhouse, which lets sunlight in and keeps the warm air from escaping. The analogy
+is loose (a real greenhouse works mostly by stopping the warm air from rising and mixing, not by absorbing
+infrared), but it captures the idea of energy that gets in more easily than it gets out. The important question is
+the molecular one: which gases absorb infrared, and why.
+
+\subsection{Why some molecules absorb infrared and others do not}\label{sec:envir-ir}
+
+A molecule is not rigid. Its bonds stretch and compress, and its bond angles open and close, like balls joined by
+springs. These \textbf{vibrations}\index{molecular vibration} are quantised, just as the energies of the electron in an atom are quantised
+(\chref{ch:atom}): a molecule can absorb a photon only if the photon's energy matches the gap between two of its
+vibrational levels. Those gaps are typically 5--50 \(\mathrm{kJ\,mol^{-1}}\), which is exactly the range of the
+Earth's infrared (Example~\ref{ex:envir-wien}).
+
+Matching energy is necessary, but not enough. Light is an oscillating electric field, and it can push on a
+molecule only through the molecule's electric charges. If a vibration makes the molecule's dipole\index{dipole moment!and infrared absorption} moment
+(\chref{ch:bonding}, Section~\ref{sec:bond-dipole-moment}) oscillate, the field can drive that oscillation, like a
+child's swing pushed in time, and the photon is absorbed. If the vibration leaves the dipole moment unchanged, the
+field has nothing to push on, and the light passes through.
+
+\begin{ideabox}{The rule for infrared absorption}
+A molecule absorbs infrared radiation through a vibration only if that vibration \textbf{changes its dipole
+moment}. The molecule need not be polar at rest; what matters is whether the dipole moment changes as it
+vibrates. Such vibrations are called \textbf{infrared active}\index{infrared active}.
+\end{ideabox}
+
+\inwords{Infrared light can shake a molecule only if shaking it moves its charge about. A molecule whose
+vibrations all keep its charge evenly balanced is invisible to infrared.}
+
+Apply the rule to the gases of the air (Figure~\ref{fig:envir-ir-modes}).
+\begin{itemize}[itemsep=1pt]
+\item \textbf{\(\mathrm{N_2}\) and \(\mathrm{O_2}\)}: a diatomic molecule of two identical atoms has only one
+vibration, the stretch, and its dipole moment is zero however long or short the bond. They cannot absorb
+infrared, and that is why the 99\% of the air that is nitrogen and oxygen plays no part in the greenhouse effect.
+The same holds for argon, a single atom with no vibration at all.
+\item \textbf{\(\mathrm{CO_2}\)}: linear and non-polar at rest, because its two bond dipoles cancel
+(\chref{ch:bonding}). In the \emph{symmetric stretch} both oxygens move out together, the bond dipoles stay equal
+and opposite, and the dipole moment stays zero: infrared inactive. In the \emph{asymmetric stretch} one bond
+lengthens as the other shortens, and in the \emph{bend} the molecule kinks; in both the bond dipoles stop
+cancelling, a dipole appears and reverses with each vibration: infrared active. The bend absorbs at
+\(15\ \mu\mathrm{m}\), close to the peak of the Earth's emission, which is what makes carbon dioxide so effective.
+\item \textbf{\(\mathrm{H_2O}\)}: bent and polar; every vibration changes its dipole moment, and water vapour
+absorbs over wide ranges of the infrared. It is the most important greenhouse gas by amount.
+\item \textbf{\(\mathrm{CH_4}\)}, \textbf{\(\mathrm{N_2O}\)}, CFCs and \textbf{\(\mathrm{O_3}\)}: all have vibrations
+that change the dipole moment. Methane, like carbon dioxide, is non-polar at rest (tetrahedral), but stretching
+one C--H bond more than the others unbalances it.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{envir_ir_modes}
+\figcaption{fig:envir-ir-modes}{Why carbon dioxide absorbs infrared and nitrogen does not. Arrows show how the atoms move; \(\mu\) is the dipole moment during the vibration. In \(\mathrm{N_2}\) and in the symmetric stretch of \(\mathrm{CO_2}\) the dipole moment stays zero, so infrared cannot drive the motion. In the asymmetric stretch and the bend of \(\mathrm{CO_2}\) the two bond dipoles no longer cancel, a dipole appears and reverses with every vibration, and infrared at 4.3 and 15 \(\mu\)m is absorbed.}
+\end{figure}
+
+\begin{exbox}{Which gases are greenhouse gases?}\label{ex:envir-ir-active}
+Decide which of these can absorb the Earth's infrared radiation, and give the reason for each: \(\mathrm{N_2}\),
+Ar, CO, \(\mathrm{CO_2}\), \(\mathrm{CH_4}\), \(\mathrm{Cl_2}\), \(\mathrm{SF_6}\), \(\mathrm{N_2O}\).
+
+\emph{What to look for.} Not whether the molecule is polar, but whether any vibration changes its dipole moment.
+Only a homonuclear diatomic molecule (or a single atom) has no such vibration.
+\emph{Reasoning.} \(\mathrm{N_2}\) and \(\mathrm{Cl_2}\): homonuclear diatomic, one stretch, no dipole ever:
+inactive. Ar: an atom, no vibration: inactive. CO: heteronuclear, polar, and its dipole changes as the bond
+stretches: active. \(\mathrm{CO_2}\) and \(\mathrm{CH_4}\): non-polar at rest but with active asymmetric stretches
+and bends. \(\mathrm{SF_6}\): octahedral and non-polar, but asymmetric S--F stretches unbalance it: active (it is
+in fact one of the most powerful greenhouse gases known, per molecule). \(\mathrm{N_2O}\) (linear N--N--O, polar):
+active.
+\emph{Answer.} Active: CO, \(\mathrm{CO_2}\), \(\mathrm{CH_4}\), \(\mathrm{SF_6}\), \(\mathrm{N_2O}\). Inactive:
+\(\mathrm{N_2}\), Ar, \(\mathrm{Cl_2}\).
+\emph{Check.} Being a greenhouse gas also needs a significant concentration and lifetime: CO is infrared active but
+is oxidised to \(\mathrm{CO_2}\) within months, so its direct effect is small.
+\end{exbox}
+
+\begin{misconception}
+``Only polar molecules can be greenhouse gases.'' Carbon dioxide, methane and sulphur hexafluoride are all
+non-polar, yet all absorb infrared, because some of their vibrations create a dipole moment as they happen. The
+test is a change of dipole moment during a vibration, not a dipole moment at rest.
+\end{misconception}
+
+The rule is a statement about single photons; the next subsection asks how much each gas contributes, which
+depends also on how much of it there is and how long it lasts.
+
+\subsection{The greenhouse gases and global warming}\label{sec:envir-ghg}
+
+Table~\ref{tab:envir-ghg} lists the main greenhouse gases\index{greenhouse gas}. Water vapour is the largest absorber, but its amount
+is set by the temperature of the air (warmer air holds more), not by direct emissions, so it acts as an amplifier
+of whatever warming the other gases cause. The gases whose amounts we control are carbon dioxide, from burning
+fossil fuels, making cement and clearing forests; methane\index{methane!greenhouse gas}, from rice paddies, cattle, landfills and leaking gas
+wells; nitrous oxide, from fertilised soils; and the CFCs and their replacements. Molecule for molecule, methane
+traps far more infrared than carbon dioxide, but there is two hundred times less of it, and it is oxidised in about
+a decade, so carbon dioxide does most of the warming.
+
+\begin{tablebox}{The main greenhouse gases}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.11\textwidth}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.11\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.23\textwidth}@{}}\toprule
+Gas & Main human sources & Before 1800 & Mid-2020s & Warming per kg over a century, relative to \(\mathrm{CO_2}\)\\\midrule
+\(\mathrm{CO_2}\) & fossil fuels, cement, deforestation & 280 ppm & over 420 ppm & 1\\
+\(\mathrm{CH_4}\) & rice paddies, cattle, landfills, gas leaks & 0.72 ppm & 1.9 ppm & about 30 (lasts about 12 years)\\
+\(\mathrm{N_2O}\) & fertilised soils, nitric acid plants & 0.27 ppm & 0.34 ppm & about 270\\
+CFCs & refrigerants, aerosols (now banned) & 0 & about 0.5 ppb (CFC-12) & about 10\,000\\
+\(\mathrm{O_3}\) (troposphere) & made in smog from \(\mathrm{NO}_x\) & lower & variable & short-lived\\
+\(\mathrm{H_2O}\) & set by temperature, not emissions & & up to 4\% & an amplifier\\
+\bottomrule
+\end{tabular}
+\label{tab:envir-ghg}
+\end{tablebox}
+
+\begin{exbox}{The carbon dioxide from a litre of petrol}\label{ex:envir-petrol-co2}
+Taking petrol to be octane, \(\mathrm{C_8H_{18}}\) (density \(0.70\ \mathrm{g\,mL^{-1}}\)), find the mass of carbon
+dioxide formed when \(1.0\ \mathrm{L}\) burns completely.
+
+\emph{What we know.} \(\mathrm{2C_8H_{18} + 25O_2 \to 16CO_2 + 18H_2O}\); \(M(\mathrm{C_8H_{18}}) = 8(12.01) + 18(1.008) =
+114.2\ \mathrm{g\,mol^{-1}}\); \(M(\mathrm{CO_2}) = 44.01\ \mathrm{g\,mol^{-1}}\).
+\emph{What we want.} Mass of \(\mathrm{CO_2}\).
+\emph{Plan.} Mass of octane, moles, times 8 (each octane has 8 carbons), times \(M(\mathrm{CO_2})\).
+
+\emph{Solve.} Mass \(= 1000\ \mathrm{mL}\times0.70 = 700\ \mathrm{g}\); \(n = 700/114.2 = 6.13\ \mathrm{mol}\);
+\(n(\mathrm{CO_2}) = 8\times6.13 = 49.0\ \mathrm{mol}\); mass \(= 49.0\times44.01 = 2160\ \mathrm{g} = 2.2\ \mathrm{kg}\).
+\emph{Check.} The carbon dioxide is three times heavier than the petrol, because each carbon atom (12) picks up two
+oxygen atoms (32) from the air: \(44/14.25 \approx 3.1\) per \(\mathrm{CH_{2.25}}\) unit. This surprising ratio is why
+transport is so large a source of carbon dioxide.
+\ans{about 2.2 kg}
+\end{exbox}
+
+\textbf{Consequences.}\index{global warming!consequences} The mean surface temperature has risen by about 1.1 K since the late nineteenth century
+(IPCC, 2021), and the rate of rise is increasing. Warmer water expands and glaciers and ice sheets melt, so the sea
+level rises; extreme heat, droughts and floods become more frequent; and the ranges of diseases carried by
+insects, such as malaria and dengue, spread. Carbon dioxide dissolving in the oceans also lowers their pH by the
+equilibria of acid rain, which harms corals and shellfish that build their skeletons from calcium carbonate.
+Remedies follow from the sources: burn less fossil fuel (renewable electricity, efficiency, public transport),
+stop deforestation and plant trees (photosynthesis is the sink), and cut methane leaks.
+
+\begin{misconception}
+``The ozone hole causes global warming.'' The two problems are different. The ozone hole lets in more
+\emph{ultraviolet} light, which harms living cells; global warming is the trapping of outgoing \emph{infrared} by
+greenhouse gases. They are connected only in that CFCs both destroy ozone and are greenhouse gases.
+\end{misconception}
+
+That misconception points to the last of the atmospheric problems. Stratospheric ozone does not trap the
+Earth's infrared to any important extent; it stops the Sun's ultraviolet.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why do \(\mathrm{N_2}\) and \(\mathrm{O_2}\) not absorb infrared? (Their only vibration, the stretch, never
+creates a dipole moment.)
+\item Which vibration of \(\mathrm{CO_2}\) is infrared inactive? (The symmetric stretch.)
+\item Without any greenhouse effect, what would the Earth's mean surface temperature be? (About 255 K, against 288 K
+now.)
+\item Why does the Earth emit infrared and the Sun visible light? (Wien's law: the wavelength of strongest emission
+is inversely proportional to temperature; 288 K gives about \(10\ \mu\mathrm{m}\), 5800 K about 500 nm.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Stratospheric Ozone}\label{sec:envir-part-ozone}
+
+Class~10 said that ozone shields us from ultraviolet light and that CFCs were thinning it. This part supplies the
+chemistry: how ozone is made, why it collects where it does, how a few parts per billion of chlorine can destroy
+it, and why the destruction is worst over Antarctica in spring. It is the chapter's best example of reasoning
+from the book's earlier ideas (photon energies, bond enthalpies, radical chains, catalysis) to a global effect.
+
+\subsection{How ozone forms, and why it lies where it does}\label{sec:envir-ozone-formation}
+
+Ozone\index{ozone!stratospheric} is made from oxygen by ultraviolet light. The first step must break the \(\mathrm{O{=}O}\) bond, 498
+\(\mathrm{kJ\,mol^{-1}}\) (\chref{ch:bonding}), and the toolkit of \chref{ch:hydrocarbons} turns that into a
+wavelength.
+
+\begin{exbox}{Which light can make ozone?}\label{ex:envir-o2-photon}
+Find the longest wavelength that can split \(\mathrm{O_2}\) into atoms, using \(D(\mathrm{O{=}O}) =
+498\ \mathrm{kJ\,mol^{-1}}\). Ozone decomposes as \(\mathrm{O_3 \to O_2 + O}\); using \(\Delta_\mathrm{f}H^\circ(\mathrm{O_3}) =
++142.7\ \mathrm{kJ\,mol^{-1}}\) and \(\Delta_\mathrm{f}H^\circ(\mathrm{O}) = +249\ \mathrm{kJ\,mol^{-1}}\), find the
+enthalpy of this step and the longest wavelength with enough energy for it.
+
+\emph{What we know.} \(\lambda = N_Ahc/E_\mathrm{m}\), with \(E_\mathrm{m}\) in \(\mathrm{J\,mol^{-1}}\).
+\emph{What we want.} Two threshold wavelengths.
+\emph{Plan.} For \(\mathrm{O_3}\), \(\Delta_\mathrm{r}H^\circ\) from enthalpies of formation (\chref{ch:thermo});
+then the same conversion.
+
+\emph{Solve.} \(\mathrm{O_2}\): \(\lambda = (6.022\times10^{23})(6.626\times10^{-34})(3.0\times10^{8})/(498\,000) =
+2.40\times10^{-7}\ \mathrm{m} = 240\ \mathrm{nm}\). \(\mathrm{O_3}\): \(\Delta_\mathrm{r}H^\circ = 0 + 249 - 142.7 =
++106\ \mathrm{kJ\,mol^{-1}}\), so \(\lambda = 1.13\times10^{-6}\ \mathrm{m} = 1130\ \mathrm{nm}\).
+\emph{Check.} Splitting \(\mathrm{O_2}\) needs hard ultraviolet (below 240 nm), which exists only high in the
+atmosphere, because \(\mathrm{O_2}\) itself absorbs it on the way down. The \(\mathrm{O_2{-}O}\) bond in ozone is
+so weak that energy is never the problem; in practice ozone absorbs most strongly between about 200 and 310 nm,
+and that absorption is the shield.
+\ans{\(\mathrm{O_2}\): 240 nm; \(\mathrm{O_3}\): \(+106\ \mathrm{kJ\,mol^{-1}}\), 1130 nm}
+\end{exbox}
+
+\begin{reactionbox}{Formation and natural destruction of ozone (the Chapman cycle)}
+\[
+\mathrm{O_2(g)} \xrightarrow{h\nu\ (\lambda < 240\ \mathrm{nm})} \mathrm{O(g) + O(g)}, \qquad
+\mathrm{O(g) + O_2(g) \rightleftharpoons O_3(g)},
+\]
+\[
+\mathrm{O_3(g)} \xrightarrow{h\nu\ (\lambda < 310\ \mathrm{nm})} \mathrm{O_2(g) + O(g)}, \qquad
+\mathrm{O(g) + O_3(g) \to 2O_2(g)}.
+\]
+The second step needs a third molecule (usually \(\mathrm{N_2}\)) to carry away the energy released; the third
+step does not destroy oxygen atoms, only shuffles them, and turns ultraviolet energy into heat. The last step is
+the natural loss.
+\end{reactionbox}
+
+Production and loss balance at a steady concentration, and the balance explains the height of the ozone layer.
+High in the stratosphere the hard ultraviolet is plentiful but the air is thin, so there are few \(\mathrm{O_2}\)
+molecules to split and few to combine with the atoms. Low in the atmosphere there is plenty of \(\mathrm{O_2}\),
+but the light below 240 nm has been absorbed above. Ozone formation is fastest in between, and the ozone
+concentration peaks at about 20--25 km. Absorbing ultraviolet and turning it into heat (the third step) is what
+warms the stratosphere in Figure~\ref{fig:envir-atmosphere-layers}.
+
+\begin{exbox}{How thick is the ozone layer?}\label{ex:envir-dobson}
+Over a typical point the total ozone in a column of air is 300 \textbf{Dobson units}\index{Dobson unit}; one Dobson unit is the amount
+that would form a layer \(0.01\ \mathrm{mm}\) thick if brought to \(273.15\ \mathrm{K}\) and \(1\ \mathrm{atm}\)
+(\(101\,325\ \mathrm{Pa}\)). Find the thickness of this layer, and the amount and mass of ozone above each square
+metre.
+
+\emph{What we know.} \(pV = nRT\) with \(R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}\) (SI units: Pa, \(\mathrm{m^3}\));
+\(M(\mathrm{O_3}) = 48.00\ \mathrm{g\,mol^{-1}}\).
+\emph{What we want.} Thickness; \(n\) and mass per \(\mathrm{m^2}\).
+\emph{Plan.} Thickness \(= 300\times0.01\ \mathrm{mm}\); volume over \(1\ \mathrm{m^2}\); then \(n = pV/RT\).
+
+\emph{Solve.} Thickness \(= 3.0\ \mathrm{mm}\), so \(V = 0.0030\ \mathrm{m^3}\) per \(\mathrm{m^2}\).
+\(n = (101\,325)(0.0030)/(8.314\times273.15) = 0.134\ \mathrm{mol}\); mass \(= 0.134\times48.00 = 6.4\ \mathrm{g}\).
+\emph{Check.} Six grams of ozone over each square metre, a layer three millimetres thick if compressed, protects
+everything below. (The Dobson unit is defined at 1 atm, not the 1 bar of the book's STP.) Over Antarctica in spring
+the value falls below 220 Dobson units, the threshold used to define the ozone hole.
+\ans{3.0 mm; 0.134 mol, 6.4 g per square metre}
+\end{exbox}
+
+Why does the shield matter? Ultraviolet light of 280--315 nm (UV-B) has 380--430 \(\mathrm{kJ\,mol^{-1}}\) per
+mole of photons, enough to break bonds in DNA and proteins. It causes sunburn, skin cancer and cataracts, damages
+the immune system, kills the phytoplankton at the base of ocean food chains, and damages crops. The ozone layer
+absorbs nearly all the UV-C (below 280 nm) and most of the UV-B.
+
+\subsection{Depletion by CFCs: a radical chain}\label{sec:envir-cfc}
+
+Chlorofluorocarbons\index{chlorofluorocarbon} (freons, \chref{ch:halo}) such as \(\mathrm{CCl_2F_2}\) were ideal refrigerants and aerosol
+propellants precisely because they are so unreactive: non-toxic, non-flammable, insoluble in water and with no
+C--H bond for the oxidising radicals of the troposphere to attack. These virtues make them long-lived; nothing in
+the troposphere removes them, and over a few years they drift up into the stratosphere. There, above most of the
+ozone, they meet ultraviolet light short enough (below about 220 nm) to be absorbed by them, and a C--Cl bond, the
+weakest bond in the molecule (C--Cl 351, C--F 452 \(\mathrm{kJ\,mol^{-1}}\), Table~\ref{tab:halo-cx-bonds}), breaks
+homolytically. What follows is a chain reaction of exactly the kind met in the chlorination of methane
+(\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-free-radical-halogenation}).
+
+\begin{reactionbox}{Ozone destruction by chlorine: the catalytic chain}
+\textbf{Initiation}\index{free radical!chain reaction in ozone depletion} (homolysis of C--Cl by ultraviolet light):
+\[
+\mathrm{CF_2Cl_2(g)} \xrightarrow{h\nu} \mathrm{Cl^{\bullet}(g) + {}^{\bullet}CF_2Cl(g)}
+\]
+\textbf{Propagation} (a chlorine atom used and given back):
+\[
+\mathrm{Cl^{\bullet}(g) + O_3(g) \to ClO^{\bullet}(g) + O_2(g)}, \qquad
+\mathrm{ClO^{\bullet}(g) + O(g) \to Cl^{\bullet}(g) + O_2(g)}
+\]
+\textbf{Net change of the propagation steps}: \(\mathrm{O_3(g) + O(g) \to 2O_2(g)}\).
+
+\textbf{Termination into reservoirs} (chlorine locked up in unreactive molecules):
+\[
+\mathrm{Cl^{\bullet}(g) + CH_4(g) \to HCl(g) + {}^{\bullet}CH_3(g)}, \qquad
+\mathrm{ClO^{\bullet}(g) + NO_2(g) \to ClONO_2(g)}
+\]
+\end{reactionbox}
+
+Add the two propagation steps and \(\mathrm{Cl^{\bullet}}\) and \(\mathrm{ClO^{\bullet}}\) cancel: the net reaction is
+the natural loss reaction of the Chapman\index{Chapman cycle} cycle, \(\mathrm{O_3 + O \to 2O_2}\). Chlorine is a \textbf{catalyst}\index{catalyst!ozone depletion}: it
+does not change what happens, only how fast, and it is regenerated after every cycle (Figure~\ref{fig:envir-ozone-cycle}).
+Each chlorine atom goes round the cycle many thousands of times before it is trapped in a reservoir molecule such
+as HCl or chlorine nitrate\index{chlorine nitrate}, \(\mathrm{ClONO_2}\); and even then the reservoirs slowly release it again.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{envir_ozone_cycle}
+\figcaption{fig:envir-ozone-cycle}{The catalytic cycle by which chlorine destroys ozone. A chlorine atom released from a CFC by ultraviolet light takes an oxygen atom from ozone; the chlorine monoxide radical formed gives it to a free oxygen atom and the chlorine atom is regenerated. Each turn of the cycle converts \(\mathrm{O_3 + O}\) into \(\mathrm{2O_2}\); the cycle stops only when the chlorine is trapped as HCl or \(\mathrm{ClONO_2}\) (grey).}
+\end{figure}
+
+\begin{exbox}{One kilogram of freon}\label{ex:envir-cfc-ozone}
+\(1.00\ \mathrm{kg}\) of \(\mathrm{CCl_2F_2}\) reaches the stratosphere and every chlorine atom in it is eventually
+released. If each chlorine atom destroys \(1.0\times10^{5}\) ozone molecules before it is finally removed, what mass
+of ozone is destroyed?
+
+\emph{What we know.} \(M(\mathrm{CCl_2F_2}) = 12.01 + 2(35.45) + 2(19.00) = 120.9\ \mathrm{g\,mol^{-1}}\); two Cl per
+molecule; \(M(\mathrm{O_3}) = 48.00\ \mathrm{g\,mol^{-1}}\).
+\emph{What we want.} Mass of ozone.
+\emph{Plan.} Moles of CFC, times 2 for Cl atoms, times \(10^5\) ozone per Cl, times 48.00.
+
+\emph{Solve.} \(n(\mathrm{CFC}) = 1000/120.9 = 8.27\ \mathrm{mol}\); \(n(\mathrm{Cl}) = 16.5\ \mathrm{mol}\);
+\(n(\mathrm{O_3}) = 16.5\times1.0\times10^5 = 1.65\times10^6\ \mathrm{mol}\); mass \(= 1.65\times10^6\times48.00 =
+7.9\times10^7\ \mathrm{g} = 79\ \mathrm{tonnes}\).
+\emph{Check.} One kilogram destroys about eighty tonnes: the catalytic chain multiplies the effect by the chain
+length. Compare the 6.4 g of ozone above each square metre (Example~\ref{ex:envir-dobson}): 79 tonnes is the ozone
+above about \(12\ \mathrm{km^2}\).
+\ans{about 79 tonnes}
+\end{exbox}
+
+\begin{misconception}
+``CFCs are dangerous because they are reactive and toxic.'' The reverse: CFCs are dangerous because they are so
+\emph{unreactive} that they survive long enough to reach the stratosphere, and once there each one releases chlorine
+atoms that act as catalysts. A reactive, short-lived compound would be destroyed in the troposphere. The same
+reasoning explains why the replacements, HCFCs such as \(\mathrm{CHClF_2}\), are less harmful: their C--H bond is
+attacked in the troposphere, so less of their chlorine reaches the ozone layer.
+\end{misconception}
+
+\subsection{The ozone hole}\label{sec:envir-ozone-hole}
+
+The chain above destroys ozone everywhere in the stratosphere, but slowly, because most of the chlorine sits in the
+reservoirs HCl and \(\mathrm{ClONO_2}\). In 1985 British scientists reported that the ozone over Antarctica\index{ozone hole} fell by a
+third or more every September and October, far faster than the gas-phase chain could explain. The explanation,
+found within a few years, is a set of reactions on the surfaces of clouds that form only in the extreme cold of the
+polar winter.
+
+\begin{reactionbox}{Why the hole forms over Antarctica in spring}
+\textbf{Winter: polar stratospheric clouds.}\index{polar stratospheric cloud} In the dark Antarctic winter a ring of winds, the polar vortex, isolates
+the air, and the stratosphere cools below about 195 K. Clouds of ice and frozen nitric acid form. On the surfaces
+of the cloud particles the two reservoir molecules react with each other and with water (NCERT writes all the
+species as gases):
+\[
+\mathrm{ClONO_2(g) + H_2O(g) \to HOCl(g) + HNO_3(g)}, \qquad
+\mathrm{ClONO_2(g) + HCl(g) \to Cl_2(g) + HNO_3(g)}.
+\]
+The nitric acid stays in the cloud particles, which slowly fall out, so the \(\mathrm{NO_2}\) that would lock
+chlorine up again is removed.
+
+\textbf{Spring: sunlight returns.} The \(\mathrm{Cl_2}\) and HOCl accumulated in the dark are split by the first
+sunlight of September:
+\[
+\mathrm{HOCl(g)} \xrightarrow{h\nu} \mathrm{{}^{\bullet}OH(g) + Cl^{\bullet}(g)}, \qquad
+\mathrm{Cl_2(g)} \xrightarrow{h\nu} \mathrm{2Cl^{\bullet}(g)}.
+\]
+A flood of chlorine atoms is released at once and destroys ozone rapidly, until the vortex breaks up in late spring
+and ozone-rich air flows in from lower latitudes.
+\end{reactionbox}
+
+The explanation accounts for every feature of the observation: the hole needs cold (clouds), darkness followed by
+light (accumulation then release), and isolation (the vortex). The Arctic stratosphere is warmer and its vortex
+weaker, so Arctic ozone losses are smaller and vary from year to year.
+
+\begin{beyondbox}{Where do the oxygen atoms come from?}
+The propagation step \(\mathrm{ClO^{\bullet} + O \to Cl^{\bullet} + O_2}\) needs free oxygen atoms, which are scarce in
+the lower stratosphere where the Antarctic losses happen. There a different cycle runs, through the dimer of ClO:
+\(\mathrm{2ClO^{\bullet} \to Cl_2O_2}\); \(\mathrm{Cl_2O_2}\) is split by light into \(\mathrm{Cl^{\bullet}}\) and
+\(\mathrm{ClOO^{\bullet}}\), which falls apart to \(\mathrm{Cl^{\bullet} + O_2}\). With the two steps
+\(\mathrm{2Cl^{\bullet} + 2O_3 \to 2ClO^{\bullet} + 2O_2}\), the net change is \(\mathrm{2O_3 \to 3O_2}\): no oxygen atom
+needed. Bromine (from halons, the fire-extinguisher gases) joins in a similar cycle and is, atom for atom, even more
+destructive.
+\end{beyondbox}
+
+\textbf{Effects and the response.} Thinner ozone lets more UV-B reach the ground, with the effects listed in
+Section~\ref{sec:envir-ozone-formation}; NCERT adds that it damages the proteins of plants and increases evaporation
+of water through their stomata, drying the soil. The response is the most successful environmental agreement so far.
+The Montreal\index{Montreal Protocol} Protocol (1987) phased out CFCs, halons and carbon tetrachloride; HCFCs were allowed as stopgaps and are
+now being phased out in turn. Their replacements, the HFCs such as \(\mathrm{CH_2FCF_3}\), contain no chlorine and so
+cannot start the chain, but they are powerful greenhouse gases, and the Kigali Amendment (2016) now limits them. The
+chlorine in the stratosphere has been falling since the late 1990s, and the Antarctic hole is expected to recover to
+its 1980 state around the 2060s.
+
+\begin{misconception}
+``The ozone hole is a hole in the sky through which heat escapes or enters.'' It is a region where the
+stratospheric ozone column falls below 220 Dobson units for some weeks each spring. Nothing escapes through it;
+more ultraviolet light gets in.
+\end{misconception}
+
+The atmosphere has been the subject so far because gases move fastest. Water moves pollutants more slowly, but it is
+what we drink, and its chemistry is about one substance above all others: dissolved oxygen.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why is ozone concentrated at 20--25 km and not higher or lower? (Higher, too little \(\mathrm{O_2}\); lower, the
+ultraviolet that splits \(\mathrm{O_2}\) has already been absorbed.)
+\item Write the two propagation steps of ozone destruction by chlorine and their sum. (\(\mathrm{Cl^{\bullet} + O_3 \to
+ClO^{\bullet} + O_2}\); \(\mathrm{ClO^{\bullet} + O \to Cl^{\bullet} + O_2}\); net \(\mathrm{O_3 + O \to 2O_2}\).)
+\item Why is the ozone hole worst over Antarctica in spring, not winter? (Chlorine is released from reservoirs on
+cloud surfaces in the dark winter, but it is the spring sunlight that splits \(\mathrm{Cl_2}\) and HOCl into atoms.)
+\item Why are HFCs not ozone-depleting? (They contain no chlorine or bromine; their C--F bonds are too strong for stratospheric ultraviolet to break, and any fluorine atom that does form is locked up at once as HF.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Water Pollution}\label{sec:envir-part-water}
+
+Water is the solvent of life, and it is a very good solvent of almost everything else (\chref{ch:solutions}), so
+whatever is put on land or into the air ends up dissolved or suspended in it. Unlike the atmosphere, a lake or a
+river has a small and fragile store of the one substance that keeps it alive: dissolved oxygen. Most of this part
+is about that store, because most water pollution harms by using it up. It begins with the kinds of pollutant,
+then measures the oxygen and the demand on it, and ends with the pollutants that harm by being toxic rather than by
+consuming oxygen.
+
+\subsection{Sources of water pollution, and pathogens}\label{sec:envir-water-sources}
+
+Pollution that enters at one identifiable place, such as a factory outfall or a sewage pipe, is \textbf{point-source}\index{water pollution!point-source}
+pollution; that which drains in over a wide area, such as fertiliser and pesticide washed off farmland or acid
+rain, is \textbf{non-point-source}\index{water pollution!non-point-source} pollution and is much harder to control. Table~\ref{tab:envir-water-pollutants}
+lists the main pollutants and how each harms.
+
+\begin{tablebox}{Major water pollutants}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.20\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}>{\raggedright\arraybackslash}p{0.42\textwidth}@{}}\toprule
+Pollutant & Main source & How it harms\\\midrule
+Pathogens (micro-organisms) & domestic sewage & cause gastrointestinal and other diseases\\
+Organic wastes & sewage, animal excreta, food processing, paper mills & decomposed by bacteria, which use up dissolved oxygen (BOD)\\
+Plant nutrients (nitrate, phosphate) & fertilisers, detergents & overgrowth of algae, then oxygen depletion (eutrophication)\\
+Heavy metals & industries, mining & toxic: bind to proteins and enzymes\\
+Pesticides & farm run-off & toxic; persistent ones biomagnify\\
+Sediments & soil erosion, mining & cloud the water, smother the beds of rivers\\
+Radioactive substances & mining of uranium, nuclear waste & ionising radiation damages cells and DNA\\
+Heat & cooling water from power stations & lowers the solubility of oxygen\\
+\bottomrule
+\end{tabular}
+\label{tab:envir-water-pollutants}
+\end{tablebox}
+
+\textbf{Pathogens}\index{pathogen} are the most serious pollutant world-wide. Domestic sewage and animal excreta carry bacteria such
+as \emph{Escherichia coli} and \emph{Streptococcus faecalis}, which cause gastrointestinal diseases, and the
+organisms of cholera, typhoid, dysentery and hepatitis. Since testing water for every pathogen is impossible,
+water is tested instead for coliform\index{coliform bacteria} bacteria, which live in the gut and are harmless in themselves: their
+presence shows that sewage has reached the water, and with it, possibly, the pathogens. Chlorination
+(\chref{ch:pblock-halnoble}, Section~\ref{sec:phx-chlorine-uses}) and boiling kill them.
+
+\subsection{Dissolved oxygen and the biochemical oxygen demand}\label{sec:envir-bod}
+
+Fish, and the bacteria that clean a river, breathe the oxygen dissolved\index{dissolved oxygen} in its water. How much can there be?
+Henry's law answers.
+
+\begin{exbox}{How much oxygen can water hold?}\label{ex:envir-do-henry}
+Find the concentration of dissolved oxygen, in \(\mathrm{mg\,L^{-1}}\), in water saturated with air
+(\(p_{\mathrm{O_2}} = 0.21\ \mathrm{bar}\)) at 293 K and at 303 K, using NCERT's Henry's law constants, 34.86 kbar
+and 46.82 kbar (Table~\ref{tab:soln-henry-constants}).
+
+\emph{What we know.} \(x = p/K_\mathrm{H}\); 1 L of water is 55.5 mol; \(M(\mathrm{O_2}) = 32.00\ \mathrm{g\,mol^{-1}}\).
+\emph{What we want.} Milligrams of \(\mathrm{O_2}\) per litre at each temperature.
+\emph{Plan.} Mole fraction, then moles per litre (\(x\times55.5\), since \(x\) is tiny), then mass.
+
+\emph{Solve.} At 293 K: \(x = 0.21/34\,860 = 6.02\times10^{-6}\); \(n = 6.02\times10^{-6}\times55.5 =
+3.34\times10^{-4}\ \mathrm{mol}\); mass \(= 3.34\times10^{-4}\times32.00 = 0.0107\ \mathrm{g} = 10.7\ \mathrm{mg}\). At
+303 K: \(x = 0.21/46\,820 = 4.49\times10^{-6}\), giving \(8.0\ \mathrm{mg\,L^{-1}}\).
+\emph{Check.} NCERT's statement that cold water holds ``up to 10 ppm'' of oxygen agrees. (Measured saturation at 293
+K is \(9.1\ \mathrm{mg\,L^{-1}}\); NCERT's constant is somewhat low, and the water vapour in the air lowers
+\(p_{\mathrm{O_2}}\) by 2\%.) Ten milligrams per litre is a tiny store: the same volume of air holds about
+\(280\ \mathrm{mg}\). Warming the water by 10 K removes a quarter of it, which is why hot cooling water from a power
+station is itself a pollutant.
+\ans{10.7 mg/L at 293 K; 8.0 mg/L at 303 K}
+\end{exbox}
+
+When the dissolved oxygen falls below about 6 ppm, fish grow poorly; much lower, they die. Oxygen is used up when
+bacteria decompose organic matter (sewage, food waste, dead plants), oxidising it to carbon dioxide and water just
+as our bodies do with food:
+\[
+\mathrm{(CH_2O)}_n + n\mathrm{O_2} \xrightarrow{\text{bacteria}} n\mathrm{CO_2} + n\mathrm{H_2O},
+\]
+where \(\mathrm{CH_2O}\) stands for a typical unit of carbohydrate. Every gram of carbohydrate oxidised uses about a
+gram of oxygen (\(32.00/30.03 = 1.07\ \mathrm{g}\)), and a litre of water holds only ten milligrams; so ten milligrams
+of sugar or sewage per litre is enough to strip a river of its oxygen. When the oxygen is gone, anaerobic bacteria
+take over and reduce the organic matter instead, to methane, ammonia and the foul-smelling hydrogen sulphide of a
+dead river. The amount of oxygen the organic matter will consume is therefore the single most useful measure of
+how polluted water is.
+
+\begin{defbox}{Biochemical oxygen demand (BOD)}
+The \textbf{biochemical oxygen demand}\index{biochemical oxygen demand} of a sample of water is the mass of oxygen, in milligrams, consumed by
+bacteria in decomposing the organic matter in one litre of it. It is measured as \(\mathrm{BOD_5}\): the oxygen used in
+5 days in the dark at 293 K, reported in \(\mathrm{mg\,L^{-1}}\) (numerically, ppm). Clean water has a BOD below
+\(5\ \mathrm{mg\,L^{-1}}\); highly polluted water has \(17\ \mathrm{mg\,L^{-1}}\) or more; raw domestic sewage is
+typically \(200\)--\(300\ \mathrm{mg\,L^{-1}}\).
+\end{defbox}
+
+\inwords{BOD is how much oxygen the bugs in the water would eat if left alone for five days. A high BOD means a lot
+of food for bacteria, and so a lot of oxygen taken from the fish.}
+
+\begin{misconception}
+``Water with a high BOD has plenty of oxygen.'' The opposite. BOD measures the oxygen the water's organic matter
+will \emph{consume}; a high BOD means much pollution and, soon, very little dissolved oxygen. Clean water has a low
+BOD and a high dissolved oxygen.
+\end{misconception}
+
+Sewage uses far more oxygen than a litre of water holds, so a sample cannot be measured directly. It is diluted with
+oxygen-saturated water containing nutrients and bacteria, the dissolved oxygen is measured, the bottle is sealed and
+kept at 293 K for five days, and the oxygen is measured again.
+
+\begin{methodbox}{Measuring BOD by dilution}
+\stepn{1} Mix \(V_\mathrm{s}\) mL of sample with dilution water to make \(V\) mL; the \textbf{fraction of sample} is
+\(P = V_\mathrm{s}/V\).
+\stepn{2} Measure the dissolved oxygen at once, \(D_1\), and after 5 days at 293 K, \(D_2\) (both in \(\mathrm{mg\,L^{-1}}\)).
+\stepn{3} The diluted mixture used \(D_1 - D_2\) per litre, all of it from the sample, so
+\[
+\mathrm{BOD_5} = \frac{D_1 - D_2}{P}.
+\]
+\stepn{4} The dilution must leave some oxygen at the end (at least about \(1\ \mathrm{mg\,L^{-1}}\)) and use a
+measurable amount (at least about \(2\ \mathrm{mg\,L^{-1}}\)); otherwise repeat with a different \(P\).
+\end{methodbox}
+
+\begin{exbox}{BOD of a sewage sample}\label{ex:envir-bod-dilution}
+\(5.0\ \mathrm{mL}\) of sewage is diluted to \(300\ \mathrm{mL}\) with aerated dilution water. The dissolved oxygen is
+\(8.6\ \mathrm{mg\,L^{-1}}\) at the start and \(4.4\ \mathrm{mg\,L^{-1}}\) after 5 days at 293 K. Find the
+\(\mathrm{BOD_5}\) of the sewage.
+
+\emph{What we know.} \(P = 5.0/300\); \(D_1 = 8.6\), \(D_2 = 4.4\ \mathrm{mg\,L^{-1}}\).
+\emph{What we want.} \(\mathrm{BOD_5}\) of the undiluted sewage.
+\emph{Plan.} The method box formula.
+
+\emph{Solve.} \(P = 0.0167\); \(\mathrm{BOD_5} = (8.6 - 4.4)/0.0167 = 4.2\times60 = 252\ \mathrm{mg\,L^{-1}}\).
+\emph{Check.} The diluted bottle used \(4.2\ \mathrm{mg\,L^{-1}}\), within the useful range of step 4, and the result
+is typical of raw sewage. Undiluted, this sewage would need more than twenty times the oxygen a litre of water can hold.
+\ans{\(252\ \mathrm{mg\,L^{-1}}\)}
+\end{exbox}
+
+For a known pollutant the oxygen demand can be calculated from the balanced equation of its complete oxidation. This
+is the \textbf{theoretical oxygen demand}\index{theoretical oxygen demand}, and it is an upper limit to the BOD, because bacteria never finish the
+job in five days.
+
+\begin{exbox}{The oxygen demand of glucose}\label{ex:envir-thod-glucose}
+Waste water from a food factory contains \(300\ \mathrm{mg\,L^{-1}}\) of glucose. Find its theoretical oxygen demand.
+
+\emph{What we know.} \(\mathrm{C_6H_{12}O_6 + 6O_2 \to 6CO_2 + 6H_2O}\); \(M(\mathrm{C_6H_{12}O_6}) = 180.2\),
+\(M(\mathrm{O_2}) = 32.00\ \mathrm{g\,mol^{-1}}\).
+\emph{What we want.} Milligrams of \(\mathrm{O_2}\) per litre.
+\emph{Plan.} Moles of glucose per litre, times 6, times 32.00.
+
+\emph{Solve.} \(n = 0.300/180.2 = 1.665\times10^{-3}\ \mathrm{mol\,L^{-1}}\); oxygen \(= 6\times1.665\times10^{-3}\times32.00
+= 0.320\ \mathrm{g\,L^{-1}} = 320\ \mathrm{mg\,L^{-1}}\).
+\emph{Check.} \(192/180 = 1.07\ \mathrm{g}\) of oxygen per gram of glucose, as for any carbohydrate
+\(\mathrm{(CH_2O)}_n\). A measured \(\mathrm{BOD_5}\) for this water would be about two-thirds of 320, for the reason
+in the next subsection.
+\ans{\(320\ \mathrm{mg\,L^{-1}}\)}
+\end{exbox}
+
+\subsubsection{Why five days measure only part of the demand}
+
+Bacteria consume the organic matter at a rate proportional to how much is left: the more food, the faster it is
+eaten. That is a first-order process, the same law as radioactive decay (\chref{ch:kinetics},
+Section~\ref{sec:kin-first-order}), and it has the same consequence: the demand is never quite finished.
+
+\begin{derivbox}{The BOD curve}
+\stepn{1} Let \(L_0\) be the \textbf{ultimate BOD}\index{biochemical oxygen demand!ultimate}, the oxygen needed to oxidise all the biodegradable matter, and \(L\)
+the demand still remaining at time \(t\). Bacteria remove it at a first-order rate, so, as in \chref{ch:kinetics},
+\[
+L = L_0\,e^{-kt},
+\]
+with \(k\) the rate constant (typically about \(0.23\ \mathrm{day^{-1}}\) for sewage at 293 K).
+\stepn{2} The oxygen consumed so far, the BOD at time \(t\), is what has been used, the original demand minus what
+remains:
+\[
+\mathrm{BOD}_t = L_0 - L = L_0\left(1 - e^{-kt}\right).
+\]
+\stepn{3} For \(k = 0.23\ \mathrm{day^{-1}}\) and \(t = 5\) days, \(kt = 1.15\) and \(e^{-1.15} = 0.317\), so
+\(\mathrm{BOD_5} = 0.683\,L_0\): five days measure about two-thirds of the ultimate demand.
+\end{derivbox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{envir_bod_curve}
+\figcaption{fig:envir-bod-curve}{Oxygen consumed by a sample of sewage against time, for an ultimate BOD of \(293\ \mathrm{mg\,L^{-1}}\) and \(k = 0.23\ \mathrm{day^{-1}}\). The curve rises steeply at first and flattens as the food runs out, approaching but never reaching the ultimate BOD (dashed). The standard five-day test (dot) catches about two-thirds of the total.}
+\end{figure}
+
+\begin{exbox}{From five-day to ultimate BOD}\label{ex:envir-bod-ultimate}
+A sample has \(\mathrm{BOD_5} = 200\ \mathrm{mg\,L^{-1}}\) and a rate constant of \(0.23\ \mathrm{day^{-1}}\). Find its
+ultimate BOD, and the BOD after 10 days.
+
+\emph{What we know.} \(\mathrm{BOD}_t = L_0(1 - e^{-kt})\); \(\mathrm{BOD_5} = 200\); \(k = 0.23\ \mathrm{day^{-1}}\).
+\emph{What we want.} \(L_0\) and \(\mathrm{BOD_{10}}\).
+\emph{Plan.} Solve for \(L_0\) at \(t = 5\); substitute \(t = 10\).
+
+\emph{Solve.} \(1 - e^{-1.15} = 1 - 0.317 = 0.683\), so \(L_0 = 200/0.683 = 293\ \mathrm{mg\,L^{-1}}\).
+\(\mathrm{BOD_{10}} = 293(1 - e^{-2.3}) = 293(1 - 0.100) = 263\ \mathrm{mg\,L^{-1}}\).
+\emph{Check.} In the second five days only \(63\ \mathrm{mg\,L^{-1}}\) more is consumed, against 200 in the first: each
+interval of 5 days uses the same \emph{fraction}, 68\%, of the demand still remaining, the first-order signature
+(Figure~\ref{fig:envir-bod-curve}).
+\ans{\(L_0 = 293\ \mathrm{mg\,L^{-1}}\); \(\mathrm{BOD_{10}} = 263\ \mathrm{mg\,L^{-1}}\)}
+\end{exbox}
+
+\textbf{Limits of BOD.} The test takes five days; it counts only matter that bacteria can digest (lignin, many
+industrial organics and plastics are missed); toxic substances in industrial waste can poison the test bacteria
+and give a falsely low value; and nitrifying bacteria that oxidise ammonia add a demand that is not organic. For
+industrial water a faster, chemical measure is used.
+
+\subsection{Chemical oxygen demand}\label{sec:envir-cod}
+
+Instead of waiting for bacteria, the organic matter can be oxidised by a strong chemical oxidant. Acidified
+potassium dichromate\index{potassium dichromate!in COD}, boiled with the sample for two hours (with silver sulphate as catalyst), oxidises almost all
+organic compounds to carbon dioxide and water. It is the oxidant of the dichromate titrations of \chref{ch:redox}
+(Section~\ref{sec:redox-titr-dichromate}):
+\[
+\mathrm{Cr_2O_7^{2-}(aq) + 14H^+(aq) + 6e^- \to 2Cr^{3+}(aq) + 7H_2O(l)}.
+\]
+For glucose, for example,
+\[
+\mathrm{C_6H_{12}O_6 + 4Cr_2O_7^{2-} + 32H^+ \to 6CO_2 + 8Cr^{3+} + 22H_2O}.
+\]
+The dichromate used is then expressed as the mass of oxygen that would have done the same oxidation. Oxygen accepts
+four electrons per molecule, \(\mathrm{O_2 + 4H^+ + 4e^- \to 2H_2O}\), so each mole of electrons taken by the
+dichromate is worth \(\tfrac14\ \mathrm{mol}\), that is \(8.00\ \mathrm{g}\), of oxygen.
+
+\begin{defbox}{Chemical oxygen demand (COD)}
+The \textbf{chemical oxygen demand}\index{chemical oxygen demand} is the mass of oxygen, in mg, equivalent to the acidified dichromate consumed in
+oxidising the matter in one litre of water. One mole of \(\mathrm{Cr_2O_7^{2-}}\) accepts 6 mol of electrons and is
+equivalent to \(\tfrac64 = 1.5\ \mathrm{mol}\) (48.0 g) of \(\mathrm{O_2}\).
+\end{defbox}
+
+The dichromate is added in excess, and what is left is found by titration with iron(II), as ferrous ammonium
+sulphate (Mohr's salt), a back titration (\chref{ch:redox}, Section~\ref{sec:redox-titr-back}):
+\[
+\mathrm{Cr_2O_7^{2-} + 6Fe^{2+} + 14H^+ \to 2Cr^{3+} + 6Fe^{3+} + 7H_2O}.
+\]
+A blank, with distilled water in place of
+the sample, is titrated the same way.
+
+\begin{methodbox}{Calculating COD from a back titration}
+\stepn{1} Titre of iron(II) for the blank, \(B\) mL; for the sample, \(S\) mL; molarity of iron(II), \(c\); volume of
+sample, \(V\) mL.
+\stepn{2} The sample used up the dichromate equivalent to \((B - S)\) mL of iron(II), that is \(c(B-S)\) mmol of
+electrons (each \(\mathrm{Fe^{2+}}\) gives one).
+\stepn{3} Oxygen equivalent: \(c(B-S)/4\) mmol of \(\mathrm{O_2}\), or \(8.00\,c(B-S)\) mg.
+\stepn{4} Per litre:
+\[
+\mathrm{COD} = \frac{8000\,c\,(B - S)}{V}\ \mathrm{mg\,L^{-1}}.
+\]
+\end{methodbox}
+
+\begin{exbox}{COD of an industrial effluent}\label{ex:envir-cod}
+\(20.0\ \mathrm{mL}\) of effluent is refluxed with \(10.0\ \mathrm{mL}\) of \(0.0417\ \mathrm{M}\) potassium dichromate in
+acid. The excess dichromate needs \(15.0\ \mathrm{mL}\) of \(0.100\ \mathrm{M}\) iron(II); a blank needs
+\(25.0\ \mathrm{mL}\). Find the COD.
+
+\emph{What we know.} \(B = 25.0\), \(S = 15.0\ \mathrm{mL}\); \(c = 0.100\ \mathrm{M}\); \(V = 20.0\ \mathrm{mL}\).
+\emph{What we want.} COD in \(\mathrm{mg\,L^{-1}}\).
+\emph{Plan.} Electrons taken by the sample, then the oxygen equivalent, then per litre.
+
+\emph{Solve.} Electrons \(= 0.100\times(25.0 - 15.0) = 1.00\ \mathrm{mmol}\); oxygen \(= 1.00/4 = 0.250\ \mathrm{mmol} =
+0.250\times32.00 = 8.00\ \mathrm{mg}\) in \(20.0\ \mathrm{mL}\); COD \(= 8.00\times(1000/20.0) = 400\ \mathrm{mg\,L^{-1}}\).
+\emph{Check.} The blank is consistent with the dichromate taken: \(10.0\times0.0417 = 0.417\ \mathrm{mmol}\) of
+\(\mathrm{Cr_2O_7^{2-}}\) accepts \(6\times0.417 = 2.50\ \mathrm{mmol}\) of electrons, which is \(25.0\ \mathrm{mL}\) of
+\(0.100\ \mathrm{M}\) iron(II). The sample used 40\% of the dichromate, leaving a safe excess.
+\ans{\(400\ \mathrm{mg\,L^{-1}}\)}
+\end{exbox}
+
+\begin{misconception}
+``COD and BOD are two names for the same number.'' Dichromate oxidises nearly all organic matter, while bacteria
+digest only the biodegradable part, and only about two-thirds of it in five days. So COD is almost always larger
+than BOD (the rare exceptions are substances that dichromate cannot oxidise, such as pyridine, and ammonia, which
+nitrifying bacteria oxidise but dichromate does not). The ratio \(\mathrm{BOD_5}/\mathrm{COD}\) tells an engineer how biodegradable a waste is:
+near 0.5 or above for sewage, which suits biological treatment; much lower for many industrial wastes.
+\end{misconception}
+
+\subsection{Eutrophication}\label{sec:envir-eutrophication}
+
+Some pollutants consume oxygen not directly but by feeding something else. Plants and algae need nitrogen and
+phosphorus as well as carbon dioxide and light, and in most lakes the growth of algae is limited by the scarcest of
+these, usually phosphate\index{phosphate!eutrophication}. Add phosphate, from fertiliser washed off fields or from the phosphate builders of
+detergents (\chref{ch:polymers}, Section~\ref{sec:poly-cleansing-agents-soaps}), or nitrate, and the algae grow
+explosively into a green surface scum, an \textbf{algal bloom}\index{algal bloom}. The bloom shades the water below, so plants there
+die; when the algae themselves die, bacteria decompose them, and the BOD soars. The dissolved oxygen collapses and
+fish die. This process, by which a lake rich in nutrients becomes overgrown and then starved of oxygen, is
+\textbf{eutrophication}\index{eutrophication} (Greek \emph{eutrophos}, well nourished). Some blooms also produce toxins.
+
+\begin{exbox}{The oxygen cost of one gram of phosphorus}\label{ex:envir-eutrophication}
+Algae have, on average, the composition \(\mathrm{(CH_2O)_{106}(NH_3)_{16}(H_3PO_4)}\) (the Redfield ratio), and their
+complete decay is
+\[
+\mathrm{(CH_2O)_{106}(NH_3)_{16}(H_3PO_4) + 138O_2 \to 106CO_2 + 16HNO_3 + H_3PO_4 + 122H_2O}.
+\]
+If phosphorus limits growth, how much oxygen will be consumed, eventually, for every gram of phosphorus that enters a
+lake?
+
+\emph{What we know.} One P atom per formula unit; 138 \(\mathrm{O_2}\) per formula unit; \(A_\mathrm{r}(\mathrm{P}) =
+30.97\), \(M(\mathrm{O_2}) = 32.00\).
+\emph{What we want.} Grams of \(\mathrm{O_2}\) per gram of P.
+\emph{Plan.} Each mole of P becomes one mole of algae, which needs 138 mol \(\mathrm{O_2}\) to decay.
+
+\emph{Solve.} \(1\ \mathrm{g}\) of P \(= 1/30.97 = 0.0323\ \mathrm{mol}\); oxygen \(= 138\times0.0323\times32.00 =
+143\ \mathrm{g}\).
+\emph{Check.} The equation balances (C 106, H 263, O 386, N 16, P 1 on each side). A gram of phosphate phosphorus
+removes the oxygen from about \(143/0.010 = 14\,000\ \mathrm{L}\) of saturated water; this enormous leverage is why
+phosphate in detergents has been restricted and why sewage treatment removes it.
+\ans{about 143 g of \(\mathrm{O_2}\)}
+\end{exbox}
+
+\subsection{Heavy metals and other toxic substances}\label{sec:envir-heavy-metals}
+
+The pollutants so far harm by using oxygen. A second class harms by being poisonous in small amounts. The most
+notorious are the \textbf{heavy metals}\index{heavy metal}: mercury, cadmium, lead, and the metalloid arsenic, together with chromium in
+its \(+6\) state. Why should these particular elements be so toxic, when iron, zinc and copper are essential to
+life? The periodic table answers.
+
+\begin{ideabox}{Why soft heavy-metal ions are toxic}
+\(\mathrm{Hg^{2+}}\), \(\mathrm{Cd^{2+}}\) and \(\mathrm{Pb^{2+}}\) are large, highly polarisable cations (filled
+\(d^{10}\) shells, or \(6s^2\) for lead), and by Fajans' rules (\chref{ch:bonding},
+Section~\ref{sec:bond-covalent-character-ionic}) they form strongly covalent bonds with large, polarisable anions,
+above all with sulphur. That is why their ores are sulphides (cinnabar HgS, greenockite CdS, galena PbS;
+\chref{ch:metallurgy}). In the body the same preference makes them bind to the \(\mathrm{{-}SH}\) (thiol) groups of the
+amino acid cysteine in proteins and enzymes, changing their shape and stopping them working. Because the bonds are
+strong, the metals are excreted slowly and accumulate.
+\end{ideabox}
+
+\begin{itemize}[itemsep=1pt]
+\item \textbf{Mercury.}\index{mercury!poisoning} Bacteria in sediments convert mercury into methylmercury, \(\mathrm{CH_3Hg^+}\), which is soluble
+in fat, passes into the brain and biomagnifies in fish (Section~\ref{sec:envir-pesticides}). At Minamata\index{Minamata disease}, in Japan,
+in the 1950s, a factory's mercury waste poisoned fish and thousands of people who ate them suffered damage to the
+nervous system.
+\item \textbf{Cadmium.}\index{cadmium!poisoning} The ion \(\mathrm{Cd^{2+}}\) (Pauling radius 97 pm) is almost the same size as \(\mathrm{Ca^{2+}}\)
+(99 pm) and takes its place in bone, which becomes brittle and painful: the \emph{itai-itai}\index{itai-itai disease} (``it hurts, it hurts'')
+disease of the Jinzu river valley in Japan, from rice irrigated with mine water. It also damages the kidneys.
+\item \textbf{Lead}\index{lead!poisoning}, from old paints, batteries and, formerly, petrol, damages the nervous system (especially of
+children), the kidneys and the formation of red blood cells.
+\item \textbf{Arsenic}\index{arsenic!poisoning} occurs naturally in the groundwater of parts of West Bengal and Bangladesh, dissolved from
+arsenic-bearing minerals; long exposure causes skin lesions and cancers.
+\item \textbf{Chromium(VI)}\index{chromium!chromium(VI) toxicity}, as chromate and dichromate from tanneries and electroplating, is a strong oxidant and a
+carcinogen; reducing it to chromium(III), which is far less toxic, is a standard step of treatment (the reduction of
+dichromate in \chref{ch:dfblock}, Section~\ref{sec:dfblk-dichromate}).
+\end{itemize}
+
+Not every toxic substance in water is a heavy metal. Table~\ref{tab:envir-drinking-water} gives the limits for
+drinking water that NCERT quotes, the current Indian standard (IS 10500:2012; a figure in brackets is the limit
+allowed when no other source of water is available), and the reason for each.
+
+\begin{tablebox}{Standards for drinking water}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.44\textwidth}@{}}\toprule
+Substance & Limit (NCERT) & IS 10500:2012 & Why it matters\\\midrule
+Fluoride\index{fluoride!in drinking water} & about 1 ppm desirable; above 2 ppm harmful & 1.0 ppm (1.5 if no other source) & at about 1 ppm \(\mathrm{F^-}\) replaces \(\mathrm{OH^-}\) in tooth enamel, hydroxyapatite \(\mathrm{Ca_5(PO_4)_3OH}\), giving harder fluorapatite; above 2 ppm it causes brown mottling of teeth, and over 10 ppm it harms bones\\
+Lead & 50 ppb & 10 ppb & damages nerves, kidneys and red blood cells\\
+Nitrate & 50 ppm & 45 ppm & reduced to nitrite, which oxidises the iron(II) of haemoglobin to iron(III) (methaemoglobinaemia\index{methaemoglobinaemia}, ``blue baby'' syndrome)\\
+Sulphate & 500 ppm & 200 ppm (400 if no other source) & laxative effect at high levels\\
+Cadmium & 0.005 ppm & 0.003 ppm & kidney and bone damage\\
+Iron & 0.2 ppm & 0.3 ppm & taste, staining; not toxic\\
+Manganese & 0.05 ppm & 0.1 ppm (0.3 if no other source) & taste, staining\\
+Aluminium & 0.2 ppm & 0.03 ppm (0.2 if no other source) & suspected nervous effects\\
+Copper & 3.0 ppm & 0.05 ppm (1.5 if no other source) & liver damage at high levels\\
+Zinc & 5.0 ppm & 5 ppm (15 if no other source) & taste; not very toxic\\
+pH & 5.5--9.5 & 6.5--8.5 & corrosion of pipes (low pH) or scale and bitter taste (high pH)\\
+\bottomrule
+\end{tabular}
+\label{tab:envir-drinking-water}
+\end{tablebox}
+
+The standards for water are in mg per litre, which for dilute solutions is the same as ppm by mass, the definition of
+\chref{ch:basic}: a litre of water weighs a million milligrams.
+
+\begin{exbox}{Is this well water safe to drink?}\label{ex:envir-nitrate}
+Water from a well near a fertilised field has a nitrate concentration of \(1.0\times10^{-3}\ \mathrm{M}\). Compare it with
+the limit of 50 ppm.
+
+\emph{What we know.} \(M(\mathrm{NO_3^-}) = 14.01 + 3(16.00) = 62.01\ \mathrm{g\,mol^{-1}}\); for dilute water,
+\(1\ \mathrm{mg\,L^{-1}} = 1\ \mathrm{ppm}\).
+\emph{What we want.} Nitrate in ppm.
+\emph{Plan.} Molarity times molar mass gives grams per litre.
+
+\emph{Solve.} \(1.0\times10^{-3}\times62.01 = 0.062\ \mathrm{g\,L^{-1}} = 62\ \mathrm{mg\,L^{-1}} = 62\ \mathrm{ppm}\), above
+the limit of 50 ppm (and the Indian limit of 45 ppm).
+\emph{Check.} Limits are sometimes quoted as nitrate-nitrogen instead (the mass of N only): 62 ppm of nitrate is
+\(62\times14.01/62.01 = 14\ \mathrm{ppm}\) of N. Always check which is meant.
+\ans{62 ppm, above the limit}
+\end{exbox}
+
+\begin{misconception}
+``Biodegradable waste is harmless because nature breaks it down.'' Breaking it down uses dissolved oxygen. Sewage,
+food waste and dead algae are entirely biodegradable, and they are the main cause of rivers and lakes losing their
+oxygen and their fish. Biodegradable means it will not persist, not that it does no harm on the way.
+\end{misconception}
+
+Heavy metals and persistent pesticides reach water mostly from the land, which is the subject of the next part.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does warm water hold less oxygen than cold? (Henry's law constant of \(\mathrm{O_2}\) rises with
+temperature: 34.86 kbar at 293 K, 46.82 kbar at 303 K.)
+\item What do the subscript 5 and the temperature in \(\mathrm{BOD_5}\) at 293 K mean? (The oxygen consumed in 5 days
+at 293 K.)
+\item Why is COD normally larger than BOD for the same water? (Dichromate oxidises nearly all organic matter; bacteria digest
+only the biodegradable part, and only partly in 5 days.)
+\item One mole of dichromate is equivalent to how many moles of \(\mathrm{O_2}\)? (1.5: it accepts 6 electrons, oxygen
+4.)
+\item Why do mercury and cadmium bind to proteins? (They are soft, polarisable cations that form strong covalent bonds to
+the sulphur of thiol groups.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Soil Pollution and Industrial Waste}\label{sec:envir-part-soil}
+
+Soil is where much of what we discard comes to rest: fertilisers and pesticides spread on purpose, acid rain and
+dust from the air, heavy metals in sludge and mine waste, plastics and the residues of industry. It changes more
+slowly than air or water, so pollution in soil lasts, and it passes into crops, into groundwater and, through food
+chains, into us. This part looks first at pesticides, the clearest case of a chemical that does its job too well,
+and then at the waste of industry and of households.
+
+\subsection{Pesticides and biomagnification}\label{sec:envir-pesticides}
+
+Pesticides are substances that kill organisms we regard as pests: \textbf{insecticides}\index{insecticide} (insects),
+\textbf{herbicides}\index{herbicide} (weeds) and \textbf{fungicides}\index{fungicide} (fungi). Before the Second World War the insecticides in use were
+natural products such as nicotine. DDT\index{DDT} (\chref{ch:halo}) changed agriculture and public health: it was cheap,
+lasting, and killed the mosquitoes that carry malaria and the lice that carry typhus. Its virtue, persistence, turned
+out to be the problem. Insects that happened to resist DDT survived and multiplied, so ever larger doses were needed,
+and the DDT that was not doing its job accumulated in the soil, in water and in animals.
+
+Other organochlorine insecticides (aldrin, dieldrin) followed, with the same persistence. They were replaced by
+organophosphates and carbamates, which break down in days or weeks by hydrolysis of their ester groups, but which act
+on the nervous system and are far more toxic to people and animals at the time of use. Herbicides such as sodium
+chlorate, \(\mathrm{NaClO_3}\), and sodium arsenite, \(\mathrm{Na_3AsO_3}\), were once common; arsenic compounds are
+toxic to mammals and persist in soil. Many fungicides were organomercury compounds, whose mercury enters food chains as
+at Minamata.
+
+Why do some pesticides accumulate in living things? Three properties are needed, each from earlier chapters. The
+compound must be \emph{persistent}: DDT's aryl C--Cl bonds and its crowded \(\mathrm{CCl_3}\) group resist the hydrolysis
+and substitution that would break it down (\chref{ch:halo}); it changes only slowly, into the equally persistent DDE. It must be \emph{fat-soluble}: DDT is non-polar, so it dissolves in fat and not in water, and an
+organism cannot excrete it in urine. And it must be \emph{taken in faster than it is lost}: an animal eats many times
+its own mass of food in its life and keeps the DDT from all of it. The concentration in an organism then exceeds that
+in its surroundings (\textbf{bioaccumulation}\index{bioaccumulation}), and rises at each step up a food chain (\textbf{biomagnification}\index{biomagnification}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{envir_biomagnification}
+\figcaption{fig:envir-biomagnification}{Biomagnification of DDT along an estuarine food chain (rounded values typical of the classic studies of the 1960s; note the logarithmic scale). Each step multiplies the concentration, by between 4 and 800 here, so a fish-eating bird carries half a million times the concentration in the water.}
+\end{figure}
+
+\begin{exbox}{Reading a biomagnification chain}\label{ex:envir-biomagnification}
+In Figure~\ref{fig:envir-biomagnification} the DDT concentrations are: water 0.00005 ppm, plankton 0.04 ppm, small
+fish 0.5 ppm, large fish 2 ppm, fish-eating birds 25 ppm. Find the factor of concentration at each step and overall,
+and the average factor per step.
+
+\emph{What we know.} Five concentrations in ppm (by mass, of the organism or the water).
+\emph{What we want.} Four step factors, the overall factor, and the geometric mean factor.
+\emph{Plan.} Divide successive values; the overall factor is the product; the average factor per step is its fourth
+root, because factors multiply.
+
+\emph{Solve.} Steps: \(0.04/0.00005 = 800\); \(0.5/0.04 = 12.5\); \(2/0.5 = 4\); \(25/2 = 12.5\). Overall:
+\(25/0.00005 = 5\times10^{5}\) (\(= 800\times12.5\times4\times12.5\)). Mean per step: \((5\times10^5)^{1/4} = 27\).
+\emph{Check.} The largest jump is the first, from water to plankton, which take DDT from water directly into their fatty
+membranes; above that the gain comes from eating. Taking the arithmetic mean of the four factors (207) would be wrong,
+because the factors multiply, not add.
+\ans{800, 12.5, 4, 12.5; overall \(5\times10^5\); about 27 per step}
+\end{exbox}
+
+\begin{misconception}
+``A pesticide that is present in water at a harmless level cannot harm top predators.'' Biomagnification multiplies
+the concentration at every step of a food chain, by a factor of half a million in the example above. What matters for
+a persistent, fat-soluble compound is not its concentration in the water but its persistence and its fat-solubility.
+The thin, cracking eggshells of birds of prey in the 1960s were the warning.
+\end{misconception}
+
+\textbf{Fertilisers and soil.} Nitrogen and phosphorus fertilisers are essential to feed the world, but what crops do
+not take up washes into water (eutrophication, Section~\ref{sec:envir-eutrophication}) or, as nitrate, into
+groundwater (the limit of Table~\ref{tab:envir-drinking-water}). Over-irrigation in hot climates leaves salts behind as
+the water evaporates, and acid rain leaches calcium and magnesium and mobilises aluminium (Section~\ref{sec:envir-acid-rain}).
+
+\subsection{Industrial and domestic waste}\label{sec:envir-waste}
+
+Industry produces solid waste in vast amounts, and its fate depends on the class it belongs to.
+\textbf{Biodegradable} industrial waste comes from cotton mills, food processing, paper mills and textile factories;
+it is treated like sewage, by bacteria, at the cost of oxygen (high BOD). \textbf{Non-biodegradable} waste comes from
+thermal power stations (fly ash\index{fly ash}), iron and steel plants (blast-furnace slag and steel-making slag), the extraction of
+aluminium (red mud, the iron-rich residue of bauxite; \chref{ch:metallurgy}, Section~\ref{sec:metal-leaching}) and of copper and zinc, and from the
+manufacture of chemicals, drugs and dyes. Some of it is hazardous (toxic, flammable, corrosive or reactive), and modern
+electronic waste adds lead, mercury, cadmium and brominated flame retardants.
+
+The best use for much of it is as a raw material for something else. \textbf{Fly ash}, the fine mineral ash carried out
+of coal furnaces, is mostly silica and alumina and is used in cement, concrete and bricks; \textbf{slag} from iron
+making, a calcium aluminosilicate, is ground into cement; gypsum from the scrubbing of flue gases
+(Section~\ref{sec:envir-control-air}) is made into plasterboard. What cannot be reused must be made safe and stored.
+
+Domestic waste follows the same logic on a smaller scale. Kitchen and garden waste is biodegradable and can be
+composted, turned by aerobic bacteria and fungi into humus that returns nutrients to the soil; dumped in a landfill
+without air it decays anaerobically to methane, a greenhouse gas, and a liquid, the leachate, that can carry heavy
+metals into groundwater. Paper, glass, metals and many plastics can be recycled; the rest may be incinerated (with the
+energy recovered and the fumes cleaned) or landfilled. Segregating waste at home into these streams is what makes each
+route possible.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Which three properties make a pesticide biomagnify? (Persistence, fat-solubility, and intake faster than loss.)
+\item Why are organophosphate insecticides less persistent than DDT? (Their ester groups are hydrolysed in days or
+weeks.)
+\item Name one use each for fly ash and blast-furnace slag. (Cement, bricks or concrete; cement.)
+\item Why does a landfill produce methane while a compost heap does not? (The landfill excludes air, so decay is
+anaerobic; the compost is aerated, so decay is aerobic and gives carbon dioxide.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Strategies to Control Pollution}\label{sec:envir-part-control}
+
+Every pollutant so far has been traced to a reaction, and every strategy of control interrupts a reaction: it stops
+the pollutant forming, converts it into something harmless before release, or removes it from air or water. This part
+collects the main methods; the last part of the chapter asks the more radical question of how to design processes that
+make no pollutant in the first place.
+
+\subsection{Controlling air pollution}\label{sec:envir-control-air}
+
+\textbf{Cleaner fuels.} Removing sulphur from fuel stops \(\mathrm{SO_2}\) at the source; India's Bharat Stage VI
+standard (2020) limits the sulphur in petrol and diesel to 10 ppm by mass. Natural gas (methane) and LPG burn with
+almost no particles or sulphur, which is why compressed natural gas (CNG) replaced diesel in Delhi's buses.
+
+\textbf{Catalytic converters.}\index{catalytic converter} The exhaust of a petrol engine contains CO, unburnt hydrocarbons and NO. A
+\emph{three-way} converter, a ceramic honeycomb coated with platinum, palladium and rhodium, removes all three at once
+on the surface of the metals (heterogeneous catalysis, \chref{ch:surface}, Section~\ref{sec:surf-applications}):
+\[
+\mathrm{2CO(g) + O_2(g) \to 2CO_2(g)}, \qquad \mathrm{2NO(g) + 2CO(g) \to N_2(g) + 2CO_2(g)},
+\]
+\[
+\mathrm{2C_8H_{18}(g) + 25O_2(g) \to 16CO_2(g) + 18H_2O(g)}.
+\]
+Lead compounds poison the catalyst by adsorbing irreversibly on its surface, which is one reason leaded petrol had to
+go. The converter needs the engine to run at very nearly the exact air-to-fuel ratio of complete combustion, which an
+oxygen sensor and electronic fuel injection maintain.
+
+\begin{misconception}
+``A catalytic converter makes car exhaust harmless.'' It converts CO and hydrocarbons into carbon dioxide and water,
+and NO into nitrogen; it does nothing to reduce carbon dioxide, which it actually increases slightly. It removes the
+toxic and smog-forming gases, not the greenhouse gas.
+\end{misconception}
+
+\textbf{Removing particles.} In an \textbf{electrostatic precipitator}\index{electrostatic precipitator} the flue gas passes between wires held at a high
+negative voltage; the particles pick up charge and are attracted to earthed collecting plates, from which they are
+shaken off (the Cottrell precipitator of \chref{ch:surface}, Section~\ref{sec:surf-around-us}). It removes over 99\% of fly ash. Bag filters and cyclones
+are used for coarser dust.
+
+\textbf{Scrubbing sulphur dioxide.}\index{scrubbing} \(\mathrm{SO_2}\) is an acidic oxide, so a base removes it. In flue-gas
+desulphurisation, the gas is sprayed with a slurry of powdered limestone:
+\[
+\mathrm{CaCO_3(s) + SO_2(g) \to CaSO_3(s) + CO_2(g)}, \qquad \mathrm{2CaSO_3(s) + O_2(g) \to 2CaSO_4(s)},
+\]
+and the calcium sulphate crystallises with water as gypsum, \(\mathrm{CaSO_4\cdot2H_2O}\).
+
+\begin{exbox}{Scrubbing the sulphur from a power station}\label{ex:envir-scrubber}
+A power station burns 1000 tonnes of coal a day containing 2.0\% sulphur by mass. (a) What mass of \(\mathrm{SO_2}\)
+would it emit without control? (b) What mass of limestone (\(\mathrm{CaCO_3}\)) removes it all, and what mass of gypsum
+(\(\mathrm{CaSO_4\cdot2H_2O}\)) is made? (c) What mass of \(\mathrm{CO_2}\) does the scrubbing itself release?
+
+\emph{What we know.} Mass of S \(= 0.020\times1000 = 20\ \mathrm{t}\); one S gives one \(\mathrm{SO_2}\), which needs one
+\(\mathrm{CaCO_3}\) and gives one \(\mathrm{CaSO_4\cdot2H_2O}\) and one \(\mathrm{CO_2}\). Molar masses: S 32.06,
+\(\mathrm{SO_2}\) 64.06, \(\mathrm{CaCO_3}\) 100.09, \(\mathrm{CaSO_4\cdot2H_2O}\) 172.17, \(\mathrm{CO_2}\) 44.01
+\(\mathrm{g\,mol^{-1}}\).
+\emph{What we want.} Four masses.
+\emph{Plan.} Moles of S, then multiply by each molar mass (tonnes stay tonnes if we use Mmol: \(1\ \mathrm{t} =
+10^6\ \mathrm{g}\)).
+
+\emph{Solve.} \(n(\mathrm{S}) = 20\times10^6/32.06 = 6.24\times10^5\ \mathrm{mol}\). (a) \(\mathrm{SO_2}\):
+\(6.24\times10^5\times64.06 = 4.00\times10^7\ \mathrm{g} = 40.0\ \mathrm{t}\). (b) \(\mathrm{CaCO_3}\): \(62.4\ \mathrm{t}\);
+gypsum: \(107\ \mathrm{t}\). (c) \(\mathrm{CO_2}\): \(27.5\ \mathrm{t}\).
+\emph{Check.} Burning sulphur doubles its mass (32 to 64), as the formula says. The scrubber turns 40 t of a toxic gas into
+107 t of a useful solid, but releases 27.5 t of carbon dioxide, small beside the roughly 2600 t a day from burning the
+coal's carbon (assuming 70\% carbon). Every control method has such side costs, which green chemistry tries to avoid.
+\ans{(a) 40.0 t; (b) 62.4 t limestone, 107 t gypsum; (c) 27.5 t}
+\end{exbox}
+
+\textbf{Protecting the ozone layer and the climate.} For pollutants that spread over the whole planet, only international
+agreement works: the Montreal Protocol (CFCs and halons), its Kigali Amendment (HFCs), and the Paris Agreement (2015) on
+greenhouse gases.
+
+\subsection{Treating water and managing waste}\label{sec:envir-control-water}
+
+\textbf{Sewage treatment}\index{sewage treatment} removes the BOD before the water is returned to a river, in up to three stages.
+\begin{itemize}[itemsep=1pt]
+\item \emph{Primary} (physical): screens remove large objects, and in settling tanks grit and suspended solids sink as
+sludge. About a third of the BOD goes with them.
+\item \emph{Secondary} (biological): the water is aerated with a culture of aerobic bacteria (activated sludge) that
+oxidise the dissolved organic matter to carbon dioxide and water, a controlled version of what would otherwise happen
+in the river. Together the first two stages remove about 90\% of the BOD. The sludge can be digested anaerobically to
+give methane (biogas) as fuel.
+\item \emph{Tertiary} (chemical): phosphate is precipitated with \(\mathrm{Ca^{2+}}\), \(\mathrm{Al^{3+}}\) or
+\(\mathrm{Fe^{3+}}\) and the water is disinfected with chlorine, ozone or ultraviolet light. For example,
+\[\mathrm{Al^{3+}(aq) + PO_4^{3-}(aq) \to AlPO_4(s)}.\]
+\end{itemize}
+
+\textbf{Industrial effluents} need chemistry suited to the pollutant, usually the solubility equilibria of
+\chref{ch:equilibrium}: heavy-metal ions are precipitated as hydroxides by raising the pH, or as their very insoluble
+sulphides. Chromium(VI) is first reduced, for example by iron(II), and then precipitated as chromium(III) hydroxide:
+\[
+\mathrm{Cr_2O_7^{2-}(aq) + 6Fe^{2+}(aq) + 14H^+(aq) \to 2Cr^{3+}(aq) + 6Fe^{3+}(aq) + 7H_2O(l)},\]
+\[\mathrm{Cr^{3+}(aq) + 3OH^-(aq) \to Cr(OH)_3(s)}.
+\]
+
+\textbf{Waste management}\index{waste management} follows a hierarchy: first reduce the waste made, then reuse, then recycle, then recover energy
+by incineration, and only last dispose of what remains in a lined, monitored landfill. The higher a method stands, the
+less material and energy it wastes. The top of the hierarchy, making less waste in the first place, is the idea of
+green chemistry.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Write the reaction by which a catalytic converter removes NO. (\(\mathrm{2NO + 2CO \to N_2 + 2CO_2}\).)
+\item Why is limestone used to scrub \(\mathrm{SO_2}\)? (\(\mathrm{SO_2}\) is an acidic oxide and carbonate is a cheap
+base; the product, gypsum, is useful.)
+\item What does the secondary stage of sewage treatment remove, and how? (Dissolved organic matter (BOD), oxidised by
+aerobic bacteria.)
+\item Why must chromium(VI) be reduced before it can be precipitated? (Chromate and dichromate salts are soluble;
+chromium(III) forms the insoluble hydroxide.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Green Chemistry}\label{sec:envir-part-green}
+
+Every strategy of the last part deals with a pollutant after it has been made, and each has a cost: the scrubber needs
+limestone and releases carbon dioxide, the sewage works needs energy, the landfill needs land. A chemist designing a
+process can ask a better question: can the product be made without making the pollutant at all? \textbf{Green
+chemistry}\index{green chemistry} is the design of chemical products and processes that reduce or eliminate the use and generation of
+hazardous substances. Its first principle is that it is better to prevent waste than to treat or clean it up after it
+is formed.
+
+\subsection{The principles of green chemistry}\label{sec:envir-principles}
+
+In 1998 Paul Anastas and John Warner set out twelve principles\index{green chemistry!principles}, collected in Table~\ref{tab:envir-principles}. They are
+not laws of nature but a checklist, and each one corresponds to something earlier in the book: stoichiometry (atom
+economy), thermodynamics and kinetics (energy, catalysis), the chemistry of solvents, and the structural features that
+make a molecule persist or degrade.
+
+\begin{tablebox}{The twelve principles of green chemistry}
+\centering\small
+\begin{tabular}{@{}r>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.62\textwidth}@{}}\toprule
+ & Principle & What it means, with an example\\\midrule
+1 & Prevention & prevent waste rather than treat it\\
+2 & Atom economy & design syntheses so that as many reactant atoms as possible end up in the product (Section~\ref{sec:envir-atom-economy})\\
+3 & Less hazardous syntheses & use and make substances of little toxicity\\
+4 & Safer products & design products that do their job with the least toxicity\\
+5 & Safer solvents and auxiliaries & avoid solvents where possible, or use water or supercritical\index{supercritical carbon dioxide} \(\mathrm{CO_2}\) instead of chlorinated solvents\\
+6 & Energy efficiency & run reactions at room temperature and pressure where possible\\
+7 & Renewable feedstocks & use raw materials from plants rather than petroleum (polylactic acid from maize starch, \chref{ch:polymers})\\
+8 & Fewer derivatives & avoid protecting groups and other temporary changes, which add steps and waste\\
+9 & Catalysis & catalytic reagents, used in small amounts and regenerated, are better than stoichiometric ones\\
+10 & Design for degradation & products should break down into harmless substances after use (biodegradable polymers and detergents)\\
+11 & Real-time analysis & monitor a process as it runs to stop hazardous by-products forming\\
+12 & Inherently safer chemistry & choose substances and conditions that minimise the risk of explosions, fires and leaks\\
+\bottomrule
+\end{tabular}
+\label{tab:envir-principles}
+\end{tablebox}
+
+The twelfth principle has a terrible history in India. In December 1984 a tank of methyl isocyanate, an intermediate
+stored in bulk at a pesticide factory in Bhopal, leaked; the gas killed thousands of people and injured hundreds of
+thousands. Routes to the same pesticide exist that never store methyl isocyanate at all.
+
+\subsection{Atom economy}\label{sec:envir-atom-economy}
+
+The percentage yield of \chref{ch:basic} (Section~\ref{sec:basic-limiting-reactant-yield}) measures how much of the
+expected product is obtained. It says nothing about what else is made. A reaction can give a 100\% yield of its product
+and still turn most of the mass of its reactants into by-products, which must then be disposed of. Barry Trost proposed a
+second measure\index{atom economy} in 1991.
+
+\begin{keybox}{Atom economy}
+For a reaction written with all its reactants and its desired product,
+\[
+\text{atom economy} = \frac{\text{molar mass of the desired product}}{\text{sum of the molar masses of all the reactants}}
+\times 100\%,
+\]
+each molar mass multiplied by its coefficient in the balanced equation.
+\end{keybox}
+
+\inwords{Atom economy asks what fraction of the atoms you bought end up in what you wanted. The rest, however high the
+yield, become waste.}
+
+Because mass is conserved, the denominator is also the total mass of all the products; the atom economy is therefore the
+mass fraction of the products that is wanted. It follows at once that the type of reaction sets the atom economy:
+\begin{itemize}[itemsep=1pt]
+\item \textbf{addition}\index{atom economy!of reaction types} and \textbf{rearrangement} reactions put every atom into one product: 100\% (the hydrogenation of an
+alkene; the Haber synthesis of ammonia);
+\item \textbf{substitution} reactions always make a by-product, the group displaced:
+\[\mathrm{CH_4 + Cl_2 \to CH_3Cl + HCl}, \qquad \text{atom economy} = \frac{50.49}{16.04 + 70.90} = 58.1\%;\]
+\item \textbf{elimination} reactions waste the eliminated molecule and any reagent that removes it:
+\[\mathrm{C_2H_5Br + KOH \to C_2H_4 + KBr + H_2O}, \qquad \text{atom economy} = \frac{28.05}{108.96 + 56.11} = 17.0\%.\]
+\end{itemize}
+
+\begin{exbox}{Two routes to epoxyethane}\label{ex:envir-ae-epoxyethane}
+Epoxyethane (ethylene oxide, \(\mathrm{C_2H_4O}\)) was once made by the chlorohydrin route, overall
+\(\mathrm{C_2H_4 + Cl_2 + Ca(OH)_2 \to C_2H_4O + CaCl_2 + H_2O}\), and is now made by direct oxidation over a silver
+catalyst, \(\mathrm{2C_2H_4 + O_2 \to 2C_2H_4O}\). Compare the atom economies.
+
+\emph{What we know.} Molar masses: \(\mathrm{C_2H_4}\) 28.05, \(\mathrm{Cl_2}\) 70.90, \(\mathrm{Ca(OH)_2}\) 74.09,
+\(\mathrm{O_2}\) 32.00, \(\mathrm{C_2H_4O}\) 44.05 \(\mathrm{g\,mol^{-1}}\).
+\emph{What we want.} Two atom economies.
+\emph{Plan.} Desired product over the sum of the reactants, with coefficients.
+
+\emph{Solve.} Chlorohydrin: \(44.05/(28.05 + 70.90 + 74.09) = 44.05/173.04 = 25.5\%\). Direct:
+\(2(44.05)/[2(28.05) + 32.00] = 88.10/88.10 = 100\%\).
+\emph{Check.} The direct route is an addition of oxygen, so 100\% is expected. The old route turned three-quarters of the
+mass of its reactants into calcium chloride and water: for every tonne of epoxyethane, about 2.5 t of calcium chloride.
+It also used chlorine, which the direct route avoids altogether (principles 2, 3 and 9).
+\ans{25.5\% against 100\%}
+\end{exbox}
+
+\begin{exbox}{Ibuprofen: three steps instead of six}\label{ex:envir-ae-ibuprofen}
+The painkiller ibuprofen, \(\mathrm{C_{13}H_{18}O_2}\) (\(M = 206.27\)), was first made (the Boots process, 1960s) in six
+steps whose reactants together have a molar mass of \(515.0\ \mathrm{g\,mol^{-1}}\) per mole of ibuprofen. The BHC process
+(1992) makes it in three catalytic steps from 2-methylpropylbenzene (\(\mathrm{C_{10}H_{14}}\), 134.21), ethanoic
+anhydride (\(\mathrm{C_4H_6O_3}\), 102.09; its ethanoic acid by-product is recovered), hydrogen (2.016) and carbon monoxide
+(28.01). Compare the atom economies.
+
+\emph{What we know.} The molar masses above; one mole of each reactant per mole of ibuprofen in the BHC process.
+\emph{What we want.} Two atom economies.
+\emph{Plan.} \(206.27\) over the sum of the reactants in each case.
+
+\emph{Solve.} Boots: \(206.27/515.0 = 40.1\%\). BHC: sum \(= 134.21 + 102.09 + 2.016 + 28.01 = 266.33\); atom economy
+\(= 206.27/266.33 = 77.4\%\) (and essentially 100\% if the ethanoic acid by-product, which is recovered and sold, is counted as a product).
+\emph{Check.} The BHC route halves the number of steps, uses catalysts (hydrogen fluoride, which is recovered, Raney
+nickel and palladium) in place of stoichiometric reagents, and cut the waste by millions of kilograms a year. Where the
+\(\mathrm{C_{13}}\) skeleton comes from: 10 carbons from the arene, 2 from the anhydride, 1 from CO, which the
+reactants supply exactly.
+\ans{Boots 40.1\%; BHC 77.4\%}
+\end{exbox}
+
+\begin{exbox}{Yield and atom economy together}\label{ex:envir-ae-yield}
+Ethyl ethanoate is made by \(\mathrm{CH_3COOH + C_2H_5OH \rightleftharpoons CH_3COOC_2H_5 + H_2O}\). With equal amounts of
+acid and alcohol, equilibrium gives a 67\% yield. Find (a) the atom economy, (b) the fraction of the mass of the starting
+materials that ends up as ester, and (c) the mass of waste per kilogram of ester (no solvents counted).
+
+\emph{What we know.} Molar masses: ethanoic acid 60.05, ethanol 46.07, ethyl ethanoate 88.10 \(\mathrm{g\,mol^{-1}}\).
+\emph{What we want.} Atom economy; overall mass efficiency; waste per kg of product.
+\emph{Plan.} Atom economy from the equation; multiply by the yield; then compare the mass of ester obtained with the
+mass of everything else that is left.
+
+\emph{Solve.} (a) \(88.10/(60.05 + 46.07) = 88.10/106.12 = 83.0\%\). (b) \(0.830\times0.67 = 0.556\), so 55.6\% of the
+starting mass becomes ester. (c) Per mole of acid: ester \(0.67\times88.10 = 59.0\ \mathrm{g}\); everything else (water,
+unreacted acid and alcohol) \(106.12 - 59.0 = 47.1\ \mathrm{g}\); waste per kilogram of ester
+\(= 47.1/59.0 = 0.80\ \mathrm{kg}\).
+\emph{Check.} Atom economy and yield are independent: a high atom economy is wasted by a low yield, and a perfect yield
+cannot rescue a poor atom economy. The unreacted acid and alcohol can be recovered and recycled, which raises (b) towards
+the atom economy, the ceiling. The ratio in (c), waste per mass of product, is called the \textbf{E-factor}\index{E-factor}.
+\ans{(a) 83.0\%; (b) 55.6\%; (c) about 0.80 kg}
+\end{exbox}
+
+\begin{misconception}
+``A reaction with a 100\% yield is green.'' Yield counts only the product. The elimination
+\(\mathrm{C_2H_5Br + KOH \to C_2H_4 + KBr + H_2O}\) could run in 100\% yield and still turn 83\% of its reactants' mass into
+potassium bromide and water. Atom economy, yield and the hazards of what is used are three separate questions.
+\end{misconception}
+
+\textbf{Limits of atom economy.} Atom economy is calculated from the equation, so it ignores the yield, the solvents and
+the reagents used in work-up (which often outweigh the reactants), the energy needed, and the toxicity of what is used
+and made. A reaction with 100\% atom economy can still be hazardous. The E-factor, the mass of all waste per mass of
+product, measured on the real process, captures more: it is below 0.1 in oil refining, about 1--5 for bulk chemicals
+made in huge, efficient plants, and often 25--100 for medicines made in many steps.
+
+\subsection{Green chemistry in practice}\label{sec:envir-green-practice}
+
+\begin{itemize}[itemsep=1pt]
+\item \textbf{Dry cleaning.}\index{dry cleaning} The solvent long used was tetrachloroethene, \(\mathrm{Cl_2C{=}CCl_2}\), a suspected carcinogen
+that contaminates groundwater. It is being replaced by liquid carbon dioxide with a suitable detergent; carbon dioxide is
+non-toxic and is recovered and reused (principle 5). Supercritical carbon dioxide (above 304 K and 74 bar) also extracts
+caffeine from coffee in place of chlorinated solvents.
+\item \textbf{Bleaching paper.}\index{bleaching!of paper} Chlorine bleaches wood pulp but forms toxic chlorinated organic by-products. Hydrogen
+peroxide with a catalyst bleaches as well, and its only by-product is water (principles 3 and 9).
+\item \textbf{Ethanal from ethene.}\index{ethanal!green synthesis} Ethene is oxidised directly by oxygen in water, with palladium(II) and copper(II) chloride
+as catalysts, to ethanal in about 90\% yield:
+\(\mathrm{2CH_2{=}CH_2 + O_2 \to 2CH_3CHO}\), an addition with 100\% atom economy (principles 2, 5 and 9).
+\item \textbf{Catalysis everywhere.} The catalytic converter, the zeolite catalysts of petroleum refining
+(\chref{ch:pblock-bc}, Section~\ref{sec:pbc-zeolites}) and the enzymes of the food industry all replace reagents that would be consumed and discarded.
+\end{itemize}
+
+Green chemistry has limits of its own: a renewable feedstock may compete with food for land, and a degradable product may
+not last long enough to be useful. Its value is as a way of asking questions at the design stage, when the answers cost
+least.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item What is the atom economy of any addition reaction? (100\%.)
+\item Calculate the atom economy of \(\mathrm{CH_4 + Cl_2 \to CH_3Cl + HCl}\). (\(50.49/86.94 = 58.1\%\).)
+\item A reaction has an atom economy of 50\% and a yield of 90\%. What fraction of the reactants' mass becomes product?
+(45\%.)
+\item Why is liquid \(\mathrm{CO_2}\) a greener dry-cleaning solvent than tetrachloroethene? (It is non-toxic, not
+persistent, and recovered and reused.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Summary}\label{sec:envir-summary}
+
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Pollutants and the atmosphere:} a pollutant is a substance in the wrong place at a harmful concentration;
+primary pollutants are emitted, secondary ones form in the air. The troposphere (0--11 km) cools with height and mixes;
+the stratosphere warms with height because ozone absorbs ultraviolet, and does not mix. For gases, ppm is by volume
+(amount); at 298 K and 1 bar, mass concentration \(= x\times M\times(1000/24.78)\ \mathrm{g\,m^{-3}}\).
+\item \textbf{Oxides:} \(\mathrm{SO_2}\) from sulphur in coal and from roasting ores, oxidised in air (catalysed by particles,
+or by \(\mathrm{O_3}\) and \(\mathrm{H_2O_2}\)) to \(\mathrm{SO_3}\); NO from \(\mathrm{N_2 + O_2}\) only at high
+temperature, because the reaction is endothermic (\(K \approx 4\times10^{-31}\) at 298 K, \(4\times10^{-4}\) at 2000 K);
+CO binds haemoglobin about 300 times more strongly than \(\mathrm{O_2}\); \(\mathrm{CO_2}\) harms by its amount (280 to
+over 420 ppm).
+\item \textbf{Acid rain:} clean rain is pH 5.6 (dissolved \(\mathrm{CO_2}\), Henry's law and \(K_{a1}\) of carbonic acid);
+acid rain is below 5.6, from \(\mathrm{2SO_2 + O_2 + 2H_2O \to 2H_2SO_4}\) and \(\mathrm{4NO_2 + O_2 + 2H_2O \to 4HNO_3}\).
+It dissolves marble, corrodes metals, leaches soil nutrients and releases toxic \(\mathrm{Al^{3+}}\).
+\item \textbf{Smog:} classical smog (smoke, fog, \(\mathrm{SO_2}\)) is reducing and needs no light; photochemical smog is
+oxidising: \(\mathrm{NO_2} \xrightarrow{h\nu} \mathrm{NO + O}\), \(\mathrm{O + O_2 \to O_3}\), and hydrocarbons let ozone
+accumulate by oxidising NO without using ozone; products include \(\mathrm{O_3}\), PAN, methanal and propenal.
+\item \textbf{Greenhouse effect:} sunlight (peak about 500 nm) passes through the air; the Earth's infrared (peak about
+\(10\ \mu\mathrm{m}\)) is absorbed by gases whose vibrations change their dipole moment (\(\mathrm{H_2O}\), \(\mathrm{CO_2}\),
+\(\mathrm{CH_4}\), \(\mathrm{N_2O}\), CFCs, \(\mathrm{O_3}\)), not by \(\mathrm{N_2}\), \(\mathrm{O_2}\) or Ar. The natural
+effect warms the surface from 255 K to 288 K; the enhanced effect is global warming.
+\item \textbf{Stratospheric ozone:} made by \(\mathrm{O_2} \xrightarrow{h\nu} \mathrm{2O}\) (\(\lambda < 240\) nm) and
+\(\mathrm{O + O_2 \to O_3}\); destroyed catalytically by chlorine from CFCs: \(\mathrm{Cl^{\bullet} + O_3 \to ClO^{\bullet} + O_2}\),
+\(\mathrm{ClO^{\bullet} + O \to Cl^{\bullet} + O_2}\). The Antarctic hole forms in spring because polar stratospheric
+clouds release \(\mathrm{Cl_2}\) and HOCl from the reservoirs \(\mathrm{ClONO_2}\) and HCl in winter, and sunlight splits them.
+\item \textbf{Oxygen demand of water:} saturated water holds only about \(10\ \mathrm{mg\,L^{-1}}\) of \(\mathrm{O_2}\), less
+when warm. \(\mathrm{BOD_5}\) (oxygen used by bacteria in 5 days at 293 K) \(= (D_1 - D_2)/P\); clean water below
+\(5\ \mathrm{mg\,L^{-1}}\). \(\mathrm{BOD}_t = L_0(1 - e^{-kt})\). COD by acidified dichromate: 1 mol
+\(\mathrm{Cr_2O_7^{2-}}\) \(\equiv\) 1.5 mol \(\mathrm{O_2}\); \(\mathrm{COD} = 8000\,c(B-S)/V\); COD is normally larger than BOD.
+\item \textbf{Other water pollutants:} pathogens (tested via coliforms); nitrate and phosphate cause eutrophication; soft
+heavy-metal ions (\(\mathrm{Hg^{2+}}\), \(\mathrm{Cd^{2+}}\), \(\mathrm{Pb^{2+}}\)) bind to thiol groups, as their sulphide
+ores show; fluoride helps teeth at 1 ppm and mottles them above 2 ppm; nitrate above 50 ppm causes methaemoglobinaemia.
+\item \textbf{Soil and waste:} persistent, fat-soluble pesticides such as DDT biomagnify up food chains (factors multiply);
+industrial waste is biodegradable (high BOD) or not (fly ash, slag, red mud, often reusable in cement and bricks).
+\item \textbf{Control and green chemistry:} catalytic converters, electrostatic precipitators, limestone scrubbing, sewage
+treatment, precipitation of metals, and international protocols; green chemistry prevents waste by design.
+Atom economy \(=\) mass of desired product \(/\) mass of all reactants \(\times100\%\): 100\% for additions, less for
+substitutions and eliminations; it is independent of yield.
+\end{itemize}
+
+\smallskip\noindent\textbf{What to carry forward.} This chapter used the whole book: the mole and percentage yield of
+\chref{ch:basic} became emission budgets and atom economy; photon energies from \chref{ch:atom} explained where ozone
+forms and why smog needs sunlight; dipole moments from \chref{ch:bonding} decided which gases warm the planet; the
+\(\Delta G^\circ = -RT\ln K\) of \chref{ch:thermo} and \chref{ch:equilibrium} explained nitric oxide from engines and the
+pH of rain; the dichromate titrations of \chref{ch:redox} measured chemical oxygen demand; first-order kinetics
+(\chref{ch:kinetics}) shaped the BOD curve; radical chains (\chref{ch:hydrocarbons}, \chref{ch:halo}) destroyed ozone;
+and catalysis (\chref{ch:surface}) cleaned exhausts. The same habit of asking which reaction, where, how fast and how much
+is the one to take into any environmental question, and into any chemistry yet to be learned.
+
+\section{Problem Types}\label{sec:envir-problem-types}
+
+\begin{archetype}{The pH of rain and acid rain}\label{arch:envir-1}
+\tell A pH of rain is given or asked, or two samples are compared, or the acid content of rain is to be found.
+\method Clean rain is pH 5.6 (carbonic acid from dissolved \(\mathrm{CO_2}\)); acid rain is below 5.6. Convert with
+\([\mathrm{H^+}] = 10^{-\mathrm{pH}}\); a difference of \(\Delta\) pH units is a factor of \(10^{\Delta}\). Strong acids
+ionise fully: \(\mathrm{H_2SO_4}\) gives \(2\mathrm{H^+}\), \(\mathrm{HNO_3}\) one.
+\trap Taking pH 7 as the boundary of acid rain, or treating the pH difference as a ratio instead of a power of ten.
+
+\prob{JEE Main}\label{prob:envir-1-1} Which of these rain samples is acid rain? (a) pH 6.2 (b) pH 5.8 (c) pH 5.6
+(d) pH 4.8
+\sol (d): only rain below pH 5.6, the value set by dissolved carbon dioxide, counts as acid rain.
+
+\prob{JEE Main}\label{prob:envir-1-2} How many times greater is \([\mathrm{H^+}]\) in rain of pH 4.6 than in clean rain
+of pH 5.6?
+\sol \(10^{5.6-4.6} = 10\) times.
+
+\prob{JEE Advanced}\label{prob:envir-1-3} A rain sample contains \(2.0\times10^{-5}\ \mathrm{M}\) \(\mathrm{H_2SO_4}\) and
+\(1.0\times10^{-5}\ \mathrm{M}\) \(\mathrm{HNO_3}\), both fully ionised. Ignoring carbonic acid, find its pH.
+\sol \([\mathrm{H^+}] = 2(2.0\times10^{-5}) + 1.0\times10^{-5} = 5.0\times10^{-5}\ \mathrm{M}\); pH \(= 4.30\). (Carbonic
+acid is suppressed by the common ion and adds almost nothing at this acidity.)
+\end{archetype}
+
+\begin{archetype}{Reactions of smog and of the oxides in air}\label{arch:envir-2}
+\tell The question names a kind of smog, a pollutant or an oxide and asks for its reactions, character or products.
+\method Classical smog: smoke, fog and \(\mathrm{SO_2}\); reducing; no light needed. Photochemical smog: NO and
+hydrocarbons from traffic plus sunlight; \(\mathrm{NO_2} \xrightarrow{h\nu} \mathrm{NO + O}\), \(\mathrm{O + O_2 \to O_3}\),
+\(\mathrm{NO + O_3 \to NO_2 + O_2}\); hydrocarbons let \(\mathrm{O_3}\) build up and give PAN, methanal, propenal;
+oxidising. NO forms only at high temperature (endothermic).
+\trap Listing \(\mathrm{SO_2}\) as a component of photochemical smog, or calling classical smog oxidising.
+
+\prob{JEE Main}\label{prob:envir-2-1} Which is \emph{not} a typical component of photochemical smog? (a) \(\mathrm{O_3}\)
+(b) PAN (c) \(\mathrm{SO_2}\) (d) propenal (acrolein)
+\sol (c): sulphur dioxide is the pollutant of classical smog from coal; photochemical smog comes from NO and hydrocarbons.
+
+\prob{JEE Main}\label{prob:envir-2-2} Classical smog is (a) oxidising (b) reducing (c) formed only in bright sunlight
+(d) rich in ozone
+\sol (b): it contains \(\mathrm{SO_2}\) (sulphur in the \(+4\) state) and carbon from smoke, both reducing; it forms in
+cool, foggy weather.
+
+\prob{JEE Advanced}\label{prob:envir-2-3} Which statements are correct? (a) Photolysis of \(\mathrm{NO_2}\) gives oxygen
+atoms. (b) \(\mathrm{NO + O_3 \to NO_2 + O_2}\) removes ozone. (c) Without hydrocarbons, the \(\mathrm{NO_2}\)/NO/\(\mathrm{O_3}\)
+cycle makes no net ozone. (d) Nitric oxide forms in engines because \(\mathrm{N_2 + O_2 \rightleftharpoons 2NO}\) is
+exothermic.
+\sol (a), (b) and (c). (d) is wrong: the reaction is endothermic (\(+180.6\ \mathrm{kJ\,mol^{-1}}\)), so its \(K\) rises
+from about \(10^{-31}\) at 298 K to about \(4\times10^{-4}\) at 2000 K; that is why it needs the engine's heat.
+\end{archetype}
+
+\begin{archetype}{Greenhouse gases and infrared absorption}\label{arch:envir-3}
+\tell The question asks which gases are greenhouse gases, which vibrations absorb infrared, or why the Earth emits
+infrared.
+\method A vibration absorbs infrared only if it changes the dipole moment. Homonuclear diatomics (\(\mathrm{N_2}\),
+\(\mathrm{O_2}\), \(\mathrm{Cl_2}\)) and atoms (Ar) cannot; all heteronuclear and polyatomic molecules have at least one
+active vibration, even if non-polar at rest (\(\mathrm{CO_2}\), \(\mathrm{CH_4}\)). For emission, Wien's law
+\(\lambda_\mathrm{max}T = 2.898\times10^{-3}\ \mathrm{m\,K}\).
+\trap Judging by the dipole moment at rest, and so calling \(\mathrm{CO_2}\) or \(\mathrm{CH_4}\) infrared inactive.
+
+\prob{JEE Main}\label{prob:envir-3-1} Which is not a greenhouse gas? (a) \(\mathrm{CH_4}\) (b) \(\mathrm{N_2O}\)
+(c) \(\mathrm{N_2}\) (d) \(\mathrm{CO_2}\)
+\sol (c): \(\mathrm{N_2}\) has only one vibration, which never changes its (zero) dipole moment, so it cannot absorb
+infrared.
+
+\prob{JEE Main}\label{prob:envir-3-2} Which vibration of \(\mathrm{CO_2}\) does not absorb infrared? (a) asymmetric
+stretch (b) symmetric stretch (c) bend (d) all absorb
+\sol (b): in the symmetric stretch the two bond dipoles stay equal and opposite, so the dipole moment stays zero.
+
+\prob{JEE Advanced}\label{prob:envir-3-3} The surface of a planet is at 220 K. At what wavelength does it emit most
+strongly, and would \(\mathrm{CO_2}\) (bending absorption at \(15\ \mu\mathrm{m}\)) be an effective greenhouse gas there?
+\sol \(\lambda_\mathrm{max} = 2.898\times10^{-3}/220 = 1.32\times10^{-5}\ \mathrm{m} = 13.2\ \mu\mathrm{m}\). The
+\(15\ \mu\mathrm{m}\) band lies close to this peak, so yes, \(\mathrm{CO_2}\) would absorb strongly.
+\end{archetype}
+
+\begin{archetype}{Ozone formation and depletion}\label{arch:envir-4}
+\tell The question asks for the steps of ozone formation or destruction, the role of chlorine, a threshold wavelength or
+the amount of ozone a quantity of CFC destroys.
+\method Formation: \(\mathrm{O_2} \xrightarrow{h\nu} \mathrm{2O}\), \(\mathrm{O + O_2 \to O_3}\). Destruction:
+\(\mathrm{Cl^{\bullet} + O_3 \to ClO^{\bullet} + O_2}\), \(\mathrm{ClO^{\bullet} + O \to Cl^{\bullet} + O_2}\); net
+\(\mathrm{O_3 + O \to 2O_2}\); Cl is a catalyst. For wavelengths, \(\lambda = N_Ahc/E_\mathrm{m}\). For amounts, moles of
+Cl atoms times the chain length.
+\trap Counting one ozone molecule per chlorine atom, or forgetting that each CFC molecule may carry several Cl atoms.
+
+\prob{JEE Main}\label{prob:envir-4-1} Add \(\mathrm{Cl^{\bullet} + O_3 \to ClO^{\bullet} + O_2}\) and
+\(\mathrm{ClO^{\bullet} + O \to Cl^{\bullet} + O_2}\). What is the net reaction, and what is the role of chlorine?
+\sol \(\mathrm{O_3 + O \to 2O_2}\); chlorine is consumed in the first step and regenerated in the second, so it is a
+catalyst.
+
+\prob{JEE Main}\label{prob:envir-4-2} The C--Cl bond enthalpy is \(351\ \mathrm{kJ\,mol^{-1}}\). Find the longest
+wavelength of light with enough energy to break it.
+\sol \(\lambda = (6.022\times10^{23})(6.626\times10^{-34})(3.0\times10^{8})/351\,000 = 3.41\times10^{-7}\ \mathrm{m} =
+341\ \mathrm{nm}\). (CFCs nevertheless absorb only below about 220 nm, so they are split only in the stratosphere.)
+
+\prob{JEE Advanced}\label{prob:envir-4-3} \(500\ \mathrm{g}\) of \(\mathrm{CFCl_3}\) (freon-11) reaches the
+stratosphere and all its chlorine is released. If each Cl atom destroys \(1.0\times10^{4}\) ozone molecules, what mass
+of ozone is destroyed?
+\sol \(M = 12.01 + 19.00 + 3(35.45) = 137.4\ \mathrm{g\,mol^{-1}}\); \(n = 500/137.4 = 3.64\ \mathrm{mol}\); Cl \(=
+10.9\ \mathrm{mol}\); ozone \(= 1.09\times10^{5}\ \mathrm{mol}\), mass \(= 1.09\times10^5\times48.00 = 5.2\times10^{6}\
+\mathrm{g} = 5.2\ \mathrm{t}\).
+\end{archetype}
+
+\begin{archetype}{Concentrations and emissions of gaseous pollutants}\label{arch:envir-5}
+\tell A concentration in ppm is to be turned into a mass per cubic metre, or the mass of a pollutant formed by burning a
+fuel, or the reagent needed to remove it.
+\method ppm in air is by amount: moles of air per \(\mathrm{m^3} = 1000\,p/RT\) (40.4 mol at 298 K, 1 bar); multiply by
+\(x\) and \(M\). For emissions, follow one element through the balanced equations (one S gives one \(\mathrm{SO_2}\) needing
+one \(\mathrm{CaCO_3}\); each C gives one \(\mathrm{CO_2}\)).
+\trap Treating ppm in air as by mass, or forgetting that the oxide is heavier than the element (S 32 gives
+\(\mathrm{SO_2}\) 64).
+
+\prob{JEE Main}\label{prob:envir-5-1} Express 9.0 ppm of CO at 298 K and 1 bar in \(\mathrm{mg\,m^{-3}}\).
+\sol \(9.0\times10^{-6}\times(1000/24.78)\ \mathrm{mol} = 3.63\times10^{-4}\ \mathrm{mol}\); \(\times28.01 =
+1.02\times10^{-2}\ \mathrm{g} = 10.2\ \mathrm{mg\,m^{-3}}\).
+
+\prob{JEE Main}\label{prob:envir-5-2} What mass of \(\mathrm{CO_2}\) forms when 1.00 kg of methane burns completely?
+\sol \(\mathrm{CH_4 + 2O_2 \to CO_2 + 2H_2O}\); \(n = 1000/16.04 = 62.3\ \mathrm{mol}\); mass \(= 62.3\times44.01 =
+2.74\ \mathrm{kg}\).
+
+\prob{JEE Advanced}\label{prob:envir-5-3} A plant burns 500 t of coal a day containing 1.5\% S. Find the daily mass of
+\(\mathrm{SO_2}\) formed and of \(\mathrm{CaCO_3}\) needed to scrub it.
+\sol S \(= 7.5\ \mathrm{t}\), \(n = 7.5\times10^6/32.06 = 2.34\times10^5\ \mathrm{mol}\); \(\mathrm{SO_2} = 2.34\times10^5\times64.06
+= 15.0\ \mathrm{t}\); \(\mathrm{CaCO_3} = 2.34\times10^5\times100.09 = 23.4\ \mathrm{t}\).
+\end{archetype}
+
+\begin{archetype}{Dissolved oxygen and BOD}\label{arch:envir-6}
+\tell Dissolved-oxygen readings before and after incubation of a diluted sample are given, or the oxygen demand of a
+known pollutant, or BOD at another time.
+\method \(\mathrm{BOD_5} = (D_1 - D_2)/P\), \(P\) the fraction of sample. Theoretical oxygen demand from the balanced
+complete oxidation. Time dependence: \(\mathrm{BOD}_t = L_0(1 - e^{-kt})\).
+\trap Forgetting to divide by the dilution fraction, or reading a high BOD as a high oxygen content.
+
+\prob{JEE Main}\label{prob:envir-6-1} 10.0 mL of waste water is diluted to 300 mL; the dissolved oxygen falls from 9.0
+to \(5.0\ \mathrm{mg\,L^{-1}}\) in 5 days at 293 K. Find \(\mathrm{BOD_5}\).
+\sol \(P = 10.0/300 = 1/30\); \(\mathrm{BOD_5} = 4.0\times30 = 120\ \mathrm{mg\,L^{-1}}\).
+
+\prob{JEE Main}\label{prob:envir-6-2} Find the theoretical oxygen demand of water containing \(150\ \mathrm{mg\,L^{-1}}\)
+of ethanol.
+\sol \(\mathrm{C_2H_5OH + 3O_2 \to 2CO_2 + 3H_2O}\); \(150/46.07 = 3.26\ \mathrm{mmol\,L^{-1}}\); oxygen \(= 3\times3.26\times32.00
+= 313\ \mathrm{mg\,L^{-1}}\).
+
+\prob{JEE Advanced}\label{prob:envir-6-3} A sample has \(\mathrm{BOD_5} = 150\ \mathrm{mg\,L^{-1}}\) and
+\(k = 0.20\ \mathrm{day^{-1}}\). Find the ultimate BOD and the BOD after 3 days.
+\sol \(L_0 = 150/(1 - e^{-1.0}) = 150/0.632 = 237\ \mathrm{mg\,L^{-1}}\); \(\mathrm{BOD_3} = 237(1 - e^{-0.60}) =
+237\times0.451 = 107\ \mathrm{mg\,L^{-1}}\).
+\end{archetype}
+
+\begin{archetype}{Chemical oxygen demand by dichromate}\label{arch:envir-7}
+\tell Dichromate consumed by a water sample is given directly or by back titration with iron(II), and the COD is asked.
+\method Electrons: 6 per \(\mathrm{Cr_2O_7^{2-}}\), 1 per \(\mathrm{Fe^{2+}}\), 4 per \(\mathrm{O_2}\); so 1 mol dichromate
+\(\equiv\) 1.5 mol \(\mathrm{O_2}\), and 1 mmol \(\mathrm{Fe^{2+}}\) \(\equiv\) 8.00 mg \(\mathrm{O_2}\). Back titration:
+\(\mathrm{COD} = 8000\,c(B-S)/V\).
+\trap Using the sample titre instead of the blank minus the sample, or equating one mole of dichromate with one mole of
+oxygen.
+
+\prob{JEE Main}\label{prob:envir-7-1} What mass of oxygen is equivalent to 0.010 mol of \(\mathrm{K_2Cr_2O_7}\) in a COD
+determination?
+\sol \(0.010\times6 = 0.060\ \mathrm{mol}\) electrons \(= 0.015\ \mathrm{mol}\ \mathrm{O_2} = 0.480\ \mathrm{g}\).
+
+\prob{JEE Main}\label{prob:envir-7-2} A 25.0 mL sample is refluxed with excess acidified dichromate. The blank needs 20.0
+mL and the sample 12.0 mL of 0.250 M iron(II). Find the COD.
+\sol \(\mathrm{COD} = 8000\times0.250\times(20.0 - 12.0)/25.0 = 640\ \mathrm{mg\,L^{-1}}\).
+
+\prob{JEE Advanced}\label{prob:envir-7-3} Water contains \(100\ \mathrm{mg\,L^{-1}}\) of phenol, \(\mathrm{C_6H_5OH}\).
+Find its COD and the amount of \(\mathrm{Cr_2O_7^{2-}}\) consumed per litre, assuming complete oxidation to
+\(\mathrm{CO_2}\) and water.
+\sol \(\mathrm{C_6H_6O + 7O_2 \to 6CO_2 + 3H_2O}\); \(100/94.11 = 1.063\ \mathrm{mmol}\); COD \(= 7\times1.063\times32.00 =
+238\ \mathrm{mg\,L^{-1}}\). Electrons \(= 4\times7\times1.063 = 29.8\ \mathrm{mmol}\), so dichromate \(= 29.8/6 =
+4.96\ \mathrm{mmol\,L^{-1}}\).
+\end{archetype}
+
+\begin{archetype}{Atom economy}\label{arch:envir-8}
+\tell Two routes to one product are compared, or the atom economy (or overall efficiency, with a yield) of a reaction is
+asked.
+\method Balance the equation; atom economy \(=\) (coefficient \(\times\) M of desired product)/(sum of coefficient
+\(\times\) M of all reactants) \(\times100\%\). Additions and rearrangements are 100\%. Fraction of the reactants' mass
+actually obtained as product \(=\) atom economy \(\times\) yield.
+\trap Leaving out a reagent from the denominator, forgetting coefficients, or confusing atom economy with yield.
+
+\prob{JEE Main}\label{prob:envir-8-1} What is the atom economy of \(\mathrm{CH_2{=}CH_2 + HBr \to CH_3CH_2Br}\)?
+\sol 100\%: an addition puts every atom of the reactants into the single product.
+
+\prob{JEE Main}\label{prob:envir-8-2} Maleic anhydride, \(\mathrm{C_4H_2O_3}\) (98.06), can be made from benzene,
+\(\mathrm{2C_6H_6 + 9O_2 \to 2C_4H_2O_3 + 4CO_2 + 4H_2O}\), or from butane,
+\(\mathrm{2C_4H_{10} + 7O_2 \to 2C_4H_2O_3 + 8H_2O}\). Compare the atom economies.
+\sol Benzene: \(2(98.06)/[2(78.11) + 9(32.00)] = 196.1/444.2 = 44.1\%\). Butane: \(196.1/[2(58.12) + 7(32.00)] =
+196.1/340.2 = 57.6\%\). The butane route is better, and it also avoids carcinogenic benzene.
+
+\prob{JEE Advanced}\label{prob:envir-8-3} Bromoethane can be made from ethanol with HBr
+(\(\mathrm{C_2H_5OH + HBr \to C_2H_5Br + H_2O}\), yield 80\%) or with \(\mathrm{PBr_3}\)
+(\(\mathrm{3C_2H_5OH + PBr_3 \to 3C_2H_5Br + H_3PO_3}\), yield 90\%). Which route turns the larger fraction of its
+reactants' mass into bromoethane?
+\sol Atom economies: HBr \(108.96/(46.07 + 80.91) = 85.8\%\); \(\mathrm{PBr_3}\) \(3(108.96)/[3(46.07) + 270.67] =
+79.9\%\). Fractions obtained: \(0.858\times0.80 = 0.686\); \(0.799\times0.90 = 0.719\). The \(\mathrm{PBr_3}\) route
+(71.9\% against 68.6\%), despite its lower atom economy.
+\end{archetype}
+
+\begin{archetype}{Toxic substances in water and food chains}\label{arch:envir-9}
+\tell The question asks the effect or the limit of a substance in drinking water, why a metal is toxic, or a
+concentration up a food chain.
+\method Use the standards of Table~\ref{tab:envir-drinking-water} (ppm \(=\) mg per litre for water). Soft heavy-metal
+ions bind thiol groups; \(\mathrm{Cd^{2+}}\) mimics \(\mathrm{Ca^{2+}}\). Biomagnification factors multiply along the chain.
+\trap Adding biomagnification factors instead of multiplying them, or confusing ppm of an ion with ppm of its salt.
+
+\prob{JEE Main}\label{prob:envir-9-1} Excess of which ion in drinking water causes ``blue baby'' syndrome?
+(a) \(\mathrm{F^-}\) (b) \(\mathrm{SO_4^{2-}}\) (c) \(\mathrm{NO_3^-}\) (d) \(\mathrm{Pb^{2+}}\)
+\sol (c): nitrate is reduced to nitrite, which oxidises haemoglobin to methaemoglobin that cannot carry oxygen.
+
+\prob{JEE Main}\label{prob:envir-9-2} 2.2 mg of NaF is dissolved per litre of water. What is the fluoride concentration in
+ppm, and is it in the desirable range?
+\sol \(2.2\times19.00/41.99 = 1.0\ \mathrm{mg\,L^{-1}} = 1.0\ \mathrm{ppm}\) of \(\mathrm{F^-}\): the desirable level.
+
+\prob{JEE Advanced}\label{prob:envir-9-3} A pesticide is present in a lake at \(2\times10^{-6}\ \mathrm{ppm}\). The
+concentration factors are 500 (water to plankton), 10 (to small fish), 10 (to large fish) and 8 (to fish-eating birds).
+Find the concentration in the birds.
+\sol \(2\times10^{-6}\times500\times10\times10\times8 = 0.8\ \mathrm{ppm}\), a factor of \(4\times10^5\) above the water.
+\end{archetype}
+
+\section{Practice Problems}\label{sec:envir-practice}
+
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+\item Why is clean rain slightly acidic, and what is its pH?
+\item How many times greater is \([\mathrm{H^+}]\) in rain of pH 3.8 than in clean rain (pH 5.6)?
+\item Why do \(\mathrm{N_2}\) and \(\mathrm{O_2}\), 99\% of the air, contribute nothing to the greenhouse effect?
+\item Write balanced equations for the formation of sulphuric acid and of nitric acid in acid rain.
+\item Express 420 ppm of \(\mathrm{CO_2}\) at 298 K and 1 bar as a mass concentration in \(\mathrm{mg\,m^{-3}}\).
+\item Give the main pollutants and the chemical character of classical and of photochemical smog.
+\item Taking \(K = 300\) for \(\mathrm{HbO_2 + CO \rightleftharpoons HbCO + O_2}\), find the fraction of haemoglobin present
+as HbCO in air with 100 ppm CO and 21\% \(\mathrm{O_2}\).
+\item The ozone above \(1\ \mathrm{m^2}\) of ground has a mass of about 6.4 g. How many molecules is that?
+\item 6.0 mL of sewage is diluted to 300 mL. The dissolved oxygen is \(8.2\ \mathrm{mg\,L^{-1}}\) at the start and
+\(3.0\ \mathrm{mg\,L^{-1}}\) after 5 days at 293 K. Find \(\mathrm{BOD_5}\).
+\item In a COD test on 50.0 mL of water, the blank needs 24.0 mL and the sample 16.5 mL of 0.100 M iron(II). Find the COD.
+\item Find the theoretical oxygen demand of water containing \(200\ \mathrm{mg\,L^{-1}}\) of propanone,
+\(\mathrm{C_3H_6O}\).
+\item Two effluents have (A) \(\mathrm{BOD_5} = 150\), COD \(= 300\) and (B) \(\mathrm{BOD_5} = 40\), COD \(= 400\
+\mathrm{mg\,L^{-1}}\). Which is better suited to biological treatment, and why is COD normally larger than BOD?
+\item Find the atom economy of the synthesis of urea, \(\mathrm{2NH_3 + CO_2 \to CO(NH_2)_2 + H_2O}\).
+\item What mass of \(\mathrm{CO_2}\) is formed by burning one tonne of carbon?
+\item In a lake where nitrogen limits the growth of algae of composition \(\mathrm{(CH_2O)_{106}(NH_3)_{16}(H_3PO_4)}\),
+how many grams of oxygen will be consumed by the decay of the algae grown from each gram of nitrogen? (Decay uses 138
+\(\mathrm{O_2}\) per formula unit.)
+\item Explain, from the sizes and polarisabilities of the ions, why cadmium accumulates in bone and why mercury binds to
+proteins.
+\item How many millimoles of \(\mathrm{Cr_2O_7^{2-}}\) are needed to oxidise 0.500 g of glucose completely to
+\(\mathrm{CO_2}\), and what mass of oxygen is that equivalent to?
+\end{enumerate}
+
+\subsection*{Answers}
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+\item Dissolved \(\mathrm{CO_2}\) forms the weak acid \(\mathrm{H_2CO_3}\); pH about 5.6.
+\item \(10^{1.8} = 63\) times.
+\item Their only vibration, the stretch, never changes their zero dipole moment, so they cannot absorb infrared.
+\item \(\mathrm{2SO_2 + O_2 + 2H_2O \to 2H_2SO_4}\); \(\mathrm{4NO_2 + O_2 + 2H_2O \to 4HNO_3}\).
+\item \(420\times10^{-6}\times40.4\times44.01\ \mathrm{g} = 0.746\ \mathrm{g}\), that is \(746\ \mathrm{mg\,m^{-3}}\).
+\item Classical: smoke, fog, \(\mathrm{SO_2}\); reducing. Photochemical: \(\mathrm{O_3}\), \(\mathrm{NO_2}\), PAN, aldehydes from
+NO and hydrocarbons in sunlight; oxidising.
+\item Ratio \(= 300\times100\times10^{-6}/0.21 = 0.143\); fraction \(= 0.143/1.143 = 12.5\%\).
+\item \((6.4/48.00)\times6.022\times10^{23} = 8.0\times10^{22}\) molecules.
+\item \((8.2 - 3.0)/(6.0/300) = 260\ \mathrm{mg\,L^{-1}}\).
+\item \(8000\times0.100\times7.5/50.0 = 120\ \mathrm{mg\,L^{-1}}\).
+\item \(\mathrm{C_3H_6O + 4O_2 \to 3CO_2 + 3H_2O}\): \((200/58.08)\times4\times32.00 = 441\ \mathrm{mg\,L^{-1}}\).
+\item A (\(\mathrm{BOD/COD} = 0.50\), against 0.10 for B). Dichromate oxidises all that bacteria can and more, and bacteria
+finish only part in 5 days.
+\item \(60.06/[2(17.03) + 44.01] = 60.06/78.07 = 76.9\%\).
+\item \(10^6/12.01\times44.01\ \mathrm{g} = 3.66\ \mathrm{t}\).
+\item \(138\times32.00/(16\times14.01) = 19.7\ \mathrm{g}\).
+\item \(\mathrm{Cd^{2+}}\) (97 pm) is almost the size of \(\mathrm{Ca^{2+}}\) (99 pm) and replaces it in bone; \(\mathrm{Hg^{2+}}\)
+is large and polarisable and forms strong covalent bonds to the sulphur of thiol groups (Fajans' rules).
+\item \(\mathrm{C_6H_{12}O_6 + 4Cr_2O_7^{2-} + 32H^+ \to 6CO_2 + 8Cr^{3+} + 22H_2O}\): \((0.500/180.2)\times4 =
+11.1\ \mathrm{mmol}\); equivalent to \(11.1\times1.5\times32.00 = 533\ \mathrm{mg}\) of \(\mathrm{O_2}\).
+\end{enumerate}

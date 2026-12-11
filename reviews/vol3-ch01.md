@@ -1,15 +1,15 @@
-# Review log: Volume III, Chapter 1, Solutions
+# Review log: Volume IV, Chapter 1, Hydrogen
 
-Written 2026-12-10 from scratch (owner's request: add the Class 12 physical chemistry the book lacked), to the
-book's Class-10-ready manner (why-first openings, `\inwords` glosses, small-step derivations, Maths toolkits,
-plan/table/check worked examples, misconceptions, limits, a check-your-understanding box per section) and to
-CLAUDE.md. Coverage checked against the NCERT Class 12 textbook and the JEE Main, NEET (UG) and JEE Advanced
-2026 syllabi (Part B chapters: JEE Advanced 2026 syllabus only, quoted in the chapter's syllabus note).
+Written 2026-12-10 from scratch (owner's request: add the inorganic and practical chemistry the book lacked), to the
+book's Class-10-ready manner and to CLAUDE.md, with the volume's organising rule: every fact predicted from periodic
+properties first, then where the prediction fails and why. Coverage checked against the JEE Advanced 2026 syllabus
+(quoted in the chapter's syllabus note) and the JEE Main and NEET (UG) 2026 syllabi.
 
-Contents: 25 worked examples, 16 misconceptions, 9 figures, 9 problem types, 18 practice problems. Every number recomputed in Python (standard library). Single-chapter build 0 errors, 0 overfull
-boxes; stylecheck 0 issues; qualitygate PASS. Every figure rendered and checked.
+Contents: 22 worked examples, 15 misconceptions, 6 figures, 10 problem types, 17 practice problems. Every number recomputed and every equation checked for atoms and charge in Python (standard library).
+Single-chapter build 0 errors, 0 overfull boxes; stylecheck 0 issues; qualitygate PASS. Every figure rendered and
+checked.
 
-Data quoted from standard references rather than derived (spot-checked by the integrator): NCERT K_b/K_f, Henry's-law and van 't Hoff i tables; divers' gas mix; azeotrope data (ethanol–water matches Vol II); benzene and toluene vapour pressures.
+Data quoted from standard references rather than the book (spot-checked by the integrator): isotope and water/D2O tables (NCERT), H2O2 dimensions, E°(H2O2) +1.78 and +0.70 V, pKa(H2O2) 11.6, oxide ΔfG values, fuel enthalpies.
 
 | # | where | finding | fix | status |
 |---|---|---|---|---|
@@ -17,34 +17,36 @@ Data quoted from standard references rather than derived (spot-checked by the in
 
 ## Independent review (2026-12-10)
 
-Every number in the text, worked examples, tables, problem solutions and practice answers recomputed in Python
-(script kept in the reviewer's scratch folder): all 25 examples, 27 problem-type problems and 18 practice answers are
-correct to the figures quoted; every option letter matches its solution; practice answers match their questions in
-order. NCERT tables (Henry's constants, K_b/K_f, van 't Hoff i) checked against NCERT. Cross-references to Vol I/II
-labels all resolve. Data agree with the rest of the book (water vapour pressure 23.8 mmHg, Vol I ch08; Δ_sol H(NaCl)
-+4 kJ/mol, Vol I ch05; 50 + 50 mL ethanol-water → 97 mL, Vol I ch01; azeotrope 95.6 %, Vol II ch04; 68 % HNO3, Vol IV
-ch04; K_H values and 10.7 mg/L O2, Vol IV ch10). All nine figures rendered at 150 dpi and inspected.
+Every number in text, examples, problem types and practice answers recomputed (scratch script `check.py`); every
+equation checked for atom and charge balance (all 60-odd balance); every figure rendered at 150 dpi and inspected.
 
 | # | where | problem | fix | status |
 |---|---|---|---|---|
-| | **Correctness** | | | |
-| 1 | Limits of Henry's law (first bullet) | Said ammonia dissolves beyond Henry's law because "most of the dissolved gas becomes NH4+ and OH-": false, aqueous ammonia is under 1 % ionised; its high solubility comes from hydrogen bonding | Rewritten: HCl ionises almost completely; NH3 binds by strong hydrogen bonds, less than 1 % becomes NH4+ | fixed |
-| 2 | Henry's constants, "Two patterns" paragraph | Attributed the high solubility of CO2 to its reaction to carbonic acid; only a small fraction (~0.2 %) is hydrated, and the text itself later says so | Now: larger, more polarisable molecule with polar C=O bonds; only a small part reacts | fixed |
-| 3 | Ex. soln-oxygen-warm, Check | "Dissolving a gas is exothermic (the gas molecules lose their freedom ...)": loss of freedom is an entropy effect, not the source of the exothermicity | Reason now: attraction by the solvent with no gas-gas attractions to break | fixed |
-| 4 | Effect of temperature, first bullet | "Most salts behave like this: ... sugar" lists sugar as a salt | Reworded "and so does sugar" | fixed |
-| 5 | Ex. soln-bp-glucose, Check | "A teaspoon of salt in a litre raises the bp by under 0.1 K": true only for about 5 g (6 g gives 0.107 K) | Mass stated (about 5 g, 0.089 K) | fixed |
-| 6 | Negative deviation, chloroform-acetone | "chloroform has no lone pair": Cl atoms have lone pairs | "no oxygen or nitrogen lone pair" | fixed |
-| | **Explanation** | | | |
-| 7 | whole chapter | Motivation, definitions, derivations (Raoult, vapour composition, K_b, K_f, van 't Hoff osmotic), worked examples, misconceptions and limits present for every concept; nothing to add | none | fixed |
-| | **Figures** | | | |
-| 8 | Fig. soln-deviations | Margules parameter ±0.9 exceeds ln(p°A/p°B) = 0.51, so both panels already showed an extremum (an azeotrope), contradicting the text that only a *larger* deviation gives a maximum/minimum; p_A label sat on the dashed-line crossing, p_total touched a dashed line in (b) | Recalculated with ±0.45 (monotonic totals); labels moved clear; caption adds that the deviations drawn are moderate and a larger one gives an azeotrope | fixed |
-| 9 | Fig. soln-bp-elevation | Δp arrow drawn at 372.6 K, not at T_b°, so its ends missed the curves; label crowded "1 atm" | Arrow at T_b° spanning the two curves exactly; label raised | fixed |
-| 10 | Fig. soln-fp-depression | Solid curve ran below the x axis at the left (data from 1.27 with ymin 1.5) | Curve starts at the axis (266.05 K) | fixed |
-| 11 | Fig. soln-henry-picture | Two gas molecules in the right panel touched the arrowheads | Moved clear (count unchanged: 6 gas, 6 dissolved) | fixed |
-| 12 | Figs solubility-temperature, raoult-surface, ideal-vp, azeotropes, osmosis | Checked: handbook solubilities; 8 of 32 sites grey with 3 of 4 arrows; vapour curve right of liquid line; vapour curves above liquid curves in both azeotrope panels; osmosis panels match caption | none needed | fixed |
-| | **Notation** | | | |
-| 13 | Ex. soln-kb-from-enthalpy; Fig. bp-elevation header | Δ_vap H(water) 40.66 kJ/mol where Vol I ch04, ch05, ch08 use 40.7 | 40.7 used (K_b still 0.513) | fixed |
-| | **Coherence** | | | |
-| 14 | cross-chapter data | No disagreements found with other chapters | none | fixed |
-| | **Problems** | | | |
-| 15 | arch:soln-3, arch:soln-9 | Problems 3-2 (JEE Main) and 9-3 (JEE Advanced) are one-step continuations, easy for their labels | Already resolved: 9-3 now has a hard part (b), fraction of water frozen out at -0.500 C (62.8%, rechecked); 3-2 has the inverse vapour-composition part (b) | fixed (already resolved) |
+| **Correctness** | | | | |
+| 1 | Ex. hgen-palladium, Check | Claimed H in PdH\(_{0.6}\) is packed *more* densely than in liquid H\(_2\), but 0.0678 < 0.070 mol H cm\(^{-3}\) | "almost as densely"; added MgH\(_2\) (0.110 mol H cm\(^{-3}\)) as a hydride that does beat the liquid | fixed |
+| 2 | Sec. Storing hydrogen, bullet "Metal hydrides" | Same overclaim ("more densely than in the liquid") for all hydrides | "about as densely as the liquid or, in some, more densely", citing the example | fixed |
+| 3 | "The proton that is never free" | "60 to 170 pm for every other cation" false (Be\(^{2+}\), Al\(^{3+}\) are smaller) | "some tens of picometres for even the smallest metal ions, about 170 pm for the largest" | fixed |
+| 4 | Hydrides opening | "NaH melts at about 900 K": NaH decomposes (about 911 K) rather than melting | "survives heating to about 900 K before it decomposes" | fixed |
+| 5 | Table hgen-hydride-classes | Metallic-hydride partners described as "metals with empty d orbitals" (Pd, Ni, Pt are d\(^{10}\)/d\(^8\)) | "transition and inner-transition metals" | fixed |
+| 6 | Physical properties of H\(_2\)O\(_2\) | "More extensively hydrogen bonded than water ... so denser": the density comes mainly from the heavier molecule | Reworded: strongly hydrogen bonded like water, and molecules almost twice as heavy | fixed |
+| 7 | Ex. hgen-100-volume; physical properties | "30% solution is exactly the one" (it gives 100.1 volumes); % basis unstated (30% w/w perhydrol would be about 111 volume) | Percentages stated as % w/v; "almost exactly" | fixed |
+| 8 | Ex. hgen-h2o2-dipole | "X-ray and microwave measurements give 111.5° in the gas": X-ray is for the crystal | Gas: microwave/IR spectroscopy (111.5°); crystal: diffraction (90.2°) | fixed |
+| 9 | Methanol from syngas | "cobalt catalyst" is NCERT's account; industry uses Cu/ZnO | Kept NCERT, added the modern catalyst in parentheses | fixed |
+| 10 | Table hgen-isotopes | "tritium ... made only by cosmic rays" contradicts the reactor route given above it | "made naturally only by cosmic rays" | fixed |
+| 11 | All worked examples, problems, answers | Recomputed: u_rms, D content, tritium decay, reforming/shift enthalpies, H–X enthalpies, oxide ΔG, CaH\(_2\), hardness (5 cases), D\(_2\)O density, perhydrol, ΔG of decomposition, fuel table, storage %, electrolysis kWh, car range, practice 2–17 | All correct to the stated figures; no wrong answer found | fixed (none needed) |
+| **Explanation** | | | | |
+| 12 | Covalent hydrides, "Which elements" | Range χ 1.8–4.0 silently excluded Al (1.5), yet the figure coloured Al covalent | Added a sentence: AlH\(_3\) polymeric with bridging H (like BeH\(_2\)), In and Tl hydrides unstable | fixed |
+| **Figures** | | | | |
+| 13 | Fig. hgen-hydride-map | Al, In, Tl shaded "covalent (molecular)"; their hydrides are polymeric or unstable | Moved to "intermediate" shading; caption updated | fixed |
+| 14 | Fig. hgen-water-structure (b) | 276 pm dimension line ran past the centre molecule's right-hand H, so it seemed to measure O···H | Dimension line moved to the other side of the O···O axis, label relocated | fixed |
+| 15 | Fig. hgen-fuel-energy (right) | Tick labels "propane / octane" almost touching | Bars respaced (1.25 cm) | fixed |
+| 16 | Fig. hgen-h2o2-structure (a) | 94.8° label far from its arc | Moved next to the arc | fixed |
+| 17 | Figs. hgen-ie-eg, hgen-water-density | Checked data (IE, EGE; water density 273–293 K) and labels | No change | fixed (none needed) |
+| **Notation** | | | | |
+| 18 | Ex. hgen-fuel-energy | Octane Δ\(_c\)H° −5470 vs −5471 in Vol II ch05 | Changed to −5471 (results unchanged) | fixed |
+| 19 | Table hgen-water-d2o | NCERT D\(_2\)O values (density 1.106, b.p. 374.4 K) differ from measured (1.104; 374.6 K, the value in Vol I ch02) | Note added after table with the measured values, per book policy | fixed |
+| **Coherence** | | | | |
+| 20 | Book-wide | Haber Δ\(_r\)H° is −92.2 kJ (Vol I ch05, this chapter) but −92.4 kJ in Vol I ch06 and Vol IV ch04 | Already resolved: -92.2 kJ everywhere (Vol I ch05, ch06, Vol IV ch01, ch04); Vol I ch06 notes NCERT quotes -92.4 | fixed (already resolved) |
+| 21 | Book-wide | Vol IV ch04 water-row table gives O–H 463 kJ; the rest of the book (Vol I ch04, ch05, Vol II) uses 464.5 | Already resolved: Vol IV ch04 table keeps NCERT 463 with a footnote that Vol I ch05 uses the mean 464.5 (NCERT-first policy); all other chapters use 464.5 | fixed (already resolved) |
+| **Problems** | | | | |
+| 22 | All 10 problem types, 17 practice problems | Each has one defensible answer; letters match solutions; JEE Main before JEE Advanced; answers in order (17/17) | No change | fixed (none needed) |

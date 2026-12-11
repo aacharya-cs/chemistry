@@ -6,17 +6,16 @@ NEET, published as one PDF in volumes, built on the model of the companion *Phys
 change should serve a reader learning the material for the first time: say why before how, reason
 from a few ideas rather than list facts, and be candid about where a model stops working.
 
-- **Volume I, Physical Chemistry** (8 chapters, parts A–C): basic concepts and the mole, the atom,
-  periodicity, bonding, thermodynamics, equilibrium, redox, gases and liquids.
+- **Volume I, Physical Chemistry** (13 chapters, parts A–E; Classes 11 and 12 merged into one volume 2026-12-11,
+  owner's request): basic concepts and the mole, the atom, periodicity, bonding, thermodynamics, equilibrium, redox,
+  gases and liquids (ch01–08, Class 11); solutions, electrochemistry (builds on the electrode-potential introduction
+  of ch07), chemical kinetics with catalysis (ch09–11, Class 12, written 2026-12-10); and, examined only in JEE
+  Advanced, the solid state and surface chemistry (ch12–13, checked against the JEE Advanced 2026 syllabus).
 - **Volume II, Organic Chemistry** (13 chapters, parts A–D): foundations and nomenclature,
   isomerism, electronic effects, purification and analysis, hydrocarbons, haloalkanes, alcohols,
   carbonyls, acids, amines, biomolecules, polymers and everyday chemistry (full JEE Advanced content, owner's
   decision 2026-12-06; not in JEE Main or NEET), the road map.
-- **Volume III, Physical Chemistry of Class 12** (5 chapters, parts A–B; written 2026-12-10, owner's request):
-  solutions, electrochemistry (builds on the electrode-potential introduction of Vol I ch07), chemical kinetics
-  (with catalysis), and, examined only in JEE Advanced, the solid state and surface chemistry (checked against
-  the JEE Advanced 2026 syllabus).
-- **Volume IV, Inorganic Chemistry** (10 chapters, parts A–C; written 2026-12-10, owner's request): hydrogen,
+- **Volume III, Inorganic Chemistry** (10 chapters, parts A–C; written 2026-12-10, owner's request): hydrogen,
   s-block, groups 13–14, 15–16, 17–18, d- and f-block, coordination compounds, isolation of metals, qualitative
   analysis and practical chemistry, environmental chemistry. Hydrogen, s-block, metallurgy, systematic salt
   analysis and environmental chemistry are JEE Advanced only (2026 syllabus); the rest is in all three exams.
@@ -60,25 +59,25 @@ standard library.
   `chapters/volN/opening.tex` (unnumbered `\volumeopening{About This Volume}`: purpose, map of the
   volume, notation; no numbered boxes or figures), then `chapters/volN/chNN-slug.tex`.
 - Chapters start `\ncertchapter{n}{Title}\chlabel{ch:slug}`. A `\partdivider` is the first thing
-  in the first chapter of its part. Volume I: A (ch01–03), B (ch04–05), C (ch06–08). Volume II:
-  A (ch01–04), B (ch05–06), C (ch07–10), D (ch11–13). Volume III: A (ch01–03), B (ch04–05). Volume IV: A (ch01–05),
+  in the first chapter of its part. Volume I: A (ch01–03), B (ch04–05), C (ch06–08), D (ch09–11),
+  E (ch12–13). Volume II: A (ch01–04), B (ch05–06), C (ch07–10), D (ch11–13). Volume III: A (ch01–05),
   B (ch06–07), C (ch08–10).
 - Chapter labels. Volume I: `ch:basic ch:atom ch:periodic ch:bonding ch:thermo ch:equilibrium
-  ch:redox ch:gases`. Volume II: `ch:orgfound ch:isomerism ch:electronic ch:purification
+  ch:redox ch:gases ch:solutions ch:electrochem ch:kinetics ch:solidstate ch:surface`. Volume II: `ch:orgfound ch:isomerism ch:electronic ch:purification
   ch:hydrocarbons ch:halo ch:alcohols ch:carbonyl ch:acids ch:amines ch:biomolecules ch:polymers
-  ch:roadmap`. Volume III: `ch:solutions ch:electrochem ch:kinetics ch:solidstate ch:surface`. Volume IV: `ch:hydrogen
+  ch:roadmap`. Volume III: `ch:hydrogen
   ch:sblock ch:pblock-bc ch:pblock-no ch:pblock-halnoble ch:dfblock ch:coordination ch:metallurgy ch:qualanalysis
   ch:environment`.
   `\chref{ch:halo}` prints "Chapter~6" in its own volume and "Volume~II, Chapter~6"
   from the other. **Never type a chapter, section, figure or problem number**: use `\ref`.
-- Each label prefix belongs to one chapter: Volume I `basic atom periodic bond thermo eqm redox gas`,
-  Volume II `found isomer elec purif hydro halo alc carbonyl acid amine bio poly roadmap`, Volume III
-  `soln echem kin solid surf`, Volume IV `hgen sblk pbc pno phx dfblk coord metal qual envir`. Labels look
+- Each label prefix belongs to one chapter: Volume I `basic atom periodic bond thermo eqm redox gas
+  soln echem kin solid surf`, Volume II `found isomer elec purif hydro halo alc carbonyl acid amine bio poly roadmap`,
+  Volume III `hgen sblk pbc pno phx dfblk coord metal qual envir`. Labels look
   like `sec:halo-sn2-mechanism`, `fig:halo-sn2-rates`, `arch:halo-3`, `prob:halo-3-2`, `ex:halo-...`,
   `tab:halo-...`. Labels must be unique book-wide (stylecheck reports duplicates).
 - Inside a chapter: `\section` = a part of the chapter (formerly the source's `##`), `\subsection` =
   a numbered topic (formerly `### N.`), `\subsubsection` = a run-in topic.
-- **Revision sheets** (back matter, after Volume IV; added 2026-12-11): `chapters/revision/vN-chNN.tex`, one per
+- **Revision sheets** (back matter, after Volume III; added 2026-12-11): `chapters/revision/vN-chNN.tex`, one per
   chapter, `\begin{revisionsheet}{ch:label}` with `\revhead{...}` sections (Key ideas, Key equations or Key reactions,
   Data to remember, always ending with Common traps). Each must stay **one page**; every fact must match its chapter, so
   when you change a value in a chapter, grep its sheet too. Check with the `main.toc` page numbers after a full build.
@@ -305,6 +304,11 @@ Never declare a chapter finished while its build has errors, the gate fails, or 
 
 ## Status
 
+**Renumbering, 2026-12-11.** The book had four volumes until 2026-12-11: the Class 12 physical chemistry was
+Volume III (ch01–05) and inorganic chemistry Volume IV. They are now Volume I ch09–13 and Volume III. Git history,
+older commit messages and the review logs written before that date use the old numbers (the logs themselves were
+renamed: `reviews/vol1-ch09..13.md`, `reviews/vol3-chNN.md`).
+
 See the git log and `reviews/`. 2026-12-07 to 2026-12-09: every chapter's main text had a **Class-10-ready
 enrichment** (why-first openings from Class 9-10, `\inwords` glosses, small-step derivations, "Maths toolkit"
 method boxes, worked examples laid out as know/want/plan/solve/check, misconceptions, limits, and a
@@ -315,6 +319,6 @@ consistency pass (`reviews/book-consistency.md`), 2026-12-06: 596 pages, 0 error
 references, every chapter PASS. Pilot upgrades (2026-12-06, under the earlier, lighter brief): Vol I
 ch07, Vol II ch06; both get the full review pass too. Owner's decisions (2026-12-06): STP molar volume
 22.7 L; Vol I ch07 gives a basic introduction to electrode potentials and \(\Delta G^\circ=-nFE^\circ\)
-(before the Class 12 electrochemistry volume). Owner's decisions (2026-12-11): Vol III ch04 leaves out band theory, n/p doping and magnetic properties of solids (in no 2026 syllabus); Vol II ch11 keeps the measured glucose rotations (+112, +18.7, +52.7) with NCERT's +52.5 noted. Policy for NCERT-versus-measured data (e.g. C-Cl in
+(before the Class 12 electrochemistry volume). Owner's decisions (2026-12-11): Vol I ch12 (solid state) leaves out band theory, n/p doping and magnetic properties of solids (in no 2026 syllabus); Vol II ch11 keeps the measured glucose rotations (+112, +18.7, +52.7) with NCERT's +52.5 noted. Policy for NCERT-versus-measured data (e.g. C-Cl in
 chlorobenzene 169 pm in NCERT): use the NCERT value in exam-facing text and give the measured value in
 a note.

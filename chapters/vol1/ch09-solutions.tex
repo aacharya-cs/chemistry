@@ -1,0 +1,2204 @@
+% Volume I, Chapter 9: Solutions
+% Written 2026-12-10 for the Class 12 physical chemistry volume (NCERT Class 12 unit 1; JEE Main, JEE Advanced, NEET 2026)
+\partdivider{D}{Solutions, Cells and Rates}{Mixtures whose properties depend only on how many particles they hold, redox reactions made to drive a current, and the speed at which reactions reach the equilibria of Part~C.}{\chref{ch:solutions} Solutions\\[1.2mm]
+\chref{ch:electrochem} Electrochemistry\\[1.2mm]
+\chref{ch:kinetics} Chemical Kinetics}
+
+\ncertchapter{9}{Solutions}\chlabel{ch:solutions}
+
+In winter, cities in cold countries scatter salt on icy roads, and the ice melts although the air is well below
+\(0\,^\circ\mathrm{C}\). A car radiator is filled with a mixture of water and ethylene glycol that neither freezes
+in a Himalayan winter nor boils over in a Rajasthan summer. A doctor will put normal saline, not pure water, into a
+patient's vein, because pure water would make the red blood cells swell and burst. A diver who comes up too fast
+from a deep dive can be crippled by bubbles of nitrogen forming in the blood. And a carrot left in salty water goes
+limp, while a raisin left in plain water swells. Each of these is a property of a \emph{solution}, and the
+surprise is that most of them do not depend on what is dissolved: a mole of salt particles, a mole of sugar
+molecules and a mole of glycol molecules lower the freezing point of a kilogram of water by almost exactly the same
+amount. This chapter explains why.
+
+\begin{motivbox}{What this chapter does, and what it builds on}
+It starts by naming the kinds of solution and by extending the measures of concentration of \chref{ch:basic}
+(mass percentage, ppm, mole fraction, molarity and molality) with the conversions between them. It then asks how
+much of a solid or a gas will dissolve: the answer for solids comes from the enthalpy of solution of
+\chref{ch:thermo} and Le Chatelier's principle of \chref{ch:equilibrium}, and for gases from Henry's law, which is
+the gas--solution equilibrium of \chref{ch:equilibrium} made quantitative. The heart of the chapter is the vapour
+pressure of a solution. The vapour pressure of a pure liquid, and its rise with temperature, come from
+\chref{ch:gases}; Dalton's law of partial pressures from the same chapter gives the composition of the vapour;
+Raoult's law, used without proof for distillation in \chref{ch:purification}, is derived here from a molecular
+picture. Solutions that obey it are \emph{ideal}; the intermolecular forces of \chref{ch:bonding} and
+\chref{ch:gases} explain why others deviate, and how deviations produce azeotropes. The four colligative
+properties (lowering of vapour pressure, elevation of boiling point, depression of freezing point and osmotic
+pressure) then follow from one idea, that a dissolved particle dilutes the solvent, and each gives a way of
+measuring a molar mass. The chapter ends with solutes that dissociate or associate, and the van 't Hoff factor
+that corrects for them, using the degree of dissociation of \chref{ch:equilibrium}. \chref{ch:electrochem} builds
+on the ions in solution met here, and \chref{ch:surface} on the colloids that lie between true solutions and
+suspensions.
+\end{motivbox}
+
+\section{Solutions and Their Composition}\label{sec:soln-part-composition}
+
+Class~9 called a solution a homogeneous mixture and measured it with two percentages. Before we can explain why a
+solution boils higher than its solvent, we need to be precise about two things: what kinds of solution there are,
+and how to say exactly how much of each component a solution contains. The second question matters more than it
+looks, because the properties of this chapter turn out to depend on the \emph{number} of solute particles, and a
+measure that counts particles is not the same as one that weighs them.
+
+\subsection{Types of solutions}\label{sec:soln-types}
+
+A \textbf{solution}\index{solution} is a homogeneous mixture\index{homogeneous mixture}\index{mixture!homogeneous} of two or more substances: its composition and properties are the
+same throughout, down to the scale of molecules, and no amount of waiting or filtering will separate it. A
+\textbf{binary solution}\index{solution!binary} has two components. The component that decides the physical state of the solution, usually
+the one present in larger amount, is the \textbf{solvent}\index{solvent}; the others are \textbf{solutes}\index{solute}. Sugar dissolved in water
+gives a liquid, so water is the solvent; air is a gas, so nitrogen, the largest component, is the solvent and oxygen
+a solute.
+
+Why can so many kinds of mixture be solutions? Because the only requirement is that the particles of the solute
+spread out individually among those of the solvent, and that can happen whatever the states of the two pure
+components. Since the solute and the solvent can each be a solid, a liquid or a gas, there are nine combinations\index{solution!types of}
+(Table~\ref{tab:soln-types}). Most of this chapter is about liquid solutions, and mostly about water as the solvent.
+
+\begin{tablebox}{Types of solution, by the state of solute and solvent}
+\centering\small
+\begin{tabular}{@{}llll@{}}\toprule
+Solution & Solute & Solvent & Common examples \\
+\midrule
+gaseous & gas & gas & air (oxygen and argon in nitrogen) \\
+ & liquid & gas & chloroform mixed with nitrogen gas; humid air \\
+ & solid & gas & camphor vapour in nitrogen \\[2pt]
+liquid & gas & liquid & oxygen dissolved in water; soda water (\(\mathrm{CO_2}\) in water) \\
+ & liquid & liquid & ethanol in water \\
+ & solid & liquid & sugar or common salt in water \\[2pt]
+solid & gas & solid & hydrogen dissolved in palladium \\
+ & liquid & solid & amalgam of mercury with sodium \\
+ & solid & solid & copper dissolved in gold; brass (zinc in copper) \\
+\bottomrule
+\end{tabular}
+\label{tab:soln-types}
+\end{tablebox}
+
+A solid solution sounds strange until you remember that an alloy such as brass or 22-carat gold is uniform all the
+way through: zinc or copper atoms take the places of some of the atoms in the crystal of the main metal. Palladium
+can soak up hundreds of times its own volume of hydrogen, which sits as atoms in the gaps of the metal lattice; this
+is why palladium is studied as a way of storing hydrogen.
+
+\begin{misconception}
+``A solution must be a liquid, and the solvent must be water.'' Air, brass and dental amalgam are solutions too.
+What makes a mixture a solution is that it is uniform down to the size of molecules, not its state. Muddy water is
+\emph{not} a solution, because its particles are large enough to settle or to be filtered out; milk lies in
+between, as a colloid (\chref{ch:surface}, Section~\ref{sec:surf-colloid-size}).
+\end{misconception}
+
+Knowing what is dissolved in what is only half of describing a solution. The other half is \emph{how much}, which
+is where we turn next.
+
+\subsection{Expressing concentration: building on the mole}\label{sec:soln-concentration}
+
+\chref{ch:basic} (Section~\ref{sec:basic-percentage-ppm-mole} and
+Section~\ref{sec:basic-molarity-molality-dilution}) introduced the measures of concentration and the question each
+one answers; Table~\ref{tab:basic-concentration-units} collects them. Here we recall them briefly and then do the
+one thing that chapter only began: convert any measure into any other. The conversions matter because the laws of
+this chapter are written in particular measures (Raoult's law in mole fractions, the boiling and freezing laws in
+molality, osmotic pressure in molarity) while the data come in whatever form the laboratory found convenient.
+
+\begin{keybox}{The measures of concentration}
+For a solute B in a solvent A (masses \(w\), amounts \(n\), molar masses \(M\)):
+\[
+\text{mass \%} = \frac{w_\mathrm{B}}{w_\mathrm{A}+w_\mathrm{B}}\times100,\qquad
+\text{ppm} = \frac{w_\mathrm{B}}{w_\mathrm{A}+w_\mathrm{B}}\times10^6,\qquad
+x_\mathrm{B} = \frac{n_\mathrm{B}}{n_\mathrm{A}+n_\mathrm{B}},
+\]
+\[
+\text{molarity } c = \frac{n_\mathrm{B}}{V_\text{solution}/\mathrm{L}}\ (\mathrm{mol\,L^{-1}} = \mathrm{M}),\qquad
+\text{molality } m = \frac{n_\mathrm{B}}{w_\mathrm{A}/\mathrm{kg}}\ (\mathrm{mol\,kg^{-1}}).
+\]
+Volume percentage\index{volume percentage} (\% V/V) and mass by volume percentage\index{mass by volume percentage} (\% w/V) are defined in the same way, with volumes.
+\end{keybox}
+
+\inwords{Mass percentage\index{mass percentage} and ppm\index{ppm (parts per million)} weigh the solute against the whole solution; mole fraction\index{mole fraction} counts it against all
+the particles; molarity counts it per litre of finished solution; molality\index{molality} counts it per kilogram of the solvent
+alone.}
+
+Three of these measures (mass percentage, ppm and mole fraction) are ratios of masses or of amounts, and molality is
+an amount divided by a mass; none of them involves a volume, so none changes when the solution is warmed and expands.
+Molarity\index{molarity} divides by the volume of the solution, which grows on heating, so molarity falls slightly as the
+temperature rises. That is why the laws for boiling and freezing points, which compare a solution at two different
+temperatures, are written with molality.
+
+\subsubsection{Converting between measures}
+
+Every conversion uses the same trick: \emph{choose a convenient amount of solution}, find the mass and the amount of
+each component in it, and then form whichever ratio is wanted. If a volume is involved, the density links mass to
+volume. Choose 100~g of solution when a mass percentage is given, 1~kg of solvent when a molality is given, one mole
+in total when a mole fraction is given, and 1~L of solution when a molarity is given.
+
+\begin{derivbox}{Mole fraction and molality}
+\stepn{1} Take a solution of molality\index{molality!and mole fraction} \(m\): it contains \(m\) moles of B in \(1\ \mathrm{kg} = 1000\ \mathrm{g}\) of
+solvent A, that is, in \(1000/M_\mathrm{A}\) moles of A (\(M_\mathrm{A}\) in \(\mathrm{g\,mol^{-1}}\)).
+
+\stepn{2} The mole fraction of B is therefore
+\[
+x_\mathrm{B} = \frac{m}{m + 1000/M_\mathrm{A}}.
+\]
+
+\stepn{3} Turn this round to find \(m\) from \(x_\mathrm{B}\). The ratio of the amounts of B and A is
+\(n_\mathrm{B}/n_\mathrm{A} = x_\mathrm{B}/x_\mathrm{A}\), and the molality is the amount of B per
+\(1000/M_\mathrm{A}\) moles of A:
+\[
+m = \frac{1000\,x_\mathrm{B}}{x_\mathrm{A}\,M_\mathrm{A}} = \frac{1000\,x_\mathrm{B}}{(1-x_\mathrm{B})\,M_\mathrm{A}}.
+\]
+
+\stepn{4} \textbf{Dilute solutions.} When \(m\) is small compared with \(1000/M_\mathrm{A}\) (which is \(55.5\) for
+water), the denominator in Step~2 is nearly \(1000/M_\mathrm{A}\), so
+\[
+x_\mathrm{B} \approx \frac{m\,M_\mathrm{A}}{1000}.
+\]
+This approximation is the bridge between Raoult's law, written in mole fractions, and the laws for boiling and
+freezing points, written in molality (Section~\ref{sec:soln-bp-elevation}).
+\end{derivbox}
+
+\inwords{A kilogram of water is \(55.5\) moles of water molecules. A one-molal solution puts one solute particle
+among roughly every \(56\) water molecules, a mole fraction of about \(0.018\).}
+
+For the conversion between molarity and molality\index{molarity!and molality}, \chref{ch:basic} has already derived the two formulae we need:
+\(m = 1000\,c/(1000d - cM_\mathrm{B})\) and \(c = 10\,y\,d/M_\mathrm{B}\) for a solution of density \(d\) (in
+\(\mathrm{g\,mL^{-1}}\)) that is \(y\%\) solute by mass. The worked examples below use the ``convenient amount''
+method directly, because it needs no formula to be remembered and shows where each number comes from.
+
+\begin{exbox}{One solution, five measures}\label{ex:soln-glucose-measures}
+A solution of glucose (\(\mathrm{C_6H_{12}O_6}\), \(M = 180.16\ \mathrm{g\,mol^{-1}}\)) in water is \(10.0\%\)
+glucose by mass and has density \(1.04\ \mathrm{g\,mL^{-1}}\). Find its molality, the mole fraction of glucose, its
+molarity and its concentration in ppm.
+
+\emph{What we know.} Mass percentage \(10.0\), density \(1.04\ \mathrm{g\,mL^{-1}}\); \(M_\mathrm{water} = 18.02\
+\mathrm{g\,mol^{-1}}\).
+\emph{What we want.} \(m\), \(x_\mathrm{glucose}\), \(c\) and ppm.
+\emph{Plan.} Take \(100\ \mathrm{g}\) of solution, so that the masses can be read off the percentage; find the
+amounts; use the density for the volume.
+
+\emph{Solve.} \(100\ \mathrm{g}\) of solution holds \(10.0\ \mathrm{g}\) of glucose and \(90.0\ \mathrm{g}\) of
+water: \(n_\mathrm{glucose} = 10.0/180.16 = 0.0555\ \mathrm{mol}\) and \(n_\mathrm{water} = 90.0/18.02 =
+4.99\ \mathrm{mol}\).
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item Molality: \(m = 0.0555\ \mathrm{mol}/0.0900\ \mathrm{kg} = 0.617\ \mathrm{mol\,kg^{-1}}\).
+\item Mole fraction: \(x_\mathrm{glucose} = 0.0555/(0.0555 + 4.99) = 0.0110\).
+\item Molarity: the \(100\ \mathrm{g}\) of solution occupy \(100/1.04 = 96.2\ \mathrm{mL}\), so
+  \(c = 0.0555\ \mathrm{mol}/0.0962\ \mathrm{L} = 0.577\ \mathrm{M}\).
+\item ppm: \((10.0/100)\times10^6 = 1.00\times10^5\ \mathrm{ppm}\).
+\end{itemize}
+\emph{Check.} The dilute-solution formula gives \(x \approx mM_\mathrm{A}/1000 = 0.617\times18.02/1000 = 0.0111\),
+close to the exact \(0.0110\). The molarity is a little smaller than the molality because a litre of solution
+contains less than a kilogram of water. The ppm figure shows why ppm is kept for traces: for a \(10\%\) solution
+it is an unhelpfully large number.
+\end{exbox}
+
+\begin{exbox}{From mole fraction to molality, and back}\label{ex:soln-x-to-m}
+(a) An aqueous solution of ethylene glycol (ethane-1,2-diol) has a mole fraction of glycol of \(0.0500\). Find its
+molality. (b) Find the mole fraction of solute in a \(1.00\ \mathrm{mol\,kg^{-1}}\) aqueous solution.
+
+\emph{What we know.} \(x_\mathrm{B}\) in (a), \(m\) in (b); \(M_\mathrm{A} = 18.02\ \mathrm{g\,mol^{-1}}\).
+\emph{What we want.} \(m\) in (a), \(x_\mathrm{B}\) in (b).
+\emph{Plan.} The formulae of the derivation above; for (a), equivalently, take one mole of solution in total.
+
+\emph{Solve.} (a) One mole of solution holds \(0.0500\ \mathrm{mol}\) of glycol and \(0.950\ \mathrm{mol}\) of water,
+which is \(0.950\times18.02 = 17.1\ \mathrm{g}\). So \(m = 0.0500/0.0171 = 2.92\ \mathrm{mol\,kg^{-1}}\). (The formula
+gives the same: \(1000\times0.0500/(0.950\times18.02) = 2.92\).) (b) \(x_\mathrm{B} = 1.00/(1.00 + 1000/18.02) =
+1.00/56.5 = 0.0177\).
+\emph{Check.} In (b), \(x \approx mM_\mathrm{A}/1000 = 0.0180\), within \(2\%\) of the exact value: at one molal a
+solution is already ``dilute'' for most purposes. In (a) the approximation would give \(0.0500\times1000/18.02 =
+2.77\), five per cent low, because a mole fraction of \(0.05\) is no longer small.
+\end{exbox}
+
+\begin{misconception}
+``A \(10\%\) solution is \(10\%\) solute by moles.'' A percentage by mass and a mole fraction can be very different.
+The glucose solution of Example~\ref{ex:soln-glucose-measures} is \(10\%\) glucose by mass but only \(1.1\%\) by
+moles, because each glucose molecule is ten times as heavy as a water molecule. When a law of this chapter asks for
+a mole fraction, always divide each mass by its molar mass first.
+\end{misconception}
+
+Which measure should a question be answered in? The rule is simple: whichever the law in use is written in. The
+rest of the chapter uses mole fraction for vapour pressures, molality for boiling and freezing points and molarity
+for osmotic pressure, and the conversions above link them. With the language settled, we can ask the first
+physical question: how much of a substance will dissolve at all?
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item In brass, which component is the solvent? (Copper, the major component, whose crystal structure the alloy
+keeps; zinc is the solute.)
+\item Which measures of concentration change when a solution is heated? (Molarity, and the percentages that use a
+volume, because the solution expands; mass percentage, ppm, mole fraction and molality do not.)
+\item What is the molality of a solution with \(x_\mathrm{B} = 0.0100\) in water? (\(1000\times0.0100/(0.990\times
+18.02) = 0.561\ \mathrm{mol\,kg^{-1}}\).)
+\item Why is it easier to get the molality than the molarity from a mass percentage? (Molality needs only masses;
+molarity also needs the density, to find the volume.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Solubility}\label{sec:soln-part-solubility}
+
+Sugar keeps dissolving in tea until, at some point, crystals lie undissolved at the bottom of the cup. Oxygen
+dissolves in a lake, but only a few milligrams per litre, and fish suffocate in water that is too warm. Why does
+dissolving stop where it does, and what moves the stopping point? \chref{ch:equilibrium}
+(Section~\ref{sec:eqm-physical-equilibrium}) gave the first answer: a saturated solution is a dynamic equilibrium
+between dissolving and crystallising, or between a gas dissolving and escaping. This part looks at the two cases
+in turn: first solids in liquids, whose solubility depends mainly on temperature, then gases in liquids, whose
+solubility depends strongly on pressure as well.
+
+\subsection{Solubility of a solid in a liquid}\label{sec:soln-solid-solubility}
+
+\subsubsection{Saturation is an equilibrium}
+
+When a solid is added to a liquid, particles leave the surface of the crystal and spread into the liquid. Some of
+the dissolved particles, wandering at random, strike the crystal and stick back on. At first the solution is
+dilute and the return traffic is light, so the solid dissolves; as the solution becomes more crowded the rate of
+return grows, until it equals the rate of dissolving:
+\[
+\text{solute (solid)} + \text{solvent} \rightleftharpoons \text{solution}.
+\]
+The solution is then \textbf{saturated}\index{saturated solution}: it holds as much solute as it can at that temperature and pressure, in
+dynamic equilibrium with the undissolved solid. A solution holding less is \textbf{unsaturated}\index{unsaturated solution}. The concentration
+of the saturated solution is the \textbf{solubility}\index{solubility}, usually given as grams of solute per \(100\ \mathrm{g}\) of
+solvent, or in \(\mathrm{mol\,L^{-1}}\). For sparingly soluble salts, \chref{ch:equilibrium} wrote the same
+equilibrium as a solubility product\index{solubility product} \(K_\mathrm{sp}\) (Section~\ref{sec:eqm-solubility-product}).
+
+\subsubsection{Like dissolves like}
+
+Why does common salt dissolve in water but not in petrol, while naphthalene dissolves in benzene but not in water?
+To dissolve, a solute particle must be pulled out of its own solid and surrounded by solvent molecules. That costs
+energy where solute--solute and solvent--solvent attractions are broken and returns energy where solute--solvent
+attractions are formed. Dissolving goes well when the new attractions are comparable with the old ones. Ionic and
+polar solutes dissolve in polar solvents, whose dipoles can attach to ions (the ion--dipole and hydrogen-bonding
+forces of \chref{ch:bonding}); non-polar solutes dissolve in non-polar solvents, where every attraction is a weak
+dispersion force and nothing much is lost. Salt does not dissolve in petrol because the hydrocarbon molecules,
+attracting an ion only by dispersion forces, cannot repay the large lattice enthalpy. Naphthalene does not dissolve
+in water because to make room for it the water would have to give up hydrogen bonds and receive only dispersion
+forces in return. Hence the chemist's rule of thumb, \textbf{like dissolves like}\index{like dissolves like}.
+
+\subsubsection{The effect of temperature}
+
+The energy bookkeeping of dissolving was set out in \chref{ch:thermo} (Section~\ref{sec:thermo-family-solution}):
+for an ionic solid, the enthalpy of solution\index{enthalpy of solution}\index{enthalpy!of solution} is the sum of the lattice enthalpy\index{lattice enthalpy} (positive, breaking up the crystal)
+and the hydration enthalpy\index{hydration enthalpy} of the ions (negative, surrounding them with water),
+\(\Delta_\mathrm{sol}H = \Delta_\mathrm{lattice}H + \Delta_\mathrm{hyd}H\). For sodium chloride the two nearly cancel,
+and \(\Delta_\mathrm{sol}H = +4\ \mathrm{kJ\,mol^{-1}}\).
+
+Since a saturated solution is at equilibrium, Le Chatelier's principle\index{Le Chatelier's principle} (\chref{ch:equilibrium},
+Section~\ref{sec:eqm-changing-temperature}) says how it responds to heating:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item If dissolving is \textbf{endothermic}\index{solubility!effect of temperature} (\(\Delta_\mathrm{sol}H > 0\)), heating favours the forward, heat-absorbing
+  direction, and the solubility \emph{rises} with temperature. Most salts behave like this (potassium nitrate,
+  ammonium chloride), and so does sugar.
+\item If dissolving is \textbf{exothermic} (\(\Delta_\mathrm{sol}H < 0\)), heating favours the reverse direction, and
+  the solubility \emph{falls} as the temperature rises. Calcium hydroxide and cerium(III) sulphate are examples.
+\item If \(\Delta_\mathrm{sol}H\) is close to zero, the solubility hardly changes. Sodium chloride is the classic case
+  (Figure~\ref{fig:soln-solubility-temperature}).
+\end{itemize}
+(For the record, the enthalpy that decides the slope is the one for dissolving into a solution that is already
+nearly saturated, which can differ from the value for dissolving into pure water. The rule is still a good guide.)
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{soln_solubility_temperature}
+\figcaption{fig:soln-solubility-temperature}{Solubility in water against temperature for three salts (approximate handbook values). Dissolving potassium nitrate is strongly endothermic, so its solubility rises steeply; ammonium chloride rises more gently; sodium chloride, with \(\Delta_\mathrm{sol}H \approx +4\ \mathrm{kJ\,mol^{-1}}\), barely changes. A hot saturated solution of potassium nitrate deposits most of its salt on cooling.}
+\end{figure}
+
+\inwords{A solid that soaks up heat as it dissolves dissolves more when you supply heat; one that gives out heat as it
+dissolves dissolves less when you heat it, because heating pushes the equilibrium the heat-absorbing way.}
+
+Pressure has almost no effect on the solubility of a solid in a liquid, because solids and liquids are nearly
+incompressible: squeezing the system cannot reduce its volume appreciably by moving solute into or out of solution.
+
+\begin{exbox}{Crystallising potassium nitrate}\label{ex:soln-kno3-crystallise}
+A solution of potassium nitrate saturated at \(333\ \mathrm{K}\) (\(60\,^\circ\mathrm{C}\)) contains \(100\ \mathrm{g}\)
+of water. It is cooled to \(293\ \mathrm{K}\) (\(20\,^\circ\mathrm{C}\)). Using the solubilities \(110\ \mathrm{g}\) and
+\(31.6\ \mathrm{g}\) per \(100\ \mathrm{g}\) of water at the two temperatures
+(Figure~\ref{fig:soln-solubility-temperature}), find the mass of crystals formed. Would the same method purify
+sodium chloride?
+
+\emph{What we know.} Solubilities at the two temperatures; the mass of water, which does not change.
+\emph{What we want.} The mass that comes out of solution.
+\emph{Plan.} The solution holds as much as the solubility allows at each temperature; the difference crystallises.
+
+\emph{Solve.} At \(333\ \mathrm{K}\) the solution holds \(110\ \mathrm{g}\) of salt; at \(293\ \mathrm{K}\) the same
+water can hold only \(31.6\ \mathrm{g}\). So \(110 - 31.6 = 78.4\ \mathrm{g}\) crystallises, about \(71\%\) of the
+salt. For sodium chloride the solubilities are about \(37.3\) and \(36.0\ \mathrm{g}\): only \(1.3\ \mathrm{g}\) would
+come out, so salt is crystallised by evaporating the water instead, as in a salt pan.
+\emph{Check.} The large yield matches the steep curve of potassium nitrate, which reflects its strongly endothermic
+enthalpy of solution (about \(+35\ \mathrm{kJ\,mol^{-1}}\)). Crystallisation as a method of purification is treated in
+\chref{ch:purification}.
+\end{exbox}
+
+\begin{misconception}
+``Everything dissolves better in hot water.'' Only when dissolving is endothermic. For a solid that dissolves
+exothermically the solubility falls with temperature, and for gases (next subsection) it almost always falls: the
+solubility follows the sign of \(\Delta_\mathrm{sol}H\), as Le Chatelier's principle requires, not a general rule
+that heat helps.
+\end{misconception}
+
+Solids, then, are steered by temperature and barely notice pressure. Gases are different: their volume changes
+greatly with pressure, and so does their solubility.
+
+\subsection{Solubility of a gas: Henry's law}\label{sec:soln-henry}
+
+\subsubsection{Why pressure matters for a gas}
+
+Open a bottle of soda water and it fizzes; leave it open and it goes flat. In the sealed bottle the space above
+the liquid holds carbon dioxide at several bar, and the liquid holds a large amount of dissolved gas in equilibrium
+with it. Opening the bottle lets the gas above escape, the pressure falls to that of the atmosphere, and the
+dissolved gas is no longer at equilibrium: it comes out as bubbles. So the amount of a gas that dissolves depends on
+the pressure of that gas above the liquid. William Henry measured the relation in 1803\index{solubility!of gases}.
+
+The reason is the balance of rates of \chref{ch:equilibrium}, now with a gas (Figure~\ref{fig:soln-henry-picture}).
+Gas molecules strike the liquid surface, and some enter it, at a rate proportional to how many molecules there are
+in each unit volume of the gas, which is proportional to its pressure (\(n/V = p/RT\)). Dissolved molecules reach
+the surface and escape at a rate proportional to how crowded they are in the liquid, that is, to their mole fraction
+\(x\). At equilibrium the two rates are equal:
+\[
+k_\text{in}\,p = k_\text{out}\,x \quad\Longrightarrow\quad p = \frac{k_\text{out}}{k_\text{in}}\,x = K_\mathrm{H}\,x .
+\]
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{soln_henry_picture}
+\figcaption{fig:soln-henry-picture}{Henry's law, molecule by molecule. Doubling the pressure of the gas above the liquid doubles the number of molecules striking the surface each second (more molecules per unit volume), so at the new equilibrium the liquid must hold twice as many dissolved molecules before escapes balance arrivals.}
+\end{figure}
+
+\begin{keybox}{Henry's law}
+At a given temperature, the partial pressure of a gas\index{Henry's law} in equilibrium with a solution is proportional to the mole
+fraction of the gas in the solution:
+\[
+p = K_\mathrm{H}\,x .
+\]
+\(K_\mathrm{H}\), the \textbf{Henry's law constant}\index{Henry's law constant}, has the units of pressure and depends on the gas, the solvent and
+the temperature. Equivalently, the solubility of a gas (as mole fraction, or as mass per unit volume of a dilute
+solution) is proportional to its partial pressure above the solution.
+\end{keybox}
+
+\inwords{Double the pressure of a gas above a liquid and twice as much of it dissolves. The larger \(K_\mathrm{H}\), the
+\emph{less} soluble the gas: a large \(K_\mathrm{H}\) means a large pressure is needed to push even a small mole
+fraction into the liquid.}
+
+The law holds for each gas of a mixture separately, using its own partial pressure: air is \(78\%\) nitrogen and
+\(21\%\) oxygen by moles, so at a total pressure of \(1\ \mathrm{bar}\) water at the surface of a lake dissolves
+oxygen as though pure oxygen were present at \(0.21\ \mathrm{bar}\). Table~\ref{tab:soln-henry-constants} gives NCERT's
+values of \(K_\mathrm{H}\) for some gases in water.
+
+\begin{tablebox}{Henry's law constants of some gases (in water unless stated)}
+\centering\small
+\begin{tabular}{@{}lcc@{\qquad}lcc@{}}\toprule
+Gas & \(T\) / K & \(K_\mathrm{H}\) / kbar & Gas & \(T\) / K & \(K_\mathrm{H}\) / kbar \\
+\midrule
+He & 293 & 144.97 & argon & 298 & 40.3 \\
+\(\mathrm{H_2}\) & 293 & 69.16 & \(\mathrm{CO_2}\) & 298 & 1.67 \\
+\(\mathrm{N_2}\) & 293 & 76.48 & formaldehyde & 298 & \(1.83\times10^{-5}\) \\
+\(\mathrm{N_2}\) & 303 & 88.84 & methane\(^\ast\) & 298 & 0.413 \\
+\(\mathrm{O_2}\) & 293 & 34.86 & vinyl chloride\(^\ast\) & 298 & 0.611 \\
+\(\mathrm{O_2}\) & 303 & 46.82 & & & \\
+\bottomrule
+\end{tabular}
+
+\smallskip{\small \(^\ast\)In benzene, not water (NCERT's values).}
+\label{tab:soln-henry-constants}
+\end{tablebox}
+
+Two patterns stand out. First, \(K_\mathrm{H}\) rises with temperature for both nitrogen and oxygen, so these gases
+become \emph{less} soluble as water warms. Second, the values for water span an enormous range. Helium, hydrogen and nitrogen,
+small non-polar molecules attracted to water only by weak dispersion forces, are the least soluble; carbon dioxide,
+a larger, more polarisable molecule whose polar \(\mathrm{C{=}O}\) bonds attract water molecules (only a small part of it
+reacts to give carbonic acid), is far more soluble; formaldehyde, which forms hydrogen bonds
+with water and adds water to its \(\mathrm{C{=}O}\) group, is enormously soluble. That trend is a warning about the
+limits of the law, taken up below.
+
+\begin{exbox}{Nitrogen dissolved from air}\label{ex:soln-henry-n2}
+Air with a partial pressure of nitrogen of \(0.78\ \mathrm{bar}\) is in contact with water at \(293\ \mathrm{K}\). How
+many millimoles of nitrogen dissolve in \(1.00\ \mathrm{L}\) of water? \(K_\mathrm{H}(\mathrm{N_2}) =
+76.48\ \mathrm{kbar}\).
+
+\emph{What we know.} \(p_{\mathrm{N_2}} = 0.78\ \mathrm{bar}\), \(K_\mathrm{H} = 76.48\times10^3\ \mathrm{bar}\); \(1.00\
+\mathrm{L}\) of water is \(1000\ \mathrm{g}\), or \(1000/18.02 = 55.5\ \mathrm{mol}\).
+\emph{What we want.} \(n_{\mathrm{N_2}}\) in millimoles.
+\emph{Plan.} \(x = p/K_\mathrm{H}\), with both pressures in the same unit; then, since \(x\) is tiny,
+\(n_{\mathrm{N_2}} \approx x\,n_\mathrm{water}\).
+
+\emph{Solve.} \(x = 0.78/76\,480 = 1.02\times10^{-5}\). Then \(n_{\mathrm{N_2}} = x\,n_\mathrm{water}/(1-x) \approx
+1.02\times10^{-5}\times55.5 = 5.7\times10^{-4}\ \mathrm{mol} = 0.57\ \mathrm{mmol}\) (about \(16\ \mathrm{mg}\)).
+\emph{Check.} The kilobar in \(K_\mathrm{H}\) must be turned into bar, or the answer is a thousand times too large.
+The answer is small, as expected for a gas with so large a \(K_\mathrm{H}\): a litre of water holds only about
+\(14\ \mathrm{mL}\) of nitrogen gas.
+\end{exbox}
+
+\begin{misconception}
+``A large Henry's constant means a very soluble gas.'' The reverse. In \(p = K_\mathrm{H}x\), a large \(K_\mathrm{H}\)
+gives a small \(x\) at a given pressure. Helium (\(145\ \mathrm{kbar}\)) is the least soluble gas in the table and
+carbon dioxide (\(1.67\ \mathrm{kbar}\)) one of the most soluble. (Some books write the law the other way round, as
+\(c = k_\mathrm{H}p\); then a large constant does mean high solubility. Always look at how the law is written.)
+\end{misconception}
+
+\subsubsection{Henry's law at work}
+
+\textbf{Soft drinks and soda water.}\index{soda water} To get a lot of carbon dioxide into the drink, the bottle is sealed under a
+high pressure of the gas. The next example puts numbers to it.
+
+\begin{exbox}{The carbon dioxide in a bottle of soda}\label{ex:soln-soda}
+A \(500\ \mathrm{mL}\) bottle of soda water (take it as \(500\ \mathrm{g}\) of water) is sealed at \(298\ \mathrm{K}\)
+under a partial pressure of carbon dioxide of \(2.5\ \mathrm{bar}\). \(K_\mathrm{H}(\mathrm{CO_2}) = 1.67\ \mathrm{kbar}\).
+(a) What mass of \(\mathrm{CO_2}\) is dissolved? (b) What volume would it occupy as a gas at \(298\ \mathrm{K}\) and
+\(1\ \mathrm{bar}\)? (c) What fraction stays dissolved once the bottle has stood open long enough to come to
+equilibrium with air, in which \(p_{\mathrm{CO_2}} \approx 4\times10^{-4}\ \mathrm{bar}\)?
+
+\emph{What we know.} \(p\), \(K_\mathrm{H}\), the mass of water (\(500/18.02 = 27.7\ \mathrm{mol}\)).
+\emph{What we want.} Mass and gas volume of dissolved \(\mathrm{CO_2}\); the fraction left after opening.
+\emph{Plan.} \(x = p/K_\mathrm{H}\); amount \(n = x\,n_\mathrm{water}/(1-x)\); mass \(= nM\); volume \(= nRT/p\) with
+\(R = 0.0831\ \mathrm{L\,bar\,mol^{-1}\,K^{-1}}\). In (c) the amount dissolved is proportional to the pressure.
+
+\emph{Solve.} (a) \(x = 2.5/1670 = 1.50\times10^{-3}\); \(n = 1.50\times10^{-3}\times27.7/(1-0.0015) =
+0.0416\ \mathrm{mol}\), which is \(0.0416\times44.01 = 1.83\ \mathrm{g}\). (b) \(V = 0.0416\times0.0831\times298/1 =
+1.03\ \mathrm{L}\): twice the volume of the bottle. (c) The ratio of pressures is \(4\times10^{-4}/2.5 = 1.6\times10^{-4}\),
+so only \(0.016\%\) of the gas stays dissolved: the drink goes completely flat.
+\emph{Check.} A litre of gas from half a litre of drink matches the vigorous fizz on opening. In real soda some of the
+\(\mathrm{CO_2}\) is present as carbonic acid, which is why the drink is slightly acidic; Henry's law counts only the
+dissolved gas.
+\end{exbox}
+
+\textbf{Divers and the bends.}\index{bends (decompression sickness)} Under water the pressure rises by about \(1\ \mathrm{bar}\) for every \(10\ \mathrm{m}\) of
+depth, and a diver breathes air at the pressure of the surrounding water, so that the lungs are not crushed. At a
+depth of \(30\ \mathrm{m}\) the air in the lungs is at about \(4\ \mathrm{bar}\), and by Henry's law four times as much
+nitrogen dissolves in the blood as at the surface. If the diver comes up quickly, the pressure falls and the extra
+nitrogen comes out of solution as bubbles, exactly as in an opened bottle; bubbles in the joints and blood vessels
+cause the pain and danger of \textbf{decompression sickness}\index{decompression sickness} (``the bends''). Divers avoid it by rising slowly, so that
+the gas leaves through the lungs, and on deep dives by breathing mixtures in which much of the nitrogen is replaced
+by helium, which is even less soluble in blood (NCERT quotes a mixture of \(11.7\%\) helium, \(56.2\%\) nitrogen and
+\(32.1\%\) oxygen).
+
+\begin{exbox}{Why divers must rise slowly}\label{ex:soln-diver}
+Treat blood as water and use \(K_\mathrm{H}(\mathrm{N_2}) = 88.84\ \mathrm{kbar}\) (the value at \(303\ \mathrm{K}\), the
+nearest in Table~\ref{tab:soln-henry-constants} to body temperature). A diver at \(30\ \mathrm{m}\) breathes air at
+\(4.0\ \mathrm{bar}\), with \(78\%\) nitrogen. How much extra nitrogen is dissolved in each litre of blood compared with
+the surface (\(1.0\ \mathrm{bar}\))? What volume would it make as gas at \(310\ \mathrm{K}\) and \(1\ \mathrm{bar}\) if it
+all came out at once?
+
+\emph{What we know.} \(p_{\mathrm{N_2}} = 0.78\ \mathrm{bar}\) at the surface and \(4.0\times0.78 = 3.12\ \mathrm{bar}\) at
+depth; one litre of ``blood'' \(= 55.5\ \mathrm{mol}\) of water.
+\emph{What we want.} The extra amount dissolved, and its volume as a gas.
+\emph{Plan.} \(n \approx (p/K_\mathrm{H})\times55.5\) at each pressure; subtract; \(V = nRT/p\).
+
+\emph{Solve.} Surface: \(n = (0.78/88\,840)\times55.5 = 4.87\times10^{-4}\ \mathrm{mol}\); depth: four times as much,
+\(1.95\times10^{-3}\ \mathrm{mol}\). Extra: \(1.46\times10^{-3}\ \mathrm{mol}\). As gas at \(310\ \mathrm{K}\) and
+\(1\ \mathrm{bar}\): \(V = 1.46\times10^{-3}\times0.0831\times310 = 0.038\ \mathrm{L} = 38\ \mathrm{mL}\) per litre of blood.
+\emph{Check.} An adult has about five litres of blood, so nearly \(0.2\ \mathrm{L}\) of nitrogen would have to come out;
+released slowly it is breathed away, released at once it forms bubbles. (Blood and fatty tissue dissolve nitrogen
+somewhat better than water, so the real figure is larger.)
+\end{exbox}
+
+\textbf{High altitude.} At high altitudes the partial pressure of oxygen is lower than at sea level, so less oxygen
+dissolves in the blood and tissues. Climbers become weak and unable to think clearly, a condition called
+\textbf{anoxia}\index{anoxia}; they acclimatise slowly or carry oxygen.
+
+\textbf{Aquatic life.} Fish depend on the oxygen dissolved in water. With \(K_\mathrm{H}(\mathrm{O_2}) = 34.86\
+\mathrm{kbar}\) at \(293\ \mathrm{K}\), water in contact with air (\(p_{\mathrm{O_2}} = 0.21\ \mathrm{bar}\)) holds about
+\(10\ \mathrm{mg}\) of oxygen per litre (measured: about \(9\)). A small amount, and it falls as the water warms.
+
+\begin{exbox}{Warm water holds less oxygen}\label{ex:soln-oxygen-warm}
+By what percentage does the solubility of oxygen in water fall when the water warms from \(293\ \mathrm{K}\) to
+\(303\ \mathrm{K}\), at the same partial pressure? Use Table~\ref{tab:soln-henry-constants}.
+
+\emph{What we know.} \(K_\mathrm{H} = 34.86\ \mathrm{kbar}\) at \(293\ \mathrm{K}\) and \(46.82\ \mathrm{kbar}\) at \(303\
+\mathrm{K}\).
+\emph{What we want.} The fractional fall in \(x\).
+\emph{Plan.} At fixed \(p\), \(x = p/K_\mathrm{H}\), so \(x_{303}/x_{293} = K_{\mathrm{H},293}/K_{\mathrm{H},303}\).
+
+\emph{Solve.} \(x_{303}/x_{293} = 34.86/46.82 = 0.745\). The solubility falls by about \(25\%\) for a \(10\ \mathrm{K}\) rise.
+\emph{Check.} The direction agrees with experience: warm soda goes flat faster, and hot water from a power station
+discharged into a river (``thermal pollution'') can starve fish of oxygen. Dissolving a gas is exothermic (the gas
+molecules are attracted by the solvent, and no attractions between gas molecules have to be broken first), so Le
+Chatelier's principle predicts lower solubility when heated, as the numbers show.
+\end{exbox}
+
+\subsubsection{Limits of Henry's law}
+
+The derivation assumed that a dissolved gas molecule simply sits among the solvent molecules and can leave again
+unchanged. The law therefore holds well for gases that do not react with the solvent, at low concentrations and at
+moderate pressures. It fails:\index{Henry's law!limits of}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item for gases that \textbf{react} with the solvent, ionise in it or bind strongly to it: hydrogen chloride dissolves
+  in water far beyond Henry's law because almost all of it becomes \(\mathrm{H_3O^+}\) and \(\mathrm{Cl^-}\), which no
+  longer count as dissolved gas; ammonia because it forms strong hydrogen bonds with water (less than one per cent of
+  it becomes \(\mathrm{NH_4^+}\) and \(\mathrm{OH^-}\));
+\item at \textbf{high pressures}, where the gas is far from ideal, and at \textbf{high concentrations}, where the
+  dissolved molecules are close enough to affect one another.
+\end{itemize}
+For carbon dioxide the law holds for the dissolved \(\mathrm{CO_2}\) molecules, which are most of the gas; the small part
+that becomes carbonic acid adds a little extra.
+
+\begin{misconception}
+``Henry's law says gases dissolve better at high temperature, because more molecules hit the surface.'' Henry's law
+is a statement at \emph{fixed} temperature; it says nothing about how \(K_\mathrm{H}\) changes. The data show that
+\(K_\mathrm{H}\) rises with temperature, so gases become less soluble on heating; boiling water drives out nearly all
+its dissolved air, which is why boiled and cooled water tastes flat.
+\end{misconception}
+
+Henry's law is our first example of a pattern that runs through the rest of the chapter: at equilibrium, the
+pressure of a substance's vapour above a solution is proportional to how much of that substance the solution
+contains. Applied to the solvent instead of the solute, the same idea becomes Raoult's law.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Why does pressure affect the solubility of a gas but hardly that of a solid? (Dissolving a gas removes gas
+volume, which compression favours; solids and liquids are nearly incompressible.)
+\item Which is more soluble in water at \(293\ \mathrm{K}\), hydrogen or oxygen? (Oxygen: its \(K_\mathrm{H}\), \(34.86\
+\mathrm{kbar}\), is smaller than hydrogen's, \(69.16\ \mathrm{kbar}\).)
+\item Dissolving ammonium nitrate in water makes the water cold. Does its solubility rise or fall with temperature?
+(Rise: dissolving is endothermic.)
+\item Why do divers on deep dives breathe air diluted with helium? (Helium is less soluble in blood than nitrogen,
+so less gas comes out of solution as the diver rises.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Vapour Pressure of Solutions}\label{sec:soln-part-vapour}
+
+Every colligative property of this chapter, and every azeotrope, follows from one question: what happens to the
+vapour pressure of a liquid when something else is mixed into it? This part answers that question, first for two
+liquids that both evaporate, then for a solid that does not. The answer is Raoult's law, which \chref{ch:purification}
+used without proof to explain fractional distillation; here it is derived from the same balance of escaping and
+returning molecules that gave Henry's law.
+
+\subsection{Vapour pressure: what we already know}\label{sec:soln-vp-recall}
+
+\chref{ch:gases} (Section~\ref{sec:gas-liquid-state}) defined the \textbf{vapour pressure}\index{vapour pressure} of a pure liquid as the
+pressure of its vapour in equilibrium with the liquid at a given temperature. In a closed vessel, molecules at the
+surface with enough energy escape at a rate fixed by the temperature, vapour molecules return at a rate proportional
+to their pressure, and the vapour pressure is the pressure at which the two rates balance
+(Figure~\ref{fig:eqm-liquid-vapour-equilibrium}). Three facts from that chapter are needed here:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item The vapour pressure depends only on the liquid and the temperature, not on the amount of liquid or the size
+  of the vessel.
+\item It rises steeply with temperature, as described by the Clausius--Clapeyron equation\index{Clausius--Clapeyron equation},
+  \(\ln(p_2/p_1) = (\Delta_\mathrm{vap}H/R)(1/T_1 - 1/T_2)\).
+\item A liquid boils when its vapour pressure equals the external pressure; the normal boiling point\index{boiling point!normal} is the
+  temperature at which the vapour pressure reaches \(1\ \mathrm{atm}\) (\(1.013\ \mathrm{bar}\)).
+\end{itemize}
+We write \(p^\circ_\mathrm{A}\) for the vapour pressure of pure A at the temperature of interest (the \(^\circ\) here
+means ``pure'', as in NCERT; it is not the standard-state mark of thermodynamics), and \(p_\mathrm{A}\) for the partial
+pressure of A in the vapour above a solution.
+
+\subsection{Raoult's law for two volatile liquids}\label{sec:soln-raoult-volatile}
+
+\subsubsection{The molecular argument}
+
+Mix two liquids A and B that dissolve in each other in all proportions, such as benzene and toluene, and seal the
+mixture in a vessel. Both evaporate, and the vapour above contains both. How large is each partial pressure?
+
+Look at the surface of the solution\index{Raoult's law!derivation} (Figure~\ref{fig:soln-raoult-surface}). Suppose, as is nearly true for benzene
+and toluene, that A and B molecules are so alike that a molecule of A is held into the liquid just as firmly
+whether its neighbours are A or B. Then each A molecule at the surface has the same chance of escaping per second as
+it would in pure A. But only a fraction of the surface is now occupied by A molecules, and if the liquid is evenly
+mixed that fraction is the mole fraction \(x_\mathrm{A}\).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{soln_raoult_surface}
+\figcaption{fig:soln-raoult-surface}{Why a solution has a lower vapour pressure than its solvent. Left: pure solvent, every surface site occupied by a solvent molecule (blue), any of which may escape. Right: a solution in which a quarter of the particles are a non-volatile solute (grey); a quarter of the surface sites can no longer send solvent molecules into the vapour, so the escape rate, and with it the equilibrium vapour pressure, falls to three quarters.}
+\end{figure}
+
+\begin{derivbox}{Raoult's law from the balance of rates}
+\stepn{1} \textbf{Pure A.} Escape rate per unit area \(= r_\mathrm{A}\), a number fixed by the temperature. Return rate
+per unit area \(= k\,p_\mathrm{A}\), proportional to the pressure of A in the vapour (\(n/V = p/RT\)). At equilibrium
+\(r_\mathrm{A} = k\,p^\circ_\mathrm{A}\).
+
+\stepn{2} \textbf{A in the solution.} Only the fraction \(x_\mathrm{A}\) of the surface is A, and each surface A molecule
+escapes as readily as before, so the escape rate is \(x_\mathrm{A}r_\mathrm{A}\). Any A molecule arriving from the
+vapour can be captured (a molecule striking the surface sinks into the liquid wherever it lands), so the return rate
+is still \(k\,p_\mathrm{A}\).
+
+\stepn{3} \textbf{Equilibrium.} \(k\,p_\mathrm{A} = x_\mathrm{A}r_\mathrm{A} = x_\mathrm{A}\,k\,p^\circ_\mathrm{A}\), so
+\[
+p_\mathrm{A} = x_\mathrm{A}\,p^\circ_\mathrm{A}, \qquad\text{and in the same way}\qquad p_\mathrm{B} = x_\mathrm{B}\,p^\circ_\mathrm{B}.
+\]
+The assumptions are visible: A and B are held equally firmly by either kind of neighbour, the surface has the same
+composition as the bulk, and the vapour is an ideal gas.
+\end{derivbox}
+
+\begin{keybox}{Raoult's law}
+For a solution of volatile liquids\index{Raoult's law}, the partial vapour pressure of each component is equal to its vapour pressure
+when pure multiplied by its mole fraction in the solution:
+\[
+p_\mathrm{A} = x_\mathrm{A}\,p^\circ_\mathrm{A},\qquad p_\mathrm{B} = x_\mathrm{B}\,p^\circ_\mathrm{B},\qquad
+p_\text{total} = p_\mathrm{A} + p_\mathrm{B} = p^\circ_\mathrm{B} + (p^\circ_\mathrm{A} - p^\circ_\mathrm{B})\,x_\mathrm{A}.
+\]
+\end{keybox}
+
+\inwords{Each liquid escapes from the mixture as readily as it does on its own, but only from the share of the
+surface it occupies, so its vapour pressure is cut down in proportion to its mole fraction.}
+
+The last form of \(p_\text{total}\) comes from Dalton's law of partial pressures\index{Dalton's law of partial pressures} (\chref{ch:gases},
+Section~\ref{sec:gas-dalton-s-law}) and \(x_\mathrm{B} = 1 - x_\mathrm{A}\). It is a straight line: as \(x_\mathrm{A}\)
+goes from \(0\) to \(1\), the total pressure runs from \(p^\circ_\mathrm{B}\) to \(p^\circ_\mathrm{A}\), and each partial
+pressure is a straight line from zero to the pure value (Figure~\ref{fig:soln-ideal-vp}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{soln_ideal_vp}
+\figcaption{fig:soln-ideal-vp}{Vapour pressure against composition for benzene and toluene at \(298\ \mathrm{K}\), an almost ideal pair (\(p^\circ = 95.1\) and \(28.4\ \mathrm{mmHg}\)). The two partial pressures (thin lines) and the total (thick) are straight lines, as Raoult's law requires. The dashed curve gives the total pressure against the mole fraction of benzene in the \emph{vapour}: at every pressure it lies to the right of the liquid line, so the vapour is richer in benzene, the more volatile liquid.}
+\end{figure}
+
+\subsubsection{The composition of the vapour}
+
+Dalton's law also gives the composition of the vapour: the mole fraction of A in the vapour, \(y_\mathrm{A}\), is its
+share of the total pressure.
+
+\begin{derivbox}{Vapour composition from Raoult and Dalton}
+\stepn{1} By Dalton's law, \(y_\mathrm{A} = p_\mathrm{A}/p_\text{total}\). With Raoult's law,
+\[
+y_\mathrm{A} = \frac{x_\mathrm{A}p^\circ_\mathrm{A}}{x_\mathrm{A}p^\circ_\mathrm{A} + x_\mathrm{B}p^\circ_\mathrm{B}}.
+\]
+
+\stepn{2} \textbf{The vapour is richer in the more volatile liquid.} Divide \(y_\mathrm{A}\) by \(y_\mathrm{B} =
+x_\mathrm{B}p^\circ_\mathrm{B}/p_\text{total}\):
+\[
+\frac{y_\mathrm{A}}{y_\mathrm{B}} = \frac{x_\mathrm{A}}{x_\mathrm{B}}\times\frac{p^\circ_\mathrm{A}}{p^\circ_\mathrm{B}}.
+\]
+If A is the more volatile (\(p^\circ_\mathrm{A} > p^\circ_\mathrm{B}\)), the ratio of A to B is larger in the vapour than
+in the liquid, by the factor \(p^\circ_\mathrm{A}/p^\circ_\mathrm{B}\).
+
+\stepn{3} \textbf{Total pressure from the vapour composition.} Raoult's law gives \(x_\mathrm{A} =
+p_\mathrm{A}/p^\circ_\mathrm{A} = y_\mathrm{A}p_\text{total}/p^\circ_\mathrm{A}\), and similarly for B. The two liquid mole
+fractions add up to 1, so
+\[
+\frac{y_\mathrm{A}p_\text{total}}{p^\circ_\mathrm{A}} + \frac{y_\mathrm{B}p_\text{total}}{p^\circ_\mathrm{B}} = 1
+\quad\Longrightarrow\quad
+\frac{1}{p_\text{total}} = \frac{y_\mathrm{A}}{p^\circ_\mathrm{A}} + \frac{y_\mathrm{B}}{p^\circ_\mathrm{B}}.
+\]
+This is the dashed curve of Figure~\ref{fig:soln-ideal-vp}: plotted against \(y\), the total pressure is not a
+straight line.
+\end{derivbox}
+
+\inwords{The liquid that escapes more easily on its own grabs a bigger share of the vapour than of the liquid.
+Condense that vapour and evaporate it again, and it is enriched again: that is fractional distillation\index{fractional distillation}\index{distillation!fractional}.}
+
+\begin{exbox}{Vapour pressure and vapour of a benzene--toluene mixture}\label{ex:soln-raoult-mixture}
+At \(298\ \mathrm{K}\) the vapour pressures of benzene and toluene are \(95.1\) and \(28.4\ \mathrm{mmHg}\). A solution is
+made from \(78.0\ \mathrm{g}\) of benzene (\(M = 78.11\ \mathrm{g\,mol^{-1}}\)) and \(46.0\ \mathrm{g}\) of toluene (\(M =
+92.14\ \mathrm{g\,mol^{-1}}\)). Assuming ideal behaviour, find the partial pressures, the total vapour pressure and the
+mole fraction of benzene in the vapour.
+
+\emph{What we know.} Masses, molar masses, \(p^\circ\) values.
+\emph{What we want.} \(p_\mathrm{benzene}\), \(p_\mathrm{toluene}\), \(p_\text{total}\), \(y_\mathrm{benzene}\).
+\emph{Plan.} Moles, then mole fractions; Raoult for each partial pressure; Dalton for the total and for \(y\).
+
+\emph{Solve.} \(n_\mathrm{benzene} = 78.0/78.11 = 0.999\ \mathrm{mol}\), \(n_\mathrm{toluene} = 46.0/92.14 =
+0.499\ \mathrm{mol}\); \(x_\mathrm{benzene} = 0.999/1.498 = 0.667\), \(x_\mathrm{toluene} = 0.333\).
+\[
+p_\mathrm{benzene} = 0.667\times95.1 = 63.4\ \mathrm{mmHg},\quad p_\mathrm{toluene} = 0.333\times28.4 = 9.5\ \mathrm{mmHg},\quad
+p_\text{total} = 72.9\ \mathrm{mmHg}.
+\]
+\(y_\mathrm{benzene} = 63.4/72.9 = 0.870\).
+\emph{Check.} The total lies between the two pure vapour pressures, as it must. The liquid is two-thirds benzene, the
+vapour \(87\%\) benzene. The shortcut of Step~3 gives back the same total: \(1/(0.870/95.1 + 0.130/28.4) = 72.9\
+\mathrm{mmHg}\).
+\end{exbox}
+
+\begin{exbox}{A second evaporation enriches the vapour again}\label{ex:soln-second-evaporation}
+The vapour of Example~\ref{ex:soln-raoult-mixture} is condensed, and the liquid obtained is allowed to come to
+equilibrium with its own vapour at \(298\ \mathrm{K}\). Find the new vapour composition. What liquid composition gives
+a total vapour pressure of \(60.0\ \mathrm{mmHg}\)?
+
+\emph{What we know.} The condensate has \(x_\mathrm{benzene} = 0.870\); \(p^\circ\) values as before.
+\emph{What we want.} The new \(y_\mathrm{benzene}\); the \(x_\mathrm{benzene}\) for \(p_\text{total} = 60.0\ \mathrm{mmHg}\).
+\emph{Plan.} Repeat the Raoult--Dalton steps; for the second part, solve the straight line
+\(p_\text{total} = p^\circ_\mathrm{T} + (p^\circ_\mathrm{B} - p^\circ_\mathrm{T})x_\mathrm{B}\) for \(x_\mathrm{B}\).
+
+\emph{Solve.} \(p_\mathrm{benzene} = 0.870\times95.1 = 82.7\), \(p_\mathrm{toluene} = 0.130\times28.4 = 3.7\); total \(86.4\
+\mathrm{mmHg}\), so \(y_\mathrm{benzene} = 82.7/86.4 = 0.957\). For the second part,
+\(x_\mathrm{benzene} = (60.0 - 28.4)/(95.1 - 28.4) = 31.6/66.7 = 0.474\).
+\emph{Check.} Each evaporation and condensation raises the benzene content (\(0.667 \to 0.870 \to 0.957\)). A
+fractionating column performs many such steps one above another (\chref{ch:purification}). A total of \(60\
+\mathrm{mmHg}\), a little below the middle of the range, needs a liquid a little under half benzene.
+\end{exbox}
+
+\begin{misconception}
+``The vapour above a mixture has the same composition as the liquid.'' Only for an azeotrope
+(Section~\ref{sec:soln-azeotropes}). In general the vapour is richer in the more volatile component; if it were not,
+distillation could never separate anything.
+\end{misconception}
+
+\subsection{A non-volatile solute}\label{sec:soln-raoult-nonvolatile}
+
+Now dissolve something that does not evaporate at all, such as sugar, salt or urea, in a liquid. Its own vapour
+pressure is zero, so the vapour above the solution is pure solvent. The derivation above still applies to the
+solvent: solute particles occupy a fraction \(x_\mathrm{B}\) of the surface, from which no solvent molecule can escape
+(Figure~\ref{fig:soln-raoult-surface}), so the vapour pressure of the solution is
+\[
+p = x_\mathrm{A}\,p^\circ_\mathrm{A} = (1 - x_\mathrm{B})\,p^\circ_\mathrm{A}.
+\]
+The vapour pressure is \emph{lowered}\index{vapour pressure!lowering of} by \(\Delta p = p^\circ_\mathrm{A} - p = x_\mathrm{B}\,p^\circ_\mathrm{A}\), and dividing by
+\(p^\circ_\mathrm{A}\):
+
+\begin{keybox}{Relative lowering of vapour pressure}
+For a solution of a non-volatile solute B in a solvent A,\index{relative lowering of vapour pressure}
+\[
+\frac{p^\circ_\mathrm{A} - p}{p^\circ_\mathrm{A}} = x_\mathrm{B} = \frac{n_\mathrm{B}}{n_\mathrm{A} + n_\mathrm{B}}
+\ \approx\ \frac{n_\mathrm{B}}{n_\mathrm{A}}\quad\text{(dilute solution)}.
+\]
+\end{keybox}
+
+\inwords{The fraction by which the vapour pressure drops is simply the fraction of the particles that are solute. It
+does not matter what the solute is, only how many of its particles there are.}
+
+This is the first colligative property, and Section~\ref{sec:soln-rlvp} returns to it as a way of measuring molar
+masses. The surface-blocking picture of Figure~\ref{fig:soln-raoult-surface} is the easiest way to see the result,
+but it is not the whole truth: the lowering is the same whether or not the solute molecules happen to collect at
+the surface. The deeper reason is the one that made equilibria stop part-way in \chref{ch:equilibrium}
+(Section~\ref{sec:eqm-why-partway}): mixing raises the entropy of the solvent, so the solvent in a solution is more
+stable, and less inclined to escape, than the pure solvent.
+
+\begin{exbox}{The vapour pressure of a sugar solution}\label{ex:soln-rlvp-glucose}
+\(18.0\ \mathrm{g}\) of glucose (\(M = 180.16\ \mathrm{g\,mol^{-1}}\)) is dissolved in \(178.2\ \mathrm{g}\) of water at
+\(298\ \mathrm{K}\), where the vapour pressure of water is \(23.8\ \mathrm{mmHg}\). Find the vapour pressure of the
+solution.
+
+\emph{What we know.} Masses, molar masses, \(p^\circ = 23.8\ \mathrm{mmHg}\).
+\emph{What we want.} \(p\) of the solution.
+\emph{Plan.} \(x_\mathrm{B}\) from the moles; \(\Delta p = x_\mathrm{B}p^\circ\); \(p = p^\circ - \Delta p\).
+
+\emph{Solve.} \(n_\mathrm{glucose} = 18.0/180.16 = 0.0999\ \mathrm{mol}\), \(n_\mathrm{water} = 178.2/18.02 = 9.89\
+\mathrm{mol}\), so \(x_\mathrm{B} = 0.0999/9.99 = 0.0100\). \(\Delta p = 0.0100\times23.8 = 0.238\ \mathrm{mmHg}\), and
+\(p = 23.8 - 0.24 = 23.56\ \mathrm{mmHg}\).
+\emph{Check.} One particle in a hundred is glucose, and the vapour pressure falls by one per cent. The change is small
+for a solution that is \(9\%\) sugar by mass, which is why the related changes in boiling and freezing point are a
+fraction of a kelvin.
+\end{exbox}
+
+\subsection{Raoult's law as a special case of Henry's law}\label{sec:soln-raoult-henry}
+
+Put Henry's law and Raoult's law side by side\index{Raoult's law!as a special case of Henry's law}:
+\[
+\text{Henry (a dissolved gas B):}\ p_\mathrm{B} = K_\mathrm{H}\,x_\mathrm{B}; \qquad
+\text{Raoult (a component A):}\ p_\mathrm{A} = p^\circ_\mathrm{A}\,x_\mathrm{A}.
+\]
+Both say that the partial pressure of a component is proportional to its mole fraction in the solution; Raoult's law
+is Henry's law in which the constant happens to be the vapour pressure of the pure component,
+\(K_\mathrm{H} = p^\circ_\mathrm{A}\). The two laws were derived by the same argument, and they differ only in what the
+escaping molecule feels in the liquid:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item In an ideal solution a molecule of A is surrounded by neighbours that hold it as pure A would, so its tendency to
+  escape is that of pure A, and the constant is \(p^\circ_\mathrm{A}\).
+\item A dissolved gas molecule, present in tiny amount, is surrounded almost entirely by solvent molecules, which hold
+  it more or less firmly than its own kind would. Its tendency to escape is set by those solvent neighbours, and the
+  constant \(K_\mathrm{H}\) is not the vapour pressure of the pure substance (for a gas above its critical temperature,
+  there is no pure liquid to have one).
+\end{itemize}
+In any dilute solution, therefore, the solvent obeys Raoult's law (it is nearly pure, so its molecules have nearly the
+neighbours they would have alone) and the solute obeys Henry's law. In an ideal solution both components obey
+Raoult's law at every composition, and the two laws coincide.
+
+\begin{misconception}
+``Raoult's law is for liquids and Henry's law is for gases, so they are unrelated.'' Both are the same proportionality
+between partial pressure and mole fraction. Which constant applies depends on the surroundings of the molecule: a
+nearly pure component (or any component of an ideal solution) uses \(p^\circ\); a component present in small amount
+among unlike neighbours uses \(K_\mathrm{H}\).
+\end{misconception}
+
+Raoult's law rested on one strong assumption, that A and B molecules are interchangeable as neighbours. The next
+part asks what happens when they are not.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item An equimolar ideal solution of A (\(p^\circ = 300\ \mathrm{mmHg}\)) and B (\(p^\circ = 100\ \mathrm{mmHg}\)). What is
+\(y_\mathrm{A}\)? (\(p_\mathrm{A} = 150\), \(p_\mathrm{B} = 50\), so \(y_\mathrm{A} = 150/200 = 0.75\).)
+\item Does the relative lowering of vapour pressure depend on the solvent? (Not for a given mole fraction of solute:
+it equals \(x_\mathrm{B}\). The absolute lowering \(x_\mathrm{B}p^\circ\) does depend on the solvent, through \(p^\circ\).)
+\item What is Henry's constant for a component that obeys Raoult's law? (Its vapour pressure when pure, \(p^\circ\).)
+\item Why is the vapour above a solution of sugar in water pure water? (Sugar is non-volatile: its vapour pressure is
+practically zero.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Ideal and Non-ideal Solutions}\label{sec:soln-part-ideal}
+
+Raoult's law came from a picture in which an A molecule cannot tell an A neighbour from a B neighbour. Benzene and
+toluene come close to that, but water and ethanol, or acetone and chloroform, plainly do not: the forces between unlike
+molecules differ from those between like ones. This part classifies solutions by how far they obey Raoult's law, and
+explains the deviations from the intermolecular forces of \chref{ch:gases}
+(Section~\ref{sec:gas-intermolecular-forces}). The deviations matter in practice, because a large enough deviation
+creates a mixture that no distillation can separate.
+
+\subsection{Ideal solutions}\label{sec:soln-ideal}
+
+\begin{defbox}{Ideal solution}
+An \textbf{ideal solution}\index{ideal solution} obeys Raoult's law over the entire range of composition at all temperatures. For it,
+\[
+\Delta_\mathrm{mix}H = 0 \qquad\text{and}\qquad \Delta_\mathrm{mix}V = 0 :
+\]
+no heat is absorbed or given out on mixing, and the volume of the solution is the sum of the volumes of the
+components.
+\end{defbox}
+
+The two conditions follow from the molecular picture. If the A--B attractions are the same as the A--A and B--B
+attractions they replace, then making a solution breaks and makes attractions of equal strength, so no enthalpy
+change; and the molecules pack together exactly as they did in the pure liquids, so no volume change. Strictly, the
+A--B attraction should equal the \emph{average} of the A--A and B--B attractions; in practice this means molecules of
+similar size, shape and polarity. Nearly ideal pairs are n-hexane and n-heptane, bromoethane and chloroethane, and
+benzene and toluene\index{benzene}.
+
+Why, then, do two liquids mix at all, if mixing gains no energy? For the same reason that two gases mix, or a drop of
+ink spreads through water: the mixed state can be realised in vastly more ways than the separated one, so mixing
+raises the entropy (\chref{ch:thermo}, Section~\ref{sec:thermo-entropy-measure-dispersal}). With
+\(\Delta_\mathrm{mix}H = 0\) and \(\Delta_\mathrm{mix}S > 0\),
+\[
+\Delta_\mathrm{mix}G = \Delta_\mathrm{mix}H - T\Delta_\mathrm{mix}S = -T\Delta_\mathrm{mix}S < 0,
+\]
+and mixing is spontaneous. The same entropy of mixing is the deeper reason for the lowering of vapour pressure: it
+makes the solvent in a solution more stable than the pure solvent.
+
+\begin{misconception}
+``Mixing is spontaneous only if it gives out heat.'' Ideal solutions mix with \(\Delta_\mathrm{mix}H = 0\), and many real
+liquids mix spontaneously although the mixture cools (acetone and carbon disulphide, ethanol and acetone). Entropy drives
+mixing; the enthalpy only helps or hinders.
+\end{misconception}
+
+\subsection{Positive and negative deviations from Raoult's law}\label{sec:soln-deviations}
+
+When the forces between unlike molecules differ from those between like molecules, Raoult's law fails\index{non-ideal solution}, in one of two
+directions (Figure~\ref{fig:soln-deviations}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{soln_deviations}
+\figcaption{fig:soln-deviations}{Vapour pressure against composition for non-ideal solutions (calculated with a simple model for two liquids with \(p^\circ_\mathrm{A} > p^\circ_\mathrm{B}\)). Dashed lines: Raoult's law. (a) Positive deviation: A--B attractions are weaker than A--A and B--B, molecules escape more easily, and every vapour pressure lies above the Raoult line. (b) Negative deviation: A--B attractions are stronger, and every vapour pressure lies below it. Near each end the major component follows its Raoult line, the dilute-solution limit of Section~\ref{sec:soln-raoult-henry}. The deviations drawn are moderate, so the total pressure still runs steadily from \(p^\circ_\mathrm{B}\) to \(p^\circ_\mathrm{A}\); a larger deviation gives a maximum or a minimum, and an azeotrope (Section~\ref{sec:soln-azeotropes}).}
+\end{figure}
+
+\subsubsection{Positive deviation}
+
+If the A--B attractions are \emph{weaker} than the average of the A--A and B--B attractions, a molecule in the solution
+is held less firmly than in its pure liquid, escapes more easily, and its partial pressure is higher than Raoult's law
+predicts: \(p_\mathrm{A} > x_\mathrm{A}p^\circ_\mathrm{A}\) and \(p_\mathrm{B} > x_\mathrm{B}p^\circ_\mathrm{B}\). This is a
+\textbf{positive deviation}\index{deviation from Raoult's law!positive}. Energy must be supplied to pull like molecules apart and replace their attractions by
+weaker unlike ones, so \(\Delta_\mathrm{mix}H > 0\) (the mixture cools)\index{enthalpy of mixing}; the weaker attractions also let the molecules
+sit farther apart, so usually \(\Delta_\mathrm{mix}V > 0\) (the volume increases).
+
+Examples, each explained by the forces involved:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \textbf{Ethanol and acetone.}\index{ethanol} Pure ethanol is hydrogen bonded. Acetone molecules can accept a hydrogen bond on
+  their oxygen but have no O--H to donate, so they get between ethanol molecules and break up the hydrogen-bonded
+  network without replacing all of it. Ethanol molecules escape more easily.
+\item \textbf{Carbon disulphide and acetone.} Acetone molecules attract one another by dipole--dipole forces;
+  non-polar \(\mathrm{CS_2}\) dilutes them and offers only dispersion forces in return.
+\item \textbf{Ethanol and water}, \textbf{ethanol and cyclohexane}, \textbf{benzene and acetone} also show positive
+  deviations.
+\end{itemize}
+
+\subsubsection{Negative deviation}
+
+If the A--B attractions are \emph{stronger} than the A--A and B--B attractions, each molecule is held more firmly in
+the solution than in its pure liquid, so it escapes less easily: \(p_\mathrm{A} < x_\mathrm{A}p^\circ_\mathrm{A}\) and
+\(p_\mathrm{B} < x_\mathrm{B}p^\circ_\mathrm{B}\), a \textbf{negative deviation}\index{deviation from Raoult's law!negative}. Forming the stronger attractions gives out
+heat, so \(\Delta_\mathrm{mix}H < 0\) (the mixture warms), and the molecules are drawn closer, so usually
+\(\Delta_\mathrm{mix}V < 0\).
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \textbf{Chloroform and acetone.}\index{chloroform} Neither liquid is hydrogen bonded on its own: chloroform has no oxygen or nitrogen
+  lone pair to accept a hydrogen bond and acetone no O--H to donate one. Mixed, the C--H of chloroform, made slightly acidic by the three
+  electron-withdrawing chlorine atoms (the \(-I\) effect of \chref{ch:electronic}), forms a hydrogen bond to the oxygen
+  of acetone:
+  \(\mathrm{Cl_3C{-}H\cdots O{=}C(CH_3)_2}\). An attraction appears that neither pure liquid had.
+\item \textbf{Phenol and aniline.} The O--H of phenol hydrogen-bonds to the nitrogen lone pair of aniline, an attraction
+  stronger than those in either pure liquid.
+\item \textbf{Nitric acid and water}, \textbf{hydrochloric acid and water}: the acids ionise and the ions are strongly
+  hydrated.
+\end{itemize}
+
+\begin{tablebox}{Ideal and non-ideal solutions compared}
+\centering\small
+\begin{tabular}{@{}llll@{}}\toprule
+ & Ideal & Positive deviation & Negative deviation \\
+\midrule
+A--B attraction compared with A--A, B--B & the same & weaker & stronger \\
+\(p_\mathrm{A}\) compared with \(x_\mathrm{A}p^\circ_\mathrm{A}\) & equal & greater & smaller \\
+\(\Delta_\mathrm{mix}H\) & \(0\) & \(> 0\) (cools) & \(< 0\) (warms) \\
+\(\Delta_\mathrm{mix}V\) & \(0\) & usually \(> 0\) & usually \(< 0\) \\
+azeotrope (if large enough) & never & minimum boiling & maximum boiling \\
+examples & hexane + heptane & ethanol + acetone & chloroform + acetone \\
+ & benzene + toluene & acetone + \(\mathrm{CS_2}\) & phenol + aniline \\
+\bottomrule
+\end{tabular}
+\label{tab:soln-ideal-nonideal}
+\end{tablebox}
+
+\inwords{Unlike molecules that like each other less than their own kind push each other out into the vapour: positive
+deviation. Unlike molecules that like each other more hold each other back: negative deviation.}
+
+\begin{exbox}{Predicting the deviation}\label{ex:soln-predict-deviation}
+Predict whether each mixture is nearly ideal or shows a positive or negative deviation from Raoult's law, and the sign
+of \(\Delta_\mathrm{mix}H\): (a) n-hexane and n-heptane; (b) methanol and benzene; (c) acetone and chloroform; (d) a
+liquid mixture whose total vapour pressure at \(x_\mathrm{A} = 0.50\) is measured as \(410\ \mathrm{mmHg}\), with
+\(p^\circ_\mathrm{A} = 500\) and \(p^\circ_\mathrm{B} = 200\ \mathrm{mmHg}\).
+
+\emph{What to look for.} Compare the attractions between unlike molecules with those between like molecules; in (d),
+compare the measured pressure with Raoult's law.
+\emph{Reasoning.} (a) Two alkanes differing by one \(\mathrm{CH_2}\) group: dispersion forces only, of nearly equal
+strength; nearly ideal, \(\Delta_\mathrm{mix}H \approx 0\). (b) Benzene breaks up the hydrogen-bonded methanol and offers
+only dispersion forces in return: positive deviation, \(\Delta_\mathrm{mix}H > 0\). (c) A new C--H\(\cdots\)O hydrogen bond
+forms between unlike molecules: negative deviation, \(\Delta_\mathrm{mix}H < 0\). (d) Raoult's law predicts \(0.50\times500
++ 0.50\times200 = 350\ \mathrm{mmHg}\); the measured \(410\ \mathrm{mmHg}\) is higher, so the deviation is positive and the
+A--B attractions are the weaker; \(\Delta_\mathrm{mix}H > 0\).
+\emph{Check.} The classification always comes back to one comparison: how firmly is each molecule held in the mixture,
+compared with in its own pure liquid?
+\end{exbox}
+
+\begin{misconception}
+``Positive deviation means the A--B attraction is stronger, because the deviation is positive.'' The sign refers to the
+vapour pressure, not to the attraction. A \emph{higher} vapour pressure means molecules escape more easily, which means
+they are held \emph{less} firmly: positive deviation goes with \emph{weaker} unlike attractions and with
+\(\Delta_\mathrm{mix}H > 0\).
+\end{misconception}
+
+\textbf{Limits of the picture.} The link between the sign of the deviation and the signs of \(\Delta_\mathrm{mix}H\) and
+\(\Delta_\mathrm{mix}V\) is a rule of thumb, not a law. The vapour pressure depends on the Gibbs energy of the molecules
+in the solution, which contains entropy as well as enthalpy, and in a few systems the entropy term wins. Ethanol and
+water are the best-known case: they show a positive deviation (and a minimum-boiling azeotrope), yet at room temperature
+they give out a little heat on mixing and the volume \emph{shrinks} (\(50\ \mathrm{mL}\) of each give about \(97\
+\mathrm{mL}\), \chref{ch:basic}). The water molecules arrange themselves in an ordered way around the hydrocarbon part
+of ethanol, which lowers the entropy of mixing enough to outweigh the favourable enthalpy. For examination purposes, use
+the rule of Table~\ref{tab:soln-ideal-nonideal}, but do not be surprised by such exceptions.
+
+\subsection{Azeotropes}\label{sec:soln-azeotropes}
+
+\subsubsection{Why a large deviation stops distillation}
+
+If the deviation is large enough, the total vapour pressure curve of Figure~\ref{fig:soln-deviations} no longer runs
+steadily from \(p^\circ_\mathrm{B}\) to \(p^\circ_\mathrm{A}\): it rises to a maximum (large positive deviation) or sinks to a
+minimum (large negative deviation) at some intermediate composition. At that composition something remarkable happens:
+the vapour has exactly the same composition as the liquid.
+
+Why? Recall that the vapour is always richer in the component whose escape the liquid favours, which in the ideal case
+is the more volatile pure liquid. A more general way to say this, which also holds for non-ideal solutions, is that
+\emph{the vapour is richer in whichever component raises the total vapour pressure when it is added to the liquid}.
+(This is stated without proof, because the proof needs the thermodynamics of mixtures beyond this course; it is known as
+Konovalov's rule\index{Konovalov's rule}, and for an ideal solution it reduces to Step~2 of the vapour-composition derivation.) Now walk along
+a curve with a maximum. To the left of the maximum, adding A raises the total pressure, so the vapour is richer in A
+than the liquid. To the right, adding A lowers it (adding B raises it), so the vapour is richer in B. At the maximum
+itself, adding a little of either changes nothing, and the vapour has the same composition as the liquid. The same
+argument applies at a minimum.
+
+\begin{defbox}{Azeotrope}
+An \textbf{azeotrope}\index{azeotrope} is a liquid mixture that boils at a constant temperature and gives a vapour of the same
+composition as the liquid. Because distillation changes nothing, the components of an azeotrope cannot be separated by
+fractional distillation.
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item A large \textbf{positive} deviation gives a maximum in the vapour pressure, so a \emph{lowest} boiling point: a
+  \textbf{minimum-boiling azeotrope}\index{azeotrope!minimum-boiling}. Ethanol and water form one at about \(95\%\) ethanol (\(95.6\%\) by mass), boiling at
+  \(351.3\ \mathrm{K}\) (\(78.2\,^\circ\mathrm{C}\)), below both ethanol (\(351.5\ \mathrm{K}\)) and water.
+\item A large \textbf{negative} deviation gives a minimum in the vapour pressure, so a \emph{highest} boiling point: a
+  \textbf{maximum-boiling azeotrope}\index{azeotrope!maximum-boiling}. Nitric acid and water form one at \(68\%\) nitric acid by mass, boiling at
+  \(393.5\ \mathrm{K}\), above both water (\(373\ \mathrm{K}\)) and pure nitric acid (\(356\ \mathrm{K}\)).
+\end{itemize}
+\end{defbox}
+
+\inwords{A vapour pressure that is highest at some mixture means that mixture boils first; a vapour pressure that is
+lowest at some mixture means that mixture boils last. At either extreme the vapour has nothing to be enriched in.}
+
+Boiling happens at constant external pressure, and the way to see what distillation does is a graph of boiling point
+against composition (Figure~\ref{fig:soln-azeotropes}). The lower curve gives the boiling point of each liquid; the
+upper curve gives the composition of the vapour that comes off. Boiling a liquid and condensing its vapour moves you
+horizontally across from the liquid curve to the vapour curve, and repeated steps (a fractionating column) walk the
+distillate towards the lowest-boiling point of the diagram and the residue towards the highest.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{soln_azeotropes}
+\figcaption{fig:soln-azeotropes}{Boiling point against composition at constant pressure (calculated for two model liquids A and B). Lower curve: the liquid; upper curve: the vapour in equilibrium with it. (a) Minimum-boiling azeotrope (large positive deviation): fractional distillation sends the azeotrope Z over as distillate and leaves whichever pure liquid was in excess. (b) Maximum-boiling azeotrope (large negative deviation): the pure liquid in excess distils over and the azeotrope Z is left behind. The horizontal steps show one evaporation and condensation.}
+\end{figure}
+
+\begin{exbox}{What does fractional distillation give?}\label{ex:soln-azeotrope-distil}
+(a) A mixture of \(50\%\) ethanol and \(50\%\) water by mass is fractionally distilled with a very efficient column. What
+collects as the distillate, and what is left? (b) The same for a \(50\%\) solution of nitric acid in water.
+
+\emph{What to look for.} The kind of azeotrope, and on which side of it the starting mixture lies.
+\emph{Reasoning.} (a) Ethanol and water form a minimum-boiling azeotrope at \(95.6\%\) ethanol, the lowest boiling point
+in the system, so the distillate approaches the azeotrope. The starting mixture lies on the water side of it, so the
+residue becomes richer in water until it is pure water. (b) Nitric acid and water form a maximum-boiling azeotrope at
+\(68\%\) acid, the highest boiling point. The \(50\%\) mixture lies on the water side, so the vapour is richer in water:
+water distils over and the residue concentrates towards \(68\%\) nitric acid, which then distils unchanged.
+\emph{Check.} This is why the strongest ethanol obtainable by distillation is about \(95\%\) (rectified spirit), and why
+``concentrated nitric acid'' sold in laboratories is about \(68\%\). Absolute ethanol is made by removing the last water
+chemically or by adding a third liquid such as benzene, which forms a new azeotrope that carries the water away.
+\end{exbox}
+
+\begin{misconception}
+``An azeotrope is a compound, since it boils at a fixed temperature with a fixed composition.'' Change the external
+pressure and the azeotropic composition and boiling point both change, which never happens to a compound. An azeotrope is
+a mixture whose composition happens to coincide with the extremum of the vapour-pressure curve at that pressure.
+\end{misconception}
+
+Everything so far concerned mixtures whose components both evaporate. The rest of the chapter returns to the simpler case
+of a non-volatile solute, where the lowering of the vapour pressure turns out to control three further properties.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Mixing two liquids makes the mixture cool down. Which deviation do you expect? (Positive: \(\Delta_\mathrm{mix}H >
+0\), the unlike attractions are weaker.)
+\item Which kind of azeotrope do chloroform and acetone form? (Maximum boiling: their deviation is negative.)
+\item For an ideal solution, what are \(\Delta_\mathrm{mix}H\), \(\Delta_\mathrm{mix}V\) and the sign of
+\(\Delta_\mathrm{mix}G\)? (Zero, zero, negative.)
+\item Why cannot fractional distillation of dilute ethanol give pure ethanol? (It stops at the minimum-boiling azeotrope,
+\(95.6\%\) ethanol, whose vapour has the same composition as the liquid.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Colligative Properties}\label{sec:soln-part-colligative}
+
+The opening of the chapter promised an explanation of salted roads\index{salting of roads}, antifreeze, saline drips and swelling raisins.
+Each is a consequence of the lowering of vapour pressure found in Section~\ref{sec:soln-raoult-nonvolatile}, and each
+depends only on how many solute particles are dissolved, not on what they are. This part derives the four properties
+one after another, from the lowering of vapour pressure itself to the elevation of the boiling point, the depression
+of the freezing point and osmotic pressure, and then shows how each one weighs molecules.
+
+\subsection{Why some properties count particles}\label{sec:soln-colligative-idea}
+
+\begin{defbox}{Colligative property}
+A \textbf{colligative property}\index{colligative property} of a dilute solution of a non-volatile solute depends only on the number of solute
+particles in a given amount of solvent, and not on their identity. The four colligative properties are the relative
+lowering of vapour pressure, the elevation of the boiling point, the depression of the freezing point, and the osmotic
+pressure. (``Colligative'' is from the Latin \emph{colligare}, to bind together: the properties depend on the
+collection of particles.)
+\end{defbox}
+
+Why should the identity of the solute not matter? Because in every case the solute does only one thing: it
+\emph{dilutes the solvent}. In Raoult's law, \(p = x_\mathrm{A}p^\circ_\mathrm{A}\), the solute enters only through
+\(x_\mathrm{A}\), the fraction of particles that are still solvent. A glucose molecule and a urea molecule each take
+the place of one solvent particle at the surface, and each adds the same entropy of mixing. The solvent's escaping
+tendency is lowered by the same amount, whatever the dilutant. The other three properties all follow from that
+lowering.
+
+Two conditions are built into the definition. The solution must be \textbf{dilute}, so that the solvent obeys
+Raoult's law (Section~\ref{sec:soln-raoult-henry}); and the solute must be \textbf{non-volatile}\index{non-volatile solute} and must \textbf{not
+dissociate or associate}, so that the number of particles is the number of formula units dissolved.
+Section~\ref{sec:soln-part-abnormal} deals with solutes that break the last condition.
+
+\subsection{Relative lowering of vapour pressure}\label{sec:soln-rlvp}
+
+The first colligative property\index{relative lowering of vapour pressure} is the result of Section~\ref{sec:soln-raoult-nonvolatile}:
+\[
+\frac{p^\circ_\mathrm{A} - p}{p^\circ_\mathrm{A}} = x_\mathrm{B} = \frac{n_\mathrm{B}}{n_\mathrm{A} + n_\mathrm{B}} .
+\]
+To measure a molar mass with it, write the amounts as masses divided by molar masses, \(n_\mathrm{B} =
+w_\mathrm{B}/M_\mathrm{B}\) and \(n_\mathrm{A} = w_\mathrm{A}/M_\mathrm{A}\). For a dilute solution
+\(n_\mathrm{B} \ll n_\mathrm{A}\), and
+\[
+\frac{p^\circ_\mathrm{A} - p}{p^\circ_\mathrm{A}} \approx \frac{n_\mathrm{B}}{n_\mathrm{A}}
+= \frac{w_\mathrm{B}\,M_\mathrm{A}}{M_\mathrm{B}\,w_\mathrm{A}}
+\quad\Longrightarrow\quad
+M_\mathrm{B} = \frac{w_\mathrm{B}\,M_\mathrm{A}}{w_\mathrm{A}}\times\frac{p^\circ_\mathrm{A}}{p^\circ_\mathrm{A} - p}.
+\]
+The approximation can be avoided altogether: since \(p/p^\circ_\mathrm{A} = x_\mathrm{A}\), dividing the lowering by
+\(p\) instead of \(p^\circ\) gives the exact form \((p^\circ_\mathrm{A} - p)/p = n_\mathrm{B}/n_\mathrm{A}\).
+
+\begin{exbox}{A molar mass from the lowering of vapour pressure}\label{ex:soln-rlvp-molar-mass}
+\(5.00\ \mathrm{g}\) of a non-volatile, non-dissociating solid dissolved in \(100\ \mathrm{g}\) of benzene lowers the
+vapour pressure from \(95.1\) to \(93.5\ \mathrm{mmHg}\) at \(298\ \mathrm{K}\). Find the molar mass of the solid,
+(a) with the dilute-solution approximation and (b) exactly.
+
+\emph{What we know.} \(w_\mathrm{B} = 5.00\ \mathrm{g}\), \(w_\mathrm{A} = 100\ \mathrm{g}\), \(M_\mathrm{A} = 78.11\
+\mathrm{g\,mol^{-1}}\), \(p^\circ = 95.1\), \(p = 93.5\ \mathrm{mmHg}\).
+\emph{What we want.} \(M_\mathrm{B}\).
+\emph{Plan.} \(n_\mathrm{A} = 100/78.11 = 1.280\ \mathrm{mol}\). (a) \(n_\mathrm{B} \approx n_\mathrm{A}\times
+(p^\circ-p)/p^\circ\); (b) \(n_\mathrm{B} = n_\mathrm{A}\times(p^\circ-p)/p\). Then \(M_\mathrm{B} = w_\mathrm{B}/n_\mathrm{B}\).
+
+\emph{Solve.} The lowering is \(1.6\ \mathrm{mmHg}\). (a) \(n_\mathrm{B} = 1.280\times1.6/95.1 = 0.0215\ \mathrm{mol}\), so
+\(M_\mathrm{B} = 5.00/0.0215 = 232\ \mathrm{g\,mol^{-1}}\). (b) \(n_\mathrm{B} = 1.280\times1.6/93.5 = 0.0219\ \mathrm{mol}\),
+so \(M_\mathrm{B} = 228\ \mathrm{g\,mol^{-1}}\).
+\emph{Check.} The two answers differ by under \(2\%\), the size of \(x_\mathrm{B}\) itself (\(0.017\)), as expected for an
+approximation that drops \(n_\mathrm{B}\) beside \(n_\mathrm{A}\). The data (a lowering read to two figures) do not
+justify more than two significant figures anyway: about \(230\ \mathrm{g\,mol^{-1}}\).
+\end{exbox}
+
+\subsection{Elevation of the boiling point}\label{sec:soln-bp-elevation}
+
+\subsubsection{The picture}
+
+A liquid boils when its vapour pressure reaches the external pressure. A solution of a non-volatile solute has a
+lower vapour pressure than the pure solvent at every temperature, so at the solvent's normal boiling point
+\(T_\mathrm{b}^\circ\) its vapour pressure is still below \(1\ \mathrm{atm}\). It must be heated further before its
+vapour pressure catches up, and so it boils at a higher temperature \(T_\mathrm{b}\)
+(Figure~\ref{fig:soln-bp-elevation}). The \textbf{elevation of the boiling point}\index{elevation of boiling point} is
+\(\Delta T_\mathrm{b} = T_\mathrm{b} - T_\mathrm{b}^\circ\).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{soln_bp_elevation}
+\figcaption{fig:soln-bp-elevation}{Vapour pressure against temperature near the boiling point for a pure solvent and for a solution (the lowering is exaggerated for clarity). At every temperature the solution's vapour pressure is lower, by \(\Delta p = x_\mathrm{B}p^\circ\). It reaches the external pressure of \(1\ \mathrm{atm}\) only at \(T_\mathrm{b}\), higher than the solvent's \(T_\mathrm{b}^\circ\) by \(\Delta T_\mathrm{b}\); the shaded triangle relates \(\Delta T_\mathrm{b}\) to \(\Delta p\) through the slope of the curve.}
+\end{figure}
+
+How much higher? The figure suggests the answer. Near the boiling point the two curves are nearly straight and
+parallel, so the horizontal gap \(\Delta T_\mathrm{b}\) is the vertical gap \(\Delta p\) divided by the slope of the curve.
+The vertical gap is Raoult's \(x_\mathrm{B}p^\circ\), and the slope comes from the Clausius--Clapeyron equation. One piece
+of algebra makes this work without calculus.
+
+\begin{methodbox}{Maths toolkit: \texorpdfstring{$\ln(1+x) \approx x$}{ln(1+x) is approximately x} when \texorpdfstring{$x$}{x} is small}
+The natural logarithm was introduced in \chref{ch:equilibrium} (Section~\ref{sec:eqm-ln}). For a small number \(x\),
+\[
+\ln(1+x) \approx x .
+\]
+Test it with a calculator: \(\ln1.01 = 0.00995\), \(\ln1.05 = 0.0488\), \(\ln1.10 = 0.0953\). The error is about
+\(x^2/2\): half a per cent of \(x\) at \(x = 0.01\), five per cent at \(x = 0.1\). So a small \emph{fractional} change
+in a quantity is, to a good approximation, the change in its logarithm: if \(p\) rises to \(p + \Delta p\), then
+\(\ln[(p+\Delta p)/p] = \ln(1 + \Delta p/p) \approx \Delta p/p\). A companion result,
+\(1/T_1 - 1/T_2 = (T_2 - T_1)/(T_1T_2) \approx \Delta T/T^2\) when \(T_1\) and \(T_2\) are close, needs only the
+common denominator (and the toolkit \(1/(1-x) \approx 1 + x\) of \chref{ch:gases}, Section~\ref{sec:gas-boyle-temperature},
+if you want to see why \(T_1T_2 \approx T^2\) is good to a fraction of a per cent).
+\end{methodbox}
+
+\begin{derivbox}{The boiling-point constant}
+\stepn{1} \textbf{The slope of the vapour-pressure curve.} Apply the Clausius--Clapeyron equation to the pure solvent
+between \(T_\mathrm{b}^\circ\) and a slightly higher temperature \(T_\mathrm{b}^\circ + \Delta T\), where its vapour pressure
+has risen from \(p^\circ\) to \(p^\circ + \delta p\):
+\[
+\ln\frac{p^\circ + \delta p}{p^\circ} = \frac{\Delta_\mathrm{vap}H}{R}\left(\frac{1}{T_\mathrm{b}^\circ} - \frac{1}{T_\mathrm{b}^\circ + \Delta T}\right).
+\]
+With the toolkit, the left side is \(\delta p/p^\circ\) and the bracket is \(\Delta T/(T_\mathrm{b}^\circ)^2\):
+\[
+\frac{\delta p}{p^\circ} = \frac{\Delta_\mathrm{vap}H\,\Delta T}{R\,(T_\mathrm{b}^\circ)^2}.
+\]
+
+\stepn{2} \textbf{The solution.} At every temperature the solution's vapour pressure is the solvent's multiplied by
+\((1 - x_\mathrm{B})\). At \(T_\mathrm{b}^\circ\) it is short of \(1\ \mathrm{atm}\) by \(x_\mathrm{B}p^\circ\). To boil, it must
+be heated until the solvent's curve has risen by that same fraction, so that \((1 - x_\mathrm{B})(p^\circ + \delta p) =
+p^\circ\); for small \(x_\mathrm{B}\) this needs \(\delta p/p^\circ = x_\mathrm{B}\) (the product \(x_\mathrm{B}\,\delta p\) is
+negligibly small).
+
+\stepn{3} \textbf{Combine.} Setting \(\delta p/p^\circ = x_\mathrm{B}\) in Step~1, with \(\Delta T = \Delta T_\mathrm{b}\):
+\[
+\Delta T_\mathrm{b} = \frac{R\,(T_\mathrm{b}^\circ)^2}{\Delta_\mathrm{vap}H}\,x_\mathrm{B}.
+\]
+
+\stepn{4} \textbf{Molality.} For a dilute solution \(x_\mathrm{B} \approx m\,M_\mathrm{A}/1000\)
+(Section~\ref{sec:soln-concentration}), with \(M_\mathrm{A}\) in \(\mathrm{g\,mol^{-1}}\). Therefore
+\[
+\Delta T_\mathrm{b} = K_\mathrm{b}\,m, \qquad K_\mathrm{b} = \frac{R\,(T_\mathrm{b}^\circ)^2\,M_\mathrm{A}}{1000\,\Delta_\mathrm{vap}H}.
+\]
+\(K_\mathrm{b}\) contains only properties of the solvent; the solute appears only through its molality.
+\end{derivbox}
+
+\begin{keybox}{Elevation of the boiling point}
+For a dilute solution of a non-volatile, non-electrolyte solute,
+\[
+\Delta T_\mathrm{b} = K_\mathrm{b}\,m = K_\mathrm{b}\times\frac{1000\,w_\mathrm{B}}{M_\mathrm{B}\,w_\mathrm{A}},
+\qquad
+M_\mathrm{B} = \frac{1000\,K_\mathrm{b}\,w_\mathrm{B}}{\Delta T_\mathrm{b}\,w_\mathrm{A}},
+\]
+with masses in grams. \(K_\mathrm{b}\), the \textbf{boiling-point elevation constant}\index{boiling-point elevation constant} or \textbf{molal elevation
+constant} (ebullioscopic constant\index{ebullioscopic constant}), is the elevation for a \(1\ \mathrm{mol\,kg^{-1}}\) solution; its unit is
+\(\mathrm{K\,kg\,mol^{-1}}\). For water \(K_\mathrm{b} = 0.52\ \mathrm{K\,kg\,mol^{-1}}\).
+\end{keybox}
+
+\inwords{Each mole of solute particles in a kilogram of water makes the water boil about half a degree higher. The
+constant is larger for a solvent that boils at a high temperature, has heavy molecules, or needs little energy to
+evaporate.}
+
+Table~\ref{tab:soln-kb-kf} gives NCERT's values of \(K_\mathrm{b}\) and of the freezing-point constant \(K_\mathrm{f}\)
+of the next subsection.
+
+\begin{tablebox}{Molal boiling-point elevation and freezing-point depression constants}
+\centering\small
+\begin{tabular}{@{}lcccc@{}}\toprule
+Solvent & b.p. / K & \(K_\mathrm{b}\) / \(\mathrm{K\,kg\,mol^{-1}}\) & f.p. / K & \(K_\mathrm{f}\) / \(\mathrm{K\,kg\,mol^{-1}}\) \\
+\midrule
+water & 373.15 & 0.52 & 273.0 & 1.86 \\
+ethanol & 351.5 & 1.20 & 155.7 & 1.99 \\
+cyclohexane & 353.74 & 2.79 & 279.55 & 20.00 \\
+benzene & 353.3 & 2.53 & 278.6 & 5.12 \\
+chloroform & 334.4 & 3.63 & 209.6 & 4.79 \\
+carbon tetrachloride & 350.0 & 5.03 & 250.5 & 31.8 \\
+carbon disulphide & 319.4 & 2.34 & 164.2 & 3.83 \\
+diethyl ether & 307.8 & 2.02 & 156.9 & 1.79 \\
+ethanoic (acetic) acid & 391.1 & 2.93 & 290.0 & 3.90 \\
+\bottomrule
+\end{tabular}
+\label{tab:soln-kb-kf}
+\end{tablebox}
+
+\begin{exbox}{\texorpdfstring{$K_\mathrm{b}$ and $K_\mathrm{f}$ of water from its enthalpies}{Kb and Kf of water from its enthalpies}}\label{ex:soln-kb-from-enthalpy}
+Water boils at \(373.15\ \mathrm{K}\) with \(\Delta_\mathrm{vap}H = 40.7\ \mathrm{kJ\,mol^{-1}}\) and freezes at
+\(273.15\ \mathrm{K}\) with \(\Delta_\mathrm{fus}H = 6.01\ \mathrm{kJ\,mol^{-1}}\). Calculate \(K_\mathrm{b}\) and
+\(K_\mathrm{f}\) (the formula for \(K_\mathrm{f}\) is derived in Section~\ref{sec:soln-fp-depression}; it has the same
+form, with \(T_\mathrm{f}^\circ\) and \(\Delta_\mathrm{fus}H\)).
+
+\emph{What we know.} \(R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}\), \(M_\mathrm{A} = 18.02\ \mathrm{g\,mol^{-1}}\), the two
+temperatures and enthalpies.
+\emph{What we want.} \(K_\mathrm{b}\), \(K_\mathrm{f}\).
+\emph{Plan.} \(K = RT^2M_\mathrm{A}/(1000\,\Delta H)\), with \(\Delta H\) in joules so that the units cancel to
+\(\mathrm{K\,kg\,mol^{-1}}\).
+
+\emph{Solve.}
+\[
+K_\mathrm{b} = \frac{8.314\times(373.15)^2\times18.02}{1000\times40\,700} = 0.513\ \mathrm{K\,kg\,mol^{-1}},
+\]
+\[
+K_\mathrm{f} = \frac{8.314\times(273.15)^2\times18.02}{1000\times6010} = 1.86\ \mathrm{K\,kg\,mol^{-1}}.
+\]
+\emph{Check.} Both agree with the measured values (\(0.51\) to \(0.52\), and \(1.86\)). \(K_\mathrm{f}\) is more than three
+times \(K_\mathrm{b}\) because \(\Delta_\mathrm{fus}H\) is much smaller than \(\Delta_\mathrm{vap}H\), even though
+\(T_\mathrm{f}^\circ\) is lower. Units: \(\mathrm{J\,mol^{-1}\,K^{-1}}\times\mathrm{K^2}\times\mathrm{g\,mol^{-1}}\) divided by
+\(\mathrm{g\,kg^{-1}}\times\mathrm{J\,mol^{-1}}\) leaves \(\mathrm{K\,kg\,mol^{-1}}\), the factor 1000 being grams per
+kilogram.
+\end{exbox}
+
+\begin{exbox}{The boiling point of a sugar solution}\label{ex:soln-bp-glucose}
+\(90.0\ \mathrm{g}\) of glucose is dissolved in \(500\ \mathrm{g}\) of water. At what temperature does the solution boil
+at \(1\ \mathrm{atm}\)? \(K_\mathrm{b} = 0.52\ \mathrm{K\,kg\,mol^{-1}}\).
+
+\emph{What we know.} \(w_\mathrm{B} = 90.0\ \mathrm{g}\), \(M_\mathrm{B} = 180.16\ \mathrm{g\,mol^{-1}}\), \(w_\mathrm{A} = 0.500\
+\mathrm{kg}\).
+\emph{What we want.} \(T_\mathrm{b}\).
+\emph{Plan.} Molality, then \(\Delta T_\mathrm{b} = K_\mathrm{b}m\), then add to \(373.15\ \mathrm{K}\).
+
+\emph{Solve.} \(n_\mathrm{B} = 90.0/180.16 = 0.4996\ \mathrm{mol}\); \(m = 0.4996/0.500 = 0.999\ \mathrm{mol\,kg^{-1}}\).
+\(\Delta T_\mathrm{b} = 0.52\times0.999 = 0.52\ \mathrm{K}\), so \(T_\mathrm{b} = 373.67\ \mathrm{K}\).
+\emph{Check.} A one-molal solution raises the boiling point by \(K_\mathrm{b}\), by definition. Notice how small the effect
+is, even for a solution that is \(15\%\) sugar by mass: adding salt to cooking water to ``make it boil hotter'' achieves
+almost nothing (a teaspoon of salt, about \(5\ \mathrm{g}\), in a litre raises the boiling point by less than \(0.1\ \mathrm{K}\)).
+\end{exbox}
+
+\begin{misconception}
+``A solution has a higher boiling point because the solute particles hold on to the solvent molecules.'' The
+explanation does not need any attraction between solute and solvent: the same \(\Delta T_\mathrm{b}\) is produced by any
+non-volatile solute at the same molality, and an ideal solution has no special solute--solvent attraction at all. The
+cause is the dilution of the solvent, which lowers its vapour pressure (and, more deeply, the entropy of mixing, which
+makes the solvent in solution more stable than the pure liquid).
+\end{misconception}
+
+\subsection{Depression of the freezing point}\label{sec:soln-fp-depression}
+
+\subsubsection{Why the freezing point falls}
+
+The freezing point of a liquid is the temperature at which the solid and the liquid are in equilibrium, which means
+the temperature at which their vapour pressures are equal: if the solid had the higher vapour pressure, molecules
+would distil from solid to liquid and the solid would melt; if the liquid had the higher, the liquid would freeze. On
+a graph of vapour pressure against temperature, the freezing point is where the solid's curve crosses the liquid's
+(Figure~\ref{fig:soln-fp-depression}).
+
+Two features of the graph decide what a solute does. First, when a dilute solution freezes, the solid that separates
+is almost always \emph{pure solvent}: ice from salt water is fresh, which is why sea ice can be melted for drinking
+water. So the solid's curve is unchanged by the solute. Second, the solid's curve is \emph{steeper} than the liquid's,
+because subliming needs more energy than evaporating (\(\Delta_\mathrm{sub}H = \Delta_\mathrm{fus}H + \Delta_\mathrm{vap}H\),
+by Hess's law), and the Clausius--Clapeyron equation makes a curve steeper the larger its enthalpy. Now dissolve a
+solute. The liquid's curve moves down, by \(x_\mathrm{B}\) of its value; the solid's curve does not move. Following the
+steep solid curve down to meet the lowered liquid curve, the crossing moves to a lower temperature. The solution
+freezes at \(T_\mathrm{f}\), below the solvent's \(T_\mathrm{f}^\circ\), and the \textbf{depression of the freezing point}\index{depression of freezing point}
+is \(\Delta T_\mathrm{f} = T_\mathrm{f}^\circ - T_\mathrm{f}\).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{soln_fp_depression}
+\figcaption{fig:soln-fp-depression}{Vapour pressure against temperature near the freezing point (schematic: the difference in slopes and the lowering are exaggerated). The solid solvent's curve is steeper than the liquid's. The pure liquid freezes at \(T_\mathrm{f}^\circ\), where its curve meets the solid's; the solution's curve, lowered by the solute, meets the unchanged solid curve at a lower temperature \(T_\mathrm{f}\). The depression \(\Delta T_\mathrm{f}\) is larger than the elevation of the boiling point would be for the same solution.}
+\end{figure}
+
+There is also a molecular picture. At the freezing point of the pure liquid, molecules join the crystal as fast as
+they leave it. In a solution, some of the molecules striking the crystal are solute particles, which do not fit into
+the lattice of the solvent and are not captured, so the rate of capture falls while the rate of escape from the
+crystal does not change. The crystal melts, unless the temperature is lowered to slow the escape to match.
+
+\begin{derivbox}{The freezing-point constant}
+\stepn{1} \textbf{Near \(T_\mathrm{f}^\circ\).} Let \(p^\ast\) be the common vapour pressure of solid and liquid solvent at
+\(T_\mathrm{f}^\circ\). At a slightly different temperature \(T_\mathrm{f}^\circ + \Delta T\) (here \(\Delta T\) will be
+negative), Step~1 of the boiling-point derivation gives, for the pure solid and the pure liquid,
+\[
+p_\text{solid} = p^\ast\left(1 + \frac{\Delta_\mathrm{sub}H\,\Delta T}{R(T_\mathrm{f}^\circ)^2}\right), \qquad
+p_\text{liquid} = p^\ast\left(1 + \frac{\Delta_\mathrm{vap}H\,\Delta T}{R(T_\mathrm{f}^\circ)^2}\right).
+\]
+
+\stepn{2} \textbf{The solution.} Its vapour pressure is \((1 - x_\mathrm{B})\,p_\text{liquid}\). Multiplying out and
+dropping the product of two small quantities,
+\[
+p_\text{solution} \approx p^\ast\left(1 - x_\mathrm{B} + \frac{\Delta_\mathrm{vap}H\,\Delta T}{R(T_\mathrm{f}^\circ)^2}\right).
+\]
+
+\stepn{3} \textbf{Freezing.} The solution freezes where \(p_\text{solution} = p_\text{solid}\):
+\[
+-x_\mathrm{B} + \frac{\Delta_\mathrm{vap}H\,\Delta T}{R(T_\mathrm{f}^\circ)^2} = \frac{\Delta_\mathrm{sub}H\,\Delta T}{R(T_\mathrm{f}^\circ)^2}
+\quad\Longrightarrow\quad
+(\Delta_\mathrm{sub}H - \Delta_\mathrm{vap}H)\,\Delta T = -x_\mathrm{B}\,R(T_\mathrm{f}^\circ)^2 .
+\]
+Since \(\Delta_\mathrm{sub}H - \Delta_\mathrm{vap}H = \Delta_\mathrm{fus}H\), and the depression is \(\Delta T_\mathrm{f} = -\Delta T\),
+\[
+\Delta T_\mathrm{f} = \frac{R\,(T_\mathrm{f}^\circ)^2}{\Delta_\mathrm{fus}H}\,x_\mathrm{B}.
+\]
+
+\stepn{4} \textbf{Molality.} With \(x_\mathrm{B} \approx mM_\mathrm{A}/1000\),
+\[
+\Delta T_\mathrm{f} = K_\mathrm{f}\,m, \qquad K_\mathrm{f} = \frac{R\,(T_\mathrm{f}^\circ)^2\,M_\mathrm{A}}{1000\,\Delta_\mathrm{fus}H}.
+\]
+The vapour pressures and \(\Delta_\mathrm{vap}H\) have cancelled: only the enthalpy of \emph{fusion} survives, which is
+the energy of the solid--liquid change that freezing actually is. The derivation assumes that pure solvent freezes out.
+\end{derivbox}
+
+\begin{keybox}{Depression of the freezing point}
+For a dilute solution of a non-volatile, non-electrolyte solute, from which pure solvent freezes,
+\[
+\Delta T_\mathrm{f} = K_\mathrm{f}\,m = K_\mathrm{f}\times\frac{1000\,w_\mathrm{B}}{M_\mathrm{B}\,w_\mathrm{A}},
+\qquad
+M_\mathrm{B} = \frac{1000\,K_\mathrm{f}\,w_\mathrm{B}}{\Delta T_\mathrm{f}\,w_\mathrm{A}} .
+\]
+\(K_\mathrm{f}\), the \textbf{freezing-point depression constant}\index{freezing-point depression constant} or \textbf{molal depression constant} (cryoscopic constant\index{cryoscopic constant}),
+in \(\mathrm{K\,kg\,mol^{-1}}\), is \(1.86\) for water (Table~\ref{tab:soln-kb-kf}).
+\end{keybox}
+
+\inwords{Each mole of solute particles in a kilogram of water lowers its freezing point by \(1.86\ \mathrm{K}\). Solvents
+that melt easily (small enthalpy of fusion) at a high temperature, such as camphor or cyclohexane, have huge
+constants.}
+
+Because \(\Delta_\mathrm{fus}H\) is small for most solvents, \(K_\mathrm{f}\) is usually larger than \(K_\mathrm{b}\), and the
+freezing-point depression is the more sensitive of the two measurements. Cyclohexane (\(K_\mathrm{f} = 20.0\)) and
+carbon tetrachloride (\(31.8\)) are particularly sensitive; camphor, with \(K_\mathrm{f}\) about \(40\), is used to find the
+molar masses of organic compounds with an ordinary thermometer (Rast's method).
+
+\begin{exbox}{How much antifreeze?}\label{ex:soln-antifreeze}
+What mass of ethylene glycol (ethane-1,2-diol, \(\mathrm{HOCH_2CH_2OH}\), \(M = 62.07\ \mathrm{g\,mol^{-1}}\)) must be added to
+each kilogram of water in a car radiator to stop it freezing at \(263\ \mathrm{K}\) (\(-10\,^\circ\mathrm{C}\))? What is the
+boiling point of the mixture? Treat the solution as dilute.
+
+\emph{What we know.} \(\Delta T_\mathrm{f} = 10.0\ \mathrm{K}\) (from \(273\) to \(263\ \mathrm{K}\)); \(K_\mathrm{f} = 1.86\),
+\(K_\mathrm{b} = 0.52\ \mathrm{K\,kg\,mol^{-1}}\).
+\emph{What we want.} The mass of glycol per kilogram of water; \(T_\mathrm{b}\).
+\emph{Plan.} \(m = \Delta T_\mathrm{f}/K_\mathrm{f}\); mass \(= m\times M\times1\ \mathrm{kg}\); then \(\Delta T_\mathrm{b} = K_\mathrm{b}m\).
+
+\emph{Solve.} \(m = 10.0/1.86 = 5.38\ \mathrm{mol\,kg^{-1}}\), so \(5.38\times62.07 = 334\ \mathrm{g}\) of glycol per kilogram of
+water. \(\Delta T_\mathrm{b} = 0.52\times5.38 = 2.8\ \mathrm{K}\): the mixture boils at about \(376\ \mathrm{K}\).
+\emph{Check.} Glycol is chosen because it is non-volatile (b.p. \(470\ \mathrm{K}\)), mixes with water in all proportions,
+and has a small molar mass, so each gram supplies many particles. At \(5\ \mathrm{mol\,kg^{-1}}\) the solution is not
+really dilute, so the formula is only a guide; real antifreeze\index{antifreeze} tables are measured. The same antifreeze also protects
+against boiling over, in summer.
+\end{exbox}
+
+\begin{exbox}{The molecular formula of sulphur}\label{ex:soln-sulphur-s8}
+\(1.00\ \mathrm{g}\) of rhombic sulphur dissolved in \(50.0\ \mathrm{g}\) of benzene lowers its freezing point by \(0.40\
+\mathrm{K}\). \(K_\mathrm{f}\) for benzene is \(5.12\ \mathrm{K\,kg\,mol^{-1}}\). Find the molar mass of sulphur in the
+solution and its molecular formula (\(A_\mathrm{r}(\mathrm{S}) = 32.06\)).
+
+\emph{What we know.} \(w_\mathrm{B} = 1.00\ \mathrm{g}\), \(w_\mathrm{A} = 50.0\ \mathrm{g}\), \(\Delta T_\mathrm{f} = 0.40\ \mathrm{K}\),
+\(K_\mathrm{f} = 5.12\).
+\emph{What we want.} \(M_\mathrm{B}\), and the number of S atoms per molecule.
+\emph{Plan.} \(M_\mathrm{B} = 1000K_\mathrm{f}w_\mathrm{B}/(\Delta T_\mathrm{f}w_\mathrm{A})\); divide by \(32.06\).
+
+\emph{Solve.} \(M_\mathrm{B} = (1000\times5.12\times1.00)/(0.40\times50.0) = 256\ \mathrm{g\,mol^{-1}}\). Then \(256/32.06 = 7.99
+\approx 8\): the molecule is \(\mathrm{S_8}\).
+\emph{Check.} \(\mathrm{S_8}\), a crown-shaped ring of eight atoms, is indeed the molecule in rhombic sulphur. A
+colligative property has told us the size of a molecule that could not have been found from the formula alone; this
+is how molecular masses of new compounds were found before mass spectrometry.
+\end{exbox}
+
+\begin{misconception}
+``Salt melts ice because the dissolving is exothermic and warms it.'' Dissolving sodium chloride is in fact slightly
+endothermic. Salt melts ice because the thin film of liquid water on the ice dissolves it, and the salt solution has a
+freezing point below the temperature of the road; ice in contact with it then melts, making more solution. Below about
+\(252\ \mathrm{K}\) (\(-21\,^\circ\mathrm{C}\)), the lowest freezing point salt solutions can reach, salting no longer
+works.
+\end{misconception}
+
+\textbf{Limits of the two laws.} \(\Delta T = Km\) assumes a dilute, ideal solution, a non-volatile solute, and (for
+freezing) that pure solvent freezes out. It becomes poor above about \(0.5\) to \(1\ \mathrm{mol\,kg^{-1}}\), where the
+approximations \(x_\mathrm{B} \approx mM_\mathrm{A}/1000\) and \(\ln(1+x) \approx x\) fail and the solution stops obeying
+Raoult's law. If the solute is volatile, the boiling point can even fall (ethanol in water). If solute and solvent
+crystallise together as a solid solution, the freezing point may not fall at all.
+
+\subsection{Osmosis and osmotic pressure}\label{sec:soln-osmosis}
+
+\subsubsection{Osmosis}
+
+Many membranes, natural and artificial, let small solvent molecules through but block larger solute particles. Animal
+bladders, the membrane under the shell of an egg, the walls of plant and animal cells, parchment, and films of
+cellophane or of the gelatinous precipitate copper(II) hexacyanoferrate(II) all behave in this way. Such a membrane is
+called \textbf{semipermeable}\index{semipermeable membrane}. Put a solution on one side of a semipermeable membrane and pure solvent on the other, and
+solvent flows through the membrane into the solution. This spontaneous flow of solvent through a semipermeable
+membrane, from pure solvent into a solution (or from a dilute solution into a more concentrated one), is
+\textbf{osmosis}\index{osmosis}.
+
+Why does the solvent flow that way? Solvent molecules strike the membrane from both sides and pass through its pores at
+random. On the pure-solvent side every particle that reaches a pore is a solvent molecule; on the solution side a
+fraction of the arrivals are solute particles, which are turned back. So more solvent crosses from the pure side than
+returns, and the solution is diluted. This is the same picture as the surface of Figure~\ref{fig:soln-raoult-surface},
+with a membrane in place of the liquid--vapour surface, and the deeper reason is the same too: the solvent in a solution
+has a lower escaping tendency than pure solvent, and solvent moves from where its escaping tendency is higher to where it
+is lower, just as it would distil from pure solvent into a solution through the vapour if both were sealed in one box.
+
+\subsubsection{Osmotic pressure}
+
+In the apparatus of Figure~\ref{fig:soln-osmosis}, solvent flows into the solution, and the level of the solution in the
+tube rises. The rising column presses down on the solution with a growing hydrostatic pressure, which pushes solvent
+molecules back through the membrane faster. The level stops rising when the two flows balance: an equilibrium. Applying
+an equivalent pressure to the solution with a piston stops osmosis from the start.
+
+\begin{defbox}{Osmotic pressure}
+The \textbf{osmotic pressure}\index{osmotic pressure} \(\pi\) of a solution is the excess pressure that must be applied to the solution to prevent
+the passage of solvent into it through a semipermeable membrane separating it from pure solvent.
+\end{defbox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{soln_osmosis}
+\figcaption{fig:soln-osmosis}{Osmosis and reverse osmosis. (a) Solvent (blue) passes through the semipermeable membrane into the solution, whose solute particles (grey) cannot pass; the solution rises in the tube until the hydrostatic pressure of the column of height \(h\) stops the net flow. That pressure, \(\rho g h\), is the osmotic pressure \(\pi\). (b) A pressure \(\pi\) applied by a piston stops osmosis. (c) A pressure greater than \(\pi\) drives solvent the other way, out of the solution: reverse osmosis, the basis of desalination.}
+\end{figure}
+
+\begin{derivbox}{The van 't Hoff equation for osmotic pressure}
+Imagine the apparatus\index{van 't Hoff equation (osmotic pressure)} of Figure~\ref{fig:soln-osmosis}(a) sealed in a box that contains no air, only the vapour of the
+solvent, all at one temperature \(T\). At equilibrium the solution stands at height \(h\) above the solvent.
+
+\stepn{1} \textbf{The vapour pressure falls with height.} The vapour itself has weight. Going up through a small height
+\(h\), the pressure of the vapour falls by the weight of a column of vapour of that height on unit area,
+\(\rho_\text{vap}\,g\,h\). For an ideal vapour \(\rho_\text{vap} = pM_\mathrm{A}/RT\) (from \(pV = nRT\) with \(n = w/M\)). So,
+starting from \(p^\circ\) at the solvent surface, the vapour pressure at height \(h\) is lower by the fraction
+\[
+\frac{\Delta p}{p^\circ} = \frac{M_\mathrm{A}\,g\,h}{RT}
+\]
+(with \(M_\mathrm{A}\) in \(\mathrm{kg\,mol^{-1}}\)).
+
+\stepn{2} \textbf{The solution surface is in equilibrium with that vapour.} If it were not, solvent would distil on to it
+or off it through the vapour and the level would move. So the solution's own vapour pressure, lowered by Raoult's law by
+the fraction \(x_\mathrm{B}\), must equal the vapour pressure at height \(h\):
+\[
+x_\mathrm{B} = \frac{M_\mathrm{A}\,g\,h}{RT}.
+\]
+
+\stepn{3} \textbf{The column is the osmotic pressure.} The extra pressure on the solution at the level of the membrane is
+the hydrostatic pressure of the column, \(\pi = \rho\,g\,h\), where \(\rho\) is the density of the (dilute) solution,
+practically that of the solvent. Eliminating \(gh = \pi/\rho\),
+\[
+x_\mathrm{B} = \frac{M_\mathrm{A}\,\pi}{\rho\,RT} \quad\Longrightarrow\quad \pi = \frac{x_\mathrm{B}\,RT}{M_\mathrm{A}/\rho}.
+\]
+
+\stepn{4} \textbf{Tidy up.} \(M_\mathrm{A}/\rho\) is the volume of one mole of solvent, \(V_\mathrm{m}\). For a dilute solution
+\(x_\mathrm{B} \approx n_\mathrm{B}/n_\mathrm{A}\), and \(n_\mathrm{A}V_\mathrm{m}\) is the volume of the solvent, practically the
+volume \(V\) of the solution. So
+\[
+\pi = \frac{n_\mathrm{B}}{n_\mathrm{A}V_\mathrm{m}}\,RT = \frac{n_\mathrm{B}}{V}\,RT = c\,RT .
+\]
+\end{derivbox}
+
+\begin{keybox}{Osmotic pressure (van 't Hoff)}
+For a dilute solution of a non-electrolyte,
+\[
+\pi = c\,R\,T, \qquad \pi V = n_\mathrm{B}RT, \qquad M_\mathrm{B} = \frac{w_\mathrm{B}\,R\,T}{\pi\,V},
+\]
+with \(c\) the molarity, \(R = 0.0831\ \mathrm{L\,bar\,mol^{-1}\,K^{-1}}\) for \(\pi\) in bar and \(V\) in litres, and \(T\) in
+kelvin.
+\end{keybox}
+
+\inwords{A dissolved substance pushes on a membrane as hard as it would push on the walls of an empty vessel if it were a
+gas at the same concentration and temperature. A \(0.1\ \mathrm{M}\) solution has an osmotic pressure of about
+\(2.5\ \mathrm{bar}\).}
+
+The likeness to \(pV = nRT\) is exact in form, and van 't Hoff was struck by it in 1886. It is not that the solute
+molecules bombard the membrane like gas molecules: the derivation above never mentioned solute molecules hitting
+anything. The pressure is the pressure needed to stop the \emph{solvent} from flowing in. Molarity appears, rather
+than molality, because \(\pi\) is measured at a single temperature, so the expansion of the solution on heating does not
+matter, and the derivation naturally produces the amount per volume.
+
+\begin{exbox}{How large is an osmotic pressure?}\label{ex:soln-osmotic-sucrose}
+Find the osmotic pressure of a \(0.100\ \mathrm{M}\) solution of sucrose at \(298\ \mathrm{K}\), and the height of the column of
+solution (density \(1.00\times10^3\ \mathrm{kg\,m^{-3}}\)) that it would support.
+
+\emph{What we know.} \(c = 0.100\ \mathrm{mol\,L^{-1}}\), \(T = 298\ \mathrm{K}\), \(R = 0.0831\ \mathrm{L\,bar\,mol^{-1}\,K^{-1}}\);
+\(1\ \mathrm{bar} = 10^5\ \mathrm{Pa}\), \(g = 9.81\ \mathrm{m\,s^{-2}}\).
+\emph{What we want.} \(\pi\) and \(h\).
+\emph{Plan.} \(\pi = cRT\); then \(h = \pi/\rho g\) with \(\pi\) in pascals.
+
+\emph{Solve.} \(\pi = 0.100\times0.0831\times298 = 2.48\ \mathrm{bar} = 2.48\times10^5\ \mathrm{Pa}\).
+\(h = 2.48\times10^5/(1000\times9.81) = 25\ \mathrm{m}\).
+\emph{Check.} A modest solution, \(3.4\%\) sugar by mass, would hold up a column as tall as an eight-storey building. This is
+the order of pressure that keeps plant cells firm (turgid), and it is why osmotic pressure is the most sensitive of the
+four colligative properties. Step~2 of the derivation gives the same height:
+\(h = x_\mathrm{B}RT/(M_\mathrm{A}g) = (0.100/55.5)\times8.314\times298/(0.01802\times9.81) = 25\ \mathrm{m}\).
+\end{exbox}
+
+\begin{exbox}{The molar mass of a protein}\label{ex:soln-protein}
+\(1.00\ \mathrm{g}\) of a protein is dissolved in water to make \(100\ \mathrm{mL}\) of solution. At \(298\ \mathrm{K}\) its osmotic
+pressure is \(3.84\times10^{-3}\ \mathrm{bar}\). Find the molar mass of the protein, and compare the depression of the
+freezing point the same solution would show.
+
+\emph{What we know.} \(w_\mathrm{B} = 1.00\ \mathrm{g}\), \(V = 0.100\ \mathrm{L}\), \(\pi = 3.84\times10^{-3}\ \mathrm{bar}\),
+\(T = 298\ \mathrm{K}\).
+\emph{What we want.} \(M_\mathrm{B}\); \(\Delta T_\mathrm{f}\) for comparison.
+\emph{Plan.} \(M_\mathrm{B} = w_\mathrm{B}RT/(\pi V)\). For \(\Delta T_\mathrm{f}\), take molality \(\approx\) molarity in so dilute
+a solution.
+
+\emph{Solve.} \(M_\mathrm{B} = (1.00\times0.0831\times298)/(3.84\times10^{-3}\times0.100) = 6.45\times10^4\
+\mathrm{g\,mol^{-1}}\), about the molar mass of haemoglobin. The concentration is \(c = 10.0/64\,500 = 1.55\times10^{-4}\
+\mathrm{M}\), so \(\Delta T_\mathrm{f} \approx 1.86\times1.55\times10^{-4} = 2.9\times10^{-4}\ \mathrm{K}\).
+\emph{Check.} The osmotic pressure, \(3.84\ \mathrm{mbar}\), would hold up about \(4\ \mathrm{cm}\) of water, easily measured;
+a depression of three ten-thousandths of a kelvin could not be measured with any ordinary thermometer. This is why
+osmotic pressure is the method of choice for proteins and polymers (and why it gives their number-average molar mass,
+\chref{ch:polymers}, Section~\ref{sec:poly-molar-mass}).
+\end{exbox}
+
+\begin{misconception}
+``In osmosis the solute moves through the membrane to the pure solvent.'' It is the \emph{solvent} that moves, from the
+pure solvent (or the more dilute solution) into the more concentrated solution. The solute cannot pass the membrane;
+that is what makes it semipermeable.
+\end{misconception}
+
+\subsubsection{Isotonic, hypertonic and hypotonic solutions}
+
+Two solutions with the same osmotic pressure at the same temperature are \textbf{isotonic}\index{isotonic solution}: separated by a semipermeable
+membrane, there is no net osmosis between them. Relative to a reference such as the fluid inside a cell, a solution of
+higher osmotic pressure is \textbf{hypertonic}\index{hypertonic solution} and one of lower osmotic pressure \textbf{hypotonic}\index{hypotonic solution}. The fluid inside red
+blood cells is isotonic with a \(0.9\%\) (mass/volume) solution of sodium chloride, normal saline, which is why that is
+the solution used for intravenous drips. In a hypertonic solution (more concentrated, say \(2\%\) salt) water flows
+\emph{out} of the cells, and they shrink; in a hypotonic solution (say pure water) water flows \emph{in}, and the cells
+swell and may burst.
+
+Everyday examples follow at once. A raw mango placed in concentrated salt solution loses water and shrivels into a
+pickle. Wilted flowers revive in fresh water, and limp carrots become firm again. People who eat a lot of salt retain
+water in their tissues, a puffiness called oedema. Salting meat and preserving fruit in sugar protect them against
+bacteria: a bacterium on salted meat or candied fruit loses water by osmosis, shrivels and dies.
+
+\begin{exbox}{A glucose drip isotonic with blood}\label{ex:soln-isotonic}
+Normal saline is \(0.9\%\) (mass/volume) NaCl, \(M = 58.44\ \mathrm{g\,mol^{-1}}\). Assuming the salt to be completely
+dissociated into \(\mathrm{Na^+}\) and \(\mathrm{Cl^-}\), find the concentration of glucose, in \(\mathrm{g\,L^{-1}}\), that is
+isotonic with it, and the osmotic pressure of both at body temperature (\(310\ \mathrm{K}\)).
+
+\emph{What we know.} \(9.0\ \mathrm{g}\) NaCl per litre; each formula unit gives two particles.
+\emph{What we want.} The glucose concentration with the same osmotic pressure; \(\pi\).
+\emph{Plan.} Isotonic solutions have equal total concentrations of dissolved particles. Glucose does not dissociate, so
+its molarity must equal the total particle molarity of the saline.
+
+\emph{Solve.} \(c_\mathrm{NaCl} = 9.0/58.44 = 0.154\ \mathrm{M}\), giving \(2\times0.154 = 0.308\ \mathrm{mol\,L^{-1}}\) of ions.
+Glucose must therefore be \(0.308\ \mathrm{M}\), that is \(0.308\times180.16 = 55\ \mathrm{g\,L^{-1}}\), about \(5.5\%\)
+(mass/volume). \(\pi = 0.308\times0.0831\times310 = 7.9\ \mathrm{bar}\).
+\emph{Check.} Hospital ``dextrose 5\%'' drips are close to this. Saline is in fact slightly less than fully dissociated
+(Section~\ref{sec:soln-vant-hoff-factor}), so the real particle concentration, and the matching glucose concentration,
+are a few per cent lower, which is why \(5\%\) rather than \(5.5\%\) glucose is isotonic.
+\end{exbox}
+
+\subsubsection{Reverse osmosis}
+
+If a pressure \emph{larger} than the osmotic pressure is applied to the solution side, the net flow of solvent is
+reversed: pure solvent is squeezed out of the solution through the membrane (Figure~\ref{fig:soln-osmosis}(c)). This is
+\textbf{reverse osmosis}\index{reverse osmosis}, and it is the basis of most modern desalination\index{desalination} plants and of household water purifiers. The
+membranes are films of cellulose acetate or of polyamides, which pass water but hold back ions and most other
+impurities. The membrane must withstand the pressure, which for sea water is large.
+
+\begin{exbox}{The pressure needed to desalinate sea water}\label{ex:soln-reverse-osmosis}
+Treat sea water as \(0.60\ \mathrm{M}\) sodium chloride, completely dissociated. Find its osmotic pressure at
+\(298\ \mathrm{K}\), the minimum pressure a reverse-osmosis plant must apply.
+
+\emph{What we know.} \(c_\mathrm{NaCl} = 0.60\ \mathrm{M}\), two ions per formula unit, \(T = 298\ \mathrm{K}\).
+\emph{What we want.} \(\pi\).
+\emph{Plan.} Total particle concentration \(= 2\times0.60 = 1.20\ \mathrm{M}\); \(\pi = cRT\).
+
+\emph{Solve.} \(\pi = 1.20\times0.0831\times298 = 29.7\ \mathrm{bar}\), about \(30\ \mathrm{bar}\).
+\emph{Check.} Real plants work at \(55\) to \(80\ \mathrm{bar}\), well above the minimum, because as fresh water is removed the
+remaining brine becomes more concentrated and its osmotic pressure rises. The energy cost of that pressure is the main
+cost of desalinated water.
+\end{exbox}
+
+\begin{misconception}
+``A solution has an osmotic pressure only when it is in contact with a membrane.'' Osmotic pressure is a property of the
+solution, like its vapour pressure: it is the pressure that \emph{would} be needed to stop osmosis if a membrane separated
+it from pure solvent. A beaker of sugar solution has an osmotic pressure of several bar, although nothing is pushing on
+anything.
+\end{misconception}
+
+\subsection{Molar masses from colligative properties}\label{sec:soln-molar-mass}
+
+Each colligative property counts the moles of solute in a measured amount of solution. Weigh the solute, count its moles
+with a colligative measurement, and divide: that is the molar mass\index{molar mass!from colligative properties}. The four methods are collected in
+Table~\ref{tab:soln-molar-mass-methods}.
+
+\begin{tablebox}{Molar mass from the four colligative properties}
+\centering\small
+\begin{tabular}{@{}lll@{}}\toprule
+Property & Formula for \(M_\mathrm{B}\) & Best for \\
+\midrule
+relative lowering of \(p\) & \(\dfrac{w_\mathrm{B}M_\mathrm{A}}{w_\mathrm{A}}\cdot\dfrac{p^\circ}{p^\circ - p}\) (dilute) & rarely used: \(\Delta p\) is tiny \\[8pt]
+elevation of b.p. & \(\dfrac{1000\,K_\mathrm{b}\,w_\mathrm{B}}{\Delta T_\mathrm{b}\,w_\mathrm{A}}\) & solutes stable at the b.p. \\[8pt]
+depression of f.p. & \(\dfrac{1000\,K_\mathrm{f}\,w_\mathrm{B}}{\Delta T_\mathrm{f}\,w_\mathrm{A}}\) & small organic molecules \\[8pt]
+osmotic pressure & \(\dfrac{w_\mathrm{B}RT}{\pi V}\) & proteins, polymers, biomolecules \\
+\bottomrule
+\end{tabular}
+\label{tab:soln-molar-mass-methods}
+\end{tablebox}
+
+Why is osmotic pressure the method for large molecules? Three reasons, all visible in Example~\ref{ex:soln-protein}.
+It is large: even a very dilute solution gives a pressure that is easily measured, while the changes in temperature are
+too small to read. It is measured at room temperature, so a protein that would be denatured by boiling, or a polymer
+that would decompose, is unharmed. And it uses molarity, so no mass of solvent need be known. (Colloids, whose
+particles are larger still, show the same effect in the extreme: \chref{ch:surface},
+Example~\ref{ex:surf-colligative}.)
+
+\begin{misconception}
+``The heavier the solute, the larger the colligative effect.'' The reverse, for a given mass of solute: colligative
+properties count particles, and a gram of a heavy solute contains fewer particles than a gram of a light one. A gram of
+glucose in a kilogram of water lowers the freezing point about \(360\) times as much as a gram of haemoglobin.
+\end{misconception}
+
+Every formula in this part assumed that each formula unit of solute gives exactly one particle in solution. Sea water and
+saline already broke that rule, since a formula unit of NaCl gives two ions. The last part makes the correction general.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Which is larger for water, \(K_\mathrm{b}\) or \(K_\mathrm{f}\), and why? (\(K_\mathrm{f}\), \(1.86\) against \(0.52\):
+\(\Delta_\mathrm{fus}H\) is much smaller than \(\Delta_\mathrm{vap}H\).)
+\item When a dilute salt solution freezes, what is the solid? (Pure ice; the salt stays in the remaining liquid.)
+\item Is a \(2\%\) NaCl solution hypertonic or hypotonic to red blood cells, and what happens to them? (Hypertonic; water
+leaves the cells and they shrink.)
+\item Why is osmotic pressure preferred for finding the molar mass of a protein? (The effect is large enough to measure in
+dilute solution, and the measurement is made at room temperature.)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Abnormal Molar Masses}\label{sec:soln-part-abnormal}
+
+Measure the freezing point of a \(0.10\ \mathrm{mol\,kg^{-1}}\) solution of sodium chloride and it is depressed by about
+\(0.35\ \mathrm{K}\), nearly twice the \(0.186\ \mathrm{K}\) of a glucose solution of the same molality. Work out the molar mass
+of NaCl from the measurement and you get about \(31\ \mathrm{g\,mol^{-1}}\), roughly half the true value. Dissolve ethanoic
+acid in benzene and the molar mass comes out nearly twice \(60\ \mathrm{g\,mol^{-1}}\). The colligative laws themselves are
+fine; what is wrong is the assumption that every formula unit gives one particle. This part corrects it.
+
+\subsection{Dissociation and association}\label{sec:soln-association-dissociation}
+
+\textbf{Dissociation.}\index{dissociation!effect on colligative properties} An electrolyte splits into ions in water (\chref{ch:equilibrium},
+Section~\ref{sec:eqm-electrolytes}). One mole of NaCl gives up to two moles of particles, one mole of
+\(\mathrm{K_2SO_4}\) up to three, one mole of \(\mathrm{K_4[Fe(CN)_6]}\) up to five (four \(\mathrm{K^+}\) and one
+\(\mathrm{[Fe(CN)_6]^{4-}}\)). Since a colligative property counts particles, it is multiplied accordingly, and the molar
+mass calculated from it comes out \emph{smaller} than the true value.
+
+\textbf{Association.}\index{association!in solution} Some solutes join together in solution. Ethanoic acid and benzoic acid in benzene form dimers\index{dimerisation} held by
+two hydrogen bonds between their carboxyl groups:
+\[
+\mathrm{2\,CH_3COOH \rightleftharpoons (CH_3COOH)_2}.
+\]
+In water the acid molecules are hydrogen-bonded to water instead, but in a non-polar solvent like benzene the only partner
+available to a carboxyl group is another carboxyl group. Dimerisation halves the number of particles, so the colligative
+property is halved and the molar mass calculated from it comes out \emph{larger} than the true value, up to twice.
+
+A molar mass that is lower or higher than the one expected from the formula, because of dissociation or association, is
+called an \textbf{abnormal molar mass}\index{abnormal molar mass}.
+
+\subsection{The van 't Hoff factor}\label{sec:soln-vant-hoff-factor}
+
+In 1886 van 't Hoff introduced a factor \(i\) to account for the change in the number of particles.
+
+\begin{defbox}{The van 't Hoff factor}
+The \textbf{van 't Hoff factor}\index{van 't Hoff factor} \(i\) may be written in three equivalent ways:
+\[
+i = \frac{\text{normal molar mass}}{\text{abnormal (observed) molar mass}},
+\]
+\[
+i = \frac{\text{observed colligative property}}{\text{value calculated assuming no dissociation or association}},
+\]
+\[
+i = \frac{\text{total moles of particles after dissociation or association}}{\text{moles of solute dissolved}}.
+\]
+\(i > 1\) for dissociation, \(i < 1\) for association, \(i = 1\) for a solute that does neither.
+\end{defbox}
+
+The three forms are the same statement. The colligative property is proportional to the number of particles, so its
+ratio to the expected value is the ratio of particle numbers; and the molar mass calculated from the property is
+inversely proportional to the property, so the ratio of molar masses is inverted.
+
+\begin{keybox}{The colligative laws with the van 't Hoff factor}
+\[
+\frac{p^\circ_\mathrm{A} - p}{p^\circ_\mathrm{A}} = i\,\frac{n_\mathrm{B}}{n_\mathrm{A}}\ \text{(dilute)},\qquad
+\Delta T_\mathrm{b} = i\,K_\mathrm{b}\,m,\qquad
+\Delta T_\mathrm{f} = i\,K_\mathrm{f}\,m,\qquad
+\pi = i\,c\,R\,T .
+\]
+\end{keybox}
+
+\inwords{Count particles, not formula units. A strong electrolyte that gives \(n\) ions counts nearly \(n\) times; a solute
+that pairs up counts about half.}
+
+For a strong electrolyte one might expect \(i\) to equal exactly the number of ions per formula unit. Measured values
+(Table~\ref{tab:soln-vant-hoff-i}) are a little smaller, and approach the whole number only in very dilute solution.
+
+\begin{tablebox}{Values of the van 't Hoff factor for some electrolytes in water (NCERT)}
+\centering\small
+\begin{tabular}{@{}lcccc@{}}\toprule
+Salt & \multicolumn{3}{c}{\(i\) at molality / \(\mathrm{mol\,kg^{-1}}\)} & \(i\) for complete \\
+ & \(0.1\) & \(0.01\) & \(0.001\) & dissociation \\
+\midrule
+NaCl & 1.87 & 1.94 & 1.97 & 2.00 \\
+KCl & 1.85 & 1.94 & 1.98 & 2.00 \\
+\(\mathrm{MgSO_4}\) & 1.21 & 1.53 & 1.82 & 2.00 \\
+\(\mathrm{K_2SO_4}\) & 2.32 & 2.70 & 2.84 & 3.00 \\
+\bottomrule
+\end{tabular}
+\label{tab:soln-vant-hoff-i}
+\end{tablebox}
+
+Why less than the whole number, when NaCl is completely ionised in water? Because oppositely charged ions attract. In a
+concentrated solution an ion spends part of its time close to an ion of opposite charge, and the pair moves and acts
+for a while as a single particle (an \textbf{ion pair}\index{ion pair}). The attraction is stronger, and the effect larger, for doubly
+charged ions: \(\mathrm{Mg^{2+}}\) and \(\mathrm{SO_4^{2-}}\) attract four times as strongly as \(\mathrm{Na^+}\) and
+\(\mathrm{Cl^-}\) at the same distance (Coulomb's law, \chref{ch:bonding}), which is why \(i\) for \(\mathrm{MgSO_4}\) at
+\(0.1\ \mathrm{mol\,kg^{-1}}\) is only \(1.21\). Dilution moves the ions apart and \(i\) rises towards its limit. A degree of
+dissociation calculated from \(i\) for a strong electrolyte is therefore an ``apparent'' degree of dissociation, a
+measure of these interactions rather than of un-ionised molecules.
+
+\begin{exbox}{The freezing point of salt water}\label{ex:soln-nacl-fp}
+Find the freezing point of a \(0.100\ \mathrm{mol\,kg^{-1}}\) aqueous solution of NaCl, (a) assuming complete dissociation
+and (b) using the measured \(i = 1.87\). What molar mass would be calculated from (b) if dissociation were ignored?
+
+\emph{What we know.} \(m = 0.100\ \mathrm{mol\,kg^{-1}}\), \(K_\mathrm{f} = 1.86\ \mathrm{K\,kg\,mol^{-1}}\), \(i\).
+\emph{What we want.} \(T_\mathrm{f}\) in each case; the apparent molar mass.
+\emph{Plan.} \(\Delta T_\mathrm{f} = iK_\mathrm{f}m\); apparent \(M = \) true \(M/i\).
+
+\emph{Solve.} (a) \(\Delta T_\mathrm{f} = 2\times1.86\times0.100 = 0.372\ \mathrm{K}\), so \(T_\mathrm{f} = 272.63\ \mathrm{K}\) (taking
+\(273.00\ \mathrm{K}\) for water, as in Table~\ref{tab:soln-kb-kf}). (b) \(\Delta T_\mathrm{f} = 1.87\times1.86\times0.100 =
+0.348\ \mathrm{K}\), so \(T_\mathrm{f} = 272.65\ \mathrm{K}\). The apparent molar mass is \(58.44/1.87 = 31.3\ \mathrm{g\,mol^{-1}}\).
+\emph{Check.} A glucose solution of the same molality would freeze at \(273.00 - 0.186 = 272.81\ \mathrm{K}\); the salt nearly
+doubles the depression, which is why salt is spread on roads rather than sugar.
+\end{exbox}
+
+\subsection{\texorpdfstring{Finding $i$ from the degree of dissociation or association}{Finding i from the degree of dissociation or association}}\label{sec:soln-degree}
+
+For weak electrolytes and for associating solutes, \(i\) measures a genuine equilibrium, and it can be related to the
+degree of dissociation\index{degree of dissociation} \(\alpha\) of \chref{ch:equilibrium} (Section~\ref{sec:eqm-degree-dissociation}) by counting
+particles, exactly as in an ICE table.
+
+\begin{derivbox}{The van 't Hoff factor and the degree of dissociation or association}
+\stepn{1}\index{degree of association} \textbf{Dissociation.} Let each formula unit give \(n\) particles, \(\mathrm{A} \rightleftharpoons n\) particles,
+and let a fraction \(\alpha\) dissociate. Start from \(1\) mol of A:
+\begin{center}
+\begin{tabular}{@{}lcc@{}}\toprule
+ & A & particles from A \\ \midrule
+before & \(1\) & \(0\) \\
+after & \(1-\alpha\) & \(n\alpha\) \\ \bottomrule
+\end{tabular}
+\end{center}
+Total after \(= 1 - \alpha + n\alpha\), so
+\[
+i = 1 + (n-1)\,\alpha, \qquad \alpha = \frac{i-1}{n-1}.
+\]
+
+\stepn{2} \textbf{Association.} Let \(n\) molecules join into one, \(n\mathrm{A} \rightleftharpoons \mathrm{A}_n\), and let a
+fraction \(\alpha\) of the A molecules associate. From \(1\) mol of A, \(1-\alpha\) mol stay single and \(\alpha/n\) mol of
+\(\mathrm{A}_n\) form. Total after \(= 1 - \alpha + \alpha/n\), so
+\[
+i = 1 - \left(1 - \frac{1}{n}\right)\alpha, \qquad \alpha = \frac{1-i}{1 - 1/n}.
+\]
+For dimerisation (\(n = 2\)), \(i = 1 - \alpha/2\) and \(\alpha = 2(1-i)\).
+\end{derivbox}
+
+\inwords{Each formula unit that dissociates into \(n\) pieces adds \(n-1\) extra particles; each molecule that joins a group
+of \(n\) removes \(1 - 1/n\) of a particle.}
+
+\begin{exbox}{A weak acid from its freezing point}\label{ex:soln-weak-acid-alpha}
+A \(0.0200\ \mathrm{mol\,kg^{-1}}\) aqueous solution of a weak monoprotic acid HA freezes at \(-0.0410\,^\circ\mathrm{C}\).
+\(K_\mathrm{f} = 1.86\ \mathrm{K\,kg\,mol^{-1}}\). Find the van 't Hoff factor, the degree of dissociation, and (taking molality
+as equal to molarity in so dilute a solution) the acid dissociation constant.
+
+\emph{What we know.} \(m = 0.0200\), \(\Delta T_\mathrm{f} = 0.0410\ \mathrm{K}\) (a difference in \(^\circ\mathrm{C}\) is the same in
+kelvin).
+\emph{What we want.} \(i\), \(\alpha\), \(K_a\).
+\emph{Plan.} \(i = \Delta T_\mathrm{f}/(K_\mathrm{f}m)\); \(\mathrm{HA \rightleftharpoons H^+ + A^-}\) has \(n = 2\), so \(\alpha =
+i - 1\); then \(K_a = c\alpha^2/(1-\alpha)\) (\chref{ch:equilibrium}, Section~\ref{sec:eqm-weak-acid-approximation}).
+
+\emph{Solve.} Expected without dissociation: \(1.86\times0.0200 = 0.0372\ \mathrm{K}\). \(i = 0.0410/0.0372 = 1.10\), so \(\alpha =
+0.10\) (\(0.102\) unrounded). \(K_a = 0.0200\times(0.102)^2/(1 - 0.102) = 2.3\times10^{-4}\).
+\emph{Check.} An acid with \(K_a\) of a few times \(10^{-4}\) is about \(10\%\) dissociated at \(0.02\ \mathrm{M}\), consistent with
+Ostwald's \(\alpha \approx \sqrt{K_a/c} = \sqrt{2.3\times10^{-4}/0.02} = 0.11\). The method is not very precise (a small
+error in \(\Delta T_\mathrm{f}\) changes \(\alpha\) a lot), but it shows a colligative property measuring an equilibrium
+constant.
+\end{exbox}
+
+\begin{exbox}{Ethanoic acid dimerises in benzene}\label{ex:soln-acetic-dimer}
+\(1.20\ \mathrm{g}\) of ethanoic acid (\(M = 60.05\ \mathrm{g\,mol^{-1}}\)) dissolved in \(50.0\ \mathrm{g}\) of benzene lowers its
+freezing point by \(1.10\ \mathrm{K}\). \(K_\mathrm{f}\) for benzene is \(5.12\ \mathrm{K\,kg\,mol^{-1}}\). Find the apparent molar
+mass, the van 't Hoff factor and the percentage of the acid that is dimerised.
+
+\emph{What we know.} \(w_\mathrm{B} = 1.20\ \mathrm{g}\), \(w_\mathrm{A} = 50.0\ \mathrm{g}\), \(\Delta T_\mathrm{f} = 1.10\ \mathrm{K}\).
+\emph{What we want.} Apparent \(M\), \(i\), \(\alpha\).
+\emph{Plan.} Apparent \(M = 1000K_\mathrm{f}w_\mathrm{B}/(\Delta T_\mathrm{f}w_\mathrm{A})\); \(i = 60.05/M_\text{apparent}\);
+\(\alpha = 2(1-i)\).
+
+\emph{Solve.} \(M_\text{apparent} = (1000\times5.12\times1.20)/(1.10\times50.0) = 112\ \mathrm{g\,mol^{-1}}\). \(i = 60.05/111.7 =
+0.538\). \(\alpha = 2(1 - 0.538) = 0.925\): \(92.5\%\) of the acid molecules are in dimers.
+\emph{Check.} The apparent molar mass lies between \(60\) (no association) and \(120\) (complete dimerisation), close to the
+upper end. Complete dimerisation would give \(\Delta T_\mathrm{f} = 1.02\ \mathrm{K}\) and none \(2.05\ \mathrm{K}\); the measured
+\(1.10\ \mathrm{K}\) lies near the first.
+\end{exbox}
+
+\begin{exbox}{Ranking solutions by freezing point}\label{ex:soln-ranking}
+Arrange these aqueous solutions, each \(0.01\ \mathrm{mol\,kg^{-1}}\), in order of increasing freezing point: glucose, NaCl,
+\(\mathrm{K_2SO_4}\), \(\mathrm{K_4[Fe(CN)_6]}\), ethanoic acid (about \(4\%\) dissociated at this concentration). Assume the
+salts are completely dissociated.
+
+\emph{What to look for.} The number of particles per formula unit, \(i\).
+\emph{Reasoning.} \(i\) values: glucose \(1\); ethanoic acid \(1 + 0.04 = 1.04\); NaCl \(2\); \(\mathrm{K_2SO_4}\) \(3\);
+\(\mathrm{K_4[Fe(CN)_6]}\) \(5\) (four \(\mathrm{K^+}\) and one complex ion, which does not break up further). The depression
+\(iK_\mathrm{f}m\) is largest for the largest \(i\), so the lowest freezing point belongs to \(\mathrm{K_4[Fe(CN)_6]}\).
+\emph{Answer.} \(\mathrm{K_4[Fe(CN)_6]} < \mathrm{K_2SO_4} < \mathrm{NaCl} < \text{ethanoic acid} < \text{glucose}\).
+\emph{Check.} Boiling points run in the opposite order, and osmotic pressures in the same order as the depressions:
+every colligative property is ranked by \(i\times\) concentration.
+\end{exbox}
+
+\begin{misconception}
+``\(i\) for \(\mathrm{K_4[Fe(CN)_6]}\) is \(11\), counting every atom that can be a particle.'' A complex ion such as
+\(\mathrm{[Fe(CN)_6]^{4-}}\) stays together in solution; the salt gives four \(\mathrm{K^+}\) and one complex anion,
+\(i = 5\). Count the ions written in the dissociation equation, not the atoms in the formula.
+\end{misconception}
+
+\textbf{Limits.} The van 't Hoff factor rescues the colligative laws for electrolytes, but the laws themselves are still
+those of dilute solutions. For concentrated solutions of electrolytes, where ions crowd together, \(i\) varies with
+concentration (Table~\ref{tab:soln-vant-hoff-i}) and the simple formulas only approximate the measurements. The
+interactions between ions that make \(i\) fall short of the whole number are the same ones that make the conductivity of
+a strong electrolyte fall as its concentration rises, a theme of \chref{ch:electrochem}, Section~\ref{sec:echem-variation-concentration}.
+
+\begin{remarkbox}{Check your understanding}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item What is \(i\) for \(\mathrm{Al_2(SO_4)_3}\) if completely dissociated? (\(5\): two \(\mathrm{Al^{3+}}\) and three
+\(\mathrm{SO_4^{2-}}\).)
+\item A solute's molar mass from the freezing point comes out twice its formula mass. What is happening? (It is dimerised
+in that solvent, \(i = 0.5\).)
+\item Why is \(i\) for \(\mathrm{MgSO_4}\) at \(0.1\ \mathrm{mol\,kg^{-1}}\) much further below 2 than that of NaCl? (The doubly
+charged ions attract more strongly and form more ion pairs.)
+\item A weak electrolyte AB is \(20\%\) dissociated. What is \(i\)? (\(1 + 0.20 = 1.20\).)
+\end{enumerate}
+\end{remarkbox}
+
+\section{Summary}\label{sec:soln-summary}
+
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Solutions and concentration:} a solution is a mixture uniform down to the size of molecules, with nine
+types by the states of solute and solvent. Mass percentage, ppm, mole fraction and molality do not change with
+temperature; molarity does. To convert, take a convenient amount (100~g of solution, 1~kg of solvent, 1~mol in total
+or 1~L of solution) and use the density for volumes; \(m = 1000x_\mathrm{B}/(x_\mathrm{A}M_\mathrm{A})\), and
+\(x_\mathrm{B} \approx mM_\mathrm{A}/1000\) when dilute.
+\item \textbf{Solubility of solids:} a saturated solution is a dynamic equilibrium. Like dissolves like. Solubility
+rises with temperature when \(\Delta_\mathrm{sol}H > 0\) and falls when \(\Delta_\mathrm{sol}H < 0\) (Le Chatelier);
+pressure has almost no effect.
+\item \textbf{Henry's law:} \(p = K_\mathrm{H}x\) for a gas at fixed temperature; the larger \(K_\mathrm{H}\), the
+\emph{less} soluble the gas. \(K_\mathrm{H}\) rises with temperature, so gases dissolve less in warm water. It explains
+soda water, the bends, anoxia at altitude and fish kills in warm rivers, and fails for gases that react with the
+solvent and at high pressures.
+\item \textbf{Raoult's law:} \(p_\mathrm{A} = x_\mathrm{A}p^\circ_\mathrm{A}\), because each component escapes only from its
+share of the surface. With Dalton's law, \(p_\text{total} = p^\circ_\mathrm{B} + (p^\circ_\mathrm{A} - p^\circ_\mathrm{B})x_\mathrm{A}\),
+\(y_\mathrm{A} = p_\mathrm{A}/p_\text{total}\) and \(1/p_\text{total} = y_\mathrm{A}/p^\circ_\mathrm{A} + y_\mathrm{B}/p^\circ_\mathrm{B}\); the vapour
+is richer in the more volatile liquid. Raoult's law is Henry's law with \(K_\mathrm{H} = p^\circ\).
+\item \textbf{Ideal and non-ideal solutions:} an ideal solution obeys Raoult's law at all compositions, with
+\(\Delta_\mathrm{mix}H = 0\), \(\Delta_\mathrm{mix}V = 0\) and \(\Delta_\mathrm{mix}G < 0\) from the entropy of mixing. Weaker
+A--B attractions give positive deviations (\(\Delta_\mathrm{mix}H > 0\), usually \(\Delta_\mathrm{mix}V > 0\)); stronger ones
+negative deviations (\(\Delta_\mathrm{mix}H < 0\), usually \(\Delta_\mathrm{mix}V < 0\)). The sign rule has exceptions
+(ethanol and water).
+\item \textbf{Azeotropes:} a large positive deviation gives a minimum-boiling azeotrope (ethanol--water, \(95.6\%\)
+ethanol, \(351.3\ \mathrm{K}\)); a large negative deviation a maximum-boiling one (nitric acid--water, \(68\%\),
+\(393.5\ \mathrm{K}\)). At an azeotrope vapour and liquid have the same composition, so distillation cannot pass it.
+\item \textbf{Colligative properties:} for a dilute solution of a non-volatile solute,
+\((p^\circ - p)/p^\circ = x_\mathrm{B}\); \(\Delta T_\mathrm{b} = K_\mathrm{b}m\) and \(\Delta T_\mathrm{f} = K_\mathrm{f}m\), with
+\(K = RT^2M_\mathrm{A}/(1000\,\Delta H)\) (\(\Delta_\mathrm{vap}H\) for boiling, \(\Delta_\mathrm{fus}H\) for freezing; water
+\(0.52\) and \(1.86\ \mathrm{K\,kg\,mol^{-1}}\)); \(\pi = cRT\). All four follow from the dilution of the solvent.
+\item \textbf{Osmosis:} solvent flows through a semipermeable membrane into the more concentrated solution; \(\pi\) is
+the pressure that stops it. Isotonic solutions have equal \(\pi\) (normal saline, \(0.9\%\) NaCl, for blood); a pressure
+above \(\pi\) gives reverse osmosis (desalination, about \(30\ \mathrm{bar}\) for sea water).
+\item \textbf{Molar masses:} \(M_\mathrm{B} = 1000Kw_\mathrm{B}/(\Delta T\,w_\mathrm{A})\) or \(w_\mathrm{B}RT/(\pi V)\); osmotic
+pressure is the method for proteins and polymers, because it is large and measured at room temperature.
+\item \textbf{Van 't Hoff factor:} \(i\) = normal/abnormal molar mass = observed/calculated property = particles
+after/before; every colligative law is multiplied by \(i\). Dissociation into \(n\) particles gives
+\(i = 1 + (n-1)\alpha\); association of \(n\) molecules gives \(i = 1 - (1 - 1/n)\alpha\). Strong electrolytes fall
+short of the whole number because of ion pairing.
+\end{itemize}
+
+\smallskip\noindent\textbf{What to carry forward.} The whole chapter rests on two ideas from the earlier chapters: the dynamic
+equilibrium of \chref{ch:equilibrium} (a saturated solution, a dissolved gas and a vapour above a liquid are all
+balances of escaping and returning molecules) and the entropy of mixing of \chref{ch:thermo} (which makes the solvent
+in a solution more stable, and so lowers its vapour pressure, raises its boiling point, lowers its freezing point and
+draws solvent through a membrane). \chref{ch:electrochem} takes up the ions in solution: the same interactions between
+ions that keep \(i\) below its whole-number value make the molar conductivity of a strong electrolyte fall as its
+concentration rises. \chref{ch:surface} describes colloids, mixtures whose particles are too large for a true solution.
+In Volume~II, Raoult's law underlies fractional and steam distillation (\chref{ch:purification}), and osmotic pressure
+measures the number-average molar mass of polymers (\chref{ch:polymers}).
+
+\section{Problem Types}\label{sec:soln-problem-types}
+
+\begin{archetype}{Converting between measures of concentration}\label{arch:soln-1}
+\tell One measure of concentration is given (mass percentage, molarity, molality or mole fraction), sometimes with a
+density, and another is asked.
+\method Choose a convenient amount: \(100\ \mathrm{g}\) of solution for a mass percentage, \(1\ \mathrm{kg}\) of solvent for a
+molality, \(1\ \mathrm{L}\) of solution for a molarity, one mole in total for a mole fraction. Find the mass and the amount
+of solute and of solvent in it; use the density to turn the mass of solution into a volume. Then form the ratio that is
+asked.
+\trap Dividing by the mass of solution instead of the mass of solvent for molality, or by a volume of solvent instead
+of a volume of solution for molarity.
+
+\prob{NEET}\label{prob:soln-1-1} \(46\ \mathrm{g}\) of ethanol (\(M = 46.07\ \mathrm{g\,mol^{-1}}\)) is dissolved in
+\(180\ \mathrm{g}\) of water. The mole fraction of ethanol is (a) \(0.050\) (b) \(0.091\) (c) \(0.10\) (d) \(0.20\).
+\sol (b). \(n_\text{ethanol} = 0.999\ \mathrm{mol}\), \(n_\text{water} = 180/18.02 = 9.99\ \mathrm{mol}\);
+\(x = 0.999/10.99 = 0.091\). Option (c) forgets to add the ethanol to the total.
+
+\prob{JEE Main}\label{prob:soln-1-2} A \(2.00\ \mathrm{M}\) aqueous solution of NaOH (\(M = 40.0\ \mathrm{g\,mol^{-1}}\)) has
+density \(1.10\ \mathrm{g\,mL^{-1}}\). Find its molality.
+\sol One litre has mass \(1100\ \mathrm{g}\), of which \(2.00\times40.0 = 80.0\ \mathrm{g}\) is NaOH, leaving \(1020\ \mathrm{g}\)
+of water. \(m = 2.00/1.020 = 1.96\ \mathrm{mol\,kg^{-1}}\).
+
+\prob{JEE Advanced}\label{prob:soln-1-3} An aqueous solution of urea (\(M = 60.06\ \mathrm{g\,mol^{-1}}\)) is
+\(2.00\ \mathrm{mol\,kg^{-1}}\) and has density \(1.05\ \mathrm{g\,mL^{-1}}\). Find its molarity and the mole fraction of urea.
+\sol Take \(1\ \mathrm{kg}\) of water: it holds \(2.00\ \mathrm{mol}\) (\(120.1\ \mathrm{g}\)) of urea, so the solution has mass
+\(1120.1\ \mathrm{g}\) and volume \(1120.1/1.05 = 1067\ \mathrm{mL}\). \(c = 2.00/1.067 = 1.87\ \mathrm{M}\).
+\(x = 2.00/(2.00 + 55.5) = 0.0348\).
+\end{archetype}
+
+\begin{archetype}{Henry's law}\label{arch:soln-2}
+\tell A gas is in contact with a liquid; the question gives \(K_\mathrm{H}\) or a measured solubility and asks for the amount
+dissolved, the constant, or the pressure needed.
+\method Write \(p = K_\mathrm{H}x\) with \(p\) and \(K_\mathrm{H}\) in the same unit (kbar to bar: multiply by \(1000\)) and
+the \emph{partial} pressure of the gas. One litre of water is \(55.5\ \mathrm{mol}\); since \(x\) is tiny,
+\(n_\text{gas} \approx x\times55.5\ \mathrm{mol}\) per litre. To compare gases, the smaller \(K_\mathrm{H}\), the more soluble.
+\trap Using the total pressure of air instead of the partial pressure of the gas, or reading a large \(K_\mathrm{H}\) as high
+solubility.
+
+\prob{NEET}\label{prob:soln-2-1} At about room temperature, \(K_\mathrm{H}\) in water is \(145\) kbar for He, \(76.5\) for
+\(\mathrm{N_2}\), \(34.9\) for \(\mathrm{O_2}\) and \(1.67\) for \(\mathrm{CO_2}\). The most soluble gas is (a) He (b) \(\mathrm{N_2}\)
+(c) \(\mathrm{O_2}\) (d) \(\mathrm{CO_2}\).
+\sol (d). At a given pressure \(x = p/K_\mathrm{H}\), so the smallest \(K_\mathrm{H}\) means the largest mole fraction dissolved.
+
+\prob{JEE Main}\label{prob:soln-2-2} Water at \(293\ \mathrm{K}\) is in contact with air in which \(p_{\mathrm{O_2}} =
+0.21\ \mathrm{bar}\). \(K_\mathrm{H}(\mathrm{O_2}) = 34.86\ \mathrm{kbar}\). Find the oxygen dissolved per litre, in millimoles and
+milligrams.
+\sol \(x = 0.21/34\,860 = 6.02\times10^{-6}\); \(n = 6.02\times10^{-6}\times55.5 = 3.34\times10^{-4}\ \mathrm{mol} = 0.334\
+\mathrm{mmol}\), which is \(10.7\ \mathrm{mg}\).
+
+\prob{JEE Advanced}\label{prob:soln-2-3} At \(298\ \mathrm{K}\), \(1.00\ \mathrm{L}\) of water (\(55.5\ \mathrm{mol}\)) dissolves
+\(0.0340\ \mathrm{mol}\) of \(\mathrm{CO_2}\) under a partial pressure of \(1.00\ \mathrm{bar}\). Find \(K_\mathrm{H}\), and the
+partial pressure needed to dissolve \(0.100\ \mathrm{mol}\) per litre.
+\sol \(x = 0.0340/(55.5 + 0.034) = 6.12\times10^{-4}\), so \(K_\mathrm{H} = 1.00/6.12\times10^{-4} = 1.63\times10^3\ \mathrm{bar}
+= 1.63\ \mathrm{kbar}\). For \(0.100\ \mathrm{mol}\): \(x = 0.100/55.6 = 1.80\times10^{-3}\), \(p = 1633\times1.80\times10^{-3} =
+2.94\ \mathrm{bar}\) (about three times the pressure, as proportionality requires).
+\end{archetype}
+
+\begin{archetype}{Raoult's law for two volatile liquids}\label{arch:soln-3}
+\tell An ideal mixture of two volatile liquids; the question asks for the total vapour pressure, the composition of the
+vapour, or works backwards from either.
+\method Mole fractions in the liquid first; \(p_\mathrm{A} = x_\mathrm{A}p^\circ_\mathrm{A}\), \(p_\mathrm{B} = x_\mathrm{B}p^\circ_\mathrm{B}\),
+\(p_\text{total} = p_\mathrm{A} + p_\mathrm{B}\); vapour \(y_\mathrm{A} = p_\mathrm{A}/p_\text{total}\). If the vapour composition is given,
+use \(1/p_\text{total} = y_\mathrm{A}/p^\circ_\mathrm{A} + y_\mathrm{B}/p^\circ_\mathrm{B}\). A linear relation \(p_\text{total} = a + bx_\mathrm{A}\)
+gives \(p^\circ_\mathrm{B} = a\) and \(p^\circ_\mathrm{A} = a + b\).
+\trap Using the liquid mole fraction for the vapour, or masses instead of moles.
+
+\prob{NEET}\label{prob:soln-3-1} An equimolar ideal solution of A (\(p^\circ = 400\ \mathrm{mmHg}\)) and B (\(p^\circ =
+200\ \mathrm{mmHg}\)) has a total vapour pressure of (a) \(200\) (b) \(300\) (c) \(400\) (d) \(600\ \mathrm{mmHg}\).
+\sol (b). \(0.5\times400 + 0.5\times200 = 300\ \mathrm{mmHg}\).
+
+\prob{JEE Main}\label{prob:soln-3-2} For the solution of Problem~\ref{prob:soln-3-1}, find (a) the mole fraction of A in the
+vapour; (b) the composition of the liquid whose vapour contains A and B in equal amounts, and its total vapour pressure.
+\sol (a) \(p_\mathrm{A} = 200\), \(p_\text{total} = 300\), so \(y_\mathrm{A} = 0.667\): the vapour is richer in the more volatile A.
+(b) With \(y_\mathrm{A} = y_\mathrm{B} = 0.50\), \(1/p_\text{total} = 0.50/400 + 0.50/200 = 3.75\times10^{-3}\), so \(p_\text{total} =
+267\ \mathrm{mmHg}\); then \(x_\mathrm{A} = y_\mathrm{A}p_\text{total}/p^\circ_\mathrm{A} = 0.50\times266.7/400 = 0.333\). The liquid must be
+richer in the less volatile B to give an equimolar vapour.
+
+\prob{JEE Advanced}\label{prob:soln-3-3} For an ideal solution of A and B at a fixed temperature,
+\(p_\text{total}/\mathrm{mmHg} = 120 + 240\,x_\mathrm{A}\). Find (a) \(p^\circ_\mathrm{A}\) and \(p^\circ_\mathrm{B}\); (b) the vapour composition
+over a liquid with \(x_\mathrm{A} = 0.40\); (c) the total pressure when the vapour has \(y_\mathrm{A} = 0.80\).
+\sol (a) At \(x_\mathrm{A} = 0\), \(p^\circ_\mathrm{B} = 120\); at \(x_\mathrm{A} = 1\), \(p^\circ_\mathrm{A} = 360\ \mathrm{mmHg}\).
+(b) \(p_\mathrm{A} = 144\), \(p_\mathrm{B} = 72\), \(y_\mathrm{A} = 144/216 = 0.667\). (c) \(1/p = 0.80/360 + 0.20/120 = 3.89\times10^{-3}\),
+\(p = 257\ \mathrm{mmHg}\).
+\end{archetype}
+
+\begin{archetype}{Relative lowering of vapour pressure}\label{arch:soln-4}
+\tell A non-volatile solute is dissolved in a solvent; the question asks for the vapour pressure of the solution, the
+relative lowering, or the molar mass of the solute.
+\method \((p^\circ - p)/p^\circ = x_\mathrm{B}\). For the vapour pressure, find \(x_\mathrm{B}\) and multiply. For a molar mass use the
+exact form \((p^\circ - p)/p = n_\mathrm{B}/n_\mathrm{A}\) (or the dilute form with \(p^\circ\) in the denominator), find
+\(n_\mathrm{B}\), and divide the mass by it.
+\trap Using the relative lowering as the lowering itself (forgetting to multiply by \(p^\circ\)), or applying the formula
+to an electrolyte without \(i\).
+
+\prob{NEET}\label{prob:soln-4-1} One mole of a non-volatile non-electrolyte is dissolved in \(99\) moles of water. The relative
+lowering of vapour pressure is (a) \(0.01\) (b) \(0.10\) (c) \(0.99\) (d) \(1.0\).
+\sol (a). \(x_\mathrm{B} = 1/100 = 0.01\).
+
+\prob{JEE Main}\label{prob:soln-4-2} Find the vapour pressure at \(298\ \mathrm{K}\) of a solution of \(6.0\ \mathrm{g}\) of urea
+(\(M = 60.06\ \mathrm{g\,mol^{-1}}\)) in \(90\ \mathrm{g}\) of water, if pure water has \(23.8\ \mathrm{mmHg}\).
+\sol \(n_\text{urea} = 0.0999\), \(n_\text{water} = 4.99\); \(x_\mathrm{B} = 0.0196\); \(p = 23.8(1 - 0.0196) = 23.3\ \mathrm{mmHg}\).
+
+\prob{JEE Advanced}\label{prob:soln-4-3} \(10.0\ \mathrm{g}\) of a non-volatile non-electrolyte in \(90.0\ \mathrm{g}\) of water lowers the
+vapour pressure from \(23.80\) to \(23.54\ \mathrm{mmHg}\). Find its molar mass using the exact relation.
+\sol \((23.80 - 23.54)/23.54 = 0.01105 = n_\mathrm{B}/n_\mathrm{A}\), with \(n_\mathrm{A} = 90.0/18.02 = 4.994\ \mathrm{mol}\). So
+\(n_\mathrm{B} = 0.0552\ \mathrm{mol}\) and \(M = 10.0/0.0552 = 181\ \mathrm{g\,mol^{-1}}\) (the dilute form would give \(183\)).
+\end{archetype}
+
+\begin{archetype}{Ideal and non-ideal solutions; azeotropes}\label{arch:soln-5}
+\tell A pair of liquids, or measured vapour pressures, is given, and the question asks for the type of deviation, the
+signs of \(\Delta_\mathrm{mix}H\) and \(\Delta_\mathrm{mix}V\), the kind of azeotrope, or the result of distillation.
+\method Compare unlike with like attractions: new hydrogen bonds between unlike molecules (chloroform--acetone, phenol--aniline)
+mean negative deviation, \(\Delta_\mathrm{mix}H < 0\) and a maximum-boiling azeotrope; breaking up hydrogen bonding or polarity
+(ethanol--acetone, acetone--\(\mathrm{CS_2}\)) means positive deviation, \(\Delta_\mathrm{mix}H > 0\) and a minimum-boiling
+azeotrope. With numbers, compare the measured pressure with \(x_\mathrm{A}p^\circ_\mathrm{A} + x_\mathrm{B}p^\circ_\mathrm{B}\). In distillation the
+distillate goes to the lowest-boiling point of the diagram and the residue to the highest.
+\trap Linking ``positive'' to stronger attraction, or giving a maximum-boiling azeotrope for a positive deviation.
+
+\prob{NEET}\label{prob:soln-5-1} Which mixture shows a negative deviation from Raoult's law? (a) ethanol and acetone
+(b) carbon disulphide and acetone (c) chloroform and acetone (d) benzene and toluene.
+\sol (c). A C--H\(\cdots\)O hydrogen bond forms between chloroform and acetone, an attraction neither pure liquid has; (a) and
+(b) deviate positively and (d) is nearly ideal.
+
+\prob{JEE Main}\label{prob:soln-5-2} For a solution showing a positive deviation from Raoult's law, which is correct?
+(a) \(\Delta_\mathrm{mix}H < 0\) (b) it can form a maximum-boiling azeotrope (c) A--B attractions are weaker than A--A and B--B
+(d) the vapour pressure is lower than Raoult's law predicts.
+\sol (c). Weaker unlike attractions let molecules escape more easily, raising the vapour pressure; this goes with
+\(\Delta_\mathrm{mix}H > 0\) and a minimum-boiling azeotrope.
+
+\prob{JEE Advanced}\label{prob:soln-5-3} Liquids A (\(p^\circ = 300\ \mathrm{mmHg}\)) and B (\(p^\circ = 200\ \mathrm{mmHg}\)) give, at
+\(x_\mathrm{A} = 0.40\), a measured total vapour pressure of \(320\ \mathrm{mmHg}\). The pair has an azeotrope at \(x_\mathrm{A} = 0.70\).
+State the deviation, the sign of \(\Delta_\mathrm{mix}H\), the type of azeotrope, and what a very efficient fractional distillation of
+the \(x_\mathrm{A} = 0.40\) mixture gives as distillate and residue.
+\sol Raoult predicts \(0.40\times300 + 0.60\times200 = 240\ \mathrm{mmHg}\); \(320\) is higher, so the deviation is positive and
+\(\Delta_\mathrm{mix}H > 0\). A positive deviation gives a maximum of vapour pressure, a minimum-boiling azeotrope. The distillate
+approaches the azeotrope (\(x_\mathrm{A} = 0.70\)); the mixture lies on the B side of it, so the residue becomes pure B.
+\end{archetype}
+
+\begin{archetype}{Elevation of boiling point and depression of freezing point}\label{arch:soln-6}
+\tell A non-electrolyte is dissolved in a solvent; the question asks for \(\Delta T_\mathrm{b}\) or \(\Delta T_\mathrm{f}\), the new
+boiling or freezing point, the molar mass of the solute, or the constant \(K\) itself.
+\method \(\Delta T = Km\), with \(m = 1000\,w_\mathrm{B}/(M_\mathrm{B}w_\mathrm{A})\) and masses in grams; so \(M_\mathrm{B} =
+1000Kw_\mathrm{B}/(\Delta T\,w_\mathrm{A})\). The constant is \(K = RT^2M_\mathrm{A}/(1000\,\Delta H)\), with \(\Delta_\mathrm{vap}H\) for
+boiling and \(\Delta_\mathrm{fus}H\) for freezing, in joules. Add \(\Delta T_\mathrm{b}\) to the boiling point; subtract
+\(\Delta T_\mathrm{f}\) from the freezing point.
+\trap Using the mass of solution instead of the mass of solvent, or \(K_\mathrm{b}\) where \(K_\mathrm{f}\) is needed.
+
+\prob{NEET}\label{prob:soln-6-1} The depression of the freezing point of a \(0.50\ \mathrm{mol\,kg^{-1}}\) aqueous solution of glucose
+(\(K_\mathrm{f} = 1.86\ \mathrm{K\,kg\,mol^{-1}}\)) is (a) \(0.26\) (b) \(0.52\) (c) \(0.93\) (d) \(1.86\ \mathrm{K}\).
+\sol (c). \(\Delta T_\mathrm{f} = 1.86\times0.50 = 0.93\ \mathrm{K}\); (a) uses \(K_\mathrm{b}\).
+
+\prob{JEE Main}\label{prob:soln-6-2} \(1.25\ \mathrm{g}\) of a non-electrolyte dissolved in \(20.0\ \mathrm{g}\) of benzene
+(\(K_\mathrm{f} = 5.12\ \mathrm{K\,kg\,mol^{-1}}\)) lowers its freezing point by \(1.60\ \mathrm{K}\). Find its molar mass.
+\sol \(M = (1000\times5.12\times1.25)/(1.60\times20.0) = 200\ \mathrm{g\,mol^{-1}}\).
+
+\prob{JEE Advanced}\label{prob:soln-6-3} \(2.00\ \mathrm{g}\) of naphthalene (\(M = 128\ \mathrm{g\,mol^{-1}}\)) in \(50.0\ \mathrm{g}\) of a
+solvent raises its boiling point by \(0.80\ \mathrm{K}\). The solvent boils at \(350\ \mathrm{K}\) and has \(M = 78.11\
+\mathrm{g\,mol^{-1}}\). Find \(K_\mathrm{b}\) and the enthalpy of vaporisation of the solvent.
+\sol \(m = (2.00/128)/0.0500 = 0.3125\ \mathrm{mol\,kg^{-1}}\), so \(K_\mathrm{b} = 0.80/0.3125 = 2.56\ \mathrm{K\,kg\,mol^{-1}}\). Then
+\(\Delta_\mathrm{vap}H = RT^2M_\mathrm{A}/(1000K_\mathrm{b}) = 8.314\times350^2\times78.11/(1000\times2.56) = 3.11\times10^4\
+\mathrm{J\,mol^{-1}} = 31.1\ \mathrm{kJ\,mol^{-1}}\).
+\end{archetype}
+
+\begin{archetype}{Osmotic pressure}\label{arch:soln-7}
+\tell The question asks for the osmotic pressure of a solution, the molar mass of a solute from a measured \(\pi\), or a
+concentration isotonic with another solution.
+\method \(\pi = cRT\) with \(c\) in \(\mathrm{mol\,L^{-1}}\), \(R = 0.0831\ \mathrm{L\,bar\,mol^{-1}\,K^{-1}}\) and \(T\) in kelvin;
+\(M_\mathrm{B} = w_\mathrm{B}RT/(\pi V)\) with \(V\) in litres. Isotonic solutions at the same temperature have equal particle
+concentrations, \(i_1c_1 = i_2c_2\); for two non-electrolytes, \(w_1/(M_1V_1) = w_2/(M_2V_2)\).
+\trap Using millilitres for \(V\), or \(R = 8.314\) with pressures in bar.
+
+\prob{NEET}\label{prob:soln-7-1} The osmotic pressure of \(0.10\ \mathrm{M}\) glucose at \(300\ \mathrm{K}\) is about
+(a) \(0.25\) (b) \(2.5\) (c) \(25\) (d) \(250\ \mathrm{bar}\).
+\sol (b). \(\pi = 0.10\times0.0831\times300 = 2.49\ \mathrm{bar}\).
+
+\prob{JEE Main}\label{prob:soln-7-2} \(1.0\ \mathrm{g}\) of a polymer dissolved to make \(250\ \mathrm{mL}\) of solution has an osmotic
+pressure of \(3.32\times10^{-4}\ \mathrm{bar}\) at \(300\ \mathrm{K}\). Find the molar mass of the polymer.
+\sol \(M = (1.0\times0.0831\times300)/(3.32\times10^{-4}\times0.250) = 3.0\times10^5\ \mathrm{g\,mol^{-1}}\).
+
+\prob{JEE Advanced}\label{prob:soln-7-3} A \(5.0\%\) (mass/volume) solution of cane sugar (\(M = 342.3\ \mathrm{g\,mol^{-1}}\)) is isotonic
+with a \(0.877\%\) (mass/volume) solution of a non-electrolyte X. Find the molar mass of X, and the osmotic pressure of either
+solution at \(300\ \mathrm{K}\).
+\sol Equal molarities: \(50/342.3 = 8.77/M_\mathrm{X}\), so \(M_\mathrm{X} = 8.77\times342.3/50 = 60.0\ \mathrm{g\,mol^{-1}}\) (urea).
+\(c = 0.146\ \mathrm{M}\) and \(\pi = 0.146\times0.0831\times300 = 3.64\ \mathrm{bar}\).
+\end{archetype}
+
+\begin{archetype}{The van 't Hoff factor}\label{arch:soln-8}
+\tell The solute is an electrolyte or associates in the solvent; the question asks for \(i\), a colligative property, a degree
+of dissociation or association, or a ranking.
+\method Multiply each colligative law by \(i\). Complete dissociation: \(i\) = number of ions in the dissociation equation
+(a complex ion counts once). Partial dissociation into \(n\) particles: \(i = 1 + (n-1)\alpha\). Association of \(n\) molecules:
+\(i = 1 - (1 - 1/n)\alpha\). From data, \(i\) = observed property / calculated property = normal \(M\) / apparent \(M\).
+\trap Counting atoms instead of ions (\(i = 11\) for \(\mathrm{K_4[Fe(CN)_6]}\)), or using \(i = 1 + (n-1)\alpha\) for association.
+
+\prob{NEET}\label{prob:soln-8-1} Which \(0.1\ \mathrm{mol\,kg^{-1}}\) aqueous solution has the lowest freezing point (complete
+dissociation)? (a) glucose (b) NaCl (c) \(\mathrm{CaCl_2}\) (d) \(\mathrm{AlCl_3}\).
+\sol (d). \(i\) = 1, 2, 3, 4; the largest \(i\) gives the largest depression.
+
+\prob{JEE Main}\label{prob:soln-8-2} \(\mathrm{K_4[Fe(CN)_6]}\) is \(80\%\) dissociated in a \(0.10\ \mathrm{mol\,kg^{-1}}\) aqueous solution.
+Find the depression of the freezing point (\(K_\mathrm{f} = 1.86\)).
+\sol \(n = 5\): \(i = 1 + 4\times0.80 = 4.2\); \(\Delta T_\mathrm{f} = 4.2\times1.86\times0.10 = 0.78\ \mathrm{K}\).
+
+\prob{JEE Advanced}\label{prob:soln-8-3} \(2.44\ \mathrm{g}\) of benzoic acid (\(M = 122.1\ \mathrm{g\,mol^{-1}}\)) in \(50.0\ \mathrm{g}\) of benzene
+(\(K_\mathrm{f} = 5.12\)) lowers the freezing point by \(1.12\ \mathrm{K}\). Find the percentage of the acid present as dimers.
+\sol Apparent \(M = (1000\times5.12\times2.44)/(1.12\times50.0) = 223\ \mathrm{g\,mol^{-1}}\); \(i = 122.1/223.1 = 0.547\);
+\(\alpha = 2(1 - i) = 0.905\): \(90.5\%\) of the molecules are dimerised.
+\end{archetype}
+
+\begin{archetype}{One colligative measurement predicts the others}\label{arch:soln-9}
+\tell One colligative property of a dilute aqueous solution of a non-electrolyte is given, and another is asked.
+\method Turn the given property into the concentration of particles (molality \(m\); in a dilute aqueous solution molarity
+\(c \approx m\) and \(x_\mathrm{B} \approx mM_\mathrm{A}/1000\)), then use that concentration in the other law.
+\trap Treating \(K_\mathrm{f}\) and \(K_\mathrm{b}\) as interchangeable, or forgetting that \(x_\mathrm{B}\) is a mole fraction, not a molality.
+
+\prob{NEET}\label{prob:soln-9-1} An aqueous solution of a non-electrolyte freezes at \(-0.186\,^\circ\mathrm{C}\). By how much is its
+boiling point raised? (\(K_\mathrm{f} = 1.86\), \(K_\mathrm{b} = 0.52\ \mathrm{K\,kg\,mol^{-1}}\))
+\sol \(m = 0.186/1.86 = 0.100\ \mathrm{mol\,kg^{-1}}\), so \(\Delta T_\mathrm{b} = 0.52\times0.100 = 0.052\ \mathrm{K}\).
+
+\prob{JEE Main}\label{prob:soln-9-2} Find the osmotic pressure of the same solution at \(300\ \mathrm{K}\).
+\sol \(c \approx 0.100\ \mathrm{M}\); \(\pi = 0.100\times0.0831\times300 = 2.49\ \mathrm{bar}\).
+
+\prob{JEE Advanced}\label{prob:soln-9-3} For the same solution find (a) the relative lowering of vapour pressure, and its vapour
+pressure at \(298\ \mathrm{K}\) (\(p^\circ = 23.8\ \mathrm{mmHg}\)); (b) the percentage of the water that has frozen out as pure ice when
+the solution is cooled to \(-0.500\,^\circ\mathrm{C}\).
+\sol (a) \(x_\mathrm{B} \approx 0.100\times18.02/1000 = 1.80\times10^{-3}\); \(p = 23.8(1 - 0.0018) = 23.76\ \mathrm{mmHg}\), a lowering of
+only \(0.043\ \mathrm{mmHg}\), which is why vapour-pressure lowering is seldom used to measure molar masses.
+(b) Ice is pure water, so the solute stays in the shrinking liquid and its molality rises until the liquid freezes at
+\(-0.500\,^\circ\mathrm{C}\): \(m = 0.500/1.86 = 0.269\ \mathrm{mol\,kg^{-1}}\). The amount of solute is fixed, so the mass of liquid
+water falls in the ratio \(0.100/0.269 = 0.372\): \(37.2\%\) of the water is still liquid and \(62.8\%\) has frozen.
+\end{archetype}
+
+\section{Practice Problems}\label{sec:soln-practice}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item What is a colligative property? Why are the boiling- and freezing-point laws written with molality rather than
+  molarity?
+\item An aqueous solution is \(20.0\%\) ethylene glycol (\(M = 62.07\ \mathrm{g\,mol^{-1}}\)) by mass. Find its molality.
+\item Find the mole fraction of solute in a \(1.50\ \mathrm{mol\,kg^{-1}}\) aqueous solution.
+\item Methane is in contact with benzene at \(298\ \mathrm{K}\) at a partial pressure of \(0.80\ \mathrm{bar}\)
+  (\(K_\mathrm{H} = 0.413\ \mathrm{kbar}\)). Find its mole fraction in the solution.
+\item Explain from the molecular picture why the vapour above an ideal mixture is richer in the more volatile component.
+\item A solution contains \(2.0\ \mathrm{mol}\) of A (\(p^\circ = 150\ \mathrm{mmHg}\)) and \(3.0\ \mathrm{mol}\) of B (\(p^\circ =
+  50\ \mathrm{mmHg}\)). Assuming ideal behaviour, find the total vapour pressure and the mole fraction of A in the vapour.
+\item Classify, with reasons: (a) n-hexane + n-heptane; (b) phenol + aniline; (c) ethanol + acetone.
+\item Why can ethanol not be concentrated beyond about \(95.6\%\) by fractional distillation?
+\item Find the boiling point at \(1\ \mathrm{atm}\) of a \(0.25\ \mathrm{mol\,kg^{-1}}\) aqueous solution of sucrose.
+\item \(10.0\ \mathrm{g}\) of urea (\(M = 60.06\ \mathrm{g\,mol^{-1}}\)) is dissolved in \(250\ \mathrm{g}\) of water. Find the depression of
+  the freezing point.
+\item \(1.80\ \mathrm{g}\) of a non-electrolyte in \(100\ \mathrm{g}\) of water raises the boiling point by \(0.052\ \mathrm{K}\). Find its
+  molar mass.
+\item Find the osmotic pressure of \(0.050\ \mathrm{M}\) urea at \(310\ \mathrm{K}\).
+\item \(0.50\ \mathrm{g}\) of a protein in \(100\ \mathrm{mL}\) of solution has \(\pi = 2.08\times10^{-3}\ \mathrm{bar}\) at \(300\ \mathrm{K}\).
+  Find its molar mass.
+\item Find the depression of the freezing point of a \(0.010\ \mathrm{mol\,kg^{-1}}\) solution of \(\mathrm{Na_2SO_4}\), assuming complete
+  dissociation.
+\item A \(0.10\ \mathrm{mol\,kg^{-1}}\) solution of \(\mathrm{MgCl_2}\) freezes at \(-0.47\,^\circ\mathrm{C}\). Find \(i\) and the apparent
+  degree of dissociation.
+\item Phenol is \(70\%\) dimerised in a \(0.20\ \mathrm{mol\,kg^{-1}}\) solution in benzene (\(K_\mathrm{f} = 5.12\)). Find the
+  depression of the freezing point.
+\item Calculate \(K_\mathrm{f}\) for benzene from its freezing point, \(278.6\ \mathrm{K}\), and \(\Delta_\mathrm{fus}H = 9.87\
+  \mathrm{kJ\,mol^{-1}}\).
+\item The osmotic pressure of blood is \(7.65\ \mathrm{bar}\) at \(310\ \mathrm{K}\). What concentration of glucose is isotonic with
+  blood? What happens to red cells placed in a \(0.10\ \mathrm{M}\) glucose solution?
+\end{enumerate}
+
+\subsection*{Answers}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item A property of a dilute solution that depends only on the number of solute particles, not their identity. The laws
+  compare a solution at two temperatures, and molality, unlike molarity, does not change with temperature.
+\item \(20.0\ \mathrm{g}\) glycol (\(0.322\ \mathrm{mol}\)) in \(80.0\ \mathrm{g}\) water: \(m = 0.322/0.0800 = 4.03\ \mathrm{mol\,kg^{-1}}\).
+\item \(x = 1.50/(1.50 + 55.5) = 0.0263\).
+\item \(x = 0.80/413 = 1.94\times10^{-3}\).
+\item Each molecule escapes from the mixture as readily as from its pure liquid, but only from its share of the surface; the
+  liquid with the larger \(p^\circ\) escapes more readily, so its share of the vapour, \(x_\mathrm{A}p^\circ_\mathrm{A}/p_\text{total}\),
+  exceeds its share of the liquid.
+\item \(x_\mathrm{A} = 0.40\): \(p_\mathrm{A} = 60\), \(p_\mathrm{B} = 30\), \(p_\text{total} = 90\ \mathrm{mmHg}\); \(y_\mathrm{A} = 60/90 = 0.67\).
+\item (a) Nearly ideal: similar alkanes, dispersion forces only. (b) Negative deviation: O--H\(\cdots\)N hydrogen bonds between
+  unlike molecules. (c) Positive deviation: acetone breaks up the hydrogen bonding of ethanol.
+\item Ethanol and water form a minimum-boiling azeotrope at \(95.6\%\) ethanol; its vapour has the same composition as the liquid,
+  so further distillation changes nothing.
+\item \(\Delta T_\mathrm{b} = 0.52\times0.25 = 0.13\ \mathrm{K}\); \(T_\mathrm{b} = 373.28\ \mathrm{K}\).
+\item \(n = 0.1665\ \mathrm{mol}\), \(m = 0.666\ \mathrm{mol\,kg^{-1}}\), \(\Delta T_\mathrm{f} = 1.86\times0.666 = 1.24\ \mathrm{K}\).
+\item \(M = (1000\times0.52\times1.80)/(0.052\times100) = 180\ \mathrm{g\,mol^{-1}}\) (glucose, perhaps).
+\item \(\pi = 0.050\times0.0831\times310 = 1.29\ \mathrm{bar}\).
+\item \(M = (0.50\times0.0831\times300)/(2.08\times10^{-3}\times0.100) = 6.0\times10^4\ \mathrm{g\,mol^{-1}}\).
+\item \(i = 3\): \(\Delta T_\mathrm{f} = 3\times1.86\times0.010 = 0.056\ \mathrm{K}\).
+\item \(i = 0.47/(1.86\times0.10) = 2.53\); with \(n = 3\), \(\alpha = (2.53 - 1)/2 = 0.76\).
+\item \(i = 1 - 0.70/2 = 0.65\); \(\Delta T_\mathrm{f} = 0.65\times5.12\times0.20 = 0.67\ \mathrm{K}\).
+\item \(K_\mathrm{f} = 8.314\times278.6^2\times78.11/(1000\times9870) = 5.11\ \mathrm{K\,kg\,mol^{-1}}\), agreeing with the tabulated \(5.12\).
+\item \(c = 7.65/(0.0831\times310) = 0.297\ \mathrm{M}\). A \(0.10\ \mathrm{M}\) glucose solution is hypotonic, so water enters the cells,
+  which swell and may burst.
+\end{enumerate}
