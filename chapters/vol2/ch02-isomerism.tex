@@ -1408,9 +1408,7 @@ of the compound, its \textbf{specific rotation}\index{specific rotation}:
 puts twice as many molecules in the path and gives twice the twist. The specific rotation is the twist per
 molecule, scaled to a standard tube and a standard concentration.}
 
-For proportionality, the toolkit ``direct proportion'' of \chref{ch:equilibrium},
-Section~\ref{sec:eqm-reversible-reactions-dynamic}, revises it: \(\alpha \propto l\) and \(\alpha \propto c\)
-together mean \(\alpha = [\alpha]\,l\,c\), with \([\alpha]\) the constant of proportionality.
+In symbols, \(\alpha \propto l\) and \(\alpha \propto c\) together mean \(\alpha = [\alpha]\,l\,c\), with \([\alpha]\) the constant of proportionality.
 
 \(T\) and \(\lambda\) record the temperature and the wavelength, usually the yellow sodium D line, 589 nm,
 written \([\alpha]_\mathrm{D}\). The specific rotation is the rotation that a 1 dm tube of a
@@ -1471,16 +1469,6 @@ by its \textbf{enantiomeric excess}\index{enantiomeric excess} (ee), the excess 
 \inwords{Enantiomeric excess asks: after pairing off every (+) molecule with a (\(-\)) one, what fraction of the
 sample is left over unpaired? Only the unpaired molecules rotate the light.}
 
-\begin{methodbox}{Maths toolkit: two equations, two unknowns}
-The pair of linear equations that appears here is the simplest kind:
-\[
-x + y = 1, \qquad x - y = e.
-\]
-\emph{Add} the equations: the \(y\) terms cancel, \(2x = 1 + e\), so \(x = (1 + e)/2\). \emph{Subtract} them: the
-\(x\) terms cancel, \(2y = 1 - e\), so \(y = (1 - e)/2\). Check by substituting back: \(x + y = 1\) and
-\(x - y = e\). With \(e = 0.25\): \(x = 0.625\), \(y = 0.375\).
-\end{methodbox}
-
 \begin{derivbox}{Enantiomeric excess from the observed rotation}\label{der:isomer-ee}
 Let a sample contain the fraction \(x_+\) of the (+) enantiomer and \(x_- = 1 - x_+\) of the (\(-\))
 enantiomer, and let the pure (+) enantiomer have specific rotation \([\alpha]_0\). Each enantiomer
@@ -1494,7 +1482,7 @@ The quantity \(x_+ - x_-\) is exactly the enantiomeric excess. Hence
 \text{ee}\ (\%) = (x_+ - x_-)\times100 = \frac{[\alpha]_\text{obs}}{[\alpha]_0}\times 100,
 \qquad x_\text{major} = \frac{100 + \text{ee}}{2}\ \%.
 \]
-The last formula follows by solving \(x_+ + x_- = 1\) and \(x_+ - x_- = \text{ee}\) together. A racemate has
+The last formula follows by adding \(x_+ + x_- = 1\) and \(x_+ - x_- = \text{ee}\), which cancels \(x_-\). A racemate has
 ee 0 and a pure enantiomer ee 100\%. The ratio \([\alpha]_\text{obs}/[\alpha]_0\) is also called the
 \emph{optical purity}\index{optical purity}; for an ideal mixture the two are equal.
 \end{derivbox}
@@ -1503,7 +1491,7 @@ ee 0 and a pure enantiomer ee 100\%. The ratio \([\alpha]_\text{obs}/[\alpha]_0\
 \textbf{A pure (+) enantiomer has \([\alpha] = +80^\circ\). A synthetic sample shows \(+20^\circ\). What is
 its composition?}
 
-\textbf{Plan.} ee from the ratio of rotations; then the two-unknowns toolkit for the fractions.
+\textbf{Plan.} ee from the ratio of rotations; then \(x_\text{major} = (100 + \text{ee})/2\) for the fractions.
 
 \textbf{Solve.} ee \(= 20/80\times100 = 25\%\). The major enantiomer is \((100+25)/2 = 62.5\%\) (+), the
 rest \(37.5\%\) (\(-\)).

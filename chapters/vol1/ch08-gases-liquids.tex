@@ -436,8 +436,10 @@ atmospheric, the levels are reversed and the excess is subtracted.)
 \figcaption{fig:gas-barometer-manometer}{Measuring pressure with a column of mercury. (a) In a barometer the air pushing on the open dish holds up a column of height $h$; the space above the column is almost empty, so only the air is pushing. (b) In an open-end manometer, a gas pressure greater than atmospheric pushes the mercury down on its own side; the difference in levels, $h$, gives the excess pressure. In both, the pressure of a column is $h\,d\,g$, with $d$ the density of mercury.}
 \end{figure}
 
-The four units are collected in Table~\ref{tab:gas-pressure-units}. Problems mix them freely, so it pays to
-convert confidently.
+The four units are collected in Table~\ref{tab:gas-pressure-units}. Problems mix them freely; a bar and an
+atmosphere are nearly equal, and a pressure in mmHg is about 760 times its value in atm. Volumes convert as
+\(1\ \mathrm{m^3} = 1000\ \mathrm{L}\) and \(1\ \mathrm{L} = 1\ \mathrm{dm^3} = 1000\ \mathrm{mL}\), so
+\(1\ \mathrm{mL} = 1\ \mathrm{cm^3} = 10^{-6}\ \mathrm{m^3}\).
 
 \begin{tablebox}{Units of pressure}
 \centering
@@ -453,26 +455,6 @@ millimetre of mercury (torr) & mmHg & \(\tfrac{1}{760}\ \mathrm{atm} = 133.3\ \m
 \end{tabular}
 \label{tab:gas-pressure-units}
 \end{tablebox}
-
-\begin{methodbox}{Maths toolkit: converting units}
-A conversion factor is a fraction equal to one, because its top and bottom are the same quantity in different
-units:
-\[
-\frac{1\ \mathrm{atm}}{760\ \mathrm{mmHg}} = 1 .
-\]
-Multiplying by it changes the unit but not the quantity. (This is the dimensional analysis of \chref{ch:basic}, Section~\ref{sec:basic-scientific-notation-dimensional}.)
-\begin{enumerate}
-\tightlist
-\item Write the quantity with its unit.
-\item Multiply by a factor with the \emph{unwanted} unit on the bottom, so that it cancels.
-\item Chain factors if there is no direct one: mmHg \(\to\) atm \(\to\) bar.
-\end{enumerate}
-Pressure: \(1\ \mathrm{bar} = 10^5\ \mathrm{Pa} = 100\ \mathrm{kPa}\); \(1\ \mathrm{atm} = 1.01325\ \mathrm{bar}
-= 760\ \mathrm{mmHg}\). Volume: \(1\ \mathrm{m^3} = 1000\ \mathrm{L}\); \(1\ \mathrm{L} = 1\ \mathrm{dm^3} =
-1000\ \mathrm{mL} = 1000\ \mathrm{cm^3}\), so \(1\ \mathrm{mL} = 1\ \mathrm{cm^3} = 10^{-6}\ \mathrm{m^3}\).
-\emph{Check} the size of every answer: a bar and an atmosphere are nearly equal, and a pressure in mmHg is
-about 760 times its value in atm.
-\end{methodbox}
 
 \begin{exbox}{Converting pressures}\label{ex:gas-pressure-conversion}
 \textbf{Question.} (a) A barometer reads \(740\ \mathrm{mmHg}\). Express this in atm, bar and Pa. (b) Express
@@ -511,22 +493,7 @@ relation). Why the kelvin scale, and not the Celsius one, is the discovery behin
 \subsection{The gas laws}\label{sec:gas-gas-laws}
 
 Four quantities are too many to vary at once. The early experimenters held two fixed and watched how the other
-two changed together, and each pair turned out to follow a simple proportion. Before the laws, a reminder of
-what ``proportional'' means and how it shows on a graph, because each law is read from a graph.
-
-\begin{methodbox}{Maths toolkit: direct and inverse proportion}
-\textbf{Direct proportion}, \(y \propto x\), means \(y = kx\) for some constant \(k\): double \(x\) and \(y\)
-doubles. The graph of \(y\) against \(x\) is a straight line through the origin, of slope \(k\). Because
-\(y/x = k\) is the same for every pair of values, \(\dfrac{y_1}{x_1} = \dfrac{y_2}{x_2}\).
-
-\textbf{Inverse proportion}, \(y \propto 1/x\), means \(y = k/x\), or \(xy = k\): double \(x\) and \(y\) halves.
-The graph of \(y\) against \(x\) is a curve (a hyperbola) that approaches both axes but never meets them, so it
-is hard to test by eye. Plot \(y\) against \(1/x\) instead and it becomes a straight line through the origin.
-Because \(xy = k\) for every pair, \(x_1y_1 = x_2y_2\).
-
-To use either form, put the known values on one side and the unknown on the other: from
-\(x_1y_1 = x_2y_2\), \(y_2 = x_1y_1/x_2\).
-\end{methodbox}
+two changed together, and each pair turned out to follow a simple proportion, direct or inverse, read from a graph.
 
 \subsubsection{Boyle's law: pressure and volume}
 
@@ -604,29 +571,14 @@ gets there (it liquefies first), but the common intercept is a temperature that 
 \figcaption{fig:gas-charles-s-law}{Charles's law and the discovery of absolute zero. The same amount of gas at three pressures gives three lines of different slope (steepest at the lowest pressure, $p_1$), but all extrapolate to zero volume at $-273.15\,^\circ$C, the zero of the kelvin scale.}
 \end{figure}
 
-\begin{methodbox}{Maths toolkit: a straight line and its intercept}
-Any straight line can be written
-\(y = mx + c\). Given two points \((x_1, y_1)\) and
-\((x_2, y_2)\) on it:
-\begin{enumerate}
-\tightlist
-\item the slope is \(m = \dfrac{y_2 - y_1}{x_2 - x_1}\), the rise per unit step along \(x\) (as in the toolkit of
-  \chref{ch:periodic}, Method~\ref{tk:periodic-straight-line});
-\item the intercept on the \(y\)-axis is \(c = y_1 - mx_1\);
-\item the line crosses the \(x\)-axis (\(y = 0\)) where \(x = -c/m\).
-\end{enumerate}
-Extrapolating means using the line beyond the range of the measurements. It is safe only if there is reason to
-believe that the straight line continues.
-\end{methodbox}
-
 \begin{exbox}{Finding absolute zero from two measurements}\label{ex:gas-absolute-zero-line}
 \textbf{Question.} A fixed amount of gas at constant pressure occupies \(50.00\ \mathrm{mL}\) at
 \(0\,^\circ\mathrm{C}\) and \(68.30\ \mathrm{mL}\) at \(100\,^\circ\mathrm{C}\). Assuming the volume is a straight-line
 function of temperature, at what temperature would the volume be zero?
 
 \emph{What we know}: two points, \((0, 50.00)\) and \((100, 68.30)\), with \(t\) in \(^\circ\mathrm{C}\) and \(V\)
-in mL. \emph{What we want}: the \(t\) at which \(V = 0\). \emph{Plan}: the toolkit above, with \(x = t\) and
-\(y = V\).
+in mL. \emph{What we want}: the \(t\) at which \(V = 0\). \emph{Plan}: the straight line \(V = mt + c\)
+through the two points; extrapolating it below the range of the measurements assumes the line continues.
 
 \emph{Solve.} Slope \(m = (68.30 - 50.00)/(100 - 0) = 0.1830\ \mathrm{mL}\) per degree. The intercept is the
 volume at \(0\,^\circ\mathrm{C}\), \(c = 50.00\ \mathrm{mL}\). So \(V = 0\) where
@@ -853,7 +805,7 @@ value of \(R\) & use when \\
 
 Why so many values? There is only one gas constant; the numbers differ because the units differ, just as one
 length can be \(1\ \mathrm{m}\) or \(100\ \mathrm{cm}\). Each value in Table~\ref{tab:gas-r-values} comes from
-\(8.314\) by a conversion factor of the toolkit of Section~\ref{sec:gas-describing}. One \(\mathrm{L\,bar}\) is
+\(8.314\) by a conversion factor. One \(\mathrm{L\,bar}\) is
 \(10^{-3}\ \mathrm{m^3}\times10^5\ \mathrm{Pa} = 100\ \mathrm{J}\), so \(8.314\ \mathrm{J} = 0.08314\ \mathrm{L\,bar}\)
 (the argument of \chref{ch:equilibrium}, Section~\ref{sec:eqm-kp}). One \(\mathrm{L\,atm}\) is \(101.325\ \mathrm{J}\),
 so \(R = 8.314/101.325 = 0.08205\ \mathrm{L\,atm\,mol^{-1}\,K^{-1}}\); multiplying by 760 gives
@@ -2335,8 +2287,7 @@ He & \(0.0346\) & \(0.0238\) \\
 \textbf{Question.} For nitrogen \(b = 0.0387\ \mathrm{L\,mol^{-1}}\). Estimate the radius of a nitrogen molecule.
 
 \emph{What we know}: \(b\), and the relation \(b = 4N_A\times\tfrac43\pi r^3 = \tfrac{16}{3}\pi N_Ar^3\).
-\emph{What we want}: \(r\). \emph{Plan}: convert \(b\) to SI units, rearrange for \(r^3\), take the cube root (the
-cube-root toolkit is in Section~\ref{sec:eqm-solubility-product} of \chref{ch:equilibrium}).
+\emph{What we want}: \(r\). \emph{Plan}: convert \(b\) to SI units, rearrange for \(r^3\), take the cube root.
 
 \emph{Solve.} \(b = 0.0387\ \mathrm{L\,mol^{-1}} = 3.87\times10^{-5}\ \mathrm{m^3\,mol^{-1}}\). Rearranging,
 \[

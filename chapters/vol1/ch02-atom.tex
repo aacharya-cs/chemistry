@@ -83,21 +83,6 @@ needs only the elementary laws of motion.
 \figcaption{fig:atom-thomson-s-cathode}{Thomson's cathode-ray tube. Rays leave the cathode, pass through the slit in the anode, and are bent towards the positive plate, so they carry negative charge; after the plates they travel straight on to the screen. A magnetic field across the same region (not drawn) bends them the other way; balancing the two deflections gave $e/m_\mathrm{e}$.}
 \end{figure}
 
-\begin{methodbox}{Maths toolkit: force, acceleration and distance}
-Four facts of elementary motion and force do all the work.
-\begin{enumerate}
-\tightlist
-\item Newton's second law: a force \(F\) on a mass \(m\) gives an acceleration \(a = F/m\).
-\item At constant speed \(v\), the time to cover a distance \(L\) is \(t = L/v\).
-\item Starting from rest with constant acceleration \(a\), the distance covered in time \(t\) is
-  \(s = \tfrac12 at^2\) (the equation of motion \(s = ut + \tfrac12at^2\) with \(u = 0\)).
-\item Motions at right angles do not affect each other. A ball rolled off a table keeps its forward speed while
-  it falls; a sideways force changes only the sideways motion.
-\end{enumerate}
-To make a symbol the subject of a formula, do the same operation to both sides until it stands alone: from
-\(s = \tfrac12 at^2\), multiply by \(2\) and divide by \(t^2\) to get \(a = 2s/t^2\).
-\end{methodbox}
-
 \begin{derivbox}{The charge-to-mass ratio from crossed fields}
 Two facts from Class~12 physics are stated without proof, because they need the idea of a field, which is not developed
 here: a particle of charge \(e\) between plates where the electric field is \(E\) feels a force
@@ -757,25 +742,12 @@ radiation (infrared, microwaves, radio) has long ones. Visible light is a thin b
 
 Calculations with light involve very small lengths and very large frequencies, written in scientific notation and
 with the prefixes of \chref{ch:basic} (Sections~\ref{sec:basic-si-units-metric}
-and~\ref{sec:basic-scientific-notation-dimensional}). Two extra points come up again and again.
-
-\begin{methodbox}{Maths toolkit: reciprocals and their units}
-\begin{enumerate}
-\tightlist
-\item \emph{Inverse proportion.} In \(c = \nu\lambda\) the product is fixed, so if \(\lambda\) is multiplied
-  by a number, \(\nu\) is divided by the same number: halve the wavelength, double the frequency.
-\item \emph{Convert to metres first.} \(1\ \mathrm{nm} = 10^{-9}\ \mathrm{m}\), \(1\ \mu\mathrm{m} =
-  10^{-6}\ \mathrm{m}\), \(1\ \mathrm{cm} = 10^{-2}\ \mathrm{m}\). Then \(c\) in \(\mathrm{m\,s^{-1}}\) gives
-  \(\nu\) in \(\mathrm{s^{-1}}\).
-\item \emph{Dividing by a power of ten flips its sign:} \(1/10^{-9} = 10^{9}\), so
-  \(1/(600\times10^{-9}\ \mathrm{m}) = (1/600)\times10^{9}\ \mathrm{m^{-1}}\).
-\item \emph{Reciprocal units convert the other way.} One metre holds \(100\) centimetres, so \(100\) waves
-  per metre is \(1\) wave per centimetre: \(1\ \mathrm{cm^{-1}} = 100\ \mathrm{m^{-1}}\). To go from
-  \(\mathrm{m^{-1}}\) to \(\mathrm{cm^{-1}}\), \emph{divide} by \(100\).
-\end{enumerate}
-\emph{Check} that the answer is the right size: visible light has \(\nu\) of a few times
-\(10^{14}\ \mathrm{Hz}\) and \(\bar\nu\) of roughly \(1.4\) to \(2.5\times10^{4}\ \mathrm{cm^{-1}}\).
-\end{methodbox}
+and~\ref{sec:basic-scientific-notation-dimensional}). Two points come up again and again. Lengths are
+converted to metres before \(c\) is divided by them, so that \(\nu\) comes out in \(\mathrm{s^{-1}}\). And
+because one metre holds \(100\) centimetres, \(1\ \mathrm{cm^{-1}} = 100\ \mathrm{m^{-1}}\): a wavenumber in
+\(\mathrm{m^{-1}}\) is \emph{divided} by \(100\) to give it in \(\mathrm{cm^{-1}}\). As a check on size, visible
+light has \(\nu\) of a few times \(10^{14}\ \mathrm{Hz}\) and \(\bar\nu\) of roughly \(1.4\) to
+\(2.5\times10^{4}\ \mathrm{cm^{-1}}\).
 
 \begin{exbox}{Frequency and wavenumber of orange light}\label{ex:atom-wave-quantities}
 \textbf{Question.} Find the frequency and wavenumber of light of wavelength \(600\ \mathrm{nm}\).
@@ -794,7 +766,7 @@ and~\ref{sec:basic-scientific-notation-dimensional}). Two extra points come up a
 commonest slip.
 
 \textbf{Check.} \(\nu\lambda = (5.0\times10^{14})(6.00\times10^{-7}) = 3.0\times10^{8}\ \mathrm{m\,s^{-1}}\), the
-speed of light; and \(1.67\times10^{4}\ \mathrm{cm^{-1}}\) lies in the visible range given in the toolkit.
+speed of light; and \(1.67\times10^{4}\ \mathrm{cm^{-1}}\) lies in the visible range given above.
 \end{exbox}
 
 \begin{exbox}{From radio waves to infrared}\label{ex:atom-radio-infrared}
@@ -1519,19 +1491,6 @@ The six steps above use only symbols; it is worth seeing once that real numbers 
 \(52.9\ \mathrm{pm}\) and \(13.6\ \mathrm{eV}\), because powers of ten in a long formula are a common source of
 slips.
 
-\begin{methodbox}{Maths toolkit: powers of ten in a long formula}
-\begin{enumerate}
-\tightlist
-\item Split every number into a plain part and a power of ten: \(6.626\times10^{-34}\) is
-  \(6.626\) and \(10^{-34}\).
-\item Multiply the plain parts on a calculator; handle the powers by rule: multiplying adds the indices
-  (\(10^{a}\times10^{b} = 10^{a+b}\)), dividing subtracts them (\(10^{a}/10^{b} = 10^{a-b}\)), and squaring
-  doubles them (\((10^{a})^2 = 10^{2a}\)).
-\item Recombine and tidy: \(43.9\times10^{-68}\) is \(4.39\times10^{-67}\).
-\item Check the unit by putting units through the same formula, and check the size against something known.
-\end{enumerate}
-\end{methodbox}
-
 \begin{exbox}{Bohr's numbers from the constants}\label{ex:atom-bohr-numbers}
 Using \(h = 6.626\times10^{-34}\ \mathrm{J\,s}\), \(m_\mathrm{e} = 9.109\times10^{-31}\ \mathrm{kg}\),
 \(e = 1.602\times10^{-19}\ \mathrm{C}\) and \(k = 8.99\times10^{9}\ \mathrm{N\,m^2\,C^{-2}}\), find \(a_0\) and the
@@ -1541,7 +1500,7 @@ speed of the electron in the first orbit of hydrogen, and compare the speed with
 
 \textbf{What we want.} \(a_0 = h^2/(4\pi^2m_\mathrm{e}ke^2)\) and \(v_1 = 2\pi ke^2/h\).
 
-\textbf{Plan.} Numerator and denominator separately, powers of ten by the toolkit.
+\textbf{Plan.} Numerator and denominator separately, multiplying the plain parts and adding or subtracting the powers of ten.
 
 \textbf{Solve.}
 \begin{center}
@@ -1844,18 +1803,6 @@ charge \(q\) moved through \(V\) is \(qV\)). So
 = \frac{1.227\times10^{-9}}{\sqrt{V}}\ \mathrm{m} = \frac{12.27}{\sqrt{V}}\ \text{\AA},
 \]
 and \(12.27^2 \approx 150\), so \(\lambda = \sqrt{150/V}\ \text{\AA}\) to three figures.
-
-\begin{methodbox}{Maths toolkit: square roots of powers of ten}
-\begin{enumerate}
-\tightlist
-\item \(\sqrt{10^{2a}} = 10^{a}\): halve an \emph{even} index. \(\sqrt{10^{-48}} = 10^{-24}\).
-\item If the index is odd, borrow a factor of ten first: \(\sqrt{2.92\times10^{-47}} = \sqrt{29.2\times10^{-48}}
-  = 5.40\times10^{-24}\).
-\item \(\sqrt{ab} = \sqrt a\,\sqrt b\), so square roots can be taken factor by factor, and
-  \(\sqrt{150/V}\) is \(\sqrt{150}/\sqrt{V}\).
-\item Check by squaring the answer: \((5.40\times10^{-24})^2 = 29.2\times10^{-48}\).
-\end{enumerate}
-\end{methodbox}
 
 This was a hypothesis, and it was tested. In 1927 Davisson and Germer\index{electron diffraction} in the USA, and G.\,P.\,Thomson in
 Britain, sent beams of electrons through crystals and thin metal foils and saw \textbf{diffraction patterns}

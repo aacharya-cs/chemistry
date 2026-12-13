@@ -28,8 +28,9 @@ it is sorted into pure substances and mixtures; two laws of chemical combination
 its composition; and the mole counts its particles. What the elementary picture does not do is say \emph{why}: why a
 substance has the state it has, why the laws hold exactly and not just roughly, why a calculator's answer must
 be cut down to a few digits, and how a theory of invisible atoms could be tested with a balance. Those
-``why''s are where this chapter begins, and the only mathematics it needs (powers of ten, rearranging a
-formula, ratios) is revised in toolkit boxes where it is first used.
+``why''s are where this chapter begins. The only mathematics it needs is powers of ten, rearranging a
+formula and ratios; toolkit boxes set out the methods built on them (unit conversion, significant figures, the
+mole as a conversion factor) where each is first used.
 
 Nothing earlier is assumed, so this chapter is the base of the whole book. The particles inside the atom,
 and the isotopes that make atomic masses non-integral, are the subject of \chref{ch:atom}. The distinction
@@ -515,33 +516,7 @@ power counts how many places it has moved to the right.}
 
 All the rules come from one fact about powers: \(10^m\times10^n = 10^{m+n}\), because \(10^m\) is \(m\) tens
 multiplied together and \(10^n\) is \(n\) more. Division undoes multiplication, so \(10^m/10^n = 10^{m-n}\);
-taking \(m = n\) gives \(10^0 = 1\), and taking \(m = 0\) gives \(10^{-n} = 1/10^n\). Everything in the toolkit
-below is these few lines applied with care.
-
-\begin{methodbox}{Maths toolkit: scientific notation}
-\begin{enumerate}
-\tightlist
-\item \emph{Writing a number.} Move the decimal point until one non-zero digit is to its left; the power of
-  ten is the number of places moved, positive if the point moved left, negative if it moved right:
-  \(602\,000 = 6.02\times10^5\); \(0.000\,48 = 4.8\times10^{-4}\).
-\item \emph{Multiplying.} Multiply the front numbers, add the powers, then tidy:
-  \((3.0\times10^{4})(5.0\times10^{-7}) = 15\times10^{-3} = 1.5\times10^{-2}\). Tidying: if the front number
-  becomes \(10\) or more, divide it by \(10\) and add \(1\) to the power; if it falls below \(1\), multiply it
-  by \(10\) and subtract \(1\).
-\item \emph{Dividing.} Divide the front numbers, subtract the powers (bottom from top):
-  \(\dfrac{6.0\times10^{23}}{2.0\times10^{3}} = 3.0\times10^{20}\);
-  \(\dfrac{1.2\times10^{-5}}{4.0\times10^{2}} = 0.30\times10^{-7} = 3.0\times10^{-8}\).
-\item \emph{Powers.} Raise the front number to the power and multiply the exponent:
-  \((2.0\times10^{-2})^3 = 8.0\times10^{-6}\). This is the cubing of the previous misconception.
-\item \emph{Adding and subtracting.} Rewrite so both numbers have the \emph{same} power, then add the front
-  numbers: \(4.2\times10^{-3} + 3.0\times10^{-4} = 4.2\times10^{-3} + 0.30\times10^{-3} = 4.5\times10^{-3}\).
-  Never add the powers here.
-\item \emph{Calculator.} Enter \(6.02\times10^{23}\) with the \(\times10^x\) or EXP key as \(6.02\) EXP \(23\);
-  typing ``\(\times10\)'' and then a power can give a result ten times too large.
-\item \emph{Check the size.} Before trusting a result, estimate it with the powers alone:
-  \((5.6\times10^5)(6.9\times10^8)\) is roughly \(6\times7\times10^{13} \approx 4\times10^{14}\).
-\end{enumerate}
-\end{methodbox}
+taking \(m = n\) gives \(10^0 = 1\), and taking \(m = 0\) gives \(10^{-n} = 1/10^n\).
 
 \begin{exbox}{Arithmetic with very large and very small numbers}\label{ex:basic-sci-notation}
 \textbf{What we know.} There are about \(3.3\times10^{22}\) molecules in \(1.0\ \mathrm{g}\) of water, and the
@@ -550,7 +525,7 @@ mass of one water molecule is \(3.0\times10^{-23}\ \mathrm{g}\).
 \textbf{What we want.} (a) The number of molecules in \(250\ \mathrm{g}\) of water (a glass); (b) the product
 (number of molecules in \(1.0\ \mathrm{g}\)) \(\times\) (mass of one molecule), as a check.
 
-\textbf{Plan.} (a) Multiply, using step 2 of the toolkit. (b) Multiply and see whether the answer is \(1.0\ \mathrm{g}\),
+\textbf{Plan.} (a) Multiply the front numbers and add the powers. (b) Multiply and see whether the answer is \(1.0\ \mathrm{g}\),
 as it must be.
 
 \textbf{Solve.} (a) \(250 = 2.5\times10^2\), so \((2.5\times10^2)(3.3\times10^{22}) = 8.25\times10^{24}\),
@@ -586,7 +561,7 @@ version puts the unit to be removed on the opposite side of the fraction line, a
 \item For a squared or cubed unit, square or cube the whole relation first:
   \(1\ \mathrm{m} = 100\ \mathrm{cm}\) gives \(1\ \mathrm{m^3} = 10^6\ \mathrm{cm^3}\).
 \item Chain the factors, cancel units like algebra, and check that exactly the wanted unit is left.
-\item Multiply out the numbers, using the scientific-notation toolkit, and ask whether the size is sensible.
+\item Multiply out the numbers in scientific notation, and ask whether the size is sensible.
 \end{enumerate}
 \end{methodbox}
 
@@ -1481,7 +1456,7 @@ mass unit, are easily added up into molecular masses. That leaves
 three questions open. Why are the masses relative, and relative to what? Why is chlorine \(35.5\) when atoms
 cannot come in halves? And how is a mass in these units connected to a mass in grams, which is what a balance
 reads? This part answers the first two; the third is the job of the mole, in the next part. The only
-arithmetic needed is the weighted average, and a toolkit box gives it when it first appears.
+arithmetic needed is the weighted average.
 
 \subsection{Atomic mass unit and average atomic mass}\label{sec:basic-atomic-mass-unit}
 
@@ -1535,20 +1510,8 @@ Carbon-12: \(12\times1.66054\times10^{-24}\ \mathrm{g} = 1.993\times10^{-23}\ \m
 Most elements are mixtures of isotopes (atoms of one element with different numbers of neutrons, and so different
 masses; \chref{ch:atom}). A sample of chlorine from any source is about three atoms of chlorine-35 to one of
 chlorine-37, so the mass that matters in the laboratory is an average over the mixture. It is not the simple
-average of \(35\) and \(37\), because the two kinds are not equally common. The right kind of average is the
-one used to combine marks from tests of different importance.
-
-\begin{methodbox}{Maths toolkit: the weighted average}\label{tk:basic-weighted-average}
-When items are not equally common, each value is multiplied by the fraction of items that have it, and the
-products are added:
-\[
-\text{weighted average} = x_1a_1 + x_2a_2 + \cdots, \qquad x_1 + x_2 + \cdots = 1 .
-\]
-A percentage becomes a fraction on dividing by \(100\) (\(75\%\) is \(0.75\)). Example: a final mark counts the
-term test at \(75\%\) and the project at \(25\%\); with \(80\) and \(60\), the mark is
-\(0.75(80) + 0.25(60) = 60 + 15 = 75\), nearer the term-test mark because it carries more weight. A weighted
-average always lies between the smallest and the largest value, closest to the most heavily weighted one.
-\end{methodbox}
+average of \(35\) and \(37\), because the two kinds are not equally common. The right kind of average is a
+weighted one, in which each isotope counts in proportion to its abundance.
 
 A sample of an element therefore has an \textbf{average atomic mass}\index{average atomic mass}: the mean of the isotopic masses, each
 weighted by its fractional abundance,

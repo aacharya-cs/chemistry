@@ -163,6 +163,11 @@ A box title is never empty. Don't nest boxes. Never put a `figure` float inside 
   and no references to earlier school years (no "Class 9", "Class 10"; say "familiar", "elementary" or just state
   the fact). "We" for the book's own argument is allowed. Class 11/12 appear only as facts about syllabi and NCERT
   textbooks. Wedges point "towards the viewer". stylecheck flags violations.
+- **No Class-10 maths** (owner's decision, 2026-12-13): the book does not teach maths or physics that anyone who has
+  passed the Class 10 examination knows (scientific notation, averages, proportion, roots, linear and quadratic
+  equations, Pythagoras, LCM, unit conversion, equations of motion). Such ``Maths toolkit'' boxes were removed; keep
+  only toolkits for what goes beyond Class 10 (logarithms, approximations, gradients, counting) or chemistry-specific
+  methods (the mole as a conversion factor, before--change--after tables, millimoles, Hess cycles).
 - **Maths and formulae.** Inline `\(...\)` or `$...$` (both appear; don't churn). Formulae upright:
   `\(\mathrm{CH_3COOH}\)`, bonds inside `\mathrm` as `{-}`, `{=}`, `{\equiv}`. Reaction arrows with
   conditions `\(\mathrm{A \xrightarrow{reagent} B}\)`. Equilibrium `\rightleftharpoons`; resonance

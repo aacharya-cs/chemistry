@@ -1146,18 +1146,6 @@ Figure~\ref{fig:bond-lattice-enthalpy-falls} also shows how gentle the size effe
 radius grows from 136 to over 200 pm, yet the lattice enthalpy falls only from 923 to \(704\ \mathrm{kJ\,mol^{-1}}\),
 by about a quarter. Changing the charges from \(1{+}/1{-}\) to \(2{+}/2{-}\) multiplies it by nearly five.
 
-\begin{methodbox}{Maths toolkit: ratios cancel what is not known}
-\begin{enumerate}
-\tightlist
-\item A proportionality \(A \propto B\) means \(A = (\text{constant})\times B\), with a constant we may not know.
-\item For two cases with the \emph{same} constant, divide one equation by the other: the constant cancels and
-  \(A_1/A_2 = B_1/B_2\).
-\item So \(\Delta_\mathrm{lattice}H \propto |z_+z_-|/(r_++r_-)\) can compare two salts of the same structure without
-  ever knowing the Madelung constant or \(k\).
-\item Dividing by a fraction is multiplying by its reciprocal: \(\dfrac{4/205}{1/276} = \dfrac{4\times276}{205}\).
-\end{enumerate}
-\end{methodbox}
-
 \begin{exbox}{Estimating the effect of charge and size}\label{ex:bond-lattice-estimate}
 The ionic radii (\chref{ch:periodic}, Section~\ref{sec:periodic-ionic-radii}) are \(\mathrm{Na^+}\) 95 pm, \(\mathrm{Cl^-}\) 181 pm, \(\mathrm{Mg^{2+}}\) 65 pm and
 \(\mathrm{O^{2-}}\) 140 pm. Use \(\Delta_\mathrm{lattice}H \propto |z_+z_-|/(r_++r_-)\) to estimate the ratio of
@@ -1167,8 +1155,8 @@ the lattice enthalpies of MgO and NaCl, and compare it with the measured ratio (
 
 \textbf{What we want.} The predicted ratio \(\Delta_\mathrm{lattice}H(\mathrm{MgO})/\Delta_\mathrm{lattice}H(\mathrm{NaCl})\).
 
-\textbf{Plan.} The two salts have the same rock-salt structure, so the Madelung constant cancels in the ratio
-(toolkit above). Find each \(r_++r_-\) and each charge product, then divide.
+\textbf{Plan.} The two salts have the same rock-salt structure, so the Madelung constant, like \(k\), cancels
+in the ratio, and neither needs to be known. Find each \(r_++r_-\) and each charge product, then divide.
 
 \textbf{Solve.} Distances: MgO \(65 + 140 = 205\ \mathrm{pm}\); NaCl \(95 + 181 = 276\ \mathrm{pm}\).
 \[
@@ -2369,25 +2357,12 @@ describe the angles between bonds and how evenly the shared electrons are divide
 
 \textbf{Bond length}\index{bond length} is the equilibrium distance between the nuclei of two bonded atoms, the position of the
 minimum of the potential-energy curve. It is measured in picometres (\(1\ \mathrm{pm}=10^{-12}\ \mathrm{m}\)) by
-X-ray and electron diffraction and by spectroscopy.
+X-ray and electron diffraction and by spectroscopy; older books use the ångström, \(1\ \text{Å} =
+10^{-10}\ \mathrm{m} = 100\ \mathrm{pm}\), so the H--H bond is \(74\ \mathrm{pm} = 0.74\ \text{Å}\).
 
 Why is there a definite length at all, when the atoms are always vibrating? Because the vibration is about the
 minimum: the nuclei swing to either side of it, a little closer and a little farther, and the average separation
 is the bottom of the well. A bond is like a spring that is always jiggling but has a natural length.
-
-\begin{methodbox}{Maths toolkit: picometres and powers of ten}
-\begin{enumerate}
-\tightlist
-\item \(1\ \mathrm{pm} = 10^{-12}\ \mathrm{m}\); \(1\ \mathrm{nm} = 10^{-9}\ \mathrm{m} = 1000\ \mathrm{pm}\);
-  older books use the ångström, \(1\ \text{Å} = 10^{-10}\ \mathrm{m} = 100\ \mathrm{pm}\).
-\item To convert, multiply by the power of ten: \(127\ \mathrm{pm} = 127\times10^{-12}\ \mathrm{m} =
-  1.27\times10^{-10}\ \mathrm{m}\) (moving the decimal point two places left raises the power by two).
-\item Multiplying numbers in this form: multiply the front numbers and add the powers,
-  \((1.6\times10^{-19})(1.27\times10^{-10}) = 2.03\times10^{-29}\); dividing subtracts the powers.
-\end{enumerate}
-The H--H bond is \(74\ \mathrm{pm} = 0.74\ \text{Å} = 0.074\ \mathrm{nm}\): about a ten-millionth of a
-millimetre.
-\end{methodbox}
 
 Because a bond length is a distance between nuclei, it can be shared out between the two atoms. The
 \textbf{covalent radius}\index{covalent radius} of an atom is half the bond length between two identical atoms joined by a single bond:
@@ -2852,7 +2827,7 @@ the real bond have? (\(e = 1.602\times10^{-19}\ \mathrm{C}\).)
 \emph{What we want.} \(\mu_\text{ionic}\) in debye, then the ratio \(\mu_\text{observed}/\mu_\text{ionic}\) as a
 percentage.
 
-\emph{Plan.} \(\mu = q\,d\) with \(q = e\) (powers-of-ten toolkit above), convert C\,m to D, then divide.
+\emph{Plan.} \(\mu = q\,d\) with \(q = e\) and \(d\) in metres, convert C\,m to D, then divide.
 
 \emph{Solve.} A fully ionic bond would have \(q = e\):
 \(\mu_\text{ionic} = e\,d = (1.602\times10^{-19}\ \mathrm{C})(127\times10^{-12}\ \mathrm{m}) =
@@ -3191,26 +3166,15 @@ Why do four domains choose a tetrahedron and not the flat cross of a dot drawing
 neighbouring domains at \(90^\circ\); the tetrahedron does better, and a little geometry shows by how much. The
 derivation needs only Pythagoras' theorem and the sine of an angle in a right-angled triangle.
 
-\begin{methodbox}{Maths toolkit: right-angled triangles inside a cube}
-\begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item \textbf{Pythagoras.} In a right-angled triangle with shorter sides \(a\) and \(b\), the longest side (the
-hypotenuse) is \(\sqrt{a^2+b^2}\).
-\item \textbf{Diagonals of a cube of side \(s\).} A face is a square, so its diagonal is
-\(\sqrt{s^2+s^2}=s\sqrt2\). The diagonal through the body of the cube is the hypotenuse of a right-angled triangle
-whose sides are one edge (\(s\)) and one face diagonal (\(s\sqrt2\)), so it is \(\sqrt{s^2+2s^2}=s\sqrt3\).
-\item \textbf{Sine, and getting the angle back.} In a right-angled triangle,
-\(\sin x = \dfrac{\text{side opposite } x}{\text{hypotenuse}}\). Given the ratio, the calculator key
-\(\sin^{-1}\) returns the angle: \(\sin x = 0.5\) gives \(x = 30^\circ\).
-\end{enumerate}
-\end{methodbox}
-
 \begin{derivbox}{Where the tetrahedral angle of \texorpdfstring{$109.5^\circ$}{109.5 degrees} comes from}
 Place the carbon atom of methane at the centre of a cube of side 2 and the four hydrogens at four corners chosen
 so that no two lie on the same edge (Figure~\ref{fig:bond-tetrahedral-cube}). By symmetry every C--H bond is
 equivalent and every pair of hydrogens is equally far apart, so this is the tetrahedron.
 
-\emph{Step 1: the bond length.} A C--H bond runs from the centre to a corner, half of a body diagonal:
-\(\tfrac12 \times 2\sqrt3 = \sqrt3\).
+\emph{Step 1: the bond length.} A C--H bond runs from the centre to a corner, half of a body diagonal. A face
+diagonal is \(\sqrt{2^2+2^2} = 2\sqrt2\), and the body diagonal is the hypotenuse of a right-angled triangle whose
+other sides are one edge and one face diagonal, so it is \(\sqrt{2^2 + (2\sqrt2)^2} = \sqrt{12} = 2\sqrt3\). The
+bond is \(\tfrac12 \times 2\sqrt3 = \sqrt3\).
 
 \emph{Step 2: the H--H distance.} Two hydrogens, H\(_1\) and H\(_4\), lie at opposite corners of the top face, so
 they are a face diagonal apart: \(2\sqrt2\).
@@ -4155,16 +4119,6 @@ The words ``constructive'' and ``destructive interference'' are those of \chref{
 reinforced or cancelled. Electron waves do the same, and the electron density, which is what holds nuclei
 together, follows from squaring the wave. The algebra needed is one line long.
 
-\begin{methodbox}{Maths toolkit: squaring a sum and a difference}
-\begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item \((a+b)^2 = a^2 + b^2 + 2ab\) and \((a-b)^2 = a^2 + b^2 - 2ab\). The two squares are the same in both; only
-the sign of the cross term \(2ab\) differs.
-\item The cross term matters only where \(a\) and \(b\) are both sizeable. If \(b\) is nearly zero, both results
-are close to \(a^2\).
-\item A number check: with \(a = b = 0.6\), \((a+b)^2 = 1.44\), double \(a^2+b^2 = 0.72\); and \((a-b)^2 = 0\).
-\end{enumerate}
-\end{methodbox}
-
 \begin{derivbox}{Why the in-phase combination piles up density between the nuclei}
 The electron density is proportional to the square of the wavefunction (\chref{ch:atom}). For the bonding
 orbital,
@@ -4175,7 +4129,7 @@ orbital,
 The first two terms are just the densities of the two separate atoms. The extra term \(2\psi_\mathrm{A}\psi_\mathrm{B}\)
 is large only where both orbitals are large, that is, in the region between the nuclei, and it is positive there:
 density is \emph{added} between the nuclei, where an electron is attracted by both of them. Exactly halfway, where
-\(\psi_\mathrm{A} = \psi_\mathrm{B}\), the toolkit's number check applies: the bonding density is twice the sum of
+\(\psi_\mathrm{A} = \psi_\mathrm{B}\), the bonding density is \(4\psi_\mathrm{A}^2\), twice the sum of
 the two separate densities. For the antibonding
 orbital the cross term is \(-2\psi_\mathrm{A}\psi_\mathrm{B}\): density is \emph{removed} from between the nuclei,
 and exactly halfway, where \(\psi_\mathrm{A} = \psi_\mathrm{B}\), the density is zero (the node). The nuclei,

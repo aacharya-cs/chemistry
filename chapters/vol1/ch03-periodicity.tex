@@ -31,7 +31,8 @@ Ionisation and electron-gain enthalpies are the energy terms of the Born--Haber 
 decides bond polarity in \chref{ch:bonding}; electronegativity is also the origin of the inductive effect and of
 the polar bonds whose reactions fill the organic chemistry (\chref{ch:electronic}, \chref{ch:halo}), and of the oxidation
 numbers of \chref{ch:redox}. The only mathematics needed is elementary arithmetic and algebra: averages, squares and
-square roots, ratios and a straight line. Short toolkit boxes revise each when it is first used.
+square roots, ratios and a straight line. Short toolkit boxes set out the two uses of them that need care: how an
+inverse law behaves, and how a jump shows up in a sequence of ratios.
 \end{motivbox}
 
 \section{The Road to the Periodic Table}\label{sec:periodic-part-road-periodic-table}
@@ -66,17 +67,6 @@ members of one group, and in the upper part of the table consecutive members of 
 elements (8 or 18), so their masses often step by similar amounts. The rule was a shadow of the real periodicity,
 not the periodicity itself, and as soon as the steps were unequal it failed.
 
-\begin{methodbox}{Maths toolkit: averages and percentage difference}
-\begin{enumerate}
-\tightlist
-\item The \emph{mean} (average) of a set of numbers is their sum divided by how many there are:
-  the mean of 7 and 39 is \((7 + 39)/2 = 23\); the mean of four numbers is their sum over 4.
-\item To judge how close a prediction is to a measured value, use the \emph{percentage difference}
-  \(\dfrac{\text{predicted} - \text{measured}}{\text{measured}} \times 100\%\). A positive answer means the prediction is too high.
-\item Round only at the end: carry one more figure than the data through the working.
-\end{enumerate}
-\end{methodbox}
-
 \begin{exbox}{Testing whether three elements form a triad}\label{ex:periodic-triad-test}
 \textbf{Question.} Nitrogen (14.0), phosphorus (31.0) and arsenic (74.9) are chemically similar (all form hydrides
 \(\mathrm{EH_3}\) and oxides \(\mathrm{E_2O_5}\)). Do they form a Döbereiner triad? Compare chlorine, bromine and
@@ -86,8 +76,8 @@ iodine.
 
 \textbf{What we want.} The mean of the outer pair and how far the middle mass lies from it.
 
-\textbf{Plan.} Average the first and third masses, then find the percentage difference from the middle mass
-(toolkit above).
+\textbf{Plan.} Average the first and third masses, then find the percentage difference from the middle mass,
+\((\text{mean} - \text{middle})/\text{middle}\times100\%\); a positive answer means the mean is too high.
 
 \begin{center}\small
 \begin{tabular}{@{}lccc@{}}\toprule
@@ -226,17 +216,6 @@ constant \(b\) is our first meeting with \emph{screening}\index{periodicity, ori
 \inwords{Every element sends out its own X-ray ``signature'', and the signature depends only on how many protons
 are in the nucleus. Counting protons, not weighing atoms, puts the elements in their true order.}
 
-\begin{methodbox}{Maths toolkit: a straight line through two points}\label{tk:periodic-straight-line}
-\begin{enumerate}
-\tightlist
-\item A straight line \(y = mx + c\) is fixed by any two of its points \((x_1, y_1)\) and \((x_2, y_2)\).
-\item Its slope is \(m = \dfrac{y_2 - y_1}{x_2 - x_1}\): the change in \(y\) for each unit step in \(x\).
-\item For a third point on the same line with known \(y\), the unknown \(x\) is
-  \(x = x_1 + \dfrac{y - y_1}{m}\).
-\item Check by putting the answer back: the point should lie between or beyond the first two in the right order.
-\end{enumerate}
-\end{methodbox}
-
 \begin{exbox}{Moseley settles the cobalt--nickel order}\label{ex:periodic-moseley}
 \textbf{Question.} On a Moseley plot, calcium (\(Z = 20\)) and zinc (\(Z = 30\)) give \(\sqrt{\nu} = 9.44\) and
 \(14.41\) (in units of \(10^{8}\ \mathrm{Hz^{1/2}}\)). Cobalt gives \(12.92\) and nickel \(13.41\). Find the atomic
@@ -247,7 +226,7 @@ numbers of cobalt and nickel, and say whether they should be placed in mass orde
 
 \textbf{What we want.} \(Z\) for Co and Ni.
 
-\textbf{Plan.} Find the slope, then read off \(Z\) for each metal (toolkit above).
+\textbf{Plan.} Find the slope of the line through the two known points, then read off \(Z\) for each metal.
 
 \textbf{Solve.} Slope \(m = (14.41 - 9.44)/(30 - 20) = 0.497\) per unit of \(Z\).
 \begin{center}\small
@@ -765,7 +744,7 @@ hydrogen-like with charge \(Z_\mathrm{eff}\), find the \(Z_\mathrm{eff}\) this i
 value.
 
 \textbf{Plan.} Put the measured energy into \(13.6\,Z_\mathrm{eff}^2/n^2\) with \(n = 2\) and solve for
-\(Z_\mathrm{eff}\) (toolkit below).
+\(Z_\mathrm{eff}\).
 
 \textbf{Solution.} Set \(13.6\,Z_\mathrm{eff}^2/2^2 = 5.39\): \(Z_\mathrm{eff} = 2\sqrt{5.39/13.6} = 1.26\). Slater
 gives \(3 - 2 \times 0.85 = 1.30\). The agreement to about 3\% shows that the screening picture captures the physics:
@@ -773,18 +752,6 @@ the \(2s\) electron feels a little more than the \(+1\) of perfect screening, be
 
 \textbf{Check.} Put \(1.26\) back: \(13.6 \times 1.26^2/4 = 5.40\ \mathrm{eV}\), matching the data.
 \end{exbox}
-
-\begin{methodbox}{Maths toolkit: undoing a square}
-\begin{enumerate}
-\tightlist
-\item To solve \(A\,x^2/B = C\) for \(x\): multiply both sides by \(B\) and divide by \(A\), giving
-  \(x^2 = CB/A\); then take the square root, \(x = \sqrt{CB/A}\) (only the positive root is meaningful for a charge).
-\item A square root of a product splits: \(\sqrt{4 \times 0.396} = \sqrt4 \times \sqrt{0.396} = 2 \times 0.629\).
-  That is how \(2\sqrt{5.39/13.6}\) arises above.
-\item Squares magnify ratios: if \(Z_\mathrm{eff}\) is 1.5 times larger, \(Z_\mathrm{eff}^2\) is \(2.25\) times
-  larger. Square roots shrink them in the same way.
-\end{enumerate}
-\end{methodbox}
 
 \begin{misconception}
 Students often say that \(Z_\mathrm{eff}\) ``increases down a group because \(Z\) increases'', and then cannot see
