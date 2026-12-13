@@ -1,0 +1,63 @@
+% fig:sblk-oxide-anions: oxide, peroxide and superoxide ions side by side: filling of the pi*2p level (oxide: 2p shell), bond order, unpaired electrons, oxidation number of O, and the group 1 cation that stabilises each (sec:sblk-air)
+\begin{tikzpicture}[
+  obox/.style={draw=cInk,line width=0.6pt,minimum width=6.4mm,minimum height=6.4mm,inner sep=0pt},
+  panel/.style={rounded corners=3pt,line width=0.7pt},
+  oatom/.style={circle,inner sep=0pt,minimum size=7.5mm,line width=0.7pt,font=\small},
+  up/.style={-{Stealth[length=1.9mm,width=1.5mm]},line width=0.9pt},
+  row/.style={font=\small,anchor=west},
+  eu/.pic={\draw[up] (-0.09,-0.22) -- (-0.09,0.22);},
+  ed/.pic={\draw[up] (0.09,0.22) -- (0.09,-0.22);}]
+% ---------------------------------------------------------------- panels
+\foreach \x/\c in {0/cTeal,5.1/cPrim,10.2/cAcc}{
+  \fill[panel,fill=\c!9] (\x-2.35,-4.35) rectangle (\x+2.35,2.35);
+  \draw[panel,draw=\c] (\x-2.35,-4.35) rectangle (\x+2.35,2.35);}
+% ------------------------------------------------------------- titles
+\node[font=\small\bfseries,text=cTeal] at (0,2.0) {oxide, \(\mathrm{O^{2-}}\)};
+\node[font=\small\bfseries,text=cPrim] at (5.1,2.0) {peroxide, \(\mathrm{O_2^{2-}}\)};
+\node[font=\small\bfseries,text=cAcc] at (10.2,2.0) {superoxide, \(\mathrm{O_2^{-}}\)};
+% ------------------------------------------------------------- ions
+\node[oatom,draw=cTeal,fill=cTeal!25] at (0,1.15) {O};
+\node[font=\footnotesize,text=cTeal] at (0.62,1.5) {\(2-\)};
+\draw[line width=1.0pt,cPrim] (4.75,1.15) -- (5.45,1.15);
+\node[oatom,draw=cPrim,fill=cPrim!22] at (4.5,1.15) {O};
+\node[oatom,draw=cPrim,fill=cPrim!22] at (5.7,1.15) {O};
+\node[font=\footnotesize,text=cPrim] at (6.35,1.5) {\(2-\)};
+\draw[line width=1.0pt,cAcc] (9.9,1.21) -- (10.5,1.21);
+\draw[line width=1.0pt,cAcc,dash pattern=on 2pt off 1.3pt] (9.9,1.09) -- (10.5,1.09);
+\node[oatom,draw=cAcc,fill=cAcc!25] at (9.6,1.15) {O};
+\node[oatom,draw=cAcc,fill=cAcc!25] at (10.8,1.15) {O};
+\node[font=\footnotesize,text=cAcc] at (11.4,1.5) {\(-\)};
+% ------------------------------------------------------------- levels
+% oxide: the full 2p subshell
+\foreach \k in {-1,0,1} {\node[obox,fill=white] (ox\k) at (\k*0.64,0.0) {};
+  \pic[cTeal] at (ox\k) {eu};\pic[cTeal] at (ox\k) {ed};}
+\node[font=\small,anchor=east] at (-1.0,0.0) {\(2p\)};
+% peroxide: pi*2p full
+\foreach \k in {0,1} {\node[obox,fill=white] (pe\k) at (5.1-0.32+\k*0.64,0.0) {};
+  \pic[cPrim] at (pe\k) {eu};\pic[cPrim] at (pe\k) {ed};}
+\node[font=\small,anchor=east] at (4.4,0.0) {\(\pi^*2p\)};
+% superoxide: pi*2p three electrons
+\node[obox,fill=white] (su0) at (10.2-0.32,0.0) {}; \pic[cAcc] at (su0) {eu};\pic[cAcc] at (su0) {ed};
+\node[obox,fill=white] (su1) at (10.2+0.32,0.0) {}; \pic[cCrim] at (su1) {eu};
+\node[font=\small,anchor=east] at (9.5,0.0) {\(\pi^*2p\)};
+\draw[cCrim,thin line,-smallhead] (11.25,-0.42) -- ($(su1)+(0.02,-0.28)$);
+\node[font=\footnotesize,text=cCrim,anchor=north] at (11.45,-0.38) {unpaired};
+% ------------------------------------------------------------- facts
+\foreach \x/\c/\ve/\bo/\un/\ox/\mag in {
+  0/cTeal/{8 (one atom)}/{no O--O bond}/{0}/{\(-2\)}/{diamagnetic},
+  5.1/cPrim/{14}/{1}/{0}/{\(-1\)}/{diamagnetic},
+  10.2/cAcc/{13}/{\(1\tfrac12\)}/{1}/{\(-\tfrac12\)}/{paramagnetic}}{
+  \node[row] at (\x-2.15,-0.95) {valence \(e^-\): \ve};
+  \node[row] at (\x-2.15,-1.42) {bond order: \bo};
+  \node[row] at (\x-2.15,-1.89) {unpaired \(e^-\): \un};
+  \node[row] at (\x-2.15,-2.36) {oxidation no.\ of O: \ox};
+  \node[row,text=\c] at (\x-2.15,-2.83) {\mag};}
+% ------------------------------------------------------------- what burns to it
+\draw[thin line,cGrey] (-2.15,-3.18) -- (2.15,-3.18) (2.95,-3.18) -- (7.25,-3.18) (8.05,-3.18) -- (12.35,-3.18);
+\node[font=\small,align=center] at (0,-3.75) {\(\mathrm{Li_2O}\) from Li\\[-1pt]\(\mathrm{Li^+}\) 60 pm};
+\node[font=\small,align=center] at (5.1,-3.75) {\(\mathrm{Na_2O_2}\) from Na\\[-1pt]\(\mathrm{Na^+}\) 95 pm};
+\node[font=\small,align=center] at (10.2,-3.75) {\(\mathrm{MO_2}\), M = K, Rb, Cs\\[-1pt]\(\mathrm{K^+}\) 133 to \(\mathrm{Cs^+}\) 169 pm};
+% ------------------------------------------------------------- the size arrow
+\draw[vector,cSteel] (-2.2,-4.8) -- (12.4,-4.8);
+\node[font=\small,text=cSteel,fill=white,inner sep=2pt] at (5.1,-4.8) {larger cation \(\Rightarrow\) larger anion survives in the lattice};
+\end{tikzpicture}

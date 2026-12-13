@@ -1,0 +1,45 @@
+% fig:phx-membrane-cell: chlor-alkali membrane cell; brine in, Cl2 at the anode (+), H2 and NaOH at the cathode (-); the membrane passes Na+ only; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+% liquids
+\fill[cAmber!22] (0,0) rectangle (3.4,2.6);   % brine
+\fill[cPrim!14] (3.4,0) rectangle (6.8,2.6);  % sodium hydroxide solution
+% gas spaces
+\fill[cFor!14] (0,2.6) rectangle (3.4,3.4);
+\fill[cGrey!14] (3.4,2.6) rectangle (6.8,3.4);
+% cell walls
+\draw[outline] (0,0) rectangle (6.8,3.4);
+% membrane
+\draw[cAcc, line width=1.6pt, dash pattern=on 4pt off 2pt] (3.4,0) -- (3.4,3.4);
+\node[cAcc, anchor=south, align=center] at (3.4,3.45) {membrane\\(passes $\mathrm{Na^+}$ only)};
+% electrodes
+\fill[cCrim!55] (0.9,0.35) rectangle (1.15,3.0);
+\draw[cCrim, thin line] (0.9,0.35) rectangle (1.15,3.0);
+\fill[cInk!55] (5.65,0.35) rectangle (5.9,3.0);
+\draw[cInk, thin line] (5.65,0.35) rectangle (5.9,3.0);
+\draw[thin line] (1.025,3.0) -- (1.025,4.7) -- (5.775,4.7) -- (5.775,3.0);
+\node[draw=cInk, thin line, fill=white, inner sep=2pt] at (3.4,4.7) {d.c.\ supply};
+\node[cCrim, font=\small] at (0.72,3.15) {$+$};
+\node[font=\small] at (6.08,3.15) {$-$};
+% gas bubbles
+\foreach \y in {0.8,1.3,1.8,2.3} {\draw[cFor, thin line] (1.35,\y) circle (2pt); \draw[cFor, thin line] (1.55,\y+0.2) circle (1.6pt);}
+\foreach \y in {0.8,1.3,1.8,2.3} {\draw[cSteel, thin line] (5.45,\y) circle (2pt); \draw[cSteel, thin line] (5.25,\y+0.2) circle (1.6pt);}
+% Na+ crossing the membrane
+\foreach \y in {0.6,1.2,1.8} \draw[cPrim, vector, line width=0.9pt] (2.7,\y) -- (4.1,\y);
+\node[cPrim, knockout, fill=cAmber!22] at (2.3,1.2) {$\mathrm{Na^+}$};
+% blocked anions
+\node[cSteel] at (2.45,2.25) {$\mathrm{Cl^-}$};
+\node[cSteel] at (4.35,2.25) {$\mathrm{OH^-}$};
+\draw[cSteel, thin line, -smallhead] (2.75,2.25) -- (3.3,2.25);
+\draw[cSteel, thin line, -smallhead] (4.0,2.25) -- (3.5,2.25);
+\node[cCrim, font=\small] at (3.4,2.25) {$\times$};
+% streams in and out
+\draw[cFor, vector] (0.5,3.4) -- (0.5,4.2) node[above] {$\mathrm{Cl_2}$};
+\draw[cSteel, vector] (6.3,3.4) -- (6.3,4.2) node[above] {$\mathrm{H_2}$};
+\draw[cAmber!80!black, vector] (-1.0,1.9) -- (0,1.9) node[pos=0, left, align=right, text=cInk] {saturated\\brine in};
+\draw[cAmber!80!black, vector] (0,0.4) -- (-1.0,0.4) node[left, align=right, text=cInk] {depleted\\brine out};
+\draw[cPrim, vector] (7.8,1.9) -- (6.8,1.9) node[pos=0, right, align=left, text=cInk] {water in};
+\draw[cPrim, vector] (6.8,0.4) -- (7.8,0.4) node[right, align=left, text=cInk] {NaOH(aq)\\out};
+% electrode reactions
+\node[anchor=north, align=center] at (1.3,-0.15) {anode (oxidation)\\$\mathrm{2Cl^- \to Cl_2 + 2e^-}$};
+\node[anchor=north, align=center] at (5.5,-0.15) {cathode (reduction)\\$\mathrm{2H_2O + 2e^- \to H_2 + 2OH^-}$};
+\end{tikzpicture}

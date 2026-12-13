@@ -81,6 +81,8 @@ standard library.
   chapter, `\begin{revisionsheet}{ch:label}` with `\revhead{...}` sections (Key ideas, Key equations or Key reactions,
   Data to remember, always ending with Common traps). Each must stay **one page**; every fact must match its chapter, so
   when you change a value in a chapter, grep its sheet too. Check with the `main.toc` page numbers after a full build.
+  Headings, in order: Key ideas; Key equations and/or Key reactions; optionally one of Data to remember, Trends and
+  orders, Tests; always last Common traps.
 - **Index** (added 2026-12-11; about 3600 entries): `\index{...}` right after the indexed word, where a term is
   defined or mainly treated (one to three places per chapter), only in teaching text: never in titles, box-title arguments,
   captions, maths, `\ce`/`\mathrm`, or the Summary and problem sections. Headwords lower-case unless a proper name,
@@ -163,6 +165,18 @@ A box title is never empty. Don't nest boxes. Never put a `figure` float inside 
   and no references to earlier school years (no "Class 9", "Class 10"; say "familiar", "elementary" or just state
   the fact). "We" for the book's own argument is allowed. Class 11/12 appear only as facts about syllabi and NCERT
   textbooks. Wedges point "towards the viewer". stylecheck flags violations.
+- **Uniform notation decided 2026-12-13** (book-wide; apply in new text): reaction quantities \(\Delta_\mathrm{r}G^\circ\),
+  \(\Delta_\mathrm{r}H^\circ\), \(\Delta_\mathrm{r}S^\circ\) (bare ΔH only for a general process or a phase change); bond enthalpy
+  \(\Delta_\mathrm{bond}H(\mathrm{X{-}Y})\); hydrogenation \(\Delta_\mathrm{hydrog}H^\circ\) (\(\Delta_\mathrm{hyd}H\) is hydration);
+  steps ΔH(step 1); ionisation \(\Delta_\mathrm{i}H_1\) in maths (IE only as a word); electronic effects upright −I, +R;
+  degree of substitution 1°, 2°, 3°; angles \(109.5^\circ\); boiling and melting points and conditions in kelvin (°C in
+  parentheses only for an everyday reading, or where the Celsius scale is the lesson); mmHg; numbers of five or more
+  digits with a thin space; units in maths mode; worked-example sub-labels bold run-ins ending in a full stop
+  (\textbf{What we know.} \textbf{What we want.} \textbf{Plan.} \textbf{Solve.} \textbf{Check.}); Étard; "enthalpy" (not heat
+  or energy) of hydrogenation, lattice, hydration; "%" after numbers; first use "acetone (propanone)", "acetic acid
+  (ethanoic acid)"; oxidation state = oxidation number, said at first use. Each topic has one home chapter in reading
+  order (for example van der Waals forces Vol I ch04, bond-enthalpy estimates ch05, vapour pressure ch06, Z_eff ch02,
+  equivalents ch01, catalysis ch11, Lassaigne Vol II ch04, organic tests Vol II ch13); elsewhere recap with \chref.
 - **No Class-10 maths** (owner's decision, 2026-12-13): the book does not teach maths or physics that anyone who has
   passed the Class 10 examination knows (scientific notation, averages, proportion, roots, linear and quadratic
   equations, Pythagoras, LCM, unit conversion, equations of motion). Such ``Maths toolkit'' boxes were removed; keep
@@ -189,7 +203,7 @@ A box title is never empty. Don't nest boxes. Never put a `figure` float inside 
     as NCERT does); mole fraction `x_\mathrm{A}`; mass percentage in words (% w/w).
   - **pressure lower-case `p`** (`pV=nRT`, `p_\mathrm{ext}`, partial pressure `p_\mathrm{A}`, total
     `p_\mathrm{total}`), volume `V`, temperature `T` in kelvin (Celsius `t`), gas constant
-    `R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}} = 0.0831\ \mathrm{L\,bar\,mol^{-1}\,K^{-1}}` (also
+    `R = 8.314\ \mathrm{J\,K^{-1}\,mol^{-1}} = 0.0831\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}}` (NCERT order, K before mol) (also
     `0.0821 L atm` where a problem is in atm), Boltzmann `k_\mathrm{B}`.
   - **STP is 273.15 K and 1 bar; molar volume of an ideal gas at STP is 22.7 L mol\(^{-1}\)** (owner's
     decision, 2026-12-06, following current NCERT). Recompute every answer that used 22.4. Say once (in

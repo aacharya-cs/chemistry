@@ -1,0 +1,37 @@
+% fig:qual-halide-h2so4: how far hot concentrated H2SO4 is reduced by each halide (oxidation number of S reached), against E(X2/X-); cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+\def\s{0.55} % cm per unit of oxidation number; +6 at y = 0
+% oxidation-number scale
+\draw[thin line,cInk] (0,0.2) -- (0,-8.3*\s);
+\foreach \n/\sp in {6/{$\mathrm{H_2SO_4}$, $+6$},4/{$\mathrm{SO_2}$, $+4$},0/{S, $0$},-2/{$\mathrm{H_2S}$, $-2$}}{
+  \pgfmathsetmacro{\y}{(\n-6)*\s}
+  \draw[thin line,cInk] (-0.08,\y) -- (0.08,\y);
+  \node[anchor=east,font=\footnotesize] at (-0.12,\y) {\sp};
+  \draw[guide] (0.1,\y) -- (9.6,\y);}
+\node[font=\footnotesize,rotate=90] at (-2.15,-4*\s) {oxidation number of S};
+\node[anchor=east,font=\footnotesize] at (0.75,1.3) {$E^\circ(\mathrm{X_2/X^-})$:};
+\node[anchor=east,font=\footnotesize] at (0.75,0.7) {vapour:};
+% three halides
+\foreach \x/\X/\col/\E/\vap/\vapfill in {
+   2/Cl/cFor/{+1.36}/{HCl, colourless}/white,
+   5/Br/cAcc!75!cCrim/{+1.09}/{$\mathrm{Br_2}$, red-brown}/cAcc!75!cCrim!70,
+   8/I/cPlum/{+0.54}/{$\mathrm{I_2}$, violet}/cPlum!70}{
+  \node[font=\small\bfseries,text=\col] at (\x,1.75) {$\mathrm{\X^-}$};
+  \node[font=\footnotesize,text=\col] at (\x,1.3) {$\E$ V};
+  \fill[\vapfill,draw=\col,thin line] (\x-1.15,0.55) rectangle (\x-0.85,0.85);
+  \node[anchor=west,font=\footnotesize,text=\col] at (\x-0.8,0.7) {\vap};}
+% chloride: acid not reduced
+\fill[cFor] (2,0) circle (2.6pt);
+\node[font=\footnotesize,text=cFor,align=center,anchor=north,fill=white,inner sep=1pt] at (2,-0.3) {not reduced:\\HCl simply\\escapes};
+% bromide: to +4
+\draw[-bookhead,line width=1.6pt,cAcc!75!cCrim] (5,0) -- (5,-2*\s);
+\node[font=\footnotesize,text=cAcc!75!cCrim,align=center,anchor=north,fill=white,inner sep=1pt] at (5,-2*\s-0.15) {reduced to $\mathrm{SO_2}$};
+% iodide: to -2
+\draw[-bookhead,line width=1.6pt,cPlum] (8,0) -- (8,-8*\s);
+\node[font=\footnotesize,text=cPlum,align=left,anchor=west,fill=white,inner sep=1pt] at (8.15,-2*\s) {$\mathrm{SO_2}$};
+\node[font=\footnotesize,text=cPlum,align=left,anchor=west,fill=white,inner sep=1pt] at (8.15,-6*\s) {S};
+\node[font=\footnotesize,text=cPlum,align=left,anchor=west] at (8.12,-8*\s) {$\mathrm{H_2S}$, smell of\\bad eggs};
+% bottom arrow
+\draw[-bookhead,thick,cSteel] (1.0,-9.4*\s) -- (9.4,-9.4*\s)
+  node[midway,below,text=cSteel,font=\footnotesize] {$E^\circ(\mathrm{X_2/X^-})$ lower: $\mathrm{X^-}$ a stronger reducing agent, so the acid is reduced further};
+\end{tikzpicture}

@@ -1,0 +1,27 @@
+% fig:halo-classes-carbon: classification of halogen compounds by the carbon that bears X.
+% The C-Cl bond (and the carbon, where written) is forest for an sp3 carbon, plum for an sp2 carbon;
+% Cl crimson. Drawn inline by \figinput (chemfig).
+{\setchemfig{atom sep=2.7em}%
+\def\sp{\textcolor{cFor}}\def\pp{\textcolor{cPlum}}\def\X{\textcolor{cCrim}{Cl}}%
+\small
+\renewcommand{\arraystretch}{1.1}%
+\begin{tabular}{@{}c@{\hspace{2.2em}}c@{\hspace{2.2em}}c@{}}
+\multicolumn{3}{@{}l}{\textcolor{cFor}{\textbf{X on an sp$^3$ carbon: haloalkanes}}}\\[6pt]
+\chemfig{H_3C-\sp{CH_2}-[,,,,draw=cFor,line width=1.2pt]\X} &
+\chemfig{H_3C-\sp{CH}(-[6]CH_3)-[,,,,draw=cFor,line width=1.2pt]\X} &
+\chemfig{H_3C-\sp{C}(-[2]CH_3)(-[6]CH_3)-[,,,,draw=cFor,line width=1.2pt]\X}\\[2pt]
+\textbf{primary (1$^\circ$)} & \textbf{secondary (2$^\circ$)} & \textbf{tertiary (3$^\circ$)}\\
+\footnotesize chloroethane & \footnotesize 2-chloropropane & \footnotesize 2-chloro-2-methylpropane\\
+\footnotesize one C on the C--X carbon & \footnotesize two C & \footnotesize three C\\[10pt]
+\chemfig{H_2C=[:30]CH-[:-30]\sp{CH_2}-[:30,,,,draw=cFor,line width=1.2pt]\X} &
+\chemfig{\X-[,,,,draw=cFor,line width=1.2pt]\sp{CH_2}-*6(=-=-=-)} & \\[2pt]
+\textbf{allylic} & \textbf{benzylic} & \\
+\footnotesize 3-chloroprop-1-ene & \footnotesize (chloromethyl)benzene & \\
+\footnotesize next to a C=C & \footnotesize next to a benzene ring & \\[14pt]
+\multicolumn{3}{@{}l}{\textcolor{cPlum}{\textbf{X on an sp$^2$ carbon}}}\\[6pt]
+\chemfig{H_2C=[:30]\pp{CH}-[:-30,,,,draw=cPlum,line width=1.2pt]\X} &
+\chemfig{\X-[,,,,draw=cPlum,line width=1.2pt]*6(=-=-=-)} & \\[2pt]
+\textbf{vinylic} & \textbf{aryl (haloarene)} & \\
+\footnotesize chloroethene & \footnotesize chlorobenzene & \\
+\footnotesize X on a C=C carbon & \footnotesize X on a ring carbon &
+\end{tabular}}

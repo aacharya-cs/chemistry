@@ -1,0 +1,40 @@
+% fig:roadmap-conditions-decide: one substrate, one reagent, two sets of conditions, two products; cached by \tikzfig
+% Colour = kind of reaction: teal substitution (aliphatic or aromatic), accent elimination,
+% plum electrophilic addition, primary radical addition.  Start materials in ink on pale grey.
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,
+  start/.style={draw=cInk,fill=cMoon!60,thin line,rounded corners=2pt,minimum width=26mm,minimum height=8mm,align=center,inner sep=2pt},
+  prod/.style={thin line,rounded corners=2pt,anchor=west,minimum width=53mm,minimum height=7mm,align=center,inner sep=2pt},
+  sub/.style={prod,draw=cTeal,fill=cTeal!12},
+  elim/.style={prod,draw=cAcc,fill=cAcc!12},
+  eadd/.style={prod,draw=cPlum,fill=cPlum!10},
+  radd/.style={prod,draw=cPrim,fill=cPrim!10},
+  cond/.style={font=\footnotesize,fill=white,inner sep=1.5pt,align=center},
+  go/.style={-bookhead,line width=0.9pt}]
+% row 1: 2-bromopropane and KOH
+\node[start] (s1) at (0,0) {$\mathrm{CH_3CHBrCH_3}$\\+ KOH};
+\node[sub]  (a1) at (5.6,0.55)  {$\mathrm{CH_3CH(OH)CH_3}$, propan-2-ol};
+\node[elim] (b1) at (5.6,-0.55) {$\mathrm{CH_3CH{=}CH_2}$, propene};
+\draw[go,cTeal] (s1.east) ++(0,0.15) -- (a1.west) node[cond,pos=0.5,above,sloped] {in water};
+\draw[go,cAcc]  (s1.east) ++(0,-0.15) -- (b1.west) node[cond,pos=0.5,below,sloped] {in ethanol, heat};
+% row 2: ethanol and concentrated sulphuric acid
+\node[start] (s2) at (0,-2.2) {$\mathrm{C_2H_5OH}$\\+ conc.\ $\mathrm{H_2SO_4}$};
+\node[sub]  (a2) at (5.6,-1.65) {$\mathrm{C_2H_5OC_2H_5}$, ethoxyethane};
+\node[elim] (b2) at (5.6,-2.75) {$\mathrm{CH_2{=}CH_2}$, ethene};
+\draw[go,cTeal] (s2.east) ++(0,0.15) -- (a2.west) node[cond,pos=0.5,above,sloped] {413 K, excess ethanol};
+\draw[go,cAcc]  (s2.east) ++(0,-0.15) -- (b2.west) node[cond,pos=0.5,below,sloped] {443 K};
+% row 3: propene and HBr
+\node[start] (s3) at (0,-4.4) {$\mathrm{CH_3CH{=}CH_2}$\\+ HBr};
+\node[eadd] (a3) at (5.6,-3.85) {$\mathrm{CH_3CHBrCH_3}$, 2-bromopropane};
+\node[radd] (b3) at (5.6,-4.95) {$\mathrm{CH_3CH_2CH_2Br}$, 1-bromopropane};
+\draw[go,cPlum] (s3.east) ++(0,0.15) -- (a3.west) node[cond,pos=0.5,above,sloped] {no peroxide};
+\draw[go,cPrim] (s3.east) ++(0,-0.15) -- (b3.west) node[cond,pos=0.5,below,sloped] {with a peroxide};
+% row 4: phenol and bromine
+\node[start] (s4) at (0,-6.6) {$\mathrm{C_6H_5OH}$\\+ $\mathrm{Br_2}$};
+\node[sub]  (a4) at (5.6,-6.05) {2,4,6-tribromophenol};
+\node[sub]  (b4) at (5.6,-7.15) {4-bromophenol (major)};
+\draw[go,cTeal] (s4.east) ++(0,0.15) -- (a4.west) node[cond,pos=0.5,above,sloped] {bromine water};
+\draw[go,cTeal] (s4.east) ++(0,-0.15) -- (b4.west) node[cond,pos=0.5,below,sloped] {in $\mathrm{CS_2}$, low temperature};
+% key
+\node[font=\footnotesize,anchor=north,align=center] at (4.8,-7.9)
+  {\textcolor{cTeal}{substitution}\quad \textcolor{cAcc}{elimination}\quad \textcolor{cPlum}{electrophilic addition}\quad \textcolor{cPrim}{radical addition}};
+\end{tikzpicture}

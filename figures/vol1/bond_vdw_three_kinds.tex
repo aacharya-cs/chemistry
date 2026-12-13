@@ -1,0 +1,56 @@
+% fig:bond-vdw-three-kinds: the three van der Waals forces: (a) dipole--dipole, HCl...HCl head to tail; (b) dipole--induced dipole, HCl polarising I2; (c) London, an instantaneous dipole in one Ar atom inducing one in its neighbour; electron density shaded blue (darker = richer), delta+ crimson, delta- primary, attractions orange dotted, dipole arrows + to - (chemistry convention)
+\begin{tikzpicture}[font=\small]
+  % ================= (a) dipole--dipole: H-Cl ... H-Cl =================
+  \begin{scope}
+    \shade[left color=cPrim!6,right color=cPrim!50] (0.85,0) ellipse (0.85 and 0.42);
+    \draw[hair line,cPrim] (0.85,0) ellipse (0.85 and 0.42);
+    \node at (0.38,0) {H}; \node at (1.20,0) {Cl};
+    \node[text=cCrim] at (0.38,0.66) {$\delta+$}; \node[text=cPrim] at (1.20,0.66) {$\delta-$};
+    \shade[left color=cPrim!6,right color=cPrim!50] (3.05,0) ellipse (0.85 and 0.42);
+    \draw[hair line,cPrim] (3.05,0) ellipse (0.85 and 0.42);
+    \node at (2.58,0) {H}; \node at (3.40,0) {Cl};
+    \node[text=cCrim] at (2.58,0.66) {$\delta+$}; \node[text=cPrim] at (3.40,0.66) {$\delta-$};
+    % attraction between the delta- end and the next delta+ end
+    \draw[cAcc,line width=1.4pt,dotted] (1.74,0)--(2.16,0);
+    % dipole arrows, + to -, crossed tail
+    \draw[-smallhead,thin line,cInk] (0.40,-0.66)--(1.25,-0.66); \draw[thin line,cInk] (0.55,-0.76)--(0.55,-0.56);
+    \draw[-smallhead,thin line,cInk] (2.60,-0.66)--(3.45,-0.66); \draw[thin line,cInk] (2.75,-0.76)--(2.75,-0.56);
+    \node[anchor=north,align=center] at (1.95,-1.35) {(a) dipole--dipole\\ polar with polar};
+  \end{scope}
+  % ================= (b) dipole--induced dipole: H-Cl ... I2 =================
+  \begin{scope}[xshift=4.85cm]
+    \shade[left color=cPrim!50,right color=cPrim!6] (0.85,0) ellipse (0.85 and 0.42);
+    \draw[hair line,cPrim] (0.85,0) ellipse (0.85 and 0.42);
+    \node at (0.50,0) {Cl}; \node at (1.32,0) {H};
+    \node[text=cPrim] at (0.50,0.66) {$\delta-$}; \node[text=cCrim] at (1.32,0.66) {$\delta+$};
+    % I2: undistorted cloud (grey dashed) and the cloud pulled towards the H end
+    \draw[cGrey,thin line,dash pattern=on 2pt off 1.5pt] (3.15,0) ellipse (0.95 and 0.50);
+    \shade[left color=cPlum!45,right color=cPlum!6] (3.02,0) ellipse (0.98 and 0.50);
+    \draw[hair line,cPlum] (3.02,0) ellipse (0.98 and 0.50);
+    \node at (2.80,0) {I}; \node at (3.50,0) {I};
+    \node[text=cPrim] at (2.45,0.76) {$\delta-$}; \node[text=cCrim] at (3.85,0.76) {$\delta+$};
+    \draw[cAcc,line width=1.4pt,dotted] (1.74,0)--(2.00,0);
+    \draw[-smallhead,thin line,cInk] (1.30,-0.66)--(0.45,-0.66); \draw[thin line,cInk] (1.15,-0.76)--(1.15,-0.56);
+    \draw[-smallhead,thin line,cInk] (3.75,-0.70)--(2.50,-0.70); \draw[thin line,cInk] (3.60,-0.80)--(3.60,-0.60);
+    \node[anchor=north,align=center] at (2.05,-1.35) {(b) dipole--induced dipole\\ polar with non-polar};
+  \end{scope}
+  % ================= (c) London: instantaneous dipole in Ar inducing one next door =================
+  \begin{scope}[xshift=9.75cm]
+    % left atom: electrons momentarily on its right side
+    \shade[left color=cTeal!6,right color=cTeal!55] (0.82,0) circle (0.62);
+    \draw[hair line,cTeal] (0.82,0) circle (0.62);
+    \fill[cInk] (0.70,0) circle (1.3pt); \node[above] at (0.70,0.02) {\footnotesize Ar};
+    \node[text=cCrim] at (0.10,0.70) {$\delta+$}; \node[text=cPrim] at (1.45,0.70) {$\delta-$};
+    % right atom: its electrons pushed away to its right side in step
+    \shade[left color=cTeal!6,right color=cTeal!55] (2.92,0) circle (0.62);
+    \draw[hair line,cTeal] (2.92,0) circle (0.62);
+    \fill[cInk] (2.80,0) circle (1.3pt); \node[above] at (2.80,0.02) {\footnotesize Ar};
+    \node[text=cCrim] at (2.20,0.70) {$\delta+$}; \node[text=cPrim] at (3.55,0.70) {$\delta-$};
+    \draw[cAcc,line width=1.4pt,dotted] (1.48,0)--(2.26,0);
+    \draw[-smallhead,thin line,cInk] (0.35,-0.80)--(1.30,-0.80); \draw[thin line,cInk] (0.50,-0.90)--(0.50,-0.70);
+    \draw[-smallhead,thin line,cInk] (2.45,-0.80)--(3.40,-0.80); \draw[thin line,cInk] (2.60,-0.90)--(2.60,-0.70);
+    \node[anchor=north,font=\footnotesize,text=cSteel] at (0.82,-0.95) {instantaneous};
+    \node[anchor=north,font=\footnotesize,text=cSteel] at (2.92,-0.95) {induced};
+    \node[anchor=north,align=center] at (1.87,-1.35) {(c) London (dispersion)\\ between any two particles};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,42 @@
+% fig:carbonyl-oxidation-level-ladder: the preparations of aldehydes and ketones placed on a ladder of the
+% oxidation number of the functional-group carbon (RCH2OH -1, RCHO +1, RCOOH/RCOCl/RCOOR'/RCN +3; R2CHOH 0,
+% R2CO +2).  Oxidation (up) accent, reduction (down) primary; the dashed grey arrows are the over-shoots the
+% chosen reagents avoid.  Cached by \tikzfig.  y = 1.25 cm per oxidation-number unit.
+\begin{tikzpicture}[font=\footnotesize,y=1.25cm,
+  rung/.style={draw=cInk,fill=cMoon,rounded corners=2pt,thin line,align=center,inner sep=3pt,minimum width=24mm},
+  ox/.style={-bookhead,line width=1.1pt,cAcc},
+  red/.style={-bookhead,line width=1.1pt,cPrim},
+  over/.style={-bookhead,thin line,cGrey,dash pattern=on 3pt off 2pt}]
+% axis
+\draw[thin line,cInk] (0,-1.5) -- (0,3.5);
+\foreach \n/\t in {-1/{$-1$},0/{$0$},1/{$+1$},2/{$+2$},3/{$+3$}}{
+  \draw[hair line,cInk] (-0.08,\n) -- (0.08,\n);
+  \node[anchor=east] at (-0.12,\n) {\t};
+  \draw[hair line,cGrey!60] (0.1,\n) -- (13.4,\n);}
+\node[rotate=90,anchor=south,align=center] at (-0.55,1) {oxidation number of the functional-group carbon};
+% column heads
+\node[font=\small\bfseries,text=cInk] at (4.2,3.95) {aldehydes};
+\node[font=\small\bfseries,text=cInk] at (10.3,3.95) {ketones};
+% aldehyde column
+\node[rung] (a1) at (4.2,-1) {$\mathrm{RCH_2OH}$\\1° alcohol};
+\node[rung] (a2) at (4.2,1)  {$\mathrm{RCHO}$\\aldehyde};
+\node[rung,fill=cGrey!25] (a3) at (4.2,3) {$\mathrm{RCOOH}$; $\mathrm{RCOCl}$,\\$\mathrm{RCOOR'}$, $\mathrm{RCN}$};
+% oxidation from below (left)
+\draw[ox] (3.05,-0.7) -- (3.05,0.7);
+\node[anchor=east,align=right,text=cAcc] at (2.95,0) {PCC in $\mathrm{CH_2Cl_2}$;\\Cu, 573 K};
+\draw[over] (3.05,1.3) -- (3.05,2.7);
+\node[anchor=east,align=right,text=cSteel] at (2.95,2) {aqueous\\$\mathrm{Cr_2O_7^{2-}/H^+}$\\goes on};
+% reduction from above (right)
+\draw[red] (5.35,2.7) -- (5.35,1.3);
+\node[anchor=west,align=left,text=cPrim] at (5.45,2.05) {$\mathrm{RCOCl}$: $\mathrm{H_2}$, Pd--$\mathrm{BaSO_4}$\\$\mathrm{RCN}$: $\mathrm{SnCl_2}$, HCl\\$\mathrm{RCN}$, ester: DIBAL-H};
+\draw[over] (5.35,0.7) -- (5.35,-0.7);
+\node[anchor=west,align=left,text=cSteel] at (5.45,0) {unpoisoned Pd\\goes on to the alcohol};
+% ketone column
+\node[rung] (k1) at (10.3,0) {$\mathrm{R_2CHOH}$\\2° alcohol};
+\node[rung] (k2) at (10.3,2) {$\mathrm{R_2CO}$\\ketone};
+\draw[ox] (11.45,0.3) -- (11.45,1.7);
+\node[anchor=west,align=left,text=cAcc] at (11.55,1) {$\mathrm{Cr_2O_7^{2-}/H^+}$;\\Cu, 573 K};
+\draw[over] (10.3,2.3) -- (10.3,3.2);
+\draw[line width=1.1pt,cCrim] (10.15,2.6) -- (10.45,2.9) (10.15,2.9) -- (10.45,2.6);
+\node[anchor=west,align=left,text=cCrim] at (10.55,2.95) {stops: no C--H left\\on the carbonyl carbon};
+\end{tikzpicture}

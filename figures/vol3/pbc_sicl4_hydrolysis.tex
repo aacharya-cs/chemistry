@@ -1,0 +1,71 @@
+% fig:pbc-sicl4-hydrolysis: first step of the hydrolysis of SiCl4 (water lone pair attacks Si, five-coordinate intermediate, loss of HCl) against CCl4, where water finds no way in (sec:pbc-g14-halogens)
+\begin{tikzpicture}[
+  si/.style={font=\small\bfseries,text=cTeal,inner sep=1pt},
+  cc/.style={font=\small\bfseries,text=cInk,inner sep=1pt},
+  cl/.style={font=\small,text=cFor,inner sep=1pt},
+  ow/.style={font=\small,text=cPrim,inner sep=1pt},
+  bd/.style={line width=0.9pt,cInk},
+  bk/.style={line width=0.9pt,cInk,dash pattern=on 1.6pt off 1.2pt},
+  nb/.style={line width=1.2pt,cCrim},
+  lp/.style={circle,fill=cPrim,inner sep=0pt,minimum size=2.2pt},
+  go/.style={-bookhead,line width=1.0pt,cInk},
+  note/.style={font=\small,align=center,text=cSteel}]
+% ======================================================== row 1: SiCl4
+\node[font=\small\bfseries,text=cTeal,anchor=west] at (-1.6,1.75) {\(\mathrm{SiCl_4}\): hydrolysed};
+% SiCl4
+\node[si] (s1) at (0,0) {Si};
+\node[cl] (a1) at (0,1.05) {Cl}; \node[cl] (b1) at (-0.95,-0.55) {Cl};
+\node[cl] (c1) at (0.85,-0.6) {Cl}; \node[cl] (d1) at (-0.6,0.5) {Cl};
+\draw[bd] (s1) -- (a1); \draw[bd] (s1) -- (b1); \draw[bd] (s1) -- (c1); \draw[bk] (s1) -- (d1);
+% water
+\node[ow] (o1) at (2.2,0.0) {O};
+\node[font=\small] (h1) at (2.75,0.45) {H}; \node[font=\small] (h2) at (2.75,-0.45) {H};
+\draw[thin line] (o1) -- (h1); \draw[thin line] (o1) -- (h2);
+\node[lp] at (1.97,0.1) {}; \node[lp] at (1.97,-0.1) {};
+\node[lp] at (2.12,0.27) {}; \node[lp] at (2.28,0.27) {};
+\draw[curly] (1.92,0.04) to[out=160,in=25] ([yshift=1pt]s1.east);
+\node[note,anchor=north] at (1.0,-0.95) {lone pair of water\\into a vacant orbital of Si};
+% arrow
+\draw[go] (3.2,0) -- (4.0,0);
+% five-coordinate intermediate
+\begin{scope}[xshift=5.4cm]
+\node[si] (s2) at (0,0) {Si};
+\node[ow] (o2) at (0,1.2) {O};
+\node[font=\small] at (-0.45,1.55) {H}; \node[font=\small] at (0.45,1.55) {H};
+\draw[thin line] (-0.12,1.32) -- (-0.33,1.47); \draw[thin line] (0.12,1.32) -- (0.33,1.47);
+\node[font=\footnotesize,text=cPrim] at (0.36,1.15) {\(+\)};
+\node[cl] (a2) at (0,-1.15) {Cl};
+\node[cl] (b2) at (-1.0,0) {Cl}; \node[cl] (c2) at (0.75,-0.4) {Cl}; \node[cl] (d2) at (0.75,0.4) {Cl};
+\draw[nb] (s2) -- (o2); \draw[bd] (s2) -- (a2); \draw[bd] (s2) -- (b2); \draw[bd] (s2) -- (c2); \draw[bk] (s2) -- (d2);
+\node[note,anchor=north] at (0,-1.45) {five-coordinate\\intermediate};
+\end{scope}
+% arrow: lose HCl
+\draw[go] (6.75,0) -- node[above,font=\small] {\(-\,\mathrm{HCl}\)} (7.85,0);
+% Cl3Si-OH
+\begin{scope}[xshift=9.0cm]
+\node[si] (s3) at (0,0) {Si};
+\node[ow] (o3) at (0,1.05) {OH};
+\node[cl] (b3) at (-0.95,-0.55) {Cl}; \node[cl] (c3) at (0.85,-0.6) {Cl}; \node[cl] (d3) at (-0.6,0.5) {Cl};
+\draw[nb] (s3) -- (o3); \draw[bd] (s3) -- (b3); \draw[bd] (s3) -- (c3); \draw[bk] (s3) -- (d3);
+\end{scope}
+\draw[go] (10.0,0) -- (10.6,0);
+\node[font=\small,align=left,anchor=west] at (10.7,0) {three more times:\\\(\mathrm{Si(OH)_4 + 4HCl}\)};
+% ======================================================== row 2: CCl4
+\draw[guide] (-1.6,-2.55) -- (13.6,-2.55);
+\node[font=\small\bfseries,text=cInk,anchor=west] at (-1.6,-2.95) {\(\mathrm{CCl_4}\): no reaction};
+\begin{scope}[yshift=-4.4cm]
+\fill[cGrey!25] (0,0) circle[radius=0.98];
+\node[cc] (s4) at (0,0) {C};
+\node[cl] (a4) at (0,0.8) {Cl}; \node[cl] (b4) at (-0.72,-0.42) {Cl};
+\node[cl] (c4) at (0.66,-0.45) {Cl}; \node[cl] (d4) at (0.45,0.4) {Cl};
+\draw[bd] (s4) -- (a4); \draw[bd] (s4) -- (b4); \draw[bd] (s4) -- (c4); \draw[bk] (s4) -- (d4);
+\node[ow] (o5) at (2.2,0.0) {O};
+\node[font=\small] (h5) at (2.75,0.45) {H}; \node[font=\small] (h6) at (2.75,-0.45) {H};
+\draw[thin line] (o5) -- (h5); \draw[thin line] (o5) -- (h6);
+\node[lp] at (1.97,0.1) {}; \node[lp] at (1.97,-0.1) {};
+\node[lp] at (2.12,0.27) {}; \node[lp] at (2.28,0.27) {};
+\draw[-bookhead,line width=1.0pt,cGrey,dash pattern=on 3pt off 2pt] (1.9,0.0) to[out=200,in=-30] (1.05,-0.2);
+\draw[cCrim,line width=1.4pt] (1.3,-0.45) -- (1.7,-0.05) (1.3,-0.05) -- (1.7,-0.45);
+\node[font=\small,align=left,anchor=west,text=cInk] at (3.6,0.0) {C is small: four Cl atoms crowd it, leaving no room for a fifth group;\\the \(n = 2\) shell has only \(2s\) and \(2p\), all used: no vacant orbital\\to take the lone pair. The reaction would be downhill, but there is no\\path: \(\mathrm{CCl_4}\) is kinetically inert.};
+\end{scope}
+\end{tikzpicture}

@@ -14,8 +14,8 @@ can happen at all.
 The same facts are familiar as observations. Quicklime added to water hisses and the beaker becomes too hot to
 hold; natural gas burns with a hot flame; respiration releases the energy that keeps us warm. Such reactions
 are called \emph{exothermic}. Heating limestone, or letting sunlight fall on silver chloride, makes a reaction
-go only while energy is supplied; these are called \emph{endothermic}. Add the law of conservation of
-energy and the idea of work as force times distance, and what remains open is everything quantitative.
+go only while energy is supplied; these are called \emph{endothermic}. The conservation of energy and work
+as force times distance are familiar too. What these leave open is everything quantitative.
 \emph{How much} heat does a mole of methane give, and can we predict it without burning any? Why does the heat
 measured in a sealed steel vessel differ from the heat measured in an open beaker for the same reaction? And if
 exothermic reactions ``go downhill'', why does ammonium nitrate dissolve on its own while making the water
@@ -229,7 +229,7 @@ afterwards, there is no way to tell which route was used, so ``the amount of hea
 property of the water. Only the total energy that arrived, the change in internal energy, is fixed by the two
 states.
 
-The bank analogy of the last section makes the same point. A bank balance is a state function: it is a number in
+The bank analogy of Section~\ref{sec:thermo-system-surroundings-boundary} makes the same point. A bank balance is a state function: it is a number in
 the passbook today, and the change in it over a month is simply this month's balance minus last month's. The
 deposits are path functions: a rise of \(1000\) rupees might be one deposit of \(1000\), or a deposit of
 \(3000\) and a withdrawal of \(2000\). The balance cannot tell which. Heat and work are the deposits and
@@ -327,7 +327,15 @@ that the system keeps up with the bath. An adiabatic change is either well insul
 cup) or too fast for heat to follow: the air squeezed in one quick stroke of a bicycle pump has no time to lose
 heat to the barrel. A reaction in an open beaker is isobaric because the atmosphere above it keeps the same
 pressure whatever the reaction does. A reaction in a sealed steel vessel is isochoric because the walls do not
-move.
+move. Figure~\ref{fig:thermo-four-processes-pv} draws the four from one starting state of an ideal gas: each
+path keeps its own quantity fixed, and the isothermal and adiabatic expansions to the same volume end at
+different pressures because only the isothermal one is fed heat.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_four_processes_pv}
+\figcaption{fig:thermo-four-processes-pv}{The four named processes of an ideal gas, all starting from the same state. The isobar is horizontal and the isochore vertical (no volume change, so no expansion work). The adiabat falls more steeply than the isotherm: with $q = 0$ the gas pays for its work out of $U$ and cools, so it ends at a lower pressure ($\gamma = \tfrac53$ drawn).}
+\end{figure}
 
 \begin{misconception}
 ``Isothermal'' does not mean ``no heat flows''; it means the temperature stays constant, and usually heat
@@ -385,7 +393,7 @@ With the vocabulary in place, we meet the first great law. Its content sounds al
 conserved), yet applied with care it prices every fuel, sizes every engine, and fixes how much heat any
 reaction can possibly deliver. The art lies in the bookkeeping: what counts as the system's energy, and by
 which routes it can change. Elementary physics gives the raw material: work done by a force is the force times
-the distance moved in its direction, \(W = Fs\), measured in joules; a moving body has kinetic energy
+the distance moved in its direction, measured in joules; a moving body has kinetic energy
 \(\tfrac12mv^2\), a raised one potential energy \(mgh\); and energy can change form but is never created or
 destroyed. What it does not do is apply this to the energy stored \emph{inside} matter, or to heat, and
 that is the step taken here.
@@ -800,9 +808,9 @@ one new mathematical idea.
 \[
 w_\mathrm{rev} = -\int_{V_1}^{V_2}\frac{nRT}{V}\,\mathrm{d}V = -nRT\ln\frac{V_2}{V_1}.
 \]
-  Without integration, the area formula is taken on trust for now; the picture of strips under a
-  curve is the part to keep. (\(nRT\) is constant and comes outside; what remains is the area under \(1/V\),
-  which the toolkit gives as \(\ln(V_2/V_1)\).)
+  No technique of integration is needed: \(nRT\) is constant and comes outside, and what remains is the area
+  under the curve \(1/V\), which the toolkit gives as \(\ln(V_2/V_1)\). The picture of strips under a curve is
+  the part to keep.
 \item At constant \(T\), Boyle's law \(p_1V_1 = p_2V_2\) gives \(V_2/V_1 = p_1/p_2\), so equally
   \(w_\mathrm{rev} = -nRT\ln(p_1/p_2)\). For calculations, \(\ln x = 2.303\log x\).
 \end{enumerate}
@@ -1222,7 +1230,7 @@ reaction goes, which is a question for kinetics.
 \begin{figure}[htbp]
 \centering
 \tikzfig{thermo_enthalpy_profiles_exothermic}
-\figcaption{fig:thermo-enthalpy-profiles-exothermic}{Enthalpy level diagrams. In an exothermic reaction the products lie below the reactants and the difference leaves as heat ($\Delta H<0$); in an endothermic reaction they lie above and the difference must be supplied ($\Delta H>0$). The dashed hump is the barrier the reacting molecules must cross: it governs the rate, not $\Delta H$.}
+\figcaption{fig:thermo-enthalpy-profiles-exothermic}{Enthalpy level diagrams. In an exothermic reaction the products lie below the reactants and the difference leaves as heat ($\Delta_\mathrm{r}H<0$); in an endothermic reaction they lie above and the difference must be supplied ($\Delta_\mathrm{r}H>0$). The dashed hump is the barrier the reacting molecules must cross: it governs the rate, not $\Delta_\mathrm{r}H$.}
 \end{figure}
 
 \begin{misconception}
@@ -1504,8 +1512,7 @@ reversible isothermal expansion of Example~\ref{ex:thermo-rev-irr}.
 
 \textbf{Plan.} \(T_2 = T_1(V_1/V_2)^{\gamma-1}\), then \(w = nC_V(T_2 - T_1)\).
 
-\textbf{Solve.} \((V_1/V_2)^{2/3} = (\tfrac12)^{2/3}\). A power of \(\tfrac23\) means ``square, then take the cube
-root'': \((\tfrac12)^2 = 0.25\), and the cube root of \(0.25\) is \(0.630\) (check: \(0.630^3 = 0.250\)). So
+\textbf{Solve.} \((V_1/V_2)^{2/3} = (\tfrac12)^{2/3} = 0.630\), so
 \(T_2 = 298 \times 0.630 = 187.7\ \mathrm{K} \approx 188\ \mathrm{K}\), and
 \(w = (1.00)(1.5)(8.314)(187.7 - 298) = -1375\ \mathrm{J} \approx -1.38\ \mathrm{kJ}\).
 
@@ -1660,14 +1667,14 @@ rises to \(304.8\ \mathrm{K}\). Find the enthalpy of neutralisation. Take the so
 \(c = 4.18\ \mathrm{J\,g^{-1}\,K^{-1}}\), \(\Delta T = 304.8 - 298.0 = 6.8\ \mathrm{K}\); amounts
 \(n = (1.00\ \mathrm{mol\,L^{-1}})(0.0500\ \mathrm{L}) = 0.0500\ \mathrm{mol}\) of each.
 
-\textbf{What we want.} \(\Delta H\) per mole of water formed, \(\mathrm{H^+(aq) + OH^-(aq) \to H_2O(l)}\).
+\textbf{What we want.} \(\Delta_\mathrm{r}H\) per mole of water formed, \(\mathrm{H^+(aq) + OH^-(aq) \to H_2O(l)}\).
 
 \textbf{Plan.} Heat gained by the solution \(mc\Delta T\); reverse the sign for the reaction; divide by the moles
-of water formed. The cup is open, so the result is \(\Delta H\).
+of water formed. The cup is open, so the result is \(\Delta_\mathrm{r}H\).
 
 \textbf{Solve.} Heat gained by the solution: \(m\,c\,\Delta T = (100)(4.18)(6.8) = 2842\ \mathrm{J}\). Moles of
 water formed: \(0.0500\ \mathrm{mol}\) (each solution holds \(0.0500\ \mathrm{mol}\)). So
-\(\Delta H = -2842/0.0500 = -56.8\ \mathrm{kJ\,mol^{-1}}\), close to the accepted
+\(\Delta_\mathrm{r}H = -2842/0.0500 = -56.8\ \mathrm{kJ\,mol^{-1}}\), close to the accepted
 \(-57.1\ \mathrm{kJ\,mol^{-1}}\) (the small difference is heat taken up by the cup, neglected here, and lost to
 the air).
 
@@ -1733,11 +1740,9 @@ reaction without running it.
 \section{Thermochemistry}\label{sec:thermo-part-thermochemistry}
 
 Section~\ref{sec:thermo-exothermic-endothermic-processes} turned the words \emph{exothermic} and
-\emph{endothermic} into the sign of \(\Delta H\), and calorimetry has just measured its size. What remains is how one could predict \emph{how much} heat a reaction gives without doing the experiment. That is the
-question of this part.
-
-Calorimetry gives the enthalpy change of one reaction at a time. There are millions of reactions, and many
-cannot be run cleanly in a calorimeter. Because \(H\) is a state function, a short table of standard values is
+\emph{endothermic} into the sign of \(\Delta H\), and calorimetry has just measured its size, one reaction at a
+time. This part asks how the heat of a reaction can be \emph{predicted} without doing the experiment, which
+matters because there are millions of reactions and many cannot be run cleanly in a calorimeter. Because \(H\) is a state function, a short table of standard values is
 enough to work out the rest. This part sets up the conventions that make such tables possible: a fixed
 reference state, a way of writing equations with their heat, one number per compound (its enthalpy of
 formation), and a rougher but more revealing alternative built from bond enthalpies.
@@ -1999,8 +2004,8 @@ reaction rearranges which atoms are bonded to which, so its energy change should
 broken against the energy of the new bonds made. When formation data are not available, a reaction enthalpy
 can be estimated in exactly this way. \chref{ch:bonding} defined the \textbf{bond enthalpy}\index{bond enthalpy!reaction enthalpy from} as the enthalpy
 needed to break one mole of a given bond in the gas phase, and showed that a polyatomic molecule's bonds of one
-kind are described by a \textbf{mean bond enthalpy}\index{bond enthalpy!mean}, averaged over many compounds
-(Table~\ref{tab:thermo-bond-enthalpies}). In water, for example, the first O--H bond needs
+kind are described by a \textbf{mean bond enthalpy}\index{bond enthalpy!mean}, averaged over many compounds;
+its Table~\ref{tab:bond-lengths-enthalpies} lists the values used below. In water, for example, the first O--H bond needs
 \(502\ \mathrm{kJ\,mol^{-1}}\) and the second \(427\); the table gives their mean, \(464.5\).
 
 Think of a gas-phase reaction as two steps: break every bond in the reactants, making separate atoms (costing
@@ -2030,22 +2035,9 @@ reverses the sign, and so reverses the order of subtraction.
 \figcaption{fig:thermo-bond-ladder-hcl}{A bond-enthalpy ladder for $\mathrm{H_2(g)+Cl_2(g)\to 2HCl(g)}$, drawn to scale. Breaking the Cl--Cl and H--H bonds climbs 678\,kJ to separate atoms (blue); forming two H--Cl bonds falls 862\,kJ (red). The net change (orange) is $-184$\,kJ: the reaction is exothermic because the two bonds made are stronger, in total, than the two broken.}
 \end{figure}
 
-\begin{tablebox}{Mean bond enthalpies at 298 K}
-\centering
-\begin{tabular}{@{}lr@{\qquad}lr@{\qquad}lr@{}}
-Bond & \(\mathrm{kJ\,mol^{-1}}\) & Bond & \(\mathrm{kJ\,mol^{-1}}\) & Bond & \(\mathrm{kJ\,mol^{-1}}\)\\
-\hline
-H--H & \(436\) & C--C & \(348\) & O--H & \(464.5\)\\
-C--H & \(414\) & C\(=\)C & \(614\) & O\(=\)O & \(498\)\\
-N--H & \(391\) & C\(\equiv\)C & \(839\) & C\(=\)O (in \(\mathrm{CO_2}\)) & \(799\)\\
-N\(\equiv\)N & \(946\) & Cl--Cl & \(242\) & H--Cl & \(431\)\\
-\end{tabular}
-\label{tab:thermo-bond-enthalpies}
-\end{tablebox}
-
 \begin{exbox}{Hydrogen chloride from bond enthalpies}\label{ex:thermo-bond-hcl}
 \textbf{Question.} Estimate \(\Delta_\mathrm{r}H^\circ\) for \(\mathrm{H_2(g) + Cl_2(g) \to 2HCl(g)}\) from
-Table~\ref{tab:thermo-bond-enthalpies}, and compare with the value from Table~\ref{tab:thermo-formation}.
+Table~\ref{tab:bond-lengths-enthalpies}, and compare with the value from Table~\ref{tab:thermo-formation}.
 
 \textbf{What we know.} H--H \(436\), Cl--Cl \(242\), H--Cl \(431\ \mathrm{kJ\,mol^{-1}}\);
 \(\Delta_\mathrm{f}H^\circ(\mathrm{HCl, g}) = -92.3\ \mathrm{kJ\,mol^{-1}}\).
@@ -2065,7 +2057,7 @@ the climb and the fall.
 
 \begin{exbox}{The enthalpy of hydrogenation of ethene from bond enthalpies}\label{ex:thermo-bond-ethene}
 \textbf{Question.} Estimate \(\Delta_\mathrm{r}H^\circ\) for
-\(\mathrm{CH_2{=}CH_2(g) + H_2(g) \to CH_3{-}CH_3(g)}\) from Table~\ref{tab:thermo-bond-enthalpies}.
+\(\mathrm{CH_2{=}CH_2(g) + H_2(g) \to CH_3{-}CH_3(g)}\) from Table~\ref{tab:bond-lengths-enthalpies}.
 
 \textbf{What we know.} Ethene has one C\(=\)C and four C--H bonds; ethane has one C--C and six C--H bonds.
 
@@ -2077,7 +2069,8 @@ C--H, \(348 + 2(414) = 1176\ \mathrm{kJ}\). So \(\Delta_\mathrm{r}H^\circ \appro
 
 \textbf{Check.} The measured value is \(-137\ \mathrm{kJ\,mol^{-1}}\): good agreement for an estimate built from
 averages. The reaction is exothermic because a C\(=\)C double bond is weaker than two single bonds (its \(\pi\)
-part is weak), so trading it for a C--C and a C--H pays.
+part is weak), so trading it for a C--C and a C--H pays. Volume~II uses measured enthalpies of hydrogenation of
+this kind to find the resonance energy of benzene (\chref{ch:electronic}).
 \end{exbox}
 
 The method is an estimate, for three reasons: mean bond enthalpies are averages, and a C--H bond in one molecule
@@ -2187,11 +2180,18 @@ solvent) and \textbf{of hydration}\index{hydration enthalpy} \(\Delta_\mathrm{hy
 Dissolving an ionic solid can be pictured as breaking up
 the lattice and then hydrating the ions, so \(\Delta_\mathrm{sol}H = \Delta_\mathrm{lattice}H +
 \Delta_\mathrm{hyd}H\): a contest between an endothermic and an exothermic step. For NaCl the two nearly cancel
-(\(+788\) and \(-784\)), and \(\Delta_\mathrm{sol}H\) is only \(+4\ \mathrm{kJ\,mol^{-1}}\). Small, highly charged
+(\(+788\) and \(-784\)), and \(\Delta_\mathrm{sol}H\) is only \(+4\ \mathrm{kJ\,mol^{-1}}\)
+(Figure~\ref{fig:thermo-nacl-dissolution-cycle}). Small, highly charged
 ions attract water strongly and have very negative hydration enthalpies; when hydration wins clearly, the
 solution warms (anhydrous calcium chloride), and when the lattice wins, it cools (ammonium nitrate in a cold
 pack). The same contest decides the solubility trends of the group 1 and 2 salts (\chref{ch:sblock},
 Section~\ref{sec:sblk-contest}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_nacl_dissolution_cycle}
+\figcaption{fig:thermo-nacl-dissolution-cycle}{Dissolving sodium chloride as two steps, drawn to scale. Breaking up the lattice climbs $788$\,kJ\,mol$^{-1}$ (blue); hydrating the gaseous ions falls $784$\,kJ\,mol$^{-1}$ (red). Two large and nearly equal terms leave a tiny net $\Delta_\mathrm{sol}H = +4$\,kJ\,mol$^{-1}$ (orange), so a small change in either one can make dissolving warm or cool.}
+\end{figure}
 
 \subsubsection{Neutralisation}\label{sec:thermo-family-neutralisation}
 \textbf{Neutralisation}\index{enthalpy!of neutralisation}\index{enthalpy of neutralisation} \(\Delta_\mathrm{neut}H\): one mole of water formed from an acid and a base in dilute
@@ -2221,8 +2221,8 @@ every temperature? No: because \(H\) is a state function, the value at another t
 \begin{enumerate}
 \tightlist
 \item We want \(\Delta_\mathrm{r}H(T_2)\), the reaction run at \(T_2\). Instead, take a detour with the same start
-  and end: cool the reactants from \(T_2\) to \(T_1\), react at \(T_1\), and warm the products from \(T_1\) back
-  to \(T_2\).
+  and end (Figure~\ref{fig:thermo-kirchhoff-cycle}): cool the reactants from \(T_2\) to \(T_1\), react at \(T_1\),
+  and warm the products from \(T_1\) back to \(T_2\).
 \item Cooling the reactants: heat \(= \sum C_p(\text{reactants})\,(T_1 - T_2)\), using \(q_p = C_p\,\Delta T\) for
   each substance (with its coefficient).
 \item Reacting at \(T_1\): \(\Delta_\mathrm{r}H(T_1)\), from the table.
@@ -2238,6 +2238,12 @@ every temperature? No: because \(H\) is a state function, the value at another t
 \Delta_\mathrm{r}H(T_2) = \Delta_\mathrm{r}H(T_1) + \Delta C_p\,(T_2 - T_1)
 \]
 \end{keybox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_kirchhoff_cycle}
+\figcaption{fig:thermo-kirchhoff-cycle}{The cycle behind Kirchhoff's equation. The wanted reaction enthalpy at $T_2$ (top) equals the detour: cool the reactants to $T_1$, react there (tabulated value), warm the products back. The two heating terms differ only through the heat capacities, so their sum is $\Delta C_p\,(T_2 - T_1)$.}
+\end{figure}
 
 \inwords{If the products soak up more heat\index{Kirchhoff's equation} per kelvin than the reactants (\(\Delta C_p > 0\)), warming the
 reaction makes \(\Delta_\mathrm{r}H\) more positive; if they soak up less, more negative. The size of the change is
@@ -2272,7 +2278,7 @@ and \(T_2\), unless the phase change is added as a step of its own.
 \item Why is \(\Delta_\mathrm{f}H^\circ\) of \(\mathrm{O_2(g)}\) zero but that of \(\mathrm{O_3(g)}\) not? (Only the
   reference state, the most stable form, is the zero; ozone lies above it.)
 \item Using bond enthalpies, is \(\mathrm{H_2(g) + Cl_2(g) \to 2HCl(g)}\) exothermic? (Yes: \(678\) broken,
-  \(862\) formed, \(\Delta H \approx -184\ \mathrm{kJ\,mol^{-1}}\).)
+  \(862\) formed, \(\Delta_\mathrm{r}H \approx -184\ \mathrm{kJ\,mol^{-1}}\).)
 \item Why is the enthalpy of neutralisation the same for HCl with NaOH as for \(\mathrm{HNO_3}\) with KOH? (Both
   are the single reaction \(\mathrm{H^+(aq) + OH^-(aq) \to H_2O(l)}\); the other ions are spectators.)
 \end{enumerate}
@@ -2332,8 +2338,8 @@ other.
 \begin{enumerate}
 \tightlist
 \item Write the target equation with state symbols.
-\item From the given equations, pick the one that contains each substance of the target that appears in only one
-  given equation, and arrange it so that substance is on the correct side with the correct coefficient.
+\item For each substance of the target that appears in only one of the given equations, take that equation and
+  arrange it so that the substance is on the correct side with the correct coefficient.
 \item Reversing an equation changes the sign of its \(\Delta H\); multiplying an equation by a factor multiplies
   its \(\Delta H\) by the same factor.
 \item Add the arranged equations; substances appearing on both sides cancel. Check that the sum is the target, then
@@ -3094,7 +3100,7 @@ Melting absorbs heat (\(\Delta H > 0\)) and frees the molecules (\(\Delta S > 0\
 the crossover, \(273\ \mathrm{K}\).
 
 \textbf{Check.} Hydrogen peroxide does decompose on standing, ozone does revert to oxygen, and ice melts only
-above \(0\,^\circ\mathrm{C}\).
+above \(273\ \mathrm{K}\) (\(0\,^\circ\mathrm{C}\)).
 \end{exbox}
 
 \begin{exbox}{Is ammonia synthesis spontaneous at 298 K?}\label{ex:thermo-ammonia-dg}
@@ -3140,7 +3146,7 @@ Rows 3 and 4 switch sign at some temperature. Finding that temperature is the mo
 For the two temperature-dependent cases, the reaction switches between spontaneous and non-spontaneous at the
 temperature where \(\Delta G = 0\). Taking \(\Delta H\) and \(\Delta S\) as roughly independent of temperature
 (Section~\ref{sec:thermo-kirchhoff} showed that \(\Delta H\) changes slowly; \(\Delta S\) does too), setting
-\(\Delta H - T\Delta S = 0\) gives \(T\Delta S = \Delta H\), and dividing both sides by \(\Delta S\),
+\(\Delta H - T\Delta S = 0\) gives
 
 \begin{keybox}{Crossover temperature}
 \[
@@ -3149,13 +3155,12 @@ T_\mathrm{c} = \frac{\Delta H}{\Delta S} \qquad (\Delta H \text{ and } \Delta S 
 \end{keybox}
 
 \inwords{The crossover is the temperature\index{crossover temperature} at which the enthalpy term and the entropy term are exactly equal, so
-neither wins. Divide \(\Delta H\) (in joules) by \(\Delta S\) (in joules per kelvin) gives kelvins.}
+neither wins. Dividing \(\Delta H\) (in joules) by \(\Delta S\) (in joules per kelvin) gives kelvins.}
 
 If \(\Delta H\) and \(\Delta S\) have opposite signs, \(\Delta H/\Delta S\) is negative, and there is no crossover:
 those are rows 1 and 2, whose sign never changes. On a graph of \(\Delta G\) against \(T\) each reaction is a
 straight line with intercept \(\Delta H\) and slope \(-\Delta S\); the crossover is where the line cuts the axis
-(Figure~\ref{fig:thermo-gibbs-energy-versus}). This is the straight line \(y = c + mx\) of coordinate geometry,
-with \(y = \Delta G\), \(x = T\), intercept \(c = \Delta H\) and slope \(m = -\Delta S\).
+(Figure~\ref{fig:thermo-gibbs-energy-versus}).
 
 \begin{figure}[htbp]
 \centering
@@ -3172,7 +3177,7 @@ and \(\Delta_\mathrm{r}S^\circ = +161\ \mathrm{J\,K^{-1}\,mol^{-1}}\). Is the de
 +178.3\) and \(\Delta_\mathrm{r}S^\circ = +160.6\) (Example~\ref{ex:thermo-reaction-entropy}). Row 4: endothermic,
 entropy rising.
 
-\textbf{Plan.} \(\Delta G\) at \(298\ \mathrm{K}\) with both terms in kJ; then \(T_\mathrm{c} = \Delta H/\Delta S\)
+\textbf{Plan.} \(\Delta_\mathrm{r}G^\circ\) at \(298\ \mathrm{K}\) with both terms in kJ; then \(T_\mathrm{c} = \Delta_\mathrm{r}H^\circ/\Delta_\mathrm{r}S^\circ\)
 with both in J.
 
 \textbf{Solve.} At \(298\ \mathrm{K}\): \(\Delta_\mathrm{r}G^\circ = 178 - 298(0.161) = +130\ \mathrm{kJ\,mol^{-1}}\);
@@ -3183,7 +3188,7 @@ T_\mathrm{c} = \frac{178\,000\ \mathrm{J\,mol^{-1}}}{161\ \mathrm{J\,K^{-1}\,mol
 Above it, the entropy gained by releasing \(\mathrm{CO_2}\) gas outweighs the enthalpy cost, which is why lime kilns
 run red-hot.
 
-\textbf{Check.} At \(1200\ \mathrm{K}\), \(\Delta G = 178 - 1200(0.161) = -15\ \mathrm{kJ\,mol^{-1}}\): negative, as
+\textbf{Check.} At \(1200\ \mathrm{K}\), \(\Delta_\mathrm{r}G^\circ = 178 - 1200(0.161) = -15\ \mathrm{kJ\,mol^{-1}}\): negative, as
 it should be above the crossover. The measured temperature at which the \(\mathrm{CO_2}\) pressure over limestone
 reaches 1 bar is about \(1170\ \mathrm{K}\). The estimate falls short because it uses \(\Delta_\mathrm{r}H^\circ\) and
 \(\Delta_\mathrm{r}S^\circ\) measured at \(298\ \mathrm{K}\) as if they did not change with temperature; both do
@@ -3381,7 +3386,7 @@ mechanisms are the business of chemical kinetics (\chref{ch:kinetics}).
 
 \begin{remarkbox}{Review questions}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item A reaction has \(\Delta H = +40\ \mathrm{kJ\,mol^{-1}}\) and \(\Delta S = +100\ \mathrm{J\,K^{-1}\,mol^{-1}}\).
+\item A reaction has \(\Delta_\mathrm{r}H = +40\ \mathrm{kJ\,mol^{-1}}\) and \(\Delta_\mathrm{r}S = +100\ \mathrm{J\,K^{-1}\,mol^{-1}}\).
   Above what temperature is it spontaneous? (\(T_\mathrm{c} = 40\,000/100 = 400\ \mathrm{K}\).)
 \item Can a reaction with \(\Delta H > 0\) and \(\Delta S < 0\) be made spontaneous by heating? (No: both terms of
   \(\Delta G\) are positive at every temperature; it needs a supply of work, as ozone does.)
@@ -3743,18 +3748,18 @@ any solid element.
 \trap Using ``products minus reactants'' here (that rule is for formation enthalpies), and forgetting that a solid
 element such as carbon must first be atomised.
 
-\prob{NEET}\label{prob:thermo-14-1} Estimate \(\Delta H\) for \(\mathrm{H_2(g) + Cl_2(g) \to 2HCl(g)}\) given
+\prob{NEET}\label{prob:thermo-14-1} Estimate \(\Delta_\mathrm{r}H\) for \(\mathrm{H_2(g) + Cl_2(g) \to 2HCl(g)}\) given
 \(\mathrm{H{-}H} = 436\), \(\mathrm{Cl{-}Cl} = 242\), \(\mathrm{H{-}Cl} = 431\ \mathrm{kJ\,mol^{-1}}\). \sol
 \((436 + 242) - 2(431) = 678 - 862 = -184\ \mathrm{kJ\,mol^{-1}}\).
 
 \prob{JEE Main}\label{prob:thermo-14-2} Find the C--H bond enthalpy given \(\Delta_\mathrm{f}H(\mathrm{CH_4}) = -75\),
 \(\Delta_\mathrm{sub}H(\mathrm{C}) = 715\) and \(\mathrm{H{-}H} = 436\ \mathrm{kJ\,mol^{-1}}\). \sol
-\(\mathrm{C(s) + 2H_2(g) \to CH_4(g)}\): \(-75 = [715 + 2(436)] - 4E_\mathrm{C{-}H}\), so \(4E = 1662\) and
-\(E_\mathrm{C{-}H} = 415.5\ \mathrm{kJ\,mol^{-1}}\).
+\(\mathrm{C(s) + 2H_2(g) \to CH_4(g)}\): \(-75 = [715 + 2(436)] - 4\Delta_\mathrm{bond}H(\mathrm{C{-}H})\), so
+\(4\Delta_\mathrm{bond}H(\mathrm{C{-}H}) = 1662\) and \(\Delta_\mathrm{bond}H(\mathrm{C{-}H}) = 415.5\ \mathrm{kJ\,mol^{-1}}\).
 
-\prob{JEE Main}\label{prob:thermo-14-3} For \(\mathrm{A_2 + B_2 \to 2AB}\), \(\Delta H = -100\ \mathrm{kJ\,mol^{-1}}\), and the
+\prob{JEE Main}\label{prob:thermo-14-3} For \(\mathrm{A_2 + B_2 \to 2AB}\), \(\Delta_\mathrm{r}H = -100\ \mathrm{kJ\,mol^{-1}}\), and the
 bond enthalpies are in the ratio \(\mathrm{A_2 : B_2 : AB} = 1 : 0.5 : 1\). Find the bond enthalpy of \(\mathrm{A_2}\). \sol
-Let it be \(x\): \(\Delta H = (x + 0.5x) - 2x = -0.5x = -100\), so \(x = 200\ \mathrm{kJ\,mol^{-1}}\).
+Let it be \(x\): \(\Delta_\mathrm{r}H = (x + 0.5x) - 2x = -0.5x = -100\), so \(x = 200\ \mathrm{kJ\,mol^{-1}}\).
 \end{archetype}
 
 \begin{archetype}{Bond enthalpy and resonance energy}\label{arch:thermo-15}
@@ -3769,9 +3774,9 @@ delocalisation (\chref{ch:bonding}).
 particular molecule.
 
 \prob{JEE Main}\label{prob:thermo-15-2} Estimate \(\Delta H\) for \(\mathrm{CH_4(g) + 2O_2(g) \to CO_2(g) + 2H_2O(g)}\) from
-the bond enthalpies of Table~\ref{tab:thermo-bond-enthalpies}. \sol Broken: \(4(414) + 2(498) = 2652\); formed:
-\(2(799) + 4(464.5) = 3456\); \(\Delta H \approx 2652 - 3456 = -804\ \mathrm{kJ\,mol^{-1}}\) (measured, with water vapour:
-\(-802\)).
+the bond enthalpies of Table~\ref{tab:bond-lengths-enthalpies}. \sol Broken: \(4(414) + 2(498) = 2652\); formed:
+\(2(799) + 4(464.5) = 3456\); \(\Delta_\mathrm{r}H \approx 2652 - 3456 = -804\ \mathrm{kJ\,mol^{-1}}\) (from formation enthalpies, with water
+vapour: \(-802\)).
 
 \prob{JEE Advanced}\label{prob:thermo-15-3} The hydrogenation of cyclohexene releases \(120\ \mathrm{kJ\,mol^{-1}}\) but
 that of benzene only \(208\ \mathrm{kJ\,mol^{-1}}\). Find the resonance energy of benzene. \sol Expected for three
@@ -3823,7 +3828,7 @@ the \emph{opposite} sign to \(\Delta H_\mathrm{sys}\).
 at \(273\ \mathrm{K}\). \sol \(\Delta S = 6000/273 = 22.0\ \mathrm{J\,K^{-1}\,mol^{-1}}\).
 
 \prob{JEE Main}\label{prob:thermo-17-2} Find the entropy change of \(2\ \mathrm{mol}\) of an ideal gas expanding
-isothermally and reversibly from \(10\ \mathrm{dm^3}\) to \(100\ \mathrm{dm^3}\) at \(27\,^\circ\mathrm{C}\). \sol
+isothermally and reversibly from \(10\ \mathrm{L}\) to \(100\ \mathrm{L}\) at \(300\ \mathrm{K}\). \sol
 \(\Delta S = nR\ln(V_2/V_1) = 2(8.314)\ln 10 = 38.3\ \mathrm{J\,K^{-1}}\). (The temperature is not needed.)
 
 \prob{JEE Main}\label{prob:thermo-17-3} An exothermic reaction releases \(300\ \mathrm{kJ}\) to surroundings at

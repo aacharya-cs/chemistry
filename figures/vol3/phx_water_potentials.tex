@@ -1,0 +1,32 @@
+% fig:phx-water-potentials: E°(X2/X-) of the halogens (F 2.87, Cl 1.36, Br 1.09, I 0.54 V) against E°(O2/H2O) = 1.23 V; above the line X2 can oxidise water, below it O2 can oxidise X-; cached by \tikzfig
+\begin{tikzpicture}[y=2.0cm]
+% regions either side of the water line
+\fill[cCrim!8] (0,1.23) rectangle (6.3,3.1);
+\fill[cTeal!10] (0,0) rectangle (6.3,1.23);
+% axis
+\draw[thin line, -bookhead] (0,0) -- (0,3.25) node[above, font=\footnotesize] {$E^\circ$ / V};
+\foreach \val in {0,0.5,1.0,1.5,2.0,2.5,3.0}
+  \draw[thin line] (0,\val) -- (-0.08,\val) node[left, font=\footnotesize] {\val};
+% the water couple
+\draw[cTeal, line width=1.1pt, dash pattern=on 5pt off 2.5pt] (0,1.23) -- (6.3,1.23);
+\node[cTeal, font=\footnotesize, anchor=west, align=left] at (6.4,1.23) {$\mathrm{O_2 + 4H^+ + 4e^- \to 2H_2O}$\\$+1.23$ V};
+% halogen rungs
+\foreach \e/\c in {2.87/cAmber, 1.36/cFor, 1.09/cCrim, 0.54/cPlum}
+  \draw[\c, line width=2.4pt] (0.95,\e) -- (2.0,\e);
+\node[font=\footnotesize, anchor=east, text=cAmber!70!black] at (0.88,2.87) {$\mathrm{F_2}$};
+\node[font=\footnotesize, anchor=east, text=cFor] at (0.88,1.40) {$\mathrm{Cl_2}$};
+\node[font=\footnotesize, anchor=east, text=cCrim] at (0.88,1.05) {$\mathrm{Br_2}$};
+\node[font=\footnotesize, anchor=east, text=cPlum] at (0.88,0.54) {$\mathrm{I_2}$};
+% values and verdicts, with leaders to spread the close rungs
+\node[font=\footnotesize, anchor=west, align=left] (F) at (2.3,2.87) {$+2.87$: oxidises water\\vigorously, giving $\mathrm{O_2}$};
+\draw[leader, cAmber!70!black] (2.0,2.87) -- (F.west);
+\node[font=\footnotesize, anchor=west, align=left] (Cl) at (2.3,1.80) {$+1.36$: $0.13$ V above water,\\$\mathrm{O_2}$ only slowly; $\mathrm{Cl_2 + H_2O}$\\$\rightleftharpoons$ HCl + HOCl instead};
+\draw[leader, cFor] (2.0,1.36) -- (Cl.west);
+\node[font=\footnotesize, anchor=west, align=left] (Br) at (2.3,0.88) {$+1.09$: just below;\\$\mathrm{Br_2 + H_2O \rightleftharpoons}$ HBr + HOBr};
+\draw[leader, cCrim] (2.0,1.09) -- (Br.west);
+\node[font=\footnotesize, anchor=west, align=left] (I) at (2.3,0.32) {$+0.54$: $\mathrm{O_2}$ oxidises $\mathrm{I^-}$ to $\mathrm{I_2}$\\(acidified KI browns in air)};
+\draw[leader, cPlum] (2.0,0.54) -- (I.west);
+% region labels
+\node[font=\footnotesize, text=cCrim, anchor=north west, align=left] at (6.4,3.1) {above the line:\\$\mathrm{X_2}$ can oxidise\\water to $\mathrm{O_2}$};
+\node[font=\footnotesize, text=cTeal, anchor=south west, align=left] at (6.4,0.0) {below the line:\\$\mathrm{O_2}$ can oxidise\\$\mathrm{X^-}$ to $\mathrm{X_2}$};
+\end{tikzpicture}

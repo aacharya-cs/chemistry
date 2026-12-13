@@ -1,0 +1,36 @@
+% fig:gas-bp-molar-mass: boiling point against molar mass for the 13 substances of tab:gas-imf-boiling-points, coloured by the strongest force present; band at M = 44-46; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot,width=11.5cm,height=7.4cm,xmin=0,xmax=275,ymin=0,ymax=500,
+  xlabel={molar mass $M$ / $\mathrm{g\,mol^{-1}}$},ylabel={boiling point / K},
+  xtick={0,50,100,150,200,250},ytick={0,100,200,300,400,500},
+  every axis plot/.append style={thin line},
+  legend style={draw=none,fill=none,font=\small,at={(0.58,0.30)},anchor=north west,cells={anchor=west}},
+  legend cell align=left]
+% band of nearly equal molar mass
+\fill[cAmber!22] (axis cs:41,0) rectangle (axis cs:49,390);
+\node[font=\footnotesize,text=cAcc!80!cInk,anchor=south,align=center] at (axis cs:45,392){$M = 44$--$46$};
+% data
+\addplot[only marks,mark=*,mark size=2.4pt,cPrim] coordinates {(4.0,4) (39.9,87) (131.3,165) (16.0,112) (44.1,231) (253.8,457)};
+\addlegendentry{dispersion only}
+\addplot[only marks,mark=square*,mark size=2.3pt,cAcc] coordinates {(36.5,188) (46.1,248) (44.1,293)};
+\addlegendentry{dispersion and dipole--dipole}
+\addplot[only marks,mark=triangle*,mark size=3.0pt,cCrim] coordinates {(17.0,240) (20.0,293) (18.0,373) (46.1,351)};
+\addlegendentry{dispersion and hydrogen bonding}
+% labels: dispersion only
+\node[font=\small,text=cPrim,anchor=west] at (axis cs:7,14){He};
+\node[font=\small,text=cPrim,anchor=west] at (axis cs:42,82){Ar};
+\node[font=\small,text=cPrim,anchor=south] at (axis cs:131.3,170){Xe};
+\node[font=\small,text=cPrim,anchor=west] at (axis cs:18,108){$\mathrm{CH_4}$};
+\draw[leader,cPrim] (axis cs:46,229)--(axis cs:57,212); \node[font=\small,text=cPrim,anchor=west] at (axis cs:57,212){propane};
+\node[font=\small,text=cPrim,anchor=east] at (axis cs:251,457){$\mathrm{I_2}$};
+% dipole
+\node[font=\small,text=cAcc,anchor=north] at (axis cs:34,180){HCl};
+\draw[leader,cAcc] (axis cs:48.5,249)--(axis cs:57,256); \node[font=\small,text=cAcc,anchor=west] at (axis cs:57,256){methoxymethane};
+\draw[leader,cAcc] (axis cs:46.5,294)--(axis cs:57,300); \node[font=\small,text=cAcc,anchor=west] at (axis cs:57,300){ethanal};
+% hydrogen bonding
+\node[font=\small,text=cCrim,anchor=north] at (axis cs:17,230){$\mathrm{NH_3}$};
+\node[font=\small,text=cCrim,anchor=west] at (axis cs:23,293){HF};
+\node[font=\small,text=cCrim,anchor=west] at (axis cs:21,373){$\mathrm{H_2O}$};
+\node[font=\small,text=cCrim,anchor=west] at (axis cs:57,351){ethanol};
+\end{axis}
+\end{tikzpicture}

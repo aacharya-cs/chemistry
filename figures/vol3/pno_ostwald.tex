@@ -1,0 +1,39 @@
+% fig:pno-ostwald: flow sheet of the Ostwald process, with the oxidation number of nitrogen at each stage and the NO recycle (sec:pno-nitric-acid)
+\begin{tikzpicture}[
+  unit/.style={bx,draw=cInk,fill=cSteel!8,text width=3.35cm,minimum height=2.0cm,font=\small},
+  flow/.style={-bookhead,line width=1.1pt,cInk},
+  feed/.style={-bookhead,line width=0.9pt,cSteel},
+  ox/.style={rounded corners=2pt,font=\small\bfseries,inner sep=3pt,minimum width=1.0cm,text=white},
+  sp/.style={font=\small}]
+% units
+\node[unit] (conv) at (0,0) {\textbf{converter}\\Pt/Rh gauze, red-hot\\(about 1100 K)\\[1pt]\(\mathrm{4NH_3 + 5O_2}\)\\\(\to \mathrm{4NO + 6H_2O}\)};
+\node[unit] (oxid) at (4.5,0) {\textbf{oxidation}\\(cooled, more air)\\[1pt]\(\mathrm{2NO + O_2}\)\\\(\rightleftharpoons \mathrm{2NO_2}\)};
+\node[unit] (abs) at (9.0,0) {\textbf{absorption tower}\\(water trickles down)\\[1pt]\(\mathrm{3NO_2 + H_2O}\)\\\(\to \mathrm{2HNO_3 + NO}\)};
+% feeds
+\node[sp,anchor=south,align=center,text=cPrim] (nh3) at (-0.9,1.55) {\(\mathrm{NH_3}\)};
+\node[sp,anchor=south,align=center,text=cSteel] (air1) at (0.9,1.55) {air};
+\draw[feed,cPrim] (nh3.south) -- ([xshift=-0.9cm]conv.north);
+\draw[feed] (air1.south) -- ([xshift=0.9cm]conv.north);
+\node[sp,anchor=south,text=cSteel] (air2) at (3.7,1.55) {air};
+\draw[feed] (air2.south) -- ([xshift=-0.8cm]oxid.north);
+\node[sp,anchor=south,text=cSteel] (wat) at (9.9,1.55) {water};
+\draw[feed] (wat.south) -- ([xshift=0.9cm]abs.north);
+% main flow
+\draw[flow,cTeal] (conv.east) -- node[above,sp,text=cTeal] {NO} (oxid.west);
+\draw[flow,cAcc] (oxid.east) -- node[above,sp,text=cAcc] {\(\mathrm{NO_2}\)} (abs.west);
+% NO recycle
+\draw[flow,cTeal,dash pattern=on 4pt off 2pt] ([xshift=-0.4cm]abs.north) -- ++(0,0.95) -| node[pos=0.25,above,sp,text=cTeal] {NO recycled} ([xshift=0.2cm]oxid.north);
+% product
+\draw[flow,cCrim] (abs.east) -- ++(0.6,0) node[right,sp,text=cCrim,align=left] {68\%\\\(\mathrm{HNO_3}\)};
+\node[font=\footnotesize,text=cSteel,align=left,anchor=north west] at (11.0,-0.55) {distil with\\conc.\ \(\mathrm{H_2SO_4}\)\\for 98\%};
+% oxidation-number ladder
+\node[sp,anchor=west,text=cSteel] at (-1.7,-1.85) {oxidation number of nitrogen along the line:};
+\node[ox,fill=cPrim] (o1) at (-1.15,-2.45) {\(-3\)};
+\node[ox,fill=cTeal] (o2) at (2.25,-2.45) {\(+2\)};
+\node[ox,fill=cAcc] (o3) at (6.75,-2.45) {\(+4\)};
+\draw[-smallhead,thin line,cGrey] (o1) -- node[below,font=\footnotesize,text=cSteel] {lose 5 \(e^-\)} (o2);
+\draw[-smallhead,thin line,cGrey] (o2) -- node[below,font=\footnotesize,text=cSteel] {lose 2 \(e^-\)} (o3);
+\node[ox,fill=cCrim] (o4) at (11.75,-2.45) {\(+5\)};
+\draw[-smallhead,thin line,cGrey] (o3) -- (o4);
+\node[font=\footnotesize,text=cSteel,anchor=north,align=center] at (9.25,-2.65) {\(\tfrac23\) to \(+5\), \(\tfrac13\) back to \(+2\)};
+\end{tikzpicture}

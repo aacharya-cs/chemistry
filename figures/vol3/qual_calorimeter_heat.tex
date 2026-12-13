@@ -1,0 +1,33 @@
+% fig:qual-calorimeter-heat: Example ex:qual-calorimeter: temperatures (left) and heat balance (right), 2174 J lost = 2006 J + 167 J gained; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+% ---- temperature scale (0.22 cm per K, 290 K at y = 0)
+\def\t{0.22}
+\draw[thin line,cInk,-bookhead] (0,0) -- (0,25.5*\t) node[above]{$T$/K};
+\foreach \v in {290,295,300,305,310,315}{
+  \draw[thin line,cInk] (-0.08,{(\v-290)*\t}) -- (0.08,{(\v-290)*\t});
+  \node[anchor=east,font=\footnotesize] at (-0.1,{(\v-290)*\t}) {\v};}
+% hot water cools
+\fill[cCrim] (0.9,23*\t) circle (2.2pt);
+\node[anchor=west,text=cCrim,font=\footnotesize] at (1.0,23*\t) {hot water, 313.0};
+\draw[-smallhead,thick,cCrim] (0.9,23*\t-0.08) -- (0.9,12.6*\t+0.1);
+% cold water and vessel warm
+\fill[cPrim] (0.9,3*\t) circle (2.2pt);
+\node[anchor=west,text=cPrim,font=\footnotesize,align=left] at (1.0,3*\t) {cold water and\\calorimeter, 293.0};
+\draw[-smallhead,thick,cPrim] (0.9,3*\t+0.08) -- (0.9,12.6*\t-0.1);
+% final and mean
+\draw[line width=1.2pt,cInk] (0.6,12.6*\t) -- (1.2,12.6*\t);
+\node[anchor=west,font=\footnotesize,align=left] at (1.25,12.6*\t) {final, 302.6: below the mean\\of 313.0 and 293.0 (303.0),\\because the vessel took heat};
+% ---- heat balance bars (0.0032 cm per J)
+\def\q{0.0032}
+\begin{scope}[xshift=6.3cm,yshift=1.3cm]
+\node[anchor=south west,font=\small\bfseries,inner sep=0pt] at (0,3.0) {heat balance};
+\fill[cCrim!30,draw=cCrim,thin line] (0,1.9) rectangle (2174*\q,2.55);
+\node[anchor=west,font=\footnotesize] at (0.1,2.225) {lost by hot water: $50.0\times4.18\times10.4 = 2174$ J};
+\node[font=\footnotesize] at (2174*\q/2,1.55) {$=$};
+\fill[cPrim!25,draw=cPrim,thin line] (0,0.55) rectangle (2006*\q,1.2);
+\node[anchor=west,font=\footnotesize] at (0.1,0.875) {gained by cold water: 2006 J};
+\fill[cAmber!80,draw=cAcc,thin line] (2006*\q,0.55) rectangle (2174*\q,1.2);
+\draw[leader,cAcc] (2090*\q,0.55) -- (2090*\q,0.15);
+\node[anchor=north east,font=\footnotesize,text=cAcc!85!cInk,align=right] at (2174*\q,0.15) {by the calorimeter: 167 J for 9.6 K,\\so $C_\mathrm{cal} = 17.4\ \mathrm{J\,K^{-1}}$};
+\end{scope}
+\end{tikzpicture}

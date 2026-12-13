@@ -1,0 +1,30 @@
+% fig:envir-rain-ph: the pH scale from 3 to 8 with [H+] below; clean rain 5.70 (280 ppm CO2) and 5.61 (420 ppm), the acid-rain boundary 5.6, industrial rain 4.2 (25 times [H+]), fish stop breeding below about 5; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+\def\u{2.4} % cm per pH unit; pH 3 at x = 0
+% acid-rain region and the rest
+\fill[cCrim!14] (0,0) rectangle ({(5.6-3)*\u},0.7);
+\fill[cTeal!12] ({(5.6-3)*\u},0) rectangle ({(8-3)*\u},0.7);
+\node[text=cCrim,font=\small\bfseries] at ({(4.3-3)*\u},0.35) {acid rain: pH below 5.6};
+\node[text=cTeal,font=\small\bfseries] at ({(6.8-3)*\u},0.35) {not acid rain};
+\draw[outline] (0,0) rectangle ({(8-3)*\u},0.7);
+% pH numbers and [H+] below the bar
+\foreach \p in {3,4,5,6,7,8}{
+  \draw[thin line] ({(\p-3)*\u},0) -- ({(\p-3)*\u},-0.12);
+  \node[anchor=north,font=\small] at ({(\p-3)*\u},-0.12) {\p};
+  \node[anchor=north,font=\footnotesize,text=cSteel] at ({(\p-3)*\u},-0.55) {$10^{-\p}$};}
+\node[anchor=north east,font=\small] at (-0.55,-0.12) {pH};
+\node[anchor=north east,font=\footnotesize,text=cSteel] at (-0.55,-0.55) {$[\mathrm{H^+}]$/M};
+% markers above the bar: pH / label height / colour / anchor / text
+\foreach \x/\h/\c/\a/\t in {
+   4.2/1.2/cCrim/south/{rain near industry,\\pH 4.2},
+   5.0/2.1/cPlum/south east/{below about pH 5, most\\fish cannot breed},
+   5.61/2.1/cPrim/south west/{clean rain today:\\5.61 (420 ppm $\mathrm{CO_2}$)},
+   5.70/1.2/cSteel/south west/{clean rain in 1800:\\5.70 (280 ppm $\mathrm{CO_2}$)},
+   7.0/1.2/cFor/south west/{pure water,\\7.0}}{
+  \draw[thin line,\c] ({(\x-3)*\u},0.7) -- ({(\x-3)*\u},\h+0.05);
+  \fill[\c] ({(\x-3)*\u},0.7) circle (1.8pt);
+  \node[anchor=\a,font=\footnotesize,text=\c,align=left,inner sep=2pt] at ({(\x-3)*\u},\h) {\t};}
+% factor of 25
+\draw[{smallhead}-{smallhead},thin line,cCrim] ({(4.2-3)*\u},-1.3) -- ({(5.6-3)*\u},-1.3);
+\node[anchor=north,font=\footnotesize,text=cCrim] at ({(4.9-3)*\u},-1.35) {1.4 pH units $=$ a factor of $10^{1.4} = 25$ in $[\mathrm{H^+}]$};
+\end{tikzpicture}

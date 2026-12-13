@@ -1,0 +1,39 @@
+% fig:echem-concentration-cell: a copper concentration cell, 0.0010 M || 0.10 M CuSO4; the dilute side is the anode
+\begin{tikzpicture}[font=\footnotesize]
+% beakers and solutions: pale = dilute, deep = concentrated
+\fill[cPrim!7] (0.02,0.02) rectangle (2.78,2.0);
+\fill[cPrim!32] (4.62,0.02) rectangle (7.38,2.0);
+\draw[cInk,thick] (0,2.6)--(0,0)--(2.8,0)--(2.8,2.6);
+\draw[cInk,thick] (4.6,2.6)--(4.6,0)--(7.4,0)--(7.4,2.6);
+% Cu2+ ions drawn as dots: 2 on the dilute side, 14 on the concentrated side
+\foreach \x/\y in {1.3/0.95,2.5/1.55}{\fill[cPrim] (\x,\y) circle (1.6pt);}
+\foreach \x/\y in {4.85/1.7,5.0/1.25,4.85/0.8,5.95/1.75,5.85/1.3,6.3/1.55,5.95/0.85,6.35/1.05,
+  7.15/1.75,7.2/0.9,6.3/0.75,5.25/0.75,4.95/1.48,6.05/1.95}{\fill[cPrim] (\x,\y) circle (1.6pt);}
+\node[] at (1.4,0.25){$0.0010\ \mathrm{M}$};
+\node[] at (6.0,0.25){$0.10\ \mathrm{M}$};
+% copper electrodes
+\fill[cAcc!80] (0.5,0.75) rectangle (0.8,3.3);
+\fill[cAcc!80] (6.6,0.75) rectangle (6.9,3.3);
+\node[text=cInk,anchor=west] at (0.85,2.95){Cu};
+\node[text=cInk,anchor=east] at (6.55,2.95){Cu};
+% Cu2+ leaving the anode and arriving at the cathode
+\draw[-smallhead,cCrim,thick] (0.85,1.3)--(1.25,1.3);
+\draw[-smallhead,cFor,thick] (6.15,1.3)--(6.55,1.3);
+% salt bridge (inverted U)
+\draw[cInk,thick,fill=hlgreybg] (1.7,0.9)--(1.7,3.2)--(5.7,3.2)--(5.7,0.9)--(5.2,0.9)--(5.2,2.75)--(2.2,2.75)--(2.2,0.9)--cycle;
+\node at (3.7,2.97){salt bridge};
+% external circuit
+\draw[thick,cInk] (0.65,3.3)--(0.65,4.4)--(3.25,4.4);
+\draw[thick,cInk] (4.15,4.4)--(6.75,4.4)--(6.75,3.3);
+\draw[thick,cInk,fill=white] (3.7,4.4) circle(0.45); \node at (3.7,4.4){V};
+\node[anchor=west] at (4.2,4.78){reads $0.059\ \mathrm{V}$};
+\draw[-bookhead,cAcc,very thick] (1.3,4.75)--(3.0,4.75);
+\node[text=cAcc,anchor=south] at (2.15,4.8){electrons};
+\node[font=\bfseries] at (0.3,3.6){$-$};
+\node[font=\bfseries] at (7.1,3.6){$+$};
+% labels below
+\node[align=center,anchor=north,text=cCrim] at (1.4,-0.1){\textbf{anode} ($-$), dilute side\\$\mathrm{Cu \to Cu^{2+} + 2e^-}$\\$[\mathrm{Cu^{2+}}]$ rises};
+\node[align=center,anchor=north,text=cFor] at (6.0,-0.1){\textbf{cathode} ($+$), concentrated side\\$\mathrm{Cu^{2+} + 2e^- \to Cu}$\\$[\mathrm{Cu^{2+}}]$ falls};
+\node[align=center,anchor=north,text=cSteel] at (3.7,-1.45){net: $\mathrm{Cu^{2+}(0.10\ M) \to Cu^{2+}(0.0010\ M)}$, until the two are equal\\
+  $E_\mathrm{cell} = \dfrac{0.0591}{2}\log\dfrac{0.10}{0.0010} = 0.059\ \mathrm{V}$};
+\end{tikzpicture}

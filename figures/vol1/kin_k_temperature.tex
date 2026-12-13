@@ -1,0 +1,22 @@
+% fig:kin-k-temperature: k against T (linear axes) for gaseous N2O5, points of tab:kin-n2o5-arrhenius; curve k = exp(31.27 - 12376/T); ratios k(T+10)/k(T) = 3.90, 3.69, 3.01, 3.25; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot,width=11cm,height=6.8cm,xmin=268,xmax=343,ymin=0,ymax=6.4,
+  xlabel={temperature $T$ / K},ylabel={$k$ / $10^{-3}\,\mathrm{s^{-1}}$},
+  xtick={273,298,308,318,328,338},ytick={0,1,2,3,4,5,6}]
+% 10 K steps
+\foreach \t in {298,308,318,328,338}{\edef\temp{\noexpand\draw[guide] (axis cs:\t,0)--(axis cs:\t,5.25);}\temp}
+\addplot[cPrim,curve,domain=270:339.6,samples=140]{exp(31.27-12376/x)*1000};
+\addplot[only marks,mark=*,mark size=2.2pt,cInk,thin line] coordinates {(273,0.000787)(298,0.0346)(308,0.135)(318,0.498)(328,1.50)(338,4.87)};
+\node[font=\small,text=cCrim] at (axis cs:303,5.6){$\times3.9$};
+\node[font=\small,text=cCrim] at (axis cs:313,5.6){$\times3.7$};
+\node[font=\small,text=cCrim] at (axis cs:323,5.6){$\times3.0$};
+\node[font=\small,text=cCrim] at (axis cs:333,5.6){$\times3.2$};
+\node[font=\small,text=cCrim,anchor=east] at (axis cs:296,5.6){each 10 K step:};
+% value labels
+\node[font=\small,anchor=south east] at (axis cs:307,0.25){0.135};
+\node[font=\small,anchor=south east] at (axis cs:317,0.62){0.498};
+\node[font=\small,anchor=south east] at (axis cs:327,1.6){1.50};
+\node[font=\small,anchor=east] at (axis cs:337,4.87){4.87};
+\node[font=\small,text=cSteel,anchor=south,align=center] at (axis cs:284,0.3){$k$ at 273 K\\and 298 K: near\\zero on this scale};
+\end{axis}
+\end{tikzpicture}

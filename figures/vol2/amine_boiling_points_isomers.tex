@@ -1,0 +1,32 @@
+% fig:amine-boiling-points-isomers: boiling points (K) of butan-1-ol 391, the three C4H11N amines (1° 350,
+% 2° 329, 3° 310) and pentane 309, all of molar mass 72-74 g/mol (Table amine-boiling-points).  Dot chart on a
+% scale starting at 300 K: y = (T - 300)*0.045 cm.  Alcohol crimson, amines primary (paler with fewer N-H),
+% alkane grey.  Cached by \tikzfig.
+\begin{tikzpicture}[font=\footnotesize]
+\def\yy{0.045}
+% axis and grid
+\draw[thin line,cInk] (0,0) -- (0,4.6);
+\foreach \t in {300,320,340,360,380,400}{
+  \draw[hair line,cInk] (-0.08,{(\t-300)*\yy}) -- (0.08,{(\t-300)*\yy});
+  \node[anchor=east] at (-0.12,{(\t-300)*\yy}) {\t};
+  \draw[hair line,cGrey!50] (0.1,{(\t-300)*\yy}) -- (12.7,{(\t-300)*\yy});}
+\node[rotate=90,anchor=south] at (-0.75,2.25) {boiling point / K};
+% the three amines joined
+\draw[thin line,cPrim,dash pattern=on 3pt off 2pt] (4.0,{50*\yy}) -- (6.6,{29*\yy}) -- (9.2,{10*\yy});
+% points: x / T / colour / label / sublabel
+\foreach \x/\T/\c/\l/\s in {
+   1.4/391/cCrim/butan-1-ol/{O--H},
+   4.0/350/cPrim/butan-1-amine/{1°, two N--H},
+   6.6/329/cPrim!65/{\emph{N}-ethyl-\\[-1pt]ethanamine}/{2°, one N--H},
+   9.2/310/cPrim!40/{\emph{N},\emph{N}-dimethyl-\\[-1pt]ethanamine}/{3°, no N--H},
+   11.8/309/cGrey/pentane/{no polar bond}}{
+  \draw[line width=3pt,\c] (\x,0) -- (\x,{(\T-300)*\yy});
+  \fill[\c] (\x,{(\T-300)*\yy}) circle (3.2pt);
+  \node[anchor=south,font=\footnotesize\bfseries] at (\x,{(\T-300)*\yy+0.1}) {\T};
+  \node[anchor=north,align=center] at (\x,-0.1) {\l\\[-1pt]\textcolor{cSteel}{\s}};}
+% annotations: drops
+\draw[{smallhead}-{smallhead},thin line,cAcc] (2.2,{91*\yy}) -- (2.2,{50*\yy});
+\node[anchor=west,text=cAcc,align=left] at (2.3,{77*\yy}) {$-41$ K: N--H$\cdots$N\\weaker than O--H$\cdots$O};
+\node[anchor=west,text=cPrim,align=left] at (6.4,{54*\yy}) {about $-20$ K for\\each N--H lost};
+\node[anchor=south,text=cSteel,align=center] at (10.6,{24*\yy}) {3° amine and alkane:\\only 1 K apart};
+\end{tikzpicture}

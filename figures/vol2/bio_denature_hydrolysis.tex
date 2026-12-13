@@ -1,0 +1,41 @@
+% fig:bio-denature-hydrolysis: a native protein, the same chain denatured (weak links broken,
+% sequence intact) and the chain hydrolysed (peptide bonds broken, free amino acids); cached by \tikzfig
+% Ten residues, coloured by kind so the sequence can be followed from panel to panel.
+\begin{tikzpicture}[font=\footnotesize,
+  res/.style={circle,draw=cInk,thin line,minimum size=4.6mm,inner sep=0pt,font=\scriptsize},
+  pep/.style={line width=1.1pt,cInk},
+  weak/.style={cCrim,thick,densely dashed},
+  ttl/.style={font=\small\bfseries,anchor=south},
+  capt/.style={align=center,text=cSteel,font=\footnotesize}]
+% residue colours: 1..10
+\def\rc{{"cPrim!30","cAmber!60","cFor!30","cAcc!40","cPlum!30","cTeal!35","cPrim!30","cCrim!25","cAmber!60","cFor!30"}}
+% ------------------------------------------------------------ (a) native, folded
+\node[ttl] at (1.4,2.75) {(a) native protein};
+\foreach \i/\x/\y in {1/0.0/2.0,2/0.7/2.25,3/1.4/2.15,4/2.05/1.75,5/1.75/1.05,6/1.05/0.85,7/0.35/0.95,8/0.15/0.25,9/0.85/-0.15,10/1.6/0.05}
+  {\pgfmathsetmacro\col{\rc[\i-1]}\node[res,fill=\col] (a\i) at (\x,\y) {\i};}
+\foreach \i [evaluate=\i as \j using int(\i+1)] in {1,...,9} {\draw[pep] (a\i)--(a\j);}
+\draw[weak] (a2)--(a6); \draw[weak] (a3)--(a5); \draw[weak] (a7)--(a1);
+\draw[weak] (a6)--(a10);
+\node[capt] at (1.0,-0.85) {folded; held by H-bonds,\\salt bridges, S--S bridges};
+% ------------------------------------------------------------ arrows
+\draw[-bookhead,curve,cAcc] (2.75,1.75) -- (4.55,2.45)
+  node[midway,above,sloped,font=\footnotesize,text=cAcc] {heat, pH, $\mathrm{Hg^{2+}}$};
+\draw[-bookhead,curve,cTeal] (2.75,0.65) -- (4.55,-0.3)
+  node[midway,above,sloped,font=\footnotesize,text=cTeal,align=center] {hot 6 M HCl,\\or enzymes};
+% ------------------------------------------------------------ (b) denatured: same chain, unfolded
+\node[ttl] at (7.6,3.25) {(b) denatured};
+\foreach \i/\x/\y in {1/4.9/2.4,2/5.55/2.8,3/6.2/2.45,4/6.85/2.75,5/7.5/2.4,6/8.15/2.8,7/8.8/2.5,8/9.45/2.85,9/10.1/2.5,10/10.75/2.8}
+  {\pgfmathsetmacro\col{\rc[\i-1]}\node[res,fill=\col] (b\i) at (\x,\y) {\i};}
+\foreach \i [evaluate=\i as \j using int(\i+1)] in {1,...,9} {\draw[pep] (b\i)--(b\j);}
+\node[capt] at (7.8,1.75) {weak links broken: shape and activity lost;\\sequence 1 to 10 unchanged};
+% ------------------------------------------------------------ (c) hydrolysed: free amino acids
+\node[ttl] at (7.6,0.1) {(c) hydrolysed};
+\foreach \i/\x/\y in {1/4.9/-0.55,2/5.55/-0.3,3/6.2/-0.65,4/6.85/-0.35,5/7.5/-0.6,6/8.15/-0.3,7/8.8/-0.6,8/9.45/-0.35,9/10.1/-0.65,10/10.75/-0.35}
+  {\pgfmathsetmacro\col{\rc[\i-1]}\node[res,fill=\col] at (\x,\y) {\i};}
+\node[capt] at (7.8,-1.35) {peptide bonds broken by water:\\ten free amino acids};
+% ------------------------------------------------------------ key
+\begin{scope}[shift={(0,-2.25)}]
+\draw[pep] (2.2,0)--(2.8,0); \node[anchor=west] at (2.85,0) {peptide bond (covalent)};
+\draw[weak] (6.4,0)--(7.0,0); \node[anchor=west,text=cCrim] at (7.05,0) {weak interaction};
+\end{scope}
+\end{tikzpicture}

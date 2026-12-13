@@ -1,0 +1,22 @@
+% fig:qual-cuso4-hess: enthalpy levels for the copper sulphate experiment (Example ex:qual-cuso4): -67.0 and +11.7 measured, hydration -78.7 by Hess's law; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+\def\k{0.075} % cm per kJ
+% levels
+\draw[line width=1.5pt,cInk] (0,0) -- (4.2,0);
+\node[anchor=south west] at (0,0.05) {$\mathrm{CuSO_4(s) + 5H_2O(l)}$ + much water};
+\draw[line width=1.5pt,cTeal] (4.4,-67.0*\k) -- (9.6,-67.0*\k);
+\node[anchor=south east,text=cTeal] at (9.6,-67.0*\k+0.03) {$\mathrm{CuSO_4(aq)}$};
+\draw[line width=1.5pt,cPrim] (0,-78.7*\k) -- (4.2,-78.7*\k);
+\node[anchor=north,text=cPrim] at (2.1,-78.7*\k-0.05) {$\mathrm{CuSO_4{\cdot}5H_2O(s)}$ + much water};
+% enthalpy axis
+\draw[thin line,cInk,-bookhead] (-0.4,-84*\k) -- (-0.6,1.0) node[above]{$H$};
+% route 1: anhydrous dissolves (measured)
+\draw[-bookhead,line width=1.1pt,cCrim] (4.2,-0.05) -- (5.2,-67.0*\k+0.05);
+\node[anchor=west,text=cCrim,align=left,font=\footnotesize] at (5.1,-22*\k) {anhydrous salt dissolves:\\$\Delta_\mathrm{sol}H = -67.0\ \mathrm{kJ\,mol^{-1}}$\\(measured: temperature rises 4.6 K)};
+% route 2a: hydration (deduced)
+\draw[-bookhead,line width=1.1pt,cPlum,dash pattern=on 4pt off 2pt] (1.0,-0.05) -- (1.0,-78.7*\k+0.05);
+\node[anchor=west,text=cPlum,align=left,font=\footnotesize] at (1.15,-40*\k) {hydration:\\$\Delta_\mathrm{hyd}H = -78.7\ \mathrm{kJ\,mol^{-1}}$\\(by Hess's law)};
+% route 2b: pentahydrate dissolves (measured)
+\draw[-bookhead,line width=1.1pt,cPrim] (4.2,-78.7*\k) -- (5.0,-67.0*\k-0.05);
+\node[anchor=west,text=cPrim,align=left,font=\footnotesize] at (5.1,-75.5*\k) {pentahydrate dissolves: $\Delta_\mathrm{sol}H = +11.7\ \mathrm{kJ\,mol^{-1}}$\\(measured: temperature falls 0.78 K)};
+\end{tikzpicture}

@@ -1,11 +1,12 @@
-% fig:basic-heating-curve: heating curve of water at 1 bar (temperature against heat supplied); cached by \tikzfig
+% fig:basic-heating-curve: heating curve of water at 1 bar (temperature in K against heat supplied); cached by \tikzfig
 % Added 2026-12-08 (Class-10-ready pass). Plateau lengths are schematic, not to scale.
 \begin{tikzpicture}[font=\footnotesize,y=0.025cm]
 % axes
 \draw[ink,->] (0,-30)--(10.2,-30) node[below left=1pt,font=\scriptsize]{heat supplied (at a steady rate) $\rightarrow$};
 \draw[ink,->] (0,-30)--(0,140);
-\node[rotate=90,font=\scriptsize] at (-1.05,55){temperature / $^\circ$C};
-\foreach \t in {-20,0,100}{\draw[ink] (-0.08,\t)--(0.08,\t) node[left=4pt,font=\scriptsize]{$\t$};}
+\node[rotate=90,font=\scriptsize] at (-1.05,55){temperature / K};
+% drawn in degrees Celsius above the freezing point; ticks labelled in kelvin (T = t + 273.15, to 1 K)
+\foreach \t/\T in {-20/253,0/273,100/373}{\draw[ink] (-0.08,\t)--(0.08,\t) node[left=4pt,font=\scriptsize]{$\T$};}
 \draw[cGrey,dashed] (0,0)--(1.2,0); \draw[cGrey,dashed] (0,100)--(4.8,100);
 % curve
 \draw[cPrim,very thick] (0.3,-20)--(1.2,0);

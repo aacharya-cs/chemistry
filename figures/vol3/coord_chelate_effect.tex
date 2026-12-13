@@ -1,0 +1,30 @@
+% fig:coord-chelate-effect: Delta_r H, -T Delta_r S and Delta_r G (298 K, kJ/mol) for [Cd(NH2CH3)4]2+ (-57.3, +20.1, -37.2) and [Cd(en)2]2+ (-56.5, -4.2, -60.7), ex:coord-chelate-cd; same enthalpy, the entropy term decides; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot, width=13cm, height=6.6cm,
+  ybar, bar width=20pt, xmin=0.35, xmax=2.65, ymin=-72, ymax=34,
+  xtick=\empty,
+  ytick={-60,-40,-20,0,20},
+  ylabel={energy / $\mathrm{kJ\,mol^{-1}}$},
+  ylabel style={at={(axis description cs:0.0,1.0)},anchor=south west,rotate=-90,xshift=-14pt},
+  axis x line=none,
+  every axis plot/.append style={thin line},
+  legend style={font=\footnotesize, draw=none, at={(1.0,1.0)}, anchor=north east, legend columns=3, /tikz/every even column/.append style={column sep=8pt}}]
+\addplot[fill=cAcc!50, draw=cAcc] coordinates {(1,-57.3) (2,-56.5)};
+\addplot[fill=cTeal!45, draw=cTeal] coordinates {(1,20.1) (2,-4.2)};
+\addplot[fill=cPlum!45, draw=cPlum] coordinates {(1,-37.2) (2,-60.7)};
+\legend{$\Delta_\mathrm{r}H^\circ$, $-T\Delta_\mathrm{r}S^\circ$, $\Delta_\mathrm{r}G^\circ$}
+\draw[thin line, cInk] (axis cs:0.4,0) -- (axis cs:2.6,0);
+% values
+\node[font=\scriptsize, anchor=north] at ([xshift=-23pt]axis cs:1,-57.3) {$-57.3$};
+\node[font=\scriptsize, anchor=south] at (axis cs:1,20.1) {$+20.1$};
+\node[font=\scriptsize, anchor=north] at ([xshift=23pt]axis cs:1,-37.2) {$-37.2$};
+\node[font=\scriptsize, anchor=north] at ([xshift=-23pt]axis cs:2,-56.5) {$-56.5$};
+\node[font=\scriptsize, anchor=north] at (axis cs:2,-4.2) {$-4.2$};
+\node[font=\scriptsize, anchor=north] at ([xshift=23pt]axis cs:2,-60.7) {$-60.7$};
+% complexes and particle count
+\node[font=\small, anchor=north, align=center] (A) at (axis cs:1,-75) {$\mathrm{[Cd(NH_2CH_3)_4]^{2+}}$\\$\log\beta_4 = 6.55$};
+\node[font=\small, anchor=north, align=center] (B) at (axis cs:2,-75) {$\mathrm{[Cd(en)_2]^{2+}}$\\$\log\beta_2 = 10.62$};
+\node[font=\footnotesize, text=cTeal, anchor=north, align=center] at (A.south) {4 ligands bind, 4 waters freed:\\no gain in free particles};
+\node[font=\footnotesize, text=cTeal, anchor=north, align=center] at (B.south) {2 ligands bind, 4 waters freed:\\two more free particles};
+\end{axis}
+\end{tikzpicture}

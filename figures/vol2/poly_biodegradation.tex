@@ -1,0 +1,29 @@
+% fig:poly-biodegradation: an enzyme hydrolyses an ester link in a PHBV chain (the chain is cut,
+% one end COOH, the other OH) but finds no hydrolysable link in an all-carbon polythene chain;
+% cached by \tikzfig.  Ester links crimson; the enzyme teal; water primary.
+\begin{tikzpicture}[font=\small,
+  enzyme/.style={fill=cTeal!25,draw=cTeal,thin line},
+  ttl/.style={font=\small\bfseries,anchor=west},
+  note/.style={text=cSteel,font=\footnotesize,align=left}]
+% ---------------------------------------------------------------- PHB chain
+\node[ttl] at (0,3.05) {(a) a polyester (PHBV): ester links in the backbone};
+\node[anchor=west] (c1) at (0,2.3)
+  {$\mathrm{\cdots O{-}CH(CH_3){-}CH_2{-}}$\textcolor{cCrim}{$\mathrm{C({=}O){-}O}$}$\mathrm{{-}CH(C_2H_5){-}CH_2{-}}$\textcolor{cCrim}{$\mathrm{C({=}O){-}O}$}$\mathrm{\cdots}$};
+% enzyme below the first ester link, with a notch for the link
+\path[enzyme] (4.6,1.55) -- (5.05,1.95) -- (5.5,1.55) arc[start angle=0,end angle=-180,radius=0.45] -- cycle;
+\node[text=cTeal,font=\footnotesize,anchor=east] at (4.55,1.35) {enzyme};
+\node[text=cPrim,anchor=west] at (5.6,1.45) {$+\ \mathrm{H_2O}$};
+\draw[-bookhead,curve,cInk] (7.2,1.75) -- (7.2,1.0);
+\node[anchor=west] at (0,0.45)
+  {$\mathrm{\cdots O{-}CH(CH_3){-}CH_2{-}}$\textcolor{cCrim}{$\mathrm{COOH}$}};
+\node[anchor=west] at (5.35,0.45)
+  {\textcolor{cCrim}{$\mathrm{HO}$}$\mathrm{{-}CH(C_2H_5){-}CH_2{-}}$\textcolor{cCrim}{$\mathrm{C({=}O){-}O}$}$\mathrm{\cdots}$};
+\node[note,anchor=north west] at (0,0.0) {the chain is cut in two; repeated at every link it returns 3-hydroxybutanoic\\and 3-hydroxypentanoic acids, which microbes use};
+% ---------------------------------------------------------------- polythene chain
+\node[ttl] at (0,-1.25) {(b) polythene: an all-carbon backbone};
+\node[anchor=west] at (0,-2.0)
+  {$\mathrm{\cdots CH_2{-}CH_2{-}CH_2{-}CH_2{-}CH_2{-}CH_2{-}CH_2{-}CH_2{-}CH_2{-}CH_2\cdots}$};
+\path[enzyme] (4.6,-2.75) -- (5.05,-2.35) -- (5.5,-2.75) arc[start angle=0,end angle=-180,radius=0.45] -- cycle;
+\node[text=cTeal,font=\footnotesize,anchor=east] at (4.55,-2.95) {enzyme};
+\node[note,anchor=west] at (5.75,-2.85) {no ester or amide link to hydrolyse:\\the chain survives for centuries};
+\end{tikzpicture}

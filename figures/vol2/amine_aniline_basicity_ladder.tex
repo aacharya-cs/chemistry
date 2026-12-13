@@ -1,0 +1,28 @@
+% fig:amine-aniline-basicity-ladder: pKb in water at 298 K of aniline and substituted anilines (Table amine-anilines:
+% 4-MeO 8.7, 4-Me 8.9, aniline 9.38, 4-Cl 10.0, 3-NO2 11.5, 4-NO2 13.0) and the ortho effect (2-Me 9.6, from
+% the text).  Stronger base at the top: y = (13.5 - pKb)*0.9 cm.  Electron donors forest, aniline ink,
+% withdrawing groups accent (Cl) and crimson (NO2), ortho effect plum.  Cached by \tikzfig.
+\begin{tikzpicture}[font=\footnotesize]
+\draw[thin line,cInk] (0,-0.2) -- (0,5.2);
+\foreach \p in {9,10,11,12,13}{
+  \draw[hair line,cInk] (-0.08,{(13.5-\p)*0.9}) -- (0.08,{(13.5-\p)*0.9});
+  \node[anchor=east] at (-0.12,{(13.5-\p)*0.9}) {\p};}
+\node[rotate=90,anchor=south] at (-0.6,2.5) {p$K_b$ in water at 298 K};
+\draw[-bookhead,thin line,cSteel] (-1.3,0.6) -- (-1.3,4.4);
+\node[rotate=90,anchor=south,text=cSteel] at (-1.4,2.5) {stronger base};
+% points: pKb / colour / label y / label
+\foreach \p/\c/\ly/\l in {
+   8.7/cFor/4.75/{4-methoxyaniline 8.7: +R of OCH$_3$},
+   8.9/cFor/4.25/{4-methylaniline 8.9: +I, hyperconjugation},
+   9.38/cInk/3.65/{\textbf{aniline 9.38}},
+   9.6/cPlum/3.15/{2-methylaniline 9.6: \emph{ortho} effect (steric)},
+   10.0/cAcc/2.55/{4-chloroaniline 10.0: $-$I (and weak +R)},
+   11.5/cCrim/1.8/{3-nitroaniline 11.5: $-$I only},
+   13.0/cCrim/0.45/{4-nitroaniline 13.0: $-$R and $-$I}}{
+  \fill[\c] (0,{(13.5-\p)*0.9}) circle (2.4pt);
+  \draw[hair line,cGrey] (0.12,{(13.5-\p)*0.9}) -- (0.55,\ly);
+  \node[anchor=west,text=\c] at (0.6,\ly) {\l};}
+% bracket: meta versus para nitro
+\draw[thin line,cCrim] (6.6,{(13.5-11.5)*0.9}) -- (6.75,{(13.5-11.5)*0.9}) -- (6.75,{(13.5-13.0)*0.9}) -- (6.6,{(13.5-13.0)*0.9});
+\node[anchor=west,align=left,text=cCrim] at (6.85,{(13.5-12.25)*0.9}) {\emph{para} is 1.5 units weaker\\than \emph{meta}: the lone pair\\reaches the NO$_2$ oxygens};
+\end{tikzpicture}

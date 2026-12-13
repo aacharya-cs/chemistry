@@ -1,0 +1,36 @@
+% fig:phx-hx-trends: (a) boiling points of HF, HCl, HBr, HI (293, 188, 206, 238 K), HF far above the dispersion trend; (b) H-X bond enthalpy (565, 431, 366, 299) and standard enthalpy of formation (-273, -92, -36, +26) in kJ/mol; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[name=left, width=6.2cm, height=6.2cm, ybar, bar width=17pt,
+  symbolic x coords={HF,HCl,HBr,HI}, xtick={HF,HCl,HBr,HI}, enlarge x limits=0.18,
+  ymin=0, ymax=330, ytick={0,50,100,150,200,250,300},
+  ylabel={boiling point / K}, ylabel style={font=\footnotesize},
+  tick label style={font=\footnotesize}, axis x line*=bottom, axis y line*=left,
+  title={(a) boiling points}, clip=false, title style={font=\footnotesize},
+  nodes near coords, nodes near coords style={font=\scriptsize}, point meta=y]
+\addplot[fill=cCrim!45, draw=cCrim, bar shift=0pt] coordinates {(HF,293)};
+\addplot[fill=cPrim!40, draw=cPrim, bar shift=0pt] coordinates {(HCl,188) (HBr,206) (HI,238)};
+% the dispersion trend, carried back towards HF
+\draw[cPrim, line width=0.8pt, dash pattern=on 3pt off 2pt] (axis cs:HI,238) -- (axis cs:HBr,206) -- (axis cs:HCl,188);
+\draw[cPrim, line width=0.8pt, dash pattern=on 3pt off 2pt, -smallhead] (axis cs:HCl,188) -- ([xshift=3pt]axis cs:HF,172);
+\draw[cPrim, thin line, fill=white] (axis cs:HF,170) circle[radius=2.2pt];
+\node[font=\scriptsize, text=cPrim, align=left, anchor=south west] at ([xshift=-6pt]axis cs:HCl,248) {dispersion trend\\carried back:\\HF expected\\below 188 K};
+\node[font=\scriptsize, text=cCrim!75!black, rotate=90, anchor=west] at (axis cs:HF,12) {hydrogen bonded};
+\end{axis}
+\begin{axis}[at={(left.east)}, anchor=west, xshift=1.6cm, width=6.8cm, height=6.2cm, ybar, bar width=11pt,
+  symbolic x coords={HF,HCl,HBr,HI}, xtick=data, enlarge x limits=0.18,
+  ymin=-360, ymax=760, ytick={-300,-200,-100,0,100,200,300,400,500,600},
+  ylabel={enthalpy / $\mathrm{kJ\,mol^{-1}}$}, ylabel style={font=\footnotesize},
+  tick label style={font=\footnotesize}, axis x line*=bottom, axis y line*=left,
+  title={(b) bond enthalpy and $\Delta_\mathrm{f}H^\circ$}, title style={font=\footnotesize},
+  nodes near coords, nodes near coords style={font=\scriptsize}, point meta=y,
+  legend style={font=\footnotesize, draw=none, at={(1.0,0.99)}, anchor=north east, legend columns=1, cells={anchor=west}}]
+\addplot[fill=cFor!45, draw=cFor] coordinates {(HF,565) (HCl,431) (HBr,366) (HI,299)};
+\addplot[fill=cPlum!40, draw=cPlum, nodes near coords={}] coordinates {(HF,-273) (HCl,-92) (HBr,-36) (HI,26)};
+\node[font=\scriptsize, anchor=north] at ([xshift=5.5pt]axis cs:HF,-273) {$-273$};
+\node[font=\scriptsize, anchor=north] at ([xshift=5.5pt]axis cs:HCl,-92) {$-92$};
+\node[font=\scriptsize, anchor=north] at ([xshift=5.5pt]axis cs:HBr,-36) {$-36$};
+\node[font=\scriptsize, anchor=south] at ([xshift=5.5pt]axis cs:HI,26) {$+26$};
+\legend{H--X bond enthalpy, $\Delta_\mathrm{f}H^\circ$(HX)}
+\draw[thin line, cInk] ([xshift=-24pt]axis cs:HF,0) -- ([xshift=24pt]axis cs:HI,0);
+\end{axis}
+\end{tikzpicture}

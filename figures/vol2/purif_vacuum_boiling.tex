@@ -1,0 +1,44 @@
+% fig:purif-vacuum-boiling: vapour-pressure curves of water (Antoine) and glycerol (tabulated), and the boiling points at 760, 92 and 20 mmHg; cached by \tikzfig
+% Water: Antoine A=8.07131, B=1730.63, C=233.426 (mmHg, deg C): 92.3 mmHg at 50 C, 760 at 100 C.
+% Glycerol: 1 mm 125.5, 5 mm 153.8, 10 mm 167.2, 20 mm 182.2, 40 mm 198.0, 60 mm 208.0, 100 mm 220.1,
+% 200 mm 240.0, 400 mm 263.0, 760 mm 290.0 C (handbook table).
+% Temperatures converted to kelvin (T = t + 273.15) 2026-12-13; the handbook values above are in deg C.
+\begin{tikzpicture}
+\begin{axis}[width=11cm,height=7cm,xmin=273.15,xmax=583.15,ymode=log,ymin=3,ymax=2000,
+  xlabel={temperature / K},ylabel={vapour pressure / mmHg (log scale)},
+  xtick={273.15,323.15,373.15,423.15,455.35,523.15,563.15},
+  xticklabels={273,323,373,423,455,523,563},ytick={5,10,20,50,92,200,500,760},
+  yticklabels={5,10,20,50,92,200,500,760},
+  log ticks with fixed point,
+  tick label style={font=\small},label style={font=\small},axis line style={cInk},
+  clip=false]
+% external pressures
+\addplot[cInk,thin line,dash pattern=on 4pt off 2pt,domain=273.15:583.15] {760};
+\addplot[cPrim,thin line,dash pattern=on 2pt off 1.5pt] coordinates {(273.15,92.3) (323.15,92.3)};
+\addplot[cAcc,thin line,dash pattern=on 2pt off 1.5pt] coordinates {(273.15,20) (455.35,20)};
+\addplot[cPrim,thin line,dash pattern=on 2pt off 1.5pt] coordinates {(323.15,3) (323.15,92.3)};
+\addplot[cPrim,thin line,dash pattern=on 2pt off 1.5pt] coordinates {(373.15,3) (373.15,760)};
+\addplot[cAcc,thin line,dash pattern=on 2pt off 1.5pt] coordinates {(455.35,3) (455.35,20)};
+\addplot[cAcc,thin line,dash pattern=on 2pt off 1.5pt] coordinates {(563.15,3) (563.15,760)};
+% vapour-pressure curves
+\addplot[cPrim,curve,smooth] coordinates {(273.15,4.5) (278.15,6.5) (283.15,9.2) (288.15,12.7) (293.15,17.5) (298.15,23.7) (303.15,31.7) (308.15,42.1) (313.15,55.2) (318.15,71.7) (323.15,92.3) (328.15,117.8) (333.15,149.0) (338.15,187.1) (343.15,233.2) (348.15,288.5) (353.15,354.5) (358.15,432.9) (363.15,525.3) (368.15,633.6) (373.15,760.1) (378.15,906.9) (383.15,1076.5)};
+\addplot[cAcc,curve,smooth] coordinates {(426.95,5) (440.35,10) (455.35,20) (471.15,40) (481.15,60) (493.25,100) (513.15,200) (536.15,400) (563.15,760) (573.15,945)};
+% boiling points
+\fill[cPrim] (axis cs:373.15,760) circle (2pt);
+\fill[cPrim] (axis cs:323.15,92.3) circle (2pt);
+\fill[cAcc] (axis cs:455.35,20) circle (2pt);
+\draw[cAcc,thin line,fill=white] (axis cs:563.15,760) circle (2.2pt);
+% shifts along the temperature axis
+\draw[-smallhead,cPrim,line width=0.9pt] (axis cs:371.15,5.2) -- (axis cs:325.15,5.2);
+\node[cPrim,font=\footnotesize,anchor=south,align=center] at (axis cs:348.15,5.4) {50 K\\lower};
+\draw[-smallhead,cAcc,line width=0.9pt] (axis cs:560.15,5.2) -- (axis cs:458.15,5.2);
+\node[cAcc,font=\footnotesize,anchor=south] at (axis cs:509.15,5.4) {108 K lower};
+% labels
+\node[font=\footnotesize,anchor=south west] at (axis cs:391.15,790) {atmospheric pressure, 760 mmHg};
+\node[cPrim,font=\footnotesize,anchor=south west,align=left] at (axis cs:275.15,96) {water\\pump};
+\node[cAcc,font=\footnotesize,anchor=south west,align=left] at (axis cs:376.15,20.5) {vacuum pump,\\20 mmHg};
+\node[cPrim,font=\small,anchor=east] at (axis cs:335.15,300) {water};
+\node[cAcc,font=\small,anchor=west] at (axis cs:499.15,90) {glycerol};
+\node[cAcc,font=\footnotesize,anchor=north west,align=left] at (axis cs:565.15,700) {b.p.\ 563 K:\\decomposes};
+\end{axis}
+\end{tikzpicture}

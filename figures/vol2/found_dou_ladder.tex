@@ -1,0 +1,65 @@
+% fig:found-dou-ladder: five C6 hydrocarbons, hexane C6H14, hex-1-ene C6H12, cyclohexane C6H12, cyclohexene C6H10, benzene C6H6; each ring (teal) or pi bond (crimson) removes a pair of hydrogens from the maximum 2C+2 = 14; strip of seven H pairs below each, missing pairs coloured by cause; DoU 0, 1, 1, 2, 4; cached by \tikzfig
+\begin{tikzpicture}[font=\small]
+\tikzset{sk/.style={thick,cInk},ring/.style={thick,cTeal},pib/.style={thick,cCrim},
+  hcell/.style={draw=cSteel,fill=cSteel!35,hair line},
+  rcell/.style={draw=cTeal,fill=white,thin line},
+  pcell/.style={draw=cCrim,fill=white,thin line}}
+% strip of seven H-pair cells: #present, #ring, #pi (drawn by a loop for each panel)
+% panel centres
+\def\R{0.52}
+% ---------- hexane ----------
+\begin{scope}[xshift=0cm]
+  \draw[sk] (-1.075,-0.125)--(-0.645,0.125)--(-0.215,-0.125)--(0.215,0.125)--(0.645,-0.125)--(1.075,0.125);
+  \node at (0,-0.85) {hexane};
+\end{scope}
+% ---------- hex-1-ene ----------
+\begin{scope}[xshift=2.9cm]
+  \draw[sk] (-0.645,0.125)--(-0.215,-0.125)--(0.215,0.125)--(0.645,-0.125)--(1.075,0.125);
+  \draw[pib] (-1.075,-0.125)--(-0.645,0.125);
+  \draw[pib] ($(-1.075,-0.125)!0.15!(-0.645,0.125)+(0.05,-0.09)$)--($(-1.075,-0.125)!0.85!(-0.645,0.125)+(0.05,-0.09)$);
+  \node at (0,-0.85) {hex-1-ene};
+\end{scope}
+% ---------- cyclohexane ----------
+\begin{scope}[xshift=5.8cm]
+  \draw[ring] (90:\R)--(150:\R)--(210:\R)--(270:\R)--(330:\R)--(30:\R)--cycle;
+  \node at (0,-0.85) {cyclohexane};
+\end{scope}
+% ---------- cyclohexene ----------
+\begin{scope}[xshift=8.7cm]
+  \draw[ring] (90:\R)--(150:\R)--(210:\R)--(270:\R)--(330:\R)--(30:\R)--cycle;
+  \draw[pib] ($(30:\R)!0.18!(90:\R)!0.2!(0,0)$)--($(30:\R)!0.82!(90:\R)!0.2!(0,0)$);
+  \node at (0,-0.85) {cyclohexene};
+\end{scope}
+% ---------- benzene ----------
+\begin{scope}[xshift=11.6cm]
+  \draw[ring] (90:\R)--(150:\R)--(210:\R)--(270:\R)--(330:\R)--(30:\R)--cycle;
+  \foreach \a/\b in {30/90,150/210,270/330}
+    \draw[pib] ($(\a:\R)!0.18!(\b:\R)!0.2!(0,0)$)--($(\a:\R)!0.82!(\b:\R)!0.2!(0,0)$);
+  \node at (0,-0.85) {benzene};
+\end{scope}
+% ---------- formula, H-pair strips, DoU ----------
+\foreach \x/\f/\np/\nr/\npi/\d in {0/{C_6H_{14}}/7/0/0/0, 2.9/{C_6H_{12}}/6/0/1/1, 5.8/{C_6H_{12}}/6/1/0/1,
+                                   8.7/{C_6H_{10}}/5/1/1/2, 11.6/{C_6H_6}/3/1/3/4} {
+  \node at (\x,-1.5) {\(\mathrm{\f}\)};
+  \foreach \i in {1,...,7} {
+    \pgfmathsetmacro{\cx}{\x-1.05+0.3*(\i-1)}
+    \ifnum\i>\np
+      \pgfmathtruncatemacro{\lim}{\np+\nr}
+      \ifnum\i>\lim
+        \draw[pcell] (\cx,-2.15) rectangle ++(0.26,0.3);
+      \else
+        \draw[rcell] (\cx,-2.15) rectangle ++(0.26,0.3);
+      \fi
+    \else
+      \draw[hcell] (\cx,-2.15) rectangle ++(0.26,0.3);
+    \fi
+  }
+  \node at (\x,-2.6) {DoU \(=\) \(\d\)};
+}
+% ---------- key ----------
+\begin{scope}[yshift=-3.35cm,xshift=1.2cm]
+  \draw[hcell] (0,-0.15) rectangle ++(0.26,0.3); \node[anchor=west] at (0.32,0) {a pair of H present};
+  \draw[rcell] (3.6,-0.15) rectangle ++(0.26,0.3); \node[anchor=west,text=cTeal] at (3.92,0) {pair lost to a ring};
+  \draw[pcell] (7.1,-0.15) rectangle ++(0.26,0.3); \node[anchor=west,text=cCrim] at (7.42,0) {pair lost to a \(\pi\) bond};
+\end{scope}
+\end{tikzpicture}

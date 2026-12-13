@@ -1,0 +1,34 @@
+% fig:hgen-hydrogen-flowsheet: hydrogen from natural gas (steam reforming) or coal (gasification),
+% then the water-gas shift and CO2 removal; temperatures, catalysts and reaction enthalpies as in
+% Example ex:hgen-steam-reforming; cached by \tikzfig.  Heat arrows accent; hydrogen primary.
+\begin{tikzpicture}[font=\footnotesize,
+  unit/.style={draw=cInk,thin line,rounded corners=2pt,minimum width=2.7cm,minimum height=1.55cm,
+    align=center,inner sep=2pt},
+  flow/.style={-bookhead,line width=0.9pt,cInk},
+  heat/.style={-bookhead,line width=0.9pt,cAcc},
+  strm/.style={align=center,font=\footnotesize}]
+% units
+\node[unit,fill=cAcc!14] (ref) at (2.9,0) {\textbf{steam reformer}\\Ni catalyst\\1270 K};
+\node[unit,fill=cGrey!30] (gas) at (2.9,-2.6) {\textbf{coal gasifier}\\coke + steam\\1270 K};
+\node[unit,fill=cAmber!28] (sh) at (7.2,-1.3) {\textbf{shift converter}\\iron chromate\\673 K};
+\node[unit,fill=cTeal!16] (scr) at (11.6,-1.3) {\textbf{$\mathrm{CO_2}$ scrubber}\\basic solution\\under pressure};
+% feeds
+\draw[flow] (-0.75,0) -- (ref.west) node[pos=0.0,anchor=south west,strm] {$\mathrm{CH_4 + H_2O}$};
+\draw[flow] (-0.75,-2.6) -- (gas.west) node[pos=0.0,anchor=south west,strm] {$\mathrm{C + H_2O}$};
+% syngas to the shift converter
+\draw[flow] (ref.east) -- ++(0.55,0) |- ([yshift=3mm]sh.west);
+\draw[flow] (gas.east) -- ++(0.55,0) |- ([yshift=-3mm]sh.west);
+\node[strm,anchor=south west] at (4.3,0) {$\mathrm{CO + 3H_2}$};
+\node[strm,anchor=north west] at (4.3,-2.6) {$\mathrm{CO + H_2}$};
+\node[strm,text=cSteel] at (2.9,-1.3) {both routes give\\water gas (syngas)};
+% steam to the shift converter
+\draw[flow] (7.2,0.75) node[anchor=south,strm] {$\mathrm{H_2O(g)}$} -- (sh.north);
+% shift to scrubber
+\draw[flow] (sh.east) -- (scr.west) node[midway,anchor=south,strm] {$\mathrm{CO_2 + H_2}$};
+% products
+\draw[flow,cPrim] (scr.east) -- ++(0.9,0) node[anchor=west,text=cPrim,font=\small] {$\mathrm{H_2}$};
+\draw[flow,cSteel] (scr.south) -- ++(0,-0.7) node[anchor=north,text=cSteel,strm] {$\mathrm{CO_2}$ removed};
+% heat: reforming endothermic, shift exothermic
+\draw[heat] (2.9,1.55) -- (ref.north) node[pos=0,anchor=south,text=cAcc,strm] {heat in: $\Delta_\mathrm{r}H^\circ = +206\ \mathrm{kJ}$};
+\draw[heat] (sh.south) -- ++(0,-0.7) node[anchor=north,text=cAcc,strm] {heat out:\\$\Delta_\mathrm{r}H^\circ = -41\ \mathrm{kJ}$};
+\end{tikzpicture}

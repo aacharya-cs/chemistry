@@ -1,0 +1,45 @@
+% fig:alc-bond-angles-series: the angle at oxygen along water (H-O-H 104.5), methanol (C-O-H 108.9) and
+% methoxymethane (C-O-C 111.7), drawn at the true angles, with the three values placed on a scale
+% against the tetrahedral 109.5; cached by \tikzfig.  Colours: O crimson, H ink, CH3 teal, lone pairs plum,
+% the angle accent.
+\begin{tikzpicture}[font=\small,
+  lp/.style={fill=cPlum!18,draw=cPlum,hair line},
+  bd/.style={line width=1.1pt,cInk}]
+% one molecule: #1 x position, #2 angle, #3 left group, #4 right group, #5 colour left, #6 colour right
+\foreach \x/\ang/\L/\R/\cl/\cr/\name in {0/104.5/H/H/cInk/cInk/water,
+    4/108.9/{CH_3}/H/cTeal/cInk/methanol,
+    8/111.7/{CH_3}/{CH_3}/cTeal/cTeal/methoxymethane}{
+  \begin{scope}[xshift=\x cm]
+  % lone pairs: two lobes above the oxygen
+  \foreach \a in {60,120}{
+    \draw[lp,rotate=\a] (0.62,0) ellipse (0.36 and 0.2);
+    \fill[cPlum] (\a:0.55) ++(\a+90:0.07) circle (0.03) (\a:0.55) ++(\a-90:0.07) circle (0.03);}
+  \coordinate (A) at ({-90-\ang/2}:1.25);
+  \coordinate (B) at ({-90+\ang/2}:1.25);
+  \draw[bd] (0,0) -- (A);
+  \draw[bd] (0,0) -- (B);
+  \fill[white] (0,0) circle (0.2);
+  \node[text=cCrim,font=\small\bfseries] at (0,0) {O};
+  \node[text=\cl,anchor=north east,inner sep=1pt] at (A) {$\mathrm{\L}$};
+  \node[text=\cr,anchor=north west,inner sep=1pt] at (B) {$\mathrm{\R}$};
+  \draw[thin line,cAcc] ({-90-\ang/2}:0.55) arc[start angle={-90-\ang/2},end angle={-90+\ang/2},radius=0.55];
+  \node[text=cAcc,font=\footnotesize] at (0,-0.85) {\ang\textdegree};
+  \node[text=cInk] at (0,-1.85) {\name};
+  \end{scope}}
+% the scale: x = (angle - 103)*0.8 - 0.4
+\begin{scope}[yshift=-3.45cm]
+\draw[thin line,cInk] (-0.4,0) -- (8.4,0);
+\foreach \t in {103,105,107,109,111,113}{
+  \draw[hair line,cInk] ({(\t-103)*0.8-0.4},0) -- ({(\t-103)*0.8-0.4},-0.1)
+    node[below,font=\footnotesize] {\t\textdegree};}
+\draw[guide] ({(109.5-103)*0.8-0.4},-0.05) -- ({(109.5-103)*0.8-0.4},0.75);
+\node[text=cSteel,font=\footnotesize,anchor=south] at ({(109.5-103)*0.8-0.4},0.75) {tetrahedral 109.5\textdegree};
+\foreach \a/\c in {104.5/cInk,108.9/cTeal,111.7/cTeal}{
+  \fill[\c] ({(\a-103)*0.8-0.4},0) circle (2.4pt);}
+\node[font=\footnotesize,text=cInk,anchor=south] at ({(104.5-103)*0.8-0.4},0.12) {water};
+\node[font=\footnotesize,text=cTeal,anchor=south east] at ({(108.9-103)*0.8-0.4},0.12) {methanol};
+\node[font=\footnotesize,text=cTeal,anchor=south west] at ({(111.7-103)*0.8-0.4},0.12) {methoxymethane};
+\draw[-smallhead,thin line,cAcc] (-0.3,-0.75) -- (8.3,-0.75);
+\node[font=\footnotesize,text=cAcc,anchor=north] at (4,-0.8) {each H replaced by a bulkier $\mathrm{CH_3}$ opens the angle};
+\end{scope}
+\end{tikzpicture}

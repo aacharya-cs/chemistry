@@ -1,0 +1,44 @@
+% fig:basic-mass-versus-atom-percent: atom share versus mass share in water, and mass composition of two fertilisers; cached by \tikzfig
+% Added 2026-12-13 (figure pass). Element colours: H amber, O crimson, N primary, C steel.
+% Values (atomic masses H 1.008, C 12.01, N 14.01, O 16.00): H2O H 11.19, O 88.81; urea C 20.00, O 26.64,
+% N 46.65, H 6.71; NH4NO3 N 35.00, H 5.04, O 59.96 (mass per cent).
+\begin{tikzpicture}[font=\footnotesize,x=0.085cm]
+\tikzset{seg/.style={draw=white,line width=0.6pt}}
+% row y positions
+\def\bh{0.62}
+% --- water, by number of atoms
+\node[anchor=east,align=right,font=\small] at (-2,4.2){\(\mathrm{H_2O}\)\\by number of atoms};
+\fill[cAmber!80,seg] (0,3.9) rectangle (66.67,3.9+\bh);
+\fill[cCrim!75,seg] (66.67,3.9) rectangle (100,3.9+\bh);
+\node at (33.3,4.21){H: 2 of 3 atoms (66.7\%)};
+\node[text=white] at (83.3,4.21){O: 1 of 3 (33.3\%)};
+% --- water, by mass
+\node[anchor=east,align=right,font=\small] at (-2,3.1){\(\mathrm{H_2O}\)\\by mass};
+\fill[cAmber!80,seg] (0,2.8) rectangle (11.19,2.8+\bh);
+\fill[cCrim!75,seg] (11.19,2.8) rectangle (100,2.8+\bh);
+\node at (5.6,3.11){H};
+\node[text=white] at (55.6,3.11){O 88.81\%};
+\node[anchor=south,text=cAmber!70!black,inner sep=1pt] at (5.6,2.8+\bh){11.19\%};
+% --- urea, by mass
+\node[anchor=east,align=right,font=\small] at (-2,1.7){urea, \(\mathrm{CO(NH_2)_2}\)\\by mass};
+\fill[cSteel!80,seg] (0,1.4) rectangle (20.00,1.4+\bh);
+\fill[cCrim!75,seg] (20.00,1.4) rectangle (46.64,1.4+\bh);
+\fill[cPrim!80,seg] (46.64,1.4) rectangle (93.29,1.4+\bh);
+\fill[cAmber!80,seg] (93.29,1.4) rectangle (100,1.4+\bh);
+\node[text=white] at (10.0,1.71){C 20.0};
+\node[text=white] at (33.3,1.71){O 26.6};
+\node[text=white,font=\footnotesize\bfseries] at (70.0,1.71){N 46.7\%};
+\node[anchor=south,text=cAmber!70!black,inner sep=1pt] at (96.6,1.4+\bh){H 6.7};
+% --- ammonium nitrate, by mass
+\node[anchor=east,align=right,font=\small] at (-2,0.6){ammonium nitrate,\\\(\mathrm{NH_4NO_3}\), by mass};
+\fill[cPrim!80,seg] (0,0.3) rectangle (35.00,0.3+\bh);
+\fill[cAmber!80,seg] (35.00,0.3) rectangle (40.04,0.3+\bh);
+\fill[cCrim!75,seg] (40.04,0.3) rectangle (100,0.3+\bh);
+\node[text=white,font=\footnotesize\bfseries] at (17.5,0.61){N 35.0\%};
+\node[anchor=north,text=cAmber!70!black,inner sep=1pt] at (37.5,0.3){H 5.0};
+\node[text=white] at (70.0,0.61){O 60.0};
+% axis
+\draw[cInk,thin line] (0,-0.25)--(100,-0.25);
+\foreach \p in {0,25,50,75,100}{\draw[cInk,thin line] (\p,-0.25)--(\p,-0.33); \node[anchor=north] at (\p,-0.33){\p};}
+\node[anchor=north] at (50,-0.72){share / per cent};
+\end{tikzpicture}

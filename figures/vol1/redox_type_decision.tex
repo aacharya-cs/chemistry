@@ -1,0 +1,23 @@
+% fig:redox-type-decision: deciding the type of a reaction from its oxidation-number changes (the method box of sec:redox-types-redox-reactions)
+\begin{tikzpicture}[font=\footnotesize,execute at begin node={\hyphenpenalty=10000\relax},
+  q/.style={draw=cInk,fill=cMoon,rounded corners=2pt,align=center,text width=31mm,inner sep=4pt,thin line},
+  leafgrey/.style={draw=cSteel,fill=hlgreybg,rounded corners=2pt,align=center,text width=50mm,inner sep=4pt,thin line},
+  leafblue/.style={draw=cPrim,fill=hlbluebg,rounded corners=2pt,align=center,text width=50mm,inner sep=4pt,thin line},
+  leafred/.style={draw=cCrim,fill=hlredbg,rounded corners=2pt,align=center,text width=50mm,inner sep=4pt,thin line},
+  leafteal/.style={draw=cTeal,fill=hltealbg,rounded corners=2pt,align=center,text width=50mm,inner sep=4pt,thin line},
+  yes/.style={-bookhead,thick,cInk},
+  lab/.style={font=\footnotesize\itshape,text=cSteel,fill=white,inner sep=1pt}]
+\node[q,text width=42mm] (q1) at (0,0) {assign oxidation numbers to every element:\\\textbf{does any change?}};
+\node[leafgrey] (no) at (-5.3,-2.0) {\textbf{not redox}: ions change partners or regroup,\\$\mathrm{AgNO_3 + NaCl \to AgCl + NaNO_3}$,\\$\mathrm{CaCO_3 \to CaO + CO_2}$};
+\node[q] (q2) at (0,-2.0) {\textbf{how many elements} change?};
+\node[leafblue] (two) at (5.3,-2.0) {\textbf{ordinary redox}: combination, decomposition or displacement,\\$\mathrm{Zn + CuSO_4 \to ZnSO_4 + Cu}$};
+\node[q] (q3) at (0,-4.0) {\textbf{one element}: how do its states change?};
+\node[leafred,anchor=north] (dis) at (-2.9,-5.2) {\textbf{disproportionation}\\one state $\to$ two, one up and one down\\$\mathrm{Cl_2 + 2OH^- \to Cl^- + ClO^- + H_2O}$\\Cl: $0 \to -1$ and $+1$};
+\node[leafteal,anchor=north] (com) at (2.9,-5.2) {\textbf{comproportionation}\\two states $\to$ one between them\\$\mathrm{IO_3^- + 5I^- + 6H^+ \to 3I_2 + 3H_2O}$\\I: $+5$ and $-1 \to 0$};
+\draw[yes] (q1.west) -| node[lab,pos=0.25] {no} (no.north);
+\draw[yes] (q1.south) -- node[lab] {yes} (q2.north);
+\draw[yes] (q2.east) -- node[lab] {two} (two.west);
+\draw[yes] (q2.south) -- node[lab] {one} (q3.north);
+\draw[yes] (q3.south) -- ++(0,-0.4) -| (dis.north);
+\draw[yes] (q3.south) -- ++(0,-0.4) -| (com.north);
+\end{tikzpicture}

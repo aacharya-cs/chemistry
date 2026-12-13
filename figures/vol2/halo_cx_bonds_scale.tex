@@ -1,0 +1,24 @@
+% fig:halo-cx-bonds-scale: the four C-X bonds of CH3X with bond lengths drawn to scale
+% (0.018 cm per pm: 139, 178, 193, 214 pm), atoms as discs of 0.35 x covalent radius
+% (C 77, F 71, Cl 99, Br 114, I 133 pm), and bond enthalpies as bars (0.008 cm per kJ/mol:
+% 452, 351, 293, 234). Values as Table tab:halo-cx-bonds. Cached by \tikzfig.
+\begin{tikzpicture}[font=\small]
+\def\k{0.018}
+\node[font=\small\bfseries,text=cInk,anchor=south] at (2.0,0.75) {bond length (to scale)};
+\node[font=\small\bfseries,text=cInk,anchor=south west] at (6.0,0.75) {bond enthalpy / $\mathrm{kJ\,mol^{-1}}$};
+\foreach \X/\y/\len/\rad/\enth/\col in {F/0/139/71/452/cTeal,Cl/-1.35/178/99/351/cFor,Br/-2.8/193/114/293/cAcc,I/-4.65/214/133/234/cPlum}{
+  \pgfmathsetmacro{\xx}{\len*\k}
+  \pgfmathsetmacro{\rc}{77*0.35*\k}
+  \pgfmathsetmacro{\rx}{\rad*0.35*\k}
+  \pgfmathsetmacro{\bar}{\enth*0.008}
+  \draw[cInk,line width=2pt] (0,\y)--(\xx,\y);
+  \fill[cGrey!70,draw=cInk,thin line] (0,\y) circle (\rc);
+  \node[font=\small,text=cInk] at (0,\y) {C};
+  \fill[\col!35,draw=\col,thin line] (\xx,\y) circle (\rx);
+  \node[font=\small\bfseries,text=\col!70!black] at (\xx,\y) {\X};
+  \node[font=\small,text=cSteel,anchor=south,fill=white,inner sep=1pt] at ({\xx/2},\y+0.12) {\len\ pm};
+  \fill[\col!55,draw=\col,thin line] (6.0,\y-0.22) rectangle ({6.0+\bar},\y+0.22);
+  \node[font=\small,text=\col!70!black,anchor=west] at ({6.0+\bar},\y) {\enth};
+}
+\draw[cInk,thin line] (6.0,1.0)--(6.0,-5.1);
+\end{tikzpicture}

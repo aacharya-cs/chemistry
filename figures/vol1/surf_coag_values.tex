@@ -1,0 +1,27 @@
+% fig:surf-coag-values: coagulating values of six electrolytes for a negative As2S3 sol, log scale, data of tab:surf-coag-values; bars coloured by the charge of the cation (1+ primary, 2+ teal, 3+ crimson); powers relative to NaCl 51/0.69 = 74 and 51/0.093 = 550; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot,width=11cm,height=6.4cm,
+  ymode=log,ymin=0.03,ymax=400,log origin=infty,
+  xmin=0.4,xmax=6.6,
+  xtick={1,2,3,4,5,6},
+  xticklabels={NaCl,KCl,\(\mathrm{KNO_3}\),\(\mathrm{MgCl_2}\),\(\mathrm{BaCl_2}\),\(\mathrm{AlCl_3}\)},
+  ytick={0.1,1,10,100},yticklabels={0.1,1,10,100},
+  ylabel={coagulating value / \(\mathrm{mmol\,L^{-1}}\)},
+  ymajorgrids,grid style={cGrey!35,hair line},
+  axis x line*=bottom,x axis line style={-},
+  every axis plot/.append style={ybar,bar width=8mm,thin line,bar shift=0pt},
+  clip=false]
+\addplot[draw=cPrim,fill=cPrim!45] coordinates {(1,51)(2,49.5)(3,50)};
+\addplot[draw=cTeal,fill=cTeal!45] coordinates {(4,0.72)(5,0.69)};
+\addplot[draw=cCrim,fill=cCrim!45] coordinates {(6,0.093)};
+\node[anchor=south,font=\footnotesize] at (axis cs:1,51) {51};
+\node[anchor=south,font=\footnotesize] at (axis cs:2,49.5) {49.5};
+\node[anchor=south,font=\footnotesize] at (axis cs:3,50) {50};
+\node[anchor=south,font=\footnotesize] at (axis cs:4,0.72) {0.72};
+\node[anchor=south,font=\footnotesize] at (axis cs:5,0.69) {0.69};
+\node[anchor=south,font=\footnotesize] at (axis cs:6,0.093) {0.093};
+\node[cPrim,font=\small] at (axis cs:2,190) {\(\mathrm{Na^+}\), \(\mathrm{K^+}\): relative power 1};
+\node[cTeal,font=\small,align=center] at (axis cs:4.5,6) {\(\mathrm{Mg^{2+}}\), \(\mathrm{Ba^{2+}}\):\\power about 74};
+\node[cCrim,font=\small,align=center,anchor=south] at (axis cs:6,0.19) {\(\mathrm{Al^{3+}}\):\\power\\about 550};
+\end{axis}
+\end{tikzpicture}

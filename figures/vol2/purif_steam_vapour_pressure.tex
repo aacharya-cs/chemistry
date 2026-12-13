@@ -1,21 +1,22 @@
 % fig:purif-steam-vapour-pressure: vapour pressures of water, aniline and their sum (Antoine data) (new 2026-12-06); cached by \tikzfig
 \begin{tikzpicture}
-\begin{axis}[width=10.5cm,height=6.6cm,xmin=60,xmax=110,ymin=0,ymax=1000,
-  xlabel={temperature / $^\circ$C},ylabel={vapour pressure / mm Hg},
-  ytick={0,200,400,600,760,1000},xtick={60,70,80,90,98.4,110},
+\begin{axis}[width=10.5cm,height=6.6cm,xmin=333.15,xmax=383.15,ymin=0,ymax=1000,
+  xlabel={temperature / K},ylabel={vapour pressure / mmHg},
+  ytick={0,200,400,600,760,1000},xtick={333.15,343.15,353.15,363.15,371.55,383.15},
+  xticklabels={333,343,353,363,371.6,383},
   xticklabel style={/pgf/number format/fixed},
   tick label style={font=\small},label style={font=\small}]
-\addplot[hlblue,very thick,smooth] coordinates {(60,149.0) (65,187.1) (70,233.2) (75,288.5) (80,354.5) (85,432.9) (90,525.3) (95,633.6) (100,760.1) (105,906.9) (110,1076.5)};
-\addplot[hlamb,very thick,smooth] coordinates {(60,6.3) (65,8.3) (70,10.9) (75,14.1) (80,18.1) (85,23.1) (90,29.2) (95,36.5) (100,45.4) (105,56.1) (110,68.8)};
-\addplot[hlvio,very thick,smooth,dashed] coordinates {(60,155.3) (65,195.4) (70,244.1) (75,302.6) (80,372.7) (85,456.0) (90,554.4) (95,670.2) (100,805.5) (105,963.0) (110,1145.3)};
-\addplot[ink,densely dashed] coordinates {(60,760) (110,760)};
-\addplot[ink,densely dotted] coordinates {(98.4,0) (98.4,760)};
-\addplot[ink,densely dotted] coordinates {(100,0) (100,760)};
-\fill[ink] (axis cs:98.4,760) circle (1.8pt);
-\node[font=\small,anchor=south west] at (axis cs:60.5,762) {atmospheric pressure, 760 mm Hg};
-\node[hlvio,font=\small,anchor=east] at (axis cs:95.8,800) {sum};
-\node[hlblue,font=\small,anchor=west] at (axis cs:100.6,700) {water};
-\node[hlamb,font=\small,anchor=south] at (axis cs:85,40) {aniline (b.p.\ 184\,$^\circ$C)};
-\node[font=\small,anchor=north west,align=left] at (axis cs:61,640) {the mixture boils at 98.4\,$^\circ$C,\\where $p_\mathrm{water}=718$ and\\$p_\mathrm{aniline}=42$ mm Hg};
+\addplot[hlblue,very thick,smooth] coordinates {(333.15,149.0) (338.15,187.1) (343.15,233.2) (348.15,288.5) (353.15,354.5) (358.15,432.9) (363.15,525.3) (368.15,633.6) (373.15,760.1) (378.15,906.9) (383.15,1076.5)};
+\addplot[hlamb,very thick,smooth] coordinates {(333.15,6.3) (338.15,8.3) (343.15,10.9) (348.15,14.1) (353.15,18.1) (358.15,23.1) (363.15,29.2) (368.15,36.5) (373.15,45.4) (378.15,56.1) (383.15,68.8)};
+\addplot[hlvio,very thick,smooth,dashed] coordinates {(333.15,155.3) (338.15,195.4) (343.15,244.1) (348.15,302.6) (353.15,372.7) (358.15,456.0) (363.15,554.4) (368.15,670.2) (373.15,805.5) (378.15,963.0) (383.15,1145.3)};
+\addplot[ink,densely dashed] coordinates {(333.15,760) (383.15,760)};
+\addplot[ink,densely dotted] coordinates {(371.55,0) (371.55,760)};
+\addplot[ink,densely dotted] coordinates {(373.15,0) (373.15,760)};
+\fill[ink] (axis cs:371.55,760) circle (1.8pt);
+\node[font=\small,anchor=south west] at (axis cs:333.65,762) {atmospheric pressure, 760 mmHg};
+\node[hlvio,font=\small,anchor=east] at (axis cs:368.95,800) {sum};
+\node[hlblue,font=\small,anchor=west] at (axis cs:373.75,700) {water};
+\node[hlamb,font=\small,anchor=south] at (axis cs:358.15,40) {aniline (b.p.\ 457 K)};
+\node[font=\small,anchor=north west,align=left] at (axis cs:334.15,640) {the mixture boils at 371.6 K,\\where $p_\mathrm{water}=718$ and\\$p_\mathrm{aniline}=42$ mmHg};
 \end{axis}
 \end{tikzpicture}

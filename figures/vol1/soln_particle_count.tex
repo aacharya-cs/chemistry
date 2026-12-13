@@ -1,0 +1,37 @@
+% fig:soln-particle-count: drawn 2026-12-13; cached by \tikzfig
+% Four formula units dissolved in each case: glucose 4 particles (i = 1); NaCl 4 Na+ + 4 Cl- = 8 (i = 2);
+% ethanoic acid in benzene, 4 molecules -> 2 hydrogen-bonded dimers (i = 1/2).
+% Ions follow the book's charge colours: positive crimson with +, negative primary with -.
+\begin{tikzpicture}[font=\small]
+% ---------- (a) glucose in water
+\begin{scope}
+\filldraw[fill=cPrim!10,draw=cInk,line width=0.6pt,rounded corners=2pt] (0,0) rectangle (3.8,2.3);
+\foreach \x/\y in {0.8/0.65,2.6/0.55,1.4/1.65,3.0/1.6}{
+  \filldraw[fill=cFor!35,draw=cFor,thin line] (\x,\y) +(0:0.2)--+(60:0.2)--+(120:0.2)--+(180:0.2)--+(240:0.2)--+(300:0.2)--cycle;}
+\node[anchor=south] at (1.9,2.35){glucose in water};
+\node[anchor=north,align=center] at (1.9,-0.08){4 molecules $\to$ 4 particles\\$i = 1$};
+\end{scope}
+% ---------- (b) NaCl in water
+\begin{scope}[xshift=4.4cm]
+\filldraw[fill=cPrim!10,draw=cInk,line width=0.6pt,rounded corners=2pt] (0,0) rectangle (3.8,2.3);
+\foreach \x/\y in {0.5/0.5,1.6/1.85,2.5/0.7,3.35/1.75}{
+  \filldraw[fill=cCrim!30,draw=cCrim,thin line] (\x,\y) circle (0.13); \node[cCrim,font=\small] at (\x,\y){$+$};}
+\foreach \x/\y in {0.65/1.55,1.55/0.75,2.45/1.55,3.3/0.45}{
+  \filldraw[fill=cPrim!30,draw=cPrim,thin line] (\x,\y) circle (0.19); \node[cPrim,font=\small] at (\x,\y){$-$};}
+\node[anchor=south] at (1.9,2.35){NaCl in water};
+\node[anchor=north,align=center] at (1.9,-0.08){4 formula units $\to$ 8 ions\\$i = 2$};
+\end{scope}
+% ---------- (c) ethanoic acid in benzene
+\begin{scope}[xshift=8.8cm]
+\filldraw[fill=cAmber!22,draw=cInk,line width=0.6pt,rounded corners=2pt] (0,0) rectangle (3.8,2.3);
+\foreach \x/\y in {1.15/0.65,2.45/1.4}{
+  \filldraw[fill=cAcc!35,draw=cAcc,thin line] (\x-0.62,\y-0.22) rectangle (\x-0.18,\y+0.22);
+  \filldraw[fill=cAcc!35,draw=cAcc,thin line] (\x+0.18,\y-0.22) rectangle (\x+0.62,\y+0.22);
+  \draw[cAcc,thin line,dash pattern=on 1.5pt off 1pt] (\x-0.18,\y+0.1)--(\x+0.18,\y+0.1);
+  \draw[cAcc,thin line,dash pattern=on 1.5pt off 1pt] (\x-0.18,\y-0.1)--(\x+0.18,\y-0.1);
+  \draw[cSteel,thin line,dash pattern=on 2pt off 1.5pt,rounded corners=3pt] (\x-0.75,\y-0.33) rectangle (\x+0.75,\y+0.33);}
+\node[anchor=south] at (1.9,2.35){ethanoic acid in benzene};
+\node[anchor=north,align=center] at (1.9,-0.08){4 molecules $\to$ 2 dimers\\$i = \tfrac{1}{2}$};
+\node[cSteel,anchor=south,font=\small] at (2.45,1.76){H-bonded dimer};
+\end{scope}
+\end{tikzpicture}

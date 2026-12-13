@@ -15,8 +15,8 @@ that some substances react with others, and that measurements carry units.
 
 \begin{motivbox}{What this chapter does, and what it builds on}
 It starts from what can be seen and handled: the states of matter, and the sorting of matter into elements,
-compounds and mixtures. It then fixes the language of measurement (SI units, significant figures, unit
-conversion) that every later number in the book uses. With these tools it follows the historical argument
+compounds and mixtures. It then fixes the language of measurement (SI units, significant figures,
+dimensions) that every later number in the book uses. With these tools it follows the historical argument
 that matter is made of atoms: the laws of chemical combination, found by careful weighing, and Dalton's
 atomic theory, which explains them. Atoms are far too small to weigh one at a time, so the chapter builds the
 scale of atomic masses and the \emph{mole}, the counting unit that turns a mass on a balance into a number of
@@ -29,8 +29,8 @@ its composition; and the mole counts its particles. What the elementary picture 
 substance has the state it has, why the laws hold exactly and not just roughly, why a calculator's answer must
 be cut down to a few digits, and how a theory of invisible atoms could be tested with a balance. Those
 ``why''s are where this chapter begins. The only mathematics it needs is powers of ten, rearranging a
-formula and ratios; toolkit boxes set out the methods built on them (unit conversion, significant figures, the
-mole as a conversion factor) where each is first used.
+formula and ratios; toolkit boxes set out the chemist's methods built on them (significant figures, the mole
+as a conversion factor, the before--change--after table, millimoles) where each is first used.
 
 Nothing earlier is assumed, so this chapter is the base of the whole book. The particles inside the atom,
 and the isotopes that make atomic masses non-integral, are the subject of \chref{ch:atom}. The distinction
@@ -104,8 +104,8 @@ substances are solids, some liquids and some gases.
 
 Experiment establishes three facts about particles: they are very small, there are spaces between
 them, and they are always moving (a drop of ink spreads through still water and the smell of hot food spreads
-across a room, both by \emph{diffusion}\index{diffusion}). It also showed that particles attract one another, since a lump
-of chalk or iron has to be broken by force. What it left unexplained is why water should be a liquid, oxygen a
+across a room, both by \emph{diffusion}\index{diffusion}). Particles also attract one another, since a lump
+of chalk or iron has to be broken by force. What these facts leave unexplained is why water should be a liquid, oxygen a
 gas and salt a solid at the same room temperature.
 
 Every substance is made of particles that attract one another, and every particle is moving, so two influences
@@ -156,8 +156,8 @@ The forces that hold particles together are the subject of \chref{ch:bonding} (h
 water, with molecules lighter than those of oxygen, is a liquid), and the gaseous and liquid states are
 treated quantitatively in \chref{ch:gases}.
 
-A puzzling observation: while ice melts, a thermometer in it stays at \(0\,^\circ\mathrm{C}\),
-however strongly it is heated, and boiling water stays at \(100\,^\circ\mathrm{C}\). The particle picture
+A puzzling observation: while ice melts, a thermometer in it stays at \(273\ \mathrm{K}\) (\(0\,^\circ\mathrm{C}\)),
+however strongly it is heated, and boiling water at \(1\ \mathrm{bar}\) stays at \(373\ \mathrm{K}\) (\(100\,^\circ\mathrm{C}\)). The particle picture
 explains it. Temperature measures the average kinetic energy of the particles. During melting, the heat
 supplied goes into pulling particles out of their fixed sites against the attractions, not into making them
 move faster, so the temperature does not rise until the last crystal has gone. This hidden heat is the
@@ -169,11 +169,11 @@ turning a liquid into a gas separates the molecules completely, while melting on
 \begin{figure}[htbp]
 \centering
 \tikzfig{basic_heating_curve}
-\figcaption{fig:basic-heating-curve}{Heating curve of water at 1\,bar, heat supplied at a steady rate. The temperature rises only while a single state is being warmed; on the two flat steps all the heat goes into overcoming attractions, so two states coexist at a fixed temperature. Plateau lengths are schematic: to scale, the boiling step would be about seven times as long as the melting step.}
+\figcaption{fig:basic-heating-curve}{Heating curve of water at 1\,bar, heat supplied at a steady rate. The temperature rises only while a single state is being warmed; on the two flat steps all the heat goes into overcoming attractions, so two states coexist at a fixed temperature (\(273\ \mathrm{K}\) for melting, \(373\ \mathrm{K}\) for boiling). Plateau lengths are schematic: to scale, the boiling step would be about seven times as long as the melting step.}
 \end{figure}
 
 \begin{exbox}{How far apart are the molecules of steam?}\label{ex:basic-steam-spacing}
-\textbf{What we know.} At \(100\,^\circ\mathrm{C}\) and \(1\ \mathrm{bar}\), \(1\ \mathrm{g}\) of liquid water
+\textbf{What we know.} At \(373\ \mathrm{K}\) and \(1\ \mathrm{bar}\), \(1\ \mathrm{g}\) of liquid water
 occupies about \(1.04\ \mathrm{cm^3}\) and \(1\ \mathrm{g}\) of steam about \(1720\ \mathrm{cm^3}\). The number
 of molecules is the same in both, since it is the same gram of water.
 
@@ -336,9 +336,15 @@ The particle picture draws the line sharply. In a physical change the particles 
 when ice melts, every \(\mathrm{H_2O}\) molecule survives, and only the arrangement of the molecules changes.
 In a chemical change atoms are regrouped into new particles: when hydrogen burns, \(\mathrm{H{-}H}\) and
 \(\mathrm{O{=}O}\) bonds break and \(\mathrm{O{-}H}\) bonds form, so the molecules after the change are of a
-different kind from those before. The visible signs (gas, precipitate, colour, heat) are only clues to this
+different kind from those before (Figure~\ref{fig:basic-physical-chemical-change}). The visible signs (gas, precipitate, colour, heat) are only clues to this
 regrouping, and clues can mislead: boiling water gives off a gas without any new substance forming, and a
 solution of copper sulphate becomes paler on dilution without any reaction.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{basic_physical_chemical_change}
+\figcaption{fig:basic-physical-chemical-change}{Physical and chemical change at the particle level (O crimson, H grey). (a) When ice melts, the nine \(\mathrm{H_2O}\) molecules before are the nine \(\mathrm{H_2O}\) molecules after; only their arrangement and motion change. (b) When hydrogen burns, no \(\mathrm{H_2}\) or \(\mathrm{O_2}\) molecule survives: the same 8 H and 4 O atoms are regrouped into a new kind of particle, \(\mathrm{H_2O}\).}
+\end{figure}
 
 \inwords{Ask what has happened to the particles. Same particles in a new arrangement: physical change. New
 particles made by regrouping atoms: chemical change.}
@@ -354,13 +360,13 @@ distinction returns, sharpened, in \chref{ch:thermo}.
 \inwords{Double the sample: an extensive property doubles, an intensive one stays the same. Divide one
 extensive property by another and the doubling cancels, so the result is intensive.}
 
-Intensive properties are the ones that identify a substance, because they do not depend on how much of it is
-happen to have. A forensic chemist identifies a white powder by its melting point and density, not by its mass
+Intensive properties are the ones that identify a substance, because they do not depend on how much of it
+happens to be present. A forensic chemist identifies a white powder by its melting point and density, not by its mass
 or volume.
 
 \begin{exbox}{Classifying properties and changes}\label{ex:basic-classify-changes}
 \textbf{What we know.} (a) Sugar dissolves in tea. (b) Milk turns sour. (c) A candle's wax melts. (d) The
-candle's wick burns. (e) The boiling point of ethanol is \(78\,^\circ\mathrm{C}\). (f) The mass of a gold
+candle's wick burns. (e) The boiling point of ethanol is \(351\ \mathrm{K}\). (f) The mass of a gold
 bar is \(1\ \mathrm{kg}\).
 
 \textbf{What we want.} For (a)--(d), physical or chemical change; for (e) and (f), intensive or extensive
@@ -394,7 +400,7 @@ little until they are measured, in agreed units, with a known uncertainty.
 
 \begin{remarkbox}{Review questions}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item Why does the temperature of a beaker of melting ice stay at \(0\,^\circ\mathrm{C}\) while it is heated?
+\item Why does the temperature of a beaker of melting ice stay at \(273\ \mathrm{K}\) while it is heated?
   (The heat goes into breaking particles out of their fixed sites against the attractions, the latent heat,
   not into increasing their kinetic energy; the temperature rises only when all the ice has melted.)
 \item Steam occupies about \(1650\) times the volume of the same mass of liquid water. Are steam molecules
@@ -495,116 +501,14 @@ A prefix applies to the unit \emph{before} it is squared or cubed. Since \(1\ \m
 to cube the factor is the commonest error in converting densities and concentrations.
 \end{misconception}
 
-The prefixes span only factors up to \(10^{\pm12}\), but chemistry reaches far beyond that: the mass of an
-electron and the number of molecules in a glass of water are not conveniently written with any prefix. For
-such numbers we need a compact way of writing powers of ten themselves.
-
 \subsection{Scientific notation and dimensional analysis}\label{sec:basic-scientific-notation-dimensional}
 
-Chemistry handles numbers from the mass of an electron, which written out in kilograms has thirty zeros after
-the decimal point before its first significant digit, to the number of molecules in a glass of water, about \(8\times10^{24}\). Writing all those zeros
-is slow and invites mistakes. \textbf{Scientific notation}\index{scientific notation} writes any number as \(a\times10^{b}\), with
-\(1\le a<10\) and \(b\) an integer: the electron's mass is \(9.11\times10^{-31}\ \mathrm{kg}\). The rules of
-arithmetic follow from the laws of indices. To multiply, multiply the \(a\)'s and add the exponents:
-\((5.6\times10^5)(6.9\times10^8) = 38.64\times10^{13} = 3.864\times10^{14}\). To add or subtract, first write
-both numbers with the same exponent: \(6.65\times10^4 + 8.97\times10^3 = 6.65\times10^4 + 0.897\times10^4 =
-7.547\times10^4\). (How many of these digits to keep is settled in Section~\ref{sec:basic-accuracy-precision-significant}.)
+The prefixes span only factors up to \(10^{\pm12}\); numbers beyond them are written in \textbf{scientific notation}\index{scientific notation},
+\(a\times10^{b}\) with \(1\le a<10\): the electron's mass is \(9.11\times10^{-31}\ \mathrm{kg}\), and a glass of
+water holds about \(8\times10^{24}\) molecules (how many digits of \(a\) to keep is settled in
+Section~\ref{sec:basic-accuracy-precision-significant}).
 
-\inwords{The number \(a\) carries the digits; the power of ten carries the size. A positive power counts how
-many places the decimal point has moved to the left to bring the number between \(1\) and \(10\); a negative
-power counts how many places it has moved to the right.}
-
-All the rules come from one fact about powers: \(10^m\times10^n = 10^{m+n}\), because \(10^m\) is \(m\) tens
-multiplied together and \(10^n\) is \(n\) more. Division undoes multiplication, so \(10^m/10^n = 10^{m-n}\);
-taking \(m = n\) gives \(10^0 = 1\), and taking \(m = 0\) gives \(10^{-n} = 1/10^n\).
-
-\begin{exbox}{Arithmetic with very large and very small numbers}\label{ex:basic-sci-notation}
-\textbf{What we know.} There are about \(3.3\times10^{22}\) molecules in \(1.0\ \mathrm{g}\) of water, and the
-mass of one water molecule is \(3.0\times10^{-23}\ \mathrm{g}\).
-
-\textbf{What we want.} (a) The number of molecules in \(250\ \mathrm{g}\) of water (a glass); (b) the product
-(number of molecules in \(1.0\ \mathrm{g}\)) \(\times\) (mass of one molecule), as a check.
-
-\textbf{Plan.} (a) Multiply the front numbers and add the powers. (b) Multiply and see whether the answer is \(1.0\ \mathrm{g}\),
-as it must be.
-
-\textbf{Solve.} (a) \(250 = 2.5\times10^2\), so \((2.5\times10^2)(3.3\times10^{22}) = 8.25\times10^{24}\),
-about \(8\times10^{24}\) molecules, the figure quoted above. (b)
-\((3.3\times10^{22})(3.0\times10^{-23}\ \mathrm{g}) = 9.9\times10^{-1}\ \mathrm{g} \approx 1.0\ \mathrm{g}\).
-
-\textbf{Check.} In (b) the powers \(22\) and \(-23\) add to \(-1\), and \(3.3\times3.0\) is about \(10\), so the
-answer is about \(10\times10^{-1} = 1\): consistent. A sign slip in the power would have given
-\(10^{45}\ \mathrm{g}\), more than the mass of the Sun, which the size check catches at once.
-\end{exbox}
-
-Scientific notation looks after the number; the unit needs equal care. Converting a quantity from one unit to
-another is the commonest calculation in chemistry, and there is one method that is never wrong. It rests on
-the idea already met: a quantity is a number times a unit, and multiplying by \(1\) does not change it.
-
-To change units we use \textbf{dimensional analysis}\index{dimensional analysis} (the factor-label method). A conversion factor is a
-fraction equal to one, such as \(\dfrac{1000\ \mathrm{g}}{1\ \mathrm{kg}}\); multiplying by it changes the units
-but not the quantity. Units are treated as algebraic symbols that cancel, so the factors are chosen to cancel
-the unit given and leave the unit wanted.
-
-\inwords{Since \(1000\ \mathrm{g}\) and \(1\ \mathrm{kg}\) are the same mass, the fraction
-\(1000\ \mathrm{g}/1\ \mathrm{kg}\) equals \(1\), and so does its upside-down version. Multiply by whichever
-version puts the unit to be removed on the opposite side of the fraction line, and it cancels.}
-
-\begin{methodbox}{Maths toolkit: dimensional analysis (unit conversion)}
-\begin{enumerate}
-\tightlist
-\item Write the given quantity as a number \emph{with} its unit, as a fraction if the unit is a ratio:
-  \(0.997\ \mathrm{g\,cm^{-3}} = 0.997\ \dfrac{\mathrm{g}}{\mathrm{cm^3}}\).
-\item For each unit to be changed, write the relation between old and new units (\(1\ \mathrm{kg} = 1000\ \mathrm{g}\)).
-\item Turn the relation into a factor with the \emph{old} unit on the opposite side from where it sits in the
-  quantity: grams on top in the quantity, so grams on the bottom of the factor.
-\item For a squared or cubed unit, square or cube the whole relation first:
-  \(1\ \mathrm{m} = 100\ \mathrm{cm}\) gives \(1\ \mathrm{m^3} = 10^6\ \mathrm{cm^3}\).
-\item Chain the factors, cancel units like algebra, and check that exactly the wanted unit is left.
-\item Multiply out the numbers in scientific notation, and ask whether the size is sensible.
-\end{enumerate}
-\end{methodbox}
-
-\begin{exbox}{Converting a density}\label{ex:basic-density-conversion}
-The density of water at \(25\,^\circ\mathrm{C}\) is \(0.997\ \mathrm{g\,cm^{-3}}\). Express it in
-\(\mathrm{kg\,m^{-3}}\). We need to replace grams by kilograms and \(\mathrm{cm^3}\) by \(\mathrm{m^3}\), and
-\(1\ \mathrm{m^3} = (100\ \mathrm{cm})^3 = 10^6\ \mathrm{cm^3}\):
-\[
-0.997\ \frac{\mathrm{g}}{\mathrm{cm^3}} \times \frac{1\ \mathrm{kg}}{1000\ \mathrm{g}} \times
-\frac{10^6\ \mathrm{cm^3}}{1\ \mathrm{m^3}} = 997\ \mathrm{kg\,m^{-3}}.
-\]
-The grams and cubic centimetres cancel and \(\mathrm{kg\,m^{-3}}\) survives, so the setup is right. A useful
-check: \(1\ \mathrm{g\,cm^{-3}} = 1000\ \mathrm{kg\,m^{-3}}\) always.
-
-\textbf{Check the size.} A cubic metre of water is a tank a metre on each side; that it weighs about a tonne
-(\(1000\ \mathrm{kg}\)) is a fact worth remembering, and it agrees.
-\end{exbox}
-
-\begin{exbox}{A chain of factors}\label{ex:basic-chain-factors}
-\textbf{What we know.} A sample of drinking water contains \(0.25\ \mathrm{mg}\) of fluoride per
-\(250\ \mathrm{mL}\) glass.
-
-\textbf{What we want.} The fluoride content in grams per litre, and in grams per cubic metre (the unit used
-for a water-supply reservoir).
-
-\textbf{Plan.} Write the ratio as a fraction with units; convert milligrams to grams (top) and millilitres to
-litres (bottom); then litres to cubic metres, using \(1\ \mathrm{m^3} = 1000\ \mathrm{L}\).
-
-\textbf{Solve.}
-\[
-\frac{0.25\ \mathrm{mg}}{250\ \mathrm{mL}} \times \frac{1\ \mathrm{g}}{1000\ \mathrm{mg}} \times
-\frac{1000\ \mathrm{mL}}{1\ \mathrm{L}} = 1.0\times10^{-3}\ \mathrm{g\,L^{-1}},
-\qquad
-1.0\times10^{-3}\ \frac{\mathrm{g}}{\mathrm{L}} \times \frac{1000\ \mathrm{L}}{1\ \mathrm{m^3}}
-= 1.0\ \mathrm{g\,m^{-3}}.
-\]
-
-\textbf{Check.} In the first chain, mg cancels mg and mL cancels mL, leaving g over L. The factor
-\(1000\ \mathrm{mL}/1\ \mathrm{L}\) has mL on top because mL was on the bottom of the quantity. Sizes: a litre is
-four glasses, so \(1\ \mathrm{mg}\) per litre, which is \(10^{-3}\ \mathrm{g\,L^{-1}}\), as found.
-\end{exbox}
-
-The phrase ``dimensional analysis'' has a second, equally useful meaning. Every quantity has a
+The unit needs as much care as the number. In \textbf{dimensional analysis}\index{dimensional analysis} every quantity has a
 \textbf{dimension}, the kind of thing it is: a mass, a length, a time, or a combination such as length cubed
 (volume) or mass per length cubed (density). Quantities can be added, subtracted or equated only if they have
 the same dimension: a mass can never equal a volume, however the numbers are chosen. So the two sides of any
@@ -617,17 +521,10 @@ If a calculation is set up correctly, the unwanted units cancel and the desired 
 do not come out right, the \emph{setup} is wrong, however clean the arithmetic. Carry units through every step.
 \end{ideabox}
 
-\begin{misconception}
-The factor is not chosen by guesswork about whether to ``multiply or divide by \(1000\)''. Converting
-\(2.5\ \mathrm{kg}\) to grams by \(2.5\ \mathrm{kg}\times\dfrac{1\ \mathrm{kg}}{1000\ \mathrm{g}}\) gives
-\(0.0025\ \mathrm{kg^2\,g^{-1}}\): the units have not cancelled, they have multiplied, which shows the factor
-is upside down. Write the units and let them decide.
-\end{misconception}
-
 Dimensional analysis has a limit worth knowing: it checks units, not pure numbers. A formula that is wrong by
 a factor of \(2\), or by \(\pi\), has the right units and passes the check. Units catch a wrong setup, never a
-forgotten coefficient. With the toolkit in place, the two quantities that chemistry converts most often,
-density and temperature, can be treated properly.
+forgotten coefficient. The two quantities that chemistry converts most often, density and temperature, come
+next.
 
 \subsection{Density and temperature}\label{sec:basic-density-temperature}
 
@@ -651,8 +548,7 @@ particles are packed. That is why the density of a gas is about a thousand times
 same substance as a liquid (the particles are about ten times farther apart in each direction, as in
 Example~\ref{ex:basic-steam-spacing}), and why lead is denser than aluminium (its atoms are nearly eight times heavier, which far outweighs
 their being somewhat larger). The equation \(d = m/V\) can be rearranged for whichever quantity is unknown:
-\(m = dV\) or \(V = m/d\). Rearranging means doing the same operation to both sides: multiplying both sides of
-\(d = m/V\) by \(V\) gives \(dV = m\).
+\(m = dV\) or \(V = m/d\).
 
 \begin{exbox}{Identifying a metal by its density}\label{ex:basic-density-metal}
 \textbf{What we know.} A metal block of mass \(53.5\ \mathrm{g}\) displaces \(6.8\ \mathrm{cm^3}\) of water
@@ -693,12 +589,18 @@ conversions are
 \frac{T}{\mathrm{K}} = \frac{t}{^\circ\mathrm{C}} + 273.15, \qquad
 \frac{t_\mathrm{F}}{^\circ\mathrm{F}} = \frac{9}{5}\,\frac{t}{^\circ\mathrm{C}} + 32 .
 \]
-So \(25\,^\circ\mathrm{C}\) is \(298.15\ \mathrm{K}\), and body temperature, \(37\,^\circ\mathrm{C}\), is
+Figure~\ref{fig:basic-temperature-scales} sets the three scales side by side. So \(25\,^\circ\mathrm{C}\) is \(298.15\ \mathrm{K}\), and body temperature, \(37\,^\circ\mathrm{C}\), is
 \(98.6\,^\circ\mathrm{F}\). Only on the kelvin scale is the temperature proportional to the average kinetic
 energy of the particles, which is why every gas-law and thermodynamic equation in this book uses \(T\) in
 kelvin. A kelvin temperature is never negative and is written without a degree sign (\(298\ \mathrm{K}\), not
 \(298\,^\circ\mathrm{K}\)); a temperature \emph{difference} of \(1\ \mathrm{K}\) is the same as one of
 \(1\,^\circ\mathrm{C}\).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{basic_temperature_scales}
+\figcaption{fig:basic-temperature-scales}{The kelvin, Celsius and Fahrenheit scales against one physical temperature. The kelvin and Celsius columns differ only by a shift of \(273.15\): their degrees are the same size, and only the kelvin scale starts at absolute zero. The Fahrenheit degree is smaller (\(180\) of them span the same interval as \(100\) Celsius degrees), so its column runs faster and crosses the Celsius column at \(-40\).}
+\end{figure}
 
 \begin{derivbox}{Where the Fahrenheit formula comes from}
 Both scales are straight-line scales fixed by the same two points, so one formula of the form
@@ -734,7 +636,7 @@ which the Celsius and Fahrenheit readings are equal.
 \begin{misconception}
 Doubling a Celsius temperature does not double anything physical. Warming water from \(20\,^\circ\mathrm{C}\)
 to \(40\,^\circ\mathrm{C}\) raises its kelvin temperature from \(293\) to \(313\ \mathrm{K}\), an increase of
-under \(7\%\), and the average kinetic energy of its molecules rises by the same \(7\%\), not by a factor of
+under \(7\%\), and the average kinetic energy of its molecules rises by the same fraction, not by a factor of
 two. Ratios of temperatures make sense only in kelvin, because only the kelvin scale starts from a true zero.
 \end{misconception}
 
@@ -794,7 +696,7 @@ fault in the method; B must work more carefully.
 
 The precision of a single measurement is shown by the number of digits written. The convention is to record
 every digit that is certain plus \emph{one} estimated digit; these are the \textbf{significant figures}\index{significant figures}.
-On a scale marked in millimetres, the millimetre is certain and estimate a tenth of one, so a
+On a scale marked in millimetres the millimetre is certain and a tenth of one can be estimated, so a
 length is written \(11.36\ \mathrm{cm}\) with four significant figures, the last uncertain by about one unit
 (Figure~\ref{fig:basic-significant-figures-scale}). Writing \(11.4\ \mathrm{cm}\) would throw information away;
 writing \(11.362\ \mathrm{cm}\) would claim a precision the scale cannot give.
@@ -1193,8 +1095,7 @@ volumes are easier to measure, and they turned out to show a pattern simpler sti
 
 \subsection{Gay-Lussac's and Avogadro's laws}\label{sec:basic-gay-lussac-s}
 
-The laws so far are about masses. For gases it is easier to measure volumes, and volumes turn out to show an
-even simpler pattern. \textbf{Gay-Lussac's law of combining volumes}\index{Gay-Lussac's law of combining volumes} (1808): when gases react, the volumes of
+Gay-Lussac found the volume pattern in experiments on reacting gases. \textbf{Gay-Lussac's law of combining volumes}\index{Gay-Lussac's law of combining volumes} (1808): when gases react, the volumes of
 the reacting gases and of any gaseous products, measured at the same temperature and pressure, are in a ratio
 of small whole numbers. Two volumes of hydrogen react with one volume of oxygen to give two volumes of steam;
 one volume of hydrogen reacts with one volume of chlorine to give two volumes of hydrogen chloride.
@@ -1451,9 +1352,8 @@ An atom of hydrogen has a mass of about \(1.67\times10^{-24}\ \mathrm{g}\), far 
 weigh. Chemists therefore compare the masses of atoms with one another on a relative scale, and this part
 builds that scale.
 
-Atomic masses (H \(1\), C \(12\), N \(14\), O \(16\), Na \(23\), Cl \(35.5\)) and their unit, the atomic
-mass unit, are easily added up into molecular masses. That leaves
-three questions open. Why are the masses relative, and relative to what? Why is chlorine \(35.5\) when atoms
+Lists of atomic masses (H \(1\), C \(12\), N \(14\), O \(16\), Na \(23\), Cl \(35.5\)), in a unit called the
+atomic mass unit, are familiar, and so is adding them up into molecular masses. Three questions remain open. Why are the masses relative, and relative to what? Why is chlorine \(35.5\) when atoms
 cannot come in halves? And how is a mass in these units connected to a mass in grams, which is what a balance
 reads? This part answers the first two; the third is the job of the mole, in the next part. The only
 arithmetic needed is the weighted average.
@@ -1857,8 +1757,9 @@ the walk until it is automatic.
 
 \subsection{Using the mole}\label{sec:basic-worked-examples}
 
-Each arrow of the mole map is a multiplication by a conversion factor, a fraction equal to one, exactly like the
-unit conversions of Section~\ref{sec:basic-scientific-notation-dimensional}. Writing the factor out with its
+Each arrow of the mole map is a multiplication by a conversion factor, a fraction equal to one such as
+\(1000\ \mathrm{g}/1\ \mathrm{kg}\): multiplying by it changes the unit but not the quantity, and the units cancel
+like algebraic symbols (the \textbf{factor-label method}\index{factor-label method}). Writing the factor out with its
 units makes the direction of every step automatic.
 
 \begin{methodbox}{Maths toolkit: the mole as a conversion factor}
@@ -1873,9 +1774,7 @@ Each mole relation gives two fractions equal to one:
 \]
 Choose the one that puts the unit \emph{given} in the denominator, so that it cancels. To go from
 \(9.0\ \mathrm{g}\) of water to moles: \(9.0\ \mathrm{g}\times\dfrac{1\ \mathrm{mol}}{18.02\ \mathrm{g}} =
-0.50\ \mathrm{mol}\). If the units do not cancel, the factor is upside down. Numbers like \(6.022\times10^{23}\)
-are handled in scientific notation (Section~\ref{sec:basic-scientific-notation-dimensional}): multiply the
-front numbers and add the powers of ten; divide the front numbers and subtract the powers.
+0.50\ \mathrm{mol}\). If the units do not cancel, the factor is upside down.
 \end{methodbox}
 
 \begin{exbox}{Six small conversions on the mole map}\label{ex:basic-mole-ladder}
@@ -2089,6 +1988,15 @@ percentages into numbers of atoms requires dividing by the atomic masses, which 
 that follows.
 \end{misconception}
 
+The two ways of sharing out a compound are compared in Figure~\ref{fig:basic-mass-versus-atom-percent}, together
+with the nitrogen shares of the two fertilisers of Example~\ref{ex:basic-urea-nitrogen}.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{basic_mass_versus_atom_percent}
+\figcaption{fig:basic-mass-versus-atom-percent}{Share by number of atoms against share by mass. In water hydrogen supplies two atoms in three but only \(11.19\%\) of the mass, because each H atom is sixteen times lighter than the O atom. The lower bars give the mass composition of the two fertilisers: nitrogen (blue) is nearly half of urea but only about a third of ammonium nitrate.}
+\end{figure}
+
 Percentage composition gives masses; a formula is about numbers of atoms. Turning one into the other is the
 mole map used backwards, and it raises a question that analysis alone cannot settle.
 
@@ -2291,8 +2199,9 @@ A balanced equation is a recipe written in moles. \textbf{Stoichiometry}\index{s
 element, and \emph{metron}, measure) is the craft of reading that recipe quantitatively. From a factory
 planning tonnes of ammonia to a pharmacist scaling a synthesis, it is the same path every time.
 
-Balancing equations so that they obey the conservation of mass is only the first step. It leaves unasked the question a balanced equation exists to answer: if I start with this much, how much will I get,
-and how much of the other reactant do I need? This part answers it with one pathway, then deals with the two
+Balancing an equation so that it obeys the conservation of mass is only the first step. It leaves unasked the
+question a balanced equation exists to answer: from a given amount of one reactant, how much product forms,
+and how much of the other reactant is needed? This part answers it with one pathway, then deals with the two
 complications of real life: reactants not mixed in the right ratio, and reactions that give less than the
 equation promises.
 
@@ -2413,7 +2322,7 @@ n(\mathrm{O_2}) = 22.68\ \mathrm{mol\ C_3H_8}\times\frac{5\ \mathrm{mol\ O_2}}{1
 \(n(\mathrm{CO_2}) = 3\times22.68 = 68.04\ \mathrm{mol}\), and \(V = 68.04\times22.7 = 1.54\times10^{3}\ \mathrm{L}\).
 
 \textbf{Check.} The oxygen needed is \(3.6\) times the mass of fuel, which is why a gas burner needs a good supply
-of air. The carbon dioxide alone would fill about \(1.5\) cubic metres, a cube as tall as an adult.
+of air. The carbon dioxide alone would fill about \(1.5\) cubic metres, a cube a little more than a metre on each side.
 \end{exbox}
 
 When every substance in the question is a gas at the same temperature and pressure, there is an even shorter
@@ -2459,7 +2368,7 @@ becomes which reactant decides how much product forms.
 In practice reactants are rarely mixed in exactly the ratio of the equation. One of them is then used up first
 and the reaction stops, however much of the others remains. That reactant is the \textbf{limiting reactant}\index{limiting reactant}
 (or limiting reagent); it alone fixes the amount of product, and the others are \textbf{in excess}\index{excess reactant}. The
-situation is familiar: with \(10\) bread rolls and \(7\) burgers make only \(7\) burger-in-a-roll
+situation is familiar: \(10\) bread rolls and \(7\) burgers make only \(7\) burger-in-a-roll
 meals, and \(3\) rolls are left over.
 
 That example has a one-to-one recipe, which hides the real lesson. Think instead of a cycle workshop that
@@ -2580,7 +2489,7 @@ pure substance divided by the mass of the sample, times \(100\).
 
 \inwords{Theoretical yield is what the equation promises; actual yield is what the balance shows; percentage
 yield is the score out of a hundred. Purity is the same idea applied to a starting material: how much of what
-weighed is the substance wanted.}
+was weighed out is the substance wanted.}
 
 Yields multiply when a product is made in several steps. If a first step gives \(80\%\) and a second \(75\%\),
 only \(0.80\times0.75 = 0.60\) of the starting material, \(60\%\), reaches the end. This is why chemists value
@@ -2764,9 +2673,12 @@ One millimole (mmol) is \(10^{-3}\ \mathrm{mol}\), and one millilitre is \(10^{-
 c\ (\mathrm{M}) = \frac{n\ (\mathrm{mmol})}{V\ (\mathrm{mL})}, \qquad n\ (\mathrm{mmol}) = c\ (\mathrm{M})\times V\ (\mathrm{mL}),
 \]
 because the two factors of \(10^{-3}\) cancel. Example: \(25.0\ \mathrm{mL}\) of \(0.200\ \mathrm{M}\) solution
-holds \(0.200\times25.0 = 5.00\ \mathrm{mmol}\). Mixing units, molarity times litres for one solution and
-molarity times millilitres for another, is the commonest factor-of-a-thousand error. \chref{ch:redox} extends the
-same trick to milliequivalents.
+holds \(0.200\times25.0 = 5.00\ \mathrm{mmol}\). Normality (Section~\ref{sec:basic-normality-law-equivalence})
+works the same way: \(N\ (\mathrm{N})\times V\ (\mathrm{mL})\) is the number of milliequivalents (meq), so
+\(20.0\ \mathrm{mL}\) of \(0.0500\ \mathrm{N}\) solution holds \(1.00\ \mathrm{meq}\). Keep every quantity in a
+titration in milli-units and convert to mass only at the end, with
+\(\text{mass (mg)} = n\ (\mathrm{mmol})\times M\). Mixing units, molarity times litres for one solution and
+molarity times millilitres for another, is the commonest factor-of-a-thousand error.
 \end{methodbox}
 
 \begin{exbox}{Molarity and molality of a solution}\label{ex:basic-molarity-molality}
@@ -2934,15 +2846,15 @@ reacting capacity directly, and for titrations it is often faster and less error
 NCERT no longer uses it, but it is still examined in JEE and appears in older literature and laboratory
 manuals, so it is developed here from the mole.
 
-An acid gives hydrogen ions in water and a base gives hydroxide ions, and that they
-neutralise each other. It did not ask how much: why does a mole of sulphuric acid neutralise twice as much sodium
+An acid gives hydrogen ions in water, a base gives hydroxide ions, and the two neutralise each other. The
+elementary account does not ask how much: why does a mole of sulphuric acid neutralise twice as much sodium
 hydroxide as a mole of hydrochloric acid? Answering that leads to a way of counting in which every acid and every
 base, and every oxidising and reducing agent, reacts one to one.
 
 \subsection{The n-factor and equivalent mass}\label{sec:basic-n-factor-equivalent}
 
 An everyday comparison helps. A shopkeeper who is handed a mixture of one-rupee, two-rupee and five-rupee coins
-does not count coins; he counts rupees, because that is what pays. In a neutralisation the ``coins'' are
+counts not coins but rupees, because that is what pays. In a neutralisation the ``coins'' are
 molecules of acid, and what pays is \(\mathrm{H^+}\): one molecule of HCl is a one-rupee coin, one molecule of
 \(\mathrm{H_2SO_4}\) a two-rupee coin. Counting the reacting units instead of the molecules is the whole of the
 equivalent concept. (Where the comparison breaks: a coin's value is printed on it, but a molecule's ``value''
@@ -3055,8 +2967,7 @@ reaction concerned. The letter \(N\) also stands for a number of particles in th
 section it means normality only. Since \(N\times V\) is the number of equivalents delivered by a volume \(V\)
 of solution, the \textbf{law of equivalence}\index{law of equivalence} (equivalents of the two reactants are equal) becomes
 \(N_1V_1 = N_2V_2\) at the end point of a titration. With \(V\) in mL, \(N\times V\) gives milliequivalents
-(meq), exactly as molarity times millilitres gives millimoles (the toolkit of
-Section~\ref{sec:basic-molarity-molality-dilution}).
+(meq), exactly as molarity times millilitres gives millimoles (Method~\ref{tk:basic-mmol}).
 
 \inwords{Normality is molarity counted in reacting units instead of molecules. A \(0.1\ \mathrm{M}\) solution of
 sulphuric acid delivers \(0.2\ \mathrm{mol}\) of \(\mathrm{H^+}\) per litre, so it is \(0.2\ \mathrm{N}\). At the end
@@ -3421,7 +3332,7 @@ What percentage is \(^{10}\mathrm{B}\)?
 \tell The specific heat of a solid metal (in \(\mathrm{cal\,g^{-1}\,K^{-1}}\)) and perhaps its equivalent mass;
 find its approximate or exact atomic mass and its valency.
 \method Dulong and Petit's law (empirical, stated without proof: kinetic theory gives a molar heat capacity of
-about \(3R \approx 25\ \mathrm{J\,mol^{-1}\,K^{-1}}\), roughly \(6\ \mathrm{cal\,mol^{-1}\,K^{-1}}\), for many
+about \(3R \approx 25\ \mathrm{J\,K^{-1}\,mol^{-1}}\), roughly \(6\ \mathrm{cal\,K^{-1}\,mol^{-1}}\), for many
 solid metals near room temperature) is used in the traditional form
 \(\text{atomic mass}\times\text{specific heat} \approx 6.4\). This gives only an approximate atomic mass. Refine
 it with the accurately measured equivalent mass: valency \(=\) approximate atomic mass\(/\)equivalent mass,
@@ -3663,7 +3574,7 @@ is heated strongly to give CaO, \(\mathrm{H_2O}\) and \(\mathrm{CO_2}\). Moles o
 \tell Volumes of reacting gases, a contraction or expansion on reaction, or the volumes of oxygen used and
 \(\mathrm{CO_2}\) formed in burning a gaseous hydrocarbon.
 \method At the same \(T\) and \(p\) volume is proportional to moles (Avogadro), so the coefficients are volume
-ratios, so volumes may be used directly; at STP convert with \(22.7\ \mathrm{L\,mol^{-1}}\). For a
+ratios and volumes may be used directly; at STP convert with \(22.7\ \mathrm{L\,mol^{-1}}\). For a
 hydrocarbon, \(\mathrm{C_xH_y + (x + \tfrac{y}{4})O_2 \to x\,CO_2 + \tfrac{y}{2}H_2O}\); in eudiometry, track the
 change in total gas volume (water condenses on cooling, \(\mathrm{CO_2}\) is absorbed by KOH).
 \trap Counting liquid water as a gas volume after cooling, or forgetting that the gas that reacts is also removed
@@ -3710,8 +3621,8 @@ Overall yield?
 \end{archetype}
 
 \begin{archetype}{Metal and acid: equivalents and hydrogen volume}\label{arch:basic-16}
-\tell A metal reacts with an acid; the mass of metal and the volume (or moles) of hydrogen are linked, and one of
-them, the equivalent mass or the atomic mass is asked.
+\tell A metal reacts with an acid; the mass of metal and the volume (or moles) of hydrogen are linked, and the
+equivalent mass or the atomic mass of the metal is asked.
 \method Equivalents of metal \(=\) equivalents of hydrogen. One mole of \(\mathrm{H_2}\) is two equivalents (the
 equivalent mass of hydrogen is \(1.008\ \mathrm{g}\)), and one mole of \(\mathrm{H_2}\) occupies
 \(22.7\ \mathrm{L}\) at STP, so one equivalent of hydrogen is \(11.35\ \mathrm{L}\) at STP. With the valency

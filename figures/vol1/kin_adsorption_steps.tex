@@ -1,0 +1,46 @@
+% fig:kin-adsorption-steps: the five steps of heterogeneous catalysis (adsorption theory) for A + B -> AB on a metal surface; cached by \tikzfig
+\begin{tikzpicture}[
+  metal/.style={circle,fill=cMoon,draw=cSteel,thin line,minimum size=4.2mm,inner sep=0pt},
+  site/.style={circle,fill=cTeal!30,draw=cTeal,thin line,minimum size=4.2mm,inner sep=0pt},
+  molA/.style={circle,fill=cPrim!45,draw=cPrim,thin line,minimum size=3.4mm,inner sep=0pt},
+  molB/.style={circle,fill=cAcc!50,draw=cAcc,thin line,minimum size=3.4mm,inner sep=0pt},
+  chem/.style={cTeal,line width=1pt},
+  move/.style={-smallhead,thin line,cInk},
+  bond/.style={cInk,line width=1pt}]
+% panel x offsets: 0, 3.3, 6.6, 9.9, 13.2
+\foreach \p/\lab/\txt in {0/1/diffusion\\to the surface,3.3/2/adsorption\\at active sites,6.6/3/reaction\\on the surface,9.9/4/desorption\\of the product,13.2/5/diffusion\\away}{
+  \begin{scope}[xshift=\p cm]
+    \foreach \i in {0,...,6}{\node[metal] at (0.43*\i,0) {};}
+    \node[font=\small\bfseries,anchor=south west] at (-0.25,2.05) {\lab};
+    \node[font=\small,align=center,anchor=north] at (1.29,-0.35) {\txt};
+  \end{scope}}
+% active sites (teal) in every panel: atoms 2 and 4
+\foreach \p in {0,3.3,6.6,9.9,13.2}{\node[site] at (\p+0.86,0) {}; \node[site] at (\p+1.72,0) {};}
+% 1 diffusion to the surface
+\node[molA] (a1) at (0.55,1.55) {}; \node[molB] (b1) at (2.0,1.75) {};
+\draw[move] (0.62,1.3)--(0.82,0.55); \draw[move] (1.95,1.5)--(1.76,0.55);
+\node[font=\small,text=cPrim,anchor=east] at (0.38,1.55) {A};
+\node[font=\small,text=cAcc,anchor=west] at (2.17,1.75) {B};
+% 2 adsorption: bound to the sites, short chemisorption bonds
+\node[molA] at (3.3+0.86,0.62) {}; \node[molB] at (3.3+1.72,0.62) {};
+\draw[chem] (3.3+0.86,0.21)--(3.3+0.86,0.45); \draw[chem] (3.3+1.72,0.21)--(3.3+1.72,0.45);
+% 3 reaction: A and B joined (surface intermediate), still bound
+\node[molA] (a3) at (6.6+1.02,0.66) {}; \node[molB] (b3) at (6.6+1.56,0.66) {};
+\draw[chem] (6.6+0.86,0.21)--(a3); \draw[chem] (6.6+1.72,0.21)--(b3);
+\draw[bond,cCrim] (a3)--(b3);
+% 4 desorption: AB leaves, sites free
+\node[molA] (a4) at (9.9+1.09,1.15) {}; \node[molB] (b4) at (9.9+1.59,1.15) {};
+\draw[bond] (a4)--(b4);
+\draw[move] (9.9+1.34,0.45)--(9.9+1.34,0.9);
+\node[font=\small,anchor=west] at (9.9+1.8,1.15) {AB};
+% 5 diffusion away
+\node[molA] (a5) at (13.2+1.6,1.75) {}; \node[molB] (b5) at (13.2+2.1,1.75) {};
+\draw[bond] (a5)--(b5);
+\draw[move] (13.2+1.1,0.9)--(13.2+1.55,1.5);
+% legend
+\begin{scope}[yshift=-1.7cm,xshift=3.6cm]
+  \node[site] at (0,0) {}; \node[font=\small,anchor=west] at (0.2,0) {active site};
+  \node[metal] at (2.6,0) {}; \node[font=\small,anchor=west] at (2.8,0) {surface atom};
+  \draw[chem] (5.4,-0.15)--(5.4,0.15); \node[font=\small,anchor=west] at (5.55,0) {chemisorption bond};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,40 @@
+% fig:metal-copper-flow: flow sheet for copper from copper pyrites: material stream (centre), step and conditions (left), what leaves at each step (right); cached by \tikzfig
+\begin{tikzpicture}[font=\small,
+  mat/.style={draw=cAcc!80!cInk,line width=0.8pt,fill=cAcc!14,rounded corners=2pt,
+    minimum width=4.1cm,text width=3.9cm,align=center,minimum height=0.95cm,inner sep=3pt},
+  pure/.style={mat,draw=cAcc!80!cInk,fill=cAcc!38},
+  waste/.style={draw=cSteel,line width=0.6pt,fill=cSteel!12,rounded corners=2pt,
+    text width=2.9cm,align=center,inner sep=3pt,font=\footnotesize},
+  gas/.style={draw=cPlum,line width=0.6pt,fill=cPlum!10,rounded corners=2pt,
+    text width=2.9cm,align=center,inner sep=3pt,font=\footnotesize},
+  stp/.style={anchor=east,align=right,text width=5.2cm,font=\footnotesize},
+  flow/.style={-bookhead,line width=1.1pt,cAcc!80!cInk},
+  wout/.style={-smallhead,thin line,cSteel},
+  gout/.style={-smallhead,thin line,cPlum}]
+\def\dy{1.85}
+\node[mat] (m0) at (0,0) {copper pyrites, $\mathrm{CuFeS_2}$,\\with rock (gangue)};
+\node[mat] (m1) at (0,-\dy) {concentrated sulphide ore};
+\node[mat] (m2) at (0,-2*\dy) {roasted ore:\\$\mathrm{Cu_2S}$, FeS, FeO};
+\node[mat] (m3) at (0,-3*\dy) {matte: molten $\mathrm{Cu_2S}$\\with some FeS};
+\node[mat] (m4) at (0,-4*\dy) {blister copper, about 98\% Cu};
+\node[pure] (m5) at (0,-5*\dy) {\textbf{pure copper}, 99.99\%};
+\foreach \a/\b in {m0/m1,m1/m2,m2/m3,m3/m4,m4/m5}{\draw[flow] (\a) -- (\b);}
+% steps, at the arrow midpoints
+\node[stp] at (-2.3,-0.5*\dy) {\textbf{concentration}: froth flotation};
+\node[stp] at (-2.3,-1.5*\dy) {\textbf{roasting} in limited air (reverberatory furnace):
+  $\mathrm{2CuFeS_2 + O_2 \to Cu_2S + 2FeS + SO_2}$};
+\node[stp] at (-2.3,-2.5*\dy) {\textbf{smelting} with silica as flux:
+  $\mathrm{FeO + SiO_2 \to FeSiO_3}$;\ \ $\mathrm{Cu_2O + FeS \to Cu_2S + FeO}$};
+\node[stp] at (-2.3,-3.5*\dy) {\textbf{conversion} (Bessemer converter, air blown in):
+  $\mathrm{2Cu_2S + 3O_2 \to 2Cu_2O + 2SO_2}$, then self-reduction
+  $\mathrm{2Cu_2O + Cu_2S \to 6Cu + SO_2}$};
+\node[stp] at (-2.3,-4.5*\dy) {\textbf{electrolytic refining}:\\impure copper anode, pure cathode,\\$\mathrm{CuSO_4}$ in dilute $\mathrm{H_2SO_4}$};
+% what leaves
+\node[waste] (w0) at (4.3,-0.5*\dy) {gangue (tailings)};
+\node[gas]   (w1) at (4.3,-1.5*\dy) {$\mathrm{SO_2}$; As and Sb as volatile oxides};
+\node[waste] (w2) at (4.3,-2.5*\dy) {slag, $\mathrm{FeSiO_3}$, floats on the matte};
+\node[gas]   (w3) at (4.3,-3.5*\dy) {$\mathrm{SO_2}$, and slag of the last iron};
+\node[waste] (w4) at (4.3,-4.5*\dy) {anode mud (Ag, Au, Pt)};
+\foreach \i in {0,2,4}{\draw[wout] (0.05,-\i*\dy-0.5*\dy) -- (w\i.west);}
+\foreach \i in {1,3}{\draw[gout] (0.05,-\i*\dy-0.5*\dy) -- (w\i.west);}
+\end{tikzpicture}

@@ -1,0 +1,30 @@
+% fig:surf-tc-adsorption: volume of gas (mL at STP) adsorbed by 1 g of activated charcoal at 288 K against critical temperature, log scale, data of tab:surf-tc-adsorption; dashed line is the least-squares fit of log10 V on Tc (log10 V = 0.366 + 0.00472 Tc, r = 0.988), computed in Python; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot,width=11cm,height=6.4cm,
+  xmin=0,xmax=470,ymin=2,ymax=700,ymode=log,
+  xlabel={critical temperature \(T_\mathrm{c}\) / K},
+  ylabel={volume adsorbed / mL},
+  xtick={0,100,200,300,400},
+  ytick={2,5,10,20,50,100,200,500},
+  yticklabels={2,5,10,20,50,100,200,500},
+  grid=major,grid style={cGrey!35,hair line},
+  clip=false]
+% least-squares line of log10 V on Tc
+\addplot[guide,domain=15:455,samples=2] {10^(0.3657+0.0047247*x)};
+% gases that are hard to liquefy (Tc below room temperature, 288 K): primary
+\addplot[only marks,mark=*,mark size=2.6pt,cPrim] coordinates {(33,4.7)(126,8.0)(133,9.3)(191,16.2)};
+% gases above 288 K, easily liquefied: crimson
+\addplot[only marks,mark=*,mark size=2.6pt,cCrim] coordinates {(304,48)(325,72)(405,181)(431,380)};
+\node[cPrim,anchor=south] at (axis cs:33,5.4) {\(\mathrm{H_2}\)};
+\node[cPrim,anchor=north] at (axis cs:120,7.2) {\(\mathrm{N_2}\)};
+\node[cPrim,anchor=south] at (axis cs:140,10.2) {CO};
+\node[cPrim,anchor=south] at (axis cs:191,18) {\(\mathrm{CH_4}\)};
+\node[cCrim,anchor=north west] at (axis cs:306,45) {\(\mathrm{CO_2}\)};
+\node[cCrim,anchor=south east] at (axis cs:323,76) {HCl};
+\node[cCrim,anchor=north west] at (axis cs:407,170) {\(\mathrm{NH_3}\)};
+\node[cCrim,anchor=south east] at (axis cs:429,400) {\(\mathrm{SO_2}\)};
+% room temperature marker
+\draw[thin line,cSteel,dash pattern=on 1pt off 1.5pt] (axis cs:288,2) -- (axis cs:288,700);
+\node[cSteel,font=\footnotesize,anchor=east,align=right] at (axis cs:282,330) {\(288\ \mathrm{K}\), the temperature\\of the measurement};
+\end{axis}
+\end{tikzpicture}

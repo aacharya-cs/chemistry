@@ -1,0 +1,28 @@
+% fig:elec-inductive-scale: the -I/+I scale as bars, fall in pKa of XCH2COOH relative to ethanoic acid (4.76); cached by \tikzfig
+% Bar length = 4.76 - pKa(XCH2COOH), from Table tab:elec-inductive-scale (1 pKa unit = 2.1 cm).
+% Colour by the atom joined to CH2: N accent, halogen teal, O plum, C steel (CN is bonded through C).
+\begin{tikzpicture}[x=2.1cm,y=0.46cm,font=\small]
+\fill[cCrim!6] (0,0.4) rectangle (3.45,-11.6);
+\fill[cPrim!8] (-0.55,0.4) rectangle (0,-11.6);
+\foreach \x in {0.5,1,...,3}{\draw[cGrey,hair line,dash pattern=on 2pt off 2pt] (\x,0.4)--(\x,-11.6);}
+\foreach \i/\lab/\v/\c in {
+  1/{\mathrm{NO_2}}/3.08/cAcc, 2/{\mathrm{CN}}/2.29/cSteel,
+  3/{\mathrm{F}}/2.17/cTeal, 4/{\mathrm{Cl}}/1.90/cTeal, 5/{\mathrm{Br}}/1.86/cTeal, 6/{\mathrm{I}}/1.58/cTeal,
+  7/{\mathrm{OCH_3}}/1.19/cPlum, 8/{\mathrm{OH}}/0.93/cPlum,
+  9/{\mathrm{C_6H_5}}/0.45/cSteel, 10/{\mathrm{H}}/0.00/cInk, 11/{\mathrm{CH_3}}/-0.11/cSteel}{
+  \fill[\c!45,draw=\c,thin line] (0,-\i+0.32) rectangle (\v,-\i-0.32);
+  \node[anchor=east,text=\c!80!cInk] at (-0.58,-\i) {$\lab$};}
+\foreach \i/\v in {1/3.08,2/2.29,3/2.17,4/1.90,5/1.86,6/1.58,7/1.19,8/0.93,9/0.45}{
+  \node[anchor=west,font=\footnotesize,inner sep=2pt] at (\v,-\i) {\v};}
+\node[anchor=west,font=\footnotesize,inner sep=2pt] at (0.02,-10) {0 (reference)};
+\node[anchor=west,font=\footnotesize,inner sep=2pt,fill=cCrim!6] at (0.03,-11) {$-$0.11};
+\draw[outline] (0,0.4)--(0,-11.6);
+\draw[outline] (-0.55,-11.6)--(3.45,-11.6);
+\foreach \x in {0,1,2,3}{\draw[cInk] (\x,-11.6)--(\x,-11.8) node[below,font=\footnotesize]{\x};}
+\node[below=13pt,align=center] at (1.45,-11.6) {fall in p$K_a$, $4.76-\mathrm{p}K_a$ of $\mathrm{XCH_2COOH}$};
+\node[anchor=north,text=cCrim,font=\footnotesize,align=center,fill=cCrim!6,inner sep=1.5pt] at (2.85,-3.75) {$-$I: X withdraws\\electrons, acid\\stronger};
+\draw[-smallhead,cCrim,thin line] (2.4,-6.6)--(3.3,-6.6);
+\node[anchor=south,text=cPrim,font=\footnotesize,align=center] at (-0.28,0.45) {+I};
+\node[anchor=south,text=cCrim,font=\footnotesize] at (1.6,0.45) {$-$I};
+\node[anchor=south west,font=\footnotesize,align=left,fill=white,draw=cGrey,hair line,inner sep=2.5pt] at (2.3,-11.35) {\textcolor{cAcc}{N-bonded}\\\textcolor{cTeal}{halogen}\\\textcolor{cPlum}{O-bonded}\\\textcolor{cSteel}{C-bonded}};
+\end{tikzpicture}

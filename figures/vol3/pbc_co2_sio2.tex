@@ -1,0 +1,44 @@
+% fig:pbc-co2-sio2: why CO2 is molecular and SiO2 a network: the bond-enthalpy count of ex:pbc-co2-sio2 (C=O 799, C-O 360, Si-O 452 kJ/mol) beside the two structures
+\begin{tikzpicture}[
+  atO/.style={circle,draw=cCrim,fill=cCrim!18,line width=0.6pt,inner sep=0pt,minimum size=5.2mm,font=\footnotesize},
+  atC/.style={circle,draw=cInk,fill=cGrey!45,line width=0.6pt,inner sep=0pt,minimum size=5.6mm,font=\footnotesize},
+  atSi/.style={circle,draw=cTeal,fill=cTeal!30,line width=0.6pt,inner sep=0pt,minimum size=6.2mm,font=\footnotesize},
+  bd/.style={line width=0.9pt,cInk},
+  win/.style={rounded corners=1.5pt,thin line},
+  lab/.style={font=\small,anchor=west},
+  ttl/.style={font=\small\bfseries,anchor=west}]
+\def\k{0.0025}
+% ============================================================ carbon (left)
+\node[ttl] at (0,5.2) {carbon: two \(\mathrm{C{=}O}\) bonds win};
+\begin{scope}[shift={(1.2,3.0)}]
+\draw[bd] (-0.95,0.06) -- (0.95,0.06) (-0.95,-0.06) -- (0.95,-0.06);
+\node[atO] at (-0.95,0) {O}; \node[atC] at (0,0) {C}; \node[atO] at (0.95,0) {O};
+\end{scope}
+\node[font=\small,align=left,anchor=west,text=cSteel] at (2.6,3.0) {discrete \(\mathrm{O{=}C{=}O}\) molecules,\\held to one another only by\\weak dispersion forces: a gas};
+\fill[win,fill=cPrim!40,draw=cPrim] (0,1.0) rectangle (1598*\k,1.4);
+\node[lab] at (0,1.2) {\(2\times799 = 1598\)};
+\node[font=\small,anchor=west,text=cPrim] at (1598*\k+0.1,1.2) {two \(\mathrm{C{=}O}\)};
+\fill[win,fill=cGrey!35,draw=cGrey] (0,0.4) rectangle (1440*\k,0.8);
+\node[lab] at (0,0.6) {\(4\times360 = 1440\)};
+\node[font=\small,anchor=west,text=cSteel] at (1440*\k+0.1,0.6) {four \(\mathrm{C{-}O}\) (not formed)};
+% ============================================================ silicon (right)
+\begin{scope}[xshift=8.3cm]
+\node[ttl] at (0,5.2) {silicon: four \(\mathrm{Si{-}O}\) bonds win};
+\begin{scope}[shift={(0.75,3.98)}]
+  \foreach \x/\y in {0/0,1.4/0,0/-1.4,1.4/-1.4}{
+    \draw[bd] (\x,\y) -- ++(0.7,0) (\x,\y) -- ++(-0.7,0) (\x,\y) -- ++(0,0.7) (\x,\y) -- ++(0,-0.7);}
+  \foreach \x/\y in {0/0,1.4/0,0/-1.4,1.4/-1.4}{\node[atSi] at (\x,\y) {Si};}
+  \foreach \x/\y in {0.7/0,0.7/-1.4,0/-0.7,1.4/-0.7,-0.7/0,-0.7/-1.4,2.1/0,2.1/-1.4}{
+    \node[atO] at (\x,\y) {O};}
+  \foreach \x/\y in {0/0.7,1.4/0.7,0/-2.1,1.4/-2.1}{\node[atO] at (\x,\y) {O};}
+\end{scope}
+\node[font=\small,align=left,anchor=west,text=cSteel] at (3.2,3.1) {one giant network\\(drawn flat); each O\\bridges two Si, so\\still \(\mathrm{SiO_2}\); melts\\above 1900 K};
+\fill[win,fill=cTeal!40,draw=cTeal] (0,1.0) rectangle (1808*\k,1.4);
+\node[lab] at (0,1.2) {\(4\times452 = 1808\)};
+\node[font=\small,anchor=west,text=cTeal] at (1808*\k+0.1,1.2) {four \(\mathrm{Si{-}O}\)};
+\node[font=\small,anchor=north west,text=cSteel,align=left,inner sep=0pt] at (0,0.85) {two \(\mathrm{Si{=}O}\): poor sideways \(3p{-}2p\) overlap,\\weak \(\pi\) bonds (not formed)};
+\end{scope}
+% scale note
+\draw[guide] (0,-0.2) -- (14.6,-0.2);
+\node[font=\small,text=cSteel] at (7.3,-0.55) {bars: bond enthalpy released per C or Si atom, in \(\mathrm{kJ\,mol^{-1}}\), all on one scale};
+\end{tikzpicture}

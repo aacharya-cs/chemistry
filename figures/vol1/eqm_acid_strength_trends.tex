@@ -1,0 +1,24 @@
+% fig:eqm-acid-strength-trends: drawn 2026-12-13 from the values in the text; cached by \tikzfig
+% Bond enthalpy H-X / kJ mol^-1: HF 565, HCl 431, HBr 366, HI 299.  Electronegativity of A: C 2.5, N 3.0, O 3.5, F 4.0.
+\begin{tikzpicture}[font=\small]
+\begin{axis}[name=left,width=7.0cm,height=5.6cm,ybar,bar width=18pt,ymin=0,ymax=650,axis lines=left,clip=false,
+  enlarge x limits=0.18,symbolic x coords={HF,HCl,HBr,HI},xtick=data,
+  tick label style={font=\small},label style={font=\small},
+  ylabel={H--A bond enthalpy / kJ mol$^{-1}$},
+  nodes near coords,nodes near coords style={font=\small,text=cTeal},
+  title={down a group: the bond weakens},title style={font=\small}]
+\addplot[fill=cTeal!45,draw=cTeal] coordinates {(HF,565) (HCl,431) (HBr,366) (HI,299)};
+\draw[vector,cCrim] (rel axis cs:0.08,-0.2)--(rel axis cs:0.92,-0.2) node[midway,below,font=\small]{acid strength rises};
+\end{axis}
+\begin{axis}[at={(left.east)},anchor=west,xshift=1.5cm,width=7.0cm,height=5.6cm,ybar,bar width=18pt,
+  ymin=0,ymax=4.6,axis lines=left,clip=false,enlarge x limits=0.18,symbolic x coords={C,N,O,F},xtick=data,
+  xticklabels={$\mathrm{CH_4}$,$\mathrm{NH_3}$,$\mathrm{H_2O}$,HF},
+  tick label style={font=\small},label style={font=\small},
+  ylabel={electronegativity of A, $\chi$},
+  nodes near coords,nodes near coords style={font=\small,text=cPlum},
+  every node near coord/.append style={/pgf/number format/.cd,fixed,fixed zerofill,precision=1},
+  title={across a period: $\chi$ rises},title style={font=\small}]
+\addplot[fill=cPlum!35,draw=cPlum] coordinates {(C,2.5) (N,3.0) (O,3.5) (F,4.0)};
+\draw[vector,cCrim] (rel axis cs:0.08,-0.2)--(rel axis cs:0.92,-0.2) node[midway,below,font=\small]{acid strength rises};
+\end{axis}
+\end{tikzpicture}

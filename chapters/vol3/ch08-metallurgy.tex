@@ -23,11 +23,11 @@ turns that outline into reasoning. It starts from where metals occur and why: th
 electrochemical series of \chref{ch:redox}, and the choice between an oxide and a sulphide ore is the polarisation
 of \chref{ch:bonding}. Concentrating an ore uses the surface chemistry of \chref{ch:surface} (froth flotation is
 adsorption at work) and the amphoteric oxides of \chref{ch:periodic} (leaching bauxite with alkali). The heart of
-the chapter is the thermodynamics of reduction: the Gibbs energy \(\Delta G = \Delta H - T\Delta S\) of
+the chapter is the thermodynamics of reduction: the Gibbs energy \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}H - T\Delta_\mathrm{r}S\) of
 \chref{ch:thermo}, drawn as the Ellingham diagram and read step by step, explains why carbon reduces iron oxide
 only when hot, why zinc must be distilled out of its furnace, and why no furnace can make aluminium. Electrolysis
 of molten salts, from \chref{ch:electrochem}, takes over where carbon fails, linked to the diagram by
-\(\Delta G^\circ = -nFE^\circ\). Gold and silver are leached as cyanide complexes, whose stability is the subject
+\(\Delta_\mathrm{r}G^\circ = -nFE^\circ\). Gold and silver are leached as cyanide complexes, whose stability is the subject
 of \chref{ch:coordination}. The chapter ends with refining, where each method exploits one physical or chemical
 difference between the metal and its impurities. The metals made here reappear as the d-block elements of
 \chref{ch:dfblock}; the cyanide and sulphur dioxide that metallurgy releases are among the pollutants of
@@ -47,7 +47,7 @@ measure of difficulty: all of it is examined only in JEE Advanced.}
 \section{Where Metals Are Found, and Why}\label{sec:metal-part-occurrence}
 
 Before we can extract a metal we have to know what it is combined with in the ground, because the compound decides
-every later step. Metals sort by how readily they react; this part shows that the same ordering, made
+every later step. Metals can be ranked by how readily they react; this part shows that the same ranking, made
 quantitative in Volume~I, predicts which metals occur free, which as oxides and which as sulphides. It then fixes
 the vocabulary of metallurgy (mineral, ore, gangue, flux, slag) and lays out the steps that every extraction
 follows.
@@ -59,7 +59,7 @@ the solutions of other metals' salts:
 \[
 \mathrm{K > Na > Ca > Mg > Al > Zn > Fe > Pb > (H) > Cu > Hg > Ag > Au}.
 \]
-It then used the series to sort metals into three groups for extraction (Figure~\ref{fig:metal-steps}, lower
+The series also sorts metals into three groups for extraction (Figure~\ref{fig:metal-steps}, lower
 part). The metals at the bottom (silver, gold, sometimes copper) are found free, or as compounds that heat alone
 decomposes; the metals in the middle (zinc, iron, lead, copper) are reduced from their oxides by carbon; the metals
 at the top (potassium to aluminium) are won by passing electricity through their molten compounds.
@@ -75,7 +75,8 @@ positive one, \(+0.80\ \mathrm{V}\) for \(\mathrm{Ag^+/Ag}\), means the ion is e
 survives uncombined.
 
 \begin{ideabox}{Extraction runs the corrosion reaction backwards}
-Isolating a metal means reducing it from a positive oxidation state to zero. The more readily the metal is
+Isolating a metal means reducing it from a positive oxidation state (oxidation number; the two terms are used
+interchangeably, \chref{ch:redox}) to zero. The more readily the metal is
 oxidised (the more negative its standard reduction potential, the more negative the Gibbs energy of formation of
 its oxide), the more energy the reduction needs and the more powerful the reducing agent must be. The order of
 difficulty of extraction is therefore the reactivity series.
@@ -165,7 +166,7 @@ and highly charged: oxide (cassiterite).
 \textbf{Answer.} (a) carbonate, silicate and chloride; (b) sulphide; (c) native; (d) oxide.
 
 \textbf{Check.} Each answer agrees with Table~\ref{tab:metal-ores} and the reasoning before it. Tin is the
-instructive case. \(\mathrm{Sn^{4+}}\) has a filled \(4d\) shell, like \(\mathrm{Zn^{2+}}\), but a charge of \(+4\) on a
+instructive case. \(\mathrm{Sn^{4+}}\) has a filled \(d\) shell (\(4d^{10}\)), like \(\mathrm{Zn^{2+}}\) (\(3d^{10}\)), but a charge of \(+4\) on a
 small ion makes it so hard that the oxide wins, and the oxidising crust keeps tin in that state; the softer
 \(\mathrm{Sn^{2+}}\) would prefer sulphide, and tin sulphide minerals do exist, but they are minor.
 \end{exbox}
@@ -509,9 +510,9 @@ electronegative (\(\chi = 2.5\), the same as carbon); its \(3p\) orbitals overla
 (b) \(-137.2 - (-320.5) = +183.3\ \mathrm{kJ\,mol^{-1}}\).
 
 \textbf{Check.} Both are positive at \(298\ \mathrm{K}\), but they behave very differently on heating. Reaction (b)
-makes a mole of gas from solids, so \(\Delta S\) is large and positive and \(\Delta G\) falls steeply with
+makes a mole of gas from solids, so \(\Delta_\mathrm{r}S\) is large and positive and \(\Delta_\mathrm{r}G\) falls steeply with
 temperature, turning negative near \(1235\ \mathrm{K}\) (Section~\ref{sec:metal-zinc}). Reaction (a) makes no gas at all if \(\mathrm{CS_2}\) stays liquid; even with \(\mathrm{CS_2}\) and zinc both as vapour
-its entropy gain per mole of zinc is smaller (about \(220\) against \(310\ \mathrm{J\,K^{-1}}\)) and its enthalpy larger, so \(\Delta G\) stays positive up to
+its entropy gain per mole of zinc is smaller (about \(220\) against \(310\ \mathrm{J\,K^{-1}}\)) and its enthalpy larger, so \(\Delta_\mathrm{r}G\) stays positive up to
 about \(1800\ \mathrm{K}\), above even the working temperature of a zinc retort (\(1673\ \mathrm{K}\)). That is the
 quantitative reason for roasting a sulphide before it is reduced.
 \end{exbox}
@@ -559,7 +560,7 @@ standard conditions. Data at \(298\ \mathrm{K}\): \(\Delta_\mathrm{f}H^\circ\)/k
 
 \textbf{What we know.} One solid gives one solid and one gas: endothermic, entropy rising (row 4 of the four
 cases, \chref{ch:thermo}).
-\textbf{What we want.} The crossover temperature \(T_\mathrm{c} = \Delta H/\Delta S\).
+\textbf{What we want.} The crossover temperature \(T_\mathrm{c} = \Delta_\mathrm{r}H/\Delta_\mathrm{r}S\).
 \textbf{Plan.} \(\Delta_\mathrm{r}H^\circ\) and \(\Delta_\mathrm{r}S^\circ\) from the tables, then divide, with both in joules.
 
 \textbf{Solve.} \(\Delta_\mathrm{r}H^\circ = (-601.7) + (-393.5) - (-1095.8) = +100.6\ \mathrm{kJ\,mol^{-1}}\).
@@ -602,7 +603,7 @@ nothing useful; heating \(\mathrm{ZnCO_3}\) in air or without it gives the same 
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
 \item Why is a sulphide ore roasted before reduction with coke? (Carbon cannot take sulphur from a metal: \(\mathrm{CS_2}\) has a positive \(\Delta_\mathrm{f}G^\circ\), so the reduction has a large positive \(\Delta_\mathrm{r}G^\circ\) that only impractically high temperatures would cure; the oxide can be reduced, because CO is very stable.)
 \item Classify as calcination or roasting: (a) \(\mathrm{ZnCO_3 \to ZnO + CO_2}\); (b) \(\mathrm{2PbS + 3O_2 \to 2PbO + 2SO_2}\). ((a) calcination; (b) roasting.)
-\item Why is calcination favoured by high temperature? (It releases a gas, so \(\Delta S > 0\) and \(-T\Delta S\) eventually outweighs the positive \(\Delta H\).)
+\item Why is calcination favoured by high temperature? (It releases a gas, so \(\Delta_\mathrm{r}S > 0\) and \(-T\Delta_\mathrm{r}S\) eventually outweighs the positive \(\Delta_\mathrm{r}H\).)
 \end{enumerate}
 \end{remarkbox}
 
@@ -612,14 +613,14 @@ We now have an oxide, and we need the metal. Experience gives a pattern that cal
 reduces copper oxide in a test tube over a Bunsen burner, iron oxide only in a furnace glowing yellow, zinc oxide
 only above about \(1235\ \mathrm{K}\), and aluminium oxide, as far as industry is concerned, never. Silver oxide needs no
 reducing agent at all; it falls apart when warmed. This part explains the whole pattern with one equation from
-\chref{ch:thermo}, \(\Delta G = \Delta H - T\Delta S\), and one graph, the Ellingham\index{Ellingham diagram} diagram, which turns the
+\chref{ch:thermo}, \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}H - T\Delta_\mathrm{r}S\), and one graph, the Ellingham\index{Ellingham diagram} diagram, which turns the
 equation into a picture that can be read at a glance.
 
 \subsection{Reduction is a coupled reaction}\label{sec:metal-coupling}
 
 \chref{ch:thermo} showed that a process at constant temperature and pressure can happen by itself only if its
 Gibbs energy falls, \(\Delta_\mathrm{r}G < 0\) (Section~\ref{sec:thermo-spontaneity-criterion-four}), and that
-\(\Delta G = \Delta H - T\Delta S\), so that temperature changes the balance between the enthalpy and entropy terms
+\(\Delta_\mathrm{r}G = \Delta_\mathrm{r}H - T\Delta_\mathrm{r}S\), so that temperature changes the balance between the enthalpy and entropy terms
 (Section~\ref{sec:thermo-temperature-dependence-crossover}). Apply this to the simplest way of freeing a metal,
 heating its oxide until it decomposes:
 \[
@@ -627,25 +628,25 @@ heating its oxide until it decomposes:
 \]
 For almost every metal this has \(\Delta_\mathrm{r}G^\circ \gg 0\) at any temperature a furnace can reach: the oxide
 is far more stable than the metal and oxygen. The decomposition cannot run on its own. It can be made to run by
-\emph{coupling}\index{coupled reaction} it to a second reaction that takes up the oxygen and has a large negative \(\Delta G\), such as the
+\emph{coupling}\index{coupled reaction} it to a second reaction that takes up the oxygen and has a large negative \(\Delta_\mathrm{r}G\), such as the
 burning of carbon. The Gibbs energy is a state function, so the Gibbs energy changes of reactions that are added
 together simply add (just as Hess's law adds enthalpies).
 
 \begin{derivbox}{The Gibbs energy of a coupled reduction}
 Write both reactions per mole of \(\mathrm{O_2}\), so that the oxygen cancels when they are added:
 \begin{align*}
-&\text{(1)}\quad \mathrm{2\mathit{x}M + O_2 \to 2M_\mathit{x}O} && \Delta G_1 \text{ (formation of the metal oxide)}\\
-&\text{(2)}\quad \mathrm{2C + O_2 \to 2CO} && \Delta G_2 \text{ (formation of the reducer's oxide)}
+&\text{(1)}\quad \mathrm{2\mathit{x}M + O_2 \to 2M_\mathit{x}O} && \Delta_\mathrm{r}G_1 \text{ (formation of the metal oxide)}\\
+&\text{(2)}\quad \mathrm{2C + O_2 \to 2CO} && \Delta_\mathrm{r}G_2 \text{ (formation of the reducer's oxide)}
 \end{align*}
 \emph{Step 1.} Reverse (1), which changes the sign of its Gibbs energy: \(\mathrm{2M_\mathit{x}O \to 2\mathit{x}M + O_2}\),
-\(-\Delta G_1\).
+\(-\Delta_\mathrm{r}G_1\).
 
 \emph{Step 2.} Add (2): the \(\mathrm{O_2}\) made in step 1 is used up in (2) and cancels:
 \[
-\mathrm{2M_\mathit{x}O + 2C \to 2\mathit{x}M + 2CO}, \qquad \Delta_\mathrm{r}G = \Delta G_2 - \Delta G_1 .
+\mathrm{2M_\mathit{x}O + 2C \to 2\mathit{x}M + 2CO}, \qquad \Delta_\mathrm{r}G = \Delta_\mathrm{r}G_2 - \Delta_\mathrm{r}G_1 .
 \]
-\emph{Step 3.} Read off the condition. The reduction is spontaneous when \(\Delta G_2 - \Delta G_1 < 0\), that is,
-when \(\Delta G_2 < \Delta G_1\): when the reducing agent's oxide has the more negative Gibbs energy of formation,
+\emph{Step 3.} Read off the condition. The reduction is spontaneous when \(\Delta_\mathrm{r}G_2 - \Delta_\mathrm{r}G_1 < 0\), that is,
+when \(\Delta_\mathrm{r}G_2 < \Delta_\mathrm{r}G_1\): when the reducing agent's oxide has the more negative Gibbs energy of formation,
 per mole of \(\mathrm{O_2}\), at that temperature. The same argument holds for any reducing agent (CO, \(\mathrm{H_2}\),
 another metal) in place of carbon.
 \end{derivbox}
@@ -671,10 +672,9 @@ values describes exactly the transfer of one mole of \(\mathrm{O_2}\) from one e
 
 In 1944 the chemist Harold Ellingham\index{Gibbs energy!of formation of oxides} plotted \(\Delta_\mathrm{r}G^\circ\) per mole of \(\mathrm{O_2}\) against
 temperature for the formation of many oxides on one graph. Each plot is nearly a straight line, for the reason
-\chref{ch:thermo} gave (Figure~\ref{fig:thermo-gibbs-energy-versus}): if \(\Delta H^\circ\) and \(\Delta S^\circ\)
-change little with temperature, then \(\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ\) is a straight line with
-intercept \(\Delta H^\circ\) at \(T = 0\) and slope \(-\Delta S^\circ\). (The straight line \(y = c + mx\) is the
-Maths toolkit of \chref{ch:gases}, Section~\ref{sec:gas-gas-laws}.)
+\chref{ch:thermo} gave (Figure~\ref{fig:thermo-gibbs-energy-versus}): if \(\Delta_\mathrm{r}H^\circ\) and \(\Delta_\mathrm{r}S^\circ\)
+change little with temperature, then \(\Delta_\mathrm{r}G^\circ = \Delta_\mathrm{r}H^\circ - T\Delta_\mathrm{r}S^\circ\) is a straight line with
+intercept \(\Delta_\mathrm{r}H^\circ\) at \(T = 0\) and slope \(-\Delta_\mathrm{r}S^\circ\).
 
 \begin{keybox}{An Ellingham line}
 For \(\mathrm{\tfrac{2\mathit{x}}{\mathit{y}}M + O_2 \to \tfrac{2}{\mathit{y}}M_\mathit{x}O_\mathit{y}}\),
@@ -693,18 +693,18 @@ The slope is the interesting part, and it can be predicted without any table by 
 of thumb of \chref{ch:thermo} that gases carry far more entropy\index{entropy!Ellingham line slope} than solids:
 \begin{itemize}[itemsep=2pt]
 \item \textbf{A metal and its oxide.} \(\mathrm{2Zn(s) + O_2(g) \to 2ZnO(s)}\) uses up one mole of gas and makes only
-solids. \(\Delta S^\circ\) is roughly minus the entropy of a mole of oxygen, \(-205\ \mathrm{J\,K^{-1}}\) give or take a
+solids. \(\Delta_\mathrm{r}S^\circ\) is roughly minus the entropy of a mole of oxygen, \(-205\ \mathrm{J\,K^{-1}}\) give or take a
 few tens: \(-201\) for zinc, \(-138\) for iron(II) oxide, \(-209\) for alumina. So every metal--oxide line climbs
 with temperature, and all the lines climb at roughly the same rate: they are nearly parallel.
 \item \textbf{Carbon to carbon monoxide.}\index{carbon monoxide!as reducing agent} \(\mathrm{2C(s) + O_2(g) \to 2CO(g)}\) turns one mole of gas into two.
-\(\Delta S^\circ = +179\ \mathrm{J\,K^{-1}}\), so this line \emph{falls} as the temperature rises. This single fact is
+\(\Delta_\mathrm{r}S^\circ = +179\ \mathrm{J\,K^{-1}}\), so this line \emph{falls} as the temperature rises. This single fact is
 the foundation of the iron and steel industry.
 \item \textbf{Carbon to carbon dioxide.} \(\mathrm{C(s) + O_2(g) \to CO_2(g)}\): one mole of gas in, one out.
-\(\Delta S^\circ = +3\ \mathrm{J\,K^{-1}}\); the line is almost horizontal.
+\(\Delta_\mathrm{r}S^\circ = +3\ \mathrm{J\,K^{-1}}\); the line is almost horizontal.
 \item \textbf{Carbon monoxide to carbon dioxide.} \(\mathrm{2CO(g) + O_2(g) \to 2CO_2(g)}\): three moles of gas become
-two, \(\Delta S^\circ = -173\ \mathrm{J\,K^{-1}}\); the line climbs, like a metal's.
+two, \(\Delta_\mathrm{r}S^\circ = -173\ \mathrm{J\,K^{-1}}\); the line climbs, like a metal's.
 \item \textbf{Changes of phase.}\index{Ellingham diagram!changes of phase} Above the boiling point of the metal, the reaction consumes metal \emph{vapour}
-as well as oxygen, so \(\Delta S\) becomes more negative by twice the entropy of vaporisation (for two moles of
+as well as oxygen, so \(\Delta_\mathrm{r}S\) becomes more negative by twice the entropy of vaporisation (for two moles of
 metal) and the line bends upwards. Melting has the same effect, much smaller, because a liquid has only a little
 more entropy than its solid.
 \end{itemize}
@@ -729,7 +729,7 @@ Reaction & \(\Delta_\mathrm{r}H^\circ/\mathrm{kJ}\) & \(\Delta_\mathrm{r}S^\circ
 
 \smallskip
 {\footnotesize Computed from \(\Delta_\mathrm{f}H^\circ\) and \(S^\circ\) at \(298\ \mathrm{K}\) (standard tables; carbon
-and oxygen values as in \chref{ch:thermo}). Real lines curve slightly because \(\Delta H\) and \(\Delta S\) drift with
+and oxygen values as in \chref{ch:thermo}). Real lines curve slightly because \(\Delta_\mathrm{r}H\) and \(\Delta_\mathrm{r}S\) drift with
 temperature, and bend a little at each melting point; crossing temperatures read from them agree with measured ones to
 within a few tens of kelvin.\par}
 \label{tab:metal-ellingham-data}
@@ -741,16 +741,16 @@ within a few tens of kelvin.\par}
 \(\Delta_\mathrm{vap}H = 115.3\ \mathrm{kJ\,mol^{-1}}\). Find \(\Delta_\mathrm{r}G^\circ\) at \(300\) and
 \(1180\ \mathrm{K}\), the slope above \(1180\ \mathrm{K}\), and \(\Delta_\mathrm{r}G^\circ\) at \(1600\ \mathrm{K}\).
 
-\textbf{What we know.} Below the boiling point the line is \(\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ\).
+\textbf{What we know.} Below the boiling point the line is \(\Delta_\mathrm{r}G^\circ = \Delta_\mathrm{r}H^\circ - T\Delta_\mathrm{r}S^\circ\).
 At the boiling point liquid and vapour are in equilibrium, so \(\Delta_\mathrm{vap}G = 0\) and
 \(\Delta_\mathrm{vap}S = \Delta_\mathrm{vap}H/T_\mathrm{b}\) (\chref{ch:thermo}).
 \textbf{Plan.} Two points on the lower part; then add the entropy of vaporising \(2\ \mathrm{mol}\) of zinc to
-\(-\Delta S\) to get the new slope; continue the line from the bend.
+\(-\Delta_\mathrm{r}S\) to get the new slope; continue the line from the bend.
 
 \textbf{Solve.} At \(300\ \mathrm{K}\): \(-701.0 - 300(-0.2011) = -640.7\ \mathrm{kJ}\). At \(1180\ \mathrm{K}\):
 \(-701.0 + 1180(0.2011) = -463.7\ \mathrm{kJ}\). Entropy of vaporisation: \(115\,300/1180 = 97.7\
 \mathrm{J\,K^{-1}\,mol^{-1}}\); for two moles, \(195.4\ \mathrm{J\,K^{-1}}\). Above \(1180\ \mathrm{K}\) the reaction
-starts from zinc vapour, so \(\Delta S\) is more negative by that amount: slope \(= 0.2011 + 0.1954 =
+starts from zinc vapour, so \(\Delta_\mathrm{r}S\) is more negative by that amount: slope \(= 0.2011 + 0.1954 =
 0.3965\ \mathrm{kJ\,K^{-1}}\). At \(1600\ \mathrm{K}\): \(-463.7 + 0.3965 \times 420 = -297.2\ \mathrm{kJ}\).
 
 \textbf{Check.} Above its boiling point the zinc line climbs about twice as steeply as before, which is the bend
@@ -762,11 +762,11 @@ news for extracting zinc.
 \textbf{Question.} Above what temperature does \(\mathrm{Ag_2O}\) decompose into silver and oxygen at \(1\ \mathrm{bar}\)?
 What does this say about extracting silver and mercury? Use Table~\ref{tab:metal-ellingham-data}.
 
-\textbf{What we know.} For \(\mathrm{4Ag + O_2 \to 2Ag_2O}\), \(\Delta H^\circ = -62.2\ \mathrm{kJ}\),
-\(\Delta S^\circ = -132.9\ \mathrm{J\,K^{-1}}\).
-\textbf{What we want.} The temperature where the line crosses \(\Delta G^\circ = 0\); above it the formation of the
+\textbf{What we know.} For \(\mathrm{4Ag + O_2 \to 2Ag_2O}\), \(\Delta_\mathrm{r}H^\circ = -62.2\ \mathrm{kJ}\),
+\(\Delta_\mathrm{r}S^\circ = -132.9\ \mathrm{J\,K^{-1}}\).
+\textbf{What we want.} The temperature where the line crosses \(\Delta_\mathrm{r}G^\circ = 0\); above it the formation of the
 oxide is non-spontaneous, so its decomposition is spontaneous.
-\textbf{Plan.} \(T = \Delta H^\circ/\Delta S^\circ\).
+\textbf{Plan.} \(T = \Delta_\mathrm{r}H^\circ/\Delta_\mathrm{r}S^\circ\).
 
 \textbf{Solve.} \(T = 62\,200/132.9 = 468\ \mathrm{K}\). For mercury, the same calculation with the bend at its
 boiling point (\(630\ \mathrm{K}\)) gives a crossing at about \(740\ \mathrm{K}\).
@@ -836,10 +836,10 @@ Figure~\ref{fig:metal-ellingham}.
 \(\mathrm{FeO(s) + C(s) \to Fe(s) + CO(g)}\) at \(800\ \mathrm{K}\) and \(1200\ \mathrm{K}\), and the temperature at which
 it becomes spontaneous.
 
-\textbf{What we know.} Per mole \(\mathrm{O_2}\): \(\Delta G^\circ(\mathrm{C \to CO}) = -221.0 - 0.1789T\);
-\(\Delta G^\circ(\mathrm{Fe \to FeO}) = -544.0 + 0.1382T\) (kJ, \(T\) in K).
+\textbf{What we know.} Per mole \(\mathrm{O_2}\): \(\Delta_\mathrm{r}G^\circ(\mathrm{C \to CO}) = -221.0 - 0.1789T\);
+\(\Delta_\mathrm{r}G^\circ(\mathrm{Fe \to FeO}) = -544.0 + 0.1382T\) (kJ, \(T\) in K).
 \textbf{What we want.} \(\Delta_\mathrm{r}G^\circ\) per mole of FeO; the crossing temperature.
-\textbf{Plan.} Reduction per mole \(\mathrm{O_2}\) is \(\mathrm{2FeO + 2C \to 2Fe + 2CO}\), with \(\Delta G^\circ =\)
+\textbf{Plan.} Reduction per mole \(\mathrm{O_2}\) is \(\mathrm{2FeO + 2C \to 2Fe + 2CO}\), with \(\Delta_\mathrm{r}G^\circ =\)
 carbon line \(-\) iron line; halve it for one mole of FeO. Set the difference to zero for the crossing.
 
 \begin{center}\small
@@ -856,8 +856,8 @@ carbon line \(-\) iron line; halve it for one mole of FeO. Set the difference to
 \(T = 323.0/0.3171 = 1019\ \mathrm{K}\).
 
 \textbf{Check.} The answer agrees with the diagram (the dot near \(1020\ \mathrm{K}\)) and with practice: the lower,
-hotter part of a blast furnace is well above \(1000\ \mathrm{K}\). The size of \(\Delta G^\circ\) also gives the
-equilibrium constant through \(\Delta G^\circ = -RT\ln K\) (\chref{ch:thermo}): at \(1200\ \mathrm{K}\),
+hotter part of a blast furnace is well above \(1000\ \mathrm{K}\). The size of \(\Delta_\mathrm{r}G^\circ\) also gives the
+equilibrium constant through \(\Delta_\mathrm{r}G^\circ = -RT\ln K\) (\chref{ch:thermo}): at \(1200\ \mathrm{K}\),
 \(K = e^{28\,800/(8.314 \times 1200)} = 18\) for \(K = p_\mathrm{CO}/p^\circ\).
 \end{exbox}
 
@@ -907,18 +907,18 @@ fall away.
 
 The diagram is a powerful summary, but it is thermodynamics, and it has thermodynamics' limits.
 \begin{itemize}[itemsep=2pt]
-\item \textbf{It says nothing about rate.}\index{Ellingham diagram!limitations} A reduction with a negative \(\Delta G\) may be too slow to use. Two solids
+\item \textbf{It says nothing about rate.}\index{Ellingham diagram!limitations} A reduction with a negative \(\Delta_\mathrm{r}G\) may be too slow to use. Two solids
 react only where their grains touch, which is why the real reducing agent in a blast furnace is a gas, carbon
 monoxide, which reaches every pore of the ore. Kinetics is the subject of \chref{ch:kinetics}.
 \item \textbf{It describes standard conditions.} Each line assumes pure solids and gases at \(1\ \mathrm{bar}\). In a
 furnace, products are often removed or diluted: zinc vapour is carried away and condensed, and
 \(\mathrm{CO_2}\) is swept up the stack. Then the reaction quotient \(Q\) is small and
-\(\Delta G = \Delta G^\circ + RT\ln Q\) is more negative than \(\Delta G^\circ\) (\chref{ch:equilibrium},
+\(\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q\) is more negative than \(\Delta_\mathrm{r}G^\circ\) (\chref{ch:equilibrium},
 Section~\ref{sec:eqm-part-reaction-quotient}). A reduction slightly ``uphill'' on the diagram can still be run
 by keeping the products low (Example~\ref{ex:metal-feo-co}).
 \item \textbf{It assumes the products are the metal and the oxide.} It cannot warn that aluminium, titanium or
 chromium will form a carbide with carbon, or that a metal will dissolve in another, or form a slag.
-\item \textbf{It is approximate.} The lines are straight only as far as \(\Delta H\) and \(\Delta S\) are constant.
+\item \textbf{It is approximate.} The lines are straight only as far as \(\Delta_\mathrm{r}H\) and \(\Delta_\mathrm{r}S\) are constant.
 \end{itemize}
 
 \begin{misconception}
@@ -936,10 +936,10 @@ of aluminium is made by electrolysis.
 
 \begin{remarkbox}{Review questions}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item Why does the \(\mathrm{2C + O_2 \to 2CO}\) line slope downwards while metal--oxide lines slope upwards? (Burning carbon to CO turns one mole of gas into two, so \(\Delta S > 0\) and the slope \(-\Delta S\) is negative; forming a metal oxide consumes gas, so \(\Delta S < 0\).)
+\item Why does the \(\mathrm{2C + O_2 \to 2CO}\) line slope downwards while metal--oxide lines slope upwards? (Burning carbon to CO turns one mole of gas into two, so \(\Delta_\mathrm{r}S > 0\) and the slope \(-\Delta_\mathrm{r}S\) is negative; forming a metal oxide consumes gas, so \(\Delta_\mathrm{r}S < 0\).)
 \item Why are all the reactions in an Ellingham diagram written per mole of \(\mathrm{O_2}\)? (So that subtracting two lines describes exactly the transfer of oxygen from one element to the other, with no oxygen left over.)
 \item Above roughly what temperature does carbon reduce zinc oxide, and in what state is the zinc formed? (About \(1235\ \mathrm{K}\); above the boiling point of zinc, so as vapour.)
-\item What happens to the slope of a metal's line at its boiling point, and why? (It increases, because the reaction now consumes gaseous metal as well as oxygen, so \(\Delta S\) is more negative.)
+\item What happens to the slope of a metal's line at its boiling point, and why? (It increases, because the reaction now consumes gaseous metal as well as oxygen, so \(\Delta_\mathrm{r}S\) is more negative.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1012,7 +1012,7 @@ still goes forward. Use the lines of Table~\ref{tab:metal-ellingham-data}.
 FeO line \(-544.0 + 0.1382(1200) = -378.2\ \mathrm{kJ}\). \(K = p_\mathrm{CO_2}/p_\mathrm{CO}\) (the solids do not appear,
 \chref{ch:equilibrium}).
 \textbf{What we want.} \(\Delta_\mathrm{r}G^\circ\), \(K\), and the condition \(Q < K\).
-\textbf{Plan.} \(\Delta_\mathrm{r}G^\circ = \tfrac12\)(CO line \(-\) FeO line); then \(K = e^{-\Delta G^\circ/RT}\); the
+\textbf{Plan.} \(\Delta_\mathrm{r}G^\circ = \tfrac12\)(CO line \(-\) FeO line); then \(K = e^{-\Delta_\mathrm{r}G^\circ/RT}\); the
 reaction goes forward while \(Q = p_\mathrm{CO_2}/p_\mathrm{CO} < K\).
 
 \textbf{Solve.} \(\Delta_\mathrm{r}G^\circ = \tfrac12(-358.3 + 378.2) = +9.9\ \mathrm{kJ\,mol^{-1}}\): slightly uphill.
@@ -1068,7 +1068,8 @@ copper oxide ores are simply heated with coke, \(\mathrm{Cu_2O + C \to 2Cu + CO}
 pyrites\index{copper pyrites}, \(\mathrm{CuFeS_2}\), a sulphide containing as much iron as copper. The task is to get rid of the iron and the
 sulphur, and the chemistry rests on a contrast visible on the diagram: iron holds oxygen far more strongly than
 copper does (at \(1500\ \mathrm{K}\) the FeO line is at \(-337\ \mathrm{kJ}\), the \(\mathrm{Cu_2O}\) line at
-\(-110\ \mathrm{kJ}\)).
+\(-110\ \mathrm{kJ}\)). Figure~\ref{fig:metal-copper-flow} follows the copper through the four steps below and shows
+what is thrown out at each.
 
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
 \item \textbf{Concentration} by froth flotation.
@@ -1094,14 +1095,23 @@ blistered, so the product (about \(98\%\) copper) is called \textbf{blister copp
 (Section~\ref{sec:metal-electrorefining}).
 \end{enumerate}
 
+\begin{figure}[htbp]
+\centering
+\tikzfig{metal_copper_flow}
+\figcaption{fig:metal-copper-flow}{The extraction of copper from copper pyrites as a flow sheet. The copper stays in the
+central stream from ore to pure metal; solid waste is shown in grey; at every furnace step iron leaves as slag and sulphur leaves as
+\(\mathrm{SO_2}\) (violet), so the material grows richer in copper until the converter turns \(\mathrm{Cu_2S}\) into the metal
+by self-reduction. Precious metals leave last, in the anode mud of the refining cell.}
+\end{figure}
+
 \begin{exbox}{Why self-reduction works only when hot}\label{ex:metal-self-reduction}
 \textbf{Question.} For \(\mathrm{Cu_2S(s) + 2Cu_2O(s) \to 6Cu(s) + SO_2(g)}\), use \(\Delta_\mathrm{f}H^\circ\)/kJ\,mol\(^{-1}\):
 \(\mathrm{Cu_2S}\) \(-79.5\), \(\mathrm{Cu_2O}\) \(-168.6\), \(\mathrm{SO_2}\) \(-296.8\); \(S^\circ\)/J\,K\(^{-1}\)\,mol\(^{-1}\):
 \(\mathrm{Cu_2S}\) \(120.9\), \(\mathrm{Cu_2O}\) \(93.1\), Cu \(33.2\), \(\mathrm{SO_2}\) \(248.2\). Find the temperature above which
 the reaction is spontaneous, and \(\Delta_\mathrm{r}G^\circ\) at \(1500\ \mathrm{K}\), a converter temperature.
 
-\textbf{What we know.} Solids give a solid and a gas: \(\Delta S > 0\).
-\textbf{Plan.} \(\Delta H\), \(\Delta S\), then \(T_\mathrm{c} = \Delta H/\Delta S\) and \(\Delta G = \Delta H - T\Delta S\).
+\textbf{What we know.} Solids give a solid and a gas: \(\Delta_\mathrm{r}S > 0\).
+\textbf{Plan.} \(\Delta_\mathrm{r}H\), \(\Delta_\mathrm{r}S\), then \(T_\mathrm{c} = \Delta_\mathrm{r}H/\Delta_\mathrm{r}S\) and \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}H - T\Delta_\mathrm{r}S\).
 
 \textbf{Solve.} \(\Delta_\mathrm{r}H^\circ = -296.8 - [(-79.5) + 2(-168.6)] = +119.9\ \mathrm{kJ}\).
 \(\Delta_\mathrm{r}S^\circ = 6(33.2) + 248.2 - [120.9 + 2(93.1)] = +140.3\ \mathrm{J\,K^{-1}}\).
@@ -1174,7 +1184,7 @@ above it), find \(\Delta_\mathrm{r}G^\circ\) per mole of ZnO for \(\mathrm{ZnO +
 \end{center}
 
 \textbf{Solve.} Not spontaneous at \(1100\ \mathrm{K}\); spontaneous at \(1300\ \mathrm{K}\); strongly so at the working
-temperature of \(1673\ \mathrm{K}\), where the large negative \(\Delta G^\circ\) gives a fast, complete reaction.
+temperature of \(1673\ \mathrm{K}\), where the large negative \(\Delta_\mathrm{r}G^\circ\) gives a fast, complete reaction.
 
 \textbf{Check.} The sign changes between \(1100\) and \(1300\ \mathrm{K}\), in agreement with the crossing at
 \(1235\ \mathrm{K}\). The \(298\ \mathrm{K}\) value, \(+183\ \mathrm{kJ}\) (Example~\ref{ex:metal-sulphide-carbon}), was
@@ -1214,30 +1224,30 @@ At the bottom of the Ellingham diagram carbon fails. Its line crosses the alumin
 the ions of these metals be reduced from water: water is reduced first and hydrogen appears (\chref{ch:electrochem},
 Section~\ref{sec:echem-products}). What remains is to supply the Gibbs energy directly, as electrical work, by
 electrolysing a molten compound. This part links the Ellingham diagram to the electrode potentials of
-Volume~I through \(\Delta G^\circ = -nFE^\circ\), and then describes the Hall--H\'eroult process.
+Volume~I through \(\Delta_\mathrm{r}G^\circ = -nFE^\circ\), and then describes the Hall--H\'eroult process.
 
 \subsection{Gibbs energy as a voltage}\label{sec:metal-dg-nfe}
 
 \chref{ch:redox} showed (Section~\ref{sec:redox-cell-potential-gibbs}) that a cell reaction transferring \(n\) moles
 of electrons has \(\Delta_\mathrm{r}G^\circ = -nFE^\circ_\mathrm{cell}\), where \(F = 96\,485\ \mathrm{C\,mol^{-1}}\) is the
-Faraday constant\index{Gibbs energy!and EMF}. In a galvanic cell the reaction is spontaneous, \(\Delta G < 0\) and \(E > 0\): the cell does work.
-In an electrolytic cell we drive a reaction with \(\Delta G > 0\); its \(E\) is negative, and the external supply must
+Faraday constant\index{Gibbs energy!and EMF}. In a galvanic cell the reaction is spontaneous, \(\Delta_\mathrm{r}G < 0\) and \(E > 0\): the cell does work.
+In an electrolytic cell we drive a reaction with \(\Delta_\mathrm{r}G > 0\); its \(E\) is negative, and the external supply must
 push with at least \(|E|\) volts.
 
 \begin{derivbox}{The least voltage to decompose an oxide}
 \emph{Step 1.} Take the decomposition of an oxide per mole of \(\mathrm{O_2}\): it is the Ellingham reaction reversed, so
-\(\Delta G^\circ_\mathrm{dec} = -\Delta G^\circ_\mathrm{Ell}\), a positive number read from the diagram.
+\(\Delta_\mathrm{r}G^\circ_\mathrm{dec} = -\Delta_\mathrm{r}G^\circ_\mathrm{Ell}\), a positive number read from the diagram.
 
 \emph{Step 2.} Count electrons. One \(\mathrm{O_2}\) holds two oxide ions, each \(-2\); turning them into a neutral
 molecule removes \(4\) electrons, which reduce the metal ions. So \(n = 4\) per mole of \(\mathrm{O_2}\), whatever the metal.
 
-\emph{Step 3.} From \(\Delta G^\circ = -nFE^\circ\), \(E^\circ = -\Delta G^\circ_\mathrm{dec}/(4F)\), a negative voltage.
-The supply must provide at least \(\Delta G^\circ_\mathrm{dec}/(4F)\) volts.
+\emph{Step 3.} From \(\Delta_\mathrm{r}G^\circ = -nFE^\circ\), \(E^\circ = -\Delta_\mathrm{r}G^\circ_\mathrm{dec}/(4F)\), a negative voltage.
+The supply must provide at least \(\Delta_\mathrm{r}G^\circ_\mathrm{dec}/(4F)\) volts.
 
 \emph{Step 4.} If the anode is carbon, the oxygen does not leave as \(\mathrm{O_2}\) but burns the anode to
 \(\mathrm{CO_2}\). The cell reaction is then the coupled reaction of Section~\ref{sec:metal-coupling}, with
-\(\Delta G^\circ = \Delta G^\circ_\mathrm{C\,line} - \Delta G^\circ_\mathrm{metal\,line}\), smaller than
-\(\Delta G^\circ_\mathrm{dec}\), so less voltage is needed: the burning anode pays part of the bill.
+\(\Delta_\mathrm{r}G^\circ = \Delta_\mathrm{r}G^\circ_\mathrm{C\,line} - \Delta_\mathrm{r}G^\circ_\mathrm{metal\,line}\), smaller than
+\(\Delta_\mathrm{r}G^\circ_\mathrm{dec}\), so less voltage is needed: the burning anode pays part of the bill.
 \end{derivbox}
 
 \begin{keybox}{Minimum decomposition voltage of an oxide}
@@ -1256,15 +1266,15 @@ an energy; divided by \(4F\), it becomes the smallest voltage that will force th
 
 \textbf{What we know.} Al line: \(-1117.1 + 0.2089T\); \(\mathrm{C \to CO_2}\) line: \(-393.5 - 0.0029T\) (kJ per mol
 \(\mathrm{O_2}\)); \(n = 4\); \(F = 96\,485\ \mathrm{C\,mol^{-1}}\).
-\textbf{Plan.} Values at \(1173\ \mathrm{K}\), then \(E = \Delta G/(4F)\).
+\textbf{Plan.} Values at \(1173\ \mathrm{K}\), then \(E = \Delta_\mathrm{r}G/(4F)\).
 
 \textbf{Solve.} Al line: \(-1117.1 + 245.0 = -872.1\ \mathrm{kJ}\); carbon line: \(-393.5 - 3.4 = -396.9\ \mathrm{kJ}\).
-(a) \(\Delta G = +872.1\ \mathrm{kJ}\); \(E = 872\,100/(4 \times 96\,485) = 2.26\ \mathrm{V}\).
-(b) \(\Delta G = -396.9 + 872.1 = +475.2\ \mathrm{kJ}\); \(E = 475\,200/385\,940 = 1.23\ \mathrm{V}\).
+(a) \(\Delta_\mathrm{r}G = +872.1\ \mathrm{kJ}\); \(E = 872\,100/(4 \times 96\,485) = 2.26\ \mathrm{V}\).
+(b) \(\Delta_\mathrm{r}G = -396.9 + 872.1 = +475.2\ \mathrm{kJ}\); \(E = 475\,200/385\,940 = 1.23\ \mathrm{V}\).
 
 \textbf{Check.} The carbon anode almost halves the voltage. Real cells run at about \(4\)--\(5\ \mathrm{V}\): the rest
 is lost as heat in the resistance of the melt (which keeps it molten) and in overpotential. The positive
-\(\Delta G\) in (a) is about \(+960\ \mathrm{kJ}\) at \(773\ \mathrm{K}\), the value NCERT quotes, because the line
+\(\Delta_\mathrm{r}G\) in (a) is about \(+960\ \mathrm{kJ}\) at \(773\ \mathrm{K}\), the value NCERT quotes, because the line
 climbs as \(T\) falls.
 \end{exbox}
 
@@ -1340,7 +1350,7 @@ molten \(\mathrm{CaCl_2}\), with chlorine as the by-product at the anode (\chref
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
 \item Why is \(n = 4\) for every oxide decomposition written per mole of \(\mathrm{O_2}\)? (Two oxide ions of charge \(-2\) give up four electrons to form one \(\mathrm{O_2}\).)
 \item What are the two jobs of cryolite? (To dissolve alumina and lower the working temperature, and to make the melt a good conductor.)
-\item Why does a carbon anode lower the voltage needed? (The oxygen burns the carbon, a reaction with negative \(\Delta G\), which supplies part of the Gibbs energy the reduction needs.)
+\item Why does a carbon anode lower the voltage needed? (The oxygen burns the carbon, a reaction with negative \(\Delta_\mathrm{r}G\), which supplies part of the Gibbs energy the reduction needs.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1399,7 +1409,7 @@ E^\circ(\mathrm{[Au(CN)_2]^-/Au}) = E^\circ(\mathrm{Au^+/Au}) - 0.0591\log\beta_
 value \(-0.60\ \mathrm{V}\) for the complex, find \(E^\circ_\mathrm{cell}\) and \(\Delta_\mathrm{r}G^\circ\) for the leaching
 reaction as written above.
 
-\textbf{What we know.} The derivbox relation; \(\Delta G^\circ = -nFE^\circ\) with \(n = 4\) for \(4\ \mathrm{Au}\).
+\textbf{What we know.} The derivbox relation; \(\Delta_\mathrm{r}G^\circ = -nFE^\circ\) with \(n = 4\) for \(4\ \mathrm{Au}\).
 \textbf{Plan.} Calculate the complex potential; cathode (oxygen) minus anode (gold couple).
 
 \textbf{Solve.} \(E^\circ = 1.69 - 0.0591 \times 38.3 = 1.69 - 2.26 = -0.57\ \mathrm{V}\) (measured \(-0.60\ \mathrm{V}\)).
@@ -1413,7 +1423,17 @@ values differ by \(0.03\ \mathrm{V}\), within the uncertainty of \(\beta_2\).
 
 Zinc recovers the gold because complexation\index{complexation!lowering electrode potential} lowers zinc's potential too, and further: the couple
 \(\mathrm{[Zn(CN)_4]^{2-}}\)/Zn is about \(-1.3\ \mathrm{V}\), well below \(-0.60\ \mathrm{V}\), so zinc reduces \(\mathrm{[Au(CN)_2]^-}\)
-(\(E^\circ_\mathrm{cell} \approx +0.7\ \mathrm{V}\)).
+(\(E^\circ_\mathrm{cell} \approx +0.7\ \mathrm{V}\)). Figure~\ref{fig:metal-gold-potentials} sets the couples of the
+whole process on one potential scale.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{metal_gold_potentials}
+\figcaption{fig:metal-gold-potentials}{Why cyanide makes gold dissolve. A couple can be oxidised by any couple above it.
+In water the \(\mathrm{Au^+/Au}\) couple lies above oxygen, so air cannot oxidise gold. Binding \(\mathrm{Au^+}\) as
+\(\mathrm{[Au(CN)_2]^-}\) (\(\log\beta_2 = 38.3\)) drops the gold couple by more than two volts, below the oxygen couple, so the
+leaching runs; the zinc complex lies lower still, so zinc then precipitates the gold.}
+\end{figure}
 
 \begin{exbox}{Reagents for a tonne of gold ore}\label{ex:metal-cyanide-mass}
 \textbf{Question.} An ore contains \(5.0\ \mathrm{g}\) of gold per tonne. Find the least masses of NaCN and of zinc needed by
@@ -1597,19 +1617,28 @@ Pure zirconium builds up on the filament and the iodine is reused.
 \(\mathrm{Ni(CO)_4(g)}\) \(-602.9\); \(S^\circ\)/J\,K\(^{-1}\)\,mol\(^{-1}\): Ni \(29.9\), CO \(197.7\), \(\mathrm{Ni(CO)_4(g)}\) \(410.6\).
 Find the crossover temperature and \(K\) at \(350\) and \(450\ \mathrm{K}\).
 
-\textbf{What we know.} Four moles of gas become one, so \(\Delta S < 0\); forming bonds, so
-\(\Delta H < 0\). Spontaneous only below \(T_\mathrm{c}\).
-\textbf{Plan.} \(\Delta H\), \(\Delta S\), \(T_\mathrm{c}\); \(\Delta G = \Delta H - T\Delta S\); \(K = e^{-\Delta G/RT}\).
+\textbf{What we know.} Four moles of gas become one, so \(\Delta_\mathrm{r}S < 0\); forming bonds, so
+\(\Delta_\mathrm{r}H < 0\). Spontaneous only below \(T_\mathrm{c}\).
+\textbf{Plan.} \(\Delta_\mathrm{r}H\), \(\Delta_\mathrm{r}S\), \(T_\mathrm{c}\); \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}H - T\Delta_\mathrm{r}S\); \(K = e^{-\Delta_\mathrm{r}G/RT}\).
 
 \textbf{Solve.} \(\Delta_\mathrm{r}H^\circ = -602.9 - 4(-110.5) = -160.9\ \mathrm{kJ}\);
 \(\Delta_\mathrm{r}S^\circ = 410.6 - 29.9 - 4(197.7) = -410.1\ \mathrm{J\,K^{-1}}\); \(T_\mathrm{c} = 160\,900/410.1 = 392\
-\mathrm{K}\). At \(350\ \mathrm{K}\): \(\Delta G = -160.9 + 143.5 = -17.4\ \mathrm{kJ}\), \(K = e^{17\,400/(8.314 \times 350)} =
-4\times10^{2}\). At \(450\ \mathrm{K}\): \(\Delta G = -160.9 + 184.5 = +23.6\ \mathrm{kJ}\), \(K = 1.8\times10^{-3}\).
+\mathrm{K}\). At \(350\ \mathrm{K}\): \(\Delta_\mathrm{r}G = -160.9 + 143.5 = -17.4\ \mathrm{kJ}\), \(K = e^{17\,400/(8.314 \times 350)} =
+4\times10^{2}\). At \(450\ \mathrm{K}\): \(\Delta_\mathrm{r}G = -160.9 + 184.5 = +23.6\ \mathrm{kJ}\), \(K = 1.8\times10^{-3}\).
 
 \textbf{Check.} The carbonyl forms below \(392\ \mathrm{K}\) and falls apart above it, so one reaction run at two
-temperatures on either side of \(T_\mathrm{c}\) both picks up and puts down the nickel. The same logic, with a much higher
-crossover, governs the van Arkel method.
+temperatures on either side of \(T_\mathrm{c}\) both picks up and puts down the nickel (Figure~\ref{fig:metal-mond-dg}). The same
+logic, with a much higher crossover, governs the van Arkel method.
 \end{exbox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{metal_mond_dg}
+\figcaption{fig:metal-mond-dg}{The Mond process read from a \(\Delta_\mathrm{r}G^\circ\) line. Forming the carbonyl turns
+four moles of gas into one, so the line rises steeply with temperature and crosses zero at 392 K. The first chamber works
+below the crossing, where \(\Delta_\mathrm{r}G^\circ < 0\) and nickel is picked up as \(\mathrm{Ni(CO)_4}\); the second works above
+it, where the same reaction runs backwards and lays down pure nickel.}
+\end{figure}
 
 \begin{misconception}
 ``Zone refining works because impurities have lower melting points.'' It works because impurities are more soluble in
@@ -1645,7 +1674,7 @@ chemistry (leaching: bauxite in NaOH by the Baeyer process, Ag and Au in NaCN, l
 sulphides to oxides plus \(\mathrm{SO_2}\)) give the oxide, because carbon cannot reduce a sulphide
 (\(\Delta_\mathrm{f}G^\circ(\mathrm{CS_2}) > 0\)).
 \item \textbf{Ellingham diagram:} \(\Delta_\mathrm{r}G^\circ\) per mole of \(\mathrm{O_2}\) against \(T\); each line has intercept
-\(\Delta H^\circ\) and slope \(-\Delta S^\circ\). Metal--oxide lines climb (gas consumed) and steepen at the metal's boiling
+\(\Delta_\mathrm{r}H^\circ\) and slope \(-\Delta_\mathrm{r}S^\circ\). Metal--oxide lines climb (gas consumed) and steepen at the metal's boiling
 point; \(\mathrm{2C + O_2 \to 2CO}\) falls; \(\mathrm{C + O_2 \to CO_2}\) is flat. A lower line's element reduces a higher
 line's oxide; the gap is \(\Delta_\mathrm{r}G^\circ\) of the reduction. Carbon reduces FeO above about \(1020\ \mathrm{K}\), ZnO above
 about \(1235\ \mathrm{K}\), and alumina only above about \(2310\ \mathrm{K}\). The diagram ignores rate, non-standard conditions and
@@ -1673,9 +1702,9 @@ through the iodide) and chromatography.
 \end{itemize}
 
 \smallskip\noindent\textbf{What to carry forward.} The chapter is Gibbs energy applied on an industrial scale: the
-\(\Delta G = \Delta H - T\Delta S\) of \chref{ch:thermo} decides which reducing agent works and at what temperature, the
+\(\Delta_\mathrm{r}G = \Delta_\mathrm{r}H - T\Delta_\mathrm{r}S\) of \chref{ch:thermo} decides which reducing agent works and at what temperature, the
 equilibrium thinking of \chref{ch:equilibrium} explains why a slightly unfavourable step can be pulled forward by
-removing its product, and \(\Delta G^\circ = -nFE^\circ\) from \chref{ch:redox} and \chref{ch:electrochem} turns the same
+removing its product, and \(\Delta_\mathrm{r}G^\circ = -nFE^\circ\) from \chref{ch:redox} and \chref{ch:electrochem} turns the same
 energies into the voltages of electrolysis and refining. The metals made here are the transition metals of
 \chref{ch:dfblock}; the complexes that dissolve gold and the carbonyl that refines nickel are explained in
 \chref{ch:coordination}; the cyanide, sulphur dioxide and red mud of metallurgy reappear as pollutants in
@@ -1714,7 +1743,7 @@ surface water-repellent.
 temperature is to be found.
 \method Calcination: decomposition (carbonate or hydrate), little or no air. Roasting: oxidation (sulphide), plenty of
 air. Sulphides are roasted because CO is very stable and \(\mathrm{CS_2}\) is not, so carbon reduces oxides but not
-sulphides. A calcination temperature is \(T_\mathrm{c} = \Delta H/\Delta S\).
+sulphides. A calcination temperature is \(T_\mathrm{c} = \Delta_\mathrm{r}H/\Delta_\mathrm{r}S\).
 \trap Calling any heating in air ``calcination'', or mixing kJ and J in \(T_\mathrm{c}\).
 
 \prob{JEE Main}\label{prob:metal-2-1} Which is roasting? (a) \(\mathrm{ZnCO_3 \to ZnO + CO_2}\)
@@ -1731,32 +1760,32 @@ reduced by carbon, since CO is very stable and gas is formed.
 \(\mathrm{ZnCO_3}\) \(-812.8\), ZnO \(-350.5\), \(\mathrm{CO_2}\) \(-393.5\); \(S^\circ\)/J\,K\(^{-1}\)\,mol\(^{-1}\): \(\mathrm{ZnCO_3}\)
 \(82.4\), ZnO \(43.6\), \(\mathrm{CO_2}\) \(213.7\). Find the temperature above which calcination is spontaneous under
 standard conditions.
-\sol \(\Delta H = -350.5 - 393.5 + 812.8 = +68.8\ \mathrm{kJ}\); \(\Delta S = 43.6 + 213.7 - 82.4 = +174.9\ \mathrm{J\,K^{-1}}\);
+\sol \(\Delta_\mathrm{r}H = -350.5 - 393.5 + 812.8 = +68.8\ \mathrm{kJ}\); \(\Delta_\mathrm{r}S = 43.6 + 213.7 - 82.4 = +174.9\ \mathrm{J\,K^{-1}}\);
 \(T_\mathrm{c} = 68\,800/174.9 = 393\ \mathrm{K}\). (In practice calamine is heated much hotter so that it decomposes
 quickly.)
 \end{archetype}
 
 \begin{archetype}{Building and interpreting an Ellingham line}\label{arch:metal-3}
-\tell Data for an oxide-forming reaction are given; \(\Delta G^\circ\) at some temperature, the sign of a slope, or the
+\tell Data for an oxide-forming reaction are given; \(\Delta_\mathrm{r}G^\circ\) at some temperature, the sign of a slope, or the
 effect of a boiling point is asked.
-\method Write the reaction per mole of \(\mathrm{O_2}\). \(\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ\) (both in kJ).
-Slope \(= -\Delta S^\circ\): positive when gas is consumed, negative when gas is made, about zero when moles of gas are
+\method Write the reaction per mole of \(\mathrm{O_2}\). \(\Delta_\mathrm{r}G^\circ = \Delta_\mathrm{r}H^\circ - T\Delta_\mathrm{r}S^\circ\) (both in kJ).
+Slope \(= -\Delta_\mathrm{r}S^\circ\): positive when gas is consumed, negative when gas is made, about zero when moles of gas are
 unchanged. Above the metal's boiling point add \(2\Delta_\mathrm{vap}H/T_\mathrm{b}\) per two moles of metal (or
 \(\tfrac{2\mathit{x}}{\mathit{y}}\) moles in general) to the slope, starting from the value at \(T_\mathrm{b}\).
-\trap Using \(\Delta S\) in J with \(\Delta H\) in kJ, or forgetting that the line continues from the value at the bend.
+\trap Using \(\Delta_\mathrm{r}S\) in J with \(\Delta_\mathrm{r}H\) in kJ, or forgetting that the line continues from the value at the bend.
 
 \prob{JEE Main}\label{prob:metal-3-1} Why does the line for \(\mathrm{2C + O_2 \to 2CO}\) slope downwards on an Ellingham
 diagram, while that for \(\mathrm{C + O_2 \to CO_2}\) is nearly horizontal?
-\sol The first turns one mole of gas into two, so \(\Delta S > 0\) (\(+179\ \mathrm{J\,K^{-1}}\)) and the slope \(-\Delta S\) is
-negative. The second keeps one mole of gas, so \(\Delta S \approx 0\) (\(+3\ \mathrm{J\,K^{-1}}\)) and the line is flat.
+\sol The first turns one mole of gas into two, so \(\Delta_\mathrm{r}S > 0\) (\(+179\ \mathrm{J\,K^{-1}}\)) and the slope \(-\Delta_\mathrm{r}S\) is
+negative. The second keeps one mole of gas, so \(\Delta_\mathrm{r}S \approx 0\) (\(+3\ \mathrm{J\,K^{-1}}\)) and the line is flat.
 
-\prob{JEE Main}\label{prob:metal-3-2} For \(\mathrm{4Cu + O_2 \to 2Cu_2O}\), \(\Delta H^\circ = -337.2\ \mathrm{kJ}\) and \(\Delta
-S^\circ = -151.7\ \mathrm{J\,K^{-1}}\). Find \(\Delta G^\circ\) at \(1000\ \mathrm{K}\).
+\prob{JEE Main}\label{prob:metal-3-2} For \(\mathrm{4Cu + O_2 \to 2Cu_2O}\), \(\Delta_\mathrm{r}H^\circ = -337.2\ \mathrm{kJ}\) and \(\Delta
+S^\circ = -151.7\ \mathrm{J\,K^{-1}}\). Find \(\Delta_\mathrm{r}G^\circ\) at \(1000\ \mathrm{K}\).
 \sol \(-337.2 - 1000(-0.1517) = -185.5\ \mathrm{kJ}\) per mole of \(\mathrm{O_2}\).
 
-\prob{JEE Advanced}\label{prob:metal-3-3} For \(\mathrm{2Ca + O_2 \to 2CaO}\), \(\Delta H^\circ = -1270.2\ \mathrm{kJ}\) and \(\Delta
+\prob{JEE Advanced}\label{prob:metal-3-3} For \(\mathrm{2Ca + O_2 \to 2CaO}\), \(\Delta_\mathrm{r}H^\circ = -1270.2\ \mathrm{kJ}\) and \(\Delta
 S^\circ = -208.7\ \mathrm{J\,K^{-1}}\). Calcium boils at \(1757\ \mathrm{K}\) with \(\Delta_\mathrm{vap}H = 154.7\ \mathrm{kJ\,mol^{-1}}\). Find
-\(\Delta G^\circ\) at \(1757\ \mathrm{K}\), the slope above it, and \(\Delta G^\circ\) at \(2000\ \mathrm{K}\).
+\(\Delta_\mathrm{r}G^\circ\) at \(1757\ \mathrm{K}\), the slope above it, and \(\Delta_\mathrm{r}G^\circ\) at \(2000\ \mathrm{K}\).
 \sol At \(1757\ \mathrm{K}\): \(-1270.2 + 1757(0.2087) = -903.5\ \mathrm{kJ}\). Slope above: \(0.2087 + 2(154.7)/1757 = 0.2087 +
 0.1761 = 0.3848\ \mathrm{kJ\,K^{-1}}\). At \(2000\ \mathrm{K}\): \(-903.5 + 0.3848 \times 243 = -810.0\ \mathrm{kJ}\).
 \end{archetype}
@@ -1791,7 +1820,7 @@ chromium line at all temperatures, the reaction is self-heating, and carbon woul
 \method Follow the gas upwards: C burns to \(\mathrm{CO_2}\) at the tuyeres; \(\mathrm{CO_2 + C \to 2CO}\) above about
 \(1000\ \mathrm{K}\); CO reduces \(\mathrm{Fe_2O_3}\) and \(\mathrm{Fe_3O_4}\) at \(500\)--\(800\ \mathrm{K}\) and FeO at \(900\)--\(1500\ \mathrm{K}\);
 limestone gives CaO, which slags silica as \(\mathrm{CaSiO_3}\). For \(\mathrm{FeO + CO \rightleftharpoons Fe + CO_2}\) use
-\(K = p_\mathrm{CO_2}/p_\mathrm{CO} = e^{-\Delta G^\circ/RT}\).
+\(K = p_\mathrm{CO_2}/p_\mathrm{CO} = e^{-\Delta_\mathrm{r}G^\circ/RT}\).
 \trap Giving \(\mathrm{FeSiO_3}\) (the copper slag) as the blast-furnace slag, or calling coke the main reducing agent.
 
 \prob{JEE Main}\label{prob:metal-5-1} The slag formed in the blast furnace is (a) \(\mathrm{FeSiO_3}\) (b) \(\mathrm{CaSiO_3}\)
@@ -1805,7 +1834,7 @@ furnace? (a) \(\mathrm{C + O_2 \to CO_2}\) (b) \(\mathrm{CaO + SiO_2 \to CaSiO_3
 
 \prob{JEE Advanced}\label{prob:metal-5-3} At \(1000\ \mathrm{K}\), \(\Delta_\mathrm{r}G^\circ = +6.45\ \mathrm{kJ\,mol^{-1}}\) for
 \(\mathrm{FeO(s) + CO(g) \rightleftharpoons Fe(s) + CO_2(g)}\). Find \(K\) and the least \(p_\mathrm{CO}/p_\mathrm{CO_2}\) for
-reduction to proceed. (\(R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}\).)
+reduction to proceed. (\(R = 8.314\ \mathrm{J\,K^{-1}\,mol^{-1}}\).)
 \sol \(K = e^{-6450/(8.314 \times 1000)} = e^{-0.776} = 0.46\). Reduction proceeds while \(p_\mathrm{CO_2}/p_\mathrm{CO} < 0.46\),
 that is, \(p_\mathrm{CO}/p_\mathrm{CO_2} > 2.2\).
 \end{archetype}
@@ -1841,7 +1870,7 @@ Faraday calculation are asked.
 \method Electrode reactions: \(\mathrm{Al^{3+} + 3e^- \to Al}\); \(\mathrm{C + 2O^{2-} \to CO_2 + 4e^-}\). Voltage:
 \(E_\mathrm{min} = \Delta_\mathrm{r}G^\circ/(4F)\) per mole of \(\mathrm{O_2}\), with \(\Delta_\mathrm{r}G^\circ\) from the alumina line
 (inert anode) or from alumina line minus carbon line (carbon anode). Charge: \(Q = 3nF\) for \(n\) moles of Al.
-\trap Using \(n = 3\) in \(\Delta G = -nFE\) for a reaction written per mole of \(\mathrm{O_2}\) (it is \(4\)), or thinking
+\trap Using \(n = 3\) in \(\Delta_\mathrm{r}G = -nFE\) for a reaction written per mole of \(\mathrm{O_2}\) (it is \(4\)), or thinking
 cryolite is electrolysed.
 
 \prob{JEE Main}\label{prob:metal-7-1} What is the function of cryolite in the Hall--H\'eroult process?
@@ -1855,7 +1884,7 @@ melt a good conductor.
 \prob{JEE Advanced}\label{prob:metal-7-3} At \(1250\ \mathrm{K}\), \(\Delta_\mathrm{r}G^\circ = +856.0\ \mathrm{kJ}\) for
 \(\mathrm{\tfrac23Al_2O_3 \to \tfrac43Al + O_2}\), and \(\Delta_\mathrm{r}G^\circ = -397.1\ \mathrm{kJ}\) for \(\mathrm{C + O_2 \to
 CO_2}\). Find the least voltage for electrolysis with an inert anode and with a carbon anode.
-\sol \(n = 4\). Inert: \(856\,000/(4 \times 96\,485) = 2.22\ \mathrm{V}\). Carbon: \(\Delta G = 856.0 - 397.1 = 458.9\ \mathrm{kJ}\);
+\sol \(n = 4\). Inert: \(856\,000/(4 \times 96\,485) = 2.22\ \mathrm{V}\). Carbon: \(\Delta_\mathrm{r}G = 856.0 - 397.1 = 458.9\ \mathrm{kJ}\);
 \(458\,900/385\,940 = 1.19\ \mathrm{V}\).
 \end{archetype}
 
@@ -1888,7 +1917,7 @@ thermodynamics of Mond or van Arkel refining.
 \method Match the property: low boiling point (Zn, Hg: distillation); low melting point (Sn: liquation); impurities differ
 in \(E^\circ\) (Cu: electrolysis; more reactive in solution, less reactive in mud); \(k < 1\) (Si, Ge, Ga: zone refining);
 volatile compound that decomposes (Ni: Mond; Zr, Ti: van Arkel). For vapour-phase refining, the compound forms below and
-decomposes above \(T_\mathrm{c} = \Delta H/\Delta S\).
+decomposes above \(T_\mathrm{c} = \Delta_\mathrm{r}H/\Delta_\mathrm{r}S\).
 \trap Putting zinc or iron in the anode mud, or making the impure metal the cathode.
 
 \prob{JEE Main}\label{prob:metal-9-1} Match: (P) Ni (Q) Zr (R) Ge (S) Sn with (1) liquation (2) Mond process (3) zone
@@ -1902,7 +1931,7 @@ metals collect in the anode mud?
 \prob{JEE Advanced}\label{prob:metal-9-3} For \(\mathrm{Ni(s) + 4CO(g) \to Ni(CO)_4(g)}\), \(\Delta_\mathrm{r}H^\circ = -160.9\
 \mathrm{kJ}\) and \(\Delta_\mathrm{r}S^\circ = -410.1\ \mathrm{J\,K^{-1}}\). At what temperature is \(K = 1\)? Explain the two
 temperatures used in the Mond process.
-\sol \(K = 1\) when \(\Delta G^\circ = 0\): \(T = 160\,900/410.1 = 392\ \mathrm{K}\). At \(330\)--\(350\ \mathrm{K}\) (below \(392\
+\sol \(K = 1\) when \(\Delta_\mathrm{r}G^\circ = 0\): \(T = 160\,900/410.1 = 392\ \mathrm{K}\). At \(330\)--\(350\ \mathrm{K}\) (below \(392\
 \mathrm{K}\)) \(K > 1\) and the carbonyl forms; at \(450\)--\(470\ \mathrm{K}\) (above) \(K < 1\) and it decomposes, depositing pure
 nickel.
 \end{archetype}
@@ -1932,7 +1961,7 @@ find the least voltage needed with an inert anode.
 \item How long does a cell running at \(50.0\ \mathrm{kA}\) with \(90.0\%\) current efficiency take to make \(100\ \mathrm{kg}\) of
 aluminium? (\(M = 26.98\ \mathrm{g\,mol^{-1}}\).)
 \item Why is the cyanide solution in gold extraction kept alkaline, and what is the role of air?
-\item Give the reactions of the Mond process with their temperatures, and explain from \(\Delta H\) and \(\Delta S\) why two
+\item Give the reactions of the Mond process with their temperatures, and explain from \(\Delta_\mathrm{r}H\) and \(\Delta_\mathrm{r}S\) why two
 temperatures are used.
 \end{enumerate}
 
@@ -1948,10 +1977,10 @@ to remove wolframite.
 \(\mathrm{2Na[Al(OH)_4] + 2CO_2}\) \(\mathrm{{}\to Al_2O_3{\cdot}\mathit{x}H_2O}\) \(\mathrm{{}+ 2NaHCO_3 + (3-\mathit{x})H_2O}\).
 Ignition at \(1470\ \mathrm{K}\): \(\mathrm{Al_2O_3{\cdot}\mathit{x}H_2O \to Al_2O_3 + \mathit{x}H_2O}\).
 \item \(1000 \times 44.01/125.39 = 351\ \mathrm{kg}\).
-\item Their Ellingham lines cross \(\Delta G^\circ = 0\) at about \(468\ \mathrm{K}\) and \(740\ \mathrm{K}\) (weakly bound oxides,
-small \(|\Delta H|\)); the ZnO line stays far below zero at every furnace temperature.
+\item Their Ellingham lines cross \(\Delta_\mathrm{r}G^\circ = 0\) at about \(468\ \mathrm{K}\) and \(740\ \mathrm{K}\) (weakly bound oxides,
+small \(|\Delta_\mathrm{r}H|\)); the ZnO line stays far below zero at every furnace temperature.
 \item \(0.2167 + 2(127.4)/1363 = 0.4036\ \mathrm{kJ\,K^{-1}}\): above the boiling point the reaction consumes Mg vapour as well
-as oxygen, so \(\Delta S\) is more negative.
+as oxygen, so \(\Delta_\mathrm{r}S\) is more negative.
 \item \(\tfrac12[(-417.8) - (-392.0)] = -12.9\ \mathrm{kJ}\) per mole of FeO: feasible.
 \item Fuel (\(\mathrm{C + O_2 \to CO_2}\)) and source of the reducing gas (\(\mathrm{CO_2 + C \to 2CO}\)); limestone gives the flux
 CaO (\(\mathrm{CaCO_3 \to CaO + CO_2}\); \(\mathrm{CaO + SiO_2 \to CaSiO_3}\)).
@@ -1966,6 +1995,6 @@ remaining sulphide, \(\mathrm{2Cu_2O + Cu_2S \to 6Cu + SO_2}\).
 \item Alkali keeps cyanide as \(\mathrm{CN^-}\) rather than volatile, toxic HCN (p\(K_a = 9.31\)); air (\(\mathrm{O_2}\)) is the
 oxidising agent that converts Au to \(\mathrm{Au^+}\), which cyanide complexes.
 \item \(\mathrm{Ni + 4CO \to Ni(CO)_4}\) at \(330\)--\(350\ \mathrm{K}\); \(\mathrm{Ni(CO)_4 \to Ni + 4CO}\) at \(450\)--\(470\ \mathrm{K}\).
-\(\Delta H < 0\) and \(\Delta S < 0\) (four moles of gas become one), so formation is spontaneous only below
+\(\Delta_\mathrm{r}H < 0\) and \(\Delta_\mathrm{r}S < 0\) (four moles of gas become one), so formation is spontaneous only below
 \(T_\mathrm{c} = 392\ \mathrm{K}\) and decomposition above it.
 \end{enumerate}

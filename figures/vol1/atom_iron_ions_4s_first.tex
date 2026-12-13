@@ -1,0 +1,28 @@
+% fig:atom-iron-ions-4s-first: Fe -> Fe2+ -> Fe3+ as orbital boxes; 4s empties before 3d; cached by \tikzfig
+\begin{tikzpicture}[font=\small,>=bookhead]
+% energy axis
+\draw[->,thin line,cSteel] (-0.8,-0.1)--(-0.8,1.75) node[above,font=\footnotesize]{$E$};
+\foreach \px/\name/\conf/\cnt in {0/Fe/{[\mathrm{Ar}]\,3d^6\,4s^2}/26,4.6/Fe^{2+}/{[\mathrm{Ar}]\,3d^6}/24,9.2/Fe^{3+}/{[\mathrm{Ar}]\,3d^5}/23}{
+  \begin{scope}[xshift=\px cm]
+  \foreach \i in {0,...,4}{\draw[outline,fill=cPrim!6] (\i*0.5,0) rectangle ++(0.5,0.5);}
+  \draw[outline,fill=cAcc!8] (1.0,1.0) rectangle ++(0.5,0.5);
+  \node[anchor=west,font=\footnotesize,cAcc] at (1.55,1.25){$4s$};
+  \node[anchor=east,font=\footnotesize,cPrim] at (-0.05,0.25){$3d$};
+  \node[align=center] at (1.25,-0.6){$\mathrm{\name}$: $\conf$\\[1pt]\footnotesize \cnt\ electrons};
+  \end{scope}}
+% d electrons: five singles (spin up) in every panel
+\foreach \px in {0,4.6,9.2}{\foreach \i in {0,...,4}{\draw[->,thick,cPrim] (\px+\i*0.5+0.16,0.08)--(\px+\i*0.5+0.16,0.42);}}
+% the sixth d electron (paired, spin down) in Fe and Fe2+, ghost in Fe3+
+\draw[->,thick,cCrim] (0.34,0.42)--(0.34,0.08);
+\draw[->,thick,cCrim] (4.94,0.42)--(4.94,0.08);
+\draw[->,thick,cGrey,dash pattern=on 1.5pt off 1pt] (9.54,0.42)--(9.54,0.08);
+% 4s pair in Fe, ghosts in Fe2+ and Fe3+
+\draw[->,thick,cPrim] (1.16,1.08)--(1.16,1.42); \draw[->,thick,cCrim] (1.34,1.42)--(1.34,1.08);
+\foreach \px in {4.6,9.2}{\draw[->,thick,cGrey,dash pattern=on 1.5pt off 1pt] (\px+1.16,1.08)--(\px+1.16,1.42);
+  \draw[->,thick,cGrey,dash pattern=on 1.5pt off 1pt] (\px+1.34,1.42)--(\px+1.34,1.08);}
+% steps
+\draw[->,very thick,cAcc] (2.75,0.7)--(4.1,0.7);
+\node[align=center,font=\footnotesize,cAcc] at (3.42,1.35){$-2\,\mathrm{e^-}$\\both from $4s$};
+\draw[->,very thick,cCrim] (7.35,0.7)--(8.7,0.7);
+\node[align=center,font=\footnotesize,cCrim] at (8.02,1.35){$-1\,\mathrm{e^-}$\\from $3d$};
+\end{tikzpicture}

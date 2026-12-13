@@ -1,0 +1,27 @@
+% fig:redox-ecell-logk: log K against E°cell at 298 K for n = 1 and n = 2 (log K = nE/0.0591); points of Table tab:redox-ecell-k
+\begin{tikzpicture}
+\begin{axis}[bookplot, width=10.5cm, height=7.2cm,
+  xmin=-0.3, xmax=1.2, ymin=-12, ymax=43,
+  xtick={-0.2,0,0.2,0.4,0.6,0.8,1.0}, ytick={-10,0,10,20,30,40},
+  xticklabel style={/pgf/number format/fixed,/pgf/number format/precision=1},
+  xlabel={$E^\circ_\mathrm{cell}$ / V}, ylabel={$\log K$},
+  xlabel style={at={(axis description cs:1.0,0.0)},anchor=north east,yshift=-14pt},
+  ylabel style={at={(axis description cs:0.0,1.0)},anchor=south,rotate=-90}]
+% band within 0.1 V of zero: K near 1, both sides present
+\fill[cAmber!30] (axis cs:-0.1,-12) rectangle (axis cs:0.1,43);
+\node[text=cAcc!80!cInk,font=\footnotesize,align=center,anchor=north] at (axis cs:0,41.5){$K$ near $1$:\\both sides\\present};
+\addplot[zero line, domain=-0.3:1.15, samples=2] {0};
+\addplot[cPrim, domain=-0.3:1.15, samples=2] {x/0.05916};
+\addplot[cCrim, domain=-0.3:1.15, samples=2] {2*x/0.05916};
+\addplot[only marks, mark=*, mark size=1.6pt, cPrim] coordinates {(-0.2,-3.381) (-0.1,-1.690) (0,0) (0.1,1.690) (0.2,3.381) (0.5,8.452) (1.0,16.903)};
+\addplot[only marks, mark=*, mark size=1.6pt, cCrim] coordinates {(-0.2,-6.761) (-0.1,-3.381) (0,0) (0.1,3.381) (0.2,6.761) (0.5,16.903) (1.0,33.807)};
+\node[cPrim,font=\footnotesize,anchor=north west] at (axis cs:0.7,10.6){$n=1$: slope $16.9\ \mathrm{V^{-1}}$};
+\node[cCrim,font=\footnotesize,anchor=south east] at (axis cs:0.84,30.5){$n=2$: slope $33.8\ \mathrm{V^{-1}}$};
+% two reactions of the worked example
+\addplot[only marks, mark=square*, mark size=2pt, cPlum] coordinates {(1.10,37.2) (0.23,7.8)};
+\node[cPlum,font=\footnotesize,anchor=east] at (axis cs:1.06,38.2){Daniell, $K\approx10^{37}$};
+\draw[cPlum,thin line] (axis cs:0.225,8.8)--(axis cs:0.225,21.5);
+\node[cPlum,font=\footnotesize,anchor=south east,inner sep=1pt] at (axis cs:0.5,21.5){$\mathrm{2Fe^{3+} + 2I^-}$, $K\approx6\times10^{7}$};
+\node[cSteel,font=\footnotesize,anchor=north west,align=left] at (axis cs:0.13,-3){each $0.0591\ \mathrm{V}$ multiplies $K$\\by $10$ when $n = 1$};
+\end{axis}
+\end{tikzpicture}

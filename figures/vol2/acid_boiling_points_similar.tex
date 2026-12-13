@@ -1,0 +1,28 @@
+% fig:acid-boiling-points-similar: boiling points of five compounds of molar mass 58-60 g/mol
+% (Table tab:acid-boiling): butane 273, methyl methanoate 305, propanal 322, propan-1-ol 370,
+% ethanoic acid 391 K. Bar colour = strongest attraction between the molecules:
+% steel London only, amber dipole-dipole (no O-H), teal one hydrogen bond per O-H (chains),
+% crimson cyclic dimer with two hydrogen bonds. Cached by \tikzfig.
+\begin{tikzpicture}
+\begin{axis}[ybar,bar shift=0pt,width=10.8cm,height=6.4cm,bar width=24pt,ymin=0,ymax=440,
+  xmin=0.4,xmax=5.6,xtick={1,2,3,4,5},
+  xticklabels={butane,{methyl\\methanoate},propanal,propan-1-ol,{ethanoic\\acid}},
+  x tick label style={font=\footnotesize,align=center},
+  ytick={0,100,200,300,400},y tick label style={font=\footnotesize},
+  ylabel={boiling point / K},ylabel style={font=\small},
+  nodes near coords,every node near coord/.append style={font=\footnotesize,text=cInk},clip=false]
+\addplot[fill=cSteel!45,draw=cSteel] coordinates {(1,273)};
+\addplot[fill=cAcc!50,draw=cAcc] coordinates {(2,305) (3,322)};
+\addplot[fill=cTeal!50,draw=cTeal] coordinates {(4,370)};
+\addplot[fill=cCrim!45,draw=cCrim] coordinates {(5,391)};
+\end{axis}
+% key, drawn to the right of the plot
+\begin{scope}[shift={(9.7,3.9)},font=\footnotesize]
+\foreach \y/\c/\t in {0/cSteel/{London forces only},-0.6/cAcc/{+ dipole--dipole, no O--H},
+  -1.2/cTeal/{+ one H bond per O--H},-1.8/cCrim/{+ cyclic dimer, two H bonds}}{
+  \fill[\c!50,draw=\c,thin line] (0,\y-0.13) rectangle (0.32,\y+0.13);
+  \node[anchor=west,text=cInk] at (0.4,\y) {\t};}
+\node[anchor=south west,font=\footnotesize\bfseries,text=cInk] at (0,0.25) {strongest attraction};
+\node[anchor=north west,font=\footnotesize,text=cSteel] at (0,-2.1) {all: $M$ = 58--60 $\mathrm{g\,mol^{-1}}$};
+\end{scope}
+\end{tikzpicture}

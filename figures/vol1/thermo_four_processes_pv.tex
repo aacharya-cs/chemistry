@@ -1,0 +1,20 @@
+% fig:thermo-four-processes-pv: the four named processes drawn from one starting state on a p-V diagram; cached by \tikzfig
+% start (V=1, p=3); isotherm p=3/V; adiabat p=3/V^(5/3) (gamma=5/3); isobar p=3; isochore V=1
+\begin{tikzpicture}[x=2.3cm,y=1.25cm,font=\small,>=bookhead]
+\draw[->,outline] (-0.25,0)--(3.45,0) node[right]{$V$};
+\draw[->,outline] (-0.25,0)--(-0.25,3.75) node[above]{$p$};
+% paths
+\draw[curve,cFor,mid arrow=0.6] (1,3)--(2.6,3);
+\draw[curve,cAcc,mid arrow=0.6] (1,3)--(1,0.9);
+\draw[curve,cPrim,mid arrow=0.55,samples=80,domain=1:2.6] plot(\x,{3/\x});
+\draw[curve,cTeal,mid arrow=0.55,samples=80,domain=1:2.6] plot(\x,{3/(\x^1.6667)});
+\node[dot] at (1,3){};
+\node[anchor=south east] at (0.98,3.05){start};
+% labels, in the colour of each path
+\node[cFor,anchor=south,align=center] at (1.8,3.08){isobaric: $\Delta p=0$};
+\node[cAcc,anchor=east,align=right] at (0.97,1.45){isochoric:\\$\Delta V=0$, so $w=0$};
+\node[cPrim,anchor=west,align=left] at (2.65,1.18){isothermal: $\Delta T=0$\\($pV=$ const)};
+\node[cTeal,anchor=west,align=left] at (2.65,0.46){adiabatic: $q=0$\\($pV^{\gamma}=$ const)};
+\node[dot,cFor] at (2.6,3){}; \node[dot,cAcc] at (1,0.9){};
+\node[dot,cPrim] at (2.6,1.154){}; \node[dot,cTeal] at (2.6,0.613){};
+\end{tikzpicture}

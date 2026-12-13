@@ -1,0 +1,36 @@
+% fig:hgen-ion-exchange: deionising hard water with a cation-exchange resin (RH) followed by an
+% anion-exchange resin (RNH3+OH-); cations crimson, anions primary, as in the book's charge
+% colours; H+ and OH- released combine to water; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize,
+  col/.style={draw=cInk,thin line,rounded corners=3pt},
+  bead/.style={circle,inner sep=0pt,minimum size=2.6mm,thin line},
+  flow/.style={-bookhead,line width=0.9pt,cInk},
+  cat/.style={text=cCrim},
+  an/.style={text=cPrim},
+  strm/.style={align=center}]
+% ---------------------------------------------------------------- column 1: cation exchanger
+\fill[cCrim!8] (0,0) rectangle (1.8,4.2); \draw[col] (0,0) rectangle (1.8,4.2);
+\foreach \x in {0.25,0.6,...,1.6} \foreach \y in {0.3,0.65,...,3.9}
+  {\node[bead,fill=cAmber!45,draw=cAmber!80!cInk] at (\x,\y) {};}
+\node[anchor=north,align=center] at (0.9,-0.1) {\textbf{cation exchanger}\\resin RH\\($\mathrm{{-}SO_3H}$ groups)};
+% ---------------------------------------------------------------- column 2: anion exchanger
+\begin{scope}[xshift=6.5cm]
+\fill[cPrim!8] (0,0) rectangle (1.8,4.2); \draw[col] (0,0) rectangle (1.8,4.2);
+\foreach \x in {0.25,0.6,...,1.6} \foreach \y in {0.3,0.65,...,3.9}
+  {\node[bead,fill=cTeal!35,draw=cTeal] at (\x,\y) {};}
+\node[anchor=north,align=center] at (0.9,-0.1) {\textbf{anion exchanger}\\resin $\mathrm{RNH_3^+OH^-}$};
+\end{scope}
+% exchange equations under each column
+\node[cat] at (0.9,-1.45) {$\mathrm{2RH + M^{2+} \to MR_2 + 2H^+}$};
+\node[an] at (7.4,-1.2) {$\mathrm{RNH_3^+OH^- + X^- \to RNH_3^+X^- + OH^-}$};
+% ---------------------------------------------------------------- hard water in
+\draw[flow] (0.9,5.0) -- (0.9,4.25);
+\node[anchor=south,strm] at (0.9,5.0) {hard water: $\textcolor{cCrim}{\mathrm{Ca^{2+}},\ \mathrm{Mg^{2+}}}$, $\textcolor{cPrim}{\mathrm{Cl^-},\ \mathrm{SO_4^{2-}}}$};
+% column 1 to column 2
+\draw[flow] (1.8,0.3) -- (4.4,0.3) -- (4.4,4.75) -- (7.4,4.75) -- (7.4,4.25);
+\node[anchor=east,strm] at (4.3,2.3) {acidic water:\\$\textcolor{cCrim}{\mathrm{H^+}}$, $\textcolor{cPrim}{\mathrm{Cl^-},\ \mathrm{SO_4^{2-}}}$};
+% out
+\draw[flow,cTeal] (8.3,0.3) -- (9.5,0.3) node[anchor=west,text=cTeal,strm] {deionised water};
+\node[anchor=west,strm] at (8.45,2.9) {$\mathrm{H^+ + OH^- \to H_2O}$};
+\node[anchor=west,text=cSteel,align=left] at (8.45,1.75) {regenerate: column 1\\with dilute acid, column 2\\with dilute alkali};
+\end{tikzpicture}

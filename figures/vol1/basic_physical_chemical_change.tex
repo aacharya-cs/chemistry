@@ -1,0 +1,39 @@
+% fig:basic-physical-chemical-change: physical versus chemical change at the particle level (ice melting; hydrogen burning); cached by \tikzfig
+% Added 2026-12-13 (figure pass). O atoms crimson, H atoms pale grey, as in every particle picture of this chapter.
+\begin{tikzpicture}[font=\small,
+  hatom/.style={circle,draw=cSteel,fill=cMoon,thin line,inner sep=0pt,minimum size=0.21cm},
+  oatom/.style={circle,draw=cCrim!70!black,ball color=cCrim!80,inner sep=0pt,minimum size=0.36cm},
+  water/.pic={\node[hatom] at (-38:0.24){}; \node[hatom] at (218:0.24){}; \node[oatom] at (0,0){};},
+  dihydrogen/.pic={\node[hatom] at (-0.1,0){}; \node[hatom] at (0.1,0){};},
+  dioxygen/.pic={\node[oatom] at (-0.15,0){}; \node[oatom] at (0.15,0){};}]
+% ---------------- (a) physical change: ice melts
+\begin{scope}[yshift=3.1cm]
+\node[anchor=east,font=\small\bfseries] at (-0.15,1.0){(a)};
+\fill[cPrim!8] (0,0) rectangle (3.2,2.0);
+\draw[cInk,thick,rounded corners=2pt] (0,0) rectangle (3.2,2.0);
+\foreach \x in {0.55,1.6,2.65}{\foreach \y in {0.45,1.0,1.55}{\pic at (\x,\y) {water};}}
+\node[anchor=north] at (1.6,-0.05){ice: 9 \(\mathrm{H_2O}\) in fixed sites};
+\draw[-bookhead,very thick,cAcc] (3.4,1.0)--(4.6,1.0) node[midway,above]{heat};
+\node[text=cAcc] at (4.0,0.7){melting};
+\fill[cPrim!8] (4.8,0) rectangle (8.0,2.0);
+\draw[cInk,thick,rounded corners=2pt] (4.8,0) rectangle (8.0,2.0);
+\foreach \x/\y/\r in {5.25/0.45/20,5.95/1.15/150,6.55/0.4/-60,7.45/0.55/95,5.3/1.55/-110,
+  6.4/1.65/40,7.5/1.5/200,6.95/1.05/-20,5.85/0.55/250}{\pic[rotate=\r] at (\x,\y) {water};}
+\node[anchor=north] at (6.4,-0.05){water: the same 9 \(\mathrm{H_2O}\), moving};
+\node[anchor=west,align=left,text=cTeal] at (8.2,1.0){\textbf{physical change}\\same molecules,\\new arrangement};
+\end{scope}
+% ---------------- (b) chemical change: hydrogen burns
+\node[anchor=east,font=\small\bfseries] at (-0.15,1.0){(b)};
+\fill[cAmber!10] (0,0) rectangle (3.2,2.0);
+\draw[cInk,thick,rounded corners=2pt] (0,0) rectangle (3.2,2.0);
+\foreach \x/\y/\r in {0.55/0.5/20,1.35/1.5/-30,2.55/0.45/70,2.6/1.45/0}{\pic[rotate=\r] at (\x,\y) {dihydrogen};}
+\foreach \x/\y/\r in {1.5/0.65/-15,0.6/1.35/60}{\pic[rotate=\r] at (\x,\y) {dioxygen};}
+\node[anchor=north] at (1.6,-0.05){4 \(\mathrm{H_2}\) + 2 \(\mathrm{O_2}\)};
+\draw[-bookhead,very thick,cAcc] (3.4,1.0)--(4.6,1.0) node[midway,above]{spark};
+\node[text=cAcc] at (4.0,0.7){burning};
+\fill[cAmber!10] (4.8,0) rectangle (8.0,2.0);
+\draw[cInk,thick,rounded corners=2pt] (4.8,0) rectangle (8.0,2.0);
+\foreach \x/\y/\r in {5.4/0.55/10,6.9/0.6/-40,5.75/1.45/160,7.3/1.45/70}{\pic[rotate=\r] at (\x,\y) {water};}
+\node[anchor=north] at (6.4,-0.05){4 \(\mathrm{H_2O}\): a new substance};
+\node[anchor=west,align=left,text=cCrim] at (8.2,1.0){\textbf{chemical change}\\\(\mathrm{H{-}H}\), \(\mathrm{O{=}O}\) broken,\\\(\mathrm{O{-}H}\) formed;\\8 H and 4 O on\\both sides};
+\end{tikzpicture}

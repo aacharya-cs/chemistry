@@ -1,0 +1,22 @@
+% fig:sblk-lime-cycle: the lime cycle CaCO3 -> CaO -> Ca(OH)2 -> CaCO3, with the side equilibrium to Ca(HCO3)2 (sec:sblk-part-calcium)
+\begin{tikzpicture}[
+  sp/.style={rounded corners=3pt,line width=0.8pt,align=center,inner sep=5pt,font=\small,minimum width=3.0cm},
+  rstep/.style={-bookhead,line width=1.3pt},
+  lab/.style={font=\small,align=center}]
+% species
+\node[sp,draw=cSteel,fill=cSteel!12] (cc) at (0,2.7) {\textbf{limestone, chalk, marble}\\\(\mathrm{CaCO_3(s)}\)};
+\node[sp,draw=cCrim,fill=cCrim!10] (cao) at (4.1,-1.0) {\textbf{quicklime}\\\(\mathrm{CaO(s)}\)};
+\node[sp,draw=cPrim,fill=cPrim!10] (cah) at (-4.1,-1.0) {\textbf{slaked lime}\\\(\mathrm{Ca(OH)_2}\)\\[-1pt]{\footnotesize(limewater, milk of lime)}};
+\node[sp,draw=cPlum,fill=cPlum!10] (hc) at (7.7,2.7) {\(\mathrm{Ca(HCO_3)_2(aq)}\)\\[-1pt]{\footnotesize soluble; hard water}};
+% 1: calcination
+\draw[rstep,cCrim] (cc.south east) ++(-0.3,0) to[bend left=18] node[lab,text=cCrim,right=8pt,pos=0.62] {heat in a lime kiln,\\about 1100 K; \(\mathrm{CO_2}\) out\\\(\Delta_\mathrm{r}H^\circ = +178\ \mathrm{kJ\,mol^{-1}}\)} ([xshift=0.2cm]cao.north);
+% 2: slaking
+\draw[rstep,cPrim] (cao.west) -- node[lab,text=cPrim,below=3pt] {\(+\,\mathrm{H_2O}\), slaking: hisses, hot\\\(\Delta_\mathrm{r}H^\circ = -65\ \mathrm{kJ\,mol^{-1}}\)} (cah.east);
+% 3: carbonation
+\draw[rstep,cTeal] ([xshift=-0.2cm]cah.north) to[bend left=18] node[lab,text=cTeal,left=2pt,pos=0.55] {\(+\,\mathrm{CO_2}\)\\limewater turns milky;\\mortar hardens} ([xshift=0.3cm]cc.south west);
+% side equilibrium with excess CO2
+\draw[rstep,cPlum] ([yshift=0.18cm]cc.east) -- node[lab,text=cPlum,above=2pt] {\(+\,\mathrm{CO_2} + \mathrm{H_2O}\)\\{\footnotesize excess \(\mathrm{CO_2}\): limewater clears}} ([yshift=0.18cm]hc.west);
+\draw[rstep,cPlum] ([yshift=-0.18cm]hc.west) -- node[lab,text=cPlum,below=2pt] {boil, or let drip\\{\footnotesize scale, stalactites}} ([yshift=-0.18cm]cc.east);
+% the centre
+\node[font=\small\itshape,text=cSteel,align=center] at (0,0.55) {heat, add water,\\absorb \(\mathrm{CO_2}\):\\limestone returns};
+\end{tikzpicture}

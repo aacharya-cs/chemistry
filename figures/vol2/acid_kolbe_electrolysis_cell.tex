@@ -1,0 +1,51 @@
+% fig:acid-kolbe-electrolysis-cell: Kolbe electrolysis of aqueous sodium ethanoate.
+% Anode (+, crimson): CH3COO- loses an electron, the radical loses CO2, two methyl radicals join
+% to ethane (C2H6 and CO2 bubble off). Cathode (-, primary): water is reduced to H2 and OH-.
+% Electrons leave through the anode and enter at the cathode. Cached by \tikzfig.
+\begin{tikzpicture}[font=\small]
+% solution and beaker
+\fill[cPrim!7] (0,0) rectangle (7,3.3);
+\draw[cInk,line width=0.9pt] (0,4.0)--(0,0)--(7,0)--(7,4.0);
+\draw[cPrim!40,thin line] (0,3.3)--(7,3.3);
+% electrodes
+\fill[cCrim!30,draw=cCrim,thin line] (1.55,0.6) rectangle (1.85,4.7);
+\fill[cPrim!30,draw=cPrim,thin line] (5.15,0.6) rectangle (5.45,4.7);
+% wires and supply
+\draw[cInk,thin line] (1.7,4.7)--(1.7,5.5)--(3.05,5.5);
+\draw[cInk,thin line] (5.3,4.7)--(5.3,5.5)--(3.95,5.5);
+\draw[cInk,line width=1.1pt] (3.05,5.15)--(3.05,5.85);   % long plate (+)
+\draw[cInk,line width=2.2pt] (3.95,5.32)--(3.95,5.68);   % short plate (-)
+\draw[cInk,thin line] (3.05,5.5)--(3.15,5.5) (3.85,5.5)--(3.95,5.5);
+\node[font=\small,text=cCrim,anchor=south] at (3.05,5.85) {$+$};
+\node[font=\small,text=cPrim,anchor=south] at (3.95,5.85) {$-$};
+\node[font=\footnotesize,text=cSteel] at (3.5,6.45) {d.c. supply};
+% electron flow
+\draw[-smallhead,thin line,cPlum] (2.1,5.75)--(2.75,5.75);
+\node[font=\footnotesize,text=cPlum,anchor=south] at (2.4,5.8) {e$^-$};
+\draw[-smallhead,thin line,cPlum] (4.25,5.75)--(4.9,5.75);
+\node[font=\footnotesize,text=cPlum,anchor=south] at (4.6,5.8) {e$^-$};
+% labels of electrodes
+\node[font=\small\bfseries,text=cCrim,anchor=east] at (1.45,4.45) {anode ($+$)};
+\node[font=\small\bfseries,text=cPrim,anchor=west] at (5.55,4.45) {cathode ($-$)};
+% bubbles
+\foreach \x/\y in {2.0/1.0,2.12/1.5,1.98/2.0,2.1/2.5,2.0/3.05}{\draw[cCrim,thin line,fill=white] (\x,\y) circle (0.09);}
+\foreach \x/\y in {5.0/1.0,4.88/1.5,5.0/2.0,4.9/2.5,5.0/3.05}{\draw[cPrim,thin line,fill=white] (\x,\y) circle (0.08);}
+\node[font=\small,text=cCrim,anchor=west] at (2.2,3.65) {$\mathrm{C_2H_6}$, $\mathrm{CO_2}$};
+\node[font=\small,text=cPrim,anchor=east] at (4.75,3.65) {$\mathrm{H_2}$};
+% ions drifting
+\node[font=\small,text=cInk] (ac) at (3.35,2.25) {$\mathrm{CH_3COO^-}$};
+\draw[-smallhead,thin line,cCrim] (ac.west)--++(-0.4,0);
+\node[font=\small,text=cInk] (na) at (3.7,1.25) {$\mathrm{Na^+}$};
+\draw[-smallhead,thin line,cPrim] (na.east)--++(0.5,0);
+\node[font=\footnotesize,text=cSteel] at (3.5,0.35) {aqueous $\mathrm{CH_3COONa}$};
+% half-equations below
+\node[anchor=north west,align=left,text=cCrim,font=\small] at (-0.6,-0.3)
+ {\textbf{at the anode: oxidation}\\
+  $\mathrm{CH_3COO^- \to CH_3COO^{\bullet} + e^-}$\\
+  $\mathrm{CH_3COO^{\bullet} \to {}^{\bullet}CH_3 + CO_2}$\\
+  $\mathrm{2\,{}^{\bullet}CH_3 \to CH_3{-}CH_3}$};
+\node[anchor=north west,align=left,text=cPrim,font=\small] at (4.2,-0.3)
+ {\textbf{at the cathode: reduction}\\
+  $\mathrm{2H_2O + 2e^- \to H_2 + 2OH^-}$\\
+  (the solution becomes NaOH)};
+\end{tikzpicture}

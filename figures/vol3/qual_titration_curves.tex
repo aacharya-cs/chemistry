@@ -1,0 +1,30 @@
+% fig:qual-titration-curves: (a) 25.0 mL 0.0500 M oxalic acid with 0.1016 M NaOH (pKa 1.25, 4.27); (b) 25.0 mL 0.0500 M Na2CO3 with 0.100 M HCl (pKa 6.37, 10.33, CO2 kept in solution); pH from the full charge balance (Python), with the indicator ranges; cached by \tikzfig
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.9cm},
+  width=7.3cm,height=6.4cm,xmin=0,xmax=35,ymin=0,ymax=14,axis lines=left,clip=false,
+  xtick={0,5,10,15,20,25,30,35},ytick={0,2,4,6,8,10,12,14},
+  tick label style={font=\footnotesize},label style={font=\small},
+  ylabel={pH}]
+\nextgroupplot[xlabel={volume of NaOH added / mL},title={\small (a) oxalic acid titrated with NaOH}]
+\fill[cCrim!13] (axis cs:0,8.2) rectangle (axis cs:35,10.0);
+\fill[cAcc!18] (axis cs:0,3.1) rectangle (axis cs:35,4.4);
+\node[font=\footnotesize,text=cCrim!80!cInk,anchor=west] at (axis cs:0.5,9.1) {phenolphthalein};
+\node[font=\footnotesize,text=cAcc!85!cInk,anchor=east] at (axis cs:35,3.75) {methyl orange};
+\addplot[cPrim,line width=1.2pt] coordinates {(0,1.50) (0.5,1.52) (1,1.55) (1.5,1.58) (2,1.61) (2.5,1.64) (3,1.67) (3.5,1.70) (4,1.73) (4.5,1.77) (5,1.80) (5.5,1.84) (6,1.88) (6.5,1.92) (7,1.97) (7.5,2.02) (8,2.07) (8.5,2.13) (9,2.19) (9.5,2.27) (10,2.35) (10.5,2.45) (11,2.56) (11.5,2.70) (12,2.87) (12.5,3.06) (13,3.24) (13.5,3.39) (14,3.52) (14.5,3.64) (15,3.74) (15.5,3.83) (16,3.92) (16.5,3.99) (17,4.07) (17.5,4.14) (18,4.21) (18.5,4.28) (19,4.35) (19.5,4.42) (20,4.50) (20.5,4.57) (21,4.65) (21.5,4.74) (22,4.84) (22.5,4.96) (23,5.09) (23.5,5.28) (24,5.56) (24.206,5.74) (24.406,6.05) (24.5,6.33) (24.506,6.36) (24.556,6.66) (24.586,7.05) (24.596,7.34) (24.606,8.27) (24.616,9.30) (24.626,9.61) (24.656,10.01) (24.706,10.31) (24.806,10.61) (25,10.90) (25.006,10.91) (25.5,11.25) (26,11.44) (26.5,11.57) (27,11.67) (27.5,11.75) (28,11.81) (28.5,11.87) (29,11.92) (29.5,11.96) (30,12.00) (30.5,12.03) (31,12.06) (31.5,12.09) (32,12.12) (32.5,12.14) (33,12.17) (33.5,12.19) (34,12.21) (34.5,12.23) (35,12.25)};
+\draw[guide] (axis cs:24.6,0) -- (axis cs:24.6,8.34);
+\fill[cInk] (axis cs:24.6,8.34) circle (1.8pt);
+\node[font=\footnotesize,anchor=east,fill=white,inner sep=1pt] at (axis cs:24.0,7.3) {24.6 mL, pH 8.3};
+\nextgroupplot[xlabel={volume of HCl added / mL},title={\small (b) sodium carbonate titrated with HCl}]
+\fill[cCrim!13] (axis cs:0,8.2) rectangle (axis cs:35,10.0);
+\fill[cAcc!18] (axis cs:0,3.1) rectangle (axis cs:35,4.4);
+\node[font=\footnotesize,text=cCrim!80!cInk,anchor=east] at (axis cs:35,9.1) {phenolphthalein};
+\node[font=\footnotesize,text=cAcc!85!cInk,anchor=west,fill=cAcc!18,inner sep=1pt] at (axis cs:0.5,3.75) {methyl orange};
+\addplot[cTeal,line width=1.2pt] coordinates {(0,11.50) (0.5,11.36) (1,11.22) (1.5,11.10) (2,10.99) (2.5,10.89) (3,10.80) (3.5,10.72) (4,10.64) (4.5,10.56) (5,10.49) (5.5,10.42) (6,10.36) (6.5,10.29) (7,10.22) (7.5,10.15) (8,10.07) (8.5,10.00) (9,9.92) (9.5,9.83) (10,9.73) (10.5,9.61) (11,9.46) (11.5,9.27) (12,8.97) (12.5,8.35) (13,7.72) (13.5,7.42) (14,7.23) (14.5,7.09) (15,6.97) (15.5,6.87) (16,6.78) (16.5,6.70) (17,6.62) (17.5,6.55) (18,6.47) (18.5,6.40) (19,6.34) (19.5,6.27) (20,6.19) (20.5,6.12) (21,6.04) (21.5,5.96) (22,5.87) (22.5,5.77) (23,5.65) (23.5,5.51) (24,5.31) (24.5,4.99) (24.6,4.90) (24.8,4.61) (24.9,4.36) (24.95,4.19) (24.98,4.07) (24.99,4.03) (25,3.99) (25.01,3.94) (25.02,3.90) (25.05,3.78) (25.1,3.61) (25.2,3.37) (25.4,3.09) (25.5,3.00) (26,2.71) (26.5,2.54) (27,2.41) (27.5,2.32) (28,2.25) (28.5,2.18) (29,2.13) (29.5,2.08) (30,2.04) (30.5,2.00) (31,1.97) (31.5,1.94) (32,1.91) (32.5,1.88) (33,1.86) (33.5,1.84) (34,1.82) (34.5,1.80) (35,1.78)};
+\draw[guide] (axis cs:12.5,0) -- (axis cs:12.5,8.35);
+\fill[cInk] (axis cs:12.5,8.35) circle (1.8pt);
+\node[font=\footnotesize,anchor=north east,align=right,inner sep=1pt] at (axis cs:12.0,7.7) {first step,\\12.5 mL};
+\draw[guide] (axis cs:25,0) -- (axis cs:25,3.99);
+\fill[cInk] (axis cs:25,3.99) circle (1.8pt);
+\node[font=\footnotesize,anchor=east,align=right,inner sep=1pt] at (axis cs:24.4,1.3) {second step,\\25.0 mL, pH 4.0};
+\end{groupplot}
+\end{tikzpicture}

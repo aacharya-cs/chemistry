@@ -1,0 +1,52 @@
+% fig:roadmap-reducing-selectivity: which group each common reducing agent attacks and which it leaves alone; cached by \tikzfig
+% Rows follow Table tab:roadmap-reducing. Green: reduced (product named); pale: left unchanged; white/grey: not used for this change.
+\begin{tikzpicture}[x=2.02cm,y=0.92cm,font=\footnotesize,
+  red/.style={draw=cFor,fill=cFor!22,thin line,minimum width=1.92cm,minimum height=0.8cm,align=center,inner sep=1pt},
+  kept/.style={draw=cSteel!50,fill=cMoon!70,thin line,minimum width=1.92cm,minimum height=0.8cm,align=center,inner sep=1pt,text=cSteel},
+  nouse/.style={draw=cGrey,dash pattern=on 2pt off 1.5pt,fill=white,thin line,minimum width=1.92cm,minimum height=0.8cm,align=center,inner sep=1pt,text=cGrey},
+  head/.style={font=\small,anchor=south,text=cInk},
+  rowlab/.style={anchor=east,align=right,text=cInk}]
+% column heads: the group to be reduced
+\foreach \c/\h in {1/{$\mathrm{C{=}C}$},2/{$\mathrm{C{=}O}$ of\\aldehyde,\\ketone},3/{$\mathrm{{-}COOH}$},4/{$\mathrm{{-}COOR'}$},5/{$\mathrm{{-}C{\equiv}N}$},6/{$\mathrm{Ar{-}NO_2}$}}
+  {\node[head,align=center] at (\c,0.5) {\h};}
+% row labels
+\node[rowlab] at (0.45,0) {$\mathrm{H_2}$ with Ni,\\Pd or Pt};
+\node[rowlab] at (0.45,-1) {$\mathrm{NaBH_4}$};
+\node[rowlab] at (0.45,-2) {$\mathrm{LiAlH_4}$,\\then $\mathrm{H_3O^+}$};
+\node[rowlab] at (0.45,-3) {Sn/HCl\\or Fe/HCl};
+% H2 on a metal: reduces almost everything except acids and esters
+\node[red]  at (1,0) {alkane};
+\node[red]  at (2,0) {alcohol};
+\node[kept] at (3,0) {unchanged};
+\node[kept] at (4,0) {unchanged};
+\node[red]  at (5,0) {$\mathrm{RCH_2NH_2}$};
+\node[red]  at (6,0) {$\mathrm{ArNH_2}$};
+% NaBH4: only aldehydes and ketones
+\node[kept] at (1,-1) {unchanged};
+\node[red]  at (2,-1) {alcohol};
+\node[kept] at (3,-1) {unchanged};
+\node[kept] at (4,-1) {unchanged};
+\node[kept] at (5,-1) {unchanged};
+\node[kept] at (6,-1) {unchanged};
+% LiAlH4: every polar multiple bond, not an isolated C=C
+\node[kept] at (1,-2) {unchanged};
+\node[red]  at (2,-2) {alcohol};
+\node[red]  at (3,-2) {1$^\circ$ alcohol};
+\node[red]  at (4,-2) {two alcohols};
+\node[red]  at (5,-2) {$\mathrm{RCH_2NH_2}$};
+\node[nouse] at (6,-2) {not used\\(gives azo)};
+% Sn/HCl: the nitro group
+\node[nouse] at (1,-3) {not used};
+\node[nouse] at (2,-3) {not used};
+\node[nouse] at (3,-3) {not used};
+\node[nouse] at (4,-3) {not used};
+\node[nouse] at (5,-3) {not used};
+\node[red]  at (6,-3) {$\mathrm{ArNH_2}$};
+% key
+\node[red,minimum width=0.5cm,minimum height=0.32cm] (k1) at (0.55,-3.85) {};
+\node[anchor=west] at (k1.east) {reduced (product named)};
+\node[kept,minimum width=0.5cm,minimum height=0.32cm] (k2) at (2.75,-3.85) {};
+\node[anchor=west] at (k2.east) {left unchanged};
+\node[nouse,minimum width=0.5cm,minimum height=0.32cm] (k3) at (4.3,-3.85) {};
+\node[anchor=west] at (k3.east) {not used for this change};
+\end{tikzpicture}

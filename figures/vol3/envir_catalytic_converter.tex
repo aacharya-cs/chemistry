@@ -1,0 +1,32 @@
+% fig:envir-catalytic-converter: a three-way catalytic converter: CO, hydrocarbons and NO in; CO2, H2O and N2 out; Pt/Pd/Rh on a ceramic honeycomb; oxygen sensor upstream; cached by \tikzfig
+\begin{tikzpicture}[font=\small,
+  gasin/.style={-bookhead,line width=1.1pt,cCrim},
+  gasout/.style={-bookhead,line width=1.1pt,cFor}]
+% pipes
+\fill[cMoon] (0,1.15) rectangle (3.2,2.05);
+\draw[outline] (0,2.05) -- (3.2,2.05) (0,1.15) -- (3.2,1.15);
+\fill[cMoon] (10.0,1.15) rectangle (13.2,2.05);
+\draw[outline] (10.0,2.05) -- (13.2,2.05) (10.0,1.15) -- (13.2,1.15);
+% converter can with tapered ends
+\fill[cMoon] (3.2,2.05) -- (4.0,3.0) -- (9.2,3.0) -- (10.0,2.05) -- (10.0,1.15) -- (9.2,0.2) -- (4.0,0.2) -- (3.2,1.15) -- cycle;
+\draw[outline] (3.2,2.05) -- (4.0,3.0) -- (9.2,3.0) -- (10.0,2.05) (3.2,1.15) -- (4.0,0.2) -- (9.2,0.2) -- (10.0,1.15);
+% honeycomb: channels whose walls carry the metals
+\fill[cAmber!30] (4.4,0.4) rectangle (8.8,2.8);
+\foreach \y in {0.4,0.64,...,2.81}{\draw[cAmber!80!cInk,line width=0.6pt] (4.4,\y) -- (8.8,\y);}
+\draw[cInk,line width=0.7pt] (4.4,0.4) rectangle (8.8,2.8);
+\node[anchor=south,font=\footnotesize,align=center] at (6.6,3.05) {ceramic honeycomb; its channel\\walls are coated with Pt, Pd and Rh};
+% oxygen sensor
+\draw[cSteel,line width=1.4pt] (1.9,2.05) -- (1.9,2.6);
+\fill[cSteel] (1.75,2.6) rectangle (2.05,2.85);
+\node[anchor=south,font=\footnotesize,text=cSteel,align=center] at (1.9,2.9) {$\mathrm{O_2}$ sensor: keeps the\\air-to-fuel ratio exact};
+% flows
+\draw[gasin] (0.2,1.6) -- (2.9,1.6);
+\draw[gasout] (10.3,1.6) -- (13.0,1.6);
+\node[anchor=north,font=\footnotesize,text=cCrim,align=center] at (1.5,1.05) {in: CO, unburnt\\hydrocarbons, NO};
+\node[anchor=north,font=\footnotesize,text=cFor,align=center] at (11.7,1.05) {out: $\mathrm{CO_2}$, $\mathrm{H_2O}$, $\mathrm{N_2}$};
+% the three reactions, one per pollutant
+\node[anchor=north,font=\footnotesize,align=left] at (6.6,-0.05) {%
+  \textcolor{cCrim}{CO} oxidised: \ $\mathrm{2CO + O_2 \to 2\textcolor{cFor}{CO_2}}$\\[1pt]
+  \textcolor{cCrim}{NO} reduced by CO: \ $\mathrm{2NO + 2CO \to \textcolor{cFor}{N_2} + 2\textcolor{cFor}{CO_2}}$\\[1pt]
+  \textcolor{cCrim}{hydrocarbons} burnt: \ $\mathrm{2C_8H_{18} + 25O_2 \to 16\textcolor{cFor}{CO_2} + 18\textcolor{cFor}{H_2O}}$};
+\end{tikzpicture}

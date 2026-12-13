@@ -1,0 +1,34 @@
+% fig:halo-halomethane-bp-dipole: boiling points (K) and dipole moments (D) of CH3F, CH3Cl, CH3Br, CH3I
+% (195, 249, 277, 316 K; 1.85, 1.86, 1.83, 1.64 D, Table tab:halo-cx-bonds), with the number of
+% electrons in the halogen atom (9, 17, 35, 53). Halogen colours as in fig:halo-cx-bonds-scale.
+% Cached by \tikzfig.
+\begin{tikzpicture}
+\begin{axis}[name=bp,width=6.6cm,height=6cm,ybar,bar width=16pt,ymin=0,ymax=360,
+  xmin=0.4,xmax=4.6,xtick={1,2,3,4},
+  xticklabels={{$\mathrm{CH_3F}$\\\textcolor{cSteel}{9 e$^-$}},{$\mathrm{CH_3Cl}$\\\textcolor{cSteel}{17 e$^-$}},{$\mathrm{CH_3Br}$\\\textcolor{cSteel}{35 e$^-$}},{$\mathrm{CH_3I}$\\\textcolor{cSteel}{53 e$^-$}}},
+  x tick label style={font=\footnotesize,align=center},ytick={0,100,200,300},y tick label style={font=\footnotesize},
+  ylabel={boiling point / K},ylabel style={font=\small},
+  title={boiling point},title style={font=\small\bfseries,text=cInk},
+  nodes near coords,every node near coord/.append style={font=\footnotesize,text=cInk},
+  bar shift=0pt,clip=false]
+\addplot[fill=cTeal!55,draw=cTeal] coordinates {(1,195)};
+\addplot[fill=cFor!55,draw=cFor] coordinates {(2,249)};
+\addplot[fill=cAcc!55,draw=cAcc] coordinates {(3,277)};
+\addplot[fill=cPlum!50,draw=cPlum] coordinates {(4,316)};
+\end{axis}
+\begin{axis}[at={(bp.east)},anchor=west,xshift=1.6cm,width=6.6cm,height=6cm,ybar,bar width=16pt,ymin=0,ymax=2.16,
+  xmin=0.4,xmax=4.6,xtick={1,2,3,4},
+  xticklabels={$\mathrm{CH_3F}$,$\mathrm{CH_3Cl}$,$\mathrm{CH_3Br}$,$\mathrm{CH_3I}$},
+  x tick label style={font=\footnotesize},ytick={0,0.5,1.0,1.5,2.0},y tick label style={font=\footnotesize,
+  /pgf/number format/fixed,/pgf/number format/precision=1},
+  ylabel={dipole moment / D},ylabel style={font=\small},
+  title={dipole moment},title style={font=\small\bfseries,text=cInk},
+  nodes near coords,every node near coord/.append style={font=\footnotesize,text=cInk,
+  /pgf/number format/fixed,/pgf/number format/precision=2,/pgf/number format/fixed zerofill},
+  bar shift=0pt,clip=false]
+\addplot[fill=cTeal!55,draw=cTeal] coordinates {(1,1.85)};
+\addplot[fill=cFor!55,draw=cFor] coordinates {(2,1.86)};
+\addplot[fill=cAcc!55,draw=cAcc] coordinates {(3,1.83)};
+\addplot[fill=cPlum!50,draw=cPlum] coordinates {(4,1.64)};
+\end{axis}
+\end{tikzpicture}

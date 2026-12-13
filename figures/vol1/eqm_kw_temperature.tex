@@ -1,0 +1,29 @@
+% fig:eqm-kw-temperature: drawn 2026-12-13 from Table tab:eqm-kw; cached by \tikzfig
+% T / K:             273      298     310      323      373
+% Kw:                1.1e-15  1.0e-14 2.4e-14  5.5e-14  5.5e-13
+% pH of neutral water = pKw/2 (Python): 7.48 7.00 6.81 6.63 6.13
+\begin{tikzpicture}[font=\small]
+\begin{axis}[name=left,width=7.2cm,height=5.6cm,ymode=log,xmin=265,xmax=380,ymin=5e-16,ymax=2e-12,
+  axis lines=left,xtick={273,298,323,373},ytick={1e-15,1e-14,1e-13,1e-12},
+  tick label style={font=\small},label style={font=\small},
+  xlabel={$T$ / K},ylabel={$K_w$ (log scale)},
+  title={$K_w$ rises on heating},title style={font=\small,text=cAcc}]
+\addplot[cAcc,line width=1.3pt,mark=*,mark size=1.8pt] coordinates {(273,1.1e-15) (298,1.0e-14) (310,2.4e-14) (323,5.5e-14) (373,5.5e-13)};
+\node[cAcc,anchor=west,font=\small] at (axis cs:300,6e-15){$1.0\times10^{-14}$};
+\node[cAcc,anchor=south east,font=\small] at (axis cs:368,6e-13){$5.5\times10^{-13}$};
+\end{axis}
+\begin{axis}[at={(left.east)},anchor=west,xshift=1.5cm,width=7.2cm,height=5.6cm,xmin=265,xmax=380,ymin=5.8,ymax=7.8,
+  axis lines=left,xtick={273,298,323,373},ytick={6.0,6.5,7.0,7.5},yticklabels={6.0,6.5,7.0,7.5},
+  tick label style={font=\small},label style={font=\small},
+  xlabel={$T$ / K},ylabel={pH of neutral water},
+  title={so neutral pH falls below 7},title style={font=\small,text=cFor}]
+\draw[cGrey,dash pattern=on 3pt off 2pt,thin] (axis cs:265,7)--(axis cs:380,7);
+\node[cSteel,anchor=south east,font=\small] at (axis cs:380,7){pH 7};
+\addplot[cFor,line width=1.3pt,mark=*,mark size=1.8pt] coordinates {(273,7.48) (298,7.00) (310,6.81) (323,6.63) (373,6.13)};
+\node[cFor,anchor=south west,font=\small] at (axis cs:274,7.50){7.48};
+\node[cFor,anchor=north east,font=\small] at (axis cs:297,6.98){7.00};
+\node[cFor,anchor=north east,font=\small] at (axis cs:309,6.79){6.81};
+\node[cFor,anchor=north east,font=\small] at (axis cs:322,6.61){6.63};
+\node[cFor,anchor=north east,font=\small] at (axis cs:372,6.11){6.13};
+\end{axis}
+\end{tikzpicture}

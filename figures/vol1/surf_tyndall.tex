@@ -1,0 +1,55 @@
+% fig:surf-tyndall: the Tyndall effect; a beam from a lamp passes through (a) a true solution, where its path cannot be seen from the side, and (b) a colloid, where light scattered sideways by the particles shows the path as a bright cone; schematic; particle positions placed by hand; cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+\tikzset{
+  lamp/.style={fill=cSteel!35,draw=cInk,thin line,rounded corners=1pt},
+  beaker/.style={draw=cInk,line width=0.8pt},
+  eye/.pic={\draw[cInk,thin line,fill=white] (-0.32,0) .. controls (-0.12,0.2) and (0.12,0.2) .. (0.32,0)
+      .. controls (0.12,-0.2) and (-0.12,-0.2) .. (-0.32,0);
+    \fill[cPrim] (0,0) circle (0.1);}
+}
+\foreach \p/\lab/\colloid in {0/{(a) true solution}/0, 6.9/{(b) colloid}/1} {
+\begin{scope}[xshift=\p cm]
+  % lamp and lens
+  \draw[lamp] (0,0.62) rectangle (0.7,1.22);
+  \fill[cAmber] (0.7,0.92) ellipse (0.07 and 0.22);
+  \node[anchor=north,text=cSteel] at (0.35,0.6) {lamp};
+  % liquid and beaker
+  \ifnum\colloid=0
+    \fill[cPrim!10] (1.5,0) rectangle (4.3,1.85);
+  \else
+    \fill[cAmber!14] (1.5,0) rectangle (4.3,1.85);
+  \fi
+  \draw[beaker] (1.5,2.15) -- (1.5,0) -- (4.3,0) -- (4.3,2.15);
+  % beam outside the liquid: path only (dark room)
+  \draw[cAmber,thin line,dash pattern=on 2pt off 2pt] (0.78,0.92) -- (1.5,0.92);
+  \draw[cAmber,thin line,dash pattern=on 2pt off 2pt,-smallhead] (4.3,0.92) -- (5.4,0.92);
+  \ifnum\colloid=0
+    % nothing visible in the liquid
+    \draw[cAmber!45,thin line,dash pattern=on 2pt off 2pt] (1.5,0.92) -- (4.3,0.92);
+    % small solute particles
+    \foreach \x/\y in {1.8/0.3,2.2/1.5,2.6/0.6,3.0/1.2,3.4/0.25,3.8/1.55,4.0/0.6,2.0/0.95,3.6/1.0,2.9/0.4,2.4/1.25,1.75/1.6}
+      \fill[cPrim!70] (\x,\y) circle (0.025);
+    \node[text=cInk,align=center] at (2.9,2.55) {path of beam\\not seen};
+  \else
+    % the bright cone
+    \fill[cAmber!75] (1.5,0.84) -- (4.3,0.70) -- (4.3,1.14) -- (1.5,1.00) -- cycle;
+    % colloidal particles, a few in the beam scattering light
+    \foreach \x/\y in {1.85/0.35,2.3/1.5,2.75/0.5,3.2/1.4,3.6/0.3,3.95/1.55,4.05/0.45,2.0/1.25,3.4/0.62}
+      \fill[cSteel] (\x,\y) circle (0.055);
+    \foreach \x/\y in {2.1/0.93,2.9/0.9,3.7/0.96}{
+      \fill[cSteel] (\x,\y) circle (0.055);
+      \draw[cAcc,thin line,-smallhead] (\x,\y+0.1) -- (\x,\y+0.62);
+      \draw[cAcc,thin line,-smallhead] (\x,\y-0.1) -- (\x,\y-0.45);
+      \draw[cAcc,thin line,-smallhead] (\x+0.07,\y+0.08) -- (\x+0.33,\y+0.42);
+    }
+    \node[text=cInk,align=center] at (2.9,2.55) {bright path:\\Tyndall cone};
+    \node[text=cAcc,anchor=west,align=left] at (4.4,1.75) {light scattered\\sideways};
+  \fi
+  % observer looking at the side of the beaker
+  \pic at (2.9,3.35) {eye};
+  \draw[cGrey,thin line,-smallhead] (2.9,3.15) -- (2.9,2.95);
+  \node[anchor=west,text=cSteel] at (3.3,3.35) {viewed from the side};
+  \node[font=\small] at (2.9,-0.4) {\lab};
+\end{scope}
+}
+\end{tikzpicture}

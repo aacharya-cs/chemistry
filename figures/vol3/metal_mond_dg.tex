@@ -1,0 +1,24 @@
+% fig:metal-mond-dg: Delta_r G for Ni + 4CO -> Ni(CO)4(g) against T (Delta H = -160.9 kJ, Delta S = -410.1 J/K), crossing zero at 392 K, with the two working temperatures of the Mond process; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot,width=10.5cm,height=6.6cm,xmin=300,xmax=500,ymin=-45,ymax=45,
+  xlabel={$T$/K},ylabel={$\Delta_\mathrm{r}G^\circ$/(kJ per mol Ni)},
+  xtick={300,350,392,450,500},ytick={-40,-20,0,20,40},
+  xlabel style={at={(axis description cs:1.03,0)},anchor=west},
+  tick label style={font=\footnotesize}]
+% working ranges
+\fill[cFor!14] (axis cs:330,-45) rectangle (axis cs:350,45);
+\fill[cCrim!12] (axis cs:450,-45) rectangle (axis cs:470,45);
+\node[font=\footnotesize,text=cFor,align=center,anchor=north] at (axis cs:340,43) {330--350 K\\$\mathrm{Ni(CO)_4}$\\forms};
+\node[font=\footnotesize,text=cCrim,align=center,anchor=south] at (axis cs:460,-43) {450--470 K\\$\mathrm{Ni(CO)_4}$\\decomposes};
+\draw[thin line,cInk] (axis cs:300,0) -- (axis cs:500,0);
+\addplot[cPrim,domain=300:500,samples=2] {-160.9 + 0.4101*x};
+\draw[guide] (axis cs:392.3,0) -- (axis cs:392.3,-45);
+\fill[cInk] (axis cs:392.3,0) circle (2pt);
+\node[font=\footnotesize,anchor=south east,fill=white,inner sep=1pt] at (axis cs:390,1.5) {$T_\mathrm{c}=392$ K};
+\fill[cFor] (axis cs:350,-17.4) circle (2.2pt);
+\node[font=\footnotesize,text=cFor,anchor=north west,inner sep=2pt,fill=white] at (axis cs:352,-19) {$-17.4$ kJ, $K\approx4\times10^{2}$};
+\fill[cCrim] (axis cs:450,23.6) circle (2.2pt);
+\node[font=\footnotesize,text=cCrim,anchor=north west,inner sep=2pt] at (axis cs:452,21) {$+23.6$ kJ, $K\approx2\times10^{-3}$};
+\node[font=\footnotesize,text=cPrim,anchor=north west] at (axis cs:402,-4) {$\mathrm{Ni(s) + 4CO(g) \to Ni(CO)_4(g)}$};
+\end{axis}
+\end{tikzpicture}

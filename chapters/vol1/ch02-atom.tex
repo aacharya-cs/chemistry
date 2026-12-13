@@ -210,8 +210,8 @@ strange coincidence. Millikan watched thousands of drops pick up and lose charge
 a change smaller than \(1.602\times10^{-19}\ \mathrm{C}\), so the largest common unit is the real one.
 \end{exbox}
 
-The two experiments together are a pattern worth noticing: one measurement gave a ratio, a second gave one part
-of it, and the third quantity followed by division. Their limits are as instructive as their results. Neither
+Together the two experiments follow a pattern worth noticing: one measurement gave a ratio, a second gave one
+part of it, and the third quantity followed by division. Their limits are as instructive as their results. Neither
 experiment says where electrons sit in an atom or how many each atom has; and charge quantisation, as far as any
 free particle goes, has never been broken (the quarks inside protons and neutrons carry thirds of \(e\), but they
 are never found alone). With the negative particle in hand, the next question is obvious: an atom is neutral, so
@@ -636,6 +636,14 @@ would change smoothly, so a glowing gas should emit a continuous rainbow. Instea
 lines of a few particular colours (Section~\ref{sec:atom-emission-absorption-spectra}).
 \end{itemize}
 
+Figure~\ref{fig:atom-classical-collapse} sets both predictions beside what is actually observed.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{atom_classical_collapse}
+\figcaption{fig:atom-classical-collapse}{The two classical predictions for Rutherford's atom, against observation. Left: an orbiting electron radiates, loses energy and spirals into the nucleus, giving out light of steadily rising frequency (shorter and shorter waves). Right: such light would form a continuous rainbow, but hot hydrogen gives only four sharp visible lines (656, 486, 434 and 410\,nm). Atoms are stable and their spectra are lines: both facts contradict classical physics.}
+\end{figure}
+
 Why is an orbiting electron accelerating when its speed need not change? Uniform circular
 motion is accelerated motion for exactly this reason: velocity has a direction, and in a circle the direction
 changes all the time. A satellite in a low orbit, brushing the top of the atmosphere, loses energy to air drag and
@@ -673,9 +681,10 @@ Atoms are too small to see, so almost everything we know about their interiors w
 \textbf{light} they absorb and emit: neon signs, sodium street lamps and firework colours are all atomic
 structure made visible. Before we can read those messages we need the language of light itself: first as a
 wave, the nineteenth-century picture, and then (the great surprise of this chapter) as a stream of particles.
-Ray optics treats light as rays that reflect and refract, and a prism spreads white light into the
-spectrum VIBGYOR; neither says what light \emph{is}, or what makes red differ from violet. Sound is described
-as a wave with a wavelength, a frequency and a speed. Those two pieces meet here.
+Elementary optics treats light as rays that reflect and refract, and a prism spreads white light into the
+spectrum VIBGYOR; neither says what light \emph{is}, or what makes red differ from violet. Sound, on the other
+hand, is familiar as a wave with a wavelength, a frequency and a speed. The first step is to join the two
+pieces: light, too, is a wave.
 
 \subsection{Electromagnetic radiation and its wave quantities}\label{sec:atom-electromagnetic-radiation-wave}
 
@@ -705,8 +714,8 @@ energy, as we shall see;
 
 The time for one complete oscillation, the \textbf{period}, is \(1/\nu\): a wave of frequency
 \(5\times10^{14}\ \mathrm{Hz}\) oscillates once every \(2\times10^{-15}\ \mathrm{s}\). Chemists write the
-frequency of light with the Greek letter \(\nu\) (``nu''); physics books often use \(f\), as the elementary sound
-chapter did.
+frequency of light with the Greek letter \(\nu\) (``nu''); physics books often use \(f\), as is usual for
+sound.
 
 All electromagnetic waves travel through a vacuum at the same speed \(c\) (in this chapter \(c\) is always the
 speed of light). In one second \(\nu\) crests go by, each \(\lambda\) apart, so the wave advances \(\nu\lambda\):
@@ -740,13 +749,13 @@ radiation (infrared, microwaves, radio) has long ones. Visible light is a thin b
 \figcaption{fig:atom-electromagnetic-spectrum-wavelength}{The electromagnetic spectrum (bands not to scale). Wavelength increases, and frequency and photon energy decrease, from $\gamma$-rays to radio waves; visible light, $400$--$700$\,nm, is only a thin band.}
 \end{figure}
 
-Calculations with light involve very small lengths and very large frequencies, written in scientific notation and
-with the prefixes of \chref{ch:basic} (Sections~\ref{sec:basic-si-units-metric}
-and~\ref{sec:basic-scientific-notation-dimensional}). Two points come up again and again. Lengths are
-converted to metres before \(c\) is divided by them, so that \(\nu\) comes out in \(\mathrm{s^{-1}}\). And
-because one metre holds \(100\) centimetres, \(1\ \mathrm{cm^{-1}} = 100\ \mathrm{m^{-1}}\): a wavenumber in
-\(\mathrm{m^{-1}}\) is \emph{divided} by \(100\) to give it in \(\mathrm{cm^{-1}}\). As a check on size, visible
-light has \(\nu\) of a few times \(10^{14}\ \mathrm{Hz}\) and \(\bar\nu\) of roughly \(1.4\) to
+Calculations with light involve very small lengths and very large frequencies, written with the prefixes of
+\chref{ch:basic} (Sections~\ref{sec:basic-si-units-metric}
+and~\ref{sec:basic-scientific-notation-dimensional}). Lengths go into \(c = \nu\lambda\) in metres, so that
+\(\nu\) comes out in \(\mathrm{s^{-1}}\). Wavenumbers are often quoted per centimetre, and the conversion runs the
+opposite way to that of lengths: a centimetre holds a hundredth as many waves as a metre, so
+\(1\ \mathrm{cm^{-1}} = 100\ \mathrm{m^{-1}}\) and a wavenumber in \(\mathrm{m^{-1}}\) is \emph{divided} by \(100\) to
+give it in \(\mathrm{cm^{-1}}\). As a check on size, visible light has \(\nu\) of a few times \(10^{14}\ \mathrm{Hz}\) and \(\bar\nu\) of roughly \(1.4\) to
 \(2.5\times10^{4}\ \mathrm{cm^{-1}}\).
 
 \begin{exbox}{Frequency and wavenumber of orange light}\label{ex:atom-wave-quantities}
@@ -1017,9 +1026,8 @@ the theory was tested (Millikan, 1916): zero below \(\nu_0\), then rising linear
 (Figure~\ref{fig:atom-photoelectric-effect-graph}). Every metal gives the \emph{same} slope, because \(h\)
 belongs to light, not to the metal; only the intercept, set by the work function, changes. Millikan's slope
 agreed with Planck's \(h\) from black-body radiation, two utterly different experiments giving one constant.
-In the language of coordinate geometry, \(K_{\max} = h\nu - \phi\) is the straight line ``\(y\) equals
-slope times \(x\) plus intercept'', with \(y = K_{\max}\), \(x = \nu\), slope \(h\) and intercept \(-\phi\); it crosses the \(\nu\)-axis
-(\(K_{\max} = 0\)) at \(\nu = \phi/h = \nu_0\). The stopping potential in volts equals \(K_{\max}\) in
+Read as a graph, \(K_{\max} = h\nu - \phi\) is a straight line with slope \(h\) and intercept \(-\phi\); it
+crosses the \(\nu\)-axis (\(K_{\max} = 0\)) at \(\nu = \phi/h = \nu_0\). The stopping potential in volts equals \(K_{\max}\) in
 electronvolts, which is why the electronvolt is so convenient here.
 
 \begin{figure}[htbp]
@@ -1037,9 +1045,9 @@ kinetic energy and speed of the electrons ejected by radiation of frequency \(1.
 
 \textbf{What we want.} \(K_{\max}\), \(v_{\max}\) and the stopping potential.
 
-\textbf{Plan.} Since \(\phi = h\nu_0\), \(K_{\max} = h\nu - h\nu_0 = h(\nu - \nu_0)\); then rearrange
-\(K_{\max} = \tfrac12 m_\mathrm{e}v_{\max}^2\) for \(v_{\max}\): multiply by \(2\), divide by \(m_\mathrm{e}\), take
-the square root.
+\textbf{Plan.} Since \(\phi = h\nu_0\), \(K_{\max} = h\nu - h\nu_0 = h(\nu - \nu_0)\); then
+\(v_{\max} = \sqrt{2K_{\max}/m_\mathrm{e}}\) from \(K_{\max} = \tfrac12 m_\mathrm{e}v_{\max}^2\); then \(V_0\) from
+\(eV_0 = K_{\max}\).
 
 \textbf{Solve.} \(K_{\max} = h(\nu - \nu_0) = (6.626\times10^{-34})(1.0\times10^{15} - 7.0\times10^{14})
 = 1.99\times10^{-19}\ \mathrm{J}\) (\(1.24\ \mathrm{eV}\)). Then
@@ -1237,20 +1245,18 @@ shows, every energy level scales as \(Z^2\):
 \bar\nu = R_\mathrm{H}\,Z^2\left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right).
 \]
 
-Every Rydberg calculation is fraction arithmetic followed by a reciprocal, and the marks are lost in the
-arithmetic, not the physics. It is worth setting out once.
+Every Rydberg calculation has the same few steps, and marks are lost in the arithmetic more often than in the
+physics, so the steps are worth setting out once.
 
-\begin{methodbox}{Maths toolkit: the Rydberg bracket and the reciprocal}
+\begin{methodbox}{A Rydberg calculation}
 \begin{enumerate}
 \tightlist
-\item Square first: \(n_1 = 2\), \(n_2 = 3\) give \(\tfrac14\) and \(\tfrac19\).
-\item Subtract over a common denominator, the product of the two squares (or their lowest common multiple):
-  \(\tfrac14 - \tfrac19 = \tfrac{9}{36} - \tfrac{4}{36} = \tfrac{5}{36}\). In general
-  \(\dfrac{1}{n_1^2} - \dfrac{1}{n_2^2} = \dfrac{n_2^2 - n_1^2}{n_1^2\,n_2^2}\).
+\item Identify \(n_1\) (the lower level, fixed by the series) and \(n_2\), and \(Z\) for an ion.
+\item Finish the bracket as one fraction before anything else:
+  \(\dfrac{1}{n_1^2} - \dfrac{1}{n_2^2} = \dfrac{n_2^2 - n_1^2}{n_1^2\,n_2^2}\) (for \(2\) and \(3\), \(\tfrac{5}{36}\)).
 \item Multiply by \(R_\mathrm{H}\) (times \(Z^2\) for an ion) to get \(\bar\nu\) in \(\mathrm{m^{-1}}\).
-\item Turn it upside down for the wavelength: \(\lambda = 1/\bar\nu\). With the fraction kept,
-  \(\lambda = \dfrac{n_1^2 n_2^2}{R_\mathrm{H}(n_2^2 - n_1^2)}\), which avoids rounding in the middle.
-\item Convert: \(1\ \mathrm{nm} = 10^{-9}\ \mathrm{m}\), so metres times \(10^{9}\) gives nanometres.
+\item Take the reciprocal for the wavelength. With the fraction kept,
+  \(\lambda = \dfrac{n_1^2 n_2^2}{R_\mathrm{H}Z^2(n_2^2 - n_1^2)}\), which avoids rounding in the middle.
 \item Check the region: \(91\)--\(122\ \mathrm{nm}\) is Lyman\index{Lyman series} (ultraviolet); \(365\)--\(656\ \mathrm{nm}\) is
   Balmer\index{Balmer series} (visible, \(400\)--\(700\ \mathrm{nm}\) for the eye, plus some near ultraviolet); beyond
   \(820\ \mathrm{nm}\) is infrared.
@@ -1265,7 +1271,7 @@ Find the wavelength of the first line of the Balmer series, where the electron f
 
 \textbf{What we want.} \(\lambda\) in nanometres.
 
-\textbf{Plan.} Bracket, then multiply by \(R_\mathrm{H}\), then take the reciprocal (toolkit above).
+\textbf{Plan.} Bracket, then multiply by \(R_\mathrm{H}\), then take the reciprocal (method above).
 
 \textbf{Solve.}
 \[
@@ -1767,7 +1773,7 @@ picture of an electron as a tiny planet and clear the ground for the modern mode
 
 \subsection{de Broglie's matter waves}\label{sec:atom-de-broglie-s}
 
-Light behaves as a wave (it reflects, refracts and spreads into a spectrum), and
+Light behaves as a wave (it interferes, Section~\ref{sec:atom-electromagnetic-radiation-wave}), and
 Section~\ref{sec:atom-photoelectric-effect} showed that it also arrives in particle-like packets. Mechanics treats
 a moving body as a particle with \textbf{momentum} \(p = mv\), mass times velocity, the quantity that measures
 how hard the body is to stop. The question of this subsection is whether the traffic between the two pictures
@@ -1958,7 +1964,7 @@ absurdly small. The principle holds for everything, but only matters for very li
 \textbf{Check.} Units: \(\mathrm{J\,s}/(\mathrm{kg\,m}) = \mathrm{kg\,m^2\,s^{-1}}/(\mathrm{kg\,m}) = \mathrm{m\,s^{-1}}\).
 The ball is \(1.1\times10^{29}\) times heavier and its \(\Delta x\) \(10^{4}\) times larger, so its \(\Delta v\) is
 smaller by the product of the two factors: \(5.8\times10^{5}/(1.1\times10^{29}\times10^{4}) = 5.3\times10^{-28}\),
-the value computed (the masses differ by \(1.1\times10^{29}\)).
+the value computed.
 \end{exbox}
 
 \begin{misconception}
@@ -2924,6 +2930,13 @@ that shell, from \(p\) before \(s\)). For transition metals this means the \(4s\
 the \(3d\), even though \(4s\) filled first. Thus \(\mathrm{Fe}\ ([\mathrm{Ar}]\,3d^6\,4s^2)\) gives
 \(\mathrm{Fe^{2+}} = [\mathrm{Ar}]\,3d^6\) and \(\mathrm{Fe^{3+}} = [\mathrm{Ar}]\,3d^5\). For \textbf{anions},
 add electrons following the normal Aufbau order: \(\mathrm{Cl^-} = [\mathrm{Ne}]\,3s^2\,3p^6 = [\mathrm{Ar}]\).
+Figure~\ref{fig:atom-iron-ions-4s-first} follows iron through both steps.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{atom_iron_ions_4s_first}
+\figcaption{fig:atom-iron-ions-4s-first}{Ionising iron, with the $4s$ level drawn above $3d$ (as it lies once $3d$ is occupied). The first two electrons removed are both $4s$ electrons, so $\mathrm{Fe^{2+}}$ keeps all six $3d$ electrons; the third comes from $3d$, and it is the paired one, leaving $\mathrm{Fe^{3+}}$ with five parallel, unpaired $d$ electrons. Dashed grey arrows mark electrons removed.}
+\end{figure}
 
 Why does \(4s\) empty first? The \((n+l)\) order describes which subshell the \emph{next} electron enters as
 \(Z\) grows past argon. Once \(3d\) electrons are present (from scandium on), the \(3d\) orbitals, which
@@ -3079,7 +3092,7 @@ spins before pairing (Hund). Cr and Cu take \(3d^5\,4s^1\) and \(3d^{10}\,4s^1\)
 \end{itemize}
 
 \smallskip\noindent\textbf{What to carry forward.} The configurations built here are the periodic table:
-\chref{ch:periodic} reads its blocks, periods and trends (atomic radius, ionisation enthalpy, electron gain
+\chref{ch:periodic} reads its blocks, periods and trends (atomic radius, ionisation enthalpy, electron-gain
 enthalpy, electronegativity) straight from the valence configuration and \(Z_\mathrm{eff}\). \chref{ch:bonding}
 overlaps the orbitals of this chapter to make bonds, uses the signs of their lobes to decide which overlaps bond,
 mixes them into hybrid orbitals, and fills molecular orbitals by the same Aufbau, Pauli and Hund rules. In

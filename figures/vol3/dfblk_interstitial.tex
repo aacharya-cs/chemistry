@@ -1,0 +1,29 @@
+% fig:dfblk-interstitial: (a) substitutional alloy, Cr (129 pm) replaces Fe (126 pm) at lattice sites; (b) interstitial solid, C (77 pm) in the voids between Fe atoms; one layer drawn; cached by \tikzfig
+\begin{tikzpicture}
+\tikzset{fe/.style={circle, draw=cSteel, fill=cMoon, thin line, minimum size=0.74cm, inner sep=0pt},
+  cr/.style={circle, draw=cTeal, fill=cTeal!40, thin line, minimum size=0.76cm, inner sep=0pt},
+  cc/.style={circle, draw=cInk, fill=cInk!80, thin line, minimum size=0.36cm, inner sep=0pt}}
+% ---------- (a) substitutional
+\begin{scope}
+\foreach \i in {0,...,4} \foreach \j in {0,...,3} {
+  \pgfmathtruncatemacro{\k}{mod(\i*3+\j*2,7)}
+  \ifnum\k=0 \node[cr] at (0.8*\i,0.8*\j) {}; \else \node[fe] at (0.8*\i,0.8*\j) {}; \fi
+}
+\node[font=\small, anchor=north] at (1.6,-0.6) {(a) substitutional: Cr takes Fe sites};
+\node[font=\footnotesize, anchor=north, align=center] at (1.6,-1.05) {Fe 126 pm, Cr 129 pm: within $15\%$};
+\end{scope}
+% ---------- (b) interstitial
+\begin{scope}[xshift=5.6cm]
+\foreach \i in {0,...,4} \foreach \j in {0,...,3} \node[fe] at (0.8*\i,0.8*\j) {};
+\foreach \p in {(0.4,0.4),(2.0,0.4),(1.2,1.2),(2.8,1.2),(0.4,2.0),(2.0,2.0)} \node[cc] at \p {};
+\node[font=\small, anchor=north] at (1.6,-0.6) {(b) interstitial: C in the voids};
+\node[font=\footnotesize, anchor=north, align=center] at (1.6,-1.05) {C 77 pm: $39\%$ smaller than Fe};
+\end{scope}
+% key
+\begin{scope}[yshift=3.35cm, xshift=1.2cm]
+\node[fe, minimum size=0.4cm] at (0,0) {}; \node[font=\footnotesize, anchor=west] at (0.25,0) {Fe};
+\node[cr, minimum size=0.41cm] at (1.3,0) {}; \node[font=\footnotesize, anchor=west] at (1.55,0) {Cr};
+\node[cc, minimum size=0.18cm] at (2.6,0) {}; \node[font=\footnotesize, anchor=west] at (2.75,0) {C};
+\node[font=\footnotesize, anchor=west, text=cSteel] at (3.4,0) {(one layer of atoms)};
+\end{scope}
+\end{tikzpicture}

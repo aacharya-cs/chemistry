@@ -4,7 +4,7 @@
 
 A mobile phone runs for a day on a slab of chemicals thinner than a biscuit. Every aluminium can
 was made by pushing an enormous current through molten ore, and an aluminium smelter uses as much electricity as a
-small city. A car left by the sea grows rust twice as fast as one kept inland, and a ship's hull is protected by
+small city. A car kept by the sea rusts far faster than one kept inland, and a ship's hull is protected by
 blocks of zinc bolted to it, which slowly dissolve so that the steel does not. A doctor measures the pH of blood,
 and a chemist the purity of water, by reading a voltage or a resistance. All of these are one subject: the traffic
 between chemical change and electricity. Chemical reactions can push electrons round a circuit, electricity can
@@ -19,7 +19,7 @@ equilibrium constant of \chref{ch:equilibrium}. This chapter starts there and do
 separates the two ways a current can be carried (by electrons in a metal, by ions in a solution) and the two ways
 a cell can run (making electricity, or using it). It then looks at the kinds of electrode a chemist can build,
 including the reference electrodes used in every laboratory, and at what an EMF is and how it is measured. The
-central result is the \emph{Nernst equation}, derived from \(\Delta G = \Delta G^\circ + RT\ln Q\)
+central result is the \emph{Nernst equation}, derived from \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q\)
 (\chref{ch:equilibrium}, Section~\ref{sec:eqm-dg-to-k}); it says how a cell's voltage depends on concentration,
 and with it a voltage measures a pH, an equilibrium constant or a solubility product. The second half turns to
 the solution itself: its conductivity, the molar conductivity and how it changes on dilution, and Kohlrausch's law,
@@ -462,8 +462,8 @@ internal resistance and in overpotential, so the terminals show less than the EM
 A torch battery does not die suddenly at the moment its chemicals run out; its voltage sags as it is used. And the
 standard potentials of \chref{ch:redox} describe a world in which every solution is exactly \(1\ \mathrm{M}\), which no
 working cell and no real sample ever is. This part finds the law that connects the EMF of a cell to the
-concentrations in it. It needs nothing new: only the equation \(\Delta G = \Delta G^\circ + RT\ln Q\) of
-\chref{ch:equilibrium} and the link \(\Delta G = -nFE\) of \chref{ch:redox}. Once we have it, a voltmeter becomes an
+concentrations in it. It needs nothing new: only the equation \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q\) of
+\chref{ch:equilibrium} and the link \(\Delta_\mathrm{r}G = -nFE\) of \chref{ch:redox}. Once we have it, a voltmeter becomes an
 instrument for measuring concentrations, pH, equilibrium constants and solubility products.
 
 \subsection{Why the EMF must depend on concentration}\label{sec:echem-nernst-why}
@@ -477,7 +477,7 @@ already noted at the end of Section~\ref{sec:redox-disproportionation-e}. The ce
 (\(\mathrm{Zn^{2+}}\)) both make the forward reaction less favourable, so its push, the EMF, must drop.
 
 The second is the end point. A cell that has run until its reaction reaches equilibrium can push no more:
-\(\Delta G = 0\) at equilibrium, and since \(\Delta G = -nFE\), the EMF is zero. So as the cell runs, its EMF goes
+\(\Delta_\mathrm{r}G = 0\) at equilibrium, and since \(\Delta_\mathrm{r}G = -nFE\), the EMF is zero. So as the cell runs, its EMF goes
 from \(1.10\ \mathrm{V}\) at the start (with \(1\ \mathrm{M}\) solutions) down to zero at equilibrium. A law that
 gives the EMF at every concentration in between must contain the reaction quotient \(Q\), which runs from its
 starting value up to \(K\) as the reaction proceeds. The Gibbs energy already has such a law.
@@ -488,7 +488,7 @@ Everything needed is in place.\index{Nernst equation!derivation} \chref{ch:equil
 change of a reaction depends on the mixture it happens in, and \chref{ch:redox} showed that the Gibbs energy change
 of a cell reaction is the electrical work it can do. Put the two together.
 
-\begin{derivbox}{The Nernst equation from \texorpdfstring{$\Delta G = \Delta G^\circ + RT\ln Q$}{Delta G = Delta G° + RT ln Q}}
+\begin{derivbox}{The Nernst equation from \texorpdfstring{$\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q$}{Delta G = Delta G° + RT ln Q}}
 \emph{Step 1: the Gibbs energy at any composition.} For a reaction in a mixture whose reaction quotient is \(Q\)
 (products over reactants, each raised to its coefficient, solids and pure liquids left out, gases as partial
 pressures in bar),
@@ -514,7 +514,7 @@ E_\mathrm{cell} = E^\circ_\mathrm{cell} - \frac{RT}{nF}\ln Q .
 \emph{Step 5: the working form at \(298\ \mathrm{K}\).} Change to base-ten logarithms with
 \(\ln Q = 2.303\log Q\) (\chref{ch:equilibrium}, Section~\ref{sec:eqm-ln}), and put in the numbers:
 \[
-\frac{2.303\,RT}{F} = \frac{2.303 \times 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}} \times 298\ \mathrm{K}}{96\,485\ \mathrm{C\,mol^{-1}}}
+\frac{2.303\,RT}{F} = \frac{2.303 \times 8.314\ \mathrm{J\,K^{-1}\,mol^{-1}} \times 298\ \mathrm{K}}{96\,485\ \mathrm{C\,mol^{-1}}}
 = 0.0591\ \mathrm{J\,C^{-1}} = 0.0591\ \mathrm{V}.
 \]
 So at \(298\ \mathrm{K}\),
@@ -673,13 +673,13 @@ The Nernst equation gives the EMF at any composition, and \(\Delta_\mathrm{r}G =
 Gibbs energy available from the mixture actually in the cell\index{Gibbs energy!and EMF}. This is the quantity that decides whether the reaction
 goes \emph{in that mixture}; the standard value \(\Delta_\mathrm{r}G^\circ\) decides it only for the standard mixture.
 
-\begin{exbox}{\texorpdfstring{$\Delta G$ for a cell that is not standard}{Delta G for a cell that is not standard}}\label{ex:echem-dg-nonstandard}
+\begin{exbox}{\texorpdfstring{$\Delta_\mathrm{r}G$ for a cell that is not standard}{Delta G for a cell that is not standard}}\label{ex:echem-dg-nonstandard}
 \textbf{Question.} For the cell of Example~\ref{ex:echem-nernst-cell} (EMF \(1.041\ \mathrm{V}\)), find
 \(\Delta_\mathrm{r}G\) and compare it with \(\Delta_\mathrm{r}G^\circ\). Check the answer with
 \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q\).
 
 \textbf{What we know.} \(n = 2\), \(E_\mathrm{cell} = 1.041\ \mathrm{V}\), \(E^\circ_\mathrm{cell} = 1.10\ \mathrm{V}\),
-\(Q = 100\), \(F = 96\,485\ \mathrm{C\,mol^{-1}}\), \(R = 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}\), \(T = 298\ \mathrm{K}\).
+\(Q = 100\), \(F = 96\,485\ \mathrm{C\,mol^{-1}}\), \(R = 8.314\ \mathrm{J\,K^{-1}\,mol^{-1}}\), \(T = 298\ \mathrm{K}\).
 \textbf{What we want.} \(\Delta_\mathrm{r}G\) and \(\Delta_\mathrm{r}G^\circ\).
 
 \textbf{Plan.} \(\Delta_\mathrm{r}G = -nFE_\mathrm{cell}\) and \(\Delta_\mathrm{r}G^\circ = -nFE^\circ_\mathrm{cell}\), then the
@@ -717,7 +717,7 @@ added, so if a fraction \(f\) has reacted, \([\mathrm{Cu^{2+}}] = 1 - f\) and \(
 
 \textbf{Solve.} (a) \(f = 0.90\): \(Q = 1.90/0.10 = 19\), \(E = 1.10 - 0.0296\log 19 = 1.10 - 0.038 = 1.062\ \mathrm{V}\).
 \(f = 0.99\): \(Q = 1.99/0.01 = 199\), \(E = 1.10 - 0.0296 \times 2.30 = 1.032\ \mathrm{V}\). (b) At the end \(Q = K =
-10^{2 \times 1.10/0.0591} = 10^{37.2} = 1.7\times10^{37}\). With \([\mathrm{Zn^{2+}}] \approx 2.0\ \mathrm{M}\),
+10^{2 \times 1.10/0.0591} = 10^{37.23} = 1.7\times10^{37}\). With \([\mathrm{Zn^{2+}}] \approx 2.0\ \mathrm{M}\),
 \([\mathrm{Cu^{2+}}] = 2.0/(1.7\times10^{37}) = 1.2\times10^{-37}\ \mathrm{M}\).
 
 \textbf{Check.} The EMF hardly moves until the copper ions are nearly gone, because the logarithm grows so slowly; then
@@ -744,7 +744,7 @@ electrodes are the same couple, so its whole EMF comes from the Nernst correctio
 Which way does it run? The cell reaction can only do one thing: carry copper ions from the concentrated side to the
 dilute side. At the electrode in the \emph{dilute} solution, copper dissolves (oxidation, so this is the anode),
 raising the concentration there; at the electrode in the \emph{concentrated} solution, copper ions are deposited
-(reduction, the cathode), lowering it. The net change is
+(reduction, the cathode), lowering it (Figure~\ref{fig:echem-concentration-cell}). The net change is
 \(\mathrm{Cu^{2+}(conc) \to Cu^{2+}(dil)}\), and the cell runs until the two concentrations are equal. Nothing is
 burned and almost no heat is released; the driving force is the entropy gained when ions spread from a crowded
 solution into a less crowded one, the same tendency that makes a drop of ink spread (\chref{ch:thermo}). For a metal
@@ -753,6 +753,13 @@ in its own ions,
 E_\mathrm{cell} = \frac{0.0591\ \mathrm{V}}{n}\log\frac{c_\mathrm{cathode}}{c_\mathrm{anode}}
 = \frac{0.0591\ \mathrm{V}}{n}\log\frac{c_\mathrm{concentrated}}{c_\mathrm{dilute}} .
 \]
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{echem_concentration_cell}
+\figcaption{fig:echem-concentration-cell}{A copper concentration cell in copper sulphate solution, \(\mathrm{Cu\,|\,Cu^{2+}(0.0010\ M)\,\|\,Cu^{2+}(0.10\ M)\,|\,Cu}\) (ion dots schematic). The electrode in the \emph{dilute} solution is the anode: copper dissolves there, while copper ions are deposited from the concentrated solution. The two concentrations move towards each other, and the hundredfold ratio with \(n = 2\) gives \(0.059\ \mathrm{V}\).}
+\end{figure}
+
 A gas electrode can make a concentration cell too: two hydrogen electrodes in the same acid with hydrogen at different
 pressures, \(\mathrm{Pt\,|\,H_2(p_1)\,|\,H^+(aq)\,|\,H_2(p_2)\,|\,Pt}\). Here the gas at the higher pressure is
 oxidised (anode), and \(E_\mathrm{cell} = (0.0591/2)\log(p_1/p_2)\), positive when \(p_1 > p_2\).
@@ -832,7 +839,7 @@ buffers of known pH before use. The electrode responds to \(\mathrm{H^+}\) alone
 
 The relation \(\log K = nE^\circ_\mathrm{cell}/0.0591\) holds for \emph{any} reaction that can be written as the sum of
 two half-reactions, even one that involves no overall oxidation or reduction. Dissolving silver chloride,\index{solubility product!from EMF}
-\(\mathrm{AgCl(s) \rightleftharpoons Ag^+(aq) + Cl^-(aq)}\), changes no oxidation number. Yet it is the difference of two
+\(\mathrm{AgCl(s) \rightleftharpoons Ag^+(aq) + Cl^-(aq)}\), changes no oxidation number (the same thing as an oxidation state, \chref{ch:redox}). Yet it is the difference of two
 electrode reactions:
 \[
 \begin{aligned}
@@ -888,7 +895,7 @@ hydrogen couple, reversed, as anode.
 
 \subsubsection{Where the Nernst equation stops working}
 
-The derivation used \(\Delta G = \Delta G^\circ + RT\ln Q\) with concentrations, and that form is exact only for
+The derivation used \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q\) with concentrations, and that form is exact only for
 \emph{ideal} solutions, in which the ions do not notice one another. Real ions attract and repel, and in all but very
 dilute solutions their effective concentration, called the \emph{activity}\index{activity}, is less than the concentration; in
 \(0.1\ \mathrm{M}\) HCl it is about \(80\%\). Careful work uses activities; for problems at this level, and for
@@ -902,7 +909,7 @@ tested; this is the overpotential of Section~\ref{sec:echem-products}.
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
 \item By how much does the potential of a \(\mathrm{Zn^{2+}/Zn}\) electrode change when \([\mathrm{Zn^{2+}}]\) is diluted
 tenfold? (It falls by \(0.0591/2 = 0.0296\ \mathrm{V}\).)
-\item What is the EMF of a cell whose reaction has reached equilibrium? (Zero: \(\Delta G = 0\), so \(E_\mathrm{cell} = 0\).)
+\item What is the EMF of a cell whose reaction has reached equilibrium? (Zero: \(\Delta_\mathrm{r}G = 0\), so \(E_\mathrm{cell} = 0\).)
 \item In a concentration cell of two zinc electrodes, which electrode is the anode? (The one in the more dilute
 solution, where zinc dissolves.)
 \item The cell \(\mathrm{Pt\,|\,H_2(1\ bar)\,|\,H^+(test)\,\|\,SHE}\) reads \(0.177\ \mathrm{V}\). What is the pH?
@@ -1080,8 +1087,7 @@ electrolyte. If the ions behaved identically at every dilution, \(\Lambda_\mathr
 concentration. It is not, and how it changes is the subject of the next subsection.
 
 \begin{methodbox}{Maths toolkit: where the factor 1000 comes from}
-The method of dimensional analysis is in \chref{ch:basic} (Section~\ref{sec:basic-scientific-notation-dimensional}).
-Here it is applied once. \(1\ \mathrm{L} = 1000\ \mathrm{cm^3}\), so a concentration of \(c\ \mathrm{mol\,L^{-1}}\) is
+The factor is a unit conversion, and it comes out by itself if the units are carried through the calculation. \(1\ \mathrm{L} = 1000\ \mathrm{cm^3}\), so a concentration of \(c\ \mathrm{mol\,L^{-1}}\) is
 \(c/1000\ \mathrm{mol\,cm^{-3}}\). Dividing \(\kappa\ \mathrm{S\,cm^{-1}}\) by it:
 \(\Lambda_\mathrm{m} = \kappa/(c/1000) = 1000\kappa/c\ \mathrm{S\,cm^{-1}\,cm^{3}\,mol^{-1}} = 1000\kappa/c\ \mathrm{S\,cm^2\,mol^{-1}}\).
 In SI units, \(1\ \mathrm{mol\,L^{-1}} = 1000\ \mathrm{mol\,m^{-3}}\), and
@@ -1141,7 +1147,7 @@ Dilute a solution and two things happen that seem to contradict each other. The 
 each cubic centimetre now holds fewer ions to carry current. But the \emph{molar conductivity} \(\Lambda_\mathrm{m}\)
 rises: each mole of electrolyte conducts better than before. Table~\ref{tab:echem-kcl-standards} shows both for KCl: from
 \(1\ \mathrm{M}\) to \(0.01\ \mathrm{M}\), \(\kappa\) falls almost eighty-fold while \(\Lambda_\mathrm{m}\) rises from
-\(111\) to \(141\ \mathrm{S\,cm^2\,mol^{-1}}\). The limiting value as \(c \to 0\) is the \textbf{limiting molar\index{molar conductivity!limiting}\index{limiting molar conductivity}
+\(111\) to \(141\ \mathrm{S\,cm^2\,mol^{-1}}\). The limiting value as \(c \to 0\) is the \textbf{limiting molar
 conductivity} (molar conductivity at infinite dilution)\index{limiting molar conductivity}\index{molar conductivity!limiting}, \(\Lambda^\circ_\mathrm{m}\).
 
 Why should each mole conduct better when diluted? Here strong and weak electrolytes part company
@@ -1297,11 +1303,17 @@ Cation & \(\lambda^\circ\) / \(\mathrm{S\,cm^2\,mol^{-1}}\) & Anion & \(\lambda^
 of them, per mole of \(\tfrac12\mathrm{Ca^{2+}}\) and so on.\par}
 \end{tablebox}
 
-Two things in the table deserve a comment. First, the small sodium ion (and lithium, smaller still) is \emph{slower}
+Two things in the table, plotted in Figure~\ref{fig:echem-ion-conductivities}, deserve a comment. First, the small sodium ion (and lithium, smaller still) is \emph{slower}
 than the larger potassium ion, although all three carry the same charge. The reason is hydration: a small ion, with its
 charge concentrated in a small volume, holds a thick shell of water molecules tightly and
 must drag it along, so its effective size in water is larger than potassium's. Second, \(\mathrm{H^+}\) and
 \(\mathrm{OH^-}\) are far faster than any other ion, as the beyond-the-syllabus box below explains.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{echem_ion_conductivities}
+\figcaption{fig:echem-ion-conductivities}{The limiting molar conductivities of Table~\ref{tab:echem-ion-conductivities}. \(\mathrm{H^+}\) and \(\mathrm{OH^-}\) stand far above every other ion, because they move by proton hopping rather than by swimming through the water. Among the singly charged cations, the small \(\mathrm{Na^+}\) is the slowest, since it carries the thickest shell of water; the doubly charged ions have larger values chiefly because each ion carries two charges.}
+\end{figure}
 
 \begin{beyondbox}{Why hydrogen and hydroxide ions are so fast}
 A hydrogen ion in water is an \(\mathrm{H_3O^+}\) ion hydrogen-bonded to its neighbours. It need not move bodily through
@@ -1470,8 +1482,10 @@ the melting point). Since \(\mathrm{2Na + Cl_2 \to 2NaCl}\) is violently spontan
 
 How large? The supply must at least cancel the EMF that the products would generate if they were allowed to react as a
 galvanic cell. Electrolysis forces the cell reaction backwards, so the minimum voltage is the EMF of the reverse
-(spontaneous) reaction, taken with a positive sign. Splitting water into hydrogen and oxygen, the reverse of a fuel cell
-whose EMF is \(1.23\ \mathrm{V}\), therefore needs at least \(1.23\ \mathrm{V}\). In practice it needs more, about
+(spontaneous) reaction, taken with a positive sign. Splitting water into hydrogen and oxygen is the reverse of
+\(\mathrm{2H_2 + O_2 \to 2H_2O}\), whose \(E^\circ_\mathrm{cell}\) is \(1.23 - 0.00 = 1.23\ \mathrm{V}\) (the
+\(\mathrm{O_2/H_2O}\) couple against the hydrogen electrode; the fuel cell of Section~\ref{sec:echem-fuel-cells} runs
+this reaction forwards), so it needs at least \(1.23\ \mathrm{V}\). In practice it needs more, about
 \(1.8\)--\(2\ \mathrm{V}\) on ordinary electrodes, because the gases form slowly (the overpotential of the next
 subsection) and because some voltage is lost driving the current through the solution. The voltage at which steady
 electrolysis begins is called the \textbf{decomposition potential}\index{decomposition potential}.
@@ -1527,7 +1541,7 @@ needs the least push, and it takes all the current.}
 
 \subsubsection{Overpotential}
 
-Why should the potentials need correcting at all? Because an electrode potential, like \(\Delta G\), says what is
+Why should the potentials need correcting at all? Because an electrode potential, like \(\Delta_\mathrm{r}G\), says what is
 possible, not how fast it happens. Depositing copper from \(\mathrm{Cu^{2+}}\) is easy: an ion arrives, takes two electrons
 and joins the metal. Making oxygen from water is hard: four electrons must be removed, O--H bonds broken, two oxygen
 atoms joined and a bubble formed on the surface. Each step has an energy barrier (the activation energy of
@@ -1544,12 +1558,18 @@ Section~\ref{sec:echem-secondary} works only because hydrogen is so slow to form
 than water (\(-0.41\) to \(-0.83\ \mathrm{V}\)), so hydrogen is evolved and hydroxide ions are left behind. At the anode the
 contest is between \(\mathrm{Cl^-}\) (couple \(+1.36\ \mathrm{V}\)) and water (couple \(+0.82\ \mathrm{V}\) at pH \(7\)).
 On potentials alone water should win and give oxygen; in concentrated brine chlorine is formed instead, because the
-overpotential for oxygen is larger than the \(0.5\ \mathrm{V}\) gap. Overall,
+overpotential for oxygen is larger than the \(0.5\ \mathrm{V}\) gap (Figure~\ref{fig:echem-brine-competition}). Overall,
 \[
 \mathrm{2Na^+(aq) + 2Cl^-(aq) + 2H_2O(l) \to 2Na^+(aq) + 2OH^-(aq) + H_2(g) + Cl_2(g)},
 \]
 which is how chlorine and sodium hydroxide are made (the chlor-alkali industry). In very dilute chloride solution oxygen
 does appear at the anode: with few chloride ions at the electrode surface, water is oxidised as well.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{echem_brine_competition}
+\figcaption{fig:echem-brine-competition}{The competition at the electrodes in the electrolysis of brine (pH \(7\) values). At the cathode the higher couple, water, is reduced, far ahead of \(\mathrm{Na^+}\). At the anode the lower couple, water, should be oxidised, but the overpotential for oxygen lifts its effective potential above that of chlorine, so chloride is oxidised instead. Green rungs mark what actually happens.}
+\end{figure}
 
 \emph{Molten sodium chloride.}\index{electrolysis!of molten salts} No water, so sodium at the cathode and chlorine at the anode, as above. The contrast with
 brine is the classic examination question.
@@ -1890,7 +1910,13 @@ Lead at \(0\) is oxidised and lead at \(+4\) is reduced, both ending as lead(II)
 (\chref{ch:redox}, Section~\ref{sec:redox-types-redox-reactions}). Each cell gives about \(2.0\ \mathrm{V}\). Both electrodes
 become coated with insoluble \(\mathrm{PbSO_4}\), which stays where it forms, and sulphuric acid is used up and replaced by
 water. The acid's density therefore falls as the battery discharges, and a hydrometer reading of the acid tells the state of
-charge.
+charge. Figure~\ref{fig:echem-lead-acid} compares the charged and discharged cell.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{echem_lead_acid}
+\figcaption{fig:echem-lead-acid}{One lead--acid cell, charged and discharged. On discharge lead at \(0\) and lead at \(+4\) both end as lead(II) sulphate, which coats the plates where it forms, and sulphuric acid is replaced by water, so the acid becomes weaker and less dense. Because the \(\mathrm{PbSO_4}\) stays on the plates, a supply can drive the same reaction backwards to recharge the cell.}
+\end{figure}
 
 To recharge, a supply drives the reaction backwards:
 \(\mathrm{2PbSO_4 + 2H_2O \to Pb + PbO_2 + 2H_2SO_4}\). This works because the \(\mathrm{PbSO_4}\) has stayed on the plates,
@@ -1954,8 +1980,8 @@ diffuse away and react further.
 \subsection{Fuel cells}\label{sec:echem-fuel-cells}
 
 Burning a fuel in a power station turns its Gibbs energy into heat, the heat into steam and the steam into electricity,
-and at best about \(40\%\) of the energy reaches the wire; \chref{ch:thermo} showed that a heat engine cannot do much
-better. A \textbf{fuel cell}\index{fuel cell} skips the heat. It is a galvanic cell whose reactants, a fuel and oxygen, are fed in
+and at best about \(40\%\) of the energy reaches the wire; as \chref{ch:thermo} noted, a heat engine fed with that heat
+recovers far less than the Gibbs energy. A \textbf{fuel cell}\index{fuel cell} skips the heat. It is a galvanic cell whose reactants, a fuel and oxygen, are fed in
 continuously and whose products are removed continuously, so it never runs flat.
 
 The hydrogen--oxygen fuel cell\index{fuel cell!hydrogen--oxygen} (Figure~\ref{fig:echem-fuel-cell}) supplied electricity and drinking water to the Apollo
@@ -2146,7 +2172,7 @@ metal--insoluble salt (Ag/AgCl, calomel), whose potential depends only on \([\ma
 electrode (\(+0.242\ \mathrm{V}\)) and Ag/AgCl are the practical references; add their potential to convert to the SHE scale.
 \item \textbf{EMF:} the potential difference at zero current, \(E_\mathrm{cell} = E_\mathrm{right} - E_\mathrm{left}\), measured
 with a potentiometer or a very high-resistance voltmeter. A working cell's terminal voltage is lower by its internal losses.
-\item \textbf{Nernst equation:} from \(\Delta G = \Delta G^\circ + RT\ln Q\) and \(\Delta G = -nFE\),
+\item \textbf{Nernst equation:} from \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q\) and \(\Delta_\mathrm{r}G = -nFE\),
 \(E_\mathrm{cell} = E^\circ_\mathrm{cell} - (RT/nF)\ln Q = E^\circ_\mathrm{cell} - (0.0591/n)\log Q\) at \(298\ \mathrm{K}\); for an
 electrode \(E = E^\circ - (0.0591/n)\log([\text{Red}]/[\text{Ox}])\). Solids and water are left out of \(Q\); \(\mathrm{H^+}\),
 \(\mathrm{OH^-}\) and gases are not. At equilibrium \(E_\mathrm{cell} = 0\) and \(\log K = nE^\circ_\mathrm{cell}/0.0591\).
@@ -2181,14 +2207,14 @@ and passivating alloys.
 
 \smallskip\noindent\textbf{What to carry forward.} This chapter has finished what \chref{ch:redox} began: the electrode
 potential is now a quantity that responds to concentration, and the cell can be run in either direction. Its central
-equation is \(\Delta G = \Delta G^\circ + RT\ln Q\) from \chref{ch:equilibrium} in electrical dress, so that a voltmeter
-measures \(\Delta G\), \(K\), \(K_\mathrm{sp}\), \(K_w\) and pH, and a conductivity bridge measures the \(\alpha\) and \(K_a\) of
+equation is \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q\) from \chref{ch:equilibrium} in electrical dress, so that a voltmeter
+measures \(\Delta_\mathrm{r}G\), \(K\), \(K_\mathrm{sp}\), \(K_w\) and pH, and a conductivity bridge measures the \(\alpha\) and \(K_a\) of
 \chref{ch:equilibrium}. The ions counted here by their conductance are the same particles that the van 't Hoff factor of
 \chref{ch:solutions} counts by their effect on boiling and freezing points. Overpotential, the extra push an electrode reaction
 needs because it is slow, is a question of rate: it rests on the activation energy of \chref{ch:kinetics}.
 The inorganic chemistry still to come in this book leans on all of it: the extraction of sodium, magnesium and aluminium by
 electrolysis of melts and the electrolytic refining of copper (\chref{ch:metallurgy}), and the oxidising and reducing power of the elements, read from
-their electrode potentials.
+their electrode potentials (\chref{ch:pblock-halnoble}, \chref{ch:dfblock}).
 
 \needspace{12\baselineskip}
 \section{Problem Types}\label{sec:echem-problem-types}

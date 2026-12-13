@@ -1,0 +1,32 @@
+% fig:bio-glycine-species: fractions of the cation, zwitterion and anion of glycine against pH
+% (pKa1 2.34, pKa2 9.60, pI 5.97), computed exactly from the two Ka values; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=11.5cm,height=6.2cm,xmin=0,xmax=14,ymin=0,ymax=1.05,
+  xlabel={pH},ylabel={fraction of glycine},xtick={0,2,...,14},ytick={0,0.25,0.5,0.75,1},
+  yticklabel style={/pgf/number format/fixed},
+  domain=0:14,samples=281,clip=false]
+% cation C, zwitterion Z, anion A:  D = 1 + 10^(pH-pK1) + 10^(2pH-pK1-pK2)
+\addplot[curve,cCrim,no marks] {1/(1+10^(x-2.34)+10^(2*x-11.94))};
+\addplot[curve,cPlum,no marks] {10^(x-2.34)/(1+10^(x-2.34)+10^(2*x-11.94))};
+\addplot[curve,cPrim,no marks] {10^(2*x-11.94)/(1+10^(x-2.34)+10^(2*x-11.94))};
+% pKa lines and the isoelectric point
+\draw[guide] (axis cs:2.34,0) -- (axis cs:2.34,1.0);
+\draw[guide] (axis cs:9.60,0) -- (axis cs:9.60,1.0);
+\draw[cFor,thin line,dash pattern=on 4pt off 2pt] (axis cs:5.97,0) -- (axis cs:5.97,1.0);
+\node[cSteel,anchor=west,font=\footnotesize] at (axis cs:2.55,0.5) {p$K_{a1}$ 2.34};
+\node[cSteel,anchor=east,font=\footnotesize] at (axis cs:9.40,0.5) {p$K_{a2}$ 9.60};
+% species labels, above the plateau where each predominates
+\node[cCrim,anchor=south east,font=\small] at (axis cs:3.75,1.06) {$\mathrm{{}^+H_3NCH_2COOH}$};
+\node[cPlum,anchor=south,font=\small] at (axis cs:5.97,1.06) {$\mathrm{{}^+H_3NCH_2COO^-}$};
+\node[cPrim,anchor=south east,font=\small] at (axis cs:14,1.06) {$\mathrm{H_2NCH_2COO^-}$};
+% half-and-half points
+\node[dot,cInk] at (axis cs:2.34,0.5) {};
+\node[dot,cInk] at (axis cs:9.60,0.5) {};
+% direction of migration
+\draw[-bookhead,thin line,cCrim] (axis cs:5.6,0.30) -- (axis cs:3.6,0.30)
+  node[pos=0.5,above,font=\footnotesize] {to cathode};
+\draw[-bookhead,thin line,cPrim] (axis cs:6.35,0.30) -- (axis cs:8.35,0.30)
+  node[pos=0.5,above,font=\footnotesize] {to anode};
+\node[cFor,font=\footnotesize,align=center,fill=white,inner sep=1.5pt] at (axis cs:5.97,0.13) {pI 5.97\\net charge zero};
+\end{axis}
+\end{tikzpicture}

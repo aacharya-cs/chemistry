@@ -1,0 +1,31 @@
+% fig:hydro-halogenation-step-energetics: enthalpies of the two propagation steps and of the overall
+% halogenation of methane for F, Cl, Br, I (Table tab:hydro-halogenation-energetics); cached by \tikzfig
+% step 1: X. + CH4 -> HX + CH3.   dH1 = D(CH3-H) - D(H-X) = 439 - D(HX)
+% step 2: CH3. + X2 -> CH3X + X.  dH2 = D(X-X) - D(CH3-X)
+\begin{tikzpicture}
+\begin{axis}[ybar=8pt,width=12cm,height=7cm,bar width=15pt,ymin=-460,ymax=190,
+  xmin=0.45,xmax=4.55,xtick={1,2,3,4},xticklabels={F,Cl,Br,I},
+  x tick label style={font=\small},xtick style={draw=none},
+  ytick={-400,-300,-200,-100,0,100},y tick label style={font=\footnotesize},
+  ylabel={$\Delta H$ / $\mathrm{kJ\,mol^{-1}}$},ylabel style={font=\small},
+  axis x line=none,axis y line=left,clip=false,
+  nodes near coords,nodes near coords align={vertical},
+  every node near coord/.append style={font=\footnotesize},
+  legend style={font=\small,draw=none,at={(0.5,-0.06)},anchor=north,legend cell align=left,legend columns=1},
+  legend image code/.code={\draw[#1] (0cm,-0.1cm) rectangle (0.3cm,0.12cm);}]
+\addplot[fill=cAcc!60,draw=cAcc,every node near coord/.append style={text=cAcc!80!black}]
+  coordinates {(1,-126) (2,8) (3,73) (4,140)};
+\addplot[fill=cTeal!55,draw=cTeal,every node near coord/.append style={text=cTeal!80!black}]
+  coordinates {(1,-294) (2,-109) (3,-100) (4,-83)};
+\addplot[fill=cPlum!50,draw=cPlum,every node near coord/.append style={text=cPlum}]
+  coordinates {(1,-420) (2,-101) (3,-27) (4,57)};
+\legend{step 1: $\mathrm{X^{\bullet}+CH_4\to HX+{}^{\bullet}CH_3}$,
+        step 2: $\mathrm{{}^{\bullet}CH_3+X_2\to CH_3X+X^{\bullet}}$,
+        overall: $\mathrm{CH_4+X_2\to CH_3X+HX}$}
+\draw[cInk,thin line] (axis cs:0.45,0)--(axis cs:4.55,0);
+\node[font=\small\bfseries,text=cInk,anchor=south] at (axis cs:1,165) {F};
+\node[font=\small\bfseries,text=cInk,anchor=south] at (axis cs:2,165) {Cl};
+\node[font=\small\bfseries,text=cInk,anchor=south] at (axis cs:3,165) {Br};
+\node[font=\small\bfseries,text=cInk,anchor=south] at (axis cs:4,165) {I};
+\end{axis}
+\end{tikzpicture}

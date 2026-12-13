@@ -1,0 +1,42 @@
+% fig:echem-lead-acid: one lead-acid cell charged and discharged; both plates end as PbSO4 and the acid is replaced by water
+\begin{tikzpicture}[font=\footnotesize]
+% ---------------- charged ----------------
+\begin{scope}
+\fill[cTeal!30] (0.02,0.02) rectangle (3.78,2.2);
+\draw[cInk,thick] (0,2.7)--(0,0)--(3.8,0)--(3.8,2.7);
+\fill[cSteel!75] (0.7,0.4) rectangle (1.05,3.2);
+\fill[cAcc!55!cInk] (2.75,0.4) rectangle (3.1,3.2);
+\node[anchor=south] at (0.875,3.25){Pb};
+\node[anchor=south] at (2.925,3.25){$\mathrm{PbO_2}$};
+\node[anchor=north,text=cSteel] at (0.875,-0.08){Pb: $0$};
+\node[anchor=north,text=cAcc!70!cInk] at (2.925,-0.08){Pb: $+4$};
+\node[align=center] at (1.9,1.35){$\mathrm{H_2SO_4}$\\about $38\%$\\$1.3\ \mathrm{g\,mL^{-1}}$};
+\node[font=\small\bfseries] at (1.9,4.0){charged};
+\end{scope}
+% ---------------- discharged ----------------
+\begin{scope}[xshift=7.2cm]
+\fill[cTeal!8] (0.02,0.02) rectangle (3.78,2.2);
+\draw[cInk,thick] (0,2.7)--(0,0)--(3.8,0)--(3.8,2.7);
+% PbSO4 coat (pale) on the immersed part of both plates, with less of each plate left inside
+\fill[cPlum!18,draw=cPlum!60,thin line] (0.6,0.3) rectangle (1.15,2.2);
+\fill[cPlum!18,draw=cPlum!60,thin line] (2.65,0.3) rectangle (3.2,2.2);
+\fill[cSteel!75] (0.7,2.2) rectangle (1.05,3.2);
+\fill[cSteel!75] (0.8,0.5) rectangle (0.95,2.2);
+\fill[cAcc!55!cInk] (2.75,2.2) rectangle (3.1,3.2);
+\fill[cAcc!55!cInk] (2.85,0.5) rectangle (3.0,2.2);
+\node[anchor=south] at (0.875,3.25){Pb};
+\node[anchor=south] at (2.925,3.25){$\mathrm{PbO_2}$};
+\node[anchor=north,text=cPlum] at (0.875,-0.08){$\mathrm{PbSO_4}$: $+2$};
+\node[anchor=north,text=cPlum] at (2.925,-0.08){$\mathrm{PbSO_4}$: $+2$};
+\node[align=center] at (1.9,1.35){weaker\\acid};
+\node[font=\small\bfseries] at (1.9,4.0){discharged};
+\end{scope}
+% ---------------- the two directions ----------------
+\draw[-bookhead,cFor,very thick] (4.2,2.15)--(6.8,2.15);
+\node[anchor=south,text=cFor,align=center] at (5.5,2.25){\textbf{discharge}\\(galvanic, about $2.0\ \mathrm{V}$)};
+\draw[-bookhead,cPrim,very thick] (6.8,1.05)--(4.2,1.05);
+\node[anchor=north,text=cPrim,align=center] at (5.5,0.95){\textbf{charge}\\(electrolytic: a\\supply drives it back)};
+% overall equation
+\node[align=center] at (5.5,-1.0){$\mathrm{Pb + PbO_2 + 2H_2SO_4 \rightleftharpoons 2PbSO_4 + 2H_2O}$};
+\node[align=center,text=cSteel] at (5.5,-1.45){lead at $0$ and at $+4$ both end at $+2$; the $\mathrm{PbSO_4}$ stays on the plates, ready to be converted back};
+\end{tikzpicture}

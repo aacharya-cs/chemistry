@@ -1,0 +1,24 @@
+% fig:basic-temperature-scales: kelvin, Celsius and Fahrenheit scales side by side on one physical temperature axis; cached by \tikzfig
+% Added 2026-12-13 (figure pass). Vertical position is proportional to T/K (1 cm per 50 K).
+\begin{tikzpicture}[font=\footnotesize]
+% columns: K at x=4.2, C at x=6.2, F at x=8.2
+\foreach \x/\c/\t in {4.2/cPrim/{kelvin\\K},6.4/cTeal/{Celsius\\\(^\circ\)C},8.6/cAcc/{Fahrenheit\\\(^\circ\)F}}{
+  \fill[\c!12,rounded corners=2pt] (\x-0.32,-0.15) rectangle (\x+0.32,7.75);
+  \draw[\c,line width=1.4pt] (\x,0)--(\x,7.65);
+  \node[text=\c,font=\small\bfseries,align=center] at (\x,8.25){\t};}
+% fixed points: name / T in K / C / F
+\foreach \n/\T/\C/\F in {absolute zero/0/{-273.15}/{-459.67},
+  {\(^\circ\)C and \(^\circ\)F readings equal}/233.15/{-40}/{-40},
+  water freezes/273.15/0/32,
+  body temperature/310.15/37/98.6,
+  water boils (1 atm)/373.15/100/212}{
+  \pgfmathsetmacro{\yy}{\T/50}
+  \draw[guide] (0.2,\yy)--(9.3,\yy);
+  \node[anchor=west,fill=white,inner sep=1pt] at (0.1,\yy+0.17){\n};
+  \foreach \x/\c/\v in {4.2/cPrim/\T,6.4/cTeal/\C,8.6/cAcc/\F}{
+    \fill[\c] (\x,\yy) circle(2.2pt);
+    \node[text=\c,anchor=south west,inner sep=1.5pt,fill=white,fill opacity=0.85,text opacity=1] at (\x+0.04,\yy+0.02){\(\v\)};}}
+% the 100-degree interval
+\draw[dim] (9.75,273.15/50)--(9.75,373.15/50);
+\node[anchor=west,align=left,text=cSteel] at (9.85,6.46){100 K\\\(= 100\ {}^\circ\)C\\\(= 180\ {}^\circ\)F};
+\end{tikzpicture}

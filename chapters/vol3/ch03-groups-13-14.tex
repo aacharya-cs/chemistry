@@ -20,6 +20,7 @@ It opens the p-block, the block of elements whose last electron enters a \(p\) o
 groups. The first part reads the trends straight off the periodic table: the configurations \(ns^2np^1\) and
 \(ns^2np^2\) of \chref{ch:atom} and \chref{ch:periodic}, the radii, ionisation enthalpies and electronegativities
 of \chref{ch:periodic} with their irregularities after the \(d\) and \(f\) subshells fill, and the oxidation states
+(oxidation numbers; the two terms mean the same, \chref{ch:redox}, Section~\ref{sec:redox-oxidation-number-bookkeeping})
 that follow. The inert-pair effect, met in \chref{ch:periodic} as a balance sheet, is explained here from orbital
 energies and measured with numbers, and the anomalous behaviour of boron and carbon is traced to small size, high
 electronegativity and the lack of \(d\) orbitals. The second and fourth parts take the reactions of the elements
@@ -194,7 +195,18 @@ covalent networks: melting means breaking strong covalent bonds throughout the c
 from \(\mathrm{B_{12}}\) icosahedra, clusters of twelve atoms at the corners of a twenty-faced solid, linked to one
 another. Silicon and germanium have the diamond structure with longer, weaker bonds, so they melt lower. The metals
 melt far lower still, because metallic bonding in these large atoms with only three or four loosely held
-electrons is weak.
+electrons is weak. Figure~\ref{fig:pbc-melting-points} plots the ten melting points, coloured by the kind of bonding that
+has to be overcome.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{pbc_melting_points}
+\figcaption{fig:pbc-melting-points}{Melting points of the group 13 and group 14 elements (Table~\ref{tab:pbc-atomic}),
+coloured by what holds the solid together. The covalent networks (B; C as diamond, Si, Ge) melt high, and their melting
+points fall as the bonds lengthen down group 14; the metals all melt below about \(1000\ \mathrm{K}\). The step from
+boron to aluminium is the change from network to metal; gallium, built of loosely packed \(\mathrm{Ga_2}\) pairs, is the
+lowest of all.}
+\end{figure}
 
 Gallium is the outlier: it melts at 303 K, in the hand, yet boils only at 2676 K. Its solid is unusual, built of
 \(\mathrm{Ga_2}\) pairs held together within a metallic framework, and only the weak contacts between pairs need to be loosened on melting. Its liquid range,
@@ -485,7 +497,7 @@ neighbours \\
 
 \subsubsection{Boron: a non-metal at the head of a metal group}
 
-The large ionisation enthalpies of boron forbid a \(\mathrm{B^{3+}}\) ion: no lattice or hydration energy could
+The large ionisation enthalpies of boron forbid a \(\mathrm{B^{3+}}\) ion: no lattice or hydration enthalpy could
 repay \(6887\ \mathrm{kJ\,mol^{-1}}\), and a cation of radius only 20 pm (charge-to-radius ratio
 \(3/20 = 0.15\ \mathrm{pm^{-1}}\), more than twice aluminium's \(3/50 = 0.060\)) would pull any neighbouring anion's
 electrons into a shared bond. So boron forms only covalent compounds, and in them it has just six valence
@@ -556,6 +568,18 @@ of \(\mathrm{SiO_4}\) tetrahedra, Section~\ref{sec:pbc-silica}).
 \textbf{Check.} Bridging in the network means each Si has four O but each O is shared by two Si, so the formula is
 still \(\mathrm{SiO_2}\). Melting it means breaking Si--O bonds; boiling carbon dioxide breaks no bonds at all.
 \end{exbox}
+
+Figure~\ref{fig:pbc-co2-sio2} sets the two bond-enthalpy counts beside the structures they lead to.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{pbc_co2_sio2}
+\figcaption{fig:pbc-co2-sio2}{One count, two outcomes. Carbon gains more from two \(\mathrm{C{=}O}\) bonds (1598) than from
+four \(\mathrm{C{-}O}\) bonds (1440), so it forms separate \(\mathrm{CO_2}\) molecules; silicon gains most from four
+\(\mathrm{Si{-}O}\) bonds (1808), because its \(\pi\) bonds to oxygen are weak, and so each oxygen bridges two silicon atoms
+in an endless network. The network is drawn flat here; in silica each Si sits at the centre of an \(\mathrm{SiO_4}\)
+tetrahedron.}
+\end{figure}
 
 \begin{misconception}
 ``Silicon dioxide is a solid because \(\mathrm{SiO_2}\) molecules are heavier than \(\mathrm{CO_2}\) molecules.''
@@ -1187,8 +1211,8 @@ proper two-electron bond in place of half a bridge, and the molecule splits into
 \mathrm{B_2H_6 + 2N(CH_3)_3 \to 2BH_3{\cdot}N(CH_3)_3}, \qquad
 \mathrm{B_2H_6 + 2CO \to 2BH_3{\cdot}CO}.
 \]
-With the small base ammonia the cleavage is unsymmetrical: both bridges break on the same boron, giving
-\(\mathrm{3B_2H_6 + 6NH_3 \to 3[BH_2(NH_3)_2]^+[BH_4]^-}\), which on heating loses hydrogen to form
+With the small base ammonia the cleavage is unsymmetrical: both bridges break on the same boron, giving the salt
+\(\mathrm{[BH_2(NH_3)_2]^+[BH_4]^-}\), which on heating loses hydrogen to form
 \textbf{borazine}\index{borazine}, \(\mathrm{B_3N_3H_6}\), a planar six-membered ring of alternating B and N, called ``inorganic\index{inorganic benzene}
 benzene'' because each B--N pair is isoelectronic with a C--C pair:
 \[
@@ -1603,8 +1627,8 @@ and why is air blown through the coke from time to time?
 \textbf{Solve.} \(\Delta_\mathrm{r}H^\circ = (-110.5) - (-241.8) = +131.3\ \mathrm{kJ\,mol^{-1}}\): endothermic. The
 reaction cools the coke, so air is blown in at intervals to burn some carbon (\(\mathrm{C + O_2 \to CO_2}\),
 \(-393.5\ \mathrm{kJ\,mol^{-1}}\)) and reheat it. The reaction makes two moles of gas from one, so
-\(\Delta_\mathrm{r}S^\circ\) is large and positive, and only at high temperature does \(T\Delta S\) outweigh
-\(\Delta H\) and make \(\Delta G\) negative.
+\(\Delta_\mathrm{r}S^\circ\) is large and positive, and only at high temperature does \(T\Delta_\mathrm{r}S^\circ\) outweigh
+\(\Delta_\mathrm{r}H^\circ\) and make \(\Delta_\mathrm{r}G^\circ\) negative.
 
 \textbf{Check.} The sign agrees with experience: steam blown through hot coke cools it, which is why the water-gas
 process alternates ``run'' and ``blow''.
@@ -1663,7 +1687,17 @@ donating a lone pair to the central atom. Silicon is large enough to admit a fif
 suitable energy (NCERT describes them as the \(3d\) orbitals), so the water molecule attaches, a five-coordinate
 intermediate forms, and HCl is lost; the step repeats until all four chlorines are replaced. Carbon is small, its four
 chlorines crowd it completely, and it has no vacant orbital in its valence shell, so the water molecule has no way in.
-\(\mathrm{CCl_4}\) is kinetically inert, not thermodynamically stable.
+\(\mathrm{CCl_4}\) is kinetically inert, not thermodynamically stable. Figure~\ref{fig:pbc-sicl4-hydrolysis} follows the
+first step for silicon and shows where it is blocked for carbon.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{pbc_sicl4_hydrolysis}
+\figcaption{fig:pbc-sicl4-hydrolysis}{The first step of the hydrolysis of \(\mathrm{SiCl_4}\) (top): a lone pair of water
+(blue dots) attacks silicon (curly arrow), a five-coordinate intermediate forms with the new Si--O bond (crimson), and HCl
+is lost; three repeats give \(\mathrm{Si(OH)_4}\). For \(\mathrm{CCl_4}\) (bottom) the same approach is blocked: the small
+carbon is crowded by its four chlorines and has no vacant valence orbital, so the downhill reaction has no path.}
+\end{figure}
 
 \begin{exbox}{Which halides are hydrolysed?}\label{ex:pbc-hydrolysis}
 \textbf{Question.} Predict which of \(\mathrm{CCl_4}\), \(\mathrm{SiCl_4}\), \(\mathrm{GeCl_4}\) and \(\mathrm{BCl_3}\)
@@ -2086,7 +2120,7 @@ reactions are \(1:1\).
 
 \begin{misconception}
 ``Carbon dioxide is poisonous, like carbon monoxide.'' At ordinary concentrations it is harmless; we breathe out about
-4 per cent of it. In large amounts it suffocates by displacing oxygen, and it is dangerous in closed spaces for that
+4\% of it. In large amounts it suffocates by displacing oxygen, and it is dangerous in closed spaces for that
 reason, but it does not bind to haemoglobin the way carbon monoxide does.
 \end{misconception}
 
@@ -2119,7 +2153,7 @@ cages.
 \subsubsection{Structure}
 
 Silicon dioxide\index{silicon dioxide}, silica\index{silica}, \(\mathrm{SiO_2}\), occurs as sand, quartz\index{quartz} and flint; together with the silicates it makes
-up about 95 per cent of the Earth's crust. Every form is a covalent network: each silicon (sp\(^3\)) is bonded tetrahedrally to four oxygens, Si--O
+up about 95\% of the Earth's crust. Every form is a covalent network: each silicon (sp\(^3\)) is bonded tetrahedrally to four oxygens, Si--O
 162 pm, and each oxygen bridges two silicons (Example~\ref{ex:pbc-co2-sio2}). The \(\mathrm{SiO_4}\) tetrahedra share
 all four corners, so the network extends in three dimensions; the formula \(\mathrm{SiO_2}\) records that each
 silicon owns its four oxygens only half each. Quartz, cristobalite and tridymite are crystalline forms that differ in

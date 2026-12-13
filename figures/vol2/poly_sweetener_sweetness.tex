@@ -1,0 +1,23 @@
+% fig:poly-sweetener-sweetness: relative sweetness of sucrose and four artificial sweeteners
+% (log scale; Table tab:poly-sweeteners) and the mass of each that matches 10 g of sucrose
+% (10 g / sweetness); cached by \tikzfig
+\begin{tikzpicture}[font=\footnotesize]
+% x: log10(sweetness), 0..log10(3000) -> 0..7.0 cm ; one decade = 2.0 cm
+\def\dec{2.0}
+\draw[cInk,thin line] (0,0) -- (7.2,0);
+\foreach \v/\l in {1/1,10/10,100/100,1000/1000} {
+  \pgfmathsetmacro\xx{\dec*log10(\v)}
+  \draw[cInk,thin line] (\xx,0) -- (\xx,-0.08) node[below] {\l};
+  \draw[guide] (\xx,0) -- (\xx,4.15);}
+\node[anchor=north] at (3.5,-0.5) {sweetness relative to sucrose (logarithmic scale)};
+% bars: name / sweetness / y / colour / mass for 10 g of sucrose
+\foreach \n/\s/\y/\c/\m in {sucrose/1/3.7/cAmber/10 g,aspartame/100/2.95/cPrim/100 mg,
+    saccharin/550/2.2/cPrim/18 mg,sucralose/600/1.45/cPrim/17 mg,alitame/2000/0.7/cPrim/5 mg} {
+  \pgfmathsetmacro\xx{max(\dec*log10(\s),0.06)}
+  \fill[\c!45] (0,\y-0.24) rectangle (\xx,\y+0.24);
+  \draw[\c,thin line] (0,\y-0.24) rectangle (\xx,\y+0.24);
+  \node[anchor=east,text=cInk] at (-0.1,\y) {\n};
+  \node[anchor=west,text=\c!75!cInk,fill=white,inner sep=1.5pt] at (\xx+0.08,\y) {\s};
+  \node[anchor=west,text=cFor] at (8.0,\y) {\m};}
+\node[anchor=south,text=cFor,align=center] at (8.55,4.0) {mass to match\\10 g of sucrose};
+\end{tikzpicture}

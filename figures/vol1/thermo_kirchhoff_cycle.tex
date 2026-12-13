@@ -1,0 +1,14 @@
+% fig:thermo-kirchhoff-cycle: the cycle behind Kirchhoff's equation; cached by \tikzfig
+\begin{tikzpicture}[font=\small,>=bookhead]
+\node[bx,draw=cPrim,fill=cPrim!8] (R2) at (0,2.6){reactants at $T_2$};
+\node[bx,draw=cCrim,fill=cCrim!8] (P2) at (6.4,2.6){products at $T_2$};
+\node[bx,draw=cPrim,fill=cPrim!8] (R1) at (0,0){reactants at $T_1$};
+\node[bx,draw=cCrim,fill=cCrim!8] (P1) at (6.4,0){products at $T_1$};
+% direct route (wanted)
+\draw[->,very thick,cInk] (R2)--(P2) node[midway,above]{$\Delta_\mathrm{r}H(T_2)$, wanted};
+% detour
+\draw[->,very thick,cAcc] (R2)--(R1) node[midway,left,align=right]{cool:\\$\sum C_p(\text{reactants})\,(T_1-T_2)$};
+\draw[->,very thick,cInk,dashed] (R1)--(P1) node[midway,below]{$\Delta_\mathrm{r}H(T_1)$, from the table};
+\draw[->,very thick,cAcc] (P1)--(P2) node[midway,right,align=left]{warm:\\$\sum C_p(\text{products})\,(T_2-T_1)$};
+\node[align=center,text=cSteel] at (3.2,1.3){same start, same end:\\the two routes have the same $\Delta H$};
+\end{tikzpicture}

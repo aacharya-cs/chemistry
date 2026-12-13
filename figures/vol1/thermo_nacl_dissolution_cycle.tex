@@ -1,0 +1,21 @@
+% fig:thermo-nacl-dissolution-cycle: dissolving NaCl as lattice break-up plus hydration (to scale); cached by \tikzfig
+% levels (kJ/mol): NaCl(s) 0; Na+(g)+Cl-(g) +788; Na+(aq)+Cl-(aq) +4
+\begin{tikzpicture}[font=\small,y=0.0052cm,>=bookhead]
+\draw[->,outline] (-0.4,-80)--(-0.4,900) node[above]{$H/\mathrm{kJ\,mol^{-1}}$};
+\foreach \v in {0,200,400,600,800}{\draw[outline] (-0.47,\v)--(-0.4,\v) node[left,font=\footnotesize]{$\v$};}
+% levels
+\draw[curve,cInk] (0.3,788)--(5.2,788);
+\node[right] at (5.4,788){$\mathrm{Na^+(g)+Cl^-(g)}$\quad $+788$};
+\draw[curve,cInk] (0.3,0)--(2.0,0);
+\node[below right] at (0.2,-8){$\mathrm{NaCl(s)}$\quad $0$};
+\draw[curve,cInk] (3.6,4)--(5.2,4);
+\node[right] at (5.4,4){$\mathrm{Na^+(aq)+Cl^-(aq)}$\quad $+4$};
+\draw[guide] (2.0,0)--(3.6,0);
+% steps
+\draw[->,cPrim,very thick] (1.0,8)--(1.0,780) node[midway,right,align=left]{break up\\the lattice\\$+788$};
+\draw[->,cCrim,very thick] (4.4,780)--(4.4,12) node[midway,left,align=right]{hydrate\\the ions\\$-784$};
+% net
+\draw[cAcc,very thick] (2.4,0)--(2.4,4);
+\node[cAcc,align=center,font=\small] at (2.8,170){$\Delta_\mathrm{sol}H$\\$=+4$};
+\draw[leader,cAcc] (2.75,95)--(2.45,10);
+\end{tikzpicture}

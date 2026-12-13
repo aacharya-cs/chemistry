@@ -1,0 +1,25 @@
+% fig:soln-vant-hoff-i: drawn 2026-12-13 from Table tab:soln-vant-hoff-i (NCERT values); cached by \tikzfig
+% m / mol kg^-1:  0.1    0.01   0.001
+% NaCl            1.87   1.94   1.97     (limit 2)
+% KCl             1.85   1.94   1.98     (limit 2)
+% MgSO4           1.21   1.53   1.82     (limit 2)
+% K2SO4           2.32   2.70   2.84     (limit 3)
+\begin{tikzpicture}[font=\small]
+\begin{axis}[width=10.5cm,height=6.4cm,xmode=log,x dir=reverse,xmin=0.0006,xmax=0.4,ymin=1,ymax=3.25,
+  axis lines=left,xtick={0.1,0.01,0.001},xticklabels={0.1,0.01,0.001},ytick={1,1.5,2,2.5,3},
+  yticklabels={1.0,1.5,2.0,2.5,3.0},
+  tick label style={font=\small},label style={font=\small},clip=false,x axis line style={-},
+  xlabel={molality / mol kg$^{-1}$ (log scale; more dilute to the right)},ylabel={van 't Hoff factor $i$}]
+\draw[cGrey,dash pattern=on 3pt off 2pt,thin] (axis cs:0.4,2)--(axis cs:0.0006,2);
+\draw[cGrey,dash pattern=on 3pt off 2pt,thin] (axis cs:0.4,3)--(axis cs:0.0006,3);
+\node[cSteel,anchor=west] at (axis cs:0.0006,2){$i = 2$};
+\node[cSteel,anchor=west] at (axis cs:0.0006,3){$i = 3$};
+\addplot[cPrim,line width=1.3pt,mark=*,mark size=1.8pt] coordinates {(0.1,1.87) (0.01,1.94) (0.001,1.97)};
+\addplot[cTeal,line width=1.3pt,mark=square*,mark size=1.6pt] coordinates {(0.1,1.85) (0.01,1.94) (0.001,1.98)};
+\addplot[cCrim,line width=1.3pt,mark=*,mark size=1.8pt] coordinates {(0.1,1.21) (0.01,1.53) (0.001,1.82)};
+\addplot[cPlum,line width=1.3pt,mark=*,mark size=1.8pt] coordinates {(0.1,2.32) (0.01,2.70) (0.001,2.84)};
+\node[cPlum,anchor=east] at (axis cs:0.105,2.32){$\mathrm{K_2SO_4}$};
+\node[anchor=east] at (axis cs:0.105,1.86){\textcolor{cPrim}{NaCl}, \textcolor{cTeal}{KCl}};
+\node[cCrim,anchor=east] at (axis cs:0.105,1.21){$\mathrm{MgSO_4}$};
+\end{axis}
+\end{tikzpicture}

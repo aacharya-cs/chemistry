@@ -1,0 +1,31 @@
+% fig:carbonyl-iodoform-positive-negative: which compounds give the iodoform test.  Left (forest): the
+% positive compounds, with the unit that reacts, CH3CO- or CH3CH(OH)- bonded to H or C, in crimson; the
+% alcohols (accent note) are first oxidised by NaOI to the carbonyl compound.  Right (grey): negative
+% compounds and the reason.  Same lists as the ideabox in the text.  Cached by \tikzfig.
+\begin{tikzpicture}[font=\footnotesize]
+\node[draw=cFor,fill=cFor!8,rounded corners=2pt,thin line,inner sep=4pt,anchor=north west] (P) at (0,0) {%
+\renewcommand{\arraystretch}{1.25}%
+\begin{tabular}{@{}l@{\hspace{0.8em}}l@{}}
+\multicolumn{2}{@{}l}{\small\bfseries\textcolor{cFor}{positive: yellow $\mathrm{CHI_3}$}}\\[1pt]
+$\mathrm{\textcolor{cCrim}{CH_3CO}{-}H}$ & ethanal (the only aldehyde)\\
+$\mathrm{\textcolor{cCrim}{CH_3CO}{-}CH_3}$ & propanone\\
+$\mathrm{\textcolor{cCrim}{CH_3CO}{-}CH_2CH_3}$ & butanone\\
+$\mathrm{\textcolor{cCrim}{CH_3CO}{-}C_6H_5}$ & acetophenone\\[2pt]
+$\mathrm{\textcolor{cCrim}{CH_3CH(OH)}{-}H}$ & ethanol (the only 1° alcohol)\\
+$\mathrm{\textcolor{cCrim}{CH_3CH(OH)}{-}CH_3}$ & propan-2-ol\\
+$\mathrm{\textcolor{cCrim}{CH_3CH(OH)}{-}CH_2CH_3}$ & butan-2-ol\\[2pt]
+\multicolumn{2}{@{}l}{\textcolor{cAcc}{the alcohols are first oxidised by NaOI to $\mathrm{CH_3CO{-}}$}}
+\end{tabular}};
+\node[draw=cSteel,fill=cSteel!8,rounded corners=2pt,thin line,inner sep=4pt,anchor=north west] (N) at ([xshift=4mm]P.north east) {%
+\renewcommand{\arraystretch}{1.25}%
+\begin{tabular}{@{}l@{\hspace{0.8em}}l@{}}
+\multicolumn{2}{@{}l}{\small\bfseries\textcolor{cSteel}{negative: no precipitate}}\\[1pt]
+$\mathrm{HCHO}$ & methanal: no $\mathrm{CH_3}$\\
+$\mathrm{C_6H_5CHO}$ & benzaldehyde: no $\mathrm{CH_3}$\\
+$\mathrm{CH_3CH_2CHO}$ & propanal: $\mathrm{CH_3}$ not on C=O\\
+$\mathrm{CH_3CH_2COCH_2CH_3}$ & pentan-3-one: ethyl each side\\[2pt]
+$\mathrm{CH_3OH}$ & methanol: gives HCHO\\
+$\mathrm{CH_3CH_2CH_2OH}$ & propan-1-ol: gives propanal\\[2pt]
+$\mathrm{\textcolor{cGrey!80!cInk}{CH_3CO}{-}OC_2H_5}$ & ethyl ethanoate: $\mathrm{CH_3CO}$ on O\\
+\end{tabular}};
+\end{tikzpicture}

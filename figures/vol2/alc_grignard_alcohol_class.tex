@@ -1,0 +1,23 @@
+% fig:alc-grignard-alcohol-class: RMgX then H3O+ on methanal, an aldehyde and a ketone.  The carbonyl
+% carbon keeps its groups (carbon groups already present teal), gains R from the reagent (crimson, with the
+% new C-C bond crimson), and its O becomes OH; the number of carbon groups on the carbinol carbon, and so the
+% class of the alcohol, goes up by one.  Drawn inline by \figinput (chemfig).
+{\setchemfig{atom sep=1.9em}%
+\def\gR{\textcolor{cCrim}{R}}%
+\small
+\renewcommand{\arraystretch}{1.1}%
+\begin{tabular}{@{}c@{\hspace{0.6em}}c@{\hspace{0.6em}}c@{\hspace{1.2em}}l@{}}
+carbonyl compound & & alcohol formed & carbon groups on the carbinol C\\[4pt]
+\chemfig{H-C(=[2]O)-H} &
+\raisebox{2pt}{$\xrightarrow[\text{2. }\mathrm{H_3O^+}]{\text{1. }\mathrm{RMgX}}$} &
+\chemfig{H-C(-[2]OH)(-[6,,,,draw=cCrim,line width=1.1pt]\gR)-H} &
+\parbox[c]{38mm}{\raggedright 0 \(\to\) 1: \textbf{primary}\\ \footnotesize methanal}\\[28pt]
+\chemfig{\textcolor{cTeal}{R'}-C(=[2]O)-H} &
+\raisebox{2pt}{$\xrightarrow[\text{2. }\mathrm{H_3O^+}]{\text{1. }\mathrm{RMgX}}$} &
+\chemfig{\textcolor{cTeal}{R'}-C(-[2]OH)(-[6,,,,draw=cCrim,line width=1.1pt]\gR)-H} &
+\parbox[c]{38mm}{\raggedright 1 \(\to\) 2: \textbf{secondary}\\ \footnotesize any other aldehyde}\\[28pt]
+\chemfig{\textcolor{cTeal}{R'}-C(=[2]O)-\textcolor{cTeal}{R''}} &
+\raisebox{2pt}{$\xrightarrow[\text{2. }\mathrm{H_3O^+}]{\text{1. }\mathrm{RMgX}}$} &
+\chemfig{\textcolor{cTeal}{R'}-C(-[2]OH)(-[6,,,,draw=cCrim,line width=1.1pt]\gR)-\textcolor{cTeal}{R''}} &
+\parbox[c]{38mm}{\raggedright 2 \(\to\) 3: \textbf{tertiary}\\ \footnotesize ketone}
+\end{tabular}}

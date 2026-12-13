@@ -1,0 +1,37 @@
+% fig:hydro-halogenation-selectivity: product shares from monohalogenation of propane and of
+% 2-methylpropane (Examples ex:hydro-propane-halogenation, ex:hydro-isobutane-halogenation), with the
+% share expected from counting hydrogens alone (propane 6/8 = 75%, 2-methylpropane 9/10 = 90% primary).
+% Bars drawn to scale: 9 cm = 100%. Cached by \tikzfig.
+\begin{tikzpicture}[x=0.09cm,y=1cm]
+\def\bh{0.32}
+% rows: y / left label / primary % / other %
+\foreach \y/\lab/\p/\pl/\ql in {
+   0/{propane, $\mathrm{Cl^{\bullet}}$, 298 K}/44/44/56,
+  -0.8/{propane, $\mathrm{Br^{\bullet}}$, 400 K}/3.5/3.5/96.5,
+  -2.0/{2-methylpropane, $\mathrm{Cl^{\bullet}}$, 298 K}/64/64/36,
+  -2.8/{2-methylpropane, $\mathrm{Br^{\bullet}}$, 400 K}/0.6/0.6/99.4}{
+  \fill[cPrim!55] (0,\y-\bh) rectangle (\p,\y+\bh);
+  \fill[cAcc!55] (\p,\y-\bh) rectangle (100,\y+\bh);
+  \draw[cInk,thin line] (0,\y-\bh) rectangle (100,\y+\bh);
+  \node[anchor=east,font=\small] at (-1.5,\y) {\lab};
+}
+% percentages
+\node[font=\small,text=cPrim!60!black] at (22,0) {44\%};
+\node[font=\small,text=cAcc!60!black] at (60,0) {56\%};
+\node[font=\small,text=cPrim!60!black,anchor=west] at (4,-0.8) {3.5\%};
+\node[font=\small,text=cAcc!60!black] at (55,-0.8) {96.5\%};
+\node[font=\small,text=cPrim!60!black] at (32,-2.0) {64\%};
+\node[font=\small,text=cAcc!60!black] at (82,-2.0) {36\%};
+\node[font=\small,text=cPrim!60!black,anchor=west] at (1.5,-2.8) {0.6\%};
+\node[font=\small,text=cAcc!60!black] at (55,-2.8) {99.4\%};
+% statistical shares
+\draw[cCrim,thick,dash pattern=on 3pt off 2pt] (75,0.55)--(75,-1.2);
+\node[font=\footnotesize,text=cCrim,anchor=south] at (75,0.55) {counting H only: 75\%};
+\draw[cCrim,thick,dash pattern=on 3pt off 2pt] (90,-1.6)--(90,-3.25);
+\node[font=\footnotesize,text=cCrim,anchor=south] at (90,-1.6) {counting H only: 90\%};
+% legend
+\fill[cPrim!55,draw=cInk,thin line] (0,-3.75) rectangle (4,-3.5);
+\node[anchor=west,font=\small] at (5,-3.62) {product from a primary H};
+\fill[cAcc!55,draw=cInk,thin line] (54,-3.75) rectangle (58,-3.5);
+\node[anchor=west,font=\small] at (59,-3.62) {product from the 2$^\circ$ or 3$^\circ$ H};
+\end{tikzpicture}

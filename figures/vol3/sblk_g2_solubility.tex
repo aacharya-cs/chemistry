@@ -1,0 +1,29 @@
+% fig:sblk-g2-solubility: molar solubility (log scale) of the group 2 hydroxides and sulphates, Mg to Ba, near 298 K.
+% From K_sp where the chapter quotes one (Mg(OH)2 1.8e-11, Ca(OH)2 5.5e-6, CaSO4 9e-6, BaSO4 1.1e-10; SrSO4 3.4e-7),
+% otherwise measured solubility in g per 100 mL converted to mol/L: Sr(OH)2 1.77 -> 0.15, Ba(OH)2 3.89 -> 0.23, MgSO4 35.1 -> 2.9
+\begin{tikzpicture}
+\begin{axis}[bookplot, width=10.4cm, height=7.4cm,
+  ymode=log, ymin=3e-6, ymax=60, yminorticks=false, xmin=0.6, xmax=4.4,
+  xtick={1,2,3,4},
+  xticklabels={{Mg\\[-1pt]\footnotesize 65 pm},{Ca\\[-1pt]\footnotesize 99 pm},{Sr\\[-1pt]\footnotesize 113 pm},{Ba\\[-1pt]\footnotesize 135 pm}},
+  xticklabel style={align=center,font=\small},
+  ytick={1e-5,1e-4,1e-3,1e-2,1e-1,1,10},
+  yticklabels={$10^{-5}$,$10^{-4}$,$10^{-3}$,$10^{-2}$,$10^{-1}$,$1$,$10$},
+  ylabel={molar solubility / mol\,L$^{-1}$ (log scale)},
+  xlabel={group 2 cation and its radius}]
+% hydroxides: small anion
+\addplot[cTeal, curve, mark=*, mark size=2.2pt] coordinates {(1,1.65e-4)(2,1.11e-2)(3,0.15)(4,0.23)};
+% sulphates: large anion
+\addplot[cAcc, curve, mark=square*, mark size=2.2pt] coordinates {(1,2.9)(2,3.0e-3)(3,5.8e-4)(4,1.05e-5)};
+% point labels
+\node[font=\small,text=cTeal,anchor=north west] at (axis cs:1.03,1.65e-4) {\(\mathrm{Mg(OH)_2}\)};
+\node[font=\small,text=cTeal,anchor=south] at (axis cs:4,0.32) {\(\mathrm{Ba(OH)_2}\)};
+\node[font=\small,text=cAcc,anchor=south west] at (axis cs:1.05,2.9) {\(\mathrm{MgSO_4}\)};
+\node[font=\small,text=cAcc,anchor=east] at (axis cs:3.92,1.05e-5) {\(\mathrm{BaSO_4}\)};
+\node[font=\small,text=cAcc,anchor=north] at (axis cs:2,2.1e-3) {\(\mathrm{CaSO_4}\)};
+\node[font=\small,text=cTeal,anchor=west] at (axis cs:2.08,5.6e-3) {\(\mathrm{Ca(OH)_2}\)};
+% the two messages
+\node[font=\small,text=cTeal,align=left,anchor=west] at (axis cs:2.2,9) {hydroxides (small anion):\\sizes grow mismatched,\\solubility \emph{rises}};
+\node[font=\small,text=cAcc,align=left,anchor=west] at (axis cs:1.8,2.4e-5) {sulphates (large anion):\\sizes grow matched,\\solubility \emph{falls}};
+\end{axis}
+\end{tikzpicture}

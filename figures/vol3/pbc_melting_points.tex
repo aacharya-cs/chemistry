@@ -1,0 +1,40 @@
+% fig:pbc-melting-points: melting points of the group 13 and group 14 elements (data of tab:pbc-atomic), bars coloured by the bonding in the solid
+\begin{tikzpicture}[
+  net/.style={fill=cTeal!45,draw=cTeal,thin line},
+  met/.style={fill=cAmber!55,draw=cAcc!80!cInk,thin line},
+  sym/.style={font=\small\bfseries,anchor=south,inner sep=1.5pt},
+  val/.style={font=\footnotesize,anchor=south,inner sep=1pt,text=cSteel}]
+\def\ys{0.00125}
+% axes
+\draw[-{Stealth[length=2mm,width=1.5mm]},line width=0.7pt] (0,0) -- (13.4,0);
+\draw[-{Stealth[length=2mm,width=1.5mm]},line width=0.7pt] (0,0) -- (0,6.2);
+\foreach \t in {1000,2000,3000,4000}{
+  \draw[thin line] (0,\t*\ys) -- (-0.1,\t*\ys) node[left,font=\small] {\t};
+  \draw[hair line,cGrey!60] (0,\t*\ys) -- (13.2,\t*\ys);}
+\node[rotate=90,font=\small] at (-1.1,2.75) {melting point / K};
+% bars: period, x centre, group 13 (symbol, T, style), group 14 (symbol, T, style)
+\foreach \p/\x/\ea/\ta/\sa/\eb/\tb/\sb in {
+  2/1.4/B/2453/net/C/4373/net,
+  3/3.9/Al/933/met/Si/1693/net,
+  4/6.4/Ga/303/met/Ge/1218/net,
+  5/8.9/In/430/met/Sn/505/met,
+  6/11.4/Tl/576/met/Pb/600/met}{
+  \draw[\sa] (\x-0.85,0) rectangle (\x-0.05,\ta*\ys);
+  \draw[\sb] (\x+0.05,0) rectangle (\x+0.85,\tb*\ys);
+  \node[sym] at (\x-0.45,\ta*\ys) {\ea};
+  \node[sym] at (\x+0.45,\tb*\ys) {\eb};
+  \node[font=\small] at (\x,-0.35) {period \p};}
+% values inside the tall bars, above the short ones
+\foreach \x/\t in {0.95/2453,1.85/4373,4.35/1693,6.85/1218}{
+  \node[font=\footnotesize,text=cInk,rotate=90,anchor=east] at (\x,\t*\ys-0.08) {\t};}
+\foreach \x/\t in {3.45/933,5.95/303,8.45/430,9.35/505,10.95/576,11.85/600}{
+  \node[val] at (\x,\t*\ys+0.38) {\t};}
+% group key under the axis
+\node[font=\small,text=cSteel,align=center] at (6.4,-0.85) {left bar of each pair: group 13;\quad right bar: group 14};
+% legend
+\draw[net] (7.9,5.6) rectangle ++(0.45,0.3); \node[font=\small,anchor=west] at (8.4,5.75) {covalent network (giant molecule)};
+\draw[met] (7.9,5.2) rectangle ++(0.45,0.3); \node[font=\small,anchor=west] at (8.4,5.35) {metallic bonding};
+% gallium note
+\draw[-smallhead,thin line,cAcc] (5.6,2.2) -- (5.95,1.05);
+\node[font=\small,text=cAcc,align=center,anchor=south,fill=white,inner sep=1pt] at (5.6,2.2) {Ga: loosely packed\\\(\mathrm{Ga_2}\) pairs, melts\\at 303 K};
+\end{tikzpicture}

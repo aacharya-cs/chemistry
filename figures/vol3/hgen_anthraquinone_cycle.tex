@@ -1,0 +1,20 @@
+% fig:hgen-anthraquinone-cycle: the 2-ethylanthraquinol / 2-ethylanthraquinone cycle that makes
+% H2O2: air oxidises the quinol (O-H hydrogens and O2 give H2O2), H2/Pd reduces the quinone back;
+% net H2 + O2 -> H2O2.  Groups that change are crimson; O2 and H2O2 primary, H2 teal.
+% Drawn inline by \figinput (chemfig).  Kekule rings; ethyl on C2 (a beta carbon).
+\setchemfig{atom sep=1.9em}
+\begin{tikzpicture}[font=\small,
+  flow/.style={-bookhead,line width=1.1pt,cInk}]
+\node (ol) at (0,0) {\chemfig{*6(=(-\textcolor{cCrim}{OH})-*6(-=-(-C_2H_5)=-)=-(-\textcolor{cCrim}{OH})=*6(-=-=-)-)}};
+\node (one) at (8.6,0) {\chemfig{*6(-(=\textcolor{cCrim}{O})-*6(-=-(-C_2H_5)=-)=-(=\textcolor{cCrim}{O})-*6(-=-=-)=)}};
+\node[anchor=north,align=center] at (0,-1.75) {2-ethylanthraquinol};
+\node[anchor=north,align=center] at (8.6,-1.75) {2-ethylanthraquinone};
+% oxidation by air (top)
+\draw[flow] (2.4,1.35) to[bend left=22] node[pos=0.25,above left,align=center]
+  {$\textcolor{cPrim}{\mathrm{O_2}}$ (air)} (6.1,1.35);
+\draw[-bookhead,line width=0.9pt,cPrim] (4.9,1.8) -- (5.3,2.55) node[anchor=south west,text=cPrim,inner sep=1pt] {$\mathrm{H_2O_2}$, extracted with water};
+% reduction by hydrogen (bottom)
+\draw[flow] (6.1,-1.35) to[bend left=22] node[midway,below,align=center]
+  {$\textcolor{cTeal}{\mathrm{H_2}}$, Pd catalyst} (2.4,-1.35);
+\node[text=cSteel,align=center] at (4.25,0) {the carrier is\\recycled;\\net: $\mathrm{H_2 + O_2 \to H_2O_2}$};
+\end{tikzpicture}

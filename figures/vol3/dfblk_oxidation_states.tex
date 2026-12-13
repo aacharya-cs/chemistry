@@ -1,0 +1,44 @@
+% fig:dfblk-oxidation-states: oxidation states of the 3d elements (NCERT table), common states filled; the highest state rises to Mn (+7) with the group number, then falls; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot, width=11.5cm, height=7.2cm,
+  xmin=0.4, xmax=10.8, ymin=0, ymax=8.4,
+  xtick={1,...,10}, xticklabels={Sc,Ti,V,Cr,Mn,Fe,Co,Ni,Cu,Zn},
+  ytick={1,...,7}, yticklabels={$+1$,$+2$,$+3$,$+4$,$+5$,$+6$,$+7$},
+  ylabel={oxidation state},
+  ylabel style={at={(axis description cs:0.0,1.0)},anchor=south west,rotate=-90,xshift=-14pt},
+  ymajorgrids, grid style={cGrey!40, hair line}]
+% the group number: highest state up to Mn
+\addplot[cGrey, thin line, dash pattern=on 4pt off 2pt, domain=5:6.35, samples=2] {x+2};
+\node[cSteel, font=\footnotesize, anchor=west, align=left] at (axis cs:6.4,8.2) {group number continued:\\Fe would be $+8$};
+\node[cSteel, font=\footnotesize, anchor=south, rotate=36] at (axis cs:2.55,5.2) {highest state $=$ group number};
+% highest state reached
+\addplot[cCrim, line width=1.1pt] coordinates {(1,3)(2,4)(3,5)(4,6)(5,7)(6,6)(7,4)(8,4)(9,2)(10,2)};
+\node[cCrim, font=\footnotesize, anchor=west, align=left] at (axis cs:7.15,5.3) {highest state:\\rises to Mn, then falls};
+% all states (open)
+\addplot[only marks, mark=*, mark size=2.4pt, mark options={fill=white, draw=cPrim, line width=0.8pt}] coordinates {
+ (2,2)(2,3)
+ (3,2)(3,3)
+ (4,2)(4,4)(4,5)
+ (5,3)(5,5)(5,6)
+ (6,4)(6,6)
+ (7,4)
+ (8,3)(8,4)};
+% common states (filled)
+\addplot[only marks, mark=*, mark size=3.4pt, mark options={fill=cPrim, draw=cPrim}] coordinates {
+ (1,3)
+ (2,4)
+ (3,4)(3,5)
+ (4,3)(4,6)
+ (5,2)(5,4)(5,7)
+ (6,2)(6,3)
+ (7,2)(7,3)
+ (8,2)
+ (9,1)(9,2)
+ (10,2)};
+% legend
+\draw[cPrim, fill=cPrim] (axis cs:0.9,7.95) circle[radius=3.4pt];
+\node[font=\footnotesize, anchor=west] at (axis cs:1.05,7.95) {common state};
+\draw[cPrim, fill=white, line width=0.8pt] (axis cs:0.9,7.4) circle[radius=2.4pt];
+\node[font=\footnotesize, anchor=west] at (axis cs:1.05,7.4) {other state};
+\end{axis}
+\end{tikzpicture}

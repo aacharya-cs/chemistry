@@ -1,0 +1,30 @@
+% fig:echem-brine-competition: the competing couples at each electrode in the electrolysis of brine (pH 7 values), with the oxygen overpotential
+\begin{tikzpicture}[font=\footnotesize,y=1.15cm]
+% potential axis
+\draw[outline,-{Stealth[length=2mm,width=1.5mm]}] (0,-3.1)--(0,2.3) node[above]{$E\ /\ \mathrm{V}$};
+\foreach \v in {-3,-2,-1,0,1,2}{\draw[cInk,thin line] (-0.08,\v)--(0.08,\v); \node[left] at (-0.08,\v){$\v$};}
+\draw[guide] (0.1,0)--(5.4,0);
+% column headings
+\node[font=\small\bfseries,text=cPrim,align=center] at (2.2,3.1){cathode: reduction};
+\node[font=\small\bfseries,text=cCrim,align=center] at (5.75,3.1){anode: oxidation};
+\node[text=cSteel,align=center] at (2.2,2.75){the \emph{highest} couple wins};
+\node[text=cSteel,align=center] at (5.75,2.75){the \emph{lowest} couple wins};
+% ---- cathode candidates
+\draw[cGrey,line width=1.6pt] (1.00,-2.71)--(2.40,-2.71);
+\node[anchor=west,text=cSteel] at (2.50,-2.71){$\mathrm{Na^+ + e^- \to Na}$\quad $-2.71$};
+\draw[cFor,line width=2pt] (1.00,-0.41)--(2.40,-0.41);
+\node[anchor=west,text=cFor,align=left] at (2.50,-0.41){$\mathrm{2H_2O + 2e^- \to H_2 + 2OH^-}$\\$-0.41$ (pH 7): \textbf{happens}};
+\draw[-bookhead,cPrim,thick] (1.70,-2.55)--(1.70,-0.6);
+\node[anchor=east,text=cPrim,align=right] at (1.60,-1.6){easier to\\reduce};
+% ---- anode candidates
+\draw[cGrey,line width=1.6pt] (4.00,0.82)--(5.40,0.82);
+\node[anchor=west,text=cSteel] at (5.50,0.82){$\mathrm{2H_2O \to O_2 + 4H^+ + 4e^-}$\quad $+0.82$ (pH 7)};
+\draw[cFor,line width=2pt] (4.00,1.36)--(5.40,1.36);
+\node[anchor=west,text=cFor] at (5.50,1.36){$\mathrm{2Cl^- \to Cl_2 + 2e^-}$\quad $+1.36$: \textbf{happens}};
+\draw[cAcc,line width=1.2pt,dash pattern=on 3pt off 2pt] (4.00,1.9)--(5.40,1.9);
+\draw[-bookhead,cAcc,thick] (4.70,0.88)--(4.70,1.85);
+\node[anchor=east,text=cAcc,align=right] at (3.90,1.3){overpotential\\for $\mathrm{O_2}$};
+\node[anchor=west,text=cAcc] at (5.50,1.9){$\mathrm{O_2}$ in practice: now above $\mathrm{Cl_2}$};
+% overall
+\node[text=cInk,align=center] at (3.6,-3.55){brine gives $\mathrm{H_2}$ and $\mathrm{OH^-}$ at the cathode, $\mathrm{Cl_2}$ at the anode};
+\end{tikzpicture}

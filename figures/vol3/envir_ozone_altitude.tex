@@ -1,0 +1,20 @@
+% fig:envir-ozone-altitude: why ozone forms in a layer (schematic Chapman layer): O2 number density falls as exp(-z/7 km); hard UV (< 240 nm) is absorbed on the way down, I = exp(-tau), tau = 35.5 exp(-z/7) (so tau = 1 at 25 km); the rate of O2 photolysis, n I, peaks where tau = 1; cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[bookplot,width=9.4cm,height=8.2cm,xmin=0,xmax=1.08,ymin=0,ymax=50,
+  xlabel={amount, as a fraction of its largest value},ylabel={height/km},
+  xtick={0,0.5,1},ytick={0,10,20,30,40,50},
+  tick label style={font=\footnotesize},label style={font=\small},
+  samples=200]
+\fill[cAmber!22] (axis cs:0,15) rectangle (axis cs:1.08,35);
+\node[anchor=north east,font=\footnotesize,text=cAcc!85!cInk] at (axis cs:1.07,34.5) {ozone layer};
+% O2 number density
+\addplot[cPrim,domain=0:50] ({exp(-x/7)},{x});
+% hard UV intensity
+\addplot[cPlum,domain=0:50] ({exp(-35.5*exp(-x/7))},{x});
+% rate of O2 splitting, normalised
+\addplot[cCrim,line width=1.6pt,domain=0:50] ({exp(-x/7)*exp(-35.5*exp(-x/7))/(exp(-25/7)*exp(-1))},{x});
+\node[anchor=west,font=\footnotesize,text=cPrim,align=left] at (axis cs:0.78,6.5) {$\mathrm{O_2}$ molecules:\\plentiful low down};
+\node[anchor=west,font=\footnotesize,text=cPlum,align=left] at (axis cs:0.33,44) {ultraviolet below 240 nm:\\strong high up, used up\\on the way down};
+\node[anchor=north west,font=\footnotesize,text=cCrim,align=left] at (axis cs:0.355,15.3) {rate of $\mathrm{O_2}$ splitting,\\so of $\mathrm{O_3}$ formation:\\largest in between};
+\end{axis}
+\end{tikzpicture}
