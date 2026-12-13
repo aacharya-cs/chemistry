@@ -331,11 +331,11 @@ temperature; both opposite processes go on at equal rates; and one measurable qu
 melting point, solubility, concentration of dissolved gas) becomes constant and characterises it. It also needs
 \emph{both} phases to be present: once the last of the liquid has evaporated (part (c) of
 Example~\ref{ex:eqm-water-flask}) or the last crystal has dissolved, there is nothing to balance and the
-characteristic value no longer applies. Chemical equilibria, to which we now return, show the same signature.
+characteristic value no longer applies. Chemical equilibria, to which we now return, share every one of these features.
 
 \subsection{Characteristics of chemical equilibrium}\label{sec:eqm-characteristics-equilibrium}
 
-Chemical equilibria have the same signature, and each feature follows from the balance of rates:
+For a chemical equilibrium each feature can be traced to the balance of rates:
 
 \begin{itemize}
 \item
@@ -369,7 +369,7 @@ Chemical equilibria have the same signature, and each feature follows from the b
 \begin{figure}[htbp]
 \centering
 \tikzfig{eqm_same_equilibrium_either}
-\figcaption{fig:eqm-same-equilibrium-either}{The same equilibrium from either side, for \(\mathrm{A \rightleftharpoons B}\) with \(K=2\). Starting from pure A or from pure B, the concentrations level off at \([\mathrm{A}]=\tfrac13\) and \([\mathrm{B}]=\tfrac23\) of the total (dotted lines), so \([\mathrm{B}]/[\mathrm{A}] = 2 = K\) both times.}
+\figcaption{fig:eqm-same-equilibrium-either}{The same equilibrium from either side, for \(\mathrm{A \rightleftharpoons B}\) with a forward rate constant twice the reverse one. Starting from pure A or from pure B, the concentrations level off at \([\mathrm{A}]=\tfrac13\) and \([\mathrm{B}]=\tfrac23\) of the total (dotted lines), so \([\mathrm{B}]/[\mathrm{A}] = 2\) both times; this fixed ratio is the equilibrium constant \(K\) of Section~\ref{sec:eqm-law-mass-action}.}
 \end{figure}
 
 These features give a practical test. Constant properties alone are not enough, because a mixture that is not
@@ -676,7 +676,7 @@ it alone filled the vessel; here \(\mathrm{CO_2}\) is the only gas, so it is sim
 \(K_p\) and partial pressures are treated fully in Section~\ref{sec:eqm-relation}.)
 
 The same holds for a pure liquid, for the same reason. It also holds, very nearly, for the solvent water in a
-dilute aqueous solution: a litre of water contains \(1000/18.0 = 55.5\ \mathrm{mol}\) of it, and dissolving a
+dilute aqueous solution: a litre of water contains \(1000/18.02 = 55.5\ \mathrm{mol}\) of it, and dissolving a
 few hundredths of a mole of solute hardly changes that. Pure solids, pure liquids and the solvent are
 therefore left out of the equilibrium expression.
 
@@ -763,7 +763,7 @@ The range of \(K\) across real reactions is enormous. For the rusting of iron,
 \(\mathrm{4Fe + 3O_2 \rightleftharpoons 2Fe_2O_3}\), the standard Gibbs energy change gives \(K\) of order
 \(10^{260}\) at room temperature; for the combustion of petrol it is larger still. Such reactions are, for
 every practical purpose, irreversible, which is why a rusted car never un-rusts. At the other extreme, the
-solubility product of chalk (\(\mathrm{CaCO_3}\)) is only about \(3\times10^{-9}\), yet rainwater made
+solubility product of chalk (\(\mathrm{CaCO_3}\)) is only \(2.8\times10^{-9}\) (Table~\ref{tab:eqm-ksp-values}), yet rainwater made
 slightly acidic by dissolved \(\mathrm{CO_2}\) dissolves enough of it, over thousands of years, to carve
 limestone caves and, by reversing the process as the \(\mathrm{CO_2}\) escapes, to grow stalactites drop by
 drop.
@@ -1351,9 +1351,9 @@ The equations in this section use the natural logarithm, \(\ln\), which \chref{c
 (Method~\ref{tk:thermo-ln-sums}). One property is all we need here: \(\ln x\) is negative when \(x\) is less than 1, zero when \(x = 1\), and positive when \(x\) is
 greater than 1, and it grows steadily with \(x\) (for example \(\ln 0.01 = -4.6\), \(\ln 1 = 0\),
 \(\ln 100 = +4.6\)). Its inverse is \(e^x\) (the ``\(e^x\)'' key on a calculator), so \(\ln K = y\) means
-\(K = e^{y}\). What is new in this chapter is the ordinary logarithm to base ten, related to the natural one by
-\(\ln x = 2.303\log x\); it, and the rules for working with logarithms, are explained in full in
-Section~\ref{sec:eqm-ph-scale}, where pH needs them.
+\(K = e^{y}\). \chref{ch:thermo} also used the ordinary logarithm to base ten, but only through the conversion
+\(\ln x = 2.303\log x\); the base-ten logarithm itself, and the rules for working with logarithms, are explained
+in full in Section~\ref{sec:eqm-ph-scale}, where pH needs them.
 
 \subsubsection{From \texorpdfstring{$\Delta G$}{Delta G} to \texorpdfstring{$K$}{K}}\label{sec:eqm-dg-to-k}
 
@@ -1375,8 +1375,9 @@ terms for products and subtracting them for reactants, with each multiplied by i
 logarithms into \(RT\ln Q\). For solutes the same form holds with concentrations in \(\mathrm{mol\,L^{-1}}\)
 in place of pressures in bar; that is stated without proof, because it needs the theory of solutions.
 
-The equation behaves sensibly. When \(Q\) is small (little product), \(\ln Q\) is large and negative, so
-\(\Delta G < 0\) and the reaction goes forward. When \(Q\) is large, \(\Delta G > 0\) and it goes in reverse.
+The equation behaves sensibly. When \(Q\) is very small (almost no product), \(\ln Q\) is large and negative,
+so \(\Delta G < 0\) whatever the sign of \(\Delta G^\circ\), and the reaction goes forward. When \(Q\) is very
+large, \(\Delta G > 0\) and it goes in reverse.
 Equilibrium is the composition at which neither direction lowers the Gibbs energy, \(\Delta G = 0\), and
 there \(Q = K\). Putting \(\Delta G = 0\) and \(Q = K\) into the equation:
 \[
@@ -1412,8 +1413,8 @@ absent.
 \subsubsection{Why the minimum is part-way}\label{sec:eqm-why-partway}
 
 Why does a reaction stop part-way, and not at pure products? Because mixing lowers Gibbs energy. Even if pure
-products lie lower than pure reactants, a mixture of the two lies lower still, since mixing increases the
-entropy (a drop of ink spreads through water for the same reason). The Gibbs energy of the reacting mixture
+products lie lower than pure reactants, products with a little reactant mixed in lie lower still, since mixing
+increases the entropy (a drop of ink spreads through water for the same reason). The Gibbs energy of the reacting mixture
 therefore follows a curve with a minimum between the two ends (Figure~\ref{fig:eqm-gibbs-extent}); the
 reaction runs downhill from either side and stops at the bottom, like a ball rolling into the lowest point of a
 valley.
@@ -1835,7 +1836,7 @@ react with active metals such as zinc to give hydrogen, and react with carbonate
 Bases feel soapy, turn red litmus blue, and neutralise acids to give a salt and water. The pH
 scale appears as a range of colours on universal indicator paper, running from 0 (strongly acidic) through 7
 (neutral) to 14 (strongly basic). What such a list does not explain is \emph{why}. Why is
-\(0.1\ \mathrm{M}\) hydrochloric acid far more acidic than \(0.1\ \mathrm{M}\) ethanoic acid (the acid of vinegar), although both
+\(0.1\ \mathrm{M}\) hydrochloric acid far more acidic than \(0.1\ \mathrm{M}\) ethanoic (acetic) acid, the acid of vinegar, although both
 contain the same number of acid molecules per litre? Why is ammonia, which contains no OH group at all, a
 base? What does the number on the pH scale actually measure, and why does it run from 0 to 14? The answers
 all come from the equilibrium ideas of the first half of this chapter. Before calculating anything we need
@@ -1857,7 +1858,7 @@ Faraday classified dissolved substances in exactly this way. Sugar in water does
 as neutral molecules, a \textbf{non-electrolyte}\index{non-electrolyte}. Sodium chloride does, because its solution contains mobile
 \(\mathrm{Na^+}\) and \(\mathrm{Cl^-}\) ions; it is an \textbf{electrolyte}\index{electrolyte}. Among electrolytes there is a
 further difference. At the same concentration, a solution of hydrochloric acid makes the bulb glow brightly,
-while one of acetic (ethanoic) acid, the acid of vinegar, makes it glow only dimly. Both solutions contain
+while one of ethanoic acid makes it glow only dimly. Both solutions contain
 the same number of acid molecules per litre, so the difference must be in how many of those molecules have
 broken into ions. HCl is ionised almost completely, a \textbf{strong electrolyte}\index{electrolyte!strong}\index{strong electrolyte}; ethanoic acid is only
 slightly ionised (about 1 molecule in 76 at \(0.1\ \mathrm{M}\), as Example~\ref{ex:eqm-weak-acid} will
@@ -2122,7 +2123,7 @@ reaches an equilibrium, and the law of mass action gives its constant:
 K = \frac{[\mathrm{H_3O^+}][\mathrm{OH^-}]}{[\mathrm{H_2O}]^2} .
 \]
 Now look at the denominator. A litre of water has a mass of about \(1000\ \mathrm{g}\) and the molar mass of
-water is \(18.0\ \mathrm{g\,mol^{-1}}\), so a litre contains \(1000/18.0 = 55.5\ \mathrm{mol}\):
+water is \(18.02\ \mathrm{g\,mol^{-1}}\), so a litre contains \(1000/18.02 = 55.5\ \mathrm{mol}\):
 \([\mathrm{H_2O}] = 55.5\ \mathrm{mol\,L^{-1}}\). The ionisation uses up only about \(10^{-7}\ \mathrm{mol}\)
 of this per litre, far too little to change \(55.5\) measurably. So \([\mathrm{H_2O}]^2\) is a constant, and
 by the rule of Section~\ref{sec:eqm-heterogeneous-equilibria-pure} for the solvent we multiply both sides by
@@ -2136,7 +2137,7 @@ K_w = [\mathrm{H^+}][\mathrm{OH^-}] = 1.0\times10^{-14}\quad\text{at } 298\ \mat
 
 \end{keybox}
 
-\inwords{In any water-based solution at room temperature, multiply the concentration of hydrogen ions by the
+\inwords{In any water-based solution at room temperature, multiplying the concentration of hydrogen ions by the
 concentration of hydroxide ions always gives \(10^{-14}\). If one goes up, the other must come down.}
 
 In pure water every \(\mathrm{H^+}\) is made together with one \(\mathrm{OH^-}\), so the two concentrations
@@ -2506,8 +2507,8 @@ for any acid and its own conjugate base.\index{KaKb = Kw@$K_aK_b = K_\mathrm{w}$
 
 \end{keybox}
 
-\inwords{An acid and its conjugate base share a fixed total ``strength'' of \(10^{-14}\): if the acid is
-strong, its conjugate base must be weak, and the other way round.}
+\inwords{The strength constants of an acid and its conjugate base always multiply to the same number,
+\(10^{-14}\): if the acid is strong, its conjugate base must be weak, and the other way round.}
 
 The p form follows by taking \(-\log\) of both sides and using the product rule, exactly as for
 \(\mathrm{pH} + \mathrm{pOH}\). This is the seesaw of strength in numbers: the larger \(K_a\), the smaller
@@ -2732,7 +2733,8 @@ and opposite charges attract: the \(\mathrm{HS^-}\) ion holds its remaining prot
 proton more strongly still.
 
 The practical consequence is a great simplification. The first step supplies almost all the
-\(\mathrm{H^+}\); the second, with a constant a million times smaller, adds a negligible amount. So for the pH
+\(\mathrm{H^+}\); the second, with a constant ten thousand or more times smaller (nearly a million times for
+\(\mathrm{H_2S}\)), adds a negligible amount. So for the pH
 a polyprotic acid can be treated as a monoprotic weak acid with \(K_{a1}\), exactly as in
 Section~\ref{sec:eqm-weak-acid-approximation}.
 
@@ -2746,7 +2748,7 @@ Find \([\mathrm{H^+}]\), the pH and \([\mathrm{S^{2-}}]\) in \(0.10\ \mathrm{M}\
 pH \(= 4.02\). Check: \(\alpha = 9.5\times10^{-5}/0.10 = 0.095\%\), so the approximation is excellent, and
 \([\mathrm{HS^-}] = [\mathrm{H^+}] = 9.5\times10^{-5}\ \mathrm{M}\).
 
-\emph{Second step}: \(K_{a2} = [\mathrm{H^+}][\mathrm{S^{2-}}]/[\mathrm{HS^-}]\). Because \(K_{a2}\) is a
+\emph{Second step}: \(K_{a2} = [\mathrm{H^+}][\mathrm{S^{2-}}]/[\mathrm{HS^-}]\). Because \(K_{a2}\) is nearly a
 million times smaller than \(K_{a1}\), this step changes \([\mathrm{H^+}]\) and \([\mathrm{HS^-}]\)
 negligibly, so they stay equal and cancel when we solve for \([\mathrm{S^{2-}}]\):
 \[
@@ -3034,7 +3036,7 @@ x^2 = 5.65\times10^{-10}\times0.10 = 5.65\times10^{-11}, \qquad x = 7.5\times10^
 \]
 \emph{Check.} The degree of hydrolysis is \(h = x/0.10 = 7.5\times10^{-5}\), about \(0.0075\%\), so dropping \(x\)
 was fully justified. The pH is below 7 (acidic), as the table predicted, but only mildly so. The formula gives
-the same answer: \(\mathrm{pH} = 7 - \tfrac12(4.75 + \log 0.10) = 7 - \tfrac12(3.75) = 5.12\).
+the same answer: \(\mathrm{pH} = 7 - \tfrac12(4.75 + \log 0.10) = 7 - \tfrac12(3.75) = 5.12\) (with p\(K_b = 4.752\) unrounded).
 \end{exbox}
 
 \begin{exbox}{pH of salt solutions}\label{ex:eqm-salt-ph}
@@ -3491,8 +3493,8 @@ Read the equation backwards: the pH of the solution decides the ratio of the two
 (pH well below p\(K_\mathrm{In}\)) the log term must be large and negative, so HIn dominates; in base, \(\mathrm{In^-}\)
 dominates.
 
-\inwords{An indicator is a tiny buffer-sized probe: it simply reports, as a colour, the ratio
-\([\mathrm{In^-}]/[\mathrm{HIn}]\) that the solution's pH forces on it.}
+\inwords{An indicator is a weak acid present in so small an amount that it cannot change the pH; it simply
+reports, as a colour, the ratio \([\mathrm{In^-}]/[\mathrm{HIn}]\) that the solution's pH forces on it.}
 
 Why does the colour change over a \emph{range}, not at one pH? Because the eye is not a precise instrument. It
 sees the colour of the acid form when that form outnumbers the base form by about ten to one, and the colour of
@@ -3736,7 +3738,7 @@ E / M & \(s\) & \(0.010+s\) \\ \bottomrule
 common ion makes it smaller still, so \(0.010 + s \approx 0.010\). Then \(s(0.010) = 1.8\times10^{-10}\) and
 \(s = 1.8\times10^{-8}\ \mathrm{M}\).
 
-\emph{Check.} \(s\) is less than a millionth of \(0.010\), so the approximation is clearly justified. The
+\emph{Check.} \(s\) is about two millionths of \(0.010\), so the approximation is clearly justified. The
 solubility is about 750 times less than in pure water.
 \end{exbox}
 
@@ -3896,7 +3898,7 @@ buffer (weak acid plus conjugate base, or weak base plus conjugate acid) obeys \
 \item \textbf{Titrations and indicators:} in a weak acid--strong base titration \(\mathrm{pH} = \mathrm{p}K_a\)
 at half-equivalence and the equivalence point is basic (acidic for a weak base with a strong acid). An
 indicator HIn changes colour over about \(\mathrm{p}K_\mathrm{In} \pm 1\) and must change inside the steep jump:
-phenolphthalein for a weak acid, methyl orange for a weak base, almost any for strong with strong.
+phenolphthalein for a weak acid, methyl orange or methyl red for a weak base, almost any for strong with strong.
 \item \textbf{Solubility:} \(K_\mathrm{sp} = (xs)^x(ys)^y\) for \(\mathrm{A_xB_y}\); compare \(s\), not
 \(K_\mathrm{sp}\), across formula types. A common ion lowers solubility; a precipitate forms when
 \(Q_\mathrm{sp} > K_\mathrm{sp}\), and the salt needing the least precipitating ion comes out first.
@@ -4484,7 +4486,7 @@ base are equally weak.
 \(K_\mathrm{sp} = (3s)^3(4s)^4 = 27\times256\,s^7 = 6912\,s^7\).
 
 \prob{JEE Main}\label{prob:eqm-25-3} Find the pH of a solution of \(\mathrm{NH_4CN}\), given p\(K_a\)(HCN)
-\(= 9.3\) and p\(K_b(\mathrm{NH_3}) = 4.7\). \sol \(\mathrm{pH} = 7 + \tfrac12(9.3-4.7) = 9.3\): basic, since
+\(= 9.31\) and p\(K_b(\mathrm{NH_3}) = 4.75\). \sol \(\mathrm{pH} = 7 + \tfrac12(9.31-4.75) = 9.28\): basic, since
 HCN is a far weaker acid than ammonia is a base, so cyanide hydrolyses more than ammonium.
 
 \end{archetype}
@@ -4632,5 +4634,5 @@ K_\mathrm{sp}/[\mathrm{OH^-}]^2 = 2.49\times10^{-14}/10^{-4} = 2.5\times10^{-10}
 \end{enumerate}
 
 \noindent\emph{End of the equilibrium material. Together, \chsref{ch:thermo}{ch:equilibrium} form the
-  physical-chemistry core of Class 11: thermodynamics decides how far a reaction is driven, and equilibrium
+  physical-chemistry core of this volume: thermodynamics decides how far a reaction is driven, and equilibrium
   describes the balance point it settles into, joined by the single bridge \(\Delta G^\circ = -RT\ln K\).}
