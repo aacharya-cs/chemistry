@@ -157,7 +157,12 @@ A box title is never empty. Don't nest boxes. Never put a `figure` float inside 
   (Friedel--Crafts, Born--Haber, Hell--Volhard--Zelinsky).
 - **British spelling**: sulphur, sulphuric, aluminium, colour, vapour, centre, analyse, ionise,
   polarise, -isation, haemoglobin, oestrogen; `towards`. No "i.e."/"e.g." (write "that is," / "for
-  example"). Tone: clear, direct, warm, for a capable 16–18-year-old; no padding.
+  example"). Tone: clear, direct, for a capable 16–18-year-old; no padding.
+- **Objective voice** (owner's decision, 2026-12-13): no second person anywhere in the book (no "you", "your";
+  write impersonally or in the passive: "the table shows", "can be seen", "how can X be distinguished from Y?"),
+  and no references to earlier school years (no "Class 9", "Class 10"; say "familiar", "elementary" or just state
+  the fact). "We" for the book's own argument is allowed. Class 11/12 appear only as facts about syllabi and NCERT
+  textbooks. Wedges point "towards the viewer". stylecheck flags violations.
 - **Maths and formulae.** Inline `\(...\)` or `$...$` (both appear; don't churn). Formulae upright:
   `\(\mathrm{CH_3COOH}\)`, bonds inside `\mathrm` as `{-}`, `{=}`, `{\equiv}`. Reaction arrows with
   conditions `\(\mathrm{A \xrightarrow{reagent} B}\)`. Equilibrium `\rightleftharpoons`; resonance
@@ -309,11 +314,11 @@ Volume III (ch01–05) and inorganic chemistry Volume IV. They are now Volume I 
 older commit messages and the review logs written before that date use the old numbers (the logs themselves were
 renamed: `reviews/vol1-ch09..13.md`, `reviews/vol3-chNN.md`).
 
-See the git log and `reviews/`. 2026-12-07 to 2026-12-09: every chapter's main text had a **Class-10-ready
-enrichment** (why-first openings from Class 9-10, `\inwords` glosses, small-step derivations, "Maths toolkit"
+See the git log and `reviews/`. 2026-12-07 to 2026-12-09: every chapter's main text had a **foundations-first
+enrichment** (why-first openings from familiar elementary facts, `\inwords` glosses, small-step derivations, "Maths toolkit"
 method boxes, worked examples laid out as know/want/plan/solve/check, misconceptions, limits, and a
 `remarkbox{Review questions}` with an `enumerate` at the end of every section); the book is about 1030
-pages, 0 errors, every chapter PASS. Keep that manner in new text, and cross-reference an existing toolkit
+pages, 0 errors, every chapter PASS. Keep that manner in new text (in the objective voice above), and cross-reference an existing toolkit
 (grep "Maths toolkit") rather than writing a second one. All 21 chapters of the original two volumes had the full review pass and the book-wide
 consistency pass (`reviews/book-consistency.md`), 2026-12-06: 596 pages, 0 errors, 0 undefined
 references, every chapter PASS. Pilot upgrades (2026-12-06, under the earlier, lighter brief): Vol I

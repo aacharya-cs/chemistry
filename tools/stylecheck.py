@@ -33,6 +33,8 @@ CHECKS = [
     ('2-word locant', re.compile(r'\b\d-(butanol|propanol|pentanol|butene|pentene|hexanol)\b')),
     ('leftover TODO', re.compile(r'TODO\(upgrade\)')),
     ('toward', re.compile(r'\btoward\b')),
+    ('second person (objective voice)', re.compile(r"\b[Yy]ou(r|rs|rself|rselves|'[a-z]+)?\b")),
+    ('earlier school year', re.compile(r'\bClass(es)?[~ ]?(9|10)\b')),
     ('American spelling', re.compile(
         # "meter" (an instrument) and "gray" (the SI unit) are correct British usage
         r'(?<![\\{])\b(color|colors|colored|center|centers|centered|liter|liters|'
