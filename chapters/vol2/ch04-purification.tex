@@ -25,14 +25,16 @@ for a mixture we have never met.
 The first part purifies. Every method in it is a piece of physical chemistry from Volume~I put to work:
 crystallisation uses the solid--solution equilibrium and solubility of \chref{ch:equilibrium}; sublimation
 and the four kinds of distillation use vapour pressure and boiling from \chref{ch:gases}, together with
-Dalton's law of partial pressures from the same chapter and Raoult's law from \chref{ch:solutions};
-differential extraction is an equilibrium constant (the distribution coefficient) of \chref{ch:equilibrium};
+Dalton's law of partial pressures from the same chapter and Raoult's law from \chref{ch:solutions}, where steam
+distillation's theory (immiscible liquids) is also worked out;
+differential extraction is an equilibrium constant (the distribution law, with its repeated-extraction formula) of
+\chref{ch:equilibrium};
 and chromatography rests on the polarity and hydrogen bonding of \chref{ch:bonding} and \chref{ch:electronic}.
 The second part asks which elements a pure compound contains, by Lassaigne's sodium fusion and the colour
 tests that follow it; the precipitation reactions there are judged by the solubility products of
 \chref{ch:equilibrium}, and the fusion itself is a redox reaction of \chref{ch:redox}. The third part
 measures how much of each element is present (Liebig, Dumas, Kjeldahl, Carius), which is the stoichiometry,
-gas-law corrections and back-titration of \chref{ch:basic}, \chref{ch:gases} and \chref{ch:redox}, and it
+gas-law corrections and back-titration of \chref{ch:basic} and \chref{ch:gases}, and it
 ends where \chref{ch:basic} left off: from percentages to the empirical and molecular formula, and from the
 formula to the degree of unsaturation of \chref{ch:orgfound}. Later chapters use all of it. Fractional
 distillation separates crude oil in \chref{ch:hydrocarbons}; steam distillation separates \emph{o}- and
@@ -84,7 +86,7 @@ impurity is still being removed; when it stops changing, the sample is as pure a
 
 The melting-point criterion has a simple physical reason. An impurity dissolved in the liquid melt lowers the
 tendency of molecules to leave the liquid and rejoin the crystal (the same effect that makes salty water
-freeze below 273 K), so the solid and liquid are in equilibrium at a lower temperature; and as the
+freeze below 273 K, the depression of freezing point of \chref{ch:solutions}, Section~\ref{sec:soln-fp-depression}), so the solid and liquid are in equilibrium at a lower temperature; and as the
 first crystals melt, the remaining liquid becomes richer in impurity, so melting continues over a range
 instead of at one temperature. This gives the \textbf{mixed melting point}\index{mixed melting point} test: if an unknown is mixed with
 an authentic sample of the compound it is suspected to be and the mixture still melts sharply at the same
@@ -125,7 +127,8 @@ that uses the rarest property, a solid that turns straight into vapour.
 
 \subsection{Sublimation}\label{sec:purif-sublimation}
 
-Every solid has a vapour pressure, just as every liquid has (\chref{ch:gases}): molecules at the surface of
+Every solid has a vapour pressure, just as every liquid has (\chref{ch:gases}; the solid\(\rightleftharpoons\)vapour
+equilibrium of \chref{ch:equilibrium}, Section~\ref{sec:eqm-physical-equilibrium}): molecules at the surface of
 the crystal escape into the gas, and the vapour pressure is the pressure at which escape and return balance.
 For most organic solids this vapour pressure is tiny below the melting point. A few compounds, held in the
 crystal only by weak forces between compact, non-polar molecules, have an unusually high vapour pressure
@@ -174,9 +177,10 @@ filtering, and letting the solution cool. The question is why the crystals come 
 starting solid, and why it matters how much water is used. Both answers lie in solubility.
 
 Crystallisation\index{crystallisation} is the most common method for purifying solids. It rests on the solid--solution equilibrium
-of \chref{ch:equilibrium}: a solution in contact with undissolved solid is \emph{saturated}\index{saturated solution}, and the
+of \chref{ch:equilibrium} (Section~\ref{sec:eqm-physical-equilibrium}): a solution in contact with undissolved solid is \emph{saturated}\index{saturated solution}, and the
 concentration at saturation (the solubility)\index{solubility} depends on temperature. For most organic solids it rises
-steeply with temperature, because dissolving is endothermic (Le Chatelier's principle) and favoured by the
+steeply with temperature, because dissolving is endothermic (Le Chatelier's principle, \chref{ch:equilibrium},
+Section~\ref{sec:eqm-changing-temperature}) and favoured by the
 entropy of mixing.
 
 \inwords{A saturated solution is a dynamic equilibrium: molecules leave the crystal and rejoin it at equal
@@ -370,7 +374,8 @@ vapour and falling liquid meet and come to equilibrium again and again. Each tim
 richer in benzene than the liquid on it, by Raoult's law, exactly as in Example~\ref{ex:purif-raoult-vapour}.
 The column is a stack of small distillations that run themselves, heated by the vapour coming up from below.
 
-The boiling point--composition diagram of Figure~\ref{fig:purif-boiling-point-composition} shows why this
+The boiling point--composition diagram of Figure~\ref{fig:purif-boiling-point-composition} (built in
+\chref{ch:solutions}, Sections~\ref{sec:soln-raoult-volatile} and~\ref{sec:soln-azeotropes}) shows why this
 works. A liquid of composition \(x_\mathrm{B} = 0.50\) boils at 365.3 K (the liquid curve) and
 gives vapour of composition \(0.71\) (read across to the vapour curve). Condensed and reboiled, that liquid
 boils at 359.6 K and gives vapour of composition \(0.86\); a third step gives \(0.94\). Each step is
@@ -437,7 +442,7 @@ be lowered, and the definition of boiling shows how.
 
 Some liquids decompose at or below their normal boiling point. Since a liquid boils when its vapour pressure
 equals the \emph{external} pressure, reducing the pressure above it with a water pump or vacuum pump lowers
-the temperature at which it boils. Water, for example, boils at 323 K under 92 mmHg (its vapour
+the temperature at which it boils (the vapour-pressure curve of \chref{ch:gases}, Section~\ref{sec:gas-evaporation}). Water, for example, boils at 323 K under 92 mmHg (its vapour
 pressure at that temperature). In \textbf{distillation under reduced pressure}\index{distillation!under reduced pressure} (vacuum distillation\index{vacuum distillation}) the
 apparatus of Figure~\ref{fig:purif-simple-distillation-thermometer} is made airtight and connected to a pump
 through the receiver, and the liquid distils far below its normal boiling point. Glycerol\index{glycerol} (normal b.p.\
@@ -481,19 +486,18 @@ This looks impossible at first sight: how can aniline, which boils at 457 K, com
 temperature below the boiling point of water? The answer is that a mixture of two liquids that do not mix
 behaves quite differently from a solution.
 
-The reason is a different consequence of vapour pressure from the one in Raoult's law. Two liquids that
-\emph{do not mix} do not dilute each other: each surface is pure, so each liquid exerts its full vapour
-pressure, independently of how much of the other is present. By Dalton's law the total vapour pressure is
-the sum, and the mixture boils when that sum reaches the external pressure:
+The theory is that of immiscible liquids, worked out in \chref{ch:solutions}
+(Section~\ref{sec:soln-immiscible-steam}). Two liquids that do not mix do not dilute each other: each surface is pure,
+so each exerts its \emph{full} vapour pressure, and by Dalton's law the total is their sum, larger than either. The
+mixture therefore boils when the sum reaches the external pressure, below the boiling point of either liquid, and
+the amounts in the vapour (and so in the distillate) are in the ratio of the vapour pressures:
 
-\begin{keybox}{Steam distillation}
+\begin{keybox}{Steam distillation (recap)}
 \[
 p_\mathrm{water}^\circ + p_\mathrm{compound}^\circ = p_\mathrm{atm}
 \quad\Rightarrow\quad\text{the mixture boils below 373 K}
 \]
 \[
-\frac{n_\mathrm{compound}}{n_\mathrm{water}} = \frac{p_\mathrm{compound}^\circ}{p_\mathrm{water}^\circ},
-\qquad
 \frac{m_\mathrm{compound}}{m_\mathrm{water}} = \frac{p_\mathrm{compound}^\circ\,M_\mathrm{compound}}{p_\mathrm{water}^\circ\,M_\mathrm{water}}
 \]
 \end{keybox}
@@ -502,28 +506,14 @@ p_\mathrm{water}^\circ + p_\mathrm{compound}^\circ = p_\mathrm{atm}
 they reach atmospheric pressure before water alone could, so the mixture boils below 373 K, and both
 come over in the vapour.}
 
-Compare this with Raoult's law. In a solution, each liquid occupies only part of the surface, so each partial
-pressure is \emph{reduced} by its mole fraction, and the total lies between the two \(p^\circ\) values. In an
-immiscible pair, each liquid has a surface of its own somewhere in the flask (the steam bubbling through keeps
-both well stirred), so nothing is reduced, and the total is \emph{larger} than either \(p^\circ\). That is why
-the mixture boils below the boiling point of either liquid.
-
-\begin{derivbox}{The composition of a steam distillate}
-In the vapour, the mole fraction of each gas equals its partial pressure divided by the total
-(\(y = p/p_\mathrm{total}\), Dalton's law). So the ratio of the amounts of compound and water in the vapour,
-and therefore in the distillate it condenses to, is the ratio of their partial pressures:
-\(n_\mathrm{c}/n_\mathrm{w} = p_\mathrm{c}^\circ/p_\mathrm{w}^\circ\). Writing each amount as mass over
-molar mass, \(n = m/M\), gives
-\(m_\mathrm{c}/m_\mathrm{w} = (p_\mathrm{c}^\circ M_\mathrm{c})/(p_\mathrm{w}^\circ M_\mathrm{w})\).
-A compound of low vapour pressure still distils in useful amounts if its molar mass is large, because each
-mole of it carries several times the mass of a mole of water (18 g).
-\end{derivbox}
-
-\begin{figure}[htbp]
-\centering
-\tikzfig{purif_steam_vapour_pressure}
-\figcaption{fig:purif-steam-vapour-pressure}{Why aniline steam-distils below 373 K. Aniline and water do not mix, so each exerts its own vapour pressure and the total is their sum (dashed). The sum reaches atmospheric pressure at 371.6 K, below the boiling point of water and 86 K below that of aniline. Curves calculated from the Antoine equation.}
-\end{figure}
+For aniline (Example~\ref{ex:soln-steam-aniline} and Figure~\ref{fig:soln-steam-vapour-pressure} of
+\chref{ch:solutions}) the vapour pressures at 371.6 K are 718 mmHg (water) and 42 mmHg (aniline), which add to
+760 mmHg: the mixture boils at 371.6 K, 86 K below aniline's own boiling point and well below the temperature at
+which aniline darkens and decomposes. The mass ratio is \((42\times93)/(718\times18) = 0.30\): about 0.30 g of
+aniline distils with each gram of water, so the distillate is about 23\% aniline by mass although aniline supplies
+only 5.5\% of the vapour pressure, because each of its molecules is about five times as heavy as a water molecule.
+This is the practical point: a compound of low vapour pressure still distils in useful amounts if its molar mass
+is large.
 
 \begin{figure}[htbp]
 \centering
@@ -531,34 +521,9 @@ mole of it carries several times the mass of a mole of water (18 g).
 \figcaption{fig:purif-steam-distillation-apparatus}{Steam distillation. Steam from the generator (its safety tube relieves any excess pressure) is led to the bottom of the flask so that it bubbles through the whole mixture. The compound and water distil together, condense, and separate into two layers in the receiver; the layers are then parted in a separating funnel.}
 \end{figure}
 
-\begin{exbox}{Steam distillation of aniline}\label{ex:purif-steam-aniline}
-\textbf{Aniline (b.p.\ 457 K, \(M = 93\ \mathrm{g\,mol^{-1}}\)) is immiscible with water. At
-371.6 K the vapour pressure of water is 718 mmHg and that of aniline 42 mmHg. Show that the mixture
-boils at this temperature under 760 mmHg, and find the mass of aniline that distils with each gram of water.}
-
-\textbf{What we know.} \(p^\circ_\mathrm{water} = 718\) mmHg, \(p^\circ_\mathrm{aniline} = 42\) mmHg at
-371.6 K; \(M = 93\) and \(18\ \mathrm{g\,mol^{-1}}\); the liquids are immiscible.
-
-\textbf{What we want.} Whether the total reaches 760 mmHg, and \(m_\mathrm{aniline}/m_\mathrm{water}\).
-
-\textbf{Plan.} Add the full vapour pressures (no mole fractions, because the liquids do not mix); then use the
-mass ratio of the keybox.
-
-\textbf{Solve.} \(718 + 42 = 760\) mmHg, which is atmospheric pressure, so the mixture boils at 371.6 K
-(Figure~\ref{fig:purif-steam-vapour-pressure}), far below the temperature at which aniline begins to darken
-and decompose. The mass ratio is
-\(m_\mathrm{aniline}/m_\mathrm{water} = (42 \times 93)/(718 \times 18) = 0.30\): about 0.30 g of aniline
-distils with each gram of water, so the distillate is about 23\% aniline by mass, even though aniline supplies
-only 6\% of the vapour pressure.
-
-\textbf{Check.} The mass fraction is \(0.30/(1 + 0.30) = 0.23\). Aniline is 1 molecule in about 18
-(\(42/760 = 0.055\)), but each of its molecules is five times as heavy as a water molecule (\(93/18 = 5.2\)),
-which is what lifts its share of the mass to nearly a quarter.
-\end{exbox}
-
 \begin{exbox}{How much steam is needed?}\label{ex:purif-steam-amount}
-\textbf{Using the data of Example~\ref{ex:purif-steam-aniline}, what mass of water must distil over to carry
-10 g of aniline into the receiver?}
+\textbf{Using the aniline--water data above (\chref{ch:solutions}, Example~\ref{ex:soln-steam-aniline}), what mass of
+water must distil over to carry 10 g of aniline into the receiver?}
 
 \textbf{What we know.} 0.302 g of aniline distils per gram of water (keeping one more figure than before).
 
@@ -579,7 +544,7 @@ vapour pressure there is usually small (aniline: 45 mmHg). What matters is that 
 and that its molar mass is large, so even a small mole fraction in the vapour carries a large mass.
 \end{misconception}
 
-The limits follow from the derivation. The compound must not dissolve in water (if it did, Raoult's law would
+The limits follow from the theory. The compound must not dissolve in water (if it did, Raoult's law would
 reduce its partial pressure), must not react with hot water, and must have at least a few mmHg of vapour
 pressure near 373 K; a solid with negligible vapour pressure, such as a sugar, does not steam-distil at
 all. This is why \emph{o}-nitrophenol steam-distils and \emph{p}-nitrophenol does not: the \emph{ortho} isomer
@@ -617,77 +582,29 @@ creates a huge area of contact between the layers, so that molecules can cross q
 \figcaption{fig:purif-separating-funnel-denser}{Separating funnels. The denser liquid is always the lower layer: (a) diethyl ether ($0.71\ \mathrm{g\,mL^{-1}}$) floats on water, but (b) dichloromethane ($1.33\ \mathrm{g\,mL^{-1}}$) sinks below it. The lower layer is run out through the stopcock; the upper layer is poured out of the top.}
 \end{figure}
 
-The compound shared between the layers is a physical equilibrium,
-\(\mathrm{A(aq)} \rightleftharpoons \mathrm{A(org)}\), of exactly the kind treated in \chref{ch:equilibrium}:
-molecules cross the boundary in both directions until the rates balance. At equilibrium the ratio of
-concentrations is a constant at a given temperature, whatever the amounts.
+The compound shared between the layers is a physical equilibrium, \(\mathrm{A(aq)} \rightleftharpoons \mathrm{A(org)}\),
+governed by the \textbf{distribution (partition) law}\index{distribution law} of \chref{ch:equilibrium}
+(Section~\ref{sec:eqm-distribution-law}): at a given temperature the ratio of concentrations is a constant,
+whatever the amounts. The same section derives the fraction left in the water after \(n\) extractions, each with a
+volume \(V_\mathrm{org}\) of fresh solvent:
 
-\begin{keybox}{Distribution (partition) law}
+\begin{keybox}{Distribution law and repeated extraction (recap)}
 \[
-K_\mathrm{D} = \frac{c_\mathrm{org}}{c_\mathrm{aq}}
+K_\mathrm{D} = \frac{c_\mathrm{org}}{c_\mathrm{aq}}, \qquad
+\frac{m_n}{m_0} = \left(\frac{V_\mathrm{aq}}{V_\mathrm{aq} + K_\mathrm{D} V_\mathrm{org}}\right)^{n}
 \]
 \end{keybox}
 
-\(K_\mathrm{D}\), the \textbf{distribution coefficient}\index{distribution coefficient} (or partition coefficient)\index{partition coefficient}, is the equilibrium
-constant of the transfer\index{distribution law}; \(c_\mathrm{org}\) and \(c_\mathrm{aq}\) are the concentrations of the compound in
-the organic and aqueous layers. The law holds for dilute solutions and only when the compound is the
-\emph{same molecular species} in both solvents: benzoic acid, which pairs into hydrogen-bonded dimers in
-benzene but stays as single molecules in water, does not give a constant ratio of total concentrations.
+\(K_\mathrm{D}\) is the \textbf{distribution coefficient}\index{distribution coefficient} (or partition coefficient\index{partition coefficient}); the law holds
+for dilute solutions and only when the compound is the \emph{same molecular species} in both solvents (benzoic acid,
+which dimerises in benzene, does not obey it). Each fresh portion of solvent takes the same \emph{fraction} of what
+is left, so several small portions always beat one large one. \chref{ch:equilibrium}
+(Example~\ref{ex:eqm-extraction}) shows that 100 mL of ether used once on 100 mL of a solution with
+\(K_\mathrm{D} = 4\) recovers 80\%, while two 50 mL portions recover 89\% and three 92\%;
+Figure~\ref{fig:purif-extraction-portions} continues the division, and shows that each further division gains less.
 
 \inwords{However much compound there is, it always shares itself between the two layers in the same ratio of
 concentrations. \(K_\mathrm{D} = 4\) means the organic layer ends up four times as concentrated as the water.}
-
-\begin{methodbox}{Maths toolkit: a fraction applied again and again}
-\begin{enumerate}
-\tightlist
-\item If one step leaves a fraction \(f\) behind, \(n\) identical steps leave \(f^n\) (the pattern of
-  \chref{ch:electronic}, Method~\ref{tk:elec-repeated-fraction}). With \(f = 1/3\): one step leaves \(0.333\), two
-  leave \(0.111\), three leave \(0.037\).
-\item The fraction removed is \(1 - f^n\), not \(n(1 - f)\): two steps that each remove two-thirds remove
-  \(1 - 1/9 = 89\%\), not 133\%.
-\item On a calculator, \(f^n\) is the \(x^y\) key; for small whole \(n\) simply multiply.
-\end{enumerate}
-\end{methodbox}
-
-\begin{derivbox}{Several small extractions beat one large one}
-Let an amount \(m_0\) of compound be dissolved in a volume \(V_\mathrm{aq}\) of water and shaken with a volume
-\(V_\mathrm{org}\) of solvent, leaving \(m_1\) in the water. Then
-\[
-K_\mathrm{D} = \frac{(m_0 - m_1)/V_\mathrm{org}}{m_1/V_\mathrm{aq}}
-\quad\Rightarrow\quad
-\frac{m_1}{m_0} = \frac{V_\mathrm{aq}}{V_\mathrm{aq} + K_\mathrm{D} V_\mathrm{org}}.
-\]
-(To reach the second form, multiply both sides by \(m_1/V_\mathrm{aq}\) and by \(V_\mathrm{org}\), giving
-\(K_\mathrm{D} V_\mathrm{org} m_1/V_\mathrm{aq} = m_0 - m_1\); collect the \(m_1\) terms,
-\(m_1(1 + K_\mathrm{D} V_\mathrm{org}/V_\mathrm{aq}) = m_0\); and multiply top and bottom by \(V_\mathrm{aq}\).)
-A second extraction with fresh solvent removes the same \emph{fraction} of what is left, so after \(n\)
-extractions with volume \(V_\mathrm{org}\) each, the fraction remaining in the water is
-\[
-\frac{m_n}{m_0} = \left(\frac{V_\mathrm{aq}}{V_\mathrm{aq} + K_\mathrm{D} V_\mathrm{org}}\right)^{n}.
-\]
-\end{derivbox}
-
-\begin{exbox}{One portion or two?}\label{ex:purif-extraction}
-\textbf{A compound has \(K_\mathrm{D} = 4\) between ether and water. 100 mL of its aqueous solution is
-extracted with 100 mL of ether, either in one portion or in two portions of 50 mL. What fraction is
-recovered each way?}
-
-\textbf{What we know.} \(K_\mathrm{D} = 4\), \(V_\mathrm{aq} = 100\) mL; either \(V_\mathrm{org} = 100\) mL once
-or 50 mL twice.
-
-\textbf{What we want.} The fraction recovered, \(1 - m_n/m_0\), in each case.
-
-\textbf{Plan.} The fraction left after one extraction, then the toolkit rule for repeated steps.
-
-\textbf{Solve.} One 100 mL portion leaves \(100/(100 + 4 \times 100) = 0.20\) in the water: 80\% is recovered.
-Each 50 mL portion leaves \(100/(100 + 4 \times 50) = 1/3\), so two leave \((1/3)^2 = 0.11\): 89\% is
-recovered. The same total volume of solvent recovers more when it is used in several portions.
-
-\textbf{Check.} After the single extraction the ether holds 0.80 of the compound in 100 mL and the water 0.20
-in 100 mL: the concentration ratio is \(0.80/0.20 = 4 = K_\mathrm{D}\), as it must be. Pushing the idea
-further, three portions of 33.3 mL leave \((100/233.3)^3 = 0.079\), so 92\% is recovered; the gain shrinks with
-each further division (Figure~\ref{fig:purif-extraction-portions}).
-\end{exbox}
 
 \begin{figure}[htbp]
 \centering
@@ -702,7 +619,8 @@ way an amine is extracted into dilute hydrochloric acid as \(\mathrm{RNH_3^+}\).
 that make this work are those of \chref{ch:electronic}.
 
 The reason ions stay in water is the same reason salt dissolves in water and not in petrol: an ion is held
-strongly by the dipoles of the water molecules around it, and an organic solvent offers nothing comparable. So
+strongly by the dipoles of the water molecules around it (solvation, \chref{ch:solutions},
+Section~\ref{sec:soln-ion-solvation}), and an organic solvent offers nothing comparable. So
 turning a molecule into an ion switches its \(K_\mathrm{D}\) from large to almost zero, and turning it back
 switches it again: a chemical tap on an equilibrium.
 
@@ -814,7 +732,8 @@ ideabox requires.
 
 \textbf{Partition chromatography.}\index{chromatography!partition} In \textbf{paper chromatography}\index{chromatography!paper} the stationary phase is not the paper but
 the water held in its cellulose fibres; the components partition between this water and the moving solvent
-according to their distribution coefficients, exactly as in extraction. More polar, more water-soluble
+according to their distribution coefficients, exactly as in extraction (the distribution law of
+\chref{ch:equilibrium}, Section~\ref{sec:eqm-distribution-law}). More polar, more water-soluble
 components move more slowly. Paper and thin-layer chromatography are used to check purity (one spot), to
 follow a reaction (the starting material's spot fading and the product's growing), and to identify amino acids
 and sugars.
@@ -973,7 +892,7 @@ The chemistry behind each colour:
   \[\mathrm{X^- + Ag^+ \to AgX\!\downarrow}\]
   The three halides\index{silver halide} are told apart by colour and by ammonia. White AgCl dissolves in aqueous ammonia,
   pale-yellow AgBr dissolves only sparingly, and yellow AgI does not dissolve: the solubility products\index{solubility product} fall
-  from AgCl to AgI (\chref{ch:equilibrium}), so only AgCl releases enough \(\mathrm{Ag^+}\) for ammonia to
+  from AgCl to AgI (\chref{ch:equilibrium}, Section~\ref{sec:eqm-solubility-product}), so only AgCl releases enough \(\mathrm{Ag^+}\) for ammonia to
   bind it as \(\mathrm{[Ag(NH_3)_2]^+}\).
 \end{itemize}
 
@@ -984,7 +903,7 @@ acids and volatile gases: the strong acid converts their anions into the molecul
 molecules out of the solution. The ammonia test is a competition between two equilibria. Ammonia removes free
 \(\mathrm{Ag^+}\) into the complex, and the precipitate dissolves only if its solubility equilibrium can
 supply \(\mathrm{Ag^+}\) fast enough to make up the loss. The \(K_\mathrm{sp}\) values of
-\chref{ch:equilibrium} (AgCl \(1.8\times10^{-10}\), AgBr \(5.0\times10^{-13}\), AgI \(8.3\times10^{-17}\))
+\chref{ch:equilibrium} (Section~\ref{sec:eqm-solubility-product}; AgCl \(1.8\times10^{-10}\), AgBr \(5.0\times10^{-13}\), AgI \(8.3\times10^{-17}\))
 fall by a factor of about 360 and then 6000, which is why the three precipitates respond so differently.
 
 \begin{exbox}{Interpreting the tests}\label{ex:purif-lassaigne}
@@ -1058,7 +977,7 @@ blue-green flame (from volatile copper halides) indicates Cl, Br or I. The test 
 nitrogen compounds such as urea and thiourea also give a green flame (from volatile copper cyanide), and it
 does not detect fluorine. A positive result must be confirmed with Lassaigne's extract.
 
-The green colour is the same kind of light as the flame tests\index{flame test} of \chref{ch:atom}: copper atoms in
+The green colour is the same kind of light as the flame tests\index{flame test} of \chref{ch:atom} (Section~\ref{sec:atom-emission-absorption-spectra}): copper atoms in
 the hot vapour are excited and emit light of their own characteristic wavelengths. The halogen's only part is
 to carry copper into the flame as a volatile halide.
 
@@ -1243,7 +1162,7 @@ nitrogen.
 
 The gas is collected over an aqueous solution, so it is saturated with water vapour, and by Dalton's law the
 pressure of the nitrogen itself is the measured pressure minus the vapour pressure of water at that
-temperature (the \emph{aqueous tension}\index{aqueous tension}). Its volume is then converted to STP with the gas laws of
+temperature (the \emph{aqueous tension}\index{aqueous tension}; \chref{ch:gases}, Section~\ref{sec:gas-dalton-s-law}). Its volume is then converted to STP with the gas laws of
 \chref{ch:gases}. This book follows NCERT and IUPAC: \textbf{STP is 273.15 K and 1 bar}\index{STP} (= 750 mmHg), at
 which one mole of an ideal gas occupies 22.7 L\index{molar volume}, so 22\,700 mL of \(\mathrm{N_2}\) has a mass of 28 g.
 
@@ -1325,7 +1244,7 @@ mixture and a little copper(II) sulphate as catalyst, until the solution is clea
 with excess sodium hydroxide, and the ammonia liberated is distilled into a known, excess volume of standard
 sulphuric acid (Figure~\ref{fig:purif-kjeldahl-apparatus}b). The acid left over is titrated with standard
 alkali, and the difference gives the acid neutralised by the ammonia: this is the back-titration\index{back titration} of
-\chref{ch:basic}.
+\chref{ch:basic} (Section~\ref{sec:basic-titrations-back-titration}).
 \[
 \mathrm{N\ (organic)}\xrightarrow{\mathrm{conc.\ H_2SO_4},\ \Delta}\mathrm{(NH_4)_2SO_4}, \qquad
 \mathrm{(NH_4)_2SO_4 + 2NaOH \to Na_2SO_4 + 2NH_3 + 2H_2O},
@@ -1350,8 +1269,8 @@ acid used up.
 
 Why a back-titration rather than titrating the ammonia directly? Ammonia distils out over several minutes and
 would escape from an open flask; collecting it in excess acid traps every molecule at once. The acid that
-remains is then measured at leisure. The arithmetic uses millimoles and milliequivalents\index{milliequivalent}, for which the toolkit
-of \chref{ch:redox} (Section~\ref{sec:redox-n-factor-equivalent}) gives the rule: molarity times volume in mL is
+remains is then measured at leisure. The arithmetic uses millimoles and milliequivalents\index{milliequivalent}, for which \chref{ch:basic}
+(Section~\ref{sec:basic-normality-law-equivalence}) gives the rule: molarity times volume in mL is
 millimoles.
 
 \begin{derivbox}{The Kjeldahl formula}

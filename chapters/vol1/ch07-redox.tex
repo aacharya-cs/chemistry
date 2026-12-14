@@ -2531,8 +2531,9 @@ top left and the bottom right hold the strong agents, and the top right and bott
 useful shortcut follows: a reaction under standard conditions goes between an oxidising agent on the left and a
 reducing agent on the right \emph{lower down} the table, never the other way. Lithium at \(-3.05\ \mathrm{V}\)
 lies even below potassium, yet reacts with water less vigorously; once again, the table measures how far a
-reaction would go, not how fast. (Why lithium's potential is the most negative of all is explained in
-\chref{ch:sblock}, Section~\ref{sec:sblk-reducing}.)
+reaction would go, not how fast. (Why lithium's potential is the most negative of all, despite its high ionisation
+enthalpy, is explained by an energy cycle in Section~\ref{sec:redox-energy-cycles}, once potentials have been tied to
+Gibbs energies.)
 
 Two of the copper rows need a word. The value for \(\mathrm{Cu^{2+} + e^- \to Cu^+}\), \(+0.16\ \mathrm{V}\), is
 not an independent measurement: it follows from the other two copper values, \(+0.34\) and \(+0.52\ \mathrm{V}\),
@@ -2877,6 +2878,128 @@ two couples differ by only a few hundredths of a volt, as \(\mathrm{Fe^{3+}/Fe^{
 \(\mathrm{Ag^+/Ag}\) (\(+0.80\)) do, such shifts are enough to change which way the reaction between them goes.
 How large the shift is, the Nernst equation of \chref{ch:electrochem} will say.
 
+\subsection{Why the series runs as it does: energy cycles}\label{sec:redox-energy-cycles}
+
+The electrochemical series holds surprises. Lithium holds its outer electron more tightly than any other alkali metal
+(\(\Delta_\mathrm{i}H_1 = 520\ \mathrm{kJ\,mol^{-1}}\), against \(496\) for sodium; \chref{ch:periodic}), yet it has the most
+negative potential of all, \(-3.05\ \mathrm{V}\). Chlorine has the more negative electron-gain enthalpy, yet fluorine is by
+far the stronger oxidising agent. The resolution is that an ionisation enthalpy describes a gaseous atom losing an
+electron into a vacuum, while an electrode potential describes a solid metal (or a diatomic gas) turning into an ion in
+\emph{water}. Hess's law (\chref{ch:thermo}, Section~\ref{sec:thermo-law-must-true}) splits that change into steps whose
+enthalpies are known (an energy cycle\index{energy cycle!electrode potential}), and \(\Delta_\mathrm{r}G^\circ = -nFE^\circ\) turns the result into volts.
+
+\begin{derivbox}{The energy cycle behind an electrode potential}
+\emph{Step 1: the steps.} Read as an oxidation, the metal half-reaction is \(\mathrm{M(s) \to M^+(aq) + e^-}\). Route it through
+the gas phase:
+\[
+\mathrm{M(s)} \xrightarrow{\ \Delta_\mathrm{a}H\ } \mathrm{M(g)} \xrightarrow{\ \Delta_\mathrm{i}H_1\ }
+\mathrm{M^+(g)} \xrightarrow{\ \Delta_\mathrm{hyd}H\ } \mathrm{M^+(aq)} .
+\]
+Atomisation pulls an atom out of the metal and ionisation strips its electron (both cost energy); hydration surrounds the
+ion with water molecules whose negative oxygen ends point at it (releases energy; \chref{ch:thermo},
+Section~\ref{sec:thermo-family-solution}). By Hess's law
+\(X_\mathrm{M} = \Delta_\mathrm{a}H + \Delta_\mathrm{i}H_1 + \Delta_\mathrm{hyd}H\).
+
+\emph{Step 2: the hydrogen side.} The potential is measured against the SHE, so the cell reaction is
+\(\mathrm{M(s) + H^+(aq) \to M^+(aq) + \tfrac12H_2(g)}\). Its hydrogen half runs the same way backwards:
+\(\mathrm{H^+(aq) \to H^+(g) \to H(g) \to \tfrac12H_2(g)}\), with \(+1091\) (dehydrating the proton), \(-1312\) (adding the
+electron) and \(-218\ \mathrm{kJ\,mol^{-1}}\) (half an H--H bond): \(-439\ \mathrm{kJ\,mol^{-1}}\), the same for every metal.
+
+\emph{Step 3: to volts.} With M as anode, \(E^\circ_\mathrm{cell} = 0 - E^\circ(\mathrm{M^+/M})\) and
+\(\Delta_\mathrm{r}G^\circ = -FE^\circ_\mathrm{cell}\), so \(E^\circ(\mathrm{M^+/M}) = \Delta_\mathrm{r}G^\circ/F\). If the entropy change is
+neglected, \(\Delta_\mathrm{r}G^\circ \approx \Delta_\mathrm{r}H^\circ = X_\mathrm{M} - 439\ \mathrm{kJ\,mol^{-1}}\). For an \(\mathrm{M^{2+}/M}\)
+couple, two ionisations enter \(X_\mathrm{M}\), the hydrogen side doubles to \(-878\), and the divisor is \(2F\):
+\[
+E^\circ(\mathrm{M^+/M}) \approx \frac{X_\mathrm{M} - 439\ \mathrm{kJ\,mol^{-1}}}{F},\qquad
+E^\circ(\mathrm{M^{2+}/M}) \approx \frac{X_\mathrm{M} - 878\ \mathrm{kJ\,mol^{-1}}}{2F}.
+\]
+Comparing two metals, the hydrogen side cancels: \(\Delta E^\circ \approx \Delta X/nF\), and
+\(96.5\ \mathrm{kJ\,mol^{-1}}\) per mole of electrons corresponds to \(1\ \mathrm{V}\).
+\end{derivbox}
+
+\inwords{To turn a lump of metal into an ion in water, pull the atom out, strip its electron, then let water wrap round
+the ion. The smaller the total bill, the more easily the metal dissolves, and the more negative its potential.}
+
+\begin{exbox}{Why lithium beats sodium}\label{ex:redox-li-na-cycle}
+\textbf{Question.} With \(\Delta_\mathrm{a}H\) (Li \(159\), Na \(108\)), \(\Delta_\mathrm{i}H_1\) (Li \(520\), Na \(496\)) and
+\(\Delta_\mathrm{hyd}H\) (\(\mathrm{Li^+}\) \(-506\), \(\mathrm{Na^+}\) \(-406\ \mathrm{kJ\,mol^{-1}}\)), estimate
+\(E^\circ(\mathrm{Li^+/Li}) - E^\circ(\mathrm{Na^+/Na})\) and compare with Table~\ref{tab:redox-electrochemical-series}.
+
+\textbf{What we know.} The three enthalpies for each metal; \(n = 1\); \(F = 96.5\ \mathrm{kJ\,mol^{-1}\,V^{-1}}\).
+
+\textbf{Plan.} Add the three steps for each metal; the hydrogen side cancels in the difference; divide by \(F\).
+
+\textbf{Solve.} \(X_\mathrm{Li} = 159 + 520 - 506 = 173\ \mathrm{kJ\,mol^{-1}}\); \(X_\mathrm{Na} = 108 + 496 - 406 = 198\
+\mathrm{kJ\,mol^{-1}}\). Lithium pays \(51 + 24 = 75\ \mathrm{kJ}\) more for atomisation and ionisation but gets back
+\(100\ \mathrm{kJ}\) more on hydration. So
+\[
+E^\circ(\mathrm{Li^+/Li}) - E^\circ(\mathrm{Na^+/Na}) \approx \frac{173 - 198}{96.5} = -0.26\ \mathrm{V}.
+\]
+
+\textbf{Check.} Measured: \(-3.05 - (-2.71) = -0.34\ \mathrm{V}\). The sign and most of the size are right; the rest is the
+entropy left out of the cycle. Figure~\ref{fig:redox-li-na-cycle} shows where the difference comes from: hydration.
+\end{exbox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{redox_li_na_cycle}
+\figcaption{fig:redox-li-na-cycle}{The energy cycle for \(\mathrm{M(s)} \to \mathrm{M^+(aq)}\), drawn to scale for lithium and sodium (\(\mathrm{kJ\,mol^{-1}}\)). Lithium climbs higher (larger atomisation and ionisation enthalpies) but falls much further on hydration, because water molecules crowd closely round the small \(\mathrm{Li^+}\) ion; it ends \(25\ \mathrm{kJ\,mol^{-1}}\) lower than sodium, which is why its electrode potential is more negative.}
+\end{figure}
+
+Why is the hydration of \(\mathrm{Li^+}\) so large? Hydration is the attraction between the ion and the dipoles of the
+water molecules round it, and like any electrostatic attraction it grows as the charges come closer: water can approach
+the small lithium ion far more closely than the sodium ion. This is the charge density \(z/r\) that decides polarising
+power in Fajans' rules (\chref{ch:bonding}, Section~\ref{sec:bond-covalent-character-ionic}).
+
+\subsubsection{Fluorine, the strongest oxidising agent}\label{sec:redox-cycle-fluorine}
+The halogen\index{fluorine!oxidising power} half-reaction runs the other way, \(\mathrm{\tfrac12X_2 \to X^-(aq)}\), through atomisation (half the bond
+enthalpy), electron gain and hydration. For fluorine (F--F bond \(158\ \mathrm{kJ\,mol^{-1}}\)) and chlorine (\(242\)):
+\begin{align*}
+\text{F:}\quad & 79 + (-328) + (-515) = -764\ \mathrm{kJ\,mol^{-1}},\\
+\text{Cl:}\quad & 121 + (-349) + (-381) = -609\ \mathrm{kJ\,mol^{-1}}.
+\end{align*}
+Fluorine releases \(155\ \mathrm{kJ\,mol^{-1}}\) more, worth about \(155/96.5 = 1.6\ \mathrm{V}\) (measured
+\(2.87 - 1.36 = 1.51\ \mathrm{V}\)). Chlorine wins only the middle step, by \(21\ \mathrm{kJ}\); fluorine wins the first by
+\(42\) (its weak bond, lone pairs on two small atoms repelling) and the last by \(134\) (its small ion is gripped by water).
+
+\subsubsection{\texorpdfstring{The $3d$ metals: why copper is positive}{The 3d metals: why copper is positive}}\label{sec:redox-cycle-3d}
+The same cycle, with two ionisations, follows the \(\mathrm{M^{2+}/M}\) potentials across the \(3d\) series
+(Table~\ref{tab:redox-3d-cycle}). The trend towards less negative values comes from \(\Delta_\mathrm{i}H_1 + \Delta_\mathrm{i}H_2\),
+which rises faster than hydration grows. Copper is the only one with a positive potential: its atomisation enthalpy and
+above all its second ionisation enthalpy (\(1958\ \mathrm{kJ\,mol^{-1}}\), breaking into \(3d^{10}\)) add to more than the
+hydration of \(\mathrm{Cu^{2+}}\) repays, so copper does not liberate hydrogen from dilute acids. Zinc, whose first
+ionisation enthalpy is \emph{higher} than copper's, dissolves readily because its atomisation enthalpy is tiny.
+
+\begin{tablebox}{The energy cycle for three \texorpdfstring{M$^{2+}$/M}{M2+/M} couples}
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+M & \(\Delta_\mathrm{a}H\) & \(\Delta_\mathrm{i}H_1+\Delta_\mathrm{i}H_2\) & \(\Delta_\mathrm{hyd}H\) & \(X_\mathrm{M}\) & \(E^\circ\) estimated / V & \(E^\circ\) measured / V\\\midrule
+Fe & 416 & 2323 & \(-1946\) & 793 & \(-0.44\) & \(-0.44\)\\
+Cu & 339 & 2703 & \(-2100\) & 942 & \(+0.33\) & \(+0.34\)\\
+Zn & 126 & 2640 & \(-2046\) & 720 & \(-0.82\) & \(-0.76\)\\
+\bottomrule
+\end{tabular}
+\label{tab:redox-3d-cycle}
+
+\smallskip
+{\footnotesize Enthalpies in \(\mathrm{kJ\,mol^{-1}}\); \(E^\circ \approx (X_\mathrm{M} - 878)/2F\). Hydration enthalpies and the
+values for \(\mathrm{H^+}\) and H are from standard data tables (not in NCERT).\par}
+\end{tablebox}
+
+\begin{misconception}
+``Copper does not dissolve in hydrochloric acid because of its high ionisation enthalpy'', or ``lithium is the strongest
+reducing agent because it loses its electron most easily''. No single step decides an electrode potential: it is the
+balance of atomisation, ionisation (or electron gain) and hydration. Zinc has a higher \(\Delta_\mathrm{i}H_1\) than copper and
+dissolves; lithium has the highest \(\Delta_\mathrm{i}H_1\) of its group and the most negative potential.
+\end{misconception}
+
+The cycles use enthalpies, while a potential measures a Gibbs energy; hydration also orders the water round an ion and
+lowers the entropy, most of all round small ions, and single-ion hydration enthalpies rest on a convention. So the
+estimates are good to about \(0.1\ \mathrm{V}\) and differences of a few \(\mathrm{kJ\,mol^{-1}}\) mean little; what the cycles
+show robustly is which step decides. Volume~III applies them to the alkali metals (\chref{ch:sblock},
+Section~\ref{sec:sblk-reducing}), the halogens (\chref{ch:pblock-halnoble}, Section~\ref{sec:phx-oxidising}) and the
+whole \(3d\) series (\chref{ch:dfblock}, Section~\ref{sec:dfblk-electrode-potentials}).
+
 \begin{connection}
 
 Everything in this chapter is one conservation law (electrons are neither created nor destroyed) wearing
@@ -2897,6 +3020,9 @@ runs? (The silver cathode, where \(\mathrm{Ag^+}\) is reduced to silver; the zin
 silver ion: a potential is energy per coulomb, so it is not doubled.)
 \item A one-electron reaction has \(E^\circ_\mathrm{cell} = +0.0591\ \mathrm{V}\) at \(298\ \mathrm{K}\). What is \(K\)?
 (\(\log K = 1\), so \(K = 10\).)
+\item Why is fluorine a stronger oxidising agent than chlorine although chlorine has the more negative electron-gain
+enthalpy? (The F--F bond is weaker and the small \(\mathrm{F^-}\) ion is far more strongly hydrated; these two steps
+outweigh the electron-gain step.)
 \end{enumerate}
 \end{remarkbox}
 

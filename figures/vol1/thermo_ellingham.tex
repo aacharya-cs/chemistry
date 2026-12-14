@@ -1,0 +1,43 @@
+% fig:thermo-ellingham: a generic Ellingham diagram, Delta_r G (kJ per mol O2) against T, straight lines from 298 K
+% Delta_r H and Delta_r S (tab:thermo-ellingham-data; same data as Vol III fig:metal-ellingham), kink at the boiling point of Zn (1180 K); cached by \tikzfig
+\begin{tikzpicture}
+\begin{axis}[width=12.2cm,height=9.6cm,xmin=300,xmax=2400,ymin=-1200,ymax=150,
+  xlabel={$T/\mathrm{K}$},ylabel={$\Delta_\mathrm{r}G^\circ/(\mathrm{kJ}$ per mol $\mathrm{O_2})$},
+  xtick={400,800,1200,1600,2000,2400},ytick={-1200,-1000,-800,-600,-400,-200,0},
+  scaled x ticks=false,xticklabel style={/pgf/number format/set thousands separator={}},
+  axis lines=left,clip=true,font=\footnotesize,
+  label style={font=\small}]
+\draw[cGrey,thin] (axis cs:300,0)--(axis cs:2400,0);
+\tikzset{lab/.style={font=\footnotesize,fill=white,fill opacity=0.85,text opacity=1,inner sep=1pt}}
+% metal oxide lines
+\addplot[cSteel,very thick] coordinates {(300,-22.3) (1597,150.0)} node[lab,pos=0.3,sloped,above,text=cSteel]{$\mathrm{4Ag + O_2 \to 2Ag_2O}$};
+\addplot[cPrim,very thick] coordinates {(300,-502.5) (2400,-212.3)};
+\addplot[cTeal,very thick] coordinates {(300,-640.7) (1180,-463.7) (2400,20.1)};
+\addplot[cFor,very thick] coordinates {(300,-1054.4) (2400,-615.8)};
+% carbon lines
+\addplot[cInk,very thick,densely dashed] coordinates {(300,-514.1) (2400,-150.6)};
+\addplot[cInk,very thick] coordinates {(300,-394.4) (2400,-400.5)};
+\addplot[cCrim,line width=1.6pt] coordinates {(300,-274.7) (2400,-650.4)};
+% boiling point of zinc
+\draw[cTeal,thin] (axis cs:1180,-490)--(axis cs:1180,-437);
+\node[anchor=north,font=\footnotesize,text=cTeal] at (axis cs:1180,-492){b.p.\ Zn};
+% labels
+\draw[cInk,thin] (axis cs:1380,-200)--(axis cs:1450,-315.0);
+\node[lab,anchor=south,text=cInk] at (axis cs:1350,-200){$\mathrm{2CO + O_2 \to 2CO_2}$ (dashed)};
+\node[lab,anchor=north west,text=cPrim] at (axis cs:1700,-330){$\mathrm{2Fe + O_2 \to 2FeO}$};
+\node[lab,anchor=north,text=cInk] at (axis cs:2150,-410){$\mathrm{C + O_2 \to CO_2}$};
+\node[lab,anchor=north,text=cCrim] at (axis cs:1700,-560){$\mathrm{2C + O_2 \to 2CO}$};
+\node[lab,anchor=north,text=cTeal] at (axis cs:700,-620){$\mathrm{2Zn + O_2 \to 2ZnO}$};
+\node[lab,anchor=north,text=cFor] at (axis cs:1500,-880){$\mathrm{\tfrac43Al + O_2 \to \tfrac23Al_2O_3}$};
+% crossings of the C -> CO line
+\fill[cInk] (axis cs:1018.6,-403.2) circle (2.2pt);
+\fill[cInk] (axis cs:1234.9,-442.1) circle (2.2pt);
+\fill[cInk] (axis cs:2310.7,-634.5) circle (2.2pt);
+\draw[guide] (axis cs:1018.6,-403.2)--(axis cs:1018.6,-1200);
+\node[anchor=south west,font=\footnotesize,fill=white,inner sep=1pt] at (axis cs:1030,-1195){1020 K};
+\draw[guide] (axis cs:2310.7,-634.5)--(axis cs:2310.7,-1200);
+\node[anchor=south east,font=\footnotesize,fill=white,inner sep=1pt] at (axis cs:2300,-1195){2310 K};
+% the Ag2O line crosses zero
+\fill[cSteel] (axis cs:468,0) circle (1.8pt);
+\end{axis}
+\end{tikzpicture}

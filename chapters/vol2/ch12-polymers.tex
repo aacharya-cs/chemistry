@@ -316,8 +316,8 @@ a second, and the product could attach to a third, and so on, the result would b
 happen, and if so, what actually makes it happen?
 
 Why should ethene join to itself at all? Converting a C=C double bond into two C--C single bonds releases
-energy. With the average bond enthalpies of \chref{ch:orgfound} (C=C about 614, C--C about
-348 \(\mathrm{kJ\,mol^{-1}}\)), each monomer that joins the chain breaks one C=C and makes two C--C bonds
+energy. With the average bond enthalpies of \chref{ch:thermo}, Section~\ref{sec:thermo-bond-enthalpies-reaction}
+(C=C about 614, C--C about 348 \(\mathrm{kJ\,mol^{-1}}\), as in Example~\ref{ex:thermo-bond-ethene}), each monomer that joins the chain breaks one C=C and makes two C--C bonds
 (one inside the old monomer, one new link): \(\Delta_\mathrm{r}H \approx 614 - 2(348) = -82\ \mathrm{kJ\,mol^{-1}}\).
 The measured value for ethene is close to \(-95\ \mathrm{kJ\,mol^{-1}}\). The reaction is strongly
 exothermic, but ethene left alone does not polymerise: like the chlorination of methane in
@@ -325,7 +325,8 @@ exothermic, but ethene left alone does not polymerise: like the chlorination of 
 
 Where does the energy come from, in terms of electrons? A double bond is a σ bond plus a π bond, and the π
 part is weak: \(614 - 348 = 266\ \mathrm{kJ\,mol^{-1}}\), less than the 348 of a σ bond (\chref{ch:orgfound}).
-Polymerisation trades a weak π bond for a stronger σ bond, \(266\) given up for \(348\) gained, and the
+Polymerisation trades a weak π bond (estimated the same way in \chref{ch:bonding},
+Example~\ref{ex:bond-pi-strength}) for a stronger σ bond, \(266\) given up for \(348\) gained, and the
 difference, about \(82\ \mathrm{kJ\,mol^{-1}}\), is released as heat. Every alkene can make this trade, which
 is why so many different vinyl monomers polymerise.
 
@@ -355,7 +356,8 @@ speeds up, and an uncooled reactor can run away.
 
 \begin{beyondbox}{Why a polymer can unzip when heated}
 Polymerisation turns many free molecules into one chain, so the entropy of the system falls: \(\Delta_\mathrm{r}S\) is
-negative. By \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}H - T\Delta_\mathrm{r}S\) (\chref{ch:thermo}), with \(\Delta_\mathrm{r}H\) and \(\Delta_\mathrm{r}S\) both
+negative. By \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}H - T\Delta_\mathrm{r}S\) (\chref{ch:thermo},
+Section~\ref{sec:thermo-temperature-dependence-crossover}), with \(\Delta_\mathrm{r}H\) and \(\Delta_\mathrm{r}S\) both
 negative, polymerisation is favoured only below a temperature at which the two terms balance, called the
 \emph{ceiling temperature}\index{ceiling temperature}. Above it the reverse, depolymerisation, is favoured. For polythene the ceiling lies
 far above any temperature of use, but for some polymers with weaker driving force it is low enough that heating
@@ -371,8 +373,8 @@ is a new radical; and the new radical has exactly the same problem, and the same
 what makes the reaction a chain.
 
 \begin{mechbox}{Free-radical addition polymerisation of ethene}
-The mechanism is a chain reaction with the same three stages as the chlorination of methane
-(\chref{ch:hydrocarbons}); Figure~\ref{fig:poly-radical-chain-steps} draws each step, with one fish-hook arrow
+The mechanism is a chain reaction (\chref{ch:kinetics}, Section~\ref{sec:kin-chain}) with the same three stages as
+the chlorination of methane (\chref{ch:hydrocarbons}); Figure~\ref{fig:poly-radical-chain-steps} draws each step, with one fish-hook arrow
 for each electron that moves.
 
 \textbf{Initiation.}\index{initiator}\index{free-radical polymerisation} An initiator with a weak bond is heated. In benzoyl peroxide\index{benzoyl peroxide} the O--O bond is weak
@@ -415,12 +417,10 @@ the difference from propagation.
 becomes part of it, and leaves a fresh radical at the far end, which bites the next ethene. The chain grows until
 its radical end meets another radical and the two unpaired electrons pair up.}
 
-Count the radicals through the three stages, because the count is the key to the whole mechanism. Initiation
-makes two radicals from one initiator molecule. Each propagation step uses one radical and makes one, so the
-number of growing chains does not change however many monomers are added. Termination uses two radicals and
-makes none. A chain mechanism is therefore one in which a few initiating events are multiplied, through
-propagation, into thousands of product bonds; the chlorination of methane in \chref{ch:hydrocarbons} has the
-same bookkeeping.
+The radical count is the bookkeeping of every chain reaction (\chref{ch:kinetics}, Section~\ref{sec:kin-chain}):
+initiation makes two radicals, each propagation step uses one and makes one, and termination uses two and makes
+none. So the number of growing chains does not change however many monomers are added, and a few initiating events
+are multiplied into thousands of new C--C bonds.
 
 \begin{misconception}
 ``Benzoyl peroxide is the catalyst for the polymerisation.'' Older books call it one, but it is an
@@ -1213,7 +1213,8 @@ grafted onto polybutadiene, and the rubbery domains stop cracks from spreading.
 \end{itemize}
 
 Why do two polymers mixed together separate, when two liquids such as ethanol and water mix freely? Mixing is
-driven by the entropy gained when molecules spread among one another (\chref{ch:thermo}). For small molecules that
+driven by the entropy gained when molecules spread among one another (\chref{ch:thermo},
+Section~\ref{sec:thermo-entropy-measure-dispersal}; ideal mixing, \chref{ch:solutions}, Section~\ref{sec:soln-ideal}). For small molecules that
 gain is large, because there are very many molecules to spread. A long chain counts as one molecule, so a kilogram
 of polymer contains very few molecules and gains almost no entropy by mixing; then even a slight dislike between
 the two kinds of chain (a small positive enthalpy of mixing) wins, and they separate into domains. Joining the two
@@ -1303,7 +1304,8 @@ natural rubber, and they set every double bond \emph{cis}; synthetic radical pol
 \textbf{Why rubber stretches and snaps back.}\index{natural rubber!elasticity} Every \emph{cis} double bond kinks the chain, so the chains
 cannot line up and pack; they are held together only by weak London forces, and each chain is a random coil.
 Stretching straightens and aligns the coils. That costs little energy, but it greatly reduces the number of
-ways the chains can be arranged, that is, it lowers their entropy (\chref{ch:thermo}). On release, the chains
+ways the chains can be arranged, that is, it lowers their entropy (\chref{ch:thermo},
+Section~\ref{sec:thermo-entropy-measure-dispersal}). On release, the chains
 return to the far more probable coiled state. Rubber's elasticity is an entropy effect. (Gutta-percha, the
 \emph{trans} isomer, has straighter chains that pack into crystals, and it is hard and non-elastic.)
 
@@ -1327,7 +1329,8 @@ of a vast number. Let go, and the random jostling of the chains shuffles them ba
 disordered, coiled arrangements. Rubber pulls back because disorder is overwhelmingly more likely, not because its
 bonds are stretched.}
 
-The warmth on stretching follows from the first law, \(\Delta U = q + w\) (\chref{ch:thermo}). Stretching quickly
+The warmth on stretching follows from the first law, \(\Delta U = q + w\) (\chref{ch:thermo},
+Section~\ref{sec:thermo-heat-work-first}). Stretching quickly
 does work on the band (\(w > 0\)) faster than heat can escape, but it hardly changes the energy of the bonds,
 because the chains only uncoil. That work therefore appears as heat in the band, and it warms. On contraction the
 band does work on its surroundings and cools. A metal spring behaves quite differently: its work goes into
@@ -1843,7 +1846,7 @@ the enzyme blocks it permanently, and the body must make fresh enzyme to recover
 \end{figure}
 
 Why more substrate overcomes a competitive inhibitor, and not an allosteric one, is Le Chatelier's principle
-(\chref{ch:equilibrium}). Two equilibria share the free enzyme E:
+(\chref{ch:equilibrium}, Section~\ref{sec:eqm-changing-concentration}). Two equilibria share the free enzyme E:
 \[\mathrm{E + S \rightleftharpoons ES} \qquad\qquad \mathrm{E + I \rightleftharpoons EI}.\]
 Adding substrate S uses up free E in the first; the second shifts to the left to replace it, releasing inhibitor,
 so more and more of the enzyme ends up working as ES. An allosteric inhibitor sits elsewhere, so an enzyme that
@@ -2045,18 +2048,10 @@ the preservative is present as the acid depends on the pH of the food and on the
 4.20 for benzoic acid (\chref{ch:equilibrium}).
 
 \begin{methodbox}{Maths toolkit: the fraction of a weak acid left un-ionised}
-This is the acid form of the weak-base toolkit of \chref{ch:carbonyl} (Method~\ref{tk:carbonyl-free-base}): the
-ratio \([\mathrm{A^-}]/[\mathrm{HA}] = K_a/[\mathrm{H^+}] = 10^{\,\mathrm{pH} - \mathrm{p}K_a}\) (Henderson--Hasselbalch,
-\chref{ch:equilibrium}, Section~\ref{sec:eqm-buffer-solutions-henderson}), turned into a fraction in the same way.
-\begin{enumerate}
-\tightlist
-\item Find the difference \(\mathrm{pH} - \mathrm{p}K_a\).
-\item Raise 10 to that power: this is the ratio \([\mathrm{A^-}]/[\mathrm{HA}]\).
-\item The fraction un-ionised is \(\dfrac{[\mathrm{HA}]}{[\mathrm{HA}]+[\mathrm{A^-}]} =
-  \dfrac{1}{1 + 10^{\,\mathrm{pH} - \mathrm{p}K_a}}\).
-\end{enumerate}
-Landmarks: at \(\mathrm{pH} = \mathrm{p}K_a\) the fraction is exactly \(\tfrac12\); one unit below, 0.91; two units
-below, 0.99; each unit above divides the acid fraction by about ten.
+From \chref{ch:equilibrium}, Section~\ref{sec:eqm-species-fractions}: \([\mathrm{A^-}]/[\mathrm{HA}] =
+10^{\,\mathrm{pH} - \mathrm{p}K_a}\), so the fraction un-ionised is
+\(\alpha(\mathrm{HA}) = 1/(1 + 10^{\,\mathrm{pH} - \mathrm{p}K_a})\). At \(\mathrm{pH} = \mathrm{p}K_a\) it is
+\(\tfrac12\); one unit below, 0.91; two units below, 0.99; each unit above divides it by about ten.
 \end{methodbox}
 
 \begin{exbox}{Why benzoate preserves pickles but not milk}\label{ex:poly-benzoate-ph}
@@ -2067,7 +2062,7 @@ at pH 3.0 and in a food at pH 6.5?
 
 \textbf{What we want.} The fraction \([\mathrm{HA}]/([\mathrm{HA}]+[\mathrm{A^-}])\) in each.
 
-\textbf{Plan.} The toolkit above, step by step.
+\textbf{Plan.} The toolkit above: find \(\mathrm{pH}-\mathrm{p}K_a\), raise 10 to it, then take \(1/(1+r)\).
 
 \begin{center}
 \begin{tabular}{@{}lccc@{}}\toprule

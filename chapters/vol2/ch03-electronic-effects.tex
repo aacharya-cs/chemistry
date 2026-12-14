@@ -28,9 +28,12 @@ Section~\ref{sec:periodic-definition-trends-importance}) decides which end of a 
 bond polarity and dipole moments (\chref{ch:bonding}, Section~\ref{sec:bond-bond-polarity}) turn that into
 partial charges; resonance and hybridisation (\chref{ch:bonding}, Sections~\ref{sec:bond-resonance}
 and~\ref{sec:bond-part-hybridisation}) explain how electrons spread over several atoms and why an sp orbital
-holds its electrons more tightly than an sp\(^3\) one. The molecular orbitals of \chref{ch:bonding}
-(Section~\ref{sec:bond-core-idea-lcao}) and the standing-wave picture of the electron in \chref{ch:atom} return
-when we ask why hyperconjugation and aromaticity work. From Volume~II it uses the hybridisation of carbon and
+holds its electrons more tightly than an sp\(^3\) one. The molecular-orbital results of \chref{ch:bonding}
+explain why hyperconjugation and aromaticity work: the mixing of a filled orbital with an empty one
+(Section~\ref{sec:bond-filled-empty-mixing}) and the ring orbitals behind Hückel's rule
+(Section~\ref{sec:bond-aromaticity-mo}); they are recapped here, not re-derived. Energy profiles, the
+rate-determining step and the Hammond postulate come from \chref{ch:kinetics}, the solvation of ions from
+\chref{ch:solutions}, and the gas-phase cost of making ions from \chref{ch:thermo}. From Volume~II it uses the hybridisation of carbon and
 the language of primary, secondary and tertiary carbons of \chref{ch:orgfound}. The first part asks how
 bonds break and introduces the inductive and electromeric effects; the second develops resonance,
 hyperconjugation and aromaticity; the third uses all four effects to rank carbocations, carbanions and free
@@ -68,49 +71,21 @@ solvents, by heat or ultraviolet light, and for nonpolar bonds such as Cl--Cl, O
 In \textbf{heterolytic fission}\index{heterolytic fission} (heterolysis)\index{heterolysis} the pair goes entirely to one atom, usually the more
 electronegative. The products are ions: a cation and an anion. Separating opposite charges costs a great
 deal of energy in the gas phase, so heterolysis happens almost only in polar solvents such as water, whose
-dipoles cluster around each ion and stabilise it, and for bonds that are already polar, such as C--Br or
+dipoles cluster around each ion and stabilise it (solvation, \chref{ch:solutions}, Section~\ref{sec:soln-ion-solvation}), and for bonds that are already polar, such as C--Br or
 C--O.
 
 \inwords{Homolysis shares the electrons out fairly, one each, and makes two neutral fragments with an odd electron.
 Heterolysis gives both electrons to one partner and makes a pair of ions. Which happens depends on how unequally
 the bond was shared to begin with, and on whether the surroundings can look after the ions.}
 
-How large is the energy difference? Example~\ref{ex:elec-heterolysis-energy} puts a number on it for hydrogen
-chloride, and the number explains at once why heterolysis needs a polar solvent.
-
-\begin{exbox}{Why heterolysis needs a polar solvent: hydrogen chloride}\label{ex:elec-heterolysis-energy}
-Hydrogen chloride is a gas made of covalent molecules, yet it ionises completely in water. Compare the energy
-needed to break the H--Cl bond homolytically and heterolytically in the gas phase.
-
-\textbf{What we know.} From Volume~I: H--Cl bond enthalpy \(431\ \mathrm{kJ\,mol^{-1}}\)
-(\chref{ch:bonding}, Table~\ref{tab:bond-lengths-enthalpies}); ionisation enthalpy of hydrogen \(1312\ \mathrm{kJ\,mol^{-1}}\)
-(\chref{ch:atom}); electron-gain enthalpy of chlorine \(-349\ \mathrm{kJ\,mol^{-1}}\) (\chref{ch:periodic}).
-
-\textbf{What we want.} \(\Delta_\mathrm{r}H\) for \(\mathrm{HCl(g) \to H^\bullet(g) + Cl^\bullet(g)}\) and for
-\(\mathrm{HCl(g) \to H^+(g) + Cl^-(g)}\).
-
-\textbf{Plan.} Homolysis is just the bond enthalpy. For heterolysis use Hess's law (\chref{ch:thermo}): break the
-bond homolytically, then move one electron from the hydrogen atom to the chlorine atom.
-
-\begin{center}
-\begin{tabular}{@{}lr@{}}\toprule
-Step & \(\Delta H\) / \(\mathrm{kJ\,mol^{-1}}\) \\ \midrule
-\(\mathrm{HCl \to H^\bullet + Cl^\bullet}\) (homolysis) & \(+431\) \\
-\(\mathrm{H^\bullet \to H^+ + e^-}\) (ionise hydrogen) & \(+1312\) \\
-\(\mathrm{Cl^\bullet + e^- \to Cl^-}\) (chlorine gains the electron) & \(-349\) \\ \midrule
-\(\mathrm{HCl \to H^+ + Cl^-}\) (heterolysis) & \(+1394\) \\ \bottomrule
-\end{tabular}
-\end{center}
-
-\textbf{Solve.} Homolysis costs \(431\ \mathrm{kJ\,mol^{-1}}\); heterolysis in the gas phase costs
-\(431 + 1312 - 349 = 1394\ \mathrm{kJ\,mol^{-1}}\), more than three times as much. The extra is the work of pulling
-a positive ion away from a negative one.
-
-\textbf{Check.} In water the ions are surrounded by water dipoles, and the energy released by this hydration
-(well over \(1000\ \mathrm{kJ\,mol^{-1}}\) for the two ions together) repays that cost; that is
-why HCl ionises in water but never splits into ions in the gas phase. Heterolysis is a reaction of
-solutions; homolysis is a reaction of gases, nonpolar solvents and light.
-\end{exbox}
+How large is the energy difference? \chref{ch:thermo} (Section~\ref{sec:thermo-heterolysis},
+Example~\ref{ex:thermo-heterolysis-hcl}) prices it with a Hess cycle for hydrogen chloride: homolysis costs the bond
+enthalpy, \(431\ \mathrm{kJ\,mol^{-1}}\), while heterolysis in the gas phase costs
+\(431 + 1312 - 349 = 1394\ \mathrm{kJ\,mol^{-1}}\) (break the bond, ionise H, give the electron to Cl), more than
+three times as much; the extra is the work of pulling a positive ion away from a negative one. In water the
+hydration of the two ions (\chref{ch:solutions}, Section~\ref{sec:soln-ion-solvation}) repays that cost, which is
+why HCl ionises completely in water but never splits into ions in the gas phase. Heterolysis is a reaction of
+polar solutions; homolysis is a reaction of gases, nonpolar solvents and light.
 
 Chemists record these electron movements with \textbf{curly arrows}\index{curly arrow}. A full-headed curly arrow moves a
 \emph{pair} of electrons; a half-headed ``fish-hook'' arrow moves \emph{one} electron, so a homolysis needs
@@ -191,8 +166,9 @@ slightly positive (\(\delta\delta+\)); C2 in turn pulls a little on the C2--C3 b
 transmission of polarity through a chain of σ bonds is the \textbf{inductive effect}\index{inductive effect} (I effect). It is
 \emph{permanent} (present in the ground state of the molecule, before any reagent arrives), it operates
 through σ bonds only, and it dies away rapidly, because each bond passes on only a fraction of the
-polarisation it receives. Beyond about three bonds it is negligible. Figure~\ref{fig:elec-effect-chlorine-1}
-pictures the relay.
+polarisation it receives. Beyond about three bonds it is negligible (\chref{ch:bonding},
+Section~\ref{sec:bond-inductive-effect}, where the effect is introduced as a property of any polar bond).
+Figure~\ref{fig:elec-effect-chlorine-1} pictures the relay.
 
 \begin{figure}[htbp]
 \centering
@@ -206,22 +182,13 @@ weaker than the last. No electron changes its bond; each pair only leans a littl
 
 \subsubsection{Why the inductive effect fades along a chain}
 
-Two separate reasons make the relay weak, and both come from electrostatics.
-
-\emph{First, each link passes on only a fraction.} A σ bond is held tightly between two nuclei, in an orbital that
-points straight along the bond axis (\chref{ch:bonding}, Section~\ref{sec:bond-sigma-bond}). When the charge at one
-end changes, the pair leans towards it, but only slightly: it cannot leave the region between its own two nuclei.
-So C1, which carries a partial charge \(\delta\), makes C2 carry only a fraction of that, call it \(f\delta\) with
-\(f\) less than one; C2 then makes C3 carry \(f\) of \emph{its} charge, \(f^2\delta\); C3 makes C4 carry
-\(f^3\delta\). A quantity multiplied again and again by the same fraction shrinks very fast (the toolkit below).
-
-\emph{Second, the charge that does the pulling is further away.} By Coulomb's law the attraction between two
-charges weakens as the distance between them grows. A carbon three bonds from the chlorine is about twice as far
-from it, through space, as the carbon it is bonded to; part of the inductive effect actually acts directly through space
-(chemists call that part the \emph{field effect}\index{field effect}), and that part weakens with distance too.
-
-Both reasons say the same thing: the effect is strongest on the atom next to the electronegative group and has
-almost vanished three or four bonds away.
+\chref{ch:bonding} (Section~\ref{sec:bond-inductive-effect}) gives the two reasons, both electrostatic. Each σ pair
+is held tightly between its own two nuclei (Section~\ref{sec:bond-sigma-bond} there), so it can lean only slightly
+and passes on only a fraction \(f\) of the polarisation it receives: if C1 carries \(\delta\), C2 carries about
+\(f\delta\), C3 \(f^2\delta\), C4 \(f^3\delta\). And the part that acts directly through space (the \emph{field
+effect}\index{field effect}) weakens with distance by Coulomb's law. Either way the effect is strongest next to the
+electronegative group and has almost vanished three or four bonds away. A quantity multiplied again and again by
+the same fraction shrinks very fast (the toolkit below), and acid strengths let us measure \(f\).
 
 \begin{methodbox}{Maths toolkit: repeated multiplication by the same fraction}\label{tk:elec-repeated-fraction}
 \textbf{The pattern.} If something keeps a fixed fraction \(f\) of its size at each step, then after \(n\) steps it
@@ -539,28 +506,15 @@ upper oxygen, so that carbon never exceeds its octet.
 \figcaption{fig:elec-ethanoate-ion-moving}{The ethanoate ion. One curly arrow moves a lone pair of the lower O$^-$ into the C--O bond; the other moves the C=O π pair onto the upper oxygen. The two structures are equivalent, so they contribute equally: in the hybrid (right, dashed lines for the shared π bond) each oxygen carries half the negative charge and each C--O bond has a bond order of 1.5. Both C--O bonds are 127 pm long.}
 \end{figure}
 
-Resonance structures must obey strict rules, because they are different descriptions of the \emph{same}
-molecule. \chref{ch:bonding} gave them in general; here they are restated as the working procedure an organic
-chemist uses, with the curly arrows that produce each new structure.
+Resonance structures must obey the rules of \chref{ch:bonding} (Section~\ref{sec:bond-resonance}, ``Writing valid
+resonance structures''), because they are different descriptions of the \emph{same} molecule: only electrons move,
+never nuclei (a structure in which an atom has moved is a tautomer, a different compound); only π electrons and lone
+pairs move, and only to a neighbouring position; every structure is a valid Lewis structure with the same electrons,
+the same charge and no second-period atom beyond eight; and the delocalising atoms must lie in (or near) one plane,
+so that their \(p\) orbitals are parallel. Here those rules become the working procedure an organic chemist uses,
+with the curly arrows that produce each new structure.
 
 \begin{methodbox}{Drawing resonance structures with curly arrows}
-\textbf{The rules every structure must obey.}
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\tightlist
-\item
-  Only electrons move (π electrons and lone pairs); the nuclei stay exactly where they are. A structure in
-  which an atom has moved is a different compound, a tautomer, not a resonance form.
-\item
-  Every structure must have the same number of paired and unpaired electrons and the same total charge.
-\item
-  Every structure must be a valid Lewis structure: no carbon, nitrogen or oxygen with more than eight
-  valence electrons.
-\item
-  Delocalisation needs a continuous system of parallel \(p\) orbitals, so the atoms involved must lie in (or
-  near) one plane.
-\end{enumerate}
-\textbf{The arrows.}
 \begin{enumerate}
 \def\labelenumi{\alph{enumi}.}
 \tightlist
@@ -643,35 +597,14 @@ of nitromethane are indeed the same length.
 
 \subsubsection{Which contributor matters most?}
 
-The structures do not contribute equally. The more stable a structure would be on its own, the more it
-resembles the hybrid. Structures contribute more if they have, in order of importance: more covalent bonds;
-complete octets on every atom; less separation of opposite charges; any negative charge on the more
-electronegative atom and positive charge on the less electronegative atom. Equivalent structures contribute
-equally.
-
-Why that order? Each criterion is an energy argument. A covalent bond is worth several hundred
-\(\mathrm{kJ\,mol^{-1}}\) (\chref{ch:bonding}, Table~\ref{tab:bond-lengths-enthalpies}), so a structure with one bond fewer is far higher
-in energy. An atom without its octet has an empty, low-lying orbital and is badly electron-deficient. Separating a
-\(+\) from a \(-\) costs the work of pulling opposite charges apart (the same cost that made gas-phase heterolysis
-so expensive in Example~\ref{ex:elec-heterolysis-energy}). And an electronegative atom holds extra electrons with
-a lower energy than an electropositive one does. The first two criteria involve whole bonds and whole electron
-pairs; the last two involve only where a charge sits, which is why they come last.
-
-\begin{methodbox}{Ranking resonance contributors}
-Compare the structures one criterion at a time, in this order, and stop at the first that separates them.
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\tightlist
-\item \textbf{More covalent bonds}\index{resonance structure!ranking} is better.
-\item \textbf{Every second-period atom with a full octet} is better (this overrides the electronegativity rule below).
-\item \textbf{Fewer formal charges, and opposite charges closer together}, is better; a neutral structure beats a
-  charge-separated one.
-\item \textbf{Negative charge on the more electronegative atom}, positive charge on the less electronegative, is
-  better.
-\end{enumerate}
-Equivalent structures contribute equally, and the more nearly equal the contributors, the larger the resonance
-stabilisation.
-\end{methodbox}
+The structures do not contribute equally: the more stable a structure would be on its own, the more the hybrid
+resembles it. \chref{ch:bonding} (Section~\ref{sec:bond-resonance}) gives the ranking as a method box with its energy
+justification. Compare the structures one criterion at a time and stop at the first that separates them:
+(1) more covalent bonds; (2) a complete octet on every second-period atom (this outranks criterion 4); (3) fewer
+formal charges, opposite charges closer together; (4) negative charge on the more electronegative atom. Each is an
+energy argument (a bond is worth several hundred \(\mathrm{kJ\,mol^{-1}}\); separating charges costs the work seen
+in gas-phase heterolysis, \chref{ch:thermo}, Example~\ref{ex:thermo-heterolysis-hcl}). Equivalent structures
+contribute equally, and the more nearly equal the contributors, the larger the resonance stabilisation.\index{resonance structure!ranking}
 
 \inwords{The hybrid looks most like the drawing that would be most comfortable on its own: most bonds, all
 octets full, fewest charges, and any charge on the atom that can best carry it.}
@@ -682,7 +615,7 @@ ion of ethanal, \(\mathrm{CH_2{=}CH{-}O^- \leftrightarrow {}^{-}CH_2{-}CH{=}O}\)
 \(\mathrm{(CH_3)_2C{=}O^{+}H \leftrightarrow (CH_3)_2C^{+}{-}OH}\); (c) methoxyethene, from
 Example~\ref{ex:elec-resonance-arrows}.
 
-\textbf{What to look for.} Go down the ranking method box criterion by criterion.
+\textbf{What to look for.} Go down the four ranking criteria above, one by one.
 
 \textbf{Reasoning.} (a) Both structures have the same number of bonds, every atom has an octet, and each carries one
 charge. The fourth criterion decides: oxygen (3.5) carries a negative charge better than carbon (2.5), so
@@ -713,22 +646,11 @@ the end carbon; of methoxyethene, a \(-\) charge on it; of protonated propanone,
 happen exactly there.
 \end{misconception}
 
-\begin{keybox}{Delocalisation lowers energy}
-A molecule or ion described by several resonance structures is more stable than any one of them would be,
-because its electrons are spread over a larger region. The energy difference between the real molecule and
-its most stable contributing structure is the \textbf{resonance energy}\index{resonance energy}. The effect is largest when the
-contributing structures are equivalent, as in carboxylate ions and benzene.
-\end{keybox}
-
-Why should spreading electrons out lower their energy? An electron confined to a small region has a large
-kinetic energy (the wave nature of the electron, \chref{ch:atom}, means that squeezing it into a smaller
-space raises its energy); letting it range over several atoms lowers that energy. \chref{ch:atom} showed this for an
-electron in a box of width \(L\) (Figure~\ref{fig:atom-electron-confined-one}): its lowest energy is proportional to
-\(1/L^2\), so letting the electron spread over a box one and a half times as wide cuts that energy to
-\((1/1.5)^2 \approx 0.44\) of its value. A π electron spread over three atoms instead of two is in a longer box.
-The box is only a cartoon of a molecule (real electrons also feel the attraction of each nucleus), so this
-explanation is offered as a picture, not a proof; the full argument needs the quantum mechanics of molecular
-orbitals.
+A molecule or ion described by several resonance structures is more stable than any one of them would be;
+the energy difference between the real molecule and its most stable contributing structure is the
+\textbf{resonance energy}\index{resonance energy}, largest when the contributors are equivalent, as in carboxylate ions and
+benzene. Spreading electrons over more atoms lowers their kinetic energy, the same reason a bond forms at all
+(\chref{ch:bonding}, Section~\ref{sec:bond-resonance}, ``Resonance energy'').
 
 \begin{exbox}{Drawing and ranking the resonance structures of an amide}\label{ex:elec-amide-resonance}
 Draw the resonance structures of ethanamide\index{ethanamide}, \(\mathrm{CH_3CONH_2}\), say which contributes more, and use
@@ -915,37 +837,17 @@ bonds next door, the better fed the cation.}
 
 \subsubsection{The orbital picture: why a filled orbital and an empty one gain energy}
 
-\chref{ch:bonding} (Section~\ref{sec:bond-core-idea-lcao}) showed that when two orbitals overlap they combine into
-two new ones, one lower in energy than the lower of the two and one higher than the higher. In \(\mathrm{H_2}\) each
-atom brought one electron, both went into the lower combination, and that energy drop is the bond. Apply the same
-rule to a C--H σ orbital (low in energy, holding two electrons) overlapping with the empty \(2p\) orbital of a
-carbocation (higher in energy, holding none), as in Figure~\ref{fig:elec-hyperconj-orbitals}(a).
-
-\begin{figure}[htbp]
-\centering
-\tikzfig{elec_hyperconj_orbitals}
-\figcaption{fig:elec-hyperconj-orbitals}{Hyperconjugation as the mixing of two orbitals. (a) A filled C--H σ orbital and the empty $2p$ orbital of a carbocation combine into a lower orbital, which takes both electrons, and a higher one, which stays empty and so costs nothing: a net gain. (b) In a radical the $2p$ orbital already holds one electron, which has to go into the raised combination; two electrons go down and one goes up, so the gain is smaller.}
-\end{figure}
-
-\begin{enumerate}
-\tightlist
-\item The two orbitals combine into a lower and a higher orbital, as all overlapping pairs do.
-\item The two C--H electrons go into the lower combination, which lies below the original σ orbital: each of them
-  is lowered in energy. This lower orbital is mostly the C--H bond, with a little of the \(p\) orbital mixed in; that
-  little is the ``spreading'' of the σ electrons onto the cationic carbon.
-\item The higher combination is empty. Raising an empty orbital costs no energy, because no electron has to sit in it.
-\item Net result: two electrons lowered, none raised. The cation is stabilised, and part of the positive charge has
-  moved from the carbon onto the neighbouring C--H bonds.
-\end{enumerate}
-
-Three consequences follow from this picture, and each is observed. \emph{The overlap must be side-on and parallel},
-so only C--H bonds on the \emph{neighbouring} carbon can take part; the C--H bonds on the cationic carbon lie in the
-nodal plane of the \(p\) orbital. \emph{A filled orbital needs an empty or half-empty partner}: if both orbitals were
-full, two electrons would go down and two would go up, and the gain would vanish (as in \(\mathrm{He_2}\),
-\chref{ch:bonding}); so hyperconjugation matters for cations, radicals and π systems, not for an ordinary alkane.
-\emph{A radical gains less than a cation}: its \(p\) orbital already holds one electron, which must go into the raised
-combination (Figure~\ref{fig:elec-hyperconj-orbitals}(b)). That is why the stability differences among radicals are
-smaller than among carbocations (Section~\ref{sec:elec-carbanions-free-radicals}).
+\chref{ch:bonding} (Section~\ref{sec:bond-filled-empty-mixing}, Figure~\ref{fig:bond-filled-empty-mixing}) gives the
+reason. Two overlapping orbitals always combine into one lower and one higher orbital. When a filled C--H σ orbital
+mixes with the empty \(2p\) orbital of a carbocation, both electrons go into the lower combination and the raised
+one stays empty, which costs nothing: a net gain, with part of the positive charge moved onto the neighbouring
+C--H bonds. Three consequences matter here. \emph{The overlap must be side-on and parallel}, so only C--H bonds on
+the \emph{neighbouring} carbon take part; those on the cationic carbon lie in the nodal plane of the \(p\) orbital.
+\emph{A filled orbital needs an empty or half-empty partner}: two filled orbitals gain nothing (as in
+\(\mathrm{He_2}\)), so hyperconjugation matters for cations, radicals and π systems, not for an ordinary alkane.
+\emph{A radical gains less than a cation}: its \(p\) orbital already holds one electron, which must go into the
+raised combination, which is why the stability differences among radicals are smaller than among carbocations
+(Section~\ref{sec:elec-carbanions-free-radicals}).
 
 What about rotation? The methyl group next to a cationic centre spins freely, so at any instant its three C--H bonds
 point in different directions. It does not matter: the stabilisation each C--H bond gives goes as the square of the cosine of
@@ -993,7 +895,9 @@ Alkene & & α-hydrogens & \(\Delta_\mathrm{hydrog}H^\circ\) / \(\mathrm{kJ\,mol^
 \(\mathrm{alkene + H_2 \to alkane}\) at 298 K.
 \end{tablebox}
 
-Less heat released on hydrogenation means the alkene started lower in energy: more α-hydrogens, more
+A smaller enthalpy of hydrogenation means the alkene started lower in energy (the use of
+\(\Delta_\mathrm{hydrog}H^\circ\) as a stability measure is set out in \chref{ch:thermo},
+Section~\ref{sec:thermo-bond-enthalpies-reaction}): more α-hydrogens, more
 stability. (\emph{Trans}-but-2-ene beats \emph{cis} for a separate reason, the steric clash between the
 \emph{cis} methyl groups. But-1-ene, with only two α-hydrogens, sits with propene; its ethyl group has more
 C--C bonds, which hyperconjugate weakly too.) Comparing alkenes this way is fair only when they give the
@@ -1042,7 +946,7 @@ hyperconjugate too, more weakly, which is why the effect of a \emph{tert}-butyl 
 \textbf{Limits.} Hyperconjugation is a smaller effect than true resonance: an allyl or benzyl cation, with
 a π bond next to the empty orbital, is stabilised much more than a carbocation with one extra alkyl group.
 The ``no-bond'' structures are not meant literally; no proton is ever released. They are the Lewis-structure way of
-writing the small amount of \(p\) character mixed into the C--H orbital of Figure~\ref{fig:elec-hyperconj-orbitals},
+writing the small amount of \(p\) character mixed into the C--H orbital by the filled--empty mixing above,
 which is why each one contributes only a little. And counting α-hydrogens ranks only closely related species; it
 cannot compare, say, a cation with an alkene.
 
@@ -1075,78 +979,23 @@ rule does not apply at all.}
 
 \subsubsection{Why \texorpdfstring{\(4n+2\)}{4n+2}? Electron waves round a ring}
 
-The first three conditions are easy to understand: they make sure there is a closed loop round which a π electron
-can travel. A loop broken by an sp\(^3\) carbon is like a racetrack with a wall across it. The fourth condition needs
-the wave picture of the electron.
-
-\chref{ch:atom} (Figure~\ref{fig:atom-de-broglie-standing}) showed that an electron wave running round a closed loop
-survives only if a whole number of wavelengths fits the circumference; any other wave cancels itself. A π electron
-in a ring is in exactly that situation. Three facts about such ring waves give Hückel's rule:
-\begin{enumerate}
-\tightlist
-\item The lowest-energy wave has \emph{no} nodes: it has the same sign all the way round. There is only one such
-  wave, so the lowest π orbital is single.
-\item Every other allowed wave can run round the ring in either direction, clockwise or anticlockwise, with
-  exactly the same energy. So the higher orbitals come in \emph{pairs} of equal energy. (In a ring with an even
-  number of atoms the very top orbital, whose sign alternates from atom to atom, is single again, but it is
-  antibonding and normally empty.)
-\item By the Pauli principle (\chref{ch:atom}) each orbital holds two electrons, so the lowest orbital takes 2 and
-  each pair above it takes 4.
-\end{enumerate}
-A completely filled set of orbitals (a \emph{closed shell}, like the filled shells of a noble gas) therefore needs
-\(2\), \(2+4 = 6\), \(2+4+4 = 10\), \(\ldots\) electrons: \(4n+2\). With \(4n\) electrons the last pair of
-orbitals is only half full, one electron in each (Hund's rule), and the molecule is a reactive diradical, or
-distorts to avoid being one.
-
-Figure~\ref{fig:elec-frost-circles} shows the result in a form that can be checked by eye. For a ring of
-\(N\) atoms there are \(N\) π molecular orbitals; draw the ring as a regular polygon inside a circle\index{Frost circle}, one
-corner pointing down, and each corner marks the energy of one orbital. There is always one lowest orbital and
-then pairs of equal energy. Two electrons fill the lowest orbital and each pair takes four more, so a closed,
-fully paired shell needs \(2, 6, 10, \ldots = 4n+2\) electrons. With \(4n\) electrons the last two must go
-singly into a pair of non-bonding orbitals, as in cyclobutadiene: an unstable diradical. The construction itself is
-stated here without proof, because the proof needs the molecular-orbital mathematics of a ring; the toolkit below
-shows how to read energies off it.
-
-\begin{figure}[htbp]
-\centering
-\tikzfig{elec_frost_circles}
-\figcaption{fig:elec-frost-circles}{The π molecular orbitals of rings, found by inscribing the ring, corner down, in a circle (a Frost circle); each corner is one orbital, and the dashed line is the energy of an isolated $p$ orbital. Benzene and the cyclopentadienyl anion put their six π electrons in bonding orbitals, all paired: aromatic. Cyclobutadiene's four electrons fill the lowest orbital and leave one electron in each of two non-bonding orbitals: antiaromatic.}
-\end{figure}
-
-\begin{methodbox}{Maths toolkit: the heights of the corners of a regular polygon}
-Draw a circle of radius \(R\) with its centre at height zero, and a regular polygon of \(N\) sides inside it with one
-corner at the bottom. Going round from the bottom corner, the corners are \(360^\circ/N\) apart. The corner reached
-after turning through an angle \(\theta\) from the bottom sits at height \(-R\cos\theta\) (from
-trigonometry: the bottom corner, \(\theta = 0\), is at \(-R\); a corner at \(\theta = 90^\circ\) is at height 0;
-the top, \(\theta = 180^\circ\), is at \(+R\)).
-
-\textbf{Hexagon} (\(360^\circ/6 = 60^\circ\) apart; \(\cos 60^\circ = \tfrac12\)): heights \(-R\); \(-\tfrac12R\)
-twice; \(+\tfrac12R\) twice; \(+R\).
-\textbf{Square} (\(90^\circ\) apart): \(-R\); \(0\) twice; \(+R\).
-\textbf{Pentagon} (\(72^\circ\) apart; \(\cos 72^\circ = 0.309\), \(\cos 144^\circ = -0.809\)): \(-R\);
-\(-0.309R\) twice; \(+0.809R\) twice.
-Corners at the same height on left and right are the pairs of equal energy.
-\end{methodbox}
-
-\begin{derivbox}{Why six π electrons are stabilised and four are not}
-Measure energies from that of an isolated \(p\) orbital (the centre of the circle), and let \(b\) be the energy by
-which each electron of an isolated C=C π bond lies below it. Molecular-orbital theory (stated without proof) puts the
-Frost circle's radius at \(R = 2b\).
-
-\emph{Benzene.} From the toolkit, its orbitals lie at \(-2b\) (one), \(-b\) (two), \(+b\) (two), \(+2b\) (one). The six
-π electrons fill the three lowest: total lowering \(2(2b) + 4(b) = 8b\). Three isolated C=C bonds would hold their six
-electrons at \(-b\) each: \(6b\). Benzene gains an extra \(8b - 6b = 2b\).
-
-\emph{Cyclobutadiene.} Orbitals at \(-2b\) (one), \(0\) (two), \(+2b\) (one). Four electrons: two at \(-2b\), and one in
-each of the two orbitals at \(0\), unpaired. Total lowering \(2(2b) = 4b\), exactly what two isolated C=C bonds give
-(\(4 \times b\)). Delocalisation gains nothing, and it leaves two unpaired electrons in non-bonding orbitals.
-
-\emph{Calibrate.} Benzene's measured resonance energy is about \(150\ \mathrm{kJ\,mol^{-1}}\), so \(2b \approx 150\)
-and \(b \approx 75\ \mathrm{kJ\,mol^{-1}}\). The simple theory is rough, but it gets the essential contrast right:
-six electrons in a ring are worth about \(150\ \mathrm{kJ\,mol^{-1}}\) of extra stability, four are worth nothing,
-and the real cyclobutadiene, with its square ring strained and its two odd electrons exposed, is even worse off than
-two separate double bonds. That is antiaromaticity.
-\end{derivbox}
+The first three conditions make sure there is a closed loop round which a π electron can travel; a loop broken by an
+sp\(^3\) carbon is like a racetrack with a wall across it. The fourth condition is explained in \chref{ch:bonding}
+(Section~\ref{sec:bond-aromaticity-mo}) from the π molecular orbitals of a ring. In brief: an electron wave round a
+closed loop must fit it a whole number of times, so the lowest ring orbital is single and every orbital above it
+comes in a degenerate pair (the wave can run either way round). Two electrons fill the lowest and each pair takes
+four more, so a closed shell needs \(2, 6, 10, \ldots = 4n+2\) electrons; with \(4n\) the last pair is half full, one
+electron in each, and the ring is a reactive diradical. The energies are read off a \textbf{Frost circle}\index{Frost circle}
+(Figure~\ref{fig:bond-frost-circles} of \chref{ch:bonding}): inscribe the ring, corner down, in a circle of radius
+\(2b\) centred on the energy of an isolated \(p\) orbital, where \(b\) is the lowering per electron of an isolated C=C
+π bond; the \(k\)th orbital of an \(N\)-membered ring lies at
+\[
+E_k = -2b\cos\frac{2\pi k}{N}, \qquad k = 0, 1, \ldots, N-1 .
+\]
+Benzene's six π electrons then gain \(2b\) over three isolated C=C bonds, and calibrating against its resonance
+energy of about \(150\ \mathrm{kJ\,mol^{-1}}\) gives \(b \approx 75\ \mathrm{kJ\,mol^{-1}}\); cyclobutadiene's four gain
+nothing and are left unpaired, and its strained square ring makes it worse off than two separate double bonds.
+That is antiaromaticity.
 
 \inwords{Aromatic rings are the molecular version of a noble gas: every electron is paired in a low-energy orbital and
 there is a large gap to the next empty one. An antiaromatic ring is the opposite: two electrons are left unpaired,
@@ -1189,7 +1038,7 @@ non-aromatic. Remove a hydride ion from it and the tropylium cation (6 π) is ar
 
 \textbf{Answer.} (a) antiaromatic; (b) non-aromatic; (c) aromatic; (d) non-aromatic.
 
-\textbf{Check.} The Frost pentagon (toolkit) puts the cation's four electrons as two at \(-2b\) and one in each of the
+\textbf{Check.} The Frost pentagon (\(N = 5\) in the formula above) puts the cation's four electrons as two at \(-2b\) and one in each of the
 two orbitals at \(-0.62b\): unpaired, the antiaromatic signature. The cyclopentadienyl anion's six fill those orbitals completely.
 \ans{(a) antiaromatic; (b) non-aromatic; (c) aromatic; (d) non-aromatic}
 \end{exbox}
@@ -1576,10 +1425,8 @@ in sp\(^2\) (33\%) or sp\(^3\) (25\%): \(\mathrm{HC{\equiv}C^- > CH_2{=}CH^- > C
 terminal alkynes are acidic enough to react with sodium or sodamide (\chref{ch:hydrocarbons}). A carbanion
 next to a π system becomes planar (sp\(^2\)), so that its lone pair, now in a \(p\) orbital, can be delocalised.
 
-The percentages come from counting orbitals: an sp hybrid is made from one \(s\) and one \(p\) orbital, so it is
-\(\tfrac12\) (50\%) \(s\); an sp\(^2\) hybrid from one \(s\) and two \(p\), \(\tfrac13\) (33\%); an sp\(^3\) hybrid from
-one \(s\) and three \(p\), \(\tfrac14\) (25\%) (\chref{ch:bonding}). The more \(s\) in the mix, the closer the pair
-sits to the nucleus, so a carbon using more \(s\)-character behaves as if it were more electronegative.
+(The percentages, and the more electronegative behaviour of carbon with more \(s\)-character, are those of
+\chref{ch:bonding}, Section~\ref{sec:bond-worked-assignments}, Table~\ref{tab:bond-carbon-hybrids}.)
 
 \begin{exbox}{Ranking carbanions}\label{ex:elec-rank-carbanions}
 Arrange in decreasing stability: (a) \(\mathrm{CH_3CH_2^-}\); (b) \(\mathrm{HC{\equiv}C^-}\); (c)
@@ -1632,7 +1479,7 @@ radical and a hydrogen atom: the more stable the radical, the less energy is nee
 
 \begin{exbox}{Radical stability from bond enthalpies}\label{ex:elec-radical-bde}
 The C--H bond-dissociation enthalpies (the enthalpy to break one particular bond, not the mean C--H bond enthalpy
-of 414 used in \chref{ch:thermo}) are about \(439\ \mathrm{kJ\,mol^{-1}}\) in methane, 423 for a
+of 414; \chref{ch:bonding}, Section~\ref{sec:bond-bond-enthalpy}) are about \(439\ \mathrm{kJ\,mol^{-1}}\) in methane, 423 for a
 primary C--H, 413 for a secondary and 400 for a tertiary. (a) By how much is a tertiary radical more stable
 than a primary one, judged this way? (b) Which hydrogen of 2-methylpropane, \(\mathrm{(CH_3)_3CH}\), is
 removed most easily by a chlorine atom?
@@ -1801,8 +1648,9 @@ strongly it binds \(\mathrm{H^+}\), an equilibrium) when the attacking atom is t
 \(\mathrm{RO^-} > \mathrm{HO^-} > \mathrm{RCOO^-} > \mathrm{ROH}\); a negative species is a better nucleophile than its neutral conjugate
 acid. Down a group, in polar protic solvents such as water and alcohols, nucleophilicity \emph{increases}
 while basicity decreases: \(\mathrm{I^-} > \mathrm{Br^-} > \mathrm{Cl^-} > \mathrm{F^-}\). Small, charge-dense ions such as
-\(\mathrm{F^-}\) are tightly wrapped in a shell of hydrogen-bonded solvent molecules that must be stripped away
-before they can attack, whereas large, polarisable \(\mathrm{I^-}\) is loosely solvated and its diffuse
+\(\mathrm{F^-}\) are tightly wrapped in a shell of hydrogen-bonded solvent molecules (solvation of ions and protic
+versus aprotic solvents, \chref{ch:solutions}, Section~\ref{sec:soln-ion-solvation}) that must be stripped away
+before they can attack, whereas large, polarisable \(\mathrm{I^-}\) (\chref{ch:gases}, Section~\ref{sec:gas-four-kinds-attraction}) is loosely solvated and its diffuse
 electron cloud reaches the carbon easily. \textbf{Limit:} this order is a solvent effect. In polar aprotic
 solvents such as propanone or DMSO, which cannot hydrogen-bond to anions, the halide ions are ``naked'' and
 the order follows basicity, \(\mathrm{F^-} > \mathrm{Cl^-} > \mathrm{Br^-} > \mathrm{I^-}\) (\chref{ch:halo}).
@@ -1906,24 +1754,19 @@ it faster, needs one more picture: the energy along the way.
 
 \subsection{Energy profiles: one step or two?}\label{sec:elec-energy-profiles-one}
 
-The last tool connects stability to speed. Many reactions need a push to start: a match to
-light the gas, heat to start a decomposition, sunlight for methane and chlorine. Even a reaction that releases
-energy overall must first climb over an energy barrier, as a walker crossing a range of hills must first climb to
-the pass. Every reaction step passes through a \textbf{transition state}\index{transition state}
-(TS): the highest-energy arrangement of atoms along the path from reactants to products, in which bonds are
-partly broken and partly formed. The energy needed to reach it is the \textbf{activation energy}\index{activation energy} \(E_a\); the
-larger it is, the slower the step. A transition state lasts for a single molecular vibration and cannot be
-isolated. An \textbf{intermediate}\index{reactive intermediate}, by contrast, sits in a shallow valley between two transition states: it
-has a real, if short, lifetime. Figure~\ref{fig:elec-energy-profiles-one} contrasts the two kinds of profile.
+The last tool connects stability to speed. \chref{ch:kinetics} (Sections~\ref{sec:kin-activation-energy}
+and~\ref{sec:kin-rds}) builds the energy profile; the terms organic mechanisms use are these. Every step passes
+through a \textbf{transition state}\index{transition state} (TS), the highest-energy arrangement of atoms along its path, with
+bonds partly broken and partly formed; it lasts a single vibration and cannot be isolated. The energy needed to
+reach it is the \textbf{activation energy}\index{activation energy} \(E_a\), and since only the fraction \(e^{-E_a/RT}\) of
+molecules can get over (Section~\ref{sec:kin-maxwell-energy} there), a larger barrier means a slower step. An
+\textbf{intermediate}\index{reactive intermediate} sits in a shallow valley between two transition states and has a real, if short,
+lifetime. In a reaction of two or more steps, the step whose transition state is highest is the
+\textbf{rate-determining step}\index{rate-determining step}. Figure~\ref{fig:elec-energy-profiles-one} contrasts a one-step and a
+two-step profile.
 
 \inwords{The transition state is the top of the pass; the intermediate is a hollow on the way down from one pass
 before the climb to the next. A traveller can stop in a hollow, briefly, but not on the top of a pass.}
-
-Why does a bigger barrier mean a slower step? At any temperature the molecules have a spread of energies, and only
-the small fraction with at least \(E_a\) in a collision can get over; that fraction shrinks very rapidly as \(E_a\)
-grows, as the energy distribution of \chref{ch:kinetics} (Section~\ref{sec:kin-maxwell-energy}) showed. In a
-reaction of two or more steps, the step whose transition state is highest is the \textbf{rate-determining step}\index{rate-determining step}:
-like the narrowest point on a road, it sets the pace of the whole journey however quick the other steps are.
 
 \begin{figure}[htbp]
 \centering
@@ -1961,20 +1804,15 @@ a great deal of energy on burning, yet a can of petrol sits safely in air for ye
 a spark supplies the energy to cross it.
 \end{misconception}
 
-\begin{connection}
-One idea links intermediate stability to reaction speed. The \textbf{Hammond postulate}\index{Hammond postulate} says that a
-transition state resembles whichever species (reactant, intermediate or product) is closest to it in energy.
-For a step that forms a high-energy carbocation, the transition state looks like the carbocation, so
-anything that stabilises the cation also lowers the transition state and speeds the step. This is why the
-stability orders of this part of the chapter are also \emph{rate} orders: tertiary halides ionise fastest,
-alkenes are protonated so as to give the more stable cation (Markovnikov's rule, \chref{ch:hydrocarbons}),
-and so on.
-\end{connection}
-
-An energy profile is a simplification. The ``reaction coordinate'' along the bottom stands for many bond lengths
-and angles changing at once, squeezed into one line; the real landscape has many dimensions, and the profile
-follows the lowest path through it. The Hammond postulate is likewise a guide, stated without proof, that works
-best when the step is strongly uphill.
+One idea links intermediate stability to reaction speed: the \textbf{Hammond postulate}\index{Hammond postulate} of \chref{ch:kinetics}
+(Section~\ref{sec:kin-hammond}), that a transition state resembles whichever neighbouring species (reactant,
+intermediate or product) is closest to it in energy. A step that forms a high-energy carbocation is strongly uphill,
+so its transition state is late and looks like the carbocation; anything that stabilises the cation lowers the
+transition state by nearly as much and speeds the step. This is why the stability orders of this part of the chapter
+are also \emph{rate} orders: tertiary halides ionise fastest, alkenes are protonated so as to give the more stable
+cation (Markovnikov's rule, \chref{ch:hydrocarbons}), and so on. Like the profile itself, which squeezes many
+changing bond lengths and angles into one ``reaction coordinate'', the postulate is a guide, safest when the step is
+strongly uphill.
 
 The same principle, that a more stable charged species is formed more readily, decides acid and base
 strength, where the species in question is not a fleeting intermediate but a conjugate base or acid at
@@ -2038,39 +1876,20 @@ needed; the logarithms themselves were introduced in \chref{ch:equilibrium} (Sec
 \figcaption{fig:elec-p-scale-spans}{The p$K_a$ scale spans fifty powers of ten. Carboxylic acids (p$K_a$ 3--5) are weak acids by inorganic standards but far stronger than alcohols (about 16); alkanes (about 50) are, for practical purposes, not acids at all. Values above about 16 cannot be measured in water, which is itself more acidic, and are estimates from other solvents.}
 \end{figure}
 
-A note on two values. Water's p\(K_a\) is given as 15.7 when it is treated like any other acid dissolved in
-water (\(K_a = K_w/[\mathrm{H_2O}] = 10^{-14}/55.5\)); this is the value to use when comparing water with
-alcohols. And ethanoic acid has p\(K_a\) 4.76 (\(K_a = 1.74\times10^{-5}\)), the value used throughout the book,
-including the problems of \chref{ch:equilibrium}; some older books round \(K_a\) to \(1.8\times10^{-5}\), which
-gives 4.74.
-
-The water value is worth one line of arithmetic, because it is easy to misremember. Pure water is
-\(55.5\ \mathrm{M}\) in \(\mathrm{H_2O}\) (\(1000\ \mathrm{g\,L^{-1}}\) divided by \(18.02\ \mathrm{g\,mol^{-1}}\)), and
-\(K_a = 1.0\times10^{-14}/55.5 = 1.8\times10^{-16}\), so p\(K_a = 15.7\). The often-quoted 14 is p\(K_w\), a different
-quantity, which leaves out the water concentration.
+A note on two values. Water's p\(K_a\) is 15.7 when it is treated like any other acid dissolved in water
+(\(K_a = K_w/[\mathrm{H_2O}] = 1.0\times10^{-14}/55.5\)); this is the value to use when comparing water with alcohols,
+while the often-quoted 14 is p\(K_w\), which leaves the solvent out (\chref{ch:equilibrium},
+Section~\ref{sec:eqm-proton-transfer}). And ethanoic acid has p\(K_a\) 4.76 (\(K_a = 1.74\times10^{-5}\)), the value
+used throughout the book; some older books round \(K_a\) to \(1.8\times10^{-5}\), which gives 4.74.
 
 The p\(K_a\) values of two acids also predict the direction of any proton transfer between them, and this is
-how the acid--base tests of this part work.
-
-\begin{derivbox}{Which way does a proton transfer go?}
-For the transfer \(\mathrm{HA + B^- \rightleftharpoons A^- + HB}\),
+how the acid--base tests of this part work. \chref{ch:equilibrium} (Section~\ref{sec:eqm-proton-transfer}) shows
+that for \(\mathrm{HA + B^- \rightleftharpoons A^- + HB}\)
 \[
-K = \frac{[\mathrm{A^-}][\mathrm{HB}]}{[\mathrm{HA}][\mathrm{B^-}]}
-  = \frac{[\mathrm{A^-}][\mathrm{H_3O^+}]}{[\mathrm{HA}]}\times\frac{[\mathrm{HB}]}{[\mathrm{B^-}][\mathrm{H_3O^+}]}
-  = \frac{K_a(\mathrm{HA})}{K_a(\mathrm{HB})},
+K = \frac{K_a(\mathrm{HA})}{K_a(\mathrm{HB})}, \qquad \log K = \mathrm{p}K_a(\mathrm{HB}) - \mathrm{p}K_a(\mathrm{HA}),
 \]
-(multiplying top and bottom by \([\mathrm{H_3O^+}]\)), so
-\[
-\log K = \mathrm{p}K_a(\mathrm{HB}) - \mathrm{p}K_a(\mathrm{HA}).
-\]
-If HA is the stronger acid (smaller p\(K_a\)), \(K > 1\): \textbf{a proton transfer goes in the direction\index{proton transfer}
-that forms the weaker acid}, and each unit of difference in p\(K_a\) is a factor of 10 in \(K\).
-
-In small steps: the first fraction is the definition of \(K\) for the transfer. Multiplying it by
-\([\mathrm{H_3O^+}]/[\mathrm{H_3O^+}] = 1\) changes nothing, but lets it be split into two familiar fractions: the
-first is \(K_a\) of HA, the second is \(1/K_a\) of HB. Taking logarithms with the quotient rule gives
-\(\log K = \log K_a(\mathrm{HA}) - \log K_a(\mathrm{HB})\), and since \(\log K_a = -\mathrm{p}K_a\), the result follows.
-\end{derivbox}
+so \textbf{a proton transfer goes in the direction\index{proton transfer} that forms the weaker acid}, and each unit of
+difference in p\(K_a\) is a factor of 10 in \(K\).
 
 \inwords{Protons flow downhill: from the stronger acid to the stronger base, ending on the weaker acid. The bigger
 the gap in p\(K_a\), the more completely the transfer goes.}
@@ -2493,7 +2312,7 @@ acid'' requires.
 \end{exbox}
 
 \textbf{Alkylamines versus ammonia.}\index{amine!basicity} Alkyl groups are +I, so in the gas phase, where only the inductive
-effect operates, basicity rises steadily: \(\mathrm{(CH_3)_3N > (CH_3)_2NH > CH_3NH_2 > NH_3}\). In water the
+effect operates (gas-phase basicity is the proton affinity of \chref{ch:thermo}, Section~\ref{sec:thermo-heterolysis}), basicity rises steadily: \(\mathrm{(CH_3)_3N > (CH_3)_2NH > CH_3NH_2 > NH_3}\). In water the
 order is scrambled, because the conjugate acid \(\mathrm{R_3NH^+}\) is also stabilised by hydrogen bonding to
 water through its N--H bonds: \(\mathrm{RNH_3^+}\) has three to offer, \(\mathrm{R_2NH_2^+}\) two, and
 \(\mathrm{R_3NH^+}\) only one. Bulky groups also hinder solvation and crowd the nitrogen. The balance of
@@ -2677,7 +2496,7 @@ and tropylium highest; carbanions (8, pyramidal): \(\mathrm{CH_3^-}\) \textgreat
 by −I, −R and \(s\)-character. Carbocations rearrange by 1,2-H or 1,2-alkyl shifts to more stable cations.
 \item \textbf{Reagents and reactions:} nucleophiles donate a pair (lone pair or π bond), electrophiles accept
 one (empty orbital or δ+ atom); four families (substitution, addition, elimination, rearrangement); the
-higher transition state is the rate-determining step, and by Hammond's postulate stabler intermediates form
+higher transition state is the rate-determining step, and by Hammond's postulate (\chref{ch:kinetics}) stabler intermediates form
 faster.
 \item \textbf{Acids:} strong when \(\mathrm{A^-}\) is stable (atom, resonance, induction, orbital).
 Carboxylic acid (3--5) \textgreater{} phenol (10) \textgreater{} water (15.7) \textgreater{} alcohol (about 16)

@@ -343,6 +343,6 @@ consistency pass (`reviews/book-consistency.md`), 2026-12-06: 596 pages, 0 error
 references, every chapter PASS. Pilot upgrades (2026-12-06, under the earlier, lighter brief): Vol I
 ch07, Vol II ch06; both get the full review pass too. Owner's decisions (2026-12-06): STP molar volume
 22.7 L; Vol I ch07 gives a basic introduction to electrode potentials and \(\Delta G^\circ=-nFE^\circ\)
-(before the Class 12 electrochemistry chapter, now Vol I ch10). Owner's decisions (2026-12-11): Vol I ch12 (solid state) leaves out band theory, n/p doping and magnetic properties of solids (in no 2026 syllabus); Vol II ch11 keeps the measured glucose rotations (+112, +18.7, +52.7) with NCERT's +52.5 noted. Policy for NCERT-versus-measured data (e.g. C-Cl in
+(before the Class 12 electrochemistry chapter, now Vol I ch10). Owner's decisions (2026-12-11): Vol I ch12 (solid state) originally left out band theory, n/p doping and magnetic properties of solids (in no 2026 syllabus); superseded 2026-12-14 by the owner's rule that every physical/bonding concept Vol II/III use is taught in Vol I, so they are now in ch12 under a \scopebox (Vol III relies on them); Vol II ch11 keeps the measured glucose rotations (+112, +18.7, +52.7) with NCERT's +52.5 noted. Policy for NCERT-versus-measured data (e.g. C-Cl in
 chlorobenzene 169 pm in NCERT): use the NCERT value in exam-facing text and give the measured value in
 a note.

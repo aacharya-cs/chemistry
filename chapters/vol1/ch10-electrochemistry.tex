@@ -893,6 +893,78 @@ hydrogen couple, reversed, as anode.
 \(14\), where the Nernst equation gives \(0 - 0.0591 \times 14 = -0.83\ \mathrm{V}\). The two numbers say the same thing.
 \end{exbox}
 
+\subsubsection{How precipitation and complexation shift a potential}\label{sec:echem-shift-precip-complex}
+
+The silver chloride electrode shows something general. Its potential, \(+0.22\ \mathrm{V}\), is the \(\mathrm{Ag^+/Ag}\) couple
+working at the tiny \([\mathrm{Ag^+}]\) that the precipitate allows. Any reagent that holds one form of a couple at a very
+low concentration, by precipitating it or by binding it in a complex, shifts the couple's potential, and the Nernst
+equation says by how much. Removing the \emph{oxidised} form makes the reduction harder and lowers the potential;
+removing the \emph{reduced} form raises it, which is Le Chatelier's principle in volts.\index{electrode potential!shift by precipitation or complexation}
+
+\begin{derivbox}{The potential of a precipitated or complexed couple}
+\emph{Step 1.} For \(\mathrm{M^+ + e^- \to M}\) at \(298\ \mathrm{K}\), \(E = E^\circ(\mathrm{M^+/M}) + 0.0591\log[\mathrm{M^+}]\).
+
+\emph{Step 2 (precipitation).} With the salt MX present, \([\mathrm{M^+}] = K_\mathrm{sp}/[\mathrm{X^-}]\). The standard state of the
+new couple \(\mathrm{MX(s) + e^- \to M(s) + X^-}\) has \([\mathrm{X^-}] = 1\ \mathrm{M}\), so \([\mathrm{M^+}] = K_\mathrm{sp}\) and
+\[
+E^\circ(\mathrm{MX/M}) = E^\circ(\mathrm{M^+/M}) + 0.0591\log K_\mathrm{sp}.
+\]
+\emph{Step 3 (complexation).} With a ligand L forming \(\mathrm{ML_2^+}\), the overall formation constant
+\(\beta_2 = [\mathrm{ML_2^+}]/([\mathrm{M^+}][\mathrm{L}]^2)\) is the equilibrium constant of \(\mathrm{M^+ + 2L \rightleftharpoons ML_2^+}\)
+(\chref{ch:equilibrium}, Section~\ref{sec:eqm-dissolving-complexation}).
+With \([\mathrm{ML_2^+}] = [\mathrm{L}] = 1\ \mathrm{M}\), \([\mathrm{M^+}] = 1/\beta_2\) and
+\[
+E^\circ(\mathrm{ML_2^+/M}) = E^\circ(\mathrm{M^+/M}) - 0.0591\log\beta_2 .
+\]
+\emph{Step 4 (the reduced form removed).} For \(\mathrm{M^{2+} + e^- \to M^+}\) with \(\mathrm{M^+}\) precipitated as MX,
+\(E = E^\circ + 0.0591\log([\mathrm{M^{2+}}]/[\mathrm{M^+}])\); at \([\mathrm{M^{2+}}] = [\mathrm{X^-}] = 1\ \mathrm{M}\),
+\([\mathrm{M^+}] = K_\mathrm{sp}\), so
+\[
+E^\circ(\mathrm{M^{2+}/MX}) = E^\circ(\mathrm{M^{2+}/M^+}) - 0.0591\log K_\mathrm{sp},
+\]
+which is \emph{higher}, because \(\log K_\mathrm{sp}\) is negative.
+\end{derivbox}
+
+\inwords{Every factor of ten by which the free ion is held down moves a one-electron potential by \(0.0591\ \mathrm{V}\):
+down if the oxidised form is trapped, up if the reduced form is.}
+
+For silver chloride, \(0.80 + 0.0591\log(1.8\times10^{-10}) = 0.80 - 0.58 = +0.22\ \mathrm{V}\), the measured value (this is
+Example~\ref{ex:echem-ksp} run backwards). For gold in cyanide, \(\log\beta_2 = 38.3\) for \(\mathrm{[Au(CN)_2]^-}\), so
+\(E^\circ = 1.69 - 0.0591(38.3) = -0.57\ \mathrm{V}\) (measured \(-0.60\)): a complex \(10^{38}\) times more stable than the free ion
+drags the potential of the noblest metal down by more than two volts, and air can then oxidise gold.
+
+\begin{exbox}{Why copper(II) oxidises iodide}\label{ex:echem-cui}
+\textbf{Question.} \(E^\circ(\mathrm{Cu^{2+}/Cu^+}) = +0.16\ \mathrm{V}\) lies \emph{below} \(E^\circ(\mathrm{I_2/I^-}) = +0.54\ \mathrm{V}\), yet
+potassium iodide added to copper(II) sulphate gives white CuI and brown iodine. Explain with
+\(K_\mathrm{sp}(\mathrm{CuI}) = 1.1\times10^{-12}\), and find \(K\) for \(\mathrm{2Cu^{2+} + 4I^- \to 2CuI(s) + I_2}\).
+
+\textbf{What we know.} The two potentials; \(K_\mathrm{sp}\); the precipitate removes \(\mathrm{Cu^+}\), the reduced form of the copper couple.
+
+\textbf{Plan.} Step 4 of the derivation gives the potential of \(\mathrm{Cu^{2+} + I^- + e^- \to CuI(s)}\); then
+\(E^\circ_\mathrm{cell}\) and \(\log K = nE^\circ_\mathrm{cell}/0.0591\) with \(n = 2\).
+
+\textbf{Solve.}
+\[
+E^\circ(\mathrm{Cu^{2+}/CuI}) = 0.16 - 0.0591\log(1.1\times10^{-12}) = 0.16 + 0.71 = +0.87\ \mathrm{V}.
+\]
+Now \(E^\circ_\mathrm{cell} = 0.87 - 0.54 = +0.33\ \mathrm{V} > 0\): the reaction goes. \(\log K = 2(0.33)/0.0591 = 11.2\), so
+\(K \approx 10^{11}\).
+
+\textbf{Check.} Tabulated, \(E^\circ(\mathrm{Cu^{2+}/CuI}) = +0.86\ \mathrm{V}\). Without the precipitate the cell would be
+\(0.16 - 0.54 = -0.38\ \mathrm{V}\); trapping copper(I) as CuI reverses the verdict. This is the reaction of the iodometric
+estimation of copper (\chref{ch:redox}, Example~\ref{ex:redox-iodometry-copper}).
+\end{exbox}
+
+\begin{misconception}
+``A couple's standard potential decides the reaction whatever else is in the solution.'' A tabulated \(E^\circ\) assumes
+both forms at \(1\ \mathrm{M}\). A precipitating or complexing reagent changes the couple itself, and with it the potential, often
+by more than the gap between two neighbouring entries in the series.
+\end{misconception}
+
+Volume~III uses these shifts to explain the cyanide extraction of gold and silver (\chref{ch:metallurgy},
+Section~\ref{sec:metal-cyanide-why}) and the chemistry of copper(I) iodide (\chref{ch:dfblock},
+Example~\ref{ex:dfblk-cu-iodide}).
+
 \subsubsection{Where the Nernst equation stops working}
 
 The derivation used \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q\) with concentrations, and that form is exact only for
@@ -917,6 +989,8 @@ solution, where zinc dissolves.)
 \item Why can a solubility product be found from potentials although dissolving is not a redox reaction? (Because the
 dissolving is the sum of two electrode reactions, so it has an \(E^\circ_\mathrm{cell}\), and
 \(\log K = nE^\circ_\mathrm{cell}/0.0591\).)
+\item Why is \(E^\circ(\mathrm{AgCl/Ag})\) lower than \(E^\circ(\mathrm{Ag^+/Ag})\)? (The precipitate holds the oxidised form,
+\(\mathrm{Ag^+}\), at \(K_\mathrm{sp}\); \(E^\circ(\mathrm{AgCl/Ag}) = 0.80 + 0.0591\log K_\mathrm{sp} = +0.22\ \mathrm{V}\).)
 \end{enumerate}
 \end{remarkbox}
 

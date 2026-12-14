@@ -34,7 +34,9 @@ the two mechanisms of nucleophilic substitution, S\textsubscript{N}2 and S\texts
 their stereochemistry (which needs the \emph{R}/\emph{S} language of \chref{ch:isomerism}), the two
 elimination mechanisms E1 and E2 that compete with them, and how four factors (substrate, reagent, solvent,
 temperature) decide among all four. Every argument there is one of the electronic and steric arguments of
-\chref{ch:electronic}: carbocation stability, nucleophiles and electrophiles, energy profiles. The Grignard
+\chref{ch:electronic}: carbocation stability, nucleophiles and electrophiles, energy profiles. The rate laws come
+from the elementary steps and rate-determining step of \chref{ch:kinetics}, which also states the Hammond
+postulate, and the solvent effects from the solvation of ions in \chref{ch:solutions}. The Grignard
 reagent closes that part by turning the electrophilic carbon of a haloalkane into a nucleophilic one. The third
 part explains why haloarenes refuse to do any of this, and how nitro groups make them react after all by a
 third mechanism, S\textsubscript{N}Ar. The chapter ends with the polyhalogen compounds whose uses and hazards
@@ -421,7 +423,8 @@ molecules, which grow with the number of electrons and with contact area; dipole
 molecules; and hydrogen bonds, the strongest, which need an H on N, O or F. Haloalkanes are a good test of that
 scheme, because they have a dipole but no hydrogen bonds.
 
-Haloalkanes are polar, but they cannot hydrogen-bond to one another. Their boiling points\index{haloalkane!physical properties} are higher than those
+Haloalkanes are polar, but they cannot hydrogen-bond to one another (\chref{ch:bonding},
+Section~\ref{sec:bond-effects-hydrogen-bonding}). Their boiling points\index{haloalkane!physical properties} are higher than those
 of the parent alkanes, because the halogen adds mass and many polarisable electrons (stronger London forces)
 as well as a dipole, but lower than those of alcohols of similar molar mass, which hydrogen-bond. For a given
 alkyl group the boiling point rises \(\mathrm{RF < RCl < RBr < RI}\), because the larger, more polarisable
@@ -713,7 +716,8 @@ has a diffuse, easily distorted (polarisable) electron cloud that begins bonding
 fast a reaction gets going (an attack on carbon). Usually the same species is good at both, but a small ion
 wrapped in solvent is slow to attack even if it would bind a proton strongly.}
 
-The solvent therefore matters too. A \textbf{polar protic solvent}\index{solvent!polar protic} (water, alcohols, carboxylic acids) has O--H
+The solvent therefore matters too (\chref{ch:solutions}, Section~\ref{sec:soln-ion-solvation}, describes the
+solvation of ions and the three classes of solvent). A \textbf{polar protic solvent}\index{solvent!polar protic} (water, alcohols, carboxylic acids) has O--H
 or N--H bonds and hydrogen-bonds to anions; a \textbf{polar aprotic solvent}\index{solvent!polar aprotic} (acetone, DMSO, DMF) has a large
 dipole but no O--H or N--H, so it surrounds cations through its negative end but leaves anions bare. A bare
 anion is higher in energy, and hence more reactive, than a hydrogen-bonded one. So S\textsubscript{N}2 is
@@ -809,36 +813,18 @@ overall at the start, \(+1\) and \(-1\) after step 1, and \(\mathrm{H_3O^+}\) wi
 walk in, quickly, to fill the empty place. The speed is set by the slow walk-out.}
 
 \begin{derivbox}{Rate laws from the two mechanisms}
-The rate law is the experimental fingerprint of a mechanism, so it is worth seeing why each mechanism predicts
-the law it does. Two ideas are needed. First, for a single \emph{elementary} step\index{elementary step} (one that happens in one
-molecular encounter), the rate is proportional to the concentration of each species that takes part in it,
-because the chance of the encounter is proportional to each concentration (the same reasoning as the law of
-mass action, \chref{ch:equilibrium}, Section~\ref{sec:eqm-law-mass-action}). Second, when a reaction has
-several steps and one is much slower than the rest, the overall rate equals the rate of that
-\textbf{rate-determining step}\index{rate-determining step}, just as the flow along a road is set by its narrowest point.
+Two results of \chref{ch:kinetics} (Sections~\ref{sec:kin-molecularity} and~\ref{sec:kin-rds}) are all that is
+needed: the rate of an \emph{elementary} step\index{elementary step} is proportional to the concentration of each species that
+takes part in it, and when one step is much slower than the rest, the overall rate is the rate of that
+\textbf{rate-determining step}\index{rate-determining step}, written in terms of the species present before it.
 
-\emph{Why ``proportional to each concentration''?} Picture a litre of solution with some RX molecules and some
-\(\mathrm{Nu^-}\) ions moving at random. Double the number of RX molecules and each nucleophile meets an RX
-molecule twice as often; double the nucleophiles as well and there are twice as many seekers, each meeting
-twice as many targets, so encounters become four times as frequent. Encounters per second are proportional to
-\([\mathrm{RX}]\times[\mathrm{Nu^-}]\). For a step that needs only one molecule (a bond simply breaking), the
-number of breakings per second is proportional to the number of molecules present: rate \(\propto [\mathrm{RX}]\).
+\emph{S\textsubscript{N}2.} There is one elementary step, a collision of RX with \(\mathrm{Nu^-}\), so
+\(\text{rate} = k[\mathrm{RX}][\mathrm{Nu^-}]\): first order in each and second order overall.
 
-\emph{S\textsubscript{N}2.} There is one elementary step, in which RX and \(\mathrm{Nu^-}\) collide. Hence
-\[
-\text{rate} = k[\mathrm{RX}][\mathrm{Nu^-}],
-\]
-first order in each and second order overall: doubling either concentration doubles the rate.
-
-\emph{S\textsubscript{N}1.} Step 1, \(\mathrm{RX \to R^+ + X^-}\), involves RX alone, so its rate is
-\(k_1[\mathrm{RX}]\). Step 2, \(\mathrm{R^+ + Nu \to RNu}\), is so fast that every cation is captured almost as
-soon as it forms; it cannot make the reaction go faster than cations are supplied. So
-\[
-\text{rate} = k_1[\mathrm{RX}],
-\]
-and the concentration of the nucleophile does not appear: adding more nucleophile only captures the same
-cations sooner. A rate law that contains [Nu] rules out S\textsubscript{N}1; one that does not rules out
-S\textsubscript{N}2.
+\emph{S\textsubscript{N}1.} The slow step, \(\mathrm{RX \to R^+ + X^-}\), involves RX alone; the fast capture
+\(\mathrm{R^+ + Nu \to RNu}\) cannot go faster than cations are supplied. So \(\text{rate} = k_1[\mathrm{RX}]\), and
+adding more nucleophile only captures the same cations sooner. A rate law that contains [Nu] rules out
+S\textsubscript{N}1; one that does not rules out S\textsubscript{N}2.
 \end{derivbox}
 
 \inwords{The rate law lists who is present at the bottleneck. If the nucleophile appears, it was at the
@@ -866,7 +852,8 @@ positive charge and lowers the energy. Alkyl groups do so by their +I effect and
 neighbouring C--H bond overlaps a little with the empty orbital, \chref{ch:electronic},
 Section~\ref{sec:elec-hyperconjugation}); an
 adjacent C=C or benzene ring does so far more strongly by resonance. Because the transition state of the
-ionisation looks very like the cation (the Hammond postulate\index{Hammond postulate} of \chref{ch:electronic}), whatever stabilises the
+ionisation looks very like the cation (the Hammond postulate\index{Hammond postulate} of \chref{ch:kinetics},
+Section~\ref{sec:kin-hammond}), whatever stabilises the
 cation lowers the barrier. In formic acid, a strongly ionising solvent, 2-bromo-2-methylpropane reacts about
 \(10^8\) times faster than bromomethane.
 
@@ -885,7 +872,9 @@ offers no such help, and ionisation is then too slow to observe. A strong nucleo
 does not take part until after the slow step; weak nucleophiles such as water and alcohols serve, and when the
 solvent itself is the nucleophile the reaction is called \emph{solvolysis}\index{solvolysis}.
 
-This is the same reason salt dissolves in water but not in petrol (\chref{ch:bonding}): separating opposite
+This is the same reason salt dissolves in water but not in petrol (\chref{ch:bonding},
+Section~\ref{sec:bond-properties-ionic-compounds}; solvation of ions, \chref{ch:solutions},
+Section~\ref{sec:soln-ion-solvation}): separating opposite
 charges costs a great deal of energy unless something surrounds each ion and pays part of the cost. In the
 S\textsubscript{N}1 transition state the charges are only half-formed, but the solvent already starts paying.
 
@@ -1289,7 +1278,8 @@ Ethanolic (``alcoholic'') KOH\index{alcoholic potassium hydroxide} contains etho
 and favours elimination; aqueous KOH favours substitution\index{aqueous potassium hydroxide}.
 \item \textbf{The temperature.} Elimination turns two particles into three
 (\(\mathrm{RX + B^- \to alkene + BH + X^-}\)), so it has the larger entropy increase. In
-\(\Delta_\mathrm{r}G = \Delta_\mathrm{r}H - T\Delta_\mathrm{r}S\) (\chref{ch:thermo}) the \(-T\Delta_\mathrm{r}S\) term grows with \(T\), so heating
+\(\Delta_\mathrm{r}G = \Delta_\mathrm{r}H - T\Delta_\mathrm{r}S\) (\chref{ch:thermo},
+Section~\ref{sec:thermo-temperature-dependence-crossover}) the \(-T\Delta_\mathrm{r}S\) term grows with \(T\), so heating
 favours elimination over substitution.
 \end{enumerate}
 \end{ideabox}
@@ -1301,7 +1291,7 @@ between substitution and elimination.}
 
 The temperature argument deserves one more sentence, because it is the only factor that comes from
 thermodynamics rather than from electrons. Counting particles is a quick way to compare entropy changes
-(\chref{ch:thermo}): more particles means more ways to arrange the energy and the matter, so the elimination
+(\chref{ch:thermo}, Section~\ref{sec:thermo-entropy-measure-dispersal}): more particles means more ways to arrange the energy and the matter, so the elimination
 products are favoured by entropy. At low temperature the \(\Delta_\mathrm{r}H\) term dominates and the two pathways are
 closer; as \(T\) rises, the \(-T\Delta_\mathrm{r}S\) term grows and tips the balance further towards elimination. (Strictly,
 the rates depend on the activation barriers rather than on \(\Delta_\mathrm{r}G\) of the overall reaction, but the
@@ -1549,7 +1539,7 @@ NaOH while chlorobenzene survives boiling with it. Converting chlorobenzene to p
   \(\mathrm{CH_3Cl}\), Table~\ref{tab:halo-cx-bonds}) and harder to break.
 \item
   \textbf{Hybridisation.} The carbon is sp\(^2\); its greater \(s\)-character (33\% against 25\% for
-  sp\(^3\), \chref{ch:bonding}, Section~\ref{sec:bond-problem-hybridisation-solves}) holds the bonding electrons
+  sp\(^3\), \chref{ch:bonding}, Section~\ref{sec:bond-worked-assignments}) holds the bonding electrons
   closer to the carbon nucleus, making the bond shorter and stronger.
 \item
   \textbf{No S\textsubscript{N}1 route.} Ionisation would give a phenyl cation\index{phenyl cation}, whose empty orbital is an
@@ -1863,7 +1853,8 @@ ozone.
 \textbf{Freons}\index{freon} (chlorofluorocarbons, CFCs)\index{chlorofluorocarbon} such as \(\mathrm{CCl_2F_2}\) (freon-12) are unreactive,
 non-toxic and non-flammable, which made them ideal refrigerants and aerosol propellants. That very stability
 lets them survive long enough to reach the stratosphere, where ultraviolet light breaks the C--Cl bond, and
-each chlorine atom destroys thousands of ozone molecules in a radical chain\index{ozone!depletion}:
+each chlorine atom destroys thousands of ozone molecules in a radical chain\index{ozone!depletion} (the catalytic chain of
+\chref{ch:kinetics}, Section~\ref{sec:kin-chain}):
 \[
 \mathrm{Cl^{\bullet} + O_3 \to ClO^{\bullet} + O_2}, \qquad \mathrm{ClO^{\bullet} + O \to Cl^{\bullet} + O_2}
 \]
@@ -1876,7 +1867,8 @@ ozone.}
 
 Why does ultraviolet light break the C--Cl bond and not the C--F bonds? The C--Cl bond (about 351
 \(\mathrm{kJ\,mol^{-1}}\) in Table~\ref{tab:halo-cx-bonds}) is much weaker than C--F (452), and the ultraviolet light
-that reaches the stratosphere, but not the ground, carries enough energy per photon to break the weaker bond.
+that reaches the stratosphere, but not the ground, carries enough energy per photon (\(E = h\nu\), \chref{ch:atom},
+Section~\ref{sec:atom-planck-s-quantum}) to break the weaker bond.
 This is homolysis\index{homolysis}, the free-radical bond breaking of \chref{ch:electronic}: each atom keeps one electron of the
 pair. The replacement compounds (HFCs\index{hydrofluorocarbon}, such as \(\mathrm{CH_2FCF_3}\)) contain no chlorine at all, so they cannot
 start the cycle. (Energy alone is not enough: the molecule must also absorb the light, and CFCs absorb only below

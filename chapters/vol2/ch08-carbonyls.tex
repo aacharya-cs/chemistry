@@ -22,8 +22,8 @@ the electrons of the C=O bond, and the answers carry straight on into acids, ami
 
 \begin{motivbox}{What this chapter does, and what it builds on}
 The chapter is built on one bond. It starts with the structure of the C=O group: sp\(^2\) hybridisation and
-the \(\pi\) bond from \chref{ch:bonding}, and the electronegativity difference and bond polarity from the same
-chapter, which together make the carbonyl carbon electron-poor. Naming follows the rules of
+the \(\pi\) bond from \chref{ch:bonding}, and the electronegativity difference, bond polarity and lopsided frontier
+orbitals (HOMO and LUMO) from the same chapter, which together make the carbonyl carbon electron-poor. Naming follows the rules of
 \chref{ch:orgfound}. Aldehydes and ketones are made mostly by oxidising the alcohols of \chref{ch:alcohols}
 and by reactions of the hydrocarbons of \chref{ch:hydrocarbons}. The second part is the central reaction,
 \textbf{nucleophilic addition}: it uses the nucleophiles and electrophiles, the inductive and resonance
@@ -106,44 +106,15 @@ C=O.
 \figcaption{fig:carbonyl-carbonyl-group-resonance}{The carbonyl group as a resonance hybrid. The curly arrow moves the \(\pi\) pair onto oxygen to give the dipolar structure, in which carbon has only six electrons. The real molecule (right) lies between the two: carbon carries a partial positive charge (\(\delta+\)) and is the target of nucleophiles; oxygen carries a partial negative charge (\(\delta-\)) and two lone pairs, and is the site that protons and Lewis acids attack.}
 \end{figure}
 
-\textbf{Polarity from the orbitals.} Electronegativity tells us that the \(\pi\) pair leans towards oxygen;
-molecular orbital theory (\chref{ch:bonding}, Section~\ref{sec:bond-core-idea-lcao}) tells us how, and it
-gives one extra piece of information that resonance cannot. The diagrams of that chapter were built mostly for two
-atoms of the same element, as in \(\mathrm{H_2}\) or \(\mathrm{N_2}\), whose atomic orbitals have the same
-energy; for CO it only noted that the oxygen orbitals lie lower. Carbon and oxygen are different, and here that
-difference matters. Oxygen has two more protons in its nucleus than carbon, and its \(2p\) electrons feel a larger
-effective nuclear charge, so they are held more tightly: the ionisation enthalpy of oxygen is
-1314~\(\mathrm{kJ\,mol^{-1}}\) against 1086~\(\mathrm{kJ\,mol^{-1}}\) for carbon (\chref{ch:periodic}). On an
-energy diagram the oxygen \(2p\) orbital therefore sits \emph{lower} than the carbon \(2p\) orbital
-(Figure~\ref{fig:carbonyl-pi-mo-levels}). When two orbitals of unequal energy combine, the rule (stated here
-without proof, because showing it needs the mathematics of quantum mechanics) is that each molecular orbital
-looks most like the atomic orbital nearest to it in energy:
-\begin{itemize}
-\tightlist
-\item the \textbf{bonding} \(\pi\) orbital lies closer to the oxygen \(2p\) level, so it is built mostly from
-  oxygen's orbital and has its larger lobe on oxygen. The two \(\pi\) electrons live in this orbital, and so
-  they spend more of their time near oxygen. That is the \(\delta-\) on oxygen and the \(\delta+\) on carbon,
-  arrived at from energies rather than from a table of electronegativities;
-\item the \textbf{antibonding} \(\pi^*\) orbital lies closer to the carbon \(2p\) level, so it is built mostly
-  from carbon's orbital and has its larger lobe on carbon. It is empty. It is the lowest empty orbital of the
-  group, and an incoming pair of electrons (a nucleophile) must go into it. Because the orbital is largest on
-  carbon, the nucleophile bonds to carbon.
-\end{itemize}
-The highest \emph{filled} orbitals of the group are not the \(\pi\) pair but the two oxygen lone pairs (marked
-\(n\), for non-bonding, in Figure~\ref{fig:carbonyl-pi-mo-levels}). These are the electrons most easily
-offered to an electron-seeker, which is why a proton or a Lewis acid binds to oxygen. So the orbital picture
-explains both ends of the group at once: electrons \emph{arrive} at carbon (the large lobe of the empty
-\(\pi^*\)) and electrons \emph{leave} from oxygen (the lone pairs).
-
-\begin{figure}[htbp]
-\centering
-\tikzfig{carbonyl_pi_mo_levels}
-\figcaption{fig:carbonyl-pi-mo-levels}{The \(\pi\) orbitals of the carbonyl group (schematic energies). The oxygen \(2p\) orbital starts lower than the carbon \(2p\). The filled bonding \(\pi\) orbital lies nearer the oxygen level and is larger on oxygen, so the \(\pi\) pair is shared unequally (\(\delta-\) on O). The empty \(\pi^*\) orbital lies nearer the carbon level and is larger on carbon, so a nucleophile bonds to carbon. The oxygen lone pairs (\(n\)) are the highest filled level, so protons and Lewis acids bind to oxygen. Blue and red lobes have opposite signs; in \(\pi^*\) the sign changes across the bond (a node between C and O).}
-\end{figure}
-
-\inwords{Oxygen's orbitals are lower in energy than carbon's, so the bonding orbital (which holds the
-electrons) belongs mostly to oxygen and the empty antibonding orbital (which receives new electrons) belongs
-mostly to carbon. Electrons sit on oxygen; new electrons are accepted at carbon.}
+\textbf{Polarity from the orbitals.} Molecular orbital theory gives the same polarity and one thing more
+(\chref{ch:bonding}, Sections~\ref{sec:bond-heteronuclear-mo} and~\ref{sec:bond-homo-lumo}, where the carbonyl
+\(\pi\) system is the worked case of Figure~\ref{fig:bond-heteronuclear-pi-mo}). The oxygen \(2p\) orbital lies
+lower than the carbon \(2p\) (ionisation enthalpies 1314 against 1086~\(\mathrm{kJ\,mol^{-1}}\)), and each molecular
+orbital resembles the atomic orbital nearer to it in energy. So the filled bonding \(\pi\) orbital is larger on
+oxygen (the \(\delta-\) end), while the empty \(\pi^*\) orbital, the \textbf{LUMO}\index{HOMO and LUMO} of the group,
+is larger on carbon: an incoming nucleophile must put its pair into \(\pi^*\), and so bonds to carbon. The highest
+filled orbitals, the \textbf{HOMO}, are the two oxygen lone pairs (\(n\)), which is why a proton or a Lewis acid
+binds to oxygen. Electrons \emph{arrive} at carbon and \emph{leave} from oxygen.
 
 \begin{ideabox}{Two ends, two roles}
 The carbonyl group has an electron-poor end and an electron-rich end. \textbf{Carbon} is the electrophilic
@@ -591,7 +562,7 @@ electrophile) bonds to the oxygen. Overall, \(\mathrm{H{-}Nu}\) adds across C=O.
 reach the carbon from above or below the plane, never from within it (the plane is crowded by R, R\('\) and
 the oxygen lone pairs). The electrons it brings must go into an empty orbital, and the lowest empty orbital of
 C=O is the \(\pi^*\) (antibonding) orbital, whose larger lobe is on carbon, the less electronegative atom
-(Figure~\ref{fig:carbonyl-pi-mo-levels}).
+(\chref{ch:bonding}, Figure~\ref{fig:bond-heteronuclear-pi-mo}).
 Overlap with that lobe is best when the nucleophile approaches at about \(90^\circ\) to the C=O bond; but the filled
 \(\pi\) cloud, concentrated on oxygen, repels the incoming electron pair, which pushes the approach a little
 away from oxygen. Experiment (from the crystal structures of molecules in which a nucleophilic atom sits near
@@ -806,7 +777,9 @@ carbocation is the one least eager to react.
 \end{figure}
 
 The two arguments meet in one energy diagram (Figure~\ref{fig:carbonyl-addition-energy-profile}; energy
-profiles were introduced in \chref{ch:electronic}, Section~\ref{sec:elec-energy-profiles-one}). The
+profiles are taught in \chref{ch:kinetics}, Sections~\ref{sec:kin-activation-energy}
+and~\ref{sec:kin-multistep-profile}, and applied to organic reactions in \chref{ch:electronic},
+Section~\ref{sec:elec-energy-profiles-one}). The
 electronic effect lowers the starting ketone; the steric effect raises the crowded transition state and
 product. Either change widens the gap between reactant and transition state, so the ketone reacts more
 slowly, and either makes the tetrahedral product less favoured relative to the starting material, so where
@@ -1158,7 +1131,8 @@ OR\('\) in place of OH, and a second alcohol adds. Remove the water and the game
 water and it runs backward.}
 
 Why are the forward and backward reactions both possible, and what decides the direction? Every step is
-reversible, so by Le Chatelier's principle (\chref{ch:equilibrium}) the outcome is set by the amounts: making
+reversible, so by Le Chatelier's principle (\chref{ch:equilibrium},
+Section~\ref{sec:eqm-changing-concentration}) the outcome is set by the amounts: making
 the acetal produces water, so removing the water as it forms (or using a large excess of dry alcohol) drives
 the reaction forward; adding plenty of water with acid drives it back to the carbonyl compound. The ring with
 ethane-1,2-diol forms more easily for an entropy reason: one diol molecule supplies both OR groups, so two
@@ -1319,18 +1293,10 @@ step is too slow. One requirement rises with pH, the other falls, and the rate, 
 through a maximum in between (Figure~\ref{fig:carbonyl-ph-rate-profile}).
 
 \begin{methodbox}{Maths toolkit: what fraction of a weak base is free?}\label{tk:carbonyl-free-base}
-For a base B whose conjugate acid \(\mathrm{BH^+}\) has acid constant \(K_a\), the Henderson--Hasselbalch
-equation (\chref{ch:equilibrium}, Section~\ref{sec:eqm-buffer-solutions-henderson}) reads
-\(\mathrm{pH} = \mathrm{p}K_a + \log([\mathrm{B}]/[\mathrm{BH^+}])\).
-\begin{enumerate}
-\tightlist
-\item Rearrange for the logarithm: \(\log([\mathrm{B}]/[\mathrm{BH^+}]) = \mathrm{pH} - \mathrm{p}K_a\).
-\item Undo the logarithm: \([\mathrm{B}]/[\mathrm{BH^+}] = 10^{\mathrm{pH}-\mathrm{p}K_a}\). Call this ratio \(r\).
-\item Turn the ratio into a fraction: \(r\) parts free base to 1 part \(\mathrm{BH^+}\), so fraction free
-  \(= r/(1+r)\).
-\end{enumerate}
-Rules of thumb: at pH = p\(K_a\) half the base is free; each pH unit below p\(K_a\) cuts the free fraction by
-about ten; each unit above brings it closer to 1.
+From \(K_a\) of \(\mathrm{BH^+}\) (\chref{ch:equilibrium}, Section~\ref{sec:eqm-species-fractions}), the ratio
+free base : protonated base is \(r = [\mathrm{B}]/[\mathrm{BH^+}] = 10^{\mathrm{pH}-\mathrm{p}K_a}\), so the
+fraction free is \(r/(1+r)\). At pH = p\(K_a\) half the base is free; each pH unit below p\(K_a\) cuts the free
+fraction by about ten; each unit above brings it closer to 1.
 \end{methodbox}
 
 \begin{exbox}{How much hydroxylamine is free to react?}\label{ex:carbonyl-free-hydroxylamine}
@@ -1890,8 +1856,8 @@ hydroxide (water has p\(K_a\) 15.7) convert propanone completely into its enolat
 \textbf{What we know.} The two p\(K_a\) values, and \(K_a = 10^{-\mathrm{p}K_a}\) (the logarithm toolkit of
 \chref{ch:equilibrium}, Section~\ref{sec:eqm-ph-scale}). For a proton transfer
 \(\mathrm{HA + B^- \rightleftharpoons A^- + HB}\), \(K = K_a(\mathrm{HA})/K_a(\mathrm{HB})\), so
-\(\log K = \mathrm{p}K_a(\mathrm{HB}) - \mathrm{p}K_a(\mathrm{HA})\) (\chref{ch:electronic},
-Section~\ref{sec:elec-makes-acid-strong}).
+\(\log K = \mathrm{p}K_a(\mathrm{HB}) - \mathrm{p}K_a(\mathrm{HA})\) (\chref{ch:equilibrium},
+Section~\ref{sec:eqm-proton-transfer}).
 
 \textbf{What we want.} The ratio of the two \(K_a\) values, and \(K\) for propanone plus hydroxide.
 
@@ -2294,7 +2260,8 @@ side: \(\mathrm{C_6H_5CH{=}CHCOCH{=}CHC_6H_5}\), \textbf{1,5-diphenylpenta-1,4-d
 \textbf{Check.} Atom bookkeeping: \(\mathrm{C_7H_6O + C_3H_6O - H_2O = C_{10}H_{10}O}\) for benzalacetone, and
 adding a second \(\mathrm{C_7H_6O}\) with loss of another \(\mathrm{H_2O}\) gives \(\mathrm{C_{17}H_{14}O}\), as
 stated. The yellow colour fits: the dibenzalacetone \(\pi\) system runs unbroken from one ring through both C=C
-and the C=O to the other ring, and long conjugated systems absorb visible light.
+and the C=O to the other ring, and long conjugated systems absorb visible light (\chref{ch:atom},
+Section~\ref{sec:atom-colour-absorption}).
 \end{exbox}
 
 \begin{connection}

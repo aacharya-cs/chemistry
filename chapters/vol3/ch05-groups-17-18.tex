@@ -19,8 +19,8 @@ Groups 17 and 18 close the \(p\)-block. Every fact in the chapter is predicted f
 \chref{ch:periodic}: the configuration \(ns^2np^5\), one electron short of a noble gas, explains why the halogens
 take electrons; their radii, ionisation enthalpies, electron-gain enthalpies (including the anomaly of chlorine
 against fluorine met in Section~\ref{sec:periodic-chlorine-fluorine-anomaly}) and electronegativities explain the
-trends down the group. The bond enthalpies of \chref{ch:bonding} and the energy cycles of \chref{ch:thermo} (Hess's
-law, Section~\ref{sec:thermo-part-hess-s-law}) explain why fluorine, not chlorine, is the strongest oxidant, and
+trends down the group. The bond enthalpies of \chref{ch:bonding} and the energy cycle of \chref{ch:redox} (Hess's
+law applied to electrode potentials, Section~\ref{sec:redox-cycle-fluorine}) explain why fluorine, not chlorine, is the strongest oxidant, and
 the electrode potentials of \chref{ch:redox} (Table~\ref{tab:redox-electrochemical-series}) put a number on it.
 VSEPR theory (\chref{ch:bonding}, Section~\ref{sec:bond-part-molecular-shape-vsepr}) gives the shapes of the interhalogens, the
 oxoacids and the compounds of xenon, and the acid-strength arguments of \chref{ch:equilibrium}
@@ -203,11 +203,10 @@ easily liquefied by pressure and is shipped as a liquid in steel cylinders.
 
 \subsubsection{Why the halogens are coloured}
 
-Why should a halogen be coloured at all\index{halogen!colour}, when most simple molecules (hydrogen, nitrogen, oxygen) are colourless? A
-substance is coloured when it absorbs part of visible light, the photons with energy between about \(160\) and
-\(300\ \mathrm{kJ\,mol^{-1}}\) (wavelengths of about \(750\) to \(400\ \mathrm{nm}\)); we see the light that is
-left, the \emph{complementary} colour. Absorption happens when a photon has just the energy to lift an electron
-from a filled orbital to an empty one. In an \(\mathrm{X_2}\) molecule the highest filled orbitals are the
+Why should a halogen be coloured at all\index{halogen!colour}, when most simple molecules (hydrogen, nitrogen, oxygen) are colourless?
+\chref{ch:atom} (Section~\ref{sec:atom-colour-absorption}) gave the general answer: a substance is coloured when the gap
+between a filled and an empty level lies in the visible window (\(700\) to \(400\ \mathrm{nm}\), about \(170\) to
+\(300\ \mathrm{kJ\,mol^{-1}}\)), and we see the \emph{complementary} colour of the light absorbed. In an \(\mathrm{X_2}\) molecule the highest filled orbitals are the
 antibonding \(\pi^*\) orbitals made from the outer \(p\) orbitals, and the lowest empty one is the antibonding
 \(\sigma^*\) orbital (the same molecular-orbital ladder as for \(\mathrm{F_2}\) in \chref{ch:bonding},
 Section~\ref{sec:bond-energy-level-ordering}). The gap between them is small enough to fall in or near the visible
@@ -230,7 +229,7 @@ density into iodine's \(\sigma^*\) orbital and change the gap.
 \begin{misconception}
 ``Iodine is violet because it absorbs violet light.'' A coloured substance shows the colour it does \emph{not}
 absorb. Iodine vapour absorbs mainly yellow-green light (around \(520\)--\(540\ \mathrm{nm}\)) and transmits red and
-blue, which together look violet. Always pair an observed colour with its complement on the colour wheel.
+blue, which together look violet. Always pair an observed colour with its complement on the colour wheel (\chref{ch:atom}, Figure~\ref{fig:atom-colour-wheel}).
 \end{misconception}
 
 \subsubsection{The X--X bond enthalpy, and why F--F is weak}
@@ -241,7 +240,8 @@ bond of all, yet its bond enthalpy, \(158.8\ \mathrm{kJ\,mol^{-1}}\), is barely 
 (Figure~\ref{fig:phx-halogen-trends}). The reason is again size. The F--F bond is only \(143\ \mathrm{pm}\) long,
 so the three lone pairs on each fluorine atom are pressed close to the three on the other, and their repulsion
 pulls the bond apart. In chlorine the lone pairs are farther apart, in a larger molecule, and the repulsion matters
-much less. The weakness of the F--F bond is the single most important number in fluorine chemistry: it makes
+much less (the same crowding behind the chlorine--fluorine electron-gain anomaly, \chref{ch:periodic},
+Section~\ref{sec:periodic-chlorine-fluorine-anomaly}). The weakness of the F--F bond is the single most important number in fluorine chemistry: it makes
 fluorine atoms cheap to produce, so fluorine reacts fast and, as Section~\ref{sec:phx-oxidising} shows, very
 exothermically.
 
@@ -335,32 +335,18 @@ E^\circ(\mathrm{F_2/F^-}) = +2.87\ \mathrm{V} > E^\circ(\mathrm{Cl_2/Cl^-}) = +1
 \end{gather*}
 So the oxidising power falls down the group, \(\mathrm{F_2 > Cl_2 > Br_2 > I_2}\), and fluorine stands far above
 the rest. This much the periodic table predicts. What it does not predict is the size of fluorine's lead, nor how
-it can lead at all when chlorine has the more negative electron-gain enthalpy. To see why, follow the change
-\(\mathrm{\tfrac12X_2 \to X^-(aq)}\) through steps whose energies we know.
-
-\begin{derivbox}{The energy cycle for \texorpdfstring{$\tfrac12\mathrm{X_2} \to \mathrm{X^-(aq)}$}{1/2 X2 -> X-(aq)}}
-Hess's law (\chref{ch:thermo}) says that the enthalpy change from a start to a finish is the same by any route. Take
-the route through three steps whose enthalpies are tabulated:
-\begin{enumerate}[leftmargin=*,itemsep=1pt]
-\item \emph{Atomisation:} \(\mathrm{\tfrac12X_2}\) (in its standard state) \(\mathrm{\to X(g)}\),
-\(\Delta_\mathrm{a}H\). For fluorine and chlorine this is half the bond enthalpy; for bromine (a liquid) and iodine
-(a solid) it also includes half the enthalpy of vaporisation or sublimation.
-\item \emph{Electron gain:} \(\mathrm{X(g) + e^- \to X^-(g)}\), \(\Delta_\mathrm{eg}H\).
-\item \emph{Hydration:} \(\mathrm{X^-(g) \to X^-(aq)}\), \(\Delta_\mathrm{hyd}H\).
-\end{enumerate}
-Adding the three steps gives the overall enthalpy change:
+it can lead at all when chlorine has the more negative electron-gain enthalpy. The answer is the energy
+cycle\index{energy cycle!oxidising power of halogens} of \chref{ch:redox} (Sections~\ref{sec:redox-energy-cycles}
+and~\ref{sec:redox-cycle-fluorine}): by Hess's law the change \(\mathrm{\tfrac12X_2 \to X^-(aq)}\) is split into atomisation
+(half the bond enthalpy for fluorine and chlorine; for liquid bromine and solid iodine it also includes half the enthalpy
+of vaporisation or sublimation), electron gain and hydration,
 \[
-\Delta_\mathrm{r}H\big(\mathrm{\tfrac12X_2 \to X^-(aq)}\big) = \Delta_\mathrm{a}H + \Delta_\mathrm{eg}H + \Delta_\mathrm{hyd}H .
+\Delta_\mathrm{r}H\big(\mathrm{\tfrac12X_2 \to X^-(aq)}\big) = \Delta_\mathrm{a}H + \Delta_\mathrm{eg}H + \Delta_\mathrm{hyd}H ,
 \]
-For fluorine and chlorine, with \(\Delta_\mathrm{a}H = 79\) and \(122\ \mathrm{kJ\,mol^{-1}}\):
-\begin{align*}
-\text{F:}\quad \Delta_\mathrm{r}H &= 79 + (-328) + (-515) = -764\ \mathrm{kJ\,mol^{-1}},\\
-\text{Cl:}\quad \Delta_\mathrm{r}H &= 122 + (-349) + (-381) = -608\ \mathrm{kJ\,mol^{-1}}.
-\end{align*}
-Fluorine releases \(156\ \mathrm{kJ\,mol^{-1}}\) more. Step by step: atomisation favours fluorine by
-\(43\ \mathrm{kJ\,mol^{-1}}\) (its weak bond), electron gain favours chlorine by \(21\), and hydration favours
-fluorine by \(134\) (its small ion holds water molecules very tightly). The two ``size'' terms win easily.
-\end{derivbox}
+giving F \(79 - 328 - 515 = -764\) and Cl \(121 - 349 - 381 = -609\ \mathrm{kJ\,mol^{-1}}\). Fluorine releases
+\(155\ \mathrm{kJ\,mol^{-1}}\) more: atomisation favours it by \(42\) (its weak bond), electron gain favours chlorine by
+\(21\), and hydration favours fluorine by \(134\) (its small ion holds water molecules very tightly). The two ``size''
+terms win easily. The difference is worth about \(155/96.5 = 1.6\ \mathrm{V}\), against a measured \(2.87 - 1.36 = 1.51\ \mathrm{V}\).
 
 \inwords{Turning fluorine molecules into fluoride ions in water is cheap to start (the F--F bond is weak) and very
 rewarding at the end (the tiny \(\mathrm{F^-}\) ion is gripped by water). Chlorine wins only the middle step, and by
@@ -372,27 +358,28 @@ with totals of \(-560\) and \(-493\ \mathrm{kJ\,mol^{-1}}\), in exactly the orde
 \begin{figure}[htbp]
 \centering
 \tikzfig{phx_oxidising_cycle}
-\figcaption{fig:phx-oxidising-cycle}{Enthalpy changes for \(\tfrac12\mathrm{X_2} \to \mathrm{X^-(aq)}\) for fluorine and chlorine (\(\mathrm{kJ\,mol^{-1}}\)). Chlorine gains more in electron gain (the middle step), but fluorine spends less on atomisation and gains far more on hydration, so its overall change is \(156\ \mathrm{kJ\,mol^{-1}}\) more negative. This is why F\(_2\) is the strongest oxidant.}
+\figcaption{fig:phx-oxidising-cycle}{Enthalpy changes for \(\tfrac12\mathrm{X_2} \to \mathrm{X^-(aq)}\) for fluorine and chlorine (\(\mathrm{kJ\,mol^{-1}}\)). Chlorine gains more in electron gain (the middle step), but fluorine spends less on atomisation and gains far more on hydration, so its overall change is \(155\ \mathrm{kJ\,mol^{-1}}\) more negative. This is why F\(_2\) is the strongest oxidant.}
 \end{figure}
 
 \begin{exbox}{From the energy cycle to the electrode potentials}\label{ex:phx-cycle-to-e}
-The totals for \(\tfrac12\mathrm{X_2 \to X^-(aq)}\) are F \(-764\), Cl \(-608\), Br \(-560\), I
-\(-493\ \mathrm{kJ\,mol^{-1}}\). Estimate the difference between \(E^\circ(\mathrm{F_2/F^-})\) and
-\(E^\circ(\mathrm{Cl_2/Cl^-})\), and compare with the measured values.
+The totals for \(\tfrac12\mathrm{X_2 \to X^-(aq)}\) are F \(-764\), Cl \(-609\), Br \(-560\), I
+\(-493\ \mathrm{kJ\,mol^{-1}}\). Estimate \(E^\circ(\mathrm{Cl_2/Cl^-}) - E^\circ(\mathrm{Br_2/Br^-})\) and
+\(E^\circ(\mathrm{Br_2/Br^-}) - E^\circ(\mathrm{I_2/I^-})\), and compare with the measured values.
 
-\textbf{What we know.} One electron is transferred per halide ion. From \chref{ch:redox}, \(\Delta_\mathrm{r}G^\circ =
--nFE^\circ\) with \(F = 96\,485\ \mathrm{C\,mol^{-1}}\), so an energy difference of
-\(96.5\ \mathrm{kJ\,mol^{-1}}\) per mole of electrons corresponds to \(1\ \mathrm{V}\).
-\textbf{What we want.} The estimated \(\Delta E^\circ\), F against Cl.
-\textbf{Plan.} Treat the enthalpy difference as if it were a Gibbs energy difference (the entropy terms are similar
-for the two halogens and largely cancel), and divide by \(96.5\).
+\textbf{What we know.} One electron is transferred per halide ion; \(96.5\ \mathrm{kJ\,mol^{-1}}\) per mole of electrons
+corresponds to \(1\ \mathrm{V}\) (\(\Delta_\mathrm{r}G^\circ = -nFE^\circ\), \chref{ch:redox},
+Section~\ref{sec:redox-cell-potential-gibbs}).
+\textbf{What we want.} The estimated \(\Delta E^\circ\) for each pair.
+\textbf{Plan.} Treat the enthalpy difference as if it were a Gibbs energy difference (the entropy terms are assumed to
+cancel), and divide by \(96.5\).
 
-\textbf{Solve.} Difference \(= -608 - (-764) = 156\ \mathrm{kJ\,mol^{-1}}\). Estimated \(\Delta E^\circ = 156/96.5 =
-1.6\ \mathrm{V}\). Measured: \(2.87 - 1.36 = 1.51\ \mathrm{V}\).
+\textbf{Solve.} Cl against Br: \(-560 - (-609) = 49\ \mathrm{kJ\,mol^{-1}}\), so \(\Delta E^\circ \approx 49/96.5 =
+0.51\ \mathrm{V}\); measured \(1.36 - 1.09 = 0.27\ \mathrm{V}\). Br against I: \(-493 - (-560) = 67\ \mathrm{kJ\,mol^{-1}}\),
+\(\Delta E^\circ \approx 0.69\ \mathrm{V}\); measured \(1.09 - 0.54 = 0.55\ \mathrm{V}\).
 
-\textbf{Check.} The estimate is within \(0.1\ \mathrm{V}\). For chlorine against bromine the same method gives
-\(48/96.5 = 0.50\ \mathrm{V}\) against a measured \(0.27\ \mathrm{V}\): the enthalpy cycle gets the order right but
-not every gap, because entropy terms (hydration of the ions, the change from liquid bromine) do not cancel exactly.
+\textbf{Check.} The cycle gets the order right and the sign of every gap, but not every size (F against Cl it was within
+\(0.1\ \mathrm{V}\)): the entropy terms (hydration of the ions, the change from liquid bromine and solid iodine) do not
+cancel exactly.
 \end{exbox}
 
 \begin{misconception}
@@ -486,7 +473,7 @@ these halide ions (\chref{ch:qualanalysis}, Section~\ref{sec:qual-anion-confirm}
 \(100\ \mathrm{g}\) of water). Explain.
 
 \textbf{What to look for.} Dissolving a salt is a contest between the lattice enthalpy (lost) and the hydration
-enthalpies of the ions (gained); and covalent character from polarisation (Fajans' rules, \chref{ch:bonding},
+enthalpies of the ions (gained) (\chref{ch:thermo}, Section~\ref{sec:thermo-family-solution}); and covalent character from polarisation (Fajans' rules, \chref{ch:bonding},
 Section~\ref{sec:bond-covalent-character-ionic}).
 
 \textbf{Reasoning.} The \(\mathrm{Ag^+}\) ion polarises large, soft anions strongly, so Ag--Cl, Ag--Br and Ag--I have
@@ -1524,10 +1511,11 @@ tetrahedral.
 
 \subsection{Acid strength: two trends explained}\label{sec:phx-oxoacid-strength}
 
-Two comparisons are asked again and again\index{oxoacid!acid strength}\index{acid strength!of oxoacids}. Both are explained by the E--O--H picture of \chref{ch:periodic}
-(Section~\ref{sec:periodic-acidic-basic-oxides}): the more strongly the atom E pulls electron density away from
-the O--H group, the more easily the proton leaves; and the acid strength of \chref{ch:equilibrium}: the more stable
-the anion left behind, the stronger the acid.
+Two comparisons are asked again and again\index{oxoacid!acid strength}\index{acid strength!of oxoacids}. Both are
+applications of the oxoacid rules of \chref{ch:equilibrium} (Section~\ref{sec:eqm-oxoacid-strength}): in every oxoacid
+the proton leaves from an O--H bond, and the acid is stronger the more the rest of the molecule pulls on that bond and
+the better the anion spreads its charge. More terminal oxygens (the largest effect) and a more electronegative central
+atom both strengthen the acid.
 
 \begin{tablebox}{Acid strengths of oxoacids of the halogens at 298 K}
 \centering\small
@@ -1547,39 +1535,27 @@ only their order is certain.
 
 \subsubsection{Same halogen, more oxygens: \texorpdfstring{HOCl $<$ HClO$_2$ $<$ HClO$_3$ $<$ HClO$_4$}{HOCl < HClO2 < HClO3 < HClO4}}
 
-Each added oxygen does two things. First, it is strongly electronegative, so it pulls electron density away from
-the chlorine, which then pulls harder on the O--H oxygen, which in turn weakens the O--H bond: the effect
-is passed along like the inductive effect (\chref{ch:electronic}). Second, and more important, it
-stabilises the anion. In \(\mathrm{ClO^-}\) the negative charge left by the proton has nowhere to go: it sits on
-the single oxygen. In \(\mathrm{ClO_4^-}\) it is spread by resonance over four equivalent oxygens, each carrying a
-quarter of it (Figure~\ref{fig:phx-chlorine-oxoacids}). A charge spread over a larger region is lower in energy, so
-perchlorate is a very stable, very weak base, and the equilibrium \(\mathrm{HClO_4 \rightleftharpoons H^+ +
-ClO_4^-}\) lies far to the right.
+Each added oxygen pulls electron density from the chlorine and, through it, from the O--H bond; more importantly, it
+shares the anion's charge. In \(\mathrm{ClO^-}\) the negative charge sits on the single oxygen; in \(\mathrm{ClO_4^-}\) it
+is spread by resonance over four equivalent oxygens, a quarter on each (Figure~\ref{fig:phx-chlorine-oxoacids}), so
+perchlorate is a very weak base and perchloric acid a very strong acid. Pauling's rule\index{Pauling's rule},
+p\(K_{a1} \approx 8 - 5p\) with \(p\) the number of oxygens carrying no hydrogen (\chref{ch:equilibrium},
+Table~\ref{tab:eqm-pauling-rule}), predicts p\(K_a \approx 8, 3, -2, -7\) for \(p = 0, 1, 2, 3\), against the values
+\(7.5, 2.0, \approx -1, \approx -10\).
 
 \inwords{The more oxygens that can share the negative charge after the proton leaves, the happier the anion is
 without its proton, and the stronger the acid.}
 
-\begin{beyondbox}{Pauling's rule for oxoacids}
-Linus Pauling noticed that the p\(K_a\) of an oxoacid \(\mathrm{(HO)_mXO_p}\) depends mainly on \(p\), the number
-of oxygens \emph{not} carrying a hydrogen: p\(K_a \approx 8 - 5p\). For the chlorine acids \(p = 0, 1, 2, 3\)
-predicts p\(K_a \approx 8, 3, -2, -7\), against the values \(7.5, 2.0, \approx -1, \approx -10\). The rule works across
-the periodic table (sulphuric acid, \(p = 2\), is strong; phosphoric acid, \(p = 1\), has p\(K_{a1}\) 2.1; boric acid,
-\(p = 0\), is very weak), which shows that the oxygen count, not the identity of the central atom, is the main
-factor. It is not examined, but it gives a number to the argument above.
-\end{beyondbox}
-
 \subsubsection{Same oxidation state, different halogen: \texorpdfstring{HOCl $>$ HOBr $>$ HOI}{HOCl > HOBr > HOI}}
 
-With one oxygen each, the anions are alike, so the difference comes from the halogen's pull on the O--H group. That
-pull follows electronegativity, Cl 3.0, Br 2.8, I 2.5, so the acid strength falls: HOCl (p\(K_a\) 7.5) \(>\) HOBr
+With one oxygen each, the anions are alike, so the difference comes from the halogen's pull on the O--H group, which
+follows electronegativity, Cl 3.0, Br 2.8, I 2.5, so the acid strength falls: HOCl (p\(K_a\) 7.5) \(>\) HOBr
 (8.6) \(>\) HOI (10.6). The same order holds for the halic acids, \(\mathrm{HClO_3 > HBrO_3 > HIO_3}\).
 
 \begin{misconception}
 ``The order of acid strength of the hydrogen halides, HF \(<\) HCl \(<\) HBr \(<\) HI, means that the iodine
-oxoacids are the strongest too.'' The two series are explained by different bonds. In HX the bond that breaks is
-H--X, and it weakens down the group. In an oxoacid the bond that breaks is O--H in every case, and what changes is
-how hard the halogen pulls on it, which is greatest for the most electronegative halogen. So HOCl is the strongest of
-the hypohalous acids, the reverse of the hydrogen halides.
+oxoacids are the strongest too.'' In HX the bond that breaks is H--X, which weakens down the group; in an oxoacid it is
+always O--H, pulled hardest by the most electronegative halogen. So HOCl is the strongest of the hypohalous acids.
 \end{misconception}
 
 \begin{exbox}{Ranking acid strength}\label{ex:phx-acid-rank}
@@ -2138,7 +2114,7 @@ liquid, \(\mathrm{I_2}\) solid. Colours deepen as the \(\pi^* \to \sigma^*\) gap
 Cl (\(-349\)) is more negative than that of F (\(-328\ \mathrm{kJ\,mol^{-1}}\)), and the F--F bond (158.8) is weaker
 than Cl--Cl (242.6) and Br--Br (192.8).
 \item \textbf{Oxidising power} \(\mathrm{F_2 > Cl_2 > Br_2 > I_2}\) (\(E^\circ = 2.87, 1.36, 1.09, 0.54\ \mathrm{V}\)).
-The energy cycle \(\tfrac12\mathrm{X_2 \to X(g)}\), \(\mathrm{X(g) \to X^-(g)}\), \(\mathrm{X^-(g) \to X^-(aq)}\) gives F \(-764\), Cl \(-608\), Br \(-560\),
+The energy cycle \(\tfrac12\mathrm{X_2 \to X(g)}\), \(\mathrm{X(g) \to X^-(g)}\), \(\mathrm{X^-(g) \to X^-(aq)}\) gives F \(-764\), Cl \(-609\), Br \(-560\),
 I \(-493\ \mathrm{kJ\,mol^{-1}}\): fluorine wins through cheap atomisation and large hydration, not electron gain. A
 halogen displaces those below it; fluorine brings out the highest oxidation states.
 \item \textbf{Oxidation states}: F only \(-1\); Cl, Br, I also \(+1, +3, +5, +7\) with O or F (\(+4\), \(+6\) in some
@@ -2240,10 +2216,10 @@ Cl_2}\) (in the dry state)
 
 \prob{JEE Advanced}\label{prob:phx-2-3} For bromine, \(\Delta_\mathrm{a}H\) (from liquid \(\mathrm{Br_2}\), per atom)
 \(= 111.9\), \(\Delta_\mathrm{eg}H = -325\), \(\Delta_\mathrm{hyd}H(\mathrm{Br^-}) = -347\ \mathrm{kJ\,mol^{-1}}\). Find
-\(\Delta_\mathrm{r}H\) for \(\tfrac12\mathrm{Br_2(l) \to Br^-(aq)}\), compare with chlorine (\(-608\)), and say what it predicts
+\(\Delta_\mathrm{r}H\) for \(\tfrac12\mathrm{Br_2(l) \to Br^-(aq)}\), compare with chlorine (\(-609\)), and say what it predicts
 for the reaction of chlorine water with bromide.
-\sol \(\Delta_\mathrm{r}H = 111.9 - 325 - 347 = -560\ \mathrm{kJ\,mol^{-1}}\), less negative than chlorine's \(-608\) by
-\(48\ \mathrm{kJ\,mol^{-1}}\). Chlorine therefore takes electrons from bromide more favourably than bromine keeps
+\sol \(\Delta_\mathrm{r}H = 111.9 - 325 - 347 = -560\ \mathrm{kJ\,mol^{-1}}\), less negative than chlorine's \(-609\) by
+\(49\ \mathrm{kJ\,mol^{-1}}\). Chlorine therefore takes electrons from bromide more favourably than bromine keeps
 them: \(\mathrm{Cl_2 + 2Br^- \to 2Cl^- + Br_2}\) goes, as \(E^\circ_\mathrm{cell} = 1.36 - 1.09 = +0.27\ \mathrm{V}\)
 confirms.
 \end{archetype}
@@ -2485,7 +2461,7 @@ fluorides: fluorspar \(\mathrm{CaF_2}\), cryolite \(\mathrm{Na_3AlF_6}\), fluora
 \item The F--F distance is so short (143 pm) that the lone pairs on the two atoms repel each other strongly.
 \item The \(\pi^*\to\sigma^*\) gap is smaller in \(\mathrm{I_2}\): it absorbs yellow-green light and transmits violet;
 \(\mathrm{Cl_2}\) absorbs violet-blue and looks greenish yellow.
-\item For \(\tfrac12\mathrm{X_2 \to X^-(aq)}\): F \(79 - 328 - 515 = -764\); Cl \(122 - 349 - 381 = -608\ \mathrm{kJ\,mol^{-1}}\).
+\item For \(\tfrac12\mathrm{X_2 \to X^-(aq)}\): F \(79 - 328 - 515 = -764\); Cl \(121 - 349 - 381 = -609\ \mathrm{kJ\,mol^{-1}}\).
 Fluorine's cheap atomisation (weak F--F bond) and large hydration enthalpy outweigh its \(21\ \mathrm{kJ\,mol^{-1}}\)
 loss in electron gain.
 \item (a) \(1.09 - 1.36 = -0.27\ \mathrm{V}\), not feasible; (b) \(1.36 - 0.54 = +0.82\ \mathrm{V}\), feasible;

@@ -23,7 +23,8 @@ particles and their thermal energy \(RT\); a solid is the state in which attract
 locked in place. This chapter starts there, separates crystalline solids (long-range order) from amorphous ones
 (short-range order only), and sorts crystals by the force that holds them together: the intermolecular forces
 of \chref{ch:gases} and \chref{ch:bonding} in molecular solids, the ionic lattice of \chref{ch:bonding} in salts,
-the metallic bond in metals and the covalent bond in network solids such as diamond. It then builds the
+the metallic bond in metals and the covalent bond in network solids such as diamond, and uses the bands of
+molecular orbitals to explain conductors, semiconductors and insulators, and the magnetic order of solids. It then builds the
 language of crystals (lattice, unit cell, the seven crystal systems), counts the atoms in a unit cell, stacks
 spheres as tightly as possible to reach the two close-packed structures (hcp and ccp), finds the holes
 (voids) between them, and works out, from the diagonals of a cube, how much of the
@@ -278,16 +279,37 @@ and melt high, but brittle, because displacing one layer of ions by one spacing 
 (Figure~\ref{fig:bond-nacl-layer-cleave}). The solid does not conduct, since the ions cannot move; the melt and
 the solution do (\chref{ch:bonding}, Section~\ref{sec:bond-properties-ionic-compounds}).
 
-\subsubsection{Metallic solids}
+\subsubsection{Metallic solids}\label{sec:solid-metallic-bond}
 
-The particles are metal atoms\index{metallic solid} that have given up their valence electrons to the whole crystal. The result is a
+The particles are metal atoms\index{metallic solid} that have given up their valence electrons to the whole crystal. Why should they?
+A metal atom has few valence electrons (one in sodium, two in magnesium, three in aluminium) but many empty valence
+orbitals, and in a close-packed crystal it has eight or twelve neighbours whose orbitals overlap with its own. There
+are far too few electrons to make an ordinary two-electron bond to every neighbour, so no electron pair stays
+between two particular atoms; instead the valence electrons spread over the whole crystal. The result is a
 lattice of positive ions immersed in a ``sea'' of electrons that belong to no single atom and move freely through
 the crystal. Every positive ion is attracted to the electron sea around it, and that attraction, the
-\textbf{metallic bond}\index{metallic bond}, holds the solid together. The picture explains the characteristic properties: the free
-electrons carry current and heat (metals conduct both well); they reflect light (lustre); and because the bond
-has no direction and no fixed partners, layers of ions can slide over one another without breaking the solid, so
-metals are malleable and ductile. The strength varies widely: sodium (one valence electron per atom) is soft and
-melts at \(371\ \mathrm{K}\), tungsten (six) melts at \(3695\ \mathrm{K}\).
+\textbf{metallic bond}\index{metallic bond}, holds the solid together.
+
+The picture explains the characteristic properties. The free electrons carry current and heat, so metals conduct
+both well. They absorb and re-emit light of every visible wavelength at the surface, which gives metals their
+lustre. And because the bond has no direction and no fixed partners, layers of ions can slide over one another
+without breaking the solid (the electron sea simply follows), so metals are malleable and ductile, where an ionic
+crystal, sliding like charges into contact, shatters.
+
+\textbf{What makes a metallic bond strong.} Two things, as for any electrostatic attraction: the number of electrons
+each atom gives to the sea (its charge density) and how close the ions sit to it (their size). More electrons and
+smaller ions mean a stronger bond, a higher melting point and a larger enthalpy of atomisation (the enthalpy needed to
+turn the solid into gaseous atoms):
+\begin{itemize}[itemsep=2pt]
+\item across period 3, Na (one electron per atom, \(371\ \mathrm{K}\), \(108\ \mathrm{kJ\,mol^{-1}}\)), Mg (two,
+\(924\ \mathrm{K}\), \(148\ \mathrm{kJ\,mol^{-1}}\)), Al (three, \(933\ \mathrm{K}\), \(326\ \mathrm{kJ\,mol^{-1}}\));
+\item down group 1 the single electron is spread round ever larger ions, and the melting point falls from lithium
+(\(454\ \mathrm{K}\)) to caesium (\(302\ \mathrm{K}\));
+\item the transition metals add their \(d\) electrons to the bonding, and tungsten (six valence electrons) melts at
+\(3695\ \mathrm{K}\).
+\end{itemize}
+The electron-sea picture is qualitative: it does not say why some solids with free electrons conduct and others,
+built the same way, insulate. Section~\ref{sec:solid-band-theory} answers that with the band picture.
 
 \subsubsection{Covalent network solids}
 
@@ -343,8 +365,167 @@ separates whole molecules held by weak dispersion forces, and they melt at \(387
 The classes are idealisations, and many solids sit between them, just as bonds sit between ionic and covalent
 (Fajans' rules, \chref{ch:bonding}). Zinc sulphide is partly covalent, graphite is a network in two directions and
 molecular in the third, and the metallic bond shades into the covalent bond in elements such as tin and bismuth.
-The classification is a starting point for predicting properties, not a set of sealed boxes. Whatever the bond,
-a crystal is a repeated pattern, and the next part builds the language for describing that pattern.
+The classification is a starting point for predicting properties, not a set of sealed boxes.
+
+\subsection{Bands: conductors, semiconductors and insulators}\label{sec:solid-band-theory}
+
+\scopebox{Band theory, doping and the magnetic properties of solids (Section~\ref{sec:solid-magnetic}) are not in the
+2026 syllabi listed at the head of this chapter. They are taught here because the inorganic chemistry of Volume~III
+(the colours of sulphides, semiconductors, ferromagnetic iron) rests on them.}
+
+Copper conducts electricity about \(10^{20}\) times better than diamond, and silicon sits in between, conducting
+better as it is warmed. The electron sea cannot explain why; the molecular orbitals of \chref{ch:bonding} can.
+
+\textbf{From orbitals to bands.} When two atoms combine, two atomic orbitals give two molecular orbitals, one bonding
+and one antibonding (\chref{ch:bonding}, Section~\ref{sec:bond-core-idea-lcao}). Three atoms in a row give three, and
+\(N\) atoms give \(N\) molecular orbitals spread over all of them. The \(N\) orbitals occupy a range of energy whose
+width is set by how strongly neighbouring atoms overlap, not by \(N\); so in a crystal of \(10^{23}\) atoms the levels
+lie so close together that they form, in effect, a continuous \textbf{band}\index{band theory} of allowed energies. Each set of atomic
+orbitals (the \(3s\) of sodium, the \(3p\), and so on) gives its own band, and between bands there may be a range of
+energies with no orbitals at all, a \textbf{band gap}\index{band gap}, \(E_\mathrm{g}\). The highest band that holds electrons is the
+\textbf{valence band}; the band above it is the \textbf{conduction band}.
+
+\textbf{Why the filling decides conduction.} To carry a current, electrons must be pushed into slightly higher-energy
+states that move them along the field. An electron in a \emph{partly} filled band has empty levels an infinitesimal
+step above it, and moves freely. An electron in a \emph{completely} filled band has nowhere to go: every state is
+taken, and the nearest empty one is across the gap. Three cases follow (Figure~\ref{fig:solid-bands}).
+\begin{itemize}[itemsep=2pt]
+\item \emph{Conductors (metals).} Sodium has one \(3s\) electron per atom, so its \(3s\) band of \(N\) orbitals, able
+to hold \(2N\) electrons, is half full. Magnesium's \(3s\) band would be full, but it overlaps the empty \(3p\) band, so
+again there are empty levels just above the filled ones. Conductivity: about \(10^{4}\) to \(10^{7}\ \mathrm{S\,m^{-1}}\).
+\item \emph{Insulators.} The valence band is full and the gap is wide: \(5.5\ \mathrm{eV}\) in diamond, about
+\(9\ \mathrm{eV}\) in sodium chloride. At room temperature the thermal energy, \(k_\mathrm{B}T \approx 0.026\ \mathrm{eV}\),
+lifts essentially no electrons across. Conductivity: about \(10^{-20}\) to \(10^{-10}\ \mathrm{S\,m^{-1}}\).
+\item \emph{Semiconductors.} The valence band is full but the gap is small: \(1.1\ \mathrm{eV}\) in silicon,
+\(0.7\ \mathrm{eV}\) in germanium. A small fraction of electrons is thermally excited into the conduction band, where it
+conducts, and leaves behind in the valence band an empty state, a \textbf{hole}, which also lets the remaining electrons
+move. Conductivity: about \(10^{-6}\) to \(10^{4}\ \mathrm{S\,m^{-1}}\). Because the number of excited electrons follows a
+Boltzmann factor (\chref{ch:kinetics}), it rises steeply with temperature: a semiconductor conducts \emph{better} when
+hot, a metal (whose electrons are scattered more by the vibrating ions) slightly \emph{worse}.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_bands}
+\figcaption{fig:solid-bands}{Bands in the three kinds of solid (energy upwards; shaded = filled with electrons). (a) In a metal the highest occupied band is only partly filled (or a full band overlaps an empty one), so empty levels lie just above the filled ones. (b) In a semiconductor a full valence band is separated from an empty conduction band by a small gap (silicon \(1.1\ \mathrm{eV}\)); at room temperature a few electrons cross it, leaving holes. (c) In an insulator the gap is wide (diamond \(5.5\ \mathrm{eV}\)) and no electron crosses.}
+\end{figure}
+
+\textbf{Doping.} The conductivity of a semiconductor can be raised a millionfold, and its type chosen, by adding a
+trace of a carefully chosen impurity (\textbf{doping}\index{doping}), an impurity defect in the sense of
+Section~\ref{sec:solid-impurity}. Silicon (group 14) uses all four valence electrons in its four bonds. A phosphorus or
+arsenic atom (group 15) in a silicon site has one electron more than the bonds need; that electron is held so weakly
+that it enters the conduction band, and the solid conducts by negative carriers: an \textbf{\(n\)-type semiconductor}\index{semiconductor!n-type}.
+A boron or gallium atom (group 13) has one electron too few, leaving a hole in one bond; electrons from neighbouring
+bonds move into it, the hole moves the other way like a positive charge, and the solid is a
+\textbf{\(p\)-type semiconductor}\index{semiconductor!p-type}. A junction of \(p\)-type and \(n\)-type silicon conducts in one direction only, the
+basis of the diode, the transistor and the solar cell. Non-stoichiometric oxides are doped by nature:
+\(\mathrm{Zn_{1+x}O}\) is \(n\)-type and \(\mathrm{Fe_{0.95}O}\) \(p\)-type (Section~\ref{sec:solid-nonstoichiometric}).
+
+\textbf{Band gap and colour.} A photon can lift an electron across the gap only if its energy is at least
+\(E_\mathrm{g}\), so a solid absorbs every photon above \(E_\mathrm{g}\) and transmits those below
+(\chref{ch:atom}, Section~\ref{sec:atom-colour-absorption}). Visible photons carry \(1.8\) to \(3.1\ \mathrm{eV}\). A gap
+below \(1.8\ \mathrm{eV}\) absorbs the whole visible range, and the solid is black or metallic-grey: lead sulphide
+(\(0.4\ \mathrm{eV}\)), copper(II) sulphide, silicon. A gap above \(3.1\ \mathrm{eV}\) absorbs none of it, and the
+solid is white as a powder or colourless as a crystal: zinc sulphide (\(3.6\ \mathrm{eV}\)), zinc oxide, diamond,
+sodium chloride. A gap in between removes the blue end and leaves a warm colour: cadmium sulphide (\(2.4\ \mathrm{eV}\))
+is yellow and mercury(II) sulphide, vermilion (\(2.0\ \mathrm{eV}\)), red.
+
+\begin{exbox}{Why cadmium sulphide is yellow}\label{ex:solid-cds-colour}
+\textbf{Question.} The band gap of CdS is \(2.42\ \mathrm{eV}\). Which wavelengths does it absorb, and what colour is it?
+Compare ZnS (\(E_\mathrm{g} = 3.6\ \mathrm{eV}\)).
+
+\textbf{What we know.} A photon is absorbed if \(hc/\lambda \ge E_\mathrm{g}\), that is, if
+\(\lambda \le 1240/E_\mathrm{g}\) (\(\lambda\) in nm, \(E_\mathrm{g}\) in eV; \chref{ch:atom}).
+
+\textbf{What we want.} The absorption edge of each solid and the colour seen.
+
+\textbf{Plan.} Find the longest wavelength absorbed, \(1240/E_\mathrm{g}\), and see which part of \(400\) to
+\(700\ \mathrm{nm}\) lies below it.
+
+\textbf{Solve.} CdS: \(1240/2.42 = 512\ \mathrm{nm}\). Violet, blue and blue-green light (\(400\) to \(512\ \mathrm{nm}\)) is
+absorbed; green, yellow, orange and red pass, and the mixture looks yellow. ZnS: \(1240/3.6 = 344\ \mathrm{nm}\), in the
+ultraviolet; no visible light is absorbed, and the powder is white.
+
+\textbf{Check.} Cadmium yellow is a familiar artists' pigment; and the trend matches the gaps: the smaller the gap, the
+further the edge moves into the visible and the deeper the colour (PbS, with its edge at \(3100\ \mathrm{nm}\), is black).
+\end{exbox}
+
+\begin{misconception}
+``A semiconductor is just a poor metal.'' The two respond to heat in opposite ways: warming a metal lowers its
+conductivity slightly, while warming a semiconductor raises it steeply, because it creates the carriers. And an
+insulator differs from a semiconductor only in the size of its gap, not in kind.
+\end{misconception}
+
+The band picture returns in Volume~III: the black sulphides of qualitative analysis (\chref{ch:qualanalysis}), the
+semiconductors silicon and germanium of group 14 (\chref{ch:pblock-bc}), and the metallic bonding and conductivity of
+the \(s\)-, \(d\)- and \(f\)-block metals (\chref{ch:sblock}, \chref{ch:dfblock}).
+
+\subsection{Magnetic properties of solids}\label{sec:solid-magnetic}
+
+An iron nail is pulled hard towards a magnet and can itself be made into one; iron(II) sulphate is attracted only
+weakly, and common salt is pushed away, very slightly. \chref{ch:atom} (Section~\ref{sec:atom-magnetic-moment})
+traced magnetism to unpaired electrons, each a tiny magnet. In a solid a new question arises: do the tiny magnets on
+neighbouring atoms act independently, or do they line up with one another? The answer sorts solids into five classes
+(Figure~\ref{fig:solid-magnetic-order}).
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Diamagnetic}\index{diamagnetism}: all electrons paired; no moments. Weakly repelled by a magnetic field. NaCl,
+\(\mathrm{H_2O}\), benzene, \(\mathrm{TiO_2}\), \(\mathrm{Zn^{2+}}\) salts.
+\item \textbf{Paramagnetic}\index{paramagnetism}: unpaired electrons whose moments point at random and act independently. A field lines
+them up partly, so the solid is weakly attracted; remove the field and the order is lost at once. \(\mathrm{O_2}\),
+\(\mathrm{Cu^{2+}}\), \(\mathrm{Fe^{3+}}\) and \(\mathrm{Cr^{3+}}\) salts.
+\item \textbf{Ferromagnetic}\index{ferromagnetism}: the moments on neighbouring atoms line up \emph{parallel} of their own accord, through
+an interaction between neighbours, over regions called \textbf{domains}\index{magnetic domain}, each containing perhaps \(10^{15}\) atoms. In an
+unmagnetised piece the domains point in different directions and cancel; a field makes the favourably aligned domains
+grow at the expense of the others, the solid is strongly attracted, and in a hard magnetic material the alignment
+survives when the field is removed: a permanent magnet. Fe, Co, Ni, Gd, \(\mathrm{CrO_2}\) (used in magnetic tapes).
+\item \textbf{Antiferromagnetic}\index{antiferromagnetism}: neighbouring moments line up \emph{antiparallel} and equal, so they cancel and the
+net moment is zero, although the electrons are unpaired. MnO.
+\item \textbf{Ferrimagnetic}\index{ferrimagnetism}: neighbouring moments antiparallel but \emph{unequal}, so a net moment remains, smaller
+than in a ferromagnet. Magnetite, \(\mathrm{Fe_3O_4}\), and the ferrites such as \(\mathrm{MgFe_2O_4}\) and
+\(\mathrm{NiFe_2O_4}\).
+\end{itemize}
+The ordered arrangements survive only while thermal motion is too weak to scramble them. Every ferromagnetic,
+ferrimagnetic or antiferromagnetic solid becomes paramagnetic when heated above a characteristic temperature: iron
+loses its ferromagnetism at \(1043\ \mathrm{K}\) (the Curie temperature\index{Curie temperature}), and magnetite becomes paramagnetic
+at about \(860\ \mathrm{K}\).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_magnetic_order}
+\figcaption{fig:solid-magnetic-order}{Magnetic moments (arrows) on the metal atoms of a solid. Paramagnetic: unpaired electrons, moments at random. Ferromagnetic: all parallel within a domain. Antiferromagnetic: antiparallel and equal, net zero. Ferrimagnetic: antiparallel but unequal (long and short arrows), a net moment remains. A diamagnetic solid has no moments to draw.}
+\end{figure}
+
+\begin{exbox}{Why magnetite is magnetic}\label{ex:solid-magnetite}
+\textbf{Question.} Magnetite, \(\mathrm{Fe_3O_4}\), contains one \(\mathrm{Fe^{2+}}\) and two \(\mathrm{Fe^{3+}}\) per
+formula unit. One \(\mathrm{Fe^{3+}}\) sits in a tetrahedral void and the other \(\mathrm{Fe^{3+}}\) and the
+\(\mathrm{Fe^{2+}}\) in octahedral voids of the oxide lattice; the moments on the two kinds of site point in opposite
+directions. How many unpaired electrons per formula unit are left uncancelled?
+
+\textbf{What we know.} \(\mathrm{Fe^{3+}}\) is \(3d^5\) (five unpaired), \(\mathrm{Fe^{2+}}\) is \(3d^6\) (four unpaired)
+(\chref{ch:atom}, Section~\ref{sec:atom-configurations-ions}).
+
+\textbf{What we want.} The net count of aligned unpaired electrons.
+
+\textbf{Plan.} Add the octahedral moments, subtract the tetrahedral one.
+
+\textbf{Solve.} Octahedral: \(5 + 4 = 9\). Tetrahedral: \(5\), opposed. Net: \(9 - 5 = 4\) unpaired electrons per
+formula unit, all pointing the same way: magnetite is ferrimagnetic.
+
+\textbf{Check.} The two \(\mathrm{Fe^{3+}}\) cancel each other exactly, so the whole net moment comes from
+\(\mathrm{Fe^{2+}}\). Measurement gives about four electrons' worth of aligned moment per formula unit, as counted.
+Charge: \(2 + 2(3) = 8 = 4\times2\), balancing four \(\mathrm{O^{2-}}\).
+\end{exbox}
+
+\begin{misconception}
+``A substance with unpaired electrons is always attracted to a magnet.'' Antiferromagnetic MnO has five unpaired
+electrons on every \(\mathrm{Mn^{2+}}\), yet below about \(120\ \mathrm{K}\) its moments cancel in pairs and it is
+attracted less than it would be as a paramagnet. Equally, ferromagnetism is a property of the solid, not of the
+atom: iron is ferromagnetic, but its salts are merely paramagnetic.
+\end{misconception}
+
+The magnetic behaviour of the transition metals and their compounds is taken further in \chref{ch:dfblock}
+(Section~\ref{sec:dfblk-magnetic}) and \chref{ch:coordination}. Whatever the bond and whatever the property, a
+crystal is a repeated pattern, and the next part builds the language for describing that pattern.
 
 \begin{remarkbox}{Review questions}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
@@ -358,6 +539,9 @@ order of quartz, each Si bonded to four O, but has no long-range repeat.)
 such as iodine.)
 \item Why does graphite conduct while diamond does not? (In graphite one electron per carbon is delocalised over
 each sheet; in diamond all four valence electrons are in localised C--C bonds.)
+\item Why does silicon conduct better when warmed, and copper worse? (Silicon's small gap, \(1.1\ \mathrm{eV}\), is crossed
+by more electrons at higher temperature; copper's carriers are already present and are scattered more by vibrating ions.)
+\item Classify \(\mathrm{Fe_3O_4}\), MnO and NaCl magnetically. (Ferrimagnetic; antiferromagnetic; diamagnetic.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1806,6 +1990,12 @@ cleavage and anisotropy; an amorphous solid (glass) has short-range order only, 
 \item \textbf{Four classes of crystal:} molecular (intermolecular forces; soft, low melting), ionic (electrostatic; hard,
 brittle, conduct when molten), metallic (ions in an electron sea; malleable, conducting) and covalent network (covalent
 bonds throughout; very hard, very high melting). Graphite is a network in two directions and conducts along its sheets.
+The metallic bond strengthens with more valence electrons per atom and smaller ions (Na \(<\) Mg \(<\) Al).
+\item \textbf{Bands and magnetism:} \(N\) atomic orbitals give a band of \(N\) levels. A partly filled band conducts
+(metals); a full band with a small gap is a semiconductor (Si \(1.1\ \mathrm{eV}\), better when hot; \(n\)-type with P,
+\(p\)-type with B), a wide gap an insulator. A gap below \(1.8\ \mathrm{eV}\) makes a solid black (PbS), above
+\(3.1\ \mathrm{eV}\) white (ZnS), in between coloured (CdS yellow). Solids are dia-, para-, ferro- (domains; Fe),
+antiferro- (MnO) or ferrimagnetic (\(\mathrm{Fe_3O_4}\)).
 \item \textbf{Lattice and unit cell:} crystal \(=\) lattice \(+\) motif; the unit cell is fixed by \(a\), \(b\), \(c\),
 \(\alpha\), \(\beta\), \(\gamma\). Seven crystal systems (cubic, tetragonal, orthorhombic, hexagonal, rhombohedral,
 monoclinic, triclinic) and fourteen Bravais lattices; the cubic system has sc, bcc and fcc.

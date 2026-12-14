@@ -275,11 +275,97 @@ To dissolve, a solute particle must be pulled out of its own solid and surrounde
 energy where solute--solute and solvent--solvent attractions are broken and returns energy where solute--solvent
 attractions are formed. Dissolving goes well when the new attractions are comparable with the old ones. Ionic and
 polar solutes dissolve in polar solvents, whose dipoles can attach to ions (the ion--dipole and hydrogen-bonding
-forces of \chref{ch:bonding}); non-polar solutes dissolve in non-polar solvents, where every attraction is a weak
+forces of \chref{ch:gases}, Section~\ref{sec:gas-four-kinds-attraction}); non-polar solutes dissolve in non-polar solvents, where every attraction is a weak
 dispersion force and nothing much is lost. Salt does not dissolve in petrol because the hydrocarbon molecules,
 attracting an ion only by dispersion forces, cannot repay the large lattice enthalpy. Naphthalene does not dissolve
 in water because to make room for it the water would have to give up hydrogen bonds and receive only dispersion
 forces in return. Hence the chemist's rule of thumb, \textbf{like dissolves like}\index{like dissolves like}.
+
+\subsubsection{Solvation of ions and the dielectric constant}\label{sec:soln-ion-solvation}
+
+``Like dissolves like'' is a rule of thumb. Why exactly can water take sodium chloride apart, when the lattice
+enthalpy that holds it together is \(788\ \mathrm{kJ\,mol^{-1}}\), while hexane cannot? Water does two separate
+things to the ions.
+
+\textbf{It binds them.} Each ion pulls water molecules round it by ion--dipole attraction
+(\chref{ch:gases}, Section~\ref{sec:gas-four-kinds-attraction}), forming a \textbf{hydration shell}\index{hydration shell}:
+around a cation the oxygen ends, with their lone pairs, face inwards; around an anion each water molecule points one
+O--H hydrogen at the ion, a hydrogen bond to the anion (Figure~\ref{fig:soln-hydration-shells}). The general word, for
+any solvent, is \textbf{solvation}\index{solvation}. The energy released, the hydration enthalpy, repays the lattice
+enthalpy (\(-784\) against \(+788\ \mathrm{kJ\,mol^{-1}}\) for NaCl, \chref{ch:thermo}); it is largest for small, highly
+charged ions (\(\mathrm{Li^+}\) \(-506\), \(\mathrm{Na^+}\) \(-406\), \(\mathrm{Mg^{2+}}\) \(-1921\ \mathrm{kJ\,mol^{-1}}\)).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{soln_hydration_shells}
+\figcaption{fig:soln-hydration-shells}{The first hydration shell of a cation and an anion (drawn flat; in reality six water molecules surround each ion in three dimensions). Notice that the water molecules turn opposite ends towards the two ions: oxygen, the negative end, towards \(\mathrm{Na^+}\); one hydrogen, the positive end, towards \(\mathrm{Cl^-}\). The dotted lines mark the ion--dipole attractions.}
+\end{figure}
+
+\textbf{It weakens the attraction between them.} In a medium, Coulomb's law for the force between two charges
+\(q_1\) and \(q_2\) a distance \(r\) apart carries an extra factor:
+\[
+F = \frac{q_1q_2}{4\pi\varepsilon_0\,\varepsilon_\mathrm{r}\,r^2},
+\]
+where \(\varepsilon_0\) is the permittivity of vacuum and \(\varepsilon_\mathrm{r}\), the \textbf{relative permittivity}
+or \textbf{dielectric constant}\index{dielectric constant}\index{relative permittivity} of the medium, is 1 for vacuum and
+larger for every material. Polar solvent molecules between two ions turn their negative ends towards the cation and
+their positive ends towards the anion, and their own charges partly cancel the field of each ion: the larger the
+molecular dipoles and the more freely they turn, the larger \(\varepsilon_\mathrm{r}\). Water's is \(78.4\) at
+\(298\ \mathrm{K}\), so two ions in water attract each other about 78 times less strongly than in vacuum; hexane's is
+\(1.9\).
+
+The numbers decide the matter. The energy needed to separate \(\mathrm{Na^+}\) and \(\mathrm{Cl^-}\) from contact
+(\(282\ \mathrm{pm}\), as in the crystal) is \(493\ \mathrm{kJ\,mol^{-1}}\) in vacuum. Divided by 78.4 it is
+\(6.3\ \mathrm{kJ\,mol^{-1}}\), only about \(2.5RT\) at \(298\ \mathrm{K}\) (\(RT = 2.48\ \mathrm{kJ\,mol^{-1}}\)), so thermal
+motion easily pulls the ions apart and keeps them apart. Divided by 1.9 it is \(259\ \mathrm{kJ\,mol^{-1}}\), about
+\(100RT\): in hexane any ions that did get into solution would stay locked in pairs. (Treating the solvent as a smooth
+medium is only a rough picture at contact, where there is no room for solvent between the ions, but the factor of 40
+between the two solvents is real.) Water dissolves salts because it does both jobs well: strong hydration repays the
+lattice, and a high dielectric constant lets the hydrated ions drift apart.
+
+\begin{tablebox}{Relative permittivity (dielectric constant) of some solvents at 298 K (rounded)}
+\centering
+\begin{tabular}{@{}lcl@{}}\toprule
+solvent & \(\varepsilon_\mathrm{r}\) & class \\ \midrule
+water & 78.4 & polar protic \\
+methanol & 33 & polar protic \\
+ethanol & 25 & polar protic \\
+dimethyl sulphoxide (DMSO), \(\mathrm{(CH_3)_2S{=}O}\) & 47 & polar aprotic \\
+\(N,N\)-dimethylmethanamide (DMF), \(\mathrm{HCON(CH_3)_2}\) & 37 & polar aprotic \\
+acetone (propanone), \(\mathrm{(CH_3)_2C{=}O}\) & 21 & polar aprotic \\
+diethyl ether, \(\mathrm{(C_2H_5)_2O}\) & 4.3 & weakly polar \\
+benzene & 2.3 & non-polar \\
+hexane & 1.9 & non-polar \\ \bottomrule
+\end{tabular}
+\label{tab:soln-dielectric}
+\end{tablebox}
+
+\textbf{Three kinds of solvent.} Table~\ref{tab:soln-dielectric} sorts common solvents into three classes.
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item A \textbf{polar protic} solvent\index{solvent!polar protic} (water, alcohols, carboxylic acids) has O--H or N--H
+  bonds. It solvates cations through its lone pairs \emph{and} anions through hydrogen bonds, so it dissolves salts
+  best. Small anions with concentrated charge (\(\mathrm{F^-}\), \(\mathrm{OH^-}\)) are held most tightly.
+\item A \textbf{polar aprotic} solvent\index{solvent!polar aprotic} (DMSO, DMF, acetone) has a large dipole but no O--H
+  or N--H. Its negative end, the oxygen, is exposed and solvates cations well; its positive end is buried among methyl
+  groups, and it cannot hydrogen-bond, so anions are left almost bare (``naked'') and are far more reactive than in
+  water.
+\item A \textbf{non-polar} solvent (hexane, benzene, \(\mathrm{CCl_4}\)) has neither dipoles nor a high
+  \(\varepsilon_\mathrm{r}\), and dissolves salts hardly at all; it dissolves non-polar molecules through dispersion
+  forces.
+\end{itemize}
+
+\begin{misconception}
+``Aprotic means non-polar.'' It means only ``no O--H or N--H to donate in a hydrogen bond''. DMSO
+(\(\varepsilon_\mathrm{r} = 47\)) is more polar than ethanol (25) and dissolves many salts; what it cannot do is
+hydrogen-bond to their anions.
+\end{misconception}
+
+The difference between protic and aprotic solvents matters most in organic chemistry. An anion that is a nucleophile
+attacks faster in an aprotic solvent, where it has no shell of hydrogen-bonded solvent to shed, and the order of
+reactivity of the halide ions even reverses between the two kinds of solvent (\chref{ch:halo},
+Section~\ref{sec:halo-sn2-mechanism}); protic solvents, by solvating ions, favour reactions that pass through ions
+(Section~\ref{sec:halo-sn1-mechanism} of the same chapter). Hydration also explains why the small \(\mathrm{F^-}\) makes HF the weakest
+hydrogen halide acid (\chref{ch:equilibrium}, Section~\ref{sec:eqm-acid-strength-structure}).
 
 \subsubsection{The effect of temperature}
 
@@ -558,6 +644,8 @@ volume, which compression favours; solids and liquids are nearly incompressible.
 (Rise: dissolving is endothermic.)
 \item Why do divers on deep dives breathe air diluted with helium? (Helium is less soluble in blood than nitrogen,
 so less gas comes out of solution as the diver rises.)
+\item By roughly what factor is the attraction between two ions weaker in water (\(\varepsilon_\mathrm{r} = 78.4\)) than in
+hexane (\(1.9\))? (About 40: the Coulomb force is divided by \(\varepsilon_\mathrm{r}\).)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1039,6 +1127,97 @@ pressure and the azeotropic composition and boiling point both change, which nev
 a mixture whose composition happens to coincide with the extremum of the vapour-pressure curve at that pressure.
 \end{misconception}
 
+Azeotropes come from liquids that mix but dislike each other. At the far end of positive deviation are liquids that
+dislike each other so much that they do not mix at all, and they obey a law of their own.
+
+\subsection{Immiscible liquids and steam distillation}\label{sec:soln-immiscible-steam}
+
+Aniline boils at \(457\ \mathrm{K}\) and darkens and decomposes near that temperature. Yet if steam is blown through
+a mixture of aniline and water, aniline distils over, together with water, at about \(372\ \mathrm{K}\), below the
+boiling point of water itself. How can a mixture boil below the boiling points of both its components?
+
+The answer lies in what Raoult's law assumed. In a solution each component escapes only from its share of the
+surface, so its partial pressure is reduced to \(x_\mathrm{A}p^\circ_\mathrm{A}\). Two liquids that are
+\textbf{immiscible}\index{immiscible liquids} do not dilute each other: each forms its own layer (and, when the
+mixture is stirred by bubbling steam, its own droplets), and each surface is a pure liquid. So each exerts its
+\emph{full} vapour pressure, independent of how much of the other is present; the vapour pressure of a pure liquid
+depends only on the temperature (\chref{ch:equilibrium}, Section~\ref{sec:eqm-physical-equilibrium}). By Dalton's
+law the total pressure is the sum:
+\[
+p_\mathrm{total} = p^\circ_\mathrm{A} + p^\circ_\mathrm{B}.
+\]
+The sum is larger than either vapour pressure on its own, so it reaches the external pressure at a temperature below
+the boiling point of either liquid, and the mixture boils there (Figure~\ref{fig:soln-steam-vapour-pressure}). The
+boiling temperature stays constant as long as both liquids are present, whatever their proportions.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{soln_steam_vapour_pressure}
+\figcaption{fig:soln-steam-vapour-pressure}{Why aniline distils with steam below \(373\ \mathrm{K}\). Aniline and water do not mix, so each exerts its own full vapour pressure and the total is their sum (dashed). The sum reaches atmospheric pressure at \(371.6\ \mathrm{K}\), below the boiling point of water and \(86\ \mathrm{K}\) below that of aniline. Curves calculated from the Antoine equation.}
+\end{figure}
+
+\begin{derivbox}{The composition of the distillate}
+In the vapour, the amount of each gas is proportional to its partial pressure (Dalton's law: mole fraction
+\(y = p/p_\mathrm{total}\)), so the ratio of the amounts of A and B in the vapour, and in the liquid it condenses to, is
+\[
+\frac{n_\mathrm{A}}{n_\mathrm{B}} = \frac{p^\circ_\mathrm{A}}{p^\circ_\mathrm{B}} .
+\]
+Writing each amount as mass over molar mass, \(n = m/M\), and rearranging,
+\[
+\frac{m_\mathrm{A}}{m_\mathrm{B}} = \frac{p^\circ_\mathrm{A}\,M_\mathrm{A}}{p^\circ_\mathrm{B}\,M_\mathrm{B}} .
+\]
+Both vapour pressures are fixed by the (constant) boiling temperature, so the distillate has a constant composition
+while both liquids remain in the flask.
+\end{derivbox}
+
+\begin{keybox}{Immiscible liquids}
+\[
+p_\mathrm{total} = p^\circ_\mathrm{A} + p^\circ_\mathrm{B}\ \ (\text{boils below either liquid}), \qquad
+\frac{m_\mathrm{A}}{m_\mathrm{B}} = \frac{p^\circ_\mathrm{A}M_\mathrm{A}}{p^\circ_\mathrm{B}M_\mathrm{B}} .
+\]
+\end{keybox}
+
+\inwords{Two liquids that do not mix each push with their own full vapour pressure, and the pushes add. Together they
+reach atmospheric pressure before either could alone, and both come over in the vapour.}
+
+\begin{exbox}{Steam distillation of aniline}\label{ex:soln-steam-aniline}
+Aniline (\(M = 93\ \mathrm{g\,mol^{-1}}\)) is immiscible with water. At \(371.6\ \mathrm{K}\) the vapour pressure of
+water is \(718\ \mathrm{mmHg}\) and that of aniline \(42\ \mathrm{mmHg}\). Show that the mixture boils at this
+temperature under \(760\ \mathrm{mmHg}\), and find the mass of aniline that distils with each gram of water.
+
+\textbf{What we know.} \(p^\circ_\mathrm{water} = 718\ \mathrm{mmHg}\), \(p^\circ_\mathrm{aniline} = 42\ \mathrm{mmHg}\);
+\(M = 93\) and \(18\ \mathrm{g\,mol^{-1}}\).
+
+\textbf{What we want.} Whether the total reaches \(760\ \mathrm{mmHg}\); \(m_\mathrm{aniline}/m_\mathrm{water}\).
+
+\textbf{Plan.} Add the full vapour pressures (no mole fractions: the liquids do not mix), then use the mass ratio.
+
+\textbf{Solve.} \(718 + 42 = 760\ \mathrm{mmHg}\), atmospheric pressure, so the mixture boils at \(371.6\ \mathrm{K}\).
+\[
+\frac{m_\mathrm{aniline}}{m_\mathrm{water}} = \frac{42\times93}{718\times18} = 0.30 ,
+\]
+so about \(0.30\ \mathrm{g}\) of aniline distils with each gram of water: the distillate is
+\(0.30/1.30 = 23\%\) aniline by mass.
+
+\textbf{Check.} Aniline supplies only \(42/760 = 5.5\%\) of the molecules in the vapour, but each aniline molecule is
+about five times as heavy as a water molecule (\(93/18 = 5.2\)), which lifts its share of the mass to nearly a quarter.
+\end{exbox}
+
+\begin{misconception}
+``Steam distillation works because the compound has a high vapour pressure near \(373\ \mathrm{K}\).'' Its vapour
+pressure there is usually small (aniline about \(45\ \mathrm{mmHg}\)). What matters is that the compound does
+\emph{not} dissolve in water, so its vapour pressure adds to water's instead of being reduced by Raoult's law, and that
+its molar mass is large, so a small share of the molecules is a large share of the mass.
+\end{misconception}
+
+The limits follow from the argument. The compound must be practically insoluble in water (if it dissolved, Raoult's law
+would reduce its partial pressure), must not react with hot water, and must have at least a few mmHg of vapour pressure
+near \(373\ \mathrm{K}\); a non-volatile solid such as sugar does not steam-distil at all. Where these hold,
+\textbf{steam distillation}\index{steam distillation} purifies compounds that would decompose at their own boiling
+points: aniline, nitrobenzene, \emph{o}-nitrophenol and the essential oils of flowers and leaves. Volume~II describes the
+apparatus and its uses in purifying organic compounds (\chref{ch:purification},
+Section~\ref{sec:purif-steam-distillation}).
+
 Everything so far concerned mixtures whose components both evaporate. The rest of the chapter returns to the simpler case
 of a non-volatile solute, where the lowering of the vapour pressure turns out to control three further properties.
 
@@ -1051,6 +1230,8 @@ of a non-volatile solute, where the lowering of the vapour pressure turns out to
 \(\Delta_\mathrm{mix}G\)? (Zero, zero, negative.)
 \item Why cannot fractional distillation of dilute ethanol give pure ethanol? (It stops at the minimum-boiling azeotrope,
 \(95.6\%\) ethanol, whose vapour has the same composition as the liquid.)
+\item Why does a mixture of water and bromobenzene boil below \(373\ \mathrm{K}\)? (The liquids do not mix, so each exerts
+its full vapour pressure; the sum reaches \(1\ \mathrm{atm}\) below the boiling point of either.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1893,7 +2074,9 @@ types by the states of solute and solvent. Mass percentage, ppm, mole fraction a
 temperature; molarity does. To convert, take a convenient amount (100~g of solution, 1~kg of solvent, 1~mol in total
 or 1~L of solution) and use the density for volumes; \(m = 1000x_\mathrm{B}/(x_\mathrm{A}M_\mathrm{A})\), and
 \(x_\mathrm{B} \approx mM_\mathrm{A}/1000\) when dilute.
-\item \textbf{Solubility of solids:} a saturated solution is a dynamic equilibrium. Like dissolves like. Solubility
+\item \textbf{Solubility of solids:} a saturated solution is a dynamic equilibrium. Like dissolves like. Water
+dissolves salts because it hydrates the ions (ion--dipole) and, with \(\varepsilon_\mathrm{r} = 78.4\), weakens their
+attraction about 78-fold; polar aprotic solvents leave anions unsolvated. Solubility
 rises with temperature when \(\Delta_\mathrm{sol}H > 0\) and falls when \(\Delta_\mathrm{sol}H < 0\) (Le Chatelier);
 pressure has almost no effect.
 \item \textbf{Henry's law:} \(p = K_\mathrm{H}x\) for a gas at fixed temperature; the larger \(K_\mathrm{H}\), the
@@ -1911,7 +2094,8 @@ negative deviations (\(\Delta_\mathrm{mix}H < 0\), usually \(\Delta_\mathrm{mix}
 (ethanol and water).
 \item \textbf{Azeotropes:} a large positive deviation gives a minimum-boiling azeotrope (ethanol--water, \(95.6\%\)
 ethanol, \(351.4\ \mathrm{K}\)); a large negative deviation a maximum-boiling one (nitric acid--water, \(68\%\),
-\(393.5\ \mathrm{K}\)). At an azeotrope vapour and liquid have the same composition, so distillation cannot pass it.
+\(393.5\ \mathrm{K}\)). At an azeotrope vapour and liquid have the same composition, so distillation cannot pass it. Immiscible liquids each exert their full \(p^\circ\): the mixture boils below either, and
+\(m_\mathrm{A}/m_\mathrm{B} = p^\circ_\mathrm{A}M_\mathrm{A}/(p^\circ_\mathrm{B}M_\mathrm{B})\) (steam distillation).
 \item \textbf{Colligative properties:} for a dilute solution of a non-volatile solute,
 \((p^\circ - p)/p^\circ = x_\mathrm{B}\); \(\Delta T_\mathrm{b} = K_\mathrm{b}m\) and \(\Delta T_\mathrm{f} = K_\mathrm{f}m\), with
 \(K = RT^2M_\mathrm{A}/(1000\,\Delta H)\) (\(\Delta_\mathrm{vap}H\) for boiling, \(\Delta_\mathrm{fus}H\) for freezing; water
@@ -1934,7 +2118,8 @@ in a solution more stable, and so lowers its vapour pressure, raises its boiling
 draws solvent through a membrane). \chref{ch:electrochem} takes up the ions in solution: the same interactions between
 ions that keep \(i\) below its whole-number value make the molar conductivity of a strong electrolyte fall as its
 concentration rises. \chref{ch:surface} describes colloids, mixtures whose particles are too large for a true solution.
-In Volume~II, Raoult's law underlies fractional and steam distillation (\chref{ch:purification}), and osmotic pressure
+In Volume~II, fractional distillation (Raoult's law and azeotropes) and steam distillation of immiscible liquids are
+put to work in purifying organic compounds (\chref{ch:purification}), and osmotic pressure
 measures the number-average molar mass of polymers (\chref{ch:polymers}).
 
 \section{Problem Types}\label{sec:soln-problem-types}

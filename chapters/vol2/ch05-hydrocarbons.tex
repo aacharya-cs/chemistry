@@ -34,9 +34,10 @@ carbon (sp\(^3\), sp\(^2\), sp), the difference between σ and π bonds, and the
 alkynes and benzene derivatives; from \chref{ch:isomerism} it takes conformations and \emph{cis}--\emph{trans}
 isomerism. Most of all it uses \chref{ch:electronic}: homolysis and heterolysis, curly and fish-hook arrows,
 the stability orders of carbocations and free radicals, hyperconjugation, resonance, aromaticity and Hückel's
-rule, the acidity of C--H bonds, and energy profiles with the Hammond postulate. Behind those lie Volume~I:
-bond enthalpies and reaction enthalpies (\chref{ch:thermo}), and orbitals, hybridisation and resonance
-(\chref{ch:bonding}), which together let us \emph{calculate} why a step is fast or slow. The chapter has four
+rule, the acidity of C--H bonds, and energy profiles. Behind those lie Volume~I:
+bond enthalpies and reaction enthalpies (\chref{ch:thermo}); orbitals, hybridisation, resonance and the ring
+orbitals behind Hückel's rule (\chref{ch:bonding}); and chain reactions, the Arrhenius equation and the Hammond
+postulate (\chref{ch:kinetics}), which together let us \emph{calculate} why a step is fast or slow. The chapter has four
 parts, one per family. Alkanes come first, because their one important reaction, free-radical halogenation,
 shows how bond enthalpies and radical stability decide both whether a reaction goes and which product it
 gives. Alkenes come next, with electrophilic addition and Markovnikov's rule explained by carbocation
@@ -220,7 +221,8 @@ H--H, 436; form two C--H, \(2 \times 414\)) gives \(\Delta_\mathrm{r}H \approx 2
 and nonpolar, and nothing in the mixture can break it. A metal surface can. Hydrogen molecules settle on the
 metal and split into hydrogen atoms bonded to it; the alkene also binds to the surface through its π electrons;
 and the atoms are then passed to the carbon atoms one at a time. The catalyst does not change \(\Delta_\mathrm{r}H\); it
-provides a path with a much lower barrier.
+provides a path with a much lower barrier (heterogeneous catalysis by adsorption, \chref{ch:kinetics},
+Section~\ref{sec:kin-heterogeneous}, and \chref{ch:surface}, Section~\ref{sec:surf-applications}).
 
 \textbf{How the carbon-joining reactions work.} The carbon count of each route follows from its mechanism,
 stated here in outline. In the \textbf{Wurtz reaction}\index{Wurtz reaction} sodium gives up its outer electron to the haloalkane,
@@ -281,7 +283,7 @@ a wax, and whether it mixes with water. Those follow from the same nonpolar bond
 
 The first members of the series are gases and the longer ones liquids and solids; why should
 size decide the state? A molecule stays in a liquid only while its neighbours hold it there. Alkanes are nonpolar,
-so their molecules attract one another only by London dispersion forces\index{London forces} (\chref{ch:bonding}): the electron cloud of
+so their molecules attract one another only by London dispersion forces\index{London forces} (\chref{ch:bonding}, Section~\ref{sec:bond-van-der-waals}): the electron cloud of
 one molecule flickers, momentarily making it slightly more negative at one end, and that fleeting dipole induces a
 matching one in its neighbour. These forces grow with the number of electrons and with the area over which two
 molecules can touch. Boiling points therefore rise steadily\index{alkane!boiling point} along the homologous series, by roughly 20--30 K per
@@ -334,7 +336,9 @@ substitute the hydrogens of an alkane one by one\index{free-radical halogenation
 (\(h\nu\) stands for light.) The reaction does not happen in the dark at room temperature; once started by a
 brief flash of light it continues long after the light is switched off, with thousands of molecules of
 product formed for each photon absorbed; and traces of oxygen, which react with radicals, stop it. These are
-the signatures of a \textbf{chain reaction}\index{chain reaction} carried by free radicals.
+the signatures of a \textbf{chain reaction}\index{chain reaction} carried by free radicals: initiation, propagation and
+termination, the chain length and the action of inhibitors are set out in general in \chref{ch:kinetics}
+(Section~\ref{sec:kin-chain}), with hydrogen and chlorine as the example. Methane is the organic case.
 
 Recall the vocabulary from \chref{ch:electronic} (Section~\ref{sec:elec-bonds-break-homolysis}). A
 \textbf{free radical}\index{free radical} is an atom or group with an unpaired electron, written with a dot: \(\mathrm{Cl^{\bullet}}\),
@@ -347,17 +351,12 @@ formation of a bond from two radicals needs two more, one from each partner.
 and it will take one from almost any molecule it meets, even out of a strong, nonpolar C--H bond.}
 
 \textbf{Why light?} Light comes in packets, photons, each carrying an energy \(E = h\nu = hc/\lambda\)
-(\chref{ch:atom}). A photon can break a bond if its energy is at least the energy of one bond. Bond enthalpies
+(\chref{ch:atom}, Section~\ref{sec:atom-planck-s-quantum}). A photon can break a bond if its energy is at least the energy of one bond. Bond enthalpies
 are given per mole of bonds, so to compare them with a single photon we divide by the Avogadro constant.
 
-\begin{methodbox}{Maths toolkit: from kJ per mole to one molecule}
-A value in \(\mathrm{kJ\,mol^{-1}}\) is the energy for \(6.022\times10^{23}\) bonds. For one bond: multiply by
-1000 (kJ to J), then divide by \(N_A = 6.022\times10^{23}\ \mathrm{mol^{-1}}\). To find the longest wavelength
-that can supply that energy, rearrange \(E = hc/\lambda\) to \(\lambda = hc/E\), with \(h = 6.626\times10^{-34}\
-\mathrm{J\,s}\) and \(c = 3.0\times10^{8}\ \mathrm{m\,s^{-1}}\); \(\lambda\) comes out in metres, and
-\(1\ \mathrm{nm} = 10^{-9}\ \mathrm{m}\). Shorter wavelengths carry \emph{more} energy, so every wavelength
-below this value also works.
-\end{methodbox}
+For one bond, multiply \(\mathrm{kJ\,mol^{-1}}\) by 1000 and divide by \(N_A\); then \(\lambda = hc/E\), with
+\(h = 6.626\times10^{-34}\ \mathrm{J\,s}\) and \(c = 3.0\times10^{8}\ \mathrm{m\,s^{-1}}\). Shorter wavelengths carry
+\emph{more} energy, so every wavelength below the value found also works.
 
 \begin{exbox}{Which bond can light break?}\label{ex:hydro-photon-energy}
 The bond enthalpies are \(242\ \mathrm{kJ\,mol^{-1}}\) for Cl--Cl and \(439\ \mathrm{kJ\,mol^{-1}}\) for the C--H
@@ -365,7 +364,7 @@ bond of methane. Find the longest wavelength of light that can break each bond, 
 chlorination by breaking Cl--Cl.
 
 \textbf{What we know.} \(\Delta_\mathrm{bond}H(\mathrm{Cl{-}Cl}) = 242\ \mathrm{kJ\,mol^{-1}}\), \(\Delta_\mathrm{bond}H(\mathrm{CH_3{-}H}) = 439\
-\mathrm{kJ\,mol^{-1}}\); \(h\), \(c\), \(N_A\) as in the toolkit.
+\mathrm{kJ\,mol^{-1}}\); \(h\), \(c\), \(N_A\) as above.
 
 \textbf{What we want.} \(\lambda_\mathrm{max}\) for each bond.
 
@@ -518,7 +517,7 @@ monochloro product. In propane, a chlorine atom can remove a primary hydrogen (o
 hydrogen is easier, because it gives the more stable secondary radical: the bond-dissociation enthalpy of a
 secondary C--H bond (about 413 \(\mathrm{kJ\,mol^{-1}}\)) is smaller than that of a primary one (about 423), and
 that of a tertiary one smaller still (about 400). These are values for particular bonds, not the mean C--H bond
-enthalpy (414) of \chref{ch:bonding}; \chref{ch:electronic} (Section~\ref{sec:elec-carbanions-free-radicals})
+enthalpy (414) of \chref{ch:bonding} (Section~\ref{sec:bond-bond-enthalpy}); \chref{ch:electronic} (Section~\ref{sec:elec-carbanions-free-radicals})
 uses the same values to rank radicals.
 
 Why is a tertiary radical the most stable?\index{free radical!stability} The radical carbon has only seven valence electrons, one short of an
@@ -656,8 +655,8 @@ of \(14.7\ \mathrm{kJ\,mol^{-1}}\) at 400 K changes it about eighty-fold.}
 \begin{ideabox}{Reactivity against selectivity: the Hammond postulate}
 The reason lies in the first propagation step. From the bond enthalpies, abstraction of a secondary hydrogen
 from propane is exothermic for chlorine (\(413 - 431 = -18\ \mathrm{kJ\,mol^{-1}}\)) but endothermic for bromine
-(\(413 - 366 = +47\ \mathrm{kJ\,mol^{-1}}\)). By the Hammond postulate\index{Hammond postulate} (\chref{ch:electronic},
-Section~\ref{sec:elec-energy-profiles-one}), a transition state resembles the species nearest to it in energy.
+(\(413 - 366 = +47\ \mathrm{kJ\,mol^{-1}}\)). By the Hammond postulate\index{Hammond postulate} (\chref{ch:kinetics},
+Section~\ref{sec:kin-hammond}), a transition state resembles the species nearest to it in energy.
 For chlorine the transition state comes early and resembles the reactants: the C--H bond is hardly stretched, the
 radical has barely begun to form, and its stability barely matters. For bromine the transition state comes late
 and resembles the products: the radical is almost fully formed, so the whole difference between 1°, 2° and 3°
@@ -709,8 +708,9 @@ putting in a known value: \(n = 1\) gives \(\mathrm{CH_4 + 2O_2 \to CO_2 + 2H_2O
 \mathrm{C_nH_{2n+2} + \tfrac{3n+1}{2}\,O_2 \to n\,CO_2 + (n+1)\,H_2O}, \qquad
 \Delta_\mathrm{c}H^\circ(\mathrm{CH_4}) = -890\ \mathrm{kJ\,mol^{-1}}
 \]
-The energy comes from forming the very strong C=O and O--H bonds of the products. Combustion is itself a
-radical chain reaction, which is why a flame or spark is needed to start it: the spark makes the first radicals,
+The energy comes from forming the very strong C=O and O--H bonds of the products (enthalpy of combustion,
+\chref{ch:thermo}, Section~\ref{sec:thermo-family-combustion}). Combustion is itself a
+radical chain reaction (\chref{ch:kinetics}, Section~\ref{sec:kin-chain}), which is why a flame or spark is needed to start it: the spark makes the first radicals,
 and the heat of each step keeps making more. In limited air, incomplete combustion\index{combustion!incomplete} produces poisonous carbon
 monoxide and soot (carbon black, used in inks, printer toner and tyres).
 
@@ -859,7 +859,8 @@ strength.
 Physically, alkenes resemble the alkanes of similar size: nonpolar or weakly polar, insoluble in water, with
 boiling points rising with chain length; ethene, propene and the butenes are gases. \emph{Cis} and
 \emph{trans} isomers differ slightly. In \emph{cis}-but-2-ene the two small C--CH\(_3\) bond dipoles add to give
-a small dipole moment, while in \emph{trans}-but-2-ene they cancel; the \emph{cis} isomer boils a little higher
+a small dipole moment, while in \emph{trans}-but-2-ene they cancel (vector addition of bond dipoles, \chref{ch:bonding},
+Section~\ref{sec:bond-dipole-moment}); the \emph{cis} isomer boils a little higher
 (277 K against 274 K). The more symmetrical \emph{trans} isomer packs better in a crystal and melts higher
 (167 K against 134 K).
 
@@ -922,7 +923,8 @@ one with more alkyl groups on the double-bond carbons. This is \textbf{Saytzeff'
 (Figure~\ref{fig:hydro-saytzeff-elimination-2}). The reason is stability. Each C--H bond on a carbon next to the
 double bond (an α-hydrogen, counted from the C=C) can donate a little electron density into the π system by
 hyperconjugation (\chref{ch:electronic}, Section~\ref{sec:elec-hyperconjugation}); but-2-ene has six such
-hydrogens and but-1-ene two. The evidence is the heat released on hydrogenation\index{enthalpy of hydrogenation}: about 127
+hydrogens and but-1-ene two. The evidence is the enthalpy of hydrogenation\index{enthalpy of hydrogenation} (\chref{ch:thermo},
+Section~\ref{sec:thermo-bond-enthalpies-reaction}; \chref{ch:electronic}, Table~\ref{tab:elec-alkene-hydrogenation}): about 127
 \(\mathrm{kJ\,mol^{-1}}\) for but-1-ene but only 120 for \emph{cis}- and 116 for \emph{trans}-but-2-ene, which
 therefore start lower in energy. In the elimination step the transition state already has partial double-bond
 character, so the more stable alkene also forms faster.
@@ -1022,7 +1024,7 @@ positive carbon, whose empty \(p\) orbital accepts it. Opposite charges meet, so
 \textbf{Markovnikov's rule.} With an unsymmetrical alkene such as propene, \(\mathrm{H^+}\) could add to either
 carbon. Adding it to C1 (the \(\mathrm{CH_2}\) end) gives a \emph{secondary} carbocation at C2; adding it to C2
 would give a \emph{primary} carbocation at C1. The secondary cation, stabilised by two alkyl groups
-(hyperconjugation and +I), is far more stable. By the Hammond postulate\index{Hammond postulate} the transition state of this endothermic
+(hyperconjugation and +I), is far more stable. By the Hammond postulate\index{Hammond postulate} (\chref{ch:kinetics}, Section~\ref{sec:kin-hammond}) the transition state of this endothermic
 step resembles the cation, so the path to the secondary cation has the lower barrier and is the one actually
 followed (Figure~\ref{fig:hydro-markovnikov-profile}); the product is 2-bromopropane. The empirical statement of
 this is \textbf{Markovnikov's rule}\index{Markovnikov's rule} (1869): \emph{in the addition of HX to an unsymmetrical alkene, the hydrogen
@@ -1532,7 +1534,7 @@ sp C--H (ethyne) is far more acidic than sp\(^2\) (ethene), which is more acidic
 Table~\ref{tab:hydro-ch-acidity} puts numbers on it.}
 
 An acid--base reaction goes in the direction that forms the weaker acid (\chref{ch:equilibrium},
-Section~\ref{sec:eqm-conjugate-acid-base}). Ethyne is not acidic enough to react with aqueous NaOH, but it reacts
+Section~\ref{sec:eqm-proton-transfer}; \chref{ch:electronic}, Section~\ref{sec:elec-makes-acid-strong}). Ethyne is not acidic enough to react with aqueous NaOH, but it reacts
 with sodium metal or sodamide to form sodium ethynide, and with ammoniacal silver nitrate\index{ammoniacal silver nitrate} or ammoniacal
 copper(I) chloride to form insoluble metal acetylides\index{acetylide!metal}:
 \[
@@ -1628,7 +1630,7 @@ The comparison with the acidity argument is worth making explicit. An sp carbon 
 electronegative than an sp\(^3\) one. That helps it carry a \emph{negative} charge (the ethynide ion) and hurts it
 when it must carry a \emph{positive} charge (the vinyl cation). The π electrons of the triple bond are also held
 somewhat more tightly, between two such carbons, than those of a C=C bond. By the Hammond postulate
-(\chref{ch:electronic}, Section~\ref{sec:elec-energy-profiles-one}) a less stable intermediate means a higher
+(\chref{ch:kinetics}, Section~\ref{sec:kin-hammond}) a less stable intermediate means a higher
 barrier, so the first protonation of an alkyne is slower than that of a comparable alkene.
 
 \begin{itemize}
@@ -1804,7 +1806,8 @@ electrons are shared by all six carbons; the two Kekulé structures are resonanc
 and the real molecule lies between them, with every C--C bond of order 1.5. Benzene is more stable than a
 hypothetical cyclohexatriene with three localised double bonds by about 150 \(\mathrm{kJ\,mol^{-1}}\): its
 enthalpy of hydrogenation is 208 \(\mathrm{kJ\,mol^{-1}}\) instead of the \(3\times120 = 360\) expected from
-cyclohexene (\chref{ch:electronic}, Figure~\ref{fig:elec-enthalpies-hydrogenation-kj}). This
+cyclohexene (\chref{ch:electronic}, Figure~\ref{fig:elec-enthalpies-hydrogenation-kj}; resonance energy in general,
+\chref{ch:bonding}, Section~\ref{sec:bond-resonance}). This
 \textbf{resonance energy}\index{benzene!resonance energy}\index{resonance energy} is why benzene is drawn either as a Kekulé structure (the book's practice, needed for
 curly arrows) or as a hexagon with an inscribed circle.
 
@@ -1818,30 +1821,16 @@ curly arrows) or as a hexagon with an inscribed circle.
 electrons are spread evenly round the whole ring; each Kekulé drawing shows half the truth, and the real
 molecule, lower in energy than either drawing, is the blend of both.}
 
-Where does the number 150 come from? An enthalpy of hydrogenation is the heat released when one mole of a
-compound adds hydrogen; because every compound here ends as the same cyclohexane, the heats can be compared
-directly, and Hess's law\index{Hess's law} (\chref{ch:thermo}, Section~\ref{sec:thermo-part-hess-s-law}) lets us combine them. The
-arithmetic of combining reactions is short enough to state once.
+Where does the number 150 come from? \chref{ch:electronic} (Figure~\ref{fig:elec-enthalpies-hydrogenation-kj}) and
+\chref{ch:thermo} (Hess's law, Section~\ref{sec:thermo-part-hess-s-law}) give the argument: every compound here ends
+as the same cyclohexane, so the enthalpies of hydrogenation can be compared directly. Three independent double bonds
+would give \(3\times120 = 360\ \mathrm{kJ\,mol^{-1}}\); benzene gives 208, so it starts \(360 - 208 = 152\), about
+150 \(\mathrm{kJ\,mol^{-1}}\), lower. The same Hess-law bookkeeping (reverse a reaction and its
+\(\Delta_\mathrm{r}H\) changes sign; add reactions and their \(\Delta_\mathrm{r}H\) values add) answers a sharper question
+for this chapter: how hard is the \emph{first} step of an addition to benzene?
 
-\begin{methodbox}{Maths toolkit: adding and reversing reactions}
-Treat a chemical equation with its \(\Delta_\mathrm{r}H\) like an equation in algebra. (1) \textbf{Reverse} a reaction and
-its \(\Delta_\mathrm{r}H\) changes sign: if \(\mathrm{A \to B}\) has \(\Delta_\mathrm{r}H = -232\), then \(\mathrm{B \to A}\) has
-\(\Delta_\mathrm{r}H = +232\). (2) \textbf{Add} two reactions and their \(\Delta_\mathrm{r}H\) values add; anything that appears on
-both sides cancels, as \(x\) would in \(x + y = x + z\). (3) Choose the reactions to add so that the unwanted substances
-cancel and the wanted ones are left. A useful check: the final equation must balance, and
-its \(\Delta_\mathrm{r}H\) must not depend on which route was taken.
-\end{methodbox}
-
-\begin{derivbox}{Benzene's resonance energy, and the uphill first step}
-\textbf{Step 1: the expected value.} Hydrogenating cyclohexene, with one C=C, releases 120
-\(\mathrm{kJ\,mol^{-1}}\). A ring with three \emph{independent} double bonds (``cyclohexatriene'') should release
-three times as much: \(3\times120 = 360\ \mathrm{kJ\,mol^{-1}}\).
-
-\textbf{Step 2: the measured value.} Benzene \(+\ 3\mathrm{H_2} \to\) cyclohexane releases only 208
-\(\mathrm{kJ\,mol^{-1}}\). Both end at cyclohexane, so benzene must have started \(360 - 208 = 152\), about 150
-\(\mathrm{kJ\,mol^{-1}}\), lower than the hypothetical triene. That difference is the resonance energy.
-
-\textbf{Step 3: the first molecule of hydrogen.} Cyclohexa-1,3-diene \(+\ 2\mathrm{H_2} \to\) cyclohexane has
+\begin{derivbox}{The uphill first step of adding hydrogen to benzene}
+\textbf{The first molecule of hydrogen.} Cyclohexa-1,3-diene \(+\ 2\mathrm{H_2} \to\) cyclohexane has
 \(\Delta_\mathrm{r}H = -232\ \mathrm{kJ\,mol^{-1}}\). Reverse it (\(+232\)) and add the benzene reaction (\(-208\)):
 \begin{center}
 \begin{tabular}{@{}l@{\quad}r@{}}
@@ -1852,7 +1841,7 @@ benzene \(+\ \mathrm{H_2} \to\) cyclohexa-1,3-diene & \(\Delta_\mathrm{r}H = +24
 \end{tabular}
 \end{center}
 
-\textbf{Step 4: what it means.} Adding one molecule of hydrogen across one ``double bond'' of benzene is
+\textbf{What it means.} Adding one molecule of hydrogen across one ``double bond'' of benzene is
 \emph{uphill} by 24 \(\mathrm{kJ\,mol^{-1}}\), whereas the same addition to cyclohexene is downhill by 120. The
 first addition to benzene is \(120 + 24 = 144\ \mathrm{kJ\,mol^{-1}}\) less favourable than to an ordinary alkene,
 almost the whole resonance energy, because it destroys the aromatic ring at once. (The diene keeps a little
@@ -1900,19 +1889,15 @@ round and back to where they started. It must be flat and every atom must have a
 \(p\) orbitals overlap only if they are parallel and next to each other: a single sp\(^3\) carbon, with no \(p\)
 orbital, cuts the loop like a gap in a ring road. And the count must be right, for the reason below.
 
-The \(4n+2\) rule\index{4n+2 rule@$4n+2$ rule} comes from molecular-orbital theory: in a planar ring the π orbitals come as one lowest level
-followed by pairs of equal energy, and only \(4n+2\) electrons fill them to a closed shell, with every bonding
-orbital full. It is stated here without proof, because the orbital energies need the mathematics of quantum
-mechanics. Benzene has six π electrons (\(n = 1\)) and satisfies all four conditions.
-
-The pattern of levels can be pictured with the Frost circle\index{Frost circle} of \chref{ch:electronic}
-(Figure~\ref{fig:elec-frost-circles}). For benzene the six π orbitals are one lowest, two pairs, and one highest:
-the six electrons fill the lowest orbital (2) and the first pair (4), every bonding orbital is full, and every
-electron is paired, a closed shell like that of a noble gas atom. Cyclobutadiene has one lowest orbital and then a
-pair at the non-bonding level; its four electrons fill the lowest (2) and must put one electron into each of the
-pair, leaving two unpaired electrons in orbitals that give no bonding: an unstable diradical. The ``magic numbers''
-2, 6, 10 are the numbers that fill complete sets of levels, just as 2, 10, 18 electrons fill complete shells of
-atoms in \chref{ch:atom}.
+The \(4n+2\) rule\index{4n+2 rule@$4n+2$ rule} comes from molecular-orbital theory, set out in \chref{ch:bonding}
+(Section~\ref{sec:bond-aromaticity-mo}) and recapped in \chref{ch:electronic}
+(Section~\ref{sec:elec-aromaticity-special-stability}): in a planar ring the π orbitals come as one lowest level
+followed by pairs of equal energy, and only \(4n+2\) electrons fill them to a closed shell, with every bonding orbital
+full. On the Frost circle\index{Frost circle} (Figure~\ref{fig:bond-frost-circles}) benzene's six π electrons fill the lowest
+orbital (2) and the first pair (4), all paired, a closed shell like that of a noble gas atom; cyclobutadiene's four
+fill the lowest and leave one electron in each orbital of a non-bonding pair: an unstable diradical. The ``magic
+numbers'' 2, 6, 10 fill complete sets of levels, just as 2, 10, 18 electrons fill complete shells of atoms in
+\chref{ch:atom}. Benzene has six π electrons (\(n = 1\)) and satisfies all four conditions.
 
 \begin{methodbox}{Method: deciding whether a ring is aromatic}
 \begin{enumerate}[leftmargin=*,itemsep=1pt]
@@ -2228,7 +2213,8 @@ When benzene already carries a substituent G\index{directive influence of substi
 \emph{para} to it. Experiment shows that G decides two separate things: \textbf{how fast} the ring reacts compared
 with benzene (G is \emph{activating}\index{activating group} or \emph{deactivating})\index{deactivating group} and \textbf{where} the new group goes (G is an
 \emph{ortho/para} director\index{ortho/para director@\emph{ortho/para} director} or a \emph{meta} director\index{meta director@\emph{meta} director}). Both answers come from the slow step, the formation of the
-arenium ion (Section~\ref{sec:hydro-electrophilic-aromatic-substitution}): by the Hammond postulate, anything
+arenium ion (Section~\ref{sec:hydro-electrophilic-aromatic-substitution}): by the Hammond postulate
+(\chref{ch:kinetics}, Section~\ref{sec:kin-hammond}), anything
 that stabilises the arenium ion lowers the barrier.
 
 Why should the intermediate decide? The slow step climbs from the aromatic ring to the arenium ion, which is

@@ -22,10 +22,10 @@ have an \emph{inner} subshell that is only partly filled. This chapter traces ea
 \chref{ch:periodic} placed the \(d\)- and \(f\)-blocks in the table and met the lanthanoid contraction in passing.
 This chapter starts from those configurations. Its first part defines a transition element and writes the
 configurations of the atoms and ions. The second follows the first transition series from scandium to zinc,
-trend by trend: melting points and enthalpies of atomisation (the metallic bond of \chref{ch:bonding}), radii,
+trend by trend: melting points and enthalpies of atomisation (the metallic bond of \chref{ch:solidstate}, Section~\ref{sec:solid-metallic-bond}), radii,
 ionisation enthalpies, oxidation states and their stability. The stability is measured by electrode potentials,
-the \(E^\circ\) of \chref{ch:redox} and \chref{ch:electrochem}, and is explained by an enthalpy cycle of the kind
-used for lattice enthalpies in \chref{ch:bonding}, with the hydration enthalpies of \chref{ch:thermo}. Then come
+the \(E^\circ\) of \chref{ch:redox} and \chref{ch:electrochem}, and is explained by the enthalpy cycle of \chref{ch:redox} (Section~\ref{sec:redox-energy-cycles}), with the
+hydration enthalpies of \chref{ch:thermo}. Then come
 magnetism, colour (absorbed light, from \chref{ch:atom}), complex formation, catalysis (\chref{ch:kinetics}),
 interstitial compounds (the voids of \chref{ch:solidstate}) and alloys. The third part studies the two most
 important compounds, potassium dichromate and potassium permanganate, using the equilibria of
@@ -262,7 +262,7 @@ What makes the transition metals so different from their \(s\)-block neighbours?
 
 The \textbf{enthalpy of atomisation}\index{enthalpy of atomisation}\index{enthalpy!of atomisation} \(\Delta_\mathrm{a}H^\circ\), the enthalpy needed to turn one mole of the solid
 metal into separate gaseous atoms, measures the strength of the metallic bond\index{metallic bonding} directly, without the complications
-of a melting point\index{melting point!transition metals} (which also depends on the crystal structure). In the metallic bond of \chref{ch:bonding}, each
+of a melting point\index{melting point!transition metals} (which also depends on the crystal structure). In the metallic bond (\chref{ch:solidstate}, Section~\ref{sec:solid-metallic-bond}), each
 atom gives its valence electrons to a shared sea, and the more electrons each atom contributes, the stronger the
 bond. An \(s\)-block metal gives one or two. A transition metal can give its \(4s\) electrons \emph{and} its unpaired
 \(3d\) electrons, because \(3d\) orbitals on neighbouring atoms overlap and form bonds of their own. So the
@@ -285,7 +285,7 @@ the lowest enthalpy of atomisation (\(126\ \mathrm{kJ\,mol^{-1}}\)) and the lowe
 The prediction fails visibly at manganese. Manganese, \(3d^5\,4s^2\), has five unpaired \(d\) electrons, the most
 in the series, yet its \(\Delta_\mathrm{a}H^\circ\) (\(281\ \mathrm{kJ\,mol^{-1}}\)) is lower than that of every
 neighbour, and its metallic radius (\(137\ \mathrm{pm}\)) is out of line too. The half-filled \(3d^5\) subshell is
-the reason. Its large exchange energy makes the five parallel \(d\) electrons reluctant to be shared, so manganese
+the reason. Its large exchange energy (\chref{ch:atom}, Section~\ref{sec:atom-chromium-copper-anomalies}) makes the five parallel \(d\) electrons reluctant to be shared, so manganese
 contributes fewer of them to the metallic bond than the count suggests; its metal even adopts an unusual, complex
 crystal structure. (Chromium, \(3d^5\,4s^1\), is also slightly below the smooth curve.) The same \(d^5\) stability
 reappears in almost every property below, so it is worth remembering that it shows up already in the metal.
@@ -590,35 +590,16 @@ media; the conclusion (cobalt(III) oxidises water) is the same.\par}
 
 Turning a metal into its hydrated ion is three steps, each with an enthalpy we know: atomise the metal
 (\(\Delta_\mathrm{a}H^\circ\)), ionise the gaseous atom (\(\Delta_\mathrm{i}H_1 + \Delta_\mathrm{i}H_2\)), and hydrate the
-gaseous ion (\(\Delta_\mathrm{hyd}H\), negative; \chref{ch:thermo}, Section~\ref{sec:thermo-family-solution}). The
-first two cost energy and the third repays it. The overall reaction measured by \(E^\circ(\mathrm{M^{2+}/M})\) is
-the one with the hydrogen electrode,
+gaseous ion (\(\Delta_\mathrm{hyd}H\), negative; \chref{ch:thermo}, Section~\ref{sec:thermo-family-solution}). \chref{ch:redox},
+Section~\ref{sec:redox-energy-cycles}, builds the full cycle for
+\(\mathrm{M(s) + 2H^+(aq)} \to \mathrm{M^{2+}(aq) + H_2(g)}\), the reaction measured against the hydrogen electrode, with the
+hydrogen side worth \(-878\ \mathrm{kJ\,mol^{-1}}\) for two protons, and Section~\ref{sec:redox-cycle-3d} there applies it to
+iron, copper and zinc. Neglecting the entropy change (similar for neighbouring metals),
 \[
-\mathrm{M(s) + 2H^+(aq) \to M^{2+}(aq) + H_2(g)},
+X_\mathrm{M} = \Delta_\mathrm{a}H^\circ + \Delta_\mathrm{i}H_1 + \Delta_\mathrm{i}H_2 + \Delta_\mathrm{hyd}H(\mathrm{M^{2+}}),\qquad
+E^\circ(\mathrm{M^{2+}/M}) \approx \frac{X_\mathrm{M} - 878\ \mathrm{kJ\,mol^{-1}}}{2F}.
 \]
-so the hydrogen half must be accounted for in the same way. The cycle is the Born--Haber reasoning of \chref{ch:bonding}, and the Maths
-toolkit ``adding signed steps around a cycle'' (Section~\ref{sec:bond-formation-ionic-bonds}) is all the
-arithmetic needed.
-
-\begin{derivbox}{Estimating \texorpdfstring{$E^\circ(\mathrm{M^{2+}/M})$}{E°(M2+/M)} from enthalpies}
-\begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item For the reaction \(\mathrm{M(s) + 2H^+(aq) \to M^{2+}(aq) + H_2(g)}\), the cell with M as anode and the SHE
-  as cathode has \(E^\circ_\mathrm{cell} = 0 - E^\circ(\mathrm{M^{2+}/M})\). With \(\Delta_\mathrm{r}G^\circ =
-  -2FE^\circ_\mathrm{cell}\), this gives \(E^\circ(\mathrm{M^{2+}/M}) = \Delta_\mathrm{r}G^\circ/2F\).
-\item The metal side: \(\mathrm{M(s) \to M(g) \to M^{2+}(g) \to M^{2+}(aq)}\) has enthalpy
-  \(X_\mathrm{M} = \Delta_\mathrm{a}H^\circ + \Delta_\mathrm{i}H_1 + \Delta_\mathrm{i}H_2 + \Delta_\mathrm{hyd}H(\mathrm{M^{2+}})\).
-\item The hydrogen side runs backwards: \(\mathrm{2H^+(aq) \to 2H^+(g) \to 2H(g) \to H_2(g)}\). Per hydrogen atom,
-  dehydrating \(\mathrm{H^+}\) costs \(+1091\), adding the electron releases \(-1312\) (the reverse of its
-  ionisation enthalpy) and half of forming the H--H bond releases \(-218\ \mathrm{kJ\,mol^{-1}}\). For two:
-  \(2(1091 - 1312 - 218) = -878\ \mathrm{kJ\,mol^{-1}}\).
-\item Add: \(\Delta_\mathrm{r}H^\circ = X_\mathrm{M} - 878\ \mathrm{kJ\,mol^{-1}}\).
-\item If the entropy change is ignored (it is similar for neighbouring metals), \(\Delta_\mathrm{r}G^\circ \approx
-  \Delta_\mathrm{r}H^\circ\), and
-  \[
-  E^\circ(\mathrm{M^{2+}/M}) \approx \frac{X_\mathrm{M} - 878\ \mathrm{kJ\,mol^{-1}}}{2F}.
-  \]
-\end{enumerate}
-\end{derivbox}
+Here the cycle is run across the whole series from manganese to zinc.
 
 \inwords{A metal dissolves in acid when the hydration enthalpy\index{hydration enthalpy} of its ion repays the cost of tearing the atom out
 of the metal and stripping two electrons from it, with enough to spare to beat the hydrogen ions at the same game.
@@ -784,20 +765,17 @@ iodine; copper(II) iodide is never formed. Yet \(E^\circ(\mathrm{Cu^{2+}/Cu^+}) 
 Explain, given \(K_\mathrm{sp}(\mathrm{CuI}) = 1.1\times10^{-12}\).
 
 \textbf{What to look for.} A standard potential assumes \(1\ \mathrm{M}\) of every species. Here \(\mathrm{Cu^+}\) is
-removed as a very insoluble solid, which by Le Chatelier's principle pulls the reduction forward and raises the
-potential (the Nernst equation of \chref{ch:electrochem}, Section~\ref{sec:echem-nernst-derivation}, measures by
-how much).
+removed as a very insoluble solid, which raises the potential of the couple: removing the \emph{reduced} form gives
+\(E^\circ(\mathrm{M^{2+}/MX}) = E^\circ(\mathrm{M^{2+}/M^+}) - 0.0591\log K_\mathrm{sp}\) (\chref{ch:electrochem},
+Section~\ref{sec:echem-shift-precip-complex}, where Example~\ref{ex:echem-cui} works this case in full).
 
-\textbf{Reasoning.} For the couple \(\mathrm{Cu^{2+} + e^- \to Cu^+}\) at \(298\ \mathrm{K}\),
-\(E = 0.16 - 0.0591\log([\mathrm{Cu^+}]/[\mathrm{Cu^{2+}}])\). With \([\mathrm{Cu^{2+}}] = 1\ \mathrm{M}\) and
-\([\mathrm{I^-}] = 1\ \mathrm{M}\), CuI holds \([\mathrm{Cu^+}] = K_\mathrm{sp}/[\mathrm{I^-}] = 1.1\times10^{-12}\
-\mathrm{M}\). Then \(E = 0.16 - 0.0591\log(1.1\times10^{-12}) = 0.16 + 0.71 = +0.87\ \mathrm{V}\). This is the
-standard potential of the couple \(\mathrm{Cu^{2+} + I^- + e^- \to CuI(s)}\), and it is now well above \(+0.54\ \mathrm{V}\).
+\textbf{Reasoning.} For \(\mathrm{Cu^{2+} + I^- + e^- \to CuI(s)}\),
+\(E^\circ = 0.16 - 0.0591\log(1.1\times10^{-12}) = 0.16 + 0.71 = +0.87\ \mathrm{V}\), now well above \(+0.54\ \mathrm{V}\).
 
 \textbf{Answer.} Precipitation of CuI makes \(\mathrm{Cu^{2+}}\) a much stronger oxidising agent towards iodide:
 \(E^\circ_\mathrm{cell} = 0.87 - 0.54 = +0.33\ \mathrm{V}\), and
 \(\mathrm{2Cu^{2+}(aq) + 4I^-(aq) \to 2CuI(s) + I_2(aq)}\) goes. This is the reaction of the iodometric estimation of
-copper in \chref{ch:redox}.
+copper in \chref{ch:redox} (Example~\ref{ex:redox-iodometry-copper}).
 
 \textbf{Check.} The equation balances (Cu 2, I 4, charge \(+4 - 4 = 0\) on each side). Tabulated values for the
 \(\mathrm{Cu^{2+}/CuI}\) couple are \(+0.86\ \mathrm{V}\), agreeing with the calculation.
@@ -815,27 +793,17 @@ Why measure magnetism at all? Because the force with which a substance is pulled
 unpaired electrons\index{unpaired electron}, and so checks every configuration we have written. \chref{ch:atom}
 (Section~\ref{sec:atom-magnetic-moment}) introduced the idea: each electron is a tiny magnet; paired electrons
 cancel; a substance with unpaired electrons is \textbf{paramagnetic}\index{paramagnetism} (drawn into a field) and one with none is
-\textbf{diamagnetic}\index{diamagnetism} (weakly pushed out). Iron, cobalt and nickel go further: they are \textbf{ferromagnetic}\index{ferromagnetism}. In the
-metal the unpaired electrons of neighbouring atoms line up with one another in large regions (domains), so the metal
-can be strongly attracted and can be made into a permanent magnet. Ferromagnetism is a property of the solid, and
-the salts of these metals are merely paramagnetic.
+\textbf{diamagnetic}\index{diamagnetism} (weakly pushed out). Iron, cobalt and nickel go further: they are \textbf{ferromagnetic}\index{ferromagnetism}, their unpaired electrons lining up
+over whole domains of the metal (\chref{ch:solidstate}, Section~\ref{sec:solid-magnetic}). Ferromagnetism is a property
+of the solid, and the salts of these metals are merely paramagnetic.
 
 The size of the effect is the \textbf{magnetic moment}\index{magnetic moment} \(\mu\), measured in Bohr magnetons\index{Bohr magneton} (BM). An electron
 contributes to it in two ways, by its spin and by its orbital motion. In a \(3d\) ion surrounded by water molecules
 or other neighbours, the orbital motion is largely blocked (``quenched''), because the neighbours fix the shapes of
-the \(d\) orbitals in place. What is left is the spin, and the spin-only\index{spin-only formula} formula of \chref{ch:atom} applies,
-stated there without proof:
-
-\begin{keybox}{Spin-only magnetic moment}
-\[
-\mu = \sqrt{n(n+2)}\ \mathrm{BM},
-\]
-where \(n\) is the number of unpaired electrons. For \(n = 0, 1, 2, 3, 4, 5\):
-\(\mu = 0, 1.73, 2.83, 3.87, 4.90, 5.92\ \mathrm{BM}\).
-\end{keybox}
-
-\inwords{Count the unpaired electrons, \(n\); the magnetic moment is the square root of \(n\) times \(n+2\). Five
-unpaired electrons, the most a \(d\) subshell can hold, give the largest moment, about six Bohr magnetons.}
+the \(d\) orbitals in place. What is left is the spin, and the spin-only\index{spin-only formula} formula of \chref{ch:atom}
+(Section~\ref{sec:atom-magnetic-moment}) applies: \(\mu = \sqrt{n(n+2)}\ \mathrm{BM}\) for \(n\) unpaired electrons, giving
+\(0, 1.73, 2.83, 3.87, 4.90, 5.92\ \mathrm{BM}\) for \(n = 0\) to \(5\); five unpaired electrons, the most a \(d\) subshell can
+hold, give the largest moment.
 
 For the simple hydrated ions of the \(3d\) series, the five \(d\) orbitals fill one electron each before any pair
 up (Hund's rule), so \(n\) rises from \(d^1\) to \(d^5\) and falls from \(d^6\) to \(d^{10}\)
@@ -926,21 +894,18 @@ molecules, they absorb visible light.
 \subsection{Colour}\label{sec:dfblk-colour}
 
 Why are most transition metal compounds coloured\index{colour!transition metal ions}, when the compounds of sodium, calcium and aluminium are white?
-A substance looks coloured when it \emph{absorbs} part of visible light (wavelengths about \(400\) to
-\(750\ \mathrm{nm}\)) and lets the rest reach the eye. What we see is the colour \textbf{complementary}\index{complementary colour} to the one
-absorbed: a solution that absorbs red light looks blue-green, one that absorbs green looks red-violet. The colour
-wheel of Figure~\ref{fig:dfblk-colour}(a) puts each colour opposite its complement. Absorbing a photon means
-lifting an electron to a higher energy level, and the photon's energy, \(E = hc/\lambda\) (\chref{ch:atom},
-Section~\ref{sec:atom-planck-s-quantum}), must match the gap exactly. For visible light the gap must be between
-about \(160\) and \(300\ \mathrm{kJ\,mol^{-1}}\). The question is therefore: where, in a transition metal ion, is
-there a pair of levels that close together?
+\chref{ch:atom}, Section~\ref{sec:atom-colour-absorption}, gives the
+general answer: a substance is coloured when it has a filled and an empty level separated by the energy of a visible
+photon, about \(170\) to \(300\ \mathrm{kJ\,mol^{-1}}\) (\(1.8\) to \(3.1\ \mathrm{eV}\)); it absorbs that band, and the eye sees the
+\textbf{complementary}\index{complementary colour} colour, opposite on the colour wheel of Figure~\ref{fig:atom-colour-wheel}. The question
+here is therefore: where, in a transition metal ion, is there a pair of levels that close together?
 
 In a free, isolated ion all five \(d\) orbitals have the same energy. In a compound or a solution the ion is
 surrounded by other atoms or molecules (in water, six \(\mathrm{H_2O}\) molecules at the corners of an
 octahedron), whose lone pairs repel the \(d\) electrons. The five \(d\) orbitals point in different directions, so
 they are not repelled equally: in an octahedron, two of them point straight at the neighbours and rise in energy,
 and three point between them and are lowered. The \(d\) subshell is \emph{split} into a lower set of three and
-an upper set of two, separated by a gap that is usually in the visible range (Figure~\ref{fig:dfblk-colour}(b)).
+an upper set of two, separated by a gap that is usually in the visible range (Figure~\ref{fig:dfblk-colour}).
 An electron in the lower set can absorb a photon and jump to the upper set. This is a
 \textbf{\(d\)--\(d\) transition}\index{d--d transition@$d$--$d$ transition}, and it is the cause of most transition metal colours. Why the orbitals split as
 they do, and how the size of the gap depends on the surrounding molecules, is crystal field theory\index{crystal field theory}, the subject of
@@ -949,7 +914,7 @@ they do, and how the size of the gap depends on the surrounding molecules, is cr
 \begin{figure}[htbp]
 \centering
 \tikzfig{dfblk_colour}
-\figcaption{fig:dfblk-colour}{(a) The colour wheel: a substance that absorbs one colour looks the colour opposite. (b) A \(d\)--\(d\) transition in \(\mathrm{[Ti(H_2O)_6]^{3+}}\). Surrounded by six water molecules, the five \(d\) orbitals split into a lower set of three and an upper set of two; the single \(d\) electron absorbs blue-green light of about \(500\ \mathrm{nm}\) to jump the gap, so the solution looks purple.}
+\figcaption{fig:dfblk-colour}{A \(d\)--\(d\) transition in \(\mathrm{[Ti(H_2O)_6]^{3+}}\). Surrounded by six water molecules, the five \(d\) orbitals split into a lower set of three and an upper set of two; the single \(d\) electron absorbs blue-green light of about \(500\ \mathrm{nm}\) to jump the gap, so the solution looks purple.}
 \end{figure}
 
 The picture predicts which ions are coloured. A \(d^0\) ion (\(\mathrm{Sc^{3+}}\), \(\mathrm{Ti^{4+}}\)) has no \(d\)
@@ -992,45 +957,26 @@ iron(III) salts are yellow-brown because the ion loses \(\mathrm{H^+}\) to give 
 \(\mathrm{[Ti(H_2O)_6]^{3+}}\) absorbs most strongly at about \(500\ \mathrm{nm}\). Find the energy of the
 \(d\)--\(d\) gap in \(\mathrm{kJ\,mol^{-1}}\), and predict the colour of the solution.
 
-\textbf{What we know.} \(\lambda = 500\ \mathrm{nm}\); \(E(\mathrm{eV}) = 1240/\lambda(\mathrm{nm})\) (the Maths toolkit
-``joules, electronvolts and the 1240 shortcut'' of \chref{ch:atom}); \(1\ \mathrm{eV}\) per particle is
-\(96.5\ \mathrm{kJ\,mol^{-1}}\).
+\textbf{What we know.} \(\lambda = 500\ \mathrm{nm}\); \(E(\mathrm{eV}) = 1240/\lambda(\mathrm{nm})\) and \(1\ \mathrm{eV}\) per particle is
+\(96.5\ \mathrm{kJ\,mol^{-1}}\), as in the carrot example of \chref{ch:atom} (Example~\ref{ex:atom-carotene}).
 \textbf{What we want.} The gap per mole, and the complementary colour.
 \textbf{Plan.} Photon energy in eV, then per mole; read the complement from the colour wheel.
 
 \textbf{Solve.} \(E = 1240/500 = 2.48\ \mathrm{eV}\), and \(2.48 \times 96.5 = 239\ \mathrm{kJ\,mol^{-1}}\). Light of
 \(500\ \mathrm{nm}\) is blue-green; the light that passes is red and violet, which together look purple.
-\textbf{Check.} \(239\ \mathrm{kJ\,mol^{-1}}\) lies inside the visible window (\(160\) to \(300\)), and the solution of
+\textbf{Check.} \(239\ \mathrm{kJ\,mol^{-1}}\) lies inside the visible window (\(170\) to \(300\)), and the solution of
 titanium(III) chloride is indeed purple. The gap is comparable to a weak chemical bond, which is why the
 surrounding molecules can change it so much.
 \end{exbox}
 
 The \(d\)--\(d\) picture has a clear limit, and two famous compounds lie outside it. Permanganate,
 \(\mathrm{MnO_4^-}\) (Mn \(+7\), \(d^0\)), is intensely purple, and dichromate, \(\mathrm{Cr_2O_7^{2-}}\) (Cr
-\(+6\), \(d^0\)), is orange, although a \(d^0\) ion has no \(d\) electron to jump. Their colour comes from a
-different process, \textbf{charge transfer}\index{charge transfer}: light moves an electron from a filled orbital on an oxygen atom into an
-empty \(d\) orbital of the metal. The metal in a high oxidation state pulls hard on electrons, so the energy needed
-falls into the visible range. Charge transfer is far more intense than \(d\)--\(d\) absorption, which is why a
-single crystal of permanganate colours so much water, while a nickel(II) solution has to be fairly concentrated to
-look green.
-
-\begin{beyondbox}{Why some \texorpdfstring{$d$--$d$}{d-d} colours are pale}
-Two selection rules govern how strongly light is absorbed. The first says that an electron cannot easily jump
-between two orbitals of the same symmetry with respect to the centre of the ion, and two \(d\) orbitals are always
-alike in this respect; in a perfectly symmetric octahedron, \(d\)--\(d\) jumps are ``forbidden'' and happen only
-because the molecules vibrate and break the symmetry for an instant. That is why most \(d\)--\(d\) colours are much
-paler than charge-transfer colours. The second says that the spin of an electron should not change during the
-jump. In \(\mathrm{Mn^{2+}}\) (\(3d^5\)), all five electrons have parallel spins, one in each orbital, so any jump
-to the upper set puts two electrons in one orbital and forces a spin to flip. Both rules are broken at once, and
-manganese(II) salts are only the palest pink.
-\end{beyondbox}
-
-\begin{misconception}
-``A copper sulphate solution is blue because it absorbs blue light.'' It is blue because it absorbs the
-\emph{complementary} colour, red-orange, and transmits the blue. The colour we see is what is left over. The same
-reasoning explains purple titanium(III): it absorbs blue-green from the middle of the spectrum and lets red and
-violet through.
-\end{misconception}
+\(+6\), \(d^0\)), is orange, although a \(d^0\) ion has no \(d\) electron to jump. Their colour is
+\textbf{charge transfer}\index{charge transfer} from oxygen into an empty \(d\) orbital of a metal that, in so high an oxidation
+state, pulls hard on electrons. As \chref{ch:atom} explains, charge transfer is an allowed, intense absorption, while a
+\(d\)--\(d\) jump is forbidden by a selection rule and weak (weaker still if, as in \(3d^5\) \(\mathrm{Mn^{2+}}\), it must flip a
+spin). So a single crystal of permanganate colours a bucket of water, while a nickel(II) solution has to be fairly
+concentrated to look green, and manganese(II) salts are only the palest pink.
 
 \begin{misconception}
 ``Permanganate is purple because of a \(d\)--\(d\) transition.'' Manganese in \(\mathrm{MnO_4^-}\) is \(+7\), with no
@@ -1065,7 +1011,7 @@ Add ammonia solution to pale blue copper(II) sulphate and the colour deepens to 
 \(\mathrm{[Cu(NH_3)_4]^{2+}}\). Add potassium cyanide to iron(III) and the complex\index{complex} ion \(\mathrm{[Fe(CN)_6]^{3-}}\)
 forms, so stable that the solution no longer gives the reactions of \(\mathrm{Fe^{3+}}\). A \textbf{complex} is a
 central metal atom or ion bound to a set of molecules or ions, the \textbf{ligands}\index{ligand}, each of which donates a lone pair
-to the metal: a Lewis acid--base adduct in the language of \chref{ch:equilibrium}. Transition metals form complexes
+to the metal: a Lewis acid--base adduct in the language of \chref{ch:equilibrium} (Section~\ref{sec:eqm-three-theories-increasing}). Transition metals form complexes
 far more readily than \(s\)-block metals, and the periodic properties predict why:
 \begin{itemize}[leftmargin=*,itemsep=2pt]
 \item the ions are \textbf{small and highly charged} (\(\mathrm{Fe^{3+}}\) \(65\ \mathrm{pm}\), against
@@ -1298,7 +1244,7 @@ orange solid used as the catalyst of the contact process. The mixed oxides \(\ma
 Why should the oxidation state matter? A metal in a low state, such as \(\mathrm{Mn^{2+}}\), is a fairly large ion
 with a modest charge; its oxide is ionic, and the oxide ion \(\mathrm{O^{2-}}\) is free to act as a base, taking
 \(\mathrm{H^+}\) from acids. A metal in a high state is a tiny, highly charged centre that pulls the oxygen electrons
-towards itself so strongly that the bonds become covalent (Fajans' rules, \chref{ch:bonding}). The oxygen atoms then
+towards itself so strongly that the bonds become covalent (Fajans' rules, \chref{ch:bonding}, Section~\ref{sec:bond-covalent-character-ionic}). The oxygen atoms then
 belong to a covalent molecule, like the oxygen atoms of \(\mathrm{SO_3}\), and the oxide reacts with water or alkali to
 give an \emph{acid} or an oxoanion: \(\mathrm{Mn_2O_7 + H_2O \to 2HMnO_4}\) (permanganic acid), \(\mathrm{CrO_3 +
 2OH^- \to CrO_4^{2-} + H_2O}\). An intermediate state gives an amphoteric oxide. That is why manganese(VII) and
@@ -1428,10 +1374,10 @@ contain less dichromate than the two-species model predicts (dichromate formatio
 so it is favoured by concentration). The direction of every shift is still the one Le Chatelier's principle gives.
 
 The structures of the two ions (Figure~\ref{fig:dfblk-oxoanions}) follow from the VSEPR theory of
-\chref{ch:bonding}. The chromium atom, in the \(+6\) state,
+\chref{ch:bonding} (Section~\ref{sec:bond-electron-geometry-molecular}). The chromium atom, in the \(+6\) state,
 has four groups around it and no lone pairs, so chromate is \textbf{tetrahedral}. Dichromate is two such tetrahedra
 sharing one corner oxygen, with a Cr--O--Cr angle of \(126^\circ\). The six terminal Cr--O bonds
-(\(163\ \mathrm{pm}\)) are equivalent by resonance and shorter than the two bridging bonds (\(179\ \mathrm{pm}\)),
+(\(163\ \mathrm{pm}\)) are equivalent by resonance (\chref{ch:bonding}, Section~\ref{sec:bond-resonance}) and shorter than the two bridging bonds (\(179\ \mathrm{pm}\)),
 because the terminal bonds share some double-bond character while the bridging bonds are single.
 
 \begin{figure}[htbp]

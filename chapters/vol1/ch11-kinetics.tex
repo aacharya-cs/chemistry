@@ -308,7 +308,7 @@ faster.
 \item \textbf{A catalyst.} A catalyst opens a different path with a lower energy barrier, without being used up
   (Section~\ref{sec:kin-part-catalysis}).
 \item \textbf{Light.}\index{photochemical reaction} Some reactions are started by light, which supplies the energy to break a bond: hydrogen
-  and chlorine mixed in the dark react slowly, but explode in sunlight; photosynthesis and the darkening of silver
+  and chlorine mixed in the dark react slowly, but explode in sunlight (a chain reaction, Section~\ref{sec:kin-chain}); photosynthesis and the darkening of silver
   halides in photography are other examples.
 \end{itemize}
 
@@ -573,6 +573,91 @@ has an order but no molecularity, and no step can involve zero molecules. Only f
 and molecularity coincide (Table~\ref{tab:kin-order-molecularity}).
 \end{misconception}
 
+\subsection{Chain reactions}\label{sec:kin-chain}
+
+A mixture of hydrogen and chlorine keeps in the dark but explodes in sunlight, and when it is lit gently, up to a
+million molecules of HCl form for each photon absorbed. A photon can break one bond, so one photon must set off a long
+sequence of steps. The carriers of the sequence are \textbf{free radicals}\index{free radical}: atoms or groups with an unpaired
+electron (\chref{ch:atom}), such as \(\mathrm{Cl^{\bullet}}\) and \(\mathrm{H^{\bullet}}\), which are made when a bond breaks
+evenly, one electron to each atom (\emph{homolysis}). Radicals are very reactive, and the key is that a radical reacting
+with a molecule usually produces another radical.
+
+\begin{defbox}{Chain reaction}
+A \textbf{chain reaction}\index{chain reaction} is a mechanism in which a reactive intermediate, the chain carrier, is
+regenerated in a repeating cycle of steps. It has three stages: \textbf{initiation}\index{chain reaction!initiation}, which
+creates the carriers (by light, heat or an initiator); \textbf{propagation}\index{chain reaction!propagation}, steps that each
+use one carrier and make another, and add up to the overall reaction; and \textbf{termination}\index{chain reaction!termination},
+in which two carriers combine and the chain stops. The \textbf{chain length}\index{chain length} is the average number of
+propagation cycles that one carrier made in initiation runs before it is removed.
+\end{defbox}
+
+For hydrogen and chlorine, light breaks the weakest bond present, Cl--Cl (\(242\ \mathrm{kJ\,mol^{-1}}\)), and with the
+bond enthalpies of Table~\ref{tab:bond-lengths-enthalpies}:
+\[
+\begin{aligned}
+&\text{initiation:} && \mathrm{Cl_2} \xrightarrow{h\nu} \mathrm{2Cl^{\bullet}}\\
+&\text{propagation:} && \mathrm{Cl^{\bullet} + H_2 \longrightarrow HCl + H^{\bullet}}
+  && \Delta H = 436 - 431 = +5\ \mathrm{kJ\,mol^{-1}}\\
+& && \mathrm{H^{\bullet} + Cl_2 \longrightarrow HCl + Cl^{\bullet}}
+  && \Delta H = 242 - 431 = -189\ \mathrm{kJ\,mol^{-1}}\\
+&\text{termination:} && \mathrm{2Cl^{\bullet} \rightarrow Cl_2}, \quad \mathrm{H^{\bullet} + Cl^{\bullet} \rightarrow HCl}, \quad
+  \mathrm{2H^{\bullet} \rightarrow H_2}
+\end{aligned}
+\]
+The two propagation steps add to \(\mathrm{H_2 + Cl_2 \rightarrow 2HCl}\) and give the chlorine atom back, so each atom made
+by the light goes round the cycle again and again. Radicals are so few that they seldom meet one another, so termination
+is rare and the chains are long, some \(10^{4}\) to \(10^{6}\) cycles; the heat released faster than it can escape is
+why the mixture explodes. A trace of oxygen, which captures hydrogen atoms, cuts the chains short and slows the
+reaction greatly, a sign of a chain mechanism (such a substance is an \emph{inhibitor}). The chlorination of methane
+runs by the same three stages with \(\mathrm{Cl^{\bullet}}\) and \(\mathrm{{}^{\bullet}CH_3}\) as carriers (\chref{ch:hydrocarbons},
+Section~\ref{sec:hydro-free-radical-halogenation}), and so does the free-radical polymerisation of ethene and
+other alkenes, where each propagation step adds one more monomer to a growing chain (\chref{ch:polymers},
+Section~\ref{sec:poly-addition-polymerisation}).
+
+Chains also explain some strange rate laws. Hydrogen and bromine react on heating with an initial rate proportional
+to \([\mathrm{H_2}][\mathrm{Br_2}]^{1/2}\): a half order, which no single collision could give.
+
+\begin{exbox}{A half order from a chain}\label{ex:kin-chain-hbr}
+For \(\mathrm{H_2 + Br_2 \rightarrow 2HBr}\) the early steps are
+\[
+\begin{aligned}
+&\text{(1) fast, reversible:} && \mathrm{Br_2 \rightleftharpoons 2Br^{\bullet}}, \quad K = [\mathrm{Br^{\bullet}}]^2/[\mathrm{Br_2}]\\
+&\text{(2) slow:} && \mathrm{Br^{\bullet} + H_2 \longrightarrow HBr + H^{\bullet}}\\
+&\text{(3) fast:} && \mathrm{H^{\bullet} + Br_2 \longrightarrow HBr + Br^{\bullet}}
+\end{aligned}
+\]
+(a) Name the stage of each step. (b) Derive the initial rate law. (c) Using H--H \(436\), H--Br \(366\) and Br--Br
+\(193\ \mathrm{kJ\,mol^{-1}}\), explain why step 2, not step 3, is slow.
+
+\textbf{What we know.} Step 1 is at equilibrium; step 2 is the slow propagation step, so the rate equals its rate.
+\textbf{What we want.} Rate in terms of \([\mathrm{H_2}]\) and \([\mathrm{Br_2}]\); the reason for the slow step.
+\textbf{Plan.} Write the rate of step 2; replace \([\mathrm{Br^{\bullet}}]\) from the equilibrium of step 1; compare
+\(\Delta H\) of steps 2 and 3.
+
+\textbf{Solve.} (a) Step 1 forward is initiation, backward is termination; steps 2 and 3 are propagation.
+(b) Rate \(= k_2[\mathrm{Br^{\bullet}}][\mathrm{H_2}]\), and \([\mathrm{Br^{\bullet}}] = K^{1/2}[\mathrm{Br_2}]^{1/2}\), so
+\[
+\text{rate} = k_2K^{1/2}[\mathrm{H_2}][\mathrm{Br_2}]^{1/2}, \qquad \text{order } \tfrac32 \text{ overall}.
+\]
+(c) Step 2: \(436 - 366 = +70\ \mathrm{kJ\,mol^{-1}}\), so its barrier is at least \(70\ \mathrm{kJ\,mol^{-1}}\). Step 3:
+\(193 - 366 = -173\ \mathrm{kJ\,mol^{-1}}\), strongly downhill, with a small barrier.
+
+\textbf{Check.} The half order comes from one molecule giving \emph{two} carriers, so the carrier's concentration goes as
+the square root of \([\mathrm{Br_2}]\). For chlorine the corresponding step is almost thermoneutral (\(+5\)), which is why
+the chlorine chain is much faster and explosive.
+\end{exbox}
+
+When the carrier is given back unchanged at the end of each cycle, it acts as a \textbf{catalyst}
+(Section~\ref{sec:kin-catalyst-action}) whose effect is multiplied by the chain length. In the stratosphere, chlorine
+atoms from chlorofluorocarbons destroy ozone in this way:
+\[
+\mathrm{Cl^{\bullet} + O_3 \longrightarrow ClO^{\bullet} + O_2}, \qquad
+\mathrm{ClO^{\bullet} + O \longrightarrow Cl^{\bullet} + O_2}; \qquad \text{net: } \mathrm{O_3 + O \longrightarrow 2O_2}.
+\]
+One chlorine atom goes round this cycle about \(10^{5}\) times before a termination step locks it up as HCl or
+chlorine nitrate, which is why a few parts per billion of chlorine can thin the ozone layer (\chref{ch:environment},
+Section~\ref{sec:envir-cfc}).
+
 \subsection{Pseudo-first-order reactions}\label{sec:kin-pseudo-first-order}
 
 Some reactions behave as if they were first order when they are not. Why? Consider the hydrolysis of ethyl ethanoate\index{ester hydrolysis!kinetics of}
@@ -725,6 +810,8 @@ zero order is not a zero rate either: a zero-order reaction goes at a steady, no
 concentration is constant; the acid is a catalyst.)
 \item In a rate study, doubling \([\mathrm{X}]\) multiplies the initial rate by \(2.83\). What is the order in X?
 (\(\log2.83/\log2 = 1.5\).)
+\item What are the three stages of a chain reaction, and which of them makes the product? (Initiation, propagation,
+termination; the propagation steps, which also regenerate the carrier.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1314,6 +1401,122 @@ endothermic reaction \(E_{a,\mathrm{f}}\) must be at least \(\Delta_\mathrm{r}H\
 the reactants.
 \end{exbox}
 
+\subsubsection{Energy profiles of reactions in several steps}\label{sec:kin-multistep-profile}
+
+A reaction of several elementary steps (Section~\ref{sec:kin-molecularity}) has a profile with one summit for each
+step, as Figure~\ref{fig:kin-two-step-profile} showed for \(\mathrm{NO_2 + CO}\). Two kinds of point on such a profile
+must be kept apart.
+
+\begin{defbox}{Transition state and intermediate}
+A \textbf{transition state}\index{transition state!and intermediate} is a \emph{maximum} on the energy profile: an arrangement
+with bonds partly broken and partly formed, which lasts only for about one molecular vibration (some \(10^{-13}\ \mathrm{s}\))
+and can be neither isolated nor stored. An \textbf{intermediate}\index{reaction intermediate} is a \emph{minimum} between two
+transition states: a real species with complete bonds, short-lived but often detectable, and sometimes trapped. A
+mechanism of \(n\) steps has \(n\) transition states and \(n - 1\) intermediates.
+\end{defbox}
+
+Each step has its own activation energy, measured from the valley it starts in: \(E_{a,1}\) from the reactants up to
+TS\(_1\), \(E_{a,2}\) from the intermediate up to TS\(_2\). Which step is rate-determining? Not simply the one with the
+larger barrier of its own, but the one whose \emph{transition state lies highest}, measured from the reactants. Take
+the general mechanism
+\[
+\mathrm{A + B} \underset{k_{-1}}{\overset{k_1}{\rightleftharpoons}} \mathrm{I}, \qquad
+\mathrm{I + C} \xrightarrow{\ k_2\ } \mathrm{P}
+\]
+and the two cases of Figure~\ref{fig:kin-multistep-cases}.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{TS\(_1\) highest: a slow first step.} An intermediate, once formed, faces a lower summit ahead (TS\(_2\))
+  than behind (TS\(_1\)), so nearly every I goes on to product. Every crossing of TS\(_1\) gives P, and
+  \[
+  \text{rate} = k_1[\mathrm{A}][\mathrm{B}];
+  \]
+  C, which reacts only after the bottleneck, is absent from the rate law. This is the \(\mathrm{NO_2 + CO}\) case.
+\item \textbf{TS\(_2\) highest: a fast pre-equilibrium.}\index{pre-equilibrium} Now the intermediate finds it easier to fall back
+  over TS\(_1\) than to go on over TS\(_2\). It is made and unmade many times before one molecule gets through, so
+  step 1 stays at equilibrium, \([\mathrm{I}] = K_1[\mathrm{A}][\mathrm{B}]\) with \(K_1 = k_1/k_{-1}\)
+  (\chref{ch:equilibrium}, Section~\ref{sec:eqm-why-ratio}), and
+  \[
+  \text{rate} = k_2[\mathrm{I}][\mathrm{C}] = k_2K_1[\mathrm{A}][\mathrm{B}][\mathrm{C}].
+  \]
+  This is the \(\mathrm{NO + Br_2}\) case of Example~\ref{ex:kin-mechanism}. The reactants must climb all the way from
+  their own level to TS\(_2\), so the activation energy actually measured for the reaction is the height of TS\(_2\)
+  above the reactants, \(E_a = \Delta H(\text{step 1}) + E_{a,2}\).
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\figinput{kin_multistep_cases}
+\figcaption{fig:kin-multistep-cases}{The two cases of a two-step mechanism \(\mathrm{A + B \rightleftharpoons I}\),
+\(\mathrm{I + C \rightarrow P}\). (a) TS\(_1\) is the highest point: step 1 is slow and the rate law is that of step 1.
+(b) TS\(_2\) is the highest point: the intermediate returns over TS\(_1\) more easily than it goes on, step 1 stays at
+equilibrium, and the barrier felt by the reactants (red) is \(\Delta H(\text{step 1}) + E_{a,2}\), even though \(E_{a,2}\) alone is
+smaller than it.}
+\end{figure}
+
+\begin{exbox}{Which step is slow? Reading a two-step profile}\label{ex:kin-multistep-profile}
+For the mechanism \(\mathrm{A + B \rightleftharpoons I}\), \(\mathrm{I + C \rightarrow P}\), the energies relative to
+\(\mathrm{A + B}\) are: TS\(_1\) \(+50\), I \(+30\), TS\(_2\) \(+65\) and P \(-40\ \mathrm{kJ\,mol^{-1}}\). (a) Find the
+activation energy of each step. (b) Which step is rate-determining, and what is the rate law? (c) What activation
+energy would be measured for the overall reaction, and what is \(\Delta_\mathrm{r}H\)?
+
+\textbf{What we know.} Five levels: \(0\), \(50\), \(30\), \(65\), \(-40\).
+\textbf{What we want.} \(E_{a,1}\), \(E_{a,2}\); the slow step and the rate law; the overall \(E_a\) and \(\Delta_\mathrm{r}H\).
+\textbf{Plan.} Measure each barrier from its own valley; find the highest transition state; if it is the second, treat
+step 1 as a pre-equilibrium.
+
+\textbf{Solve.} (a) \(E_{a,1} = 50 - 0 = 50\ \mathrm{kJ\,mol^{-1}}\); \(E_{a,2} = 65 - 30 = 35\ \mathrm{kJ\,mol^{-1}}\).
+(b) TS\(_2\) (\(65\)) is higher than TS\(_1\) (\(50\)), so step 2 is rate-determining although its own barrier is the
+smaller. From I, the way back has a barrier of \(50 - 30 = 20\ \mathrm{kJ\,mol^{-1}}\) and the way forward \(35\): I returns
+far more often than it goes on, so step 1 is a pre-equilibrium and rate \(= k_2K_1[\mathrm{A}][\mathrm{B}][\mathrm{C}]\).
+(c) \(E_a = 65\ \mathrm{kJ\,mol^{-1}}\) (\(= \Delta H(\text{step 1}) + E_{a,2} = 30 + 35\)); \(\Delta_\mathrm{r}H = -40 - 0 = -40\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{Check.} The intermediate (\(+30\)) lies below both transition states, as a valley must. Had TS\(_1\) been the
+higher, the rate law would have been \(k_1[\mathrm{A}][\mathrm{B}]\), without C.
+\end{exbox}
+
+\begin{misconception}
+``The step with the largest activation energy is the rate-determining step.'' The barriers of later steps are
+measured from intermediates that may lie well above the reactants. Compare the heights of the transition states
+on one scale, from the reactants: the highest one marks the slow step (Example~\ref{ex:kin-multistep-profile}).
+And an intermediate is not a transition state: one is a valley, the other a summit.
+\end{misconception}
+
+\subsubsection{The Hammond postulate}\label{sec:kin-hammond}
+
+A transition state lives too briefly to be observed, so how can anything be said about its structure? A rule of thumb
+proposed by G.~S.~Hammond in 1955 answers this. The \textbf{Hammond postulate}\index{Hammond postulate} states that a
+transition state resembles, in structure and energy, the species next to it on the profile (reactants, intermediate or
+products) that is \emph{closer to it in energy}. Figure~\ref{fig:kin-hammond} shows the two cases.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item In a strongly \textbf{exothermic} step the summit is only a little above the reactants, so the transition state
+  is \emph{early}\index{transition state!early and late} and \emph{reactant-like}: the old bonds are barely stretched,
+  and the products have hardly begun to form.
+\item In a strongly \textbf{endothermic} step the summit is only a little above the products, so the transition state
+  is \emph{late} and \emph{product-like}: the old bond is nearly broken and the product nearly formed.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\figinput{kin_hammond}
+\figcaption{fig:kin-hammond}{The Hammond postulate. (a) In an exothermic step the transition state is close in energy
+to the reactants and resembles them (an early TS). (b) In an endothermic step, such as the ionisation that forms a
+carbocation \(\mathrm{R^+}\), the transition state is close in energy to the products and resembles them (a late TS).}
+\end{figure}
+
+Why does this matter? Many slow steps are endothermic and make a reactive intermediate: the ionisation of a haloalkane
+to a carbocation, \(\mathrm{R{-}X \rightarrow R^+ + X^-}\), is the classic example. Its transition state is late and
+looks like the carbocation, with most of the positive charge already on carbon. Whatever stabilises the carbocation
+therefore lowers the transition state by nearly the same amount, and lowers the activation energy with it. The
+\emph{stability} order of the intermediates becomes the \emph{rate} order of the steps that make them, although the
+transition state itself can never be seen. The Arrhenius equation (Section~\ref{sec:kin-arrhenius}) puts a number on
+it: at \(298\ \mathrm{K}\) each \(5.7\ \mathrm{kJ\,mol^{-1}}\) taken off a barrier multiplies the rate constant by ten. The
+postulate is a guide, not a law, and it is safest when the step is strongly uphill or downhill. Volume~II uses it
+throughout: to link carbocation and radical stability to rates (\chref{ch:electronic},
+Section~\ref{sec:elec-energy-profiles-one}), to explain why bromine is far more selective than chlorine in
+halogenating alkanes and why alkenes add HX so as to form the more stable carbocation (\chref{ch:hydrocarbons},
+Sections~\ref{sec:hydro-free-radical-halogenation} and~\ref{sec:hydro-electrophilic-addition-master}), and to rank the
+S\(_\mathrm{N}\)1 reactivity of haloalkanes (\chref{ch:halo}, Section~\ref{sec:halo-sn1-mechanism}).
+
 \subsection{Why warming helps so much: the energy distribution}\label{sec:kin-maxwell-energy}
 
 If every molecule had the average energy, a reaction with a barrier much larger than the average energy would not go
@@ -1605,6 +1808,74 @@ of the shapes and electron clouds of the molecules. It also does not apply as it
 molecules are hemmed in by solvent. The more complete transition-state theory, which treats the activated complex as a
 species in equilibrium with the reactants, is beyond the syllabus.
 
+\subsection{Competing paths: kinetic and thermodynamic control}\label{sec:kin-control}
+
+Many reactants can turn into two different products by two different paths. Which product is obtained? It depends on
+whether the products, once formed, can turn back. Suppose a reactant gives product B over a lower barrier and product C
+over a higher one, but C is the more stable (Figure~\ref{fig:kin-control}). With similar \(A\) factors, the Arrhenius
+equation gives the ratio of the rates of formation:
+\[
+\frac{\text{rate of forming B}}{\text{rate of forming C}} = \frac{k_\mathrm{B}}{k_\mathrm{C}}
+= e^{(E_{a,\mathrm{C}} - E_{a,\mathrm{B}})/RT}.
+\]
+\begin{ideabox}{Kinetic and thermodynamic control}
+Under \textbf{kinetic control}\index{kinetic control} (low temperature, short time, so that neither product climbs back over
+its barrier) the products are formed in the ratio of their rates, and the product with the \emph{lower barrier}
+dominates, however stable it is. Under \textbf{thermodynamic control}\index{thermodynamic control} (higher temperature or long
+time, so that both paths are reversible) the mixture reaches equilibrium, the ratio is
+\([\mathrm{C}]/[\mathrm{B}] = K = e^{-\Delta_\mathrm{r}G^\circ/RT}\) with \(\Delta_\mathrm{r}G^\circ = G^\circ_\mathrm{C} - G^\circ_\mathrm{B}\)
+(\chref{ch:thermo}), and the \emph{more stable} product dominates, however slowly it forms.
+\end{ideabox}
+
+\begin{figure}[htbp]
+\centering
+\figinput{kin_control}
+\figcaption{fig:kin-control}{One reactant, two products. B (blue) is reached over the lower barrier and forms faster: the
+kinetic product. C (red) lies lower in energy, so it dominates once the two can interconvert: the thermodynamic product.
+To turn B into C, B must first climb back over TS\(_\mathrm{B}\) to the reactant.}
+\end{figure}
+
+The classic case is the addition of HBr to buta-1,3-diene, which gives 3-bromobut-1-ene (by 1,2-addition) and
+1-bromobut-2-ene (by 1,4-addition) through one common intermediate. At \(193\ \mathrm{K}\) about \(80\%\) of the product is
+the 1,2-adduct, the faster-formed one; at \(313\ \mathrm{K}\) about \(80\%\) is the 1,4-adduct, whose more substituted
+double bond makes it the more stable; and the 1,2-adduct warmed to \(313\ \mathrm{K}\) turns into the same 1,4-rich mixture,
+proof that at that temperature the additions run both ways. The carbocation behind it and the 1,4-addition that builds
+the rubbers are in \chref{ch:hydrocarbons} and \chref{ch:polymers} (Section~\ref{sec:poly-addition-polymerisation}).
+The same split between ``faster'' and ``more stable'' is behind the kinetic stability of compounds that ought to react,
+from diamond (Section~\ref{sec:kin-factors}) to tetrachloromethane, which water does not hydrolyse although the
+reaction is strongly favoured, while silicon tetrachloride, with an open path, reacts at once (\chref{ch:pblock-bc},
+Section~\ref{sec:pbc-g14-halogens}).
+
+\begin{exbox}{The same reaction, two temperatures}\label{ex:kin-control}
+A reactant gives B with \(E_a = 60\ \mathrm{kJ\,mol^{-1}}\) and C with \(E_a = 70\ \mathrm{kJ\,mol^{-1}}\) (equal \(A\)
+factors); C is more stable than B by \(\Delta_\mathrm{r}G^\circ = -15\ \mathrm{kJ\,mol^{-1}}\). (a) What fraction of the product is
+C at \(250\ \mathrm{K}\), where neither product reverts? (b) What fraction is C at \(350\ \mathrm{K}\), where B and C reach
+equilibrium?
+
+\textbf{What we know.} \(E_{a,\mathrm{C}} - E_{a,\mathrm{B}} = 10\ \mathrm{kJ\,mol^{-1}}\); \(\Delta_\mathrm{r}G^\circ(\mathrm{B \rightarrow C}) = -15\ \mathrm{kJ\,mol^{-1}}\).
+\textbf{What we want.} The fraction of C under each regime.
+\textbf{Plan.} (a) Kinetic control: ratio of rate constants. (b) Thermodynamic control: \(K = e^{-\Delta_\mathrm{r}G^\circ/RT}\).
+
+\textbf{Solve.} (a) \(k_\mathrm{B}/k_\mathrm{C} = e^{10\,000/(8.314\times250)} = e^{4.81} = 123\); fraction of C
+\(= 1/(1 + 123) = 0.008\), under \(1\%\). (b) \([\mathrm{C}]/[\mathrm{B}] = e^{15\,000/(8.314\times350)} = e^{5.15} = 173\);
+fraction of C \(= 173/174 = 0.994\), over \(99\%\).
+
+\textbf{Check.} The same reactant gives almost pure B when cold and almost pure C when warm: the answer turns on whether
+the products can interconvert, not on which is more stable alone.
+\end{exbox}
+
+\subsubsection{The kinetic isotope effect}\label{sec:kin-isotope-effect}
+
+Replacing hydrogen by deuterium changes no electron in a molecule, yet a C--D bond is broken several times more
+slowly than a C--H bond: the \textbf{kinetic isotope effect}\index{kinetic isotope effect}. Its cause is the zero-point
+energy of \chref{ch:bonding} (Section~\ref{sec:bond-vibration-zpe}): a bond keeps a minimum vibrational energy even at the absolute zero, and the heavier
+deuterium vibrates more slowly and sits lower in the same potential-energy well, by about \(4.6\ \mathrm{kJ\,mol^{-1}}\) for
+C--D against C--H. If the bond is largely broken in the transition state, the vibration, and with it the difference,
+is lost there, so the C--D compound has a barrier higher by roughly that amount. At \(298\ \mathrm{K}\) this gives
+\(k_\mathrm{H}/k_\mathrm{D} \approx e^{4600/(8.314\times298)} \approx 6\), close to the values of 5--8 measured when a
+C--H bond breaks in the rate-determining step. A large isotope effect is therefore a test of mechanism: it shows
+that the bond to that hydrogen is broken in the slow step, and its absence that it is not.
+
 \begin{remarkbox}{Review questions}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
 \item What is the slope of a plot of \(\log k\) against \(1/T\)? (\(-E_a/2.303R\).)
@@ -1616,6 +1887,12 @@ same amount; their difference is unchanged.)
 orientation.)
 \item Two reactions have \(E_a = 40\) and \(120\ \mathrm{kJ\,mol^{-1}}\). Which is more sensitive to temperature? (The
 one with \(120\); the slope of its Arrhenius plot is three times as steep.)
+\item In a two-step profile, is the rate-determining step the one with the larger barrier of its own? (No: the one
+whose transition state lies higher above the reactants.)
+\item Which transition state is product-like, that of an exothermic or an endothermic step? (Endothermic, by the
+Hammond postulate.)
+\item Which product dominates at low temperature, the one formed over the lower barrier or the more stable one? (The
+one formed over the lower barrier: kinetic control.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1946,7 +2223,9 @@ need not equal the coefficients. Unit of \(k\): \((\mathrm{mol\,L^{-1}})^{1-n}\,
 order \(\mathrm{mol\,L^{-1}\,s^{-1}}\), first \(\mathrm{s^{-1}}\), second \(\mathrm{L\,mol^{-1}\,s^{-1}}\)).
 \item \textbf{Molecularity and mechanism:} molecularity (1, 2, rarely 3) belongs to an elementary step, order to the measured
 rate law. The slow, rate-determining step fixes the rate law, with a fast pre-equilibrium substituted through its \(K\);
-intermediates do not appear in it, catalysts may. A reactant in large excess (water in ester and sucrose hydrolysis)
+intermediates do not appear in it, catalysts may. The slow step is the one whose transition state lies highest
+above the reactants. Chain reactions run by initiation, propagation and termination, the carriers (radicals) being
+regenerated; when the carrier is returned unchanged it is a catalyst (\(\mathrm{Cl/ClO}\) and ozone). A reactant in large excess (water in ester and sucrose hydrolysis)
 gives a pseudo-first-order reaction.
 \item \textbf{Finding the order:} initial rates (\(r_2/r_1 = (c_2/c_1)^x\), with logarithms when the ratio is not simple), the
 straight-line plots (\([\mathrm{R}]\), \(\ln[\mathrm{R}]\) against \(t\)), constancy of \(k\) in an integrated law, and the
@@ -1960,6 +2239,10 @@ temperature or chemistry); gas reactions followed by total pressure (for \(\math
 \item \textbf{Temperature:} \(k = Ae^{-E_a/RT}\); \(\ln k\) against \(1/T\) is a straight line of slope \(-E_a/R\) (the kinetic twin
 of the van 't Hoff plot); \(\ln(k_2/k_1) = (E_a/R)(1/T_1 - 1/T_2)\). The ``doubling per \(10\ \mathrm{K}\)'' rule fits only
 \(E_a \approx 50\ \mathrm{kJ\,mol^{-1}}\) near room temperature. \(\Delta_\mathrm{r}H = E_{a,\mathrm{f}} - E_{a,\mathrm{b}}\).
+Hammond postulate: a transition state resembles the neighbouring species nearer to it in energy (late and product-like
+for an endothermic step). Two competing paths: the lower barrier wins under kinetic control (cold, short times), the
+more stable product under thermodynamic control (warm, reversible). C--D bonds break several times more slowly than
+C--H (zero-point energy).
 \item \textbf{Energy distribution and collisions:} warming hardly changes the collision frequency but greatly enlarges the
 Maxwell--Boltzmann tail beyond \(E_a\), the fraction \(\approx e^{-E_a/RT}\). Collision theory: rate \(= PZ_\mathrm{AB}e^{-E_a/RT}\),
 needing a collision, enough energy and the right orientation (steric factor \(P\)).
@@ -1975,8 +2258,9 @@ optimum temperature and pH).
 mechanism say how fast and by which road, and the two meet in \(K = k_\mathrm{f}/k_\mathrm{b}\) and in the matching shapes of
 the Arrhenius and van 't Hoff plots. The surface step of heterogeneous catalysis, adsorption, is taken further in
 \chref{ch:surface}. Throughout Volume~II the same ideas decide which product forms: the slow step and its rate law
-separate S\(_\mathrm{N}\)1 from S\(_\mathrm{N}\)2 (\chref{ch:halo}), barrier heights explain the selectivity of halogenation
-(\chref{ch:hydrocarbons}), and enzymes, the most selective catalysts of all, run the chemistry of
+separate S\(_\mathrm{N}\)1 from S\(_\mathrm{N}\)2 (\chref{ch:halo}), barrier heights and the Hammond postulate explain the
+selectivity of halogenation and the radical chain behind it (\chref{ch:hydrocarbons}), the same kind of chain thins
+the ozone layer (\chref{ch:environment}), and enzymes, the most selective catalysts of all, run the chemistry of
 \chref{ch:biomolecules}.
 
 \section{Problem Types}\label{sec:kin-problem-types}

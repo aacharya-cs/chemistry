@@ -807,6 +807,91 @@ shorter wavelength, not a higher speed. (In glass, light slows down, and slightl
 that small difference is what lets a prism spread white light into colours.)
 \end{misconception}
 
+\subsubsection{Plane-polarised light and optical rotation}\label{sec:atom-polarised-light}
+
+Light is a \emph{transverse} wave: its electric field vibrates at right angles to the direction of travel. That
+leaves one more property to describe, the \emph{direction} of the vibration within the plane perpendicular to the
+beam. A lamp or the Sun is a jumble of independent emitters, so its light is a mixture of waves vibrating in every
+such direction: it is \textbf{unpolarised}. A \textbf{polariser}\index{polariser} (a Polaroid sheet, or the older Nicol
+prism of calcite) passes only the vibration along one direction, its axis, and absorbs the rest. What emerges is
+\textbf{plane-polarised light}\index{plane-polarised light}: the electric field of every wave in the beam now vibrates in one plane, the plane
+containing the beam and the polariser's axis. A second polariser, the \emph{analyser}, passes this light fully when
+its axis is parallel to the first and blocks it completely when the two are crossed at \(90^\circ\). (Sound, a
+longitudinal wave, vibrates along its direction of travel and cannot be polarised at all.)
+
+\inwords{Shake one end of a rope in every direction and pass it through a picket fence: only the up-and-down
+waves get through. A polariser selects one direction of vibration in the same way, though it works by absorbing the
+others, not by blocking them mechanically.}
+
+\textbf{Optical rotation.} In 1815 Biot found that some substances, among them a crystal of quartz and solutions of
+sugar, tartaric acid or camphor, \emph{turn} the plane of polarisation as the light passes through them. Such a
+substance is \textbf{optically active}\index{optical activity}, and the angle it turns the plane through is the \textbf{optical
+rotation}\index{optical rotation} \(\alpha\). Seen by an observer looking towards the light source, a substance that turns the plane clockwise
+is \textbf{dextrorotatory}\index{dextrorotatory}, written (\(+\)); anticlockwise is \textbf{laevorotatory}\index{laevorotatory}, (\(-\)).
+
+Why should a substance turn the plane? Plane-polarised light can be regarded as the sum of two
+\emph{circularly} polarised waves of equal strength, one whose field rotates clockwise and one anticlockwise; at
+every instant their sideways parts cancel and their parts along the plane add. In an ordinary medium the two travel
+at the same speed and the sum stays in the original plane. In a medium made of \textbf{chiral}\index{chirality} molecules, molecules
+that are not superimposable on their mirror images, like a left and a right hand (\chref{ch:isomerism}), the two
+circular waves meet a ``handed'' environment and travel at slightly different speeds. On emerging, one has got
+slightly ahead of the other, and their sum is again plane-polarised, but in a plane turned through an angle. Three
+consequences follow from this picture (stated, not derived, since the detailed optics is beyond the syllabus):
+achiral molecules give no rotation; the two mirror-image forms of a chiral molecule (enantiomers) rotate by equal
+angles in opposite directions; and an equal mixture of the two (a \emph{racemic} mixture) gives no net rotation.
+
+The rotation is measured with a \textbf{polarimeter}\index{polarimeter} (Figure~\ref{fig:atom-polarimeter}): light of one wavelength,
+usually the yellow sodium line at \(589\ \mathrm{nm}\), passes through a polariser, then through a tube of the
+solution, then through the analyser, which is turned until the light is again brightest (or darkest). The angle
+through which it has to be turned is \(\alpha\). Each chiral molecule in the beam adds a small twist, so \(\alpha\) is
+proportional to the length of the tube and to the concentration. Dividing both out gives a constant of the
+substance, its \textbf{specific rotation}\index{specific rotation}. (In this subsubsection only, \(c\) is a mass concentration, not the speed
+of light, and \(l\) is a length, not a quantum number.)
+
+\begin{keybox}{Specific rotation}
+\[
+[\alpha]^{T}_{\lambda} = \frac{\alpha}{l\,c}
+\]
+\(\alpha\): observed rotation in degrees; \(l\): path length in \textbf{decimetres} (\(1\ \mathrm{dm} = 10\ \mathrm{cm}\));
+\(c\): concentration in \(\mathrm{g\,mL^{-1}}\) (for a pure liquid, its density). The temperature \(T\) and the
+wavelength \(\lambda\) are stated because \([\alpha]\) depends on both; \([\alpha]_\mathrm{D}\) means the sodium D
+line, \(589\ \mathrm{nm}\).
+\end{keybox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{atom_polarimeter}
+\figcaption{fig:atom-polarimeter}{A polarimeter. The polariser passes one plane of vibration from the unpolarised lamp; the optically active solution in a tube of length $l$ turns that plane by $\alpha$; the analyser is turned by the same angle until the light is again brightest (or darkest). A longer tube or a more concentrated solution gives a larger $\alpha$.}
+\end{figure}
+
+\begin{exbox}{Concentration of a sugar solution from its rotation}\label{ex:atom-specific-rotation}
+\textbf{Question.} Sucrose has \([\alpha]_\mathrm{D} = +66.5^\circ\). A sucrose solution in a tube \(20.0\ \mathrm{cm}\)
+long rotates the plane of sodium light by \(+8.0^\circ\). What is its concentration?
+
+\textbf{What we know.} \(\alpha = +8.0^\circ\); \(l = 20.0\ \mathrm{cm} = 2.00\ \mathrm{dm}\); \([\alpha]_\mathrm{D} = +66.5^\circ\).
+
+\textbf{What we want.} \(c\) in \(\mathrm{g\,mL^{-1}}\), and in grams per \(100\ \mathrm{mL}\).
+
+\textbf{Plan.} Rearrange the keybox: \(c = \alpha/([\alpha]\,l)\), with \(l\) in decimetres.
+
+\textbf{Solve.} \(c = 8.0/(66.5\times2.00) = 0.060\ \mathrm{g\,mL^{-1}}\), that is, \(6.0\ \mathrm{g}\) of sucrose in
+\(100\ \mathrm{mL}\) of solution.
+
+\textbf{Check.} Forward: \(66.5\times2.00\times0.060 = 8.0^\circ\). Had the length been left in centimetres, the answer
+would have been ten times too small, a common slip.
+\end{exbox}
+
+\begin{misconception}
+``A substance whose molecules are chiral always rotates the plane.'' A racemic mixture contains chiral molecules
+but no net rotation, because the two enantiomers cancel exactly. Equally, optical activity is not a colour effect:
+colourless sugar solutions rotate strongly. Rotation needs an excess of one handedness, not absorption of light.
+\end{misconception}
+
+The polarimeter returns throughout the book: it follows the inversion of sucrose in \chref{ch:kinetics}
+(Example~\ref{ex:kin-sucrose-rotation}), identifies enantiomers in \chref{ch:isomerism}
+(Section~\ref{sec:isomer-optical-activity-polarimeter}), and tracks the mutarotation of glucose in
+\chref{ch:biomolecules}.
+
 The wave picture explains diffraction and interference beautifully. But at the end of the nineteenth century
 three observations refused to fit it: the colour of hot objects, the photoelectric effect, and the line
 spectra of atoms. Each one forced a piece of the new physics.
@@ -822,6 +907,21 @@ as the temperature rises the whole curve grows and its peak moves to shorter wav
 heated poker goes from red to yellow to white. A good practical black body is a small hole in the wall of a hot,
 closed furnace: light that enters the hole is almost never reflected back out, so the hole absorbs everything, and
 the light leaving it depends only on the temperature inside.
+
+\textbf{Wien's law.}\label{sec:atom-wien-law} The shift of the peak is simple enough to state as a rule: the wavelength of strongest
+emission is inversely proportional to the absolute temperature,
+\[
+\lambda_{\max}\,T = 2.898\times10^{-3}\ \mathrm{m\,K} \approx 2.9\times10^{-3}\ \mathrm{m\,K}
+\]
+(\textbf{Wien's law}\index{Wien's law}, found by experiment in 1893 and stated here without derivation; it follows from Planck's formula
+below). Doubling the temperature halves the peak wavelength: a hotter body emits at shorter wavelengths. The Sun's
+surface, at about \(5800\ \mathrm{K}\), peaks at \(2.898\times10^{-3}/5800 = 5.0\times10^{-7}\ \mathrm{m} = 500\ \mathrm{nm}\),
+in the middle of the visible range (our eyes evolved to use the light that is most plentiful). The Earth's surface,
+at about \(288\ \mathrm{K}\), peaks at \(1.0\times10^{-5}\ \mathrm{m} = 10\ \mu\mathrm{m}\), deep in the infrared:
+the Earth takes in visible light and gives out infrared of twenty times the wavelength. A human body
+(\(310\ \mathrm{K}\), \(9.3\ \mu\mathrm{m}\)) also glows only in the infrared, which is what a thermal camera sees.
+That difference between the light coming in and the light going out is the basis of the greenhouse effect
+(\chref{ch:environment}, Section~\ref{sec:envir-energy-balance}).
 
 Classical physics, which allowed a glowing body to emit energy in \emph{any} amount at \emph{any} frequency,
 predicted something quite different: an intensity that keeps climbing without limit towards the ultraviolet
@@ -1118,6 +1218,10 @@ single photons in medical scanners. Einstein received the Nobel Prize for \emph{
   do not add.)
 \item On the graph of \(K_{\max}\) against \(\nu\), what is the slope, and what changes from one metal to another?
   (The slope is \(h\) for every metal; only the intercept \(-\phi\), and so \(\nu_0\), changes.)
+\item A solution of sucrose (\([\alpha]_\mathrm{D} = +66.5^\circ\)) of \(0.100\ \mathrm{g\,mL^{-1}}\) fills a
+  \(10.0\ \mathrm{cm}\) tube. What rotation is observed? (\(66.5\times1.00\times0.100 = +6.65^\circ\).)
+\item Where does a body at \(2900\ \mathrm{K}\) emit most strongly? (\(\lambda_{\max} = 2.9\times10^{-3}/2900 =
+  1.0\times10^{-6}\ \mathrm{m}\), in the near infrared, which is why a filament lamp wastes most of its energy as heat.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1716,6 +1820,107 @@ level is negative. Equally, a transition between high levels (say \(6 \to 5\)) g
 and so a \emph{longer} wavelength, than one between low levels, because the levels crowd together near the top.
 \end{misconception}
 
+\subsection{Colour: light absorbed, colour seen}\label{sec:atom-colour-absorption}
+
+Why is a copper sulphate solution blue, a carrot orange and common salt white? The absorption spectra of this part
+answer the question. A substance has colour when its electrons absorb part of the visible light falling on it and
+let the rest reach the eye. Absorption, as for the hydrogen atom, means a photon lifting an electron from a filled
+level to an empty one, and the photon's energy must match the gap. Visible photons, from \(700\ \mathrm{nm}\) (red) to
+\(400\ \mathrm{nm}\) (violet), carry \(1240/700 = 1.8\ \mathrm{eV}\) to \(1240/400 = 3.1\ \mathrm{eV}\), that is, about
+\(170\) to \(300\ \mathrm{kJ\,mol^{-1}}\). So a substance is coloured only if it has a pair of electronic levels, one
+filled and one empty, separated by an energy in this window. A larger gap absorbs only ultraviolet, and the
+substance looks white (as a powder) or colourless (as a crystal or solution); a smaller gap is crossed by photons of
+every visible colour, and the substance looks black.
+
+\textbf{Absorbed colour and seen colour.} What reaches the eye is white light with a band removed, and the eye reads
+that mixture as the \textbf{complementary colour}\index{complementary colour} of the band absorbed. On the colour wheel of
+Figure~\ref{fig:atom-colour-wheel}(a) complementary colours sit opposite each other: a solution that absorbs
+orange-red light looks blue-green to blue, one that absorbs green looks red-purple, one that absorbs blue-violet looks
+yellow to orange. The colour seen is never the colour absorbed.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{atom_colour_wheel}
+\figcaption{fig:atom-colour-wheel}{(a) The colour wheel, with approximate wavelength ranges in nm: a substance that absorbs the colour in one sector looks the colour of the opposite sector. (b) The gap between the highest filled and lowest empty orbitals of a chain of alternating single and double bonds shrinks as the chain lengthens, and the absorption moves from the far ultraviolet into the visible window (shaded). Ethene, buta-1,3-diene and hexa-1,3,5-triene are colourless; $\beta$-carotene, with eleven conjugated C{=}C bonds, absorbs blue light at about 450 nm and looks orange.}
+\end{figure}
+
+\textbf{What sets the gap.} Four kinds of electronic jump give almost all the colours of chemistry.
+\begin{itemize}[itemsep=2pt]
+\item \emph{Atoms.} Isolated atoms have sharp levels and absorb in sharp lines, as hydrogen does. For most atoms the
+first gap lies in the ultraviolet (\(10.2\ \mathrm{eV}\) for hydrogen), so gases of atoms are colourless; sodium
+vapour, which absorbs at \(589\ \mathrm{nm}\), is an exception. The coloured flames of metal salts are the same gaps
+seen in emission.
+\item \emph{Molecules.} In a molecule the electrons occupy molecular orbitals spread over the molecule
+(\chref{ch:bonding}, Section~\ref{sec:bond-core-idea-lcao}). The jump that needs least energy is from the
+\textbf{highest occupied molecular orbital} (HOMO\index{HOMO and LUMO}) to the \textbf{lowest unoccupied molecular orbital} (LUMO), and the
+\textbf{HOMO--LUMO gap} decides the colour. In \(\mathrm{H_2}\), \(\mathrm{N_2}\), water or ethene the gap is several
+electronvolts, deep in the ultraviolet, and they are colourless. The gap shrinks when the electrons are spread over a
+longer region. An electron confined to a box of length \(L\) has levels spaced in proportion to \(1/L^2\) (a result
+proved in Section~\ref{sec:atom-orbit-orbital}, Figure~\ref{fig:atom-electron-confined-one}: a longer box fits
+longer waves, of lower energy and closer together). In a chain of alternating single and double bonds, a \textbf{conjugated}\index{conjugation!and colour} system, the
+\(\pi\) electrons are delocalised over the whole chain, so the longer the chain, the smaller the HOMO--LUMO gap and
+the longer the wavelength absorbed (Figure~\ref{fig:atom-colour-wheel}(b)). Ethene absorbs at \(171\ \mathrm{nm}\);
+\(\beta\)-carotene\index{beta-carotene@$\beta$-carotene}, the pigment of carrots, with eleven conjugated double bonds, absorbs blue light near
+\(450\ \mathrm{nm}\) and looks orange. Azo dyes\index{azo dye}, two benzene rings joined through \(\mathrm{{-}N{=}N{-}}\), are
+conjugated across the whole molecule and absorb blue, which makes them yellow to red. The halogens are coloured for
+the same reason in a small molecule: their HOMO--LUMO gap (\(\pi^*\) to \(\sigma^*\)) is unusually small.
+\item \emph{\(d\)--\(d\) transitions.} In a free transition-metal ion the five \(d\) orbitals
+(Section~\ref{sec:atom-orbital-shapes-nodes}) have one energy. Surrounded by water molecules or other ions, which
+repel the \(d\) electrons unequally, they split into sets a small energy apart, and that gap usually lies in the
+visible. An electron jumping between the sets is a \textbf{\(d\)--\(d\) transition}\index{d--d transition@$d$--$d$ transition}. Ions from \(d^1\) to \(d^9\) can make the
+jump and are coloured (\(\mathrm{[Cu(H_2O)_6]^{2+}}\) absorbs orange-red and looks blue); \(d^0\) and \(d^{10}\)
+ions (\(\mathrm{Sc^{3+}}\), \(\mathrm{Zn^{2+}}\)) cannot, and are colourless. Why the orbitals split, and by how
+much, is crystal field theory (\chref{ch:coordination}, Section~\ref{sec:coord-cft-picture}).
+\item \emph{Charge transfer.} Light can also move an electron from one atom to another: from an oxygen to the metal in
+\(\mathrm{MnO_4^-}\) (purple) and \(\mathrm{CrO_4^{2-}}\) (yellow), in which manganese (\(+7\)) and chromium (\(+6\))
+have no \(d\) electrons at all, or from iodide to silver in AgI (yellow). The jump is easiest, and moves into the
+visible, when the donor holds its electrons loosely and the acceptor pulls hard: AgCl is white, AgBr pale yellow and
+AgI yellow, as the halide becomes easier to oxidise. This is \textbf{charge transfer}\index{charge transfer}.
+\end{itemize}
+
+\textbf{Strong and weak colours.} The gap fixes the colour; how \emph{deep} the colour is depends on how likely the
+jump is when a photon of the right energy arrives. A jump that moves the electron's charge from one place to another
+(charge transfer) or from one shape of orbital to a quite different one (\(\pi\) to \(\pi^*\) in a dye) couples
+strongly to the oscillating field of the light and is very likely: a few crystals of permanganate colour a whole
+bucket of water, and dyes work at tiny concentrations. A jump between two \(d\) orbitals, which have the same
+symmetry about the centre of the ion, is forbidden by a selection rule and happens only because the vibrating
+neighbours spoil the symmetry for an instant; \(d\)--\(d\) colours are therefore pale, and a nickel(II) solution has to
+be fairly concentrated to look green. A jump that would have to reverse an electron's spin is weaker still, which is
+why manganese(II) salts, with five parallel \(d\) electrons, are only the palest pink.
+
+\begin{exbox}{The colour of carrots}\label{ex:atom-carotene}
+\textbf{Question.} \(\beta\)-Carotene absorbs most strongly at about \(450\ \mathrm{nm}\). Find the HOMO--LUMO gap in eV
+and in \(\mathrm{kJ\,mol^{-1}}\), and predict the colour of carrots.
+
+\textbf{What we know.} \(\lambda = 450\ \mathrm{nm}\); \(E(\mathrm{eV}) = 1240/\lambda(\mathrm{nm})\);
+\(1\ \mathrm{eV}\) per particle is \((1.602\times10^{-19})(6.022\times10^{23}) = 96.5\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{What we want.} The gap, and the colour seen.
+
+\textbf{Plan.} Photon energy from the 1240 shortcut; multiply by \(96.5\); read the complement from
+Figure~\ref{fig:atom-colour-wheel}(a).
+
+\textbf{Solve.} \(E = 1240/450 = 2.76\ \mathrm{eV}\), and \(2.76\times96.5 = 266\ \mathrm{kJ\,mol^{-1}}\). Light near
+\(450\ \mathrm{nm}\) is blue (the band in fact spans about \(400\) to \(500\ \mathrm{nm}\), violet to blue-green); the
+light left over is yellow, orange and red, so carrots look orange.
+
+\textbf{Check.} \(266\ \mathrm{kJ\,mol^{-1}}\) lies inside the visible window of \(170\) to \(300\), and ethene's gap,
+\(1240/171 = 7.3\ \mathrm{eV}\), is far outside it: eleven conjugated double bonds have shrunk the gap to well under
+half.
+\end{exbox}
+
+\begin{misconception}
+``Copper sulphate solution is blue because it absorbs blue light.'' It absorbs the \emph{complementary} colour,
+orange-red, and transmits the blue. Likewise permanganate is not purple because of a \(d\)--\(d\) jump: manganese(VII)
+has no \(d\) electron, and the intense colour is charge transfer from oxygen.
+\end{misconception}
+
+These ideas are applied to the halogens in \chref{ch:pblock-halnoble}, to transition-metal ions in
+\chref{ch:dfblock} (Section~\ref{sec:dfblk-colour}) and complexes in \chref{ch:coordination}
+(Section~\ref{sec:coord-colour}), to the colours of salts in qualitative analysis (\chref{ch:qualanalysis},
+Section~\ref{sec:qual-preliminary}), to azo dyes in \chref{ch:amines} (Section~\ref{sec:amine-coupling-reactions-azo}),
+and, through the band gaps of solids, to black lead sulphide and white zinc sulphide in \chref{ch:solidstate}.
+
 \subsection{Successes and failures of the Bohr model}\label{sec:atom-successes-failures-bohr}
 
 A model earns trust by its successes and teaches us most by its failures. Having watched Bohr's model produce the
@@ -1761,6 +1966,9 @@ go.
   already \(10.2\ \mathrm{eV}\), so every Lyman photon has at least that energy, \(\lambda \le 122\ \mathrm{nm}\).)
 \item Why does cool hydrogen gas not absorb the red \(656\ \mathrm{nm}\) line? (That line is the \(2 \leftrightarrow 3\)
   gap; absorbing it needs atoms already in \(n = 2\), and at room temperature nearly all are in \(n = 1\).)
+\item A complex absorbs green light (about \(520\ \mathrm{nm}\)). What colour does it look, and why are
+  \(\mathrm{Zn^{2+}}\) salts white? (Red-purple, the complement of green; \(\mathrm{Zn^{2+}}\) is \(d^{10}\), so no
+  \(d\)--\(d\) jump is possible and its other gaps lie in the ultraviolet.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -3073,11 +3281,17 @@ nucleus about \(10^{-5}\) of the atom's diameter. Rutherford's model cannot expl
 its line spectrum.
 \item \textbf{Light:} \(c = \nu\lambda\), \(\bar\nu = 1/\lambda\). Black-body radiation and the photoelectric
 effect show that light comes in photons of energy \(E = h\nu\); \(h\nu = \phi + K_{\max}\), with a threshold
-\(\nu_0 = \phi/h\), and intensity controls the number, not the energy, of photoelectrons.
+\(\nu_0 = \phi/h\), and intensity controls the number, not the energy, of photoelectrons. Wien's law,
+\(\lambda_{\max}T = 2.9\times10^{-3}\ \mathrm{m\,K}\): hotter bodies peak at shorter wavelength. Chiral substances
+rotate plane-polarised light; the specific rotation is the observed rotation divided by the path length (dm) and
+the concentration (\(\mathrm{g\,mL^{-1}}\)).
 \item \textbf{Bohr model:} stationary states, \(m_\mathrm{e}vr = nh/2\pi\), and \(\Delta E = h\nu\) give
 \(E_n = -13.6Z^2/n^2\ \mathrm{eV}\), \(r_n = 52.9\,n^2/Z\ \mathrm{pm}\), \(v_n = 2.18\times10^{6}Z/n\ \mathrm{m\,s^{-1}}\),
 and the Rydberg equation \(\bar\nu = R_\mathrm{H}Z^2(1/n_1^2 - 1/n_2^2)\) with \(R_\mathrm{H}\) predicted. It
 works only for one-electron species and rests on definite orbits.
+\item \textbf{Colour:} a substance shows the complementary colour of the light it absorbs; the gap (\(1.8\)--\(3.1\
+\mathrm{eV}\) for visible light) comes from atomic levels, a HOMO--LUMO gap (smaller for longer conjugation),
+\(d\)--\(d\) jumps (pale) or charge transfer (intense, as in \(\mathrm{MnO_4^-}\)).
 \item \textbf{Duality and uncertainty:} matter has a wavelength \(\lambda = h/mv\) (electron diffraction), which
 explains Bohr's rule as a standing wave; \(\Delta x\,\Delta p \ge h/4\pi\) forbids definite orbits.
 \item \textbf{Orbitals:} the Schrödinger equation (stated, not derived) gives wavefunctions \(\psi\);

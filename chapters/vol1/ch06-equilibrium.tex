@@ -301,6 +301,77 @@ bottle goes flat faster. Henry's law fails for gases that react with the solvent
 chloride in water, which dissolve far more than it predicts. (Henry's law is treated fully in
 \chref{ch:solutions}, Section~\ref{sec:soln-henry}.)
 
+\subsubsection{A solute shared between two immiscible liquids}\label{sec:eqm-distribution-law}
+
+Shake a brown solution of iodine in water with a little tetrachloromethane, which does not mix with water, and let
+the layers settle: the lower, organic layer turns violet, and the water above becomes paler. Iodine molecules cross
+the boundary in both directions. Molecules leave the water at a rate proportional to their concentration there,
+\(c_\mathrm{aq}\), and leave the organic layer at a rate proportional to \(c_\mathrm{org}\), each with its own rate
+constant; the traffic balances when the ratio of the two concentrations reaches a fixed value. This is the
+\textbf{distribution} (or \textbf{partition}) \textbf{law}\index{distribution law}, stated by Nernst:
+
+\begin{keybox}{Distribution law}
+At a given temperature a solute distributes itself between two immiscible liquids so that
+\[
+\frac{c_\mathrm{org}}{c_\mathrm{aq}} = K_\mathrm{D}\quad\text{(constant)},
+\]
+whatever the amount of solute or the volumes of the two liquids.
+\end{keybox}
+
+\(K_\mathrm{D}\), the \textbf{distribution coefficient}\index{distribution coefficient} or partition
+coefficient\index{partition coefficient}, is the equilibrium constant of the transfer
+\(\mathrm{A(aq) \rightleftharpoons A(org)}\); for iodine between tetrachloromethane and water it is about 85, because
+the non-polar \(\mathrm{I_2}\) is held far better by the dispersion forces of a non-polar solvent than by water, whose
+molecules would rather hydrogen-bond to each other. The law holds for dilute solutions and only if the solute is the
+\emph{same species} in both liquids: benzoic acid pairs into dimers in benzene (\chref{ch:solutions},
+Section~\ref{sec:soln-association-dissociation}) but stays single and partly ionised in water, so the ratio of its
+total concentrations is not constant.
+
+\textbf{Extraction.} The law decides how efficiently a solvent pulls a compound out of water. Let an amount \(m_0\)
+be dissolved in a volume \(V_\mathrm{aq}\) of water and shaken with a volume \(V_\mathrm{org}\) of solvent, leaving
+\(m_1\) in the water. Then
+\[
+K_\mathrm{D} = \frac{(m_0 - m_1)/V_\mathrm{org}}{m_1/V_\mathrm{aq}} .
+\]
+Multiply both sides by \(m_1 V_\mathrm{org}/V_\mathrm{aq}\): \(K_\mathrm{D}V_\mathrm{org}m_1/V_\mathrm{aq} = m_0 - m_1\);
+collect the \(m_1\) terms, \(m_1(1 + K_\mathrm{D}V_\mathrm{org}/V_\mathrm{aq}) = m_0\), and multiply top and bottom by
+\(V_\mathrm{aq}\). A second extraction with fresh solvent removes the same \emph{fraction} of what is left, so after
+\(n\) extractions, each with volume \(V_\mathrm{org}\),
+\[
+\frac{m_1}{m_0} = \frac{V_\mathrm{aq}}{V_\mathrm{aq} + K_\mathrm{D}V_\mathrm{org}}, \qquad
+\frac{m_n}{m_0} = \left(\frac{V_\mathrm{aq}}{V_\mathrm{aq} + K_\mathrm{D}V_\mathrm{org}}\right)^{n} .
+\]
+
+\begin{exbox}{One portion or two?}\label{ex:eqm-extraction}
+A compound has \(K_\mathrm{D} = 4\) between ether and water. \(100\ \mathrm{mL}\) of its aqueous solution is extracted
+with \(100\ \mathrm{mL}\) of ether, either in one portion or in two portions of \(50\ \mathrm{mL}\). What fraction is
+recovered each way?
+
+\textbf{What we know.} \(K_\mathrm{D} = 4\), \(V_\mathrm{aq} = 100\ \mathrm{mL}\); \(V_\mathrm{org} = 100\ \mathrm{mL}\)
+once, or \(50\ \mathrm{mL}\) twice.
+
+\textbf{What we want.} The fraction recovered, \(1 - m_n/m_0\).
+
+\textbf{Plan.} The fraction left after one extraction, raised to the power \(n\).
+
+\textbf{Solve.} One portion leaves \(100/(100 + 4\times100) = 0.20\) in the water: \(80\%\) is recovered. Each
+\(50\ \mathrm{mL}\) portion leaves \(100/(100 + 4\times50) = 1/3\), so two leave \((1/3)^2 = 0.11\): \(89\%\) is
+recovered. Three portions of \(33.3\ \mathrm{mL}\) leave \((100/233.3)^3 = 0.079\), so \(92\%\).
+
+\textbf{Check.} After the single extraction the ether holds 0.80 of the compound in \(100\ \mathrm{mL}\) and the water
+0.20 in \(100\ \mathrm{mL}\): the ratio of concentrations is \(0.80/0.20 = 4 = K_\mathrm{D}\), as it must be.
+\end{exbox}
+
+\begin{misconception}
+``The same volume of solvent extracts the same amount, however it is used.'' Several small portions always beat one
+large one, because each fresh portion starts with none of the compound and so takes the full fraction allowed by
+\(K_\mathrm{D}\) from what is left; but each further division gains less (\(80\%\), \(89\%\), \(92\%\) above).
+\end{misconception}
+
+Solvent extraction is the standard way of isolating an organic compound from water (\chref{ch:purification}), and
+switching an acid or a base between its neutral form and its ion (Section~\ref{sec:eqm-proton-transfer}) makes it
+selective.
+
 \begin{tablebox}{Physical equilibria and the quantity that characterises each}
 \centering
 \begin{tabular}{@{}llll@{}}\toprule
@@ -311,6 +382,7 @@ solid \(\rightleftharpoons\) liquid & melting, freezing & melting point (at fixe
 solid \(\rightleftharpoons\) vapour & sublimation, deposition & vapour pressure of the solid & iodine, camphor \\
 solid \(\rightleftharpoons\) solution & dissolving, crystallising & solubility & sugar in water \\
 gas \(\rightleftharpoons\) solution & dissolving, escaping & \(c/p\) (Henry's law) & \(\mathrm{CO_2}\) in soda water \\
+\(\mathrm{A(aq)} \rightleftharpoons \mathrm{A(org)}\) & crossing over & \(K_\mathrm{D} = c_\mathrm{org}/c_\mathrm{aq}\) & \(\mathrm{I_2}\), \(\mathrm{CCl_4}\)/water \\
 \bottomrule
 \end{tabular}
 \label{tab:eqm-physical-equilibria}
@@ -398,6 +470,9 @@ in a sealed \(1\ \mathrm{L}\) flask at the same temperature? (No: both \(3.17\ \
 remains.)
 \item A catalyst is added to an equilibrium mixture. What changes? (Nothing in the mixture; it only reaches
 equilibrium sooner, because both rates rise by the same factor.)
+\item A solute with \(K_\mathrm{D} = 2\) is extracted from \(50\ \mathrm{mL}\) of water with \(50\ \mathrm{mL}\) of solvent,
+once or as two \(25\ \mathrm{mL}\) portions. What fraction stays in the water each way? (\(1/3 = 0.33\); \((1/2)^2 =
+0.25\).)
 \end{enumerate}
 \end{remarkbox}
 
@@ -2502,6 +2577,119 @@ acid by \(K_b\) of ammonia gives \(3.1\times10^{-10}\), not \(K_w\), because the
 pairs and nothing cancels.
 \end{misconception}
 
+The same multiplication of constants answers a question that Section~\ref{sec:eqm-conjugate-acid-base} could
+answer only in words: how far does a reaction between an acid and a base go?
+
+\subsection{The equilibrium constant of a proton transfer}\label{sec:eqm-proton-transfer}
+
+Section~\ref{sec:eqm-conjugate-acid-base} described every Brønsted reaction as a competition between two bases for
+one proton, and concluded that the equilibrium lies on the side of the weaker acid. With \(K_a\) values in hand,
+``lies on the side of'' can be replaced by a number. Take any proton transfer between an acid HA and the conjugate
+base \(\mathrm{B^-}\) of a second acid HB:
+\[
+\mathrm{HA + B^- \rightleftharpoons A^- + HB}, \qquad
+K = \frac{[\mathrm{A^-}][\mathrm{HB}]}{[\mathrm{HA}][\mathrm{B^-}]} .
+\]
+
+\begin{derivbox}{The constant of a proton transfer from two \texorpdfstring{$K_a$}{Ka} values}
+Write the transfer as the sum of two steps whose constants are known.
+
+\emph{Step 1}, HA gives up its proton: \(\mathrm{HA \rightleftharpoons H^+ + A^-}\), constant \(K_a(\mathrm{HA})\).
+
+\emph{Step 2}, \(\mathrm{B^-}\) takes it: \(\mathrm{H^+ + B^- \rightleftharpoons HB}\). This is the ionisation of HB
+run backwards, so its constant is \(1/K_a(\mathrm{HB})\).
+
+\emph{Add the steps.} \(\mathrm{H^+}\) cancels, and by the addition rule of
+Section~\ref{sec:eqm-manipulating-equilibrium-constants} the constants multiply:
+\[
+K = K_a(\mathrm{HA})\times\frac{1}{K_a(\mathrm{HB})} = \frac{K_a(\mathrm{HA})}{K_a(\mathrm{HB})} .
+\]
+Equivalently, multiply the top and bottom of \(K\) by \([\mathrm{H^+}]\) and regroup:
+\[
+K = \frac{[\mathrm{H^+}][\mathrm{A^-}]}{[\mathrm{HA}]}\times\frac{[\mathrm{HB}]}{[\mathrm{H^+}][\mathrm{B^-}]} .
+\]
+Taking \(\log\) of both sides with the quotient rule, and writing \(\log K_a = -\mathrm{p}K_a\), gives
+\(\log K = \mathrm{p}K_a(\mathrm{HB}) - \mathrm{p}K_a(\mathrm{HA})\).
+\end{derivbox}
+
+\begin{keybox}{Direction and extent of a proton transfer}
+\[
+\mathrm{HA + B^- \rightleftharpoons A^- + HB}: \qquad K = \frac{K_a(\mathrm{HA})}{K_a(\mathrm{HB})}, \qquad
+\log K = \mathrm{p}K_a(\mathrm{HB}) - \mathrm{p}K_a(\mathrm{HA}).
+\]
+\(K > 1\) when HA is the stronger acid: a proton passes from the stronger acid to the conjugate base of the weaker,
+and the equilibrium lies on the side of the \emph{weaker} acid\index{proton transfer!equilibrium constant}. Each unit
+of difference in p\(K_a\) is a factor of 10 in \(K\).
+\end{keybox}
+
+\inwords{Protons run downhill: from the stronger acid to the stronger base, ending on the weaker acid. The wider
+the gap in p\(K_a\), the more completely the transfer goes; three units or more (\(K > 10^3\)) is complete for
+practical purposes.}
+
+\textbf{Hydroxide as the base.} When \(\mathrm{B^-}\) is \(\mathrm{OH^-}\), the acid formed is water, and Step~2 is the reaction
+\(\mathrm{H^+ + OH^-} \rightleftharpoons \mathrm{H_2O}\), the self-ionisation of water
+(Section~\ref{sec:eqm-ionic-product-water}) run backwards, with constant \(1/K_w\) (the solvent water left out, as in \(K_w\)). So
+\[
+\mathrm{HA + OH^- \rightleftharpoons A^- + H_2O}, \qquad K = \frac{K_a}{K_w}, \qquad \log K = 14.00 - \mathrm{p}K_a
+\ \ (298\ \mathrm{K}).
+\]
+This is simply the reverse of the reaction of \(\mathrm{A^-}\) with water, whose constant is \(K_b = K_w/K_a\), so
+\(K = 1/K_b\). Any acid with p\(K_a\) below about 11 is converted essentially completely to its anion by hydroxide.
+
+\textbf{The p\(K_a\) of water: 14 or 15.7?} Tables of organic acids (Volume~II) list water as an acid with
+p\(K_a\) 15.7, beside ethanol at 15.9. The number comes from treating water as one solute among others: its
+\(K_a = [\mathrm{H^+}][\mathrm{OH^-}]/[\mathrm{H_2O}] = 1.0\times10^{-14}/55.5 = 1.8\times10^{-16}\), so
+p\(K_a = 15.7\), whereas 14.00 is p\(K_w\), which leaves the solvent out. The two describe the same equilibrium;
+a constant built with 15.7 keeps \([\mathrm{H_2O}] = 55.5\ \mathrm{M}\) inside it and is 55.5 times (\(10^{1.74}\))
+larger than \(K_a/K_w\). The convention is therefore: for a reaction in dilute aqueous solution, with water as the
+solvent, use \(K = K_a/K_w\); to rank water against other weak acids on one scale, as Volume~II does for alcohols
+(\chref{ch:alcohols}), use 15.7. The factor of 55.5 decides the direction only when \(K\) is close to 1.
+
+\begin{exbox}{Hydrogencarbonate or hydroxide?}\label{ex:eqm-proton-transfer}
+Ethanoic acid (p\(K_a\) 4.76) and phenol (p\(K_a\) 10.0) are each treated with sodium hydrogencarbonate solution and
+with sodium hydroxide solution. Find \(K\) for the four proton transfers and say which go.
+
+\textbf{What we know.} p\(K_a\) of each acid HA; the acid formed from \(\mathrm{HCO_3^-}\) is carbonic acid, p\(K_a\)
+6.37 (Table~\ref{tab:eqm-ka-values}); from \(\mathrm{OH^-}\) it is water, for which \(\log K = 14.00 - \mathrm{p}K_a\).
+
+\textbf{What we want.} \(K\) for \(\mathrm{HA + HCO_3^- \rightleftharpoons A^- + H_2CO_3}\) and for
+\(\mathrm{HA + OH^- \rightleftharpoons A^- + H_2O}\).
+
+\textbf{Plan.} \(\log K = \mathrm{p}K_a(\mathrm{HB}) - \mathrm{p}K_a(\mathrm{HA})\), then \(K = 10^{\log K}\).
+
+\textbf{Solve.}
+\begin{center}
+\begin{tabular}{@{}llcc@{}}\toprule
+acid HA & base & \(\log K\) & \(K\) \\ \midrule
+ethanoic acid & \(\mathrm{HCO_3^-}\) & \(6.37 - 4.76 = 1.61\) & \(41\) \\
+phenol & \(\mathrm{HCO_3^-}\) & \(6.37 - 10.0 = -3.63\) & \(2.3\times10^{-4}\) \\
+ethanoic acid & \(\mathrm{OH^-}\) & \(14.00 - 4.76 = 9.24\) & \(1.7\times10^{9}\) \\
+phenol & \(\mathrm{OH^-}\) & \(14.00 - 10.0 = 4.0\) & \(1.0\times10^{4}\) \\ \bottomrule
+\end{tabular}
+\end{center}
+Hydroxide converts both acids completely to their anions, so both dissolve in sodium hydroxide solution.
+Hydrogencarbonate converts ethanoic acid (\(K = 41\)), and the carbonic acid formed breaks down to
+\(\mathrm{CO_2}\), which bubbles out and, by Le Chatelier's principle, pulls the transfer to completion: the
+mixture effervesces. With phenol, \(K = 2.3\times10^{-4}\): for \(0.10\ \mathrm{M}\) of each,
+\(x^2/(0.10 - x)^2 = 2.3\times10^{-4}\) gives \(x/(0.10 - x) = 0.015\), so only \(1.5\%\) of the phenol reacts, and
+no gas is seen.
+
+\textbf{Check.} In every row \(K > 1\) exactly when the acid on the left is stronger than the acid formed:
+ethanoic acid is stronger than carbonic acid, phenol is weaker, and both are far stronger than water.
+\end{exbox}
+
+\begin{misconception}
+``Any base reacts with any acid.'' A base removes a proton only from an acid stronger than its own conjugate acid.
+Hydrogencarbonate is the conjugate base of carbonic acid (p\(K_a\) 6.37), so it deprotonates ethanoic acid but
+not phenol, although both are acids. Ranking the two conjugate acids, not the reagents' names, decides the
+direction.
+\end{misconception}
+
+Volume~II uses this rule wherever it must decide which base removes which proton: the sodium hydrogencarbonate
+test that separates carboxylic acids from phenols (\chref{ch:acids}, Section~\ref{sec:acid-acidity}), the reaction
+of alcohols and phenols with hydroxide (\chref{ch:alcohols}), the sodamide that deprotonates ethyne
+(\chref{ch:hydrocarbons}), and the general comparisons of \chref{ch:electronic}.
+
 With \(K_a\) and \(K_b\) in hand, we can now do what Section~\ref{sec:eqm-acid-base-ionisation} promised:
 calculate the pH of a weak acid or base from its concentration.
 
@@ -2743,6 +2931,97 @@ it directly, since \([\mathrm{S^{2-}}] = K_{a1}K_{a2}[\mathrm{H_2S}]/[\mathrm{H^
 \([\mathrm{H^+}]\) rises. Qualitative analysis uses exactly this to precipitate some metal sulphides and not
 others (Section~\ref{sec:eqm-common-ion-effect-28}).
 
+\subsubsection{The fraction of each form at a given pH}\label{sec:eqm-species-fractions}
+
+Figure~\ref{fig:eqm-phosphate-species} was calculated, not measured, and the calculation needs only \(K_a\) and
+the pH. For one acid--base pair HA and \(\mathrm{A^-}\), rearrange \(K_a\) to give the ratio of the two forms:
+\[
+\frac{[\mathrm{A^-}]}{[\mathrm{HA}]} = \frac{K_a}{[\mathrm{H^+}]} = 10^{\,\mathrm{pH} - \mathrm{p}K_a}
+\]
+(divide \(K_a = 10^{-\mathrm{p}K_a}\) by \([\mathrm{H^+}] = 10^{-\mathrm{pH}}\)). In logarithmic form,
+\(\log([\mathrm{A^-}]/[\mathrm{HA}]) = \mathrm{pH} - \mathrm{p}K_a\), which is the Henderson--Hasselbalch equation
+that Section~\ref{sec:eqm-buffer-solutions-henderson} will use for buffers. A ratio of \(r\) parts \(\mathrm{A^-}\)
+to 1 part HA means a fraction \(r/(1 + r)\) of \(\mathrm{A^-}\), so, writing \(\alpha\) for the fraction of the
+total present in a given form,\index{species distribution}
+\[
+\alpha(\mathrm{A^-}) = \frac{1}{1 + 10^{\,\mathrm{p}K_a - \mathrm{pH}}}, \qquad
+\alpha(\mathrm{HA}) = \frac{1}{1 + 10^{\,\mathrm{pH} - \mathrm{p}K_a}} = 1 - \alpha(\mathrm{A^-}) .
+\]
+At pH = p\(K_a\) the two forms are equal (\(\alpha = 0.50\)); one unit away, the major form is \(91\%\); two units
+away, \(99\%\). So a pair is effectively all acid two units below its p\(K_a\) and all base two units above it.
+For a diprotic acid \(\mathrm{H_2A}\) the same steps, with \(K_{a1}\), \(K_{a2}\) and \(h\) for \([\mathrm{H^+}]\),
+give \([\mathrm{HA^-}]/[\mathrm{H_2A}] = K_{a1}/h\) and \([\mathrm{A^{2-}}]/[\mathrm{H_2A}] = K_{a1}K_{a2}/h^2\), so
+\[
+\alpha(\mathrm{H_2A}) = \frac{h^2}{D}, \quad \alpha(\mathrm{HA^-}) = \frac{K_{a1}h}{D}, \quad
+\alpha(\mathrm{A^{2-}}) = \frac{K_{a1}K_{a2}}{D}, \qquad D = h^2 + K_{a1}h + K_{a1}K_{a2},
+\]
+and phosphoric acid needs one more term of the same pattern.
+
+\textbf{Amphiprotic ions.} The middle forms, \(\mathrm{HCO_3^-}\), \(\mathrm{H_2PO_4^-}\), \(\mathrm{HPO_4^{2-}}\), are
+amphiprotic (Section~\ref{sec:eqm-conjugate-acid-base}): each can lose a proton or gain one. What is the pH of a
+solution of such an ion on its own, say sodium hydrogencarbonate?
+
+\begin{derivbox}{The pH of a solution of an amphiprotic ion}
+Hydrogencarbonate is the base of the first step of carbonic acid and the acid of the second (\(K_{a1} =
+4.3\times10^{-7}\), p\(K_{a1}\) 6.37; \(K_{a2} = 4.7\times10^{-11}\), p\(K_{a2}\) 10.33). Since it is both, the
+main reaction in its solution is a proton transfer between two of its own ions:
+\[
+\mathrm{HCO_3^- + HCO_3^- \rightleftharpoons H_2CO_3 + CO_3^{2-}}, \qquad
+K = \frac{K_{a2}}{K_{a1}} = 10^{\,6.37 - 10.33} = 1.1\times10^{-4}
+\]
+(Section~\ref{sec:eqm-proton-transfer}), so only about \(2\%\) of the ions react, and they make
+\(\mathrm{H_2CO_3}\) and \(\mathrm{CO_3^{2-}}\) in equal amounts: \([\mathrm{H_2CO_3}] \approx [\mathrm{CO_3^{2-}}]\).
+Now multiply the two acid constants; \([\mathrm{HCO_3^-}]\) cancels:
+\[
+K_{a1}K_{a2} = \frac{[\mathrm{H^+}][\mathrm{HCO_3^-}]}{[\mathrm{H_2CO_3}]}\times\frac{[\mathrm{H^+}][\mathrm{CO_3^{2-}}]}{[\mathrm{HCO_3^-}]}
+= [\mathrm{H^+}]^2\,\frac{[\mathrm{CO_3^{2-}}]}{[\mathrm{H_2CO_3}]} = [\mathrm{H^+}]^2 .
+\]
+Taking \(-\log\) of both sides, \(\mathrm{p}K_{a1} + \mathrm{p}K_{a2} = 2\,\mathrm{pH}\):
+\[
+\mathrm{pH} = \tfrac12\left(\mathrm{p}K_{a1} + \mathrm{p}K_{a2}\right) = \tfrac12(6.37 + 10.33) = 8.35 .
+\]
+The concentration has cancelled: the pH of a solution of an amphiprotic ion does not depend on how concentrated
+it is (as long as it is not so dilute that water's own ions matter). The same condition, \(h^2 = K_{a1}K_{a2}\), is
+where \(\alpha(\mathrm{HA^-})\) above is largest (set its derivative with respect to \(h\) to zero), so this pH is also
+where the amphiprotic form is most abundant.
+\end{derivbox}
+
+\begin{keybox}{Fractions and amphiprotic ions}
+\[
+\alpha(\mathrm{A^-}) = \frac{1}{1 + 10^{\,\mathrm{p}K_a - \mathrm{pH}}}; \qquad
+\text{amphiprotic ion: } \mathrm{pH} \approx \tfrac12\left(\mathrm{p}K_{a1} + \mathrm{p}K_{a2}\right),
+\]
+where the two p\(K_a\) values are those of the steps on either side of the ion.
+\index{amphiprotic substance!pH of solution}
+\end{keybox}
+
+\begin{exbox}{Using the fractions}\label{ex:eqm-fractions}
+(a) What fraction of ethanoic acid (p\(K_a\) 4.76) and of phenol (p\(K_a\) 10.0) is ionised at pH 7.40, the pH of
+blood? (b) Estimate the pH of solutions of \(\mathrm{NaH_2PO_4}\) and of \(\mathrm{Na_2HPO_4}\) (phosphoric acid
+p\(K_a\) 2.12, 7.21, 12.38).
+
+\textbf{What we know.} The p\(K_a\) values and the pH. \textbf{What we want.} \(\alpha(\mathrm{A^-})\); the pH of two
+amphiprotic ions.
+
+\textbf{Plan.} (a) \(\alpha(\mathrm{A^-}) = 1/(1 + 10^{\,\mathrm{p}K_a - \mathrm{pH}})\). (b) Average the two p\(K_a\)
+values that bracket each ion: \(\mathrm{H_2PO_4^-}\) lies between steps 1 and 2, \(\mathrm{HPO_4^{2-}}\) between steps
+2 and 3.
+
+\textbf{Solve.} (a) Ethanoic acid: \(1/(1 + 10^{-2.64}) = 0.998\), so \(99.8\%\) is present as ethanoate. Phenol:
+\(1/(1 + 10^{2.60}) = 0.0025\), only \(0.25\%\) ionised. (b) \(\mathrm{NaH_2PO_4}\):
+\(\tfrac12(2.12 + 7.21) = 4.67\); \(\mathrm{Na_2HPO_4}\): \(\tfrac12(7.21 + 12.38) = 9.79\).
+
+\textbf{Check.} In Figure~\ref{fig:eqm-phosphate-species} the \(\mathrm{H_2PO_4^-}\) curve peaks near pH 4.7 and the
+\(\mathrm{HPO_4^{2-}}\) curve near pH 9.8, as the derivation says it must. In (a), pH 7.40 is about 2.6 units above
+the p\(K_a\) of ethanoic acid and 2.6 below that of phenol, so the two answers are mirror images.
+\end{exbox}
+
+The same result gives the \emph{isoelectric point} of an amino acid, the pH at which its zwitterion
+predominates and it carries no net charge: for glycine, \(\tfrac12(2.34 + 9.60) = 5.97\)
+(\chref{ch:biomolecules}, Section~\ref{sec:bio-amino-acids}). Volume~II uses the fractions to find how much of a
+reagent is in its reactive form at a given pH (\chref{ch:carbonyl}), and Volume~III the amphiprotic result for the
+mildly alkaline solution of baking soda (\chref{ch:sblock}).
+
 We have now measured acid strength in many ways. The last question of this part is the deepest: why does
 one acid have a larger \(K_a\) than another?
 
@@ -2790,6 +3069,68 @@ acid strength only across a period, where the atoms are of similar size; down a 
 H--F bond wins, helped by the unfavourable entropy of ionisation as the small fluoride ion orders the water around it.
 \end{misconception}
 
+\subsubsection{Oxoacids}\label{sec:eqm-oxoacid-strength}
+
+Most familiar inorganic acids are \textbf{oxoacids}\index{oxoacid!acid strength}\index{acid strength!of oxoacids}: a
+central atom X carrying OH groups and, usually, oxygens with no hydrogen, written \(\mathrm{(HO)_mXO_p}\). Nitric acid
+is \(\mathrm{(HO)NO_2}\), sulphuric acid \(\mathrm{(HO)_2SO_2}\), phosphoric acid \(\mathrm{(HO)_3PO}\), hypochlorous
+acid \(\mathrm{(HO)Cl}\). In every oxoacid the proton leaves from an O--H bond, so the H--A bond-strength argument for
+the hydrides does not apply; what changes from acid to acid is how strongly the rest of the molecule pulls on that
+O--H bond and how well the anion carries its charge. Three factors follow.
+\begin{itemize}
+\tightlist
+\item \textbf{The number of terminal oxygens, \(p\)} (oxygens with no H), the largest effect. Each terminal O, being
+  very electronegative, draws electron density from X and, through X, from the O--H bond. More importantly, it
+  shares the negative charge of the anion by resonance. In \(\mathrm{ClO^-}\) the charge sits on one oxygen; in
+  \(\mathrm{ClO_4^-}\) it is spread over four equivalent oxygens (all four Cl--O bonds are the same length), a quarter
+  on each. A spread charge is lower in energy, so \(\mathrm{ClO_4^-}\) is a very weak base and \(\mathrm{HClO_4}\) a very
+  strong acid: HOCl (p\(K_a\) 7.5) \(<\) \(\mathrm{HClO_2}\) (2.0) \(<\) \(\mathrm{HClO_3}\) (about \(-1\)) \(<\)
+  \(\mathrm{HClO_4}\) (about \(-10\)).
+\item \textbf{The electronegativity of X}, when \(p\) is the same. HOCl (p\(K_a\) 7.5) \(>\) HOBr (8.6) \(>\) HOI (10.6)
+  in acid strength, following \(\chi\) (Cl 3.0, Br 2.8, I 2.5): a more electronegative X pulls harder on the O--H
+  bonding pair. This is the \emph{reverse} of the hydrogen halides, and there is no contradiction: in HX the bond that
+  breaks is H--X, which weakens down the group; in the oxoacids it is always O--H.
+\item \textbf{The oxidation state of X} (its oxidation number), for the same X. A higher oxidation state goes with
+  more terminal oxygens and a more positive X, so \(\mathrm{HNO_3}\) (\(+5\)) is stronger than \(\mathrm{HNO_2}\)
+  (\(+3\)), and \(\mathrm{H_2SO_4}\) (\(+6\)) stronger than \(\mathrm{H_2SO_3}\) (\(+4\)): the rule of
+  \chref{ch:periodic} (Section~\ref{sec:periodic-acidic-basic-oxides}), now explained.
+\end{itemize}
+
+Linus Pauling put a number on the first factor. \textbf{Pauling's rule}\index{Pauling's rule} states that the first
+p\(K_a\) of \(\mathrm{(HO)_mXO_p}\) depends mainly on \(p\), hardly on X or on \(m\):
+\[
+\mathrm{p}K_{a1} \approx 8 - 5p .
+\]
+Each terminal oxygen makes the acid about \(10^5\) times stronger (Table~\ref{tab:eqm-pauling-rule}). The rule is
+empirical (found from data, not derived) and good to about one unit for weak and moderate acids; for the strong
+acids it gives only the order, since their p\(K_a\) values are estimates. It also catches two traps. Count the O--H
+groups, not the hydrogens: phosphorous acid, \(\mathrm{H_3PO_3}\), is \(\mathrm{(HO)_2HPO}\), with one H bonded
+directly to P, so it is diprotic, with \(p = 1\) and p\(K_{a1}\) about 1.3. And carbonic acid, \(\mathrm{(HO)_2CO}\)
+with \(p = 1\), seems far weaker (6.37) than the rule predicts only because most of the dissolved \(\mathrm{CO_2}\) is
+not \(\mathrm{H_2CO_3}\) at all; the measured \(K_{a1}\) is quoted per mole of total dissolved \(\mathrm{CO_2}\).
+
+\begin{tablebox}{Pauling's rule for oxoacids at 298 K}
+\centering
+\begin{tabular}{@{}llccc@{}}\toprule
+acid & written as & \(p\) & p\(K_{a1}\) predicted, \(8 - 5p\) & p\(K_{a1}\) measured \\ \midrule
+hypochlorous, HOCl & \(\mathrm{(HO)Cl}\) & 0 & 8 & 7.5 \\
+boric, \(\mathrm{H_3BO_3}\) & \(\mathrm{(HO)_3B}\) & 0 & 8 & 9.24 \\
+chlorous, \(\mathrm{HClO_2}\) & \(\mathrm{(HO)ClO}\) & 1 & 3 & 2.0 \\
+phosphoric, \(\mathrm{H_3PO_4}\) & \(\mathrm{(HO)_3PO}\) & 1 & 3 & 2.12 \\
+nitric, \(\mathrm{HNO_3}\) & \(\mathrm{(HO)NO_2}\) & 2 & \(-2\) & strong \\
+sulphuric, \(\mathrm{H_2SO_4}\) & \(\mathrm{(HO)_2SO_2}\) & 2 & \(-2\) & strong \\
+chloric, \(\mathrm{HClO_3}\) & \(\mathrm{(HO)ClO_2}\) & 2 & \(-2\) & about \(-1\) \\
+perchloric, \(\mathrm{HClO_4}\) & \(\mathrm{(HO)ClO_3}\) & 3 & \(-7\) & about \(-10\) \\ \bottomrule
+\end{tabular}
+\label{tab:eqm-pauling-rule}
+\end{tablebox}
+
+\inwords{The more oxygens without a hydrogen that can share the charge once the proton has gone, the stronger the
+oxoacid: each one is worth about five units of p\(K_a\).}
+
+Volume~III applies these ideas to the oxoacids of each group: nitrogen, phosphorus and sulphur
+(\chref{ch:pblock-no}) and the halogens (\chref{ch:pblock-halnoble}, Section~\ref{sec:phx-oxoacid-strength}).
+
 Volume~II uses the same two ideas, with resonance and the inductive effect added, to explain why carboxylic
 acids are stronger than alcohols and phenols (\chref{ch:electronic}, \chref{ch:acids}).
 
@@ -2804,6 +3145,14 @@ Which has the stronger conjugate base? (p\(K_a\) 3.75 is the stronger acid; the 
 the stronger conjugate base.)
 \item When \(0.10\ \mathrm{M}\) ethanoic acid is diluted to \(0.010\ \mathrm{M}\), does its pH rise by 1, by about
 0.5, or fall? (It rises by about 0.5, from 2.88 to 3.39.)
+\item Does phenol (p\(K_a\) 10.0) give off \(\mathrm{CO_2}\) with sodium hydrogencarbonate (carbonic acid p\(K_a\) 6.37)?
+(No: \(K = 10^{6.37 - 10.0} = 2.3\times10^{-4}\); the proton would have to pass to the conjugate base of a stronger
+acid.)
+\item Estimate the pH of sodium hydrogencarbonate solution, and say why it does not depend on the concentration.
+(\(\tfrac12(6.37 + 10.33) = 8.35\); the concentration cancels because the ion's two reactions make equal amounts of
+\(\mathrm{H_2CO_3}\) and \(\mathrm{CO_3^{2-}}\).)
+\item Use Pauling's rule to rank \(\mathrm{H_3PO_4}\), \(\mathrm{HClO_4}\) and HOCl. (\(p = 1, 3, 0\):
+HOCl \(<\) \(\mathrm{H_3PO_4}\) \(<\) \(\mathrm{HClO_4}\).)
 \end{enumerate}
 \end{remarkbox}
 
@@ -3807,6 +4156,79 @@ for X-ray imaging because its \(K_\mathrm{sp}\) (\(1.1\times10^{-10}\)) keeps th
 
 \end{beyondbox}
 
+A common ion pushes a solubility equilibrium back. The opposite move dissolves a precipitate: take one of its ions
+out of solution, so that \(Q_\mathrm{sp}\) falls below \(K_\mathrm{sp}\) and more solid dissolves to restore it.
+
+\subsection{Dissolving a precipitate by forming a complex ion}\label{sec:eqm-dissolving-complexation}
+
+There are two ways to take an ion out of solution without a precipitate. A basic anion can be protonated: calcium
+carbonate dissolves in acid because \(\mathrm{H^+}\) turns \(\mathrm{CO_3^{2-}}\) into \(\mathrm{HCO_3^-}\), carbonic
+acid and finally escaping \(\mathrm{CO_2}\). Or the cation can be bound into a \textbf{complex ion}\index{complex ion}, a
+metal ion holding molecules or anions by coordinate bonds (\chref{ch:bonding}). Silver chloride, insoluble in water
+and in nitric acid, dissolves in aqueous ammonia, because each \(\mathrm{Ag^+}\) accepts the lone pairs of two
+ammonia molecules to form the diamminesilver(I) ion:
+\[
+\mathrm{Ag^+(aq) + 2NH_3(aq) \rightleftharpoons [Ag(NH_3)_2]^+(aq)}, \qquad
+\beta_2 = \frac{[\mathrm{Ag(NH_3)_2^+}]}{[\mathrm{Ag^+}][\mathrm{NH_3}]^2} = 1.6\times10^{7} .
+\]
+\(\beta_2\) is the overall \textbf{formation} (or stability) \textbf{constant}\index{stability constant!overall} of the
+complex, an equilibrium constant like any other; the subscript counts the ligands. (The symbol \(\beta\) follows
+\chref{ch:coordination}; \(K_\mathrm{f}\) is avoided because it is the cryoscopic constant of \chref{ch:solutions}.)
+Its large value means that in ammonia almost every silver ion is tied up in the complex, so the free
+\([\mathrm{Ag^+}]\) is tiny and the product \([\mathrm{Ag^+}][\mathrm{Cl^-}]\) stays below \(K_\mathrm{sp}\) until a
+great deal of solid has dissolved. Adding the two equilibria cancels \(\mathrm{Ag^+}\), and their constants multiply
+(Section~\ref{sec:eqm-manipulating-equilibrium-constants}):
+\[
+\begin{aligned}
+\mathrm{AgCl(s)} &\rightleftharpoons \mathrm{Ag^+ + Cl^-} && K_\mathrm{sp}\\
+\mathrm{Ag^+ + 2NH_3} &\rightleftharpoons \mathrm{[Ag(NH_3)_2]^+} && \beta_2\\ \hline
+\mathrm{AgCl(s) + 2NH_3} &\rightleftharpoons \mathrm{[Ag(NH_3)_2]^+ + Cl^-} && K = K_\mathrm{sp}\,\beta_2
+\end{aligned}
+\]
+
+\begin{keybox}{Dissolving by complexation}
+\[
+\mathrm{MX(s) + nL \rightleftharpoons [ML_n] + X}, \qquad K = K_\mathrm{sp}\times\beta_n .
+\]
+The salt dissolves appreciably when \(K_\mathrm{sp}\beta_n\) is not too small; a larger \(\beta_n\) (a better ligand) or
+a larger \(K_\mathrm{sp}\) helps.\index{solubility!and complex formation}
+\end{keybox}
+
+\begin{exbox}{Silver halides in ammonia}\label{ex:eqm-agcl-ammonia}
+Find the solubility of AgCl (\(K_\mathrm{sp} = 1.8\times10^{-10}\)) in \(1.0\ \mathrm{M}\) aqueous ammonia, and
+compare it with that of AgI (\(K_\mathrm{sp} = 8.3\times10^{-17}\)). For \(\mathrm{[Ag(NH_3)_2]^+}\),
+\(\beta_2 = 1.6\times10^{7}\).
+
+\textbf{What we know.} \(K = K_\mathrm{sp}\beta_2\) for \(\mathrm{AgX(s) + 2NH_3 \rightleftharpoons [Ag(NH_3)_2]^+ + X^-}\).
+
+\textbf{What we want.} The solubility \(s\), the amount of AgX dissolving per litre.
+
+\textbf{Plan.} If \(s\) dissolves, nearly all the silver is in the complex, so \([\mathrm{Ag(NH_3)_2^+}] = [\mathrm{X^-}]
+= s\), and ammonia falls to \(1.0 - 2s\). Then \(K = s^2/(1.0 - 2s)^2\); take the square root of both sides.
+
+\textbf{Solve.} AgCl: \(K = 1.8\times10^{-10}\times1.6\times10^{7} = 2.9\times10^{-3}\), and
+\(s/(1.0 - 2s) = \sqrt{2.9\times10^{-3}} = 0.0537\), so \(s = 0.0537/(1 + 2\times0.0537) = 0.048\ \mathrm{M}\).
+AgI: \(K = 1.3\times10^{-9}\), \(\sqrt K = 3.6\times10^{-5}\), and \(2s\) is negligible beside 1.0, so
+\(s = 3.6\times10^{-5}\ \mathrm{M}\).
+
+\textbf{Check.} In pure water AgCl dissolves only to \(1.3\times10^{-5}\ \mathrm{M}\); ammonia raises this about
+3600-fold. The free silver ion is \(K_\mathrm{sp}/[\mathrm{Cl^-}] = 1.8\times10^{-10}/0.048 = 3.7\times10^{-9}\
+\mathrm{M}\), less than one part in ten million of the dissolved silver, which justifies the assumption that nearly
+all of it is complexed. AgI, with a \(K_\mathrm{sp}\) two million times smaller, stays almost entirely undissolved.
+\end{exbox}
+
+\begin{misconception}
+``Ammonia dissolves AgCl by changing its \(K_\mathrm{sp}\).'' \(K_\mathrm{sp}\) depends only on the temperature. In the
+ammonia solution \([\mathrm{Ag^+}][\mathrm{Cl^-}]\) still equals \(1.8\times10^{-10}\); the solid dissolves because the
+complex keeps the \emph{free} \([\mathrm{Ag^+}]\) so low that a large \([\mathrm{Cl^-}]\) is needed to reach that product.
+Remove the ammonia (adding nitric acid turns it into \(\mathrm{NH_4^+}\)) and AgCl precipitates again.
+\end{misconception}
+
+This contest between precipitation and complexation is the test that tells the silver halides apart: AgCl dissolves
+in dilute ammonia, AgBr only partly, AgI not at all (\chref{ch:qualanalysis}, Section~\ref{sec:qual-anion-confirm}).
+\chref{ch:coordination} (Section~\ref{sec:coord-stability-use}) treats formation constants in general, including
+thiosulphate, which dissolves silver bromide in the fixing of photographs.
+
 \begin{remarkbox}{Review questions}
 
 \begin{enumerate}
@@ -3821,6 +4243,9 @@ for X-ray imaging because its \(K_\mathrm{sp}\) (\(1.1\times10^{-10}\)) keeps th
 \item Which is more soluble in water, AgCl (\(K_\mathrm{sp} = 1.8\times10^{-10}\)) or \(\mathrm{Ag_2CrO_4}\)
   (\(1.1\times10^{-12}\))? (\(\mathrm{Ag_2CrO_4}\), \(6.5\times10^{-5}\) against \(1.3\times10^{-5}\ \mathrm{M}\):
   different formula types must be compared through \(s\).)
+\item Why does AgCl dissolve in aqueous ammonia while AgI hardly does? (\(K = K_\mathrm{sp}\beta_2\) for dissolving as
+\(\mathrm{[Ag(NH_3)_2]^+}\) is \(2.9\times10^{-3}\) for AgCl but only \(1.3\times10^{-9}\) for AgI, whose
+\(K_\mathrm{sp}\) is two million times smaller.)
 \end{enumerate}
 
 \end{remarkbox}
@@ -3831,8 +4256,9 @@ for X-ray imaging because its \(K_\mathrm{sp}\) (\(1.1\times10^{-10}\)) keeps th
 \begin{itemize}[itemsep=2pt]
 \item \textbf{Dynamic equilibrium:} a reversible reaction in a closed system stops changing when its forward
 and reverse rates become equal. Both reactions continue; the same state is reached from either side, and a
-catalyst only shortens the wait. Physical equilibria (vapour pressure, melting point, solubility, Henry's law)
-are the same balance between phases.
+catalyst only shortens the wait. Physical equilibria (vapour pressure, melting point, solubility, Henry's law,
+the distribution law \(c_\mathrm{org}/c_\mathrm{aq} = K_\mathrm{D}\)) are the same balance between phases; several
+small extractions beat one large one.
 \item \textbf{Equilibrium constant:} for \(a\mathrm{A} + b\mathrm{B} \rightleftharpoons c\mathrm{C} +
 d\mathrm{D}\), \(K_c = [\mathrm{C}]^c[\mathrm{D}]^d/[\mathrm{A}]^a[\mathrm{B}]^b\), constant at a given
 temperature. Pure solids, pure liquids and the solvent are left out. \(K\) belongs to the equation as
@@ -3862,8 +4288,11 @@ water's own ionisation counted.
 \item \textbf{Weak acids and bases:} \(K_a\), \(K_b\), p\(K_a\), p\(K_b\); \(K_aK_b = K_w\) for a conjugate
 pair. \([\mathrm{H^+}] \approx \sqrt{K_ac}\) and \(\alpha \approx \sqrt{K_a/c}\) when \(\alpha < 0.05\),
 otherwise solve the quadratic; dilution raises \(\alpha\) but lowers \([\mathrm{H^+}]\). Polyprotic acids
-ionise stepwise with \(K_{a1} \gg K_{a2}\). Down a group bond strength, across a period electronegativity,
-controls acid strength.
+ionise stepwise with \(K_{a1} \gg K_{a2}\); an amphiprotic ion gives \(\mathrm{pH} \approx
+\tfrac12(\mathrm{p}K_{a1} + \mathrm{p}K_{a2})\). A proton transfer \(\mathrm{HA + B^- \rightleftharpoons A^- + HB}\)
+has \(K = K_a(\mathrm{HA})/K_a(\mathrm{HB})\): it goes towards the weaker acid. Down a group bond strength, across a
+period electronegativity, and for oxoacids the number of terminal oxygens (p\(K_a \approx 8 - 5p\)) controls acid
+strength.
 \item \textbf{Salts, common ion and buffers:} the ion from the weak parent hydrolyses (\(K_h = K_w/K_a\) or
 \(K_w/K_b\)); \(\mathrm{pH} = 7 + \tfrac12(\mathrm{p}K_a + \log c)\), \(7 - \tfrac12(\mathrm{p}K_b + \log c)\)
 or \(7 + \tfrac12(\mathrm{p}K_a - \mathrm{p}K_b)\). A common ion suppresses the ionisation of a weak acid. A
@@ -3875,7 +4304,8 @@ indicator HIn changes colour over about \(\mathrm{p}K_\mathrm{In} \pm 1\) and mu
 phenolphthalein for a weak acid, methyl orange or methyl red for a weak base, almost any for strong with strong.
 \item \textbf{Solubility:} \(K_\mathrm{sp} = (xs)^x(ys)^y\) for \(\mathrm{A_xB_y}\); compare \(s\), not
 \(K_\mathrm{sp}\), across formula types. A common ion lowers solubility; a precipitate forms when
-\(Q_\mathrm{sp} > K_\mathrm{sp}\), and the salt needing the least precipitating ion comes out first.
+\(Q_\mathrm{sp} > K_\mathrm{sp}\), and the salt needing the least precipitating ion comes out first. A complexing
+agent dissolves a precipitate: \(K = K_\mathrm{sp}\beta_n\) (AgCl in ammonia).
 \end{itemize}
 
 \smallskip\noindent\textbf{What to carry forward.} Chemical and ionic equilibrium are one law applied twice:

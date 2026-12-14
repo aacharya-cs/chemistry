@@ -1,0 +1,40 @@
+% fig:solid-bands: band diagrams for (a) metal (partly filled band), (b) semiconductor (small gap, few carriers), (c) insulator (wide gap)
+\begin{tikzpicture}[font=\footnotesize]
+\draw[thin line,-bookhead] (-0.4,0.75) -- (-0.4,4.6) node[above] {energy};
+% (a) metal
+\begin{scope}
+\draw[cPrim,thin line,fill=cPrim!8] (0,1.0) rectangle (2.4,3.0);
+\fill[cPrim!55] (0,1.0) rectangle (2.4,2.0);
+\draw[cPrim,thin line] (0,1.0) rectangle (2.4,3.0);
+\draw[guide] (-0.1,2.0) -- (2.5,2.0);
+\node[align=center] at (1.2,2.5) {empty levels};
+\node[align=center,text=white] at (1.2,1.5) {filled};
+\node[anchor=west,align=left] at (2.45,2.0) {top of the\\[-2pt]filled levels};
+\node[align=center,font=\small] at (1.2,0.35) {(a) metal};
+\node[align=center] at (1.2,-0.15) {partly filled band};
+\end{scope}
+% (b) semiconductor
+\begin{scope}[xshift=4.6cm]
+\draw[cPrim,thin line,fill=cPrim!55] (0,0.8) rectangle (2.4,2.0);
+\draw[cPrim,thin line,fill=cPrim!8] (0,2.7) rectangle (2.4,4.0);
+\node[text=white] at (1.2,1.4) {valence band};
+\node at (1.2,3.5) {conduction band};
+\foreach \x in {0.5,1.3,1.9} {\fill[cCrim] (\x,2.85) circle (0.055);}
+\foreach \x in {0.7,1.6} {\draw[white,fill=cPrim!8] (\x,1.86) circle (0.055);}
+\draw[dim] (2.6,2.0) -- (2.6,2.7);
+\node[anchor=west,align=left] at (2.65,2.35) {small gap\\[-2pt]Si 1.1 eV};
+\node[align=center,font=\small] at (1.2,0.35) {(b) semiconductor};
+\node[align=center] at (1.2,-0.15) {few electrons cross};
+\end{scope}
+% (c) insulator
+\begin{scope}[xshift=9.0cm]
+\draw[cPrim,thin line,fill=cPrim!55] (0,0.8) rectangle (2.4,1.7);
+\draw[cPrim,thin line,fill=cPrim!8] (0,3.5) rectangle (2.4,4.4);
+\node[text=white] at (1.2,1.25) {valence band};
+\node at (1.2,3.95) {conduction band};
+\draw[dim] (2.6,1.7) -- (2.6,3.5);
+\node[anchor=west,align=left] at (2.65,2.6) {wide gap\\[-2pt]diamond\\[-2pt]5.5 eV};
+\node[align=center,font=\small] at (1.2,0.35) {(c) insulator};
+\node[align=center] at (1.2,-0.15) {none cross};
+\end{scope}
+\end{tikzpicture}

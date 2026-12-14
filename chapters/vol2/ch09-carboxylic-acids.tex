@@ -19,7 +19,8 @@ explains what is usually only described. It has two parts. The first is about th
 the carboxyl group, how they are made, why they boil so high, and above all why they are acids at all, when
 alcohols, which also carry an O--H group, are not. That question is answered with the resonance and
 inductive arguments of \chref{ch:electronic} and measured with the acid dissociation constant \(K_a\) and
-p\(K_a\) of \chref{ch:equilibrium}; the energy meaning of a p\(K_a\) uses \(\Delta_\mathrm{r}G^\circ = -RT\ln K\) from
+p\(K_a\) of \chref{ch:equilibrium}, with the proton-transfer constant \(K = K_a(\mathrm{HA})/K_a(\mathrm{HB})\) of
+Section~\ref{sec:eqm-proton-transfer} deciding which bases dissolve an acid; the energy meaning of a p\(K_a\) uses \(\Delta_\mathrm{r}G^\circ = -RT\ln K\) from
 the same chapter. The preparations draw on the oxidations of \chref{ch:alcohols} and \chref{ch:carbonyl}, on
 the S\textsubscript{N}2 reaction and Grignard reagents of \chref{ch:halo}, and on the hydrogen bonding of
 \chref{ch:bonding}. The first part ends with the reactions of the acids: replacing the --OH, reduction,
@@ -401,7 +402,8 @@ equilibrium \(\mathrm{2CH_3COOH \rightleftharpoons (CH_3COOH)_2}\).
 
 \textbf{What we want.} The fraction \(\alpha\) of the original molecules that have paired up.
 
-\textbf{Plan.} The apparent molar mass is twice the vapour density (\chref{ch:basic}). It equals total mass divided
+\textbf{Plan.} The apparent molar mass is twice the vapour density (\chref{ch:basic}; the same method for a gas that
+dissociates is in \chref{ch:equilibrium}, Section~\ref{sec:eqm-vapour-density}). It equals total mass divided
 by total amount of particles; pairing keeps the mass and reduces the number of particles.
 
 \textbf{Solve.} \(M_\text{app} = 2\times45 = 90\ \mathrm{g\,mol^{-1}}\). Start with 1 mol of monomer and let a
@@ -416,7 +418,8 @@ Two-thirds of the molecules are paired.
 
 \textbf{Check.} With \(\alpha = 2/3\): \(1/3\) mol monomer plus \(1/3\) mol dimer is \(2/3\) mol of particles
 carrying 60 g, and \(60\div\tfrac23 = 90\). The limits make sense too: a vapour density of 30 would mean no dimers,
-and 60 complete dimerisation (the value approached in benzene solution).
+and 60 complete dimerisation (the value approached in benzene solution, where the van 't Hoff factor is close to
+\(\tfrac12\): \chref{ch:solutions}, Section~\ref{sec:soln-association-dissociation}).
 \ans{\(\alpha = 0.67\)}
 \end{exbox}
 
@@ -442,7 +445,8 @@ the higher acids are odourless waxy solids of low volatility.
 
 The hydrogen-bond picture has limits. The figure of about 60 \(\mathrm{kJ\,mol^{-1}}\) for the pair of hydrogen
 bonds is approximate, and the fraction of dimers falls as the vapour is heated or diluted (dimerisation is an
-equilibrium, and Le Chatelier's principle applies to it). Boiling points also depend on molecular shape and
+equilibrium, and Le Chatelier's principle applies to it: \chref{ch:equilibrium},
+Section~\ref{sec:eqm-changing-concentration}). Boiling points also depend on molecular shape and
 London forces, so a comparison is only fair, as in Table~\ref{tab:acid-boiling}, between compounds of similar
 molar mass. The same O--H that holds the dimers together is the one that ionises, and the ionisation is the
 subject of the next subsection.
@@ -486,9 +490,8 @@ Both rules needed here were set out in earlier chapters; this box collects them.
   difference; the acid with the smaller p\(K_a\) is the stronger (\chref{ch:electronic},
   Method~\ref{tk:elec-acid-factor}, with mental values such as \(10^{0.3}\approx2\), \(10^{0.7}\approx5\)).
 \item \textbf{Two forms of one acid.} At a given pH, \([\mathrm{A^-}]/[\mathrm{HA}] = 10^{\,\mathrm{pH}-\mathrm{p}K_a}\)
-  (the Henderson--Hasselbalch equation of \chref{ch:equilibrium}, Section~\ref{sec:eqm-buffer-solutions-henderson},
-  rearranged as in \chref{ch:carbonyl}, Method~\ref{tk:carbonyl-free-base}). When pH equals p\(K_a\) the two forms are
-  equal.
+  (the Henderson--Hasselbalch equation, rearranged in \chref{ch:equilibrium}, Section~\ref{sec:eqm-species-fractions}).
+  When pH equals p\(K_a\) the two forms are equal.
 \end{enumerate}
 \end{methodbox}
 
@@ -528,7 +531,7 @@ The numbers need an explanation. The next box turns a p\(K_a\) difference into e
 an effect any explanation must account for.
 
 \begin{derivbox}{What a difference in p\(K_a\) means in energy}
-\chref{ch:equilibrium} links an equilibrium constant to the standard Gibbs energy change,
+\chref{ch:equilibrium} (Section~\ref{sec:eqm-dg-to-k}) links an equilibrium constant to the standard Gibbs energy change,
 \(\Delta_\mathrm{r}G^\circ = -RT\ln K = -2.303\,RT\log K\). For acid ionisation \(K = K_a\) and \(\log K_a =
 -\mathrm{p}K_a\), so
 \[
@@ -577,7 +580,8 @@ on the O--H bond inductively, polarising it and making the proton easier to remo
 \textbf{The evidence.} If the charge in a carboxylate really is shared equally, the two C--O bonds must be
 identical. X-ray diffraction of sodium methanoate (sodium formate) finds exactly that: both C--O bonds are
 127 pm, between the C=O (about 121 pm) and C--OH (about 134 pm) bond lengths of the free acids. The ion has
-no C=O double bond and no C--O single bond, only two bonds of order 1.5. A resonance argument has been tested
+no C=O double bond and no C--O single bond, only two bonds of order 1.5 (the same test for ozone and the carbonate
+ion is in \chref{ch:bonding}, Section~\ref{sec:bond-resonance}). A resonance argument has been tested
 by measurement, and it has passed.
 
 \begin{ideabox}{Why carboxylic acids are acids}
@@ -615,29 +619,14 @@ The brisk effervescence with sodium hydrogencarbonate\index{sodium hydrogencarbo
 carboxylic acid from a phenol. Why should a reagent pick out acids with p\(K_a\) near 5 and ignore one with
 p\(K_a\) 10? The answer is an equilibrium constant, built from two \(K_a\) values.
 
-\begin{derivbox}{The equilibrium constant of a proton transfer}
-Write the reaction of an acid HA with hydrogencarbonate as the sum of two steps whose constants we know
-(Table~\ref{tab:eqm-ka-values} of \chref{ch:equilibrium} lists carbonic acid, \(K_a = 4.3\times10^{-7}\),
-p\(K_a\) 6.37, which this chapter rounds to 6.4).
-
-\emph{Step 1}, the acid gives up its proton: \(\mathrm{HA \rightleftharpoons H^+ + A^-}\), constant
-\(K_a(\mathrm{HA})\).
-
-\emph{Step 2}, hydrogencarbonate picks it up, which is carbonic acid's ionisation run backwards:
-\(\mathrm{H^+ + HCO_3^- \rightleftharpoons H_2CO_3}\), constant \(1/K_a(\mathrm{H_2CO_3})\), because reversing a
-reaction inverts its constant.
-
-\emph{Add the steps}: the \(\mathrm{H^+}\) cancels, and adding reactions multiplies their constants
-(\chref{ch:equilibrium}, Section~\ref{sec:eqm-manipulating-equilibrium-constants}):
+\textbf{The equilibrium constant of a proton transfer.} For \(\mathrm{HA + B^- \rightleftharpoons A^- + HB}\),
+\(K = K_a(\mathrm{HA})/K_a(\mathrm{HB})\), and with hydroxide as the base \(K = K_a(\mathrm{HA})/K_w\) (both derived in
+\chref{ch:equilibrium}, Section~\ref{sec:eqm-proton-transfer}). With hydrogencarbonate the acid formed is carbonic
+acid (Table~\ref{tab:eqm-ka-values}: \(K_a = 4.3\times10^{-7}\), p\(K_a\) 6.37, which this chapter rounds to 6.4), so
 \[
 \mathrm{HA + HCO_3^- \rightleftharpoons A^- + H_2CO_3}, \qquad
 K = \frac{K_a(\mathrm{HA})}{K_a(\mathrm{H_2CO_3})} = 10^{\,6.4 - \mathrm{p}K_a(\mathrm{HA})}.
 \]
-The last step is the Maths toolkit rule above. The same argument for the reaction with hydroxide,
-\(\mathrm{HA + OH^- \rightleftharpoons A^- + H_2O}\), uses the reverse of the ionisation of water,
-\(\mathrm{H^+ + OH^- \rightleftharpoons H_2O}\), with constant \(1/K_w\) (\chref{ch:equilibrium},
-Section~\ref{sec:eqm-ionic-product-water}), so \(K = K_a(\mathrm{HA})/K_w\).
-\end{derivbox}
 
 \inwords{A proton moves from the stronger acid to the conjugate base of the weaker one, and \(K\) is large when
 the acid giving up the proton is much stronger than the acid formed. Hydrogencarbonate can only take a proton from
@@ -649,13 +638,13 @@ the equilibrium constant for the reaction of hydrogencarbonate with (a) ethanoic
 phenol (p\(K_a\) 10.0), and (c) ethanol (p\(K_a\) 15.9). Then (d) find \(K\) for phenol with hydroxide
 (\(K_w = 1.0\times10^{-14}\)).
 
-\textbf{What we know.} The p\(K_a\) values; the derivation above.
+\textbf{What we know.} The p\(K_a\) values; the proton-transfer constant above.
 
 \textbf{What we want.} \(K\) for each reaction, and from it whether \(\mathrm{CO_2}\) is given off (or the compound
 dissolves).
 
 \textbf{Plan.} For \(\mathrm{HA + HCO_3^- \rightleftharpoons A^- + H_2CO_3}\), \(K = 10^{\,6.4-\mathrm{p}K_a(\mathrm{HA})}\)
-(\chref{ch:equilibrium}, Section~\ref{sec:eqm-manipulating-equilibrium-constants}); for hydroxide,
+(\chref{ch:equilibrium}, Section~\ref{sec:eqm-proton-transfer}); for hydroxide,
 \(K = K_a/K_w\).
 
 \textbf{Solve.}
@@ -1275,7 +1264,8 @@ Section~\ref{sec:halo-sn2-mechanism}) the nucleophile attacks an sp\(^3\) carbon
 group departs in the same step. Here the carbon is sp\(^2\), the nucleophile attacks the π bond from above
 or below the plane, and bond-making and bond-breaking happen in \emph{two} steps with a real intermediate
 between them. Figure~\ref{fig:acid-addition-elimination-profile} shows the energy profile: two transition
-states with the tetrahedral intermediate in the valley between (energy profiles were introduced in
+states with the tetrahedral intermediate in the valley between (transition states, intermediates and the slow
+step are explained in \chref{ch:kinetics}, Section~\ref{sec:kin-multistep-profile}; organic profiles in
 \chref{ch:electronic}, Section~\ref{sec:elec-energy-profiles-one}). Usually the first step, the addition, is
 the slower one, so anything that makes the carbonyl carbon more electrophilic speeds up the whole reaction.
 

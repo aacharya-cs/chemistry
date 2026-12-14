@@ -1,0 +1,31 @@
+% fig:kin-hammond: Hammond postulate; (a) exothermic step, early reactant-like TS; (b) endothermic step, late product-like TS;
+% half-cosine segments, TS placed near the species closest in energy; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,seg/.style={cInk,very thick}]
+\def\hc#1#2#3#4{\draw[seg] plot[domain=#1:#2,samples=40,smooth] (\x,{#3+(#4-#3)*(1-cos(180*(\x-#1)/(#2-#1)))/2});}
+% ---------- (a) exothermic: R 3.0, TS 3.7 at x=1.8 (early), P 0.5
+\begin{scope}
+\draw[->,thick,cInk] (0,0)--(6.6,0) node[below left,font=\footnotesize]{reaction coordinate};
+\draw[->,thick,cInk] (0,0)--(0,4.9) node[above,font=\footnotesize]{energy};
+\draw[seg] (0.3,3.0)--(1.0,3.0);
+\hc{1.0}{1.9}{3.0}{3.7}\hc{1.9}{5.2}{3.7}{0.5}
+\draw[seg] (5.2,0.5)--(6.2,0.5);
+\node[font=\scriptsize,anchor=north] at (0.65,2.95){reactants};
+\node[font=\scriptsize,anchor=south] at (5.7,0.55){products};
+\node[font=\scriptsize,anchor=south,align=center] at (1.9,3.75){early TS,\\like the reactants};
+\draw[densely dotted,cGrey] (1.9,3.7)--(1.9,0);
+\node[font=\footnotesize,anchor=north,align=center] at (3.3,-0.45){(a) exothermic step:\\TS close to the reactants};
+\end{scope}
+% ---------- (b) endothermic: R 0.5, TS 3.9 at x=4.4 (late), P 3.2
+\begin{scope}[xshift=7.6cm]
+\draw[->,thick,cInk] (0,0)--(6.6,0) node[below left,font=\footnotesize]{reaction coordinate};
+\draw[->,thick,cInk] (0,0)--(0,4.9) node[above,font=\footnotesize]{energy};
+\draw[seg] (0.3,0.5)--(1.0,0.5);
+\hc{1.0}{4.3}{0.5}{3.9}\hc{4.3}{5.2}{3.9}{3.2}
+\draw[seg] (5.2,3.2)--(6.2,3.2);
+\node[font=\scriptsize,anchor=south] at (0.65,0.55){reactants};
+\node[font=\scriptsize,anchor=north,align=center] at (5.75,3.15){products\\(e.g.\ R$^+$)};
+\node[font=\scriptsize,anchor=south,align=center] at (4.3,3.95){late TS,\\like the products};
+\draw[densely dotted,cGrey] (4.3,3.9)--(4.3,0);
+\node[font=\footnotesize,anchor=north,align=center] at (3.3,-0.45){(b) endothermic step:\\TS close to the products};
+\end{scope}
+\end{tikzpicture}

@@ -1,19 +1,7 @@
-% fig:dfblk-colour: (a) colour wheel of complementary colours; (b) d-d transition in [Ti(H2O)6]3+
+% fig:dfblk-colour: d-d transition in [Ti(H2O)6]3+ (colour wheel now in Vol I fig:atom-colour-wheel)
 \begin{tikzpicture}
-% (a) colour wheel
-\begin{scope}
-\def\R{1.75}
-\foreach \a/\c/\n/\w/\tc in {90/red!85!black/red/620--750/white,30/orange/orange/595--620/cInk,-30/yellow!90!orange/yellow/570--595/cInk,-90/green!60!black/green/495--570/white,-150/blue!80!cyan/blue/450--495/white,150/violet!80!blue/violet/400--450/white}{
-  \fill[\c] (0,0) -- (\a-30:\R) arc[start angle=\a-30,end angle=\a+30,radius=\R] -- cycle;
-  \node[font=\footnotesize,text=\tc,align=center] at (\a:1.12) {\n\\[-1pt]\scriptsize \w};
-}
-\draw[white,line width=1pt] (0,0) circle[radius=\R];
-\draw[cInk,thin line] (0,0) circle[radius=\R];
-\node[font=\small] at (0,-2.5) {(a) colours opposite each other};
-\node[font=\small] at (0,-2.95) {are complementary (wavelengths in nm)};
-\end{scope}
 % (b) d-d transition
-\begin{scope}[xshift=5.2cm,yshift=-1.6cm]
+\begin{scope}
 \draw[thin line,-bookhead] (-0.3,0) -- (-0.3,3.9) node[midway,above,rotate=90,font=\footnotesize] {energy};
 % free ion
 \foreach \x in {0.1,0.45,0.8,1.15,1.5} \draw[line width=1pt] (\x,1.75) -- ++(0.28,0);
@@ -30,7 +18,7 @@
 \draw[photon] (2.3,3.75) -- (3.02,2.45);
 \node[font=\footnotesize,text=cAcc,align=center] at (1.9,4.3) {photon, about 500 nm\\(blue-green), absorbed};
 \node[font=\footnotesize,align=center] at (3.3,0.15) {in water:\\three lower,\\two upper};
-\node[font=\small] at (2.1,-0.9) {(b) Ti$^{3+}$ ($3d^1$): the jump absorbs};
+\node[font=\small] at (2.1,-0.9) {Ti$^{3+}$ ($3d^1$): the jump absorbs};
 \node[font=\small] at (2.1,-1.35) {blue-green; red and violet pass};
 \end{scope}
 \end{tikzpicture}

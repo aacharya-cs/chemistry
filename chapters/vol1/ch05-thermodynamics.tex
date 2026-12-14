@@ -2184,14 +2184,153 @@ the lattice and then hydrating the ions, so \(\Delta_\mathrm{sol}H = \Delta_\mat
 (Figure~\ref{fig:thermo-nacl-dissolution-cycle}). Small, highly charged
 ions attract water strongly and have very negative hydration enthalpies; when hydration wins clearly, the
 solution warms (anhydrous calcium chloride), and when the lattice wins, it cools (ammonium nitrate in a cold
-pack). The same contest decides the solubility trends of the group 1 and 2 salts (\chref{ch:sblock},
-Section~\ref{sec:sblk-contest}).
+pack). Which of the two terms wins for a given salt depends on the sizes of its ions, as the rest of this subsection shows.
 
 \begin{figure}[htbp]
 \centering
 \tikzfig{thermo_nacl_dissolution_cycle}
 \figcaption{fig:thermo-nacl-dissolution-cycle}{Dissolving sodium chloride as two steps, drawn to scale. Breaking up the lattice climbs $788$\,kJ\,mol$^{-1}$ (blue); hydrating the gaseous ions falls $784$\,kJ\,mol$^{-1}$ (red). Two large and nearly equal terms leave a tiny net $\Delta_\mathrm{sol}H = +4$\,kJ\,mol$^{-1}$ (orange), so a small change in either one can make dissolving warm or cool.}
 \end{figure}
+
+\subsubsection{Lattice against hydration: the size rules}\label{sec:thermo-size-rules}
+Lattice and hydration enthalpies are both electrostatic, and both grow as the ions get smaller; so going down a
+group both shrink, and the question is always which shrinks faster. The answer lies in \emph{how} each depends on
+the radii.
+\begin{itemize}[itemsep=1pt]
+\item The \textbf{lattice enthalpy}\index{lattice enthalpy!size dependence} depends on the distance between neighbouring ion centres,
+  \(\Delta_\mathrm{lattice}H \propto |z_+z_-|/(r_+ + r_-)\) (\chref{ch:bonding}, Section~\ref{sec:bond-lattice-enthalpy}).
+  In a \emph{sum} of radii the larger one dominates: if the anion is large, changing the cation hardly changes the
+  lattice enthalpy.
+\item The \textbf{hydration enthalpy}\index{hydration enthalpy!size dependence} is a sum of separate terms, one for each ion, and each grows roughly as
+  \(z^2/r\) (stated without proof: it is the energy of a charged sphere set into a polarisable medium). In a
+  \emph{sum of reciprocals} the smaller ion dominates, because its term is the big one.
+\end{itemize}
+Put the two together. When the ions are very different in size, the small one brings a large hydration enthalpy,
+while the large one holds the lattice enthalpy down: hydration wins and the salt tends to dissolve. When the ions
+are of similar size, the lattice gains as much as hydration does from making them smaller, and the salt is often
+insoluble.
+
+\begin{ideabox}{Matched sizes are insoluble, mismatched sizes soluble}
+Salts whose cation and anion are of similar size tend to be insoluble\index{solubility!size-match rule} (LiF, \(\mathrm{Mg(OH)_2}\),
+\(\mathrm{BaSO_4}\)); salts with a large mismatch tend to be soluble (CsF, LiI, \(\mathrm{Ba(OH)_2}\), \(\mathrm{MgSO_4}\)).
+Down a group, solubility therefore \emph{rises} for salts of a small anion (\(\mathrm{F^-}\), \(\mathrm{OH^-}\)) and
+\emph{falls} for salts of a large anion (\(\mathrm{SO_4^{2-}}\), \(\mathrm{CO_3^{2-}}\)).
+\end{ideabox}
+
+The rule is an empirical summary made plausible by the two dependences, not derived from them: the two enthalpies are
+large numbers whose small difference decides the result (Figure~\ref{fig:thermo-nacl-dissolution-cycle}), and the
+entropy of solution, which is not small for highly charged ions that order the water round them, also counts. It
+predicts trends reliably and close cases poorly.
+
+The same size argument decides whether a salt of a large, fragile anion survives heating. In a decomposition such as
+\(\mathrm{MCO_3(s) \to MO(s) + CO_2(g)}\), or \(\mathrm{M_2O_2(s) \to M_2O(s) + \tfrac12O_2(g)}\), a large anion is
+replaced by the small \(\mathrm{O^{2-}}\), so the ions come closer and the lattice enthalpy rises; that gain pays for
+breaking up the anion. With a small cation, \(r_+ + r_-\) is dominated by the anion, so shrinking the anion shrinks the
+distance a lot and the gain is large: \(\Delta_\mathrm{r}H\) for the decomposition is small and the salt breaks up easily.
+With a large cation the cation dominates the distance, the gain is small, and the large anion survives. Because every
+such decomposition releases a gas with much the same entropy gain, the temperature needed rises with
+\(\Delta_\mathrm{r}H\) (it is \(\Delta_\mathrm{r}H/\Delta_\mathrm{r}S\), Section~\ref{sec:thermo-temperature-dependence-crossover}):
+magnesium carbonate gives off \(\mathrm{CO_2}\) at 1 bar near \(575\ \mathrm{K}\), barium carbonate only near \(1560\ \mathrm{K}\).
+
+\begin{ideabox}{Large cations stabilise large anions}
+A large, easily decomposed anion (peroxide, superoxide, carbonate, hydrogencarbonate, nitrate) survives best in a
+lattice with a large cation.\index{thermal stability!of salts of large anions} With a small cation, conversion to a smaller anion (usually \(\mathrm{O^{2-}}\)) gains so
+much lattice enthalpy that the compound decomposes; the small cation also polarises the large anion (Fajans' rules,
+\chref{ch:bonding}, Section~\ref{sec:bond-covalent-character-ionic}) and weakens its internal bonds. So lithium burns in
+air to the oxide, sodium to the peroxide and potassium to the superoxide, and carbonates grow more stable down group~2.
+\end{ideabox}
+
+\begin{misconception}
+``A carbonate that is more stable to heat must have a stronger lattice.'' Barium carbonate has a \emph{weaker} lattice
+than magnesium carbonate (larger cation). What matters is the \emph{change} in lattice enthalpy from carbonate to oxide,
+which is large for magnesium and small for barium, so barium carbonate has less to gain by decomposing. Stability is
+always a difference between two sides.
+\end{misconception}
+
+\begin{exbox}{Applying the size rules}\label{ex:thermo-size-rules}
+\textbf{Question.} Which is more soluble in water: (a) LiF or LiI; (b) \(\mathrm{Mg(OH)_2}\) or \(\mathrm{Ba(OH)_2}\)?
+(c) Which decomposes at the lower temperature, \(\mathrm{Li_2CO_3}\) or \(\mathrm{K_2CO_3}\)?
+
+\textbf{What we know.} Sizes: \(\mathrm{Li^+}\) and \(\mathrm{Mg^{2+}}\) are small, \(\mathrm{K^+}\) and \(\mathrm{Ba^{2+}}\)
+large; \(\mathrm{F^-}\) and \(\mathrm{OH^-}\) are small anions, \(\mathrm{I^-}\) and \(\mathrm{CO_3^{2-}}\) large ones
+(\chref{ch:periodic}, Section~\ref{sec:periodic-ionic-radii}).
+
+\textbf{Plan.} Solubility: matched sizes insoluble, mismatched soluble. Stability: a large anion is held best by a large cation.
+
+\textbf{Solve.} (a) LiF pairs two small ions, a strong lattice that hydration cannot beat; in LiI the large iodide keeps
+the lattice weak while \(\mathrm{Li^+}\) is strongly hydrated: LiI is far more soluble. (b) Hydroxide is small: matched
+with \(\mathrm{Mg^{2+}}\), mismatched with \(\mathrm{Ba^{2+}}\): \(\mathrm{Ba(OH)_2}\) is more soluble. (c) Replacing
+carbonate by oxide gains much more lattice enthalpy with the small \(\mathrm{Li^+}\): \(\mathrm{Li_2CO_3}\) decomposes
+at the lower temperature.
+
+\textbf{Check.} All three agree with experiment: LiF dissolves only to about \(0.13\ \mathrm{g}\) per \(100\ \mathrm{g}\) of
+water, LiI very freely; \(\mathrm{Mg(OH)_2}\) is the sparingly soluble milk of magnesia; and lithium carbonate is the
+only alkali-metal carbonate that gives off \(\mathrm{CO_2}\) on ordinary heating.
+\end{exbox}
+
+These rules organise the solubilities and thermal stabilities of the group 1 and 2 compounds in \chref{ch:sblock}
+(Sections~\ref{sec:sblk-contest} and~\ref{sec:sblk-air}).
+
+\subsubsection{Homolysis, heterolysis and proton affinity}\label{sec:thermo-heterolysis}
+A bond enthalpy (\chref{ch:bonding}) describes one particular way of breaking a bond: \textbf{homolysis}\index{homolysis}, in which
+each atom takes one electron of the shared pair and two neutral atoms (or radicals) result,
+\(\mathrm{H{-}Cl(g) \to H(g) + Cl(g)}\). A bond can also break by \textbf{heterolysis}\index{heterolysis}, in which one atom
+takes both electrons and a pair of ions results, \(\mathrm{H{-}Cl(g) \to H^+(g) + Cl^-(g)}\). Hess's law prices the
+second route from the first with the ionisation and electron-gain enthalpies of the previous subsubsections.
+
+\begin{exbox}{Breaking H--Cl into atoms or into ions}\label{ex:thermo-heterolysis-hcl}
+\textbf{Question.} Find \(\Delta H\) for the homolysis and for the heterolysis of HCl in the gas phase, and explain why
+HCl, which never splits into ions as a gas, ionises completely in water.
+
+\textbf{What we know.} H--Cl bond enthalpy \(431\) (Table~\ref{tab:bond-lengths-enthalpies}); \(\Delta_\mathrm{i}H(\mathrm{H}) = 1312\)
+(\chref{ch:atom}); \(\Delta_\mathrm{eg}H(\mathrm{Cl}) = -349\); hydration enthalpies \(\mathrm{H^+}\) \(-1091\),
+\(\mathrm{Cl^-}\) \(-381\ \mathrm{kJ\,mol^{-1}}\) (standard tables).
+
+\textbf{Plan.} Homolysis is the bond enthalpy. For heterolysis go round a cycle: break the bond homolytically, then move
+one electron from the hydrogen atom to the chlorine atom. For water, add the hydration of both ions.
+
+\textbf{Solve.} Homolysis: \(+431\ \mathrm{kJ\,mol^{-1}}\). Heterolysis in the gas phase:
+\[
+\Delta H = \underbrace{431}_{\text{break H--Cl}} + \underbrace{1312}_{\mathrm{H \to H^+}} + \underbrace{(-349)}_{\mathrm{Cl \to Cl^-}}
+= +1394\ \mathrm{kJ\,mol^{-1}},
+\]
+more than three times as much: the extra is the work of pulling a positive ion away from a negative one. In water,
+hydration releases \(1091 + 381 = 1472\ \mathrm{kJ\,mol^{-1}}\), so
+\(\mathrm{HCl(g) \to H^+(aq) + Cl^-(aq)}\) has \(\Delta H \approx 1394 - 1472 = -78\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{Check.} The measured enthalpy of solution of HCl gas in much water is \(-75\ \mathrm{kJ\,mol^{-1}}\). Heterolysis
+needs a polar solvent to pay for the ions; in the gas phase, and in non-polar solvents, bonds break homolytically.
+\end{exbox}
+
+The gas-phase heterolysis enthalpy of H--A measures how strongly A holds a proton with no solvent present. The same
+idea, read from the side of a base, is the \textbf{proton affinity}\index{proton affinity}: the enthalpy released when a gaseous base
+captures a gaseous proton,
+\[
+\mathrm{B(g) + H^+(g) \to BH^+(g)}, \qquad \text{proton affinity} = -\Delta_\mathrm{r}H .
+\]
+The larger the proton affinity, the stronger the base in the gas phase\index{basicity!gas phase}. Ammonia (\(854\ \mathrm{kJ\,mol^{-1}}\)) far
+exceeds water (\(691\)): nitrogen, less electronegative than oxygen, holds its lone pair less tightly and shares it
+more readily. Subtracting the two gives the gas-phase proton transfer
+\[
+\mathrm{H_3O^+(g) + NH_3(g) \to H_2O(g) + NH_4^+(g)}, \qquad \Delta_\mathrm{r}H = 691 - 854 = -163\ \mathrm{kJ\,mol^{-1}},
+\]
+and the same order holds in water. By contrast, proton transfer from HCl to ammonia in the gas phase,
+\[
+\mathrm{HCl(g) + NH_3(g) \to NH_4^+(g) + Cl^-(g)}, \qquad \Delta_\mathrm{r}H = 1394 - 854 = +540\ \mathrm{kJ\,mol^{-1}},
+\]
+is strongly uphill: free ions do not form in the gas, and the white smoke of ammonium chloride forms
+only because the lattice enthalpy of the solid (over \(700\ \mathrm{kJ\,mol^{-1}}\)) repays the cost.
+
+\begin{misconception}
+``The H--Cl bond enthalpy, \(431\ \mathrm{kJ\,mol^{-1}}\), is the energy needed to turn HCl into ions.'' A bond enthalpy
+always refers to homolysis, into neutral atoms. Splitting the same bond into ions in the gas phase costs
+\(1394\ \mathrm{kJ\,mol^{-1}}\), and the value in water depends on hydration as much as on the bond. Write the products
+before using the number.
+\end{misconception}
+
+Proton affinities separate the intrinsic, solvent-free strength of a base from what water adds to it. Volume~II uses
+both ideas: heterolysis and curly arrows in \chref{ch:electronic} (Section~\ref{sec:elec-bonds-break-homolysis}), and the
+gas-phase and aqueous orders of amine basicity in \chref{ch:amines} (Section~\ref{sec:amine-basicity}).
 
 \subsubsection{Neutralisation}\label{sec:thermo-family-neutralisation}
 \textbf{Neutralisation}\index{enthalpy!of neutralisation}\index{enthalpy of neutralisation} \(\Delta_\mathrm{neut}H\): one mole of water formed from an acid and a base in dilute
@@ -2281,6 +2420,10 @@ and \(T_2\), unless the phase change is added as a step of its own.
   \(862\) formed, \(\Delta_\mathrm{r}H \approx -184\ \mathrm{kJ\,mol^{-1}}\).)
 \item Why is the enthalpy of neutralisation the same for HCl with NaOH as for \(\mathrm{HNO_3}\) with KOH? (Both
   are the single reaction \(\mathrm{H^+(aq) + OH^-(aq) \to H_2O(l)}\); the other ions are spectators.)
+\item Why is CsF very soluble but LiF not? (In LiF the two small ions give a lattice enthalpy that hydration cannot beat;
+  in CsF the large cation keeps the lattice weak while the small fluoride is strongly hydrated.)
+\item Why does HCl ionise in water but not in the gas phase? (Gas-phase heterolysis costs \(431 + 1312 - 349 = 1394\
+  \mathrm{kJ\,mol^{-1}}\); only the hydration of the ions repays it.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -3133,8 +3276,8 @@ synthesis of proteins by coupling it to the strongly downhill hydrolysis of ATP,
 \(\Delta G < 0\): life pays for uphill reactions with downhill ones. Industry uses the same idea of coupling: iron
 oxide is not reduced on its own, but coupled to the oxidation of carbon to carbon monoxide in a blast furnace the
 combined \(\Delta G^\circ\) becomes negative above a threshold temperature, because forming CO gas has a large
-positive \(\Delta S\) (this coupling, plotted as an Ellingham diagram, is the subject of \chref{ch:metallurgy},
-Section~\ref{sec:metal-part-thermo}). And an instant cold pack, in which ammonium nitrate dissolves when the inner pouch is burst,
+positive \(\Delta S\) (Section~\ref{sec:thermo-ellingham} works this coupling out and plots it as an Ellingham
+diagram). And an instant cold pack, in which ammonium nitrate dissolves when the inner pouch is burst,
 is an endothermic change (\(\Delta H > 0\)) made spontaneous by its entropy gain (\(\Delta S > 0\)).
 \end{remarkbox}
 
@@ -3219,6 +3362,153 @@ that works (Section~\ref{sec:eqm-part-le-chatelier-s}).
 \(1.1\ \mathrm{K}\), and subtracting \(T\Delta S\) in joules from \(\Delta H\) in kilojoules gives nonsense. Convert
 one of them first, every time.
 \end{misconception}
+
+The crossover temperature of a single reaction has a powerful extension. Two reactions can be added so that one
+drives the other, and plotting \(\Delta_\mathrm{r}G^\circ\) against \(T\) for both shows at a glance above which temperature
+the pair succeeds.
+
+\subsection{Coupled reactions and the Ellingham diagram}\label{sec:thermo-ellingham}
+
+A reaction with \(\Delta_\mathrm{r}G > 0\) cannot go by itself. It can be made to go by \textbf{coupling}\index{coupled reaction} it to a
+second reaction with a large negative \(\Delta_\mathrm{r}G\), so that a product of the first is consumed by the second
+and cancels when the equations are added. Because \(G\) is a state function, the Gibbs energies of added equations
+add, exactly as Hess's law adds enthalpies; the coupled pair is spontaneous if the \emph{sum} is negative. The classic
+case is freeing a metal from its oxide. Heating an oxide until it gives off oxygen,
+\(\mathrm{2M_\mathit{x}O(s) \to 2\mathit{x}M(s) + O_2(g)}\), has \(\Delta_\mathrm{r}G^\circ \gg 0\) for almost every metal at any
+temperature a furnace can reach; but if the oxygen is taken up by carbon as it forms, the pair can go.
+
+\begin{derivbox}{The Gibbs energy of a coupled reduction}
+Write both oxide-forming reactions per mole of \(\mathrm{O_2}\), so that the oxygen cancels when they are combined:
+\begin{align*}
+&\text{(1)}\quad \mathrm{2\mathit{x}M + O_2 \to 2M_\mathit{x}O} && \Delta_\mathrm{r}G^\circ_1 \text{ (the metal's oxide)}\\
+&\text{(2)}\quad \mathrm{2C + O_2 \to 2CO} && \Delta_\mathrm{r}G^\circ_2 \text{ (the reducing agent's oxide)}
+\end{align*}
+\emph{Step 1.} Reverse (1), changing the sign of its Gibbs energy: \(\mathrm{2M_\mathit{x}O \to 2\mathit{x}M + O_2}\), \(-\Delta_\mathrm{r}G^\circ_1\).
+
+\emph{Step 2.} Add (2); the \(\mathrm{O_2}\) cancels:
+\(\mathrm{2M_\mathit{x}O + 2C \to 2\mathit{x}M + 2CO}\), \(\Delta_\mathrm{r}G^\circ = \Delta_\mathrm{r}G^\circ_2 - \Delta_\mathrm{r}G^\circ_1\).
+
+\emph{Step 3.} The reduction is spontaneous when \(\Delta_\mathrm{r}G^\circ_2 < \Delta_\mathrm{r}G^\circ_1\). The argument holds for any
+reducing agent (CO, \(\mathrm{H_2}\), another metal) in place of carbon.
+\end{derivbox}
+
+\begin{keybox}{Condition for reducing an oxide}
+With every oxide-forming reaction written per mole of \(\mathrm{O_2}\), an element R reduces the oxide of M at
+temperature \(T\) when
+\[
+\Delta_\mathrm{r}G^\circ(\mathrm{R} \to \text{its oxide}) < \Delta_\mathrm{r}G^\circ(\mathrm{M} \to \text{its oxide}),\qquad
+\Delta_\mathrm{r}G^\circ(\text{reduction}) = \Delta_\mathrm{r}G^\circ_\mathrm{R} - \Delta_\mathrm{r}G^\circ_\mathrm{M}.
+\]
+\end{keybox}
+
+\inwords{Oxygen goes to whichever partner holds it more tightly, measured per mole of oxygen at the temperature of the
+furnace.}
+
+Fixing one mole of \(\mathrm{O_2}\) is what makes the comparison fair: subtracting two values then describes exactly the
+transfer of one mole of \(\mathrm{O_2}\) from one element to the other, with no oxygen left over.
+
+How does each \(\Delta_\mathrm{r}G^\circ\) change with temperature? If \(\Delta_\mathrm{r}H^\circ\) and \(\Delta_\mathrm{r}S^\circ\) change little
+(Section~\ref{sec:thermo-kirchhoff}), \(\Delta_\mathrm{r}G^\circ = \Delta_\mathrm{r}H^\circ - T\Delta_\mathrm{r}S^\circ\) is a straight line,
+as in Figure~\ref{fig:thermo-gibbs-energy-versus}. Plotting such lines for many oxides on one graph gives an
+\textbf{Ellingham diagram}\index{Ellingham diagram} (Harold Ellingham, 1944).
+
+\begin{keybox}{An Ellingham line}
+\[
+\Delta_\mathrm{r}G^\circ(T) \approx \Delta_\mathrm{r}H^\circ - T\,\Delta_\mathrm{r}S^\circ ,\qquad
+\text{intercept at } T=0 = \Delta_\mathrm{r}H^\circ,\quad \text{slope} = -\Delta_\mathrm{r}S^\circ .
+\]
+\end{keybox}
+
+The slope can be predicted without a table by counting moles of gas, because a gas has far more entropy than a solid
+(Section~\ref{sec:thermo-entropy-measure-dispersal}):\index{entropy!Ellingham line slope}
+\begin{itemize}[itemsep=2pt]
+\item \textbf{Metal to oxide}, \(\mathrm{2Zn(s) + O_2(g) \to 2ZnO(s)}\): one mole of gas consumed, only solids made.
+  \(\Delta_\mathrm{r}S^\circ\) is roughly minus the entropy of a mole of oxygen (\(-201\ \mathrm{J\,K^{-1}}\) for zinc,
+  \(-138\) for iron(II) oxide, \(-209\) for alumina), so every metal--oxide line \emph{climbs}, and the lines are nearly parallel.
+\item \textbf{Carbon to carbon dioxide}, \(\mathrm{C(s) + O_2(g) \to CO_2(g)}\): one mole of gas in, one out;
+  \(\Delta_\mathrm{r}S^\circ = +3\ \mathrm{J\,K^{-1}}\) and the line is almost \emph{flat}.
+\item \textbf{Carbon to carbon monoxide}, \(\mathrm{2C(s) + O_2(g) \to 2CO(g)}\): one mole of gas becomes two;
+  \(\Delta_\mathrm{r}S^\circ = +179\ \mathrm{J\,K^{-1}}\) and the line \emph{falls}.
+\item \textbf{Carbon monoxide to carbon dioxide}, \(\mathrm{2CO(g) + O_2(g) \to 2CO_2(g)}\): three moles of gas become two;
+  \(\Delta_\mathrm{r}S^\circ = -173\ \mathrm{J\,K^{-1}}\) and the line climbs like a metal's.
+\item \textbf{Changes of phase.}\index{Ellingham diagram!changes of phase} Above the boiling point of the metal the reaction consumes metal vapour as
+  well as oxygen, so \(\Delta_\mathrm{r}S\) becomes more negative by the entropy of vaporisation of the metal
+  (\(\Delta_\mathrm{vap}H/T_\mathrm{b}\), Section~\ref{sec:thermo-entropy-qrev}) and the line bends upwards: zinc
+  (\(T_\mathrm{b} = 1180\ \mathrm{K}\), \(\Delta_\mathrm{vap}H = 115.3\ \mathrm{kJ\,mol^{-1}}\)) loses
+  \(2 \times 97.7 = 195\ \mathrm{J\,K^{-1}}\) more, and its slope roughly doubles. Melting bends the line too, much less.
+\end{itemize}
+
+\begin{tablebox}{Data for the Ellingham lines of Figure~\ref{fig:thermo-ellingham} (per mole of \texorpdfstring{$\mathrm{O_2}$}{O2}, 298 K values)}
+\centering\small
+\begin{tabular}{@{}lrrl@{}}\toprule
+Reaction & \(\Delta_\mathrm{r}H^\circ/\mathrm{kJ}\) & \(\Delta_\mathrm{r}S^\circ/\mathrm{J\,K^{-1}}\) & Change in moles of gas\\\midrule
+\(\mathrm{4Ag + O_2 \to 2Ag_2O}\) & \(-62.2\) & \(-132.9\) & \(-1\) \\
+\(\mathrm{2Fe + O_2 \to 2FeO}\) & \(-544.0\) & \(-138.2\) & \(-1\) \\
+\(\mathrm{2Zn + O_2 \to 2ZnO}\) & \(-701.0\) & \(-201.1\) & \(-1\) (\(-3\) above \(1180\ \mathrm{K}\)) \\
+\(\mathrm{\tfrac43Al + O_2 \to \tfrac23Al_2O_3}\) & \(-1117.1\) & \(-208.9\) & \(-1\) \\
+\(\mathrm{2CO + O_2 \to 2CO_2}\) & \(-566.0\) & \(-173.1\) & \(-1\) \\
+\(\mathrm{C + O_2 \to CO_2}\) & \(-393.5\) & \(+2.9\) & \(0\) \\
+\(\mathrm{2C + O_2 \to 2CO}\) & \(-221.0\) & \(+178.9\) & \(+1\) \\
+\bottomrule
+\end{tabular}
+\label{tab:thermo-ellingham-data}
+\end{tablebox}
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{thermo_ellingham}
+\figcaption{fig:thermo-ellingham}{An Ellingham diagram drawn from Table~\ref{tab:thermo-ellingham-data}. Lines of reactions that consume gas climb; \(\mathrm{C \to CO_2}\) is flat; \(\mathrm{2C \to 2CO}\) (bold) falls, so it passes below the iron(II) oxide line at about \(1020\ \mathrm{K}\), the zinc oxide line at about \(1235\ \mathrm{K}\) (after the bend at the boiling point of zinc) and the alumina line only at about \(2310\ \mathrm{K}\) (dots). The silver oxide line crosses zero at \(468\ \mathrm{K}\): above that, the oxide decomposes on its own.}
+\end{figure}
+
+Put the lines on one graph (Figure~\ref{fig:thermo-ellingham}) and the condition in the keybox becomes geometry:
+\begin{methodbox}{Reading an Ellingham diagram}
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+\item Fix the temperature and look along the vertical line there.\index{Ellingham diagram!reading}
+\item An element whose line is \emph{lower} reduces the oxide of an element whose line is \emph{higher}; the vertical gap is
+  \(\Delta_\mathrm{r}G^\circ\) of the reduction per mole of \(\mathrm{O_2}\) transferred.
+\item Where two lines cross, the reduction changes from non-spontaneous to spontaneous. The crossing temperature is the
+  crossover temperature of the coupled reaction: \(T = \Delta_\mathrm{r}H^\circ/\Delta_\mathrm{r}S^\circ\) with
+  \(\Delta_\mathrm{r}H^\circ = \Delta_\mathrm{r}H^\circ_\mathrm{R} - \Delta_\mathrm{r}H^\circ_\mathrm{M}\) and likewise for \(\Delta_\mathrm{r}S^\circ\).
+\item A line above \(\Delta_\mathrm{r}G^\circ = 0\) means the oxide decomposes on heating, with no reducing agent at all.
+\end{enumerate}
+\end{methodbox}
+
+\begin{exbox}{Above what temperature does carbon reduce iron(II) oxide?}\label{ex:thermo-ellingham-feo}
+\textbf{Question.} Using Table~\ref{tab:thermo-ellingham-data}, find the temperature above which
+\(\mathrm{2FeO(s) + 2C(s) \to 2Fe(s) + 2CO(g)}\) is spontaneous under standard conditions, and \(\Delta_\mathrm{r}G^\circ\) at
+\(1200\ \mathrm{K}\). Why is carbon useless for alumina?
+
+\textbf{What we know.} Per mole of \(\mathrm{O_2}\): FeO line \(-544.0\ \mathrm{kJ}\), \(-138.2\ \mathrm{J\,K^{-1}}\); CO line
+\(-221.0\ \mathrm{kJ}\), \(+178.9\ \mathrm{J\,K^{-1}}\).
+
+\textbf{Plan.} The coupled reaction is (CO line) minus (FeO line); its crossover is \(\Delta_\mathrm{r}H^\circ/\Delta_\mathrm{r}S^\circ\).
+
+\textbf{Solve.} \(\Delta_\mathrm{r}H^\circ = -221.0 - (-544.0) = +323.0\ \mathrm{kJ}\);
+\(\Delta_\mathrm{r}S^\circ = 178.9 - (-138.2) = +317.1\ \mathrm{J\,K^{-1}}\). Both positive (row 4 of the four cases), so the
+reduction goes above
+\[
+T = \frac{323\,000\ \mathrm{J}}{317.1\ \mathrm{J\,K^{-1}}} = 1019\ \mathrm{K}.
+\]
+At \(1200\ \mathrm{K}\): \(\Delta_\mathrm{r}G^\circ = 323.0 - 1200(0.3171) = -57.5\ \mathrm{kJ}\) per mole of \(\mathrm{O_2}\). For alumina,
+\(\Delta_\mathrm{r}H^\circ = -221.0 + 1117.1 = 896.1\ \mathrm{kJ}\) and \(\Delta_\mathrm{r}S^\circ = 387.8\ \mathrm{J\,K^{-1}}\), so
+\(T = 2311\ \mathrm{K}\), far too hot for any practical furnace.
+
+\textbf{Check.} The crossing in Figure~\ref{fig:thermo-ellingham} is at \(1020\ \mathrm{K}\), and the CO line lies
+\(57\ \mathrm{kJ}\) below the FeO line at \(1200\ \mathrm{K}\). The reduction is possible only because the CO line falls:
+making gas gives the coupled reaction a large positive \(\Delta_\mathrm{r}S^\circ\). This is why aluminium is made by electrolysis.
+\end{exbox}
+
+\begin{misconception}
+``The oxide with the more negative \(\Delta_\mathrm{f}H^\circ\) is always the harder to reduce.'' Two things are wrong.
+Lines must be compared per mole of \(\mathrm{O_2}\), not per mole of oxide (\(\mathrm{Al_2O_3}\) per formula unit holds
+\(\tfrac32\) moles of \(\mathrm{O_2}\)); and they must be compared at the working temperature, as \(\Delta_\mathrm{r}G^\circ\), not
+\(\Delta_\mathrm{r}H^\circ\): the falling CO line overtakes oxides that beat it at room temperature.
+\end{misconception}
+
+The diagram is a statement about equilibrium, not rate, and it assumes every substance in its standard state; a
+reduction near a crossing can be pushed by removing a gaseous product. \chref{ch:metallurgy}
+(Section~\ref{sec:metal-ellingham-reading}) reads the diagram metal by metal: the blast furnace, zinc, and why some
+metals need electrolysis.
 
 Like enthalpy, Gibbs energy can be tabulated once per compound, and the next subsection shows how.
 
@@ -3393,6 +3683,9 @@ mechanisms are the business of chemical kinetics (\chref{ch:kinetics}).
 \item What is \(K\) for a reaction with \(\Delta_\mathrm{r}G^\circ = 0\)? (\(K = e^0 = 1\).)
 \item Why is \(\Delta_\mathrm{f}G^\circ\) of diamond positive, although diamonds last for ever? (Diamond lies above
   graphite in Gibbs energy, so the change to graphite is spontaneous; it is immeasurably slow.)
+\item Why does the Ellingham line for \(\mathrm{2C + O_2 \to 2CO}\) fall with temperature while metal--oxide lines climb?
+  (It makes one extra mole of gas, so \(\Delta_\mathrm{r}S^\circ > 0\) and the slope \(-\Delta_\mathrm{r}S^\circ\) is negative; a metal
+  consumes gaseous \(\mathrm{O_2}\), so its \(\Delta_\mathrm{r}S^\circ < 0\).)
 \end{enumerate}
 \end{remarkbox}
 
@@ -3430,6 +3723,8 @@ are tabulated and \(\Delta_\mathrm{r}S^\circ = \sum\nu S^\circ(\mathrm{products}
 \item \textbf{Gibbs energy:} \(G = H - TS\); at constant \(T\) and \(p\), \(\Delta G = \Delta H - T\Delta S =
 -T\Delta S_\mathrm{univ}\), negative for a spontaneous change. The signs of \(\Delta H\) and \(\Delta S\) give four cases;
 the mixed ones switch at \(T_\mathrm{c} = \Delta H/\Delta S\). \(-\Delta G\) is the maximum non-expansion work.
+Gibbs energies of coupled reactions add; on an Ellingham diagram (\(\Delta_\mathrm{r}G^\circ\) per mole of \(\mathrm{O_2}\) against \(T\),
+intercept \(\Delta_\mathrm{r}H^\circ\), slope \(-\Delta_\mathrm{r}S^\circ\)) a lower line reduces the oxide of a higher one.
 \item \textbf{Equilibrium:} \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q\), and at equilibrium
 \(\Delta_\mathrm{r}G^\circ = -RT\ln K\): negative \(\Delta_\mathrm{r}G^\circ\) means \(K > 1\). Thermodynamics says
 whether and how far, never how fast.

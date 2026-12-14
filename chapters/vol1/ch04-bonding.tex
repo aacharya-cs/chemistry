@@ -80,6 +80,9 @@ polarity in \chref{ch:orgfound}, resonance in \chref{ch:electronic}, and the pol
   construct molecular-orbital configurations for homonuclear diatomics of the second period, and compute bond
   order and magnetic behaviour (paramagnetic or diamagnetic) from them;
 \item
+  describe heteronuclear orbitals and the frontier orbitals (HOMO, LUMO), the mixing of filled and empty orbitals,
+  and the orbital basis of three-centre bonds and of Hückel's rule;
+\item
   describe van der Waals forces, including London (dispersion) forces, and explain intermolecular and
   intramolecular hydrogen bonding and the physical anomalies it produces.
 \end{enumerate}
@@ -1343,7 +1346,72 @@ not a contradiction of it: it explains where the model's predictions start to fa
 
 \end{misconception}
 
-Fajans' rules are qualitative. They rank compounds that differ in one factor but cannot weigh two factors
+\subsubsection{Hard and soft acids and bases}\label{sec:bond-hsab}
+
+Fajans' rules look at one cation and one anion. In 1963 Ralph Pearson generalised the same idea to any pair of
+electron-pair acceptor (a \textbf{Lewis acid}, such as a metal ion or \(\mathrm{BF_3}\)) and electron-pair donor (a
+\textbf{Lewis base}, such as an anion, \(\mathrm{NH_3}\) or CO; Section~\ref{sec:bond-coordinate-dative-covalent} and
+\chref{ch:equilibrium}). He sorted both by polarisability.
+\begin{itemize}
+\tightlist
+\item \textbf{Hard}\index{hard and soft acids and bases} acids and bases are small, often highly charged, hold their
+  electrons tightly and are hardly polarisable: acids \(\mathrm{H^+}\), \(\mathrm{Li^+}\), \(\mathrm{Na^+}\),
+  \(\mathrm{Mg^{2+}}\), \(\mathrm{Ca^{2+}}\), \(\mathrm{Al^{3+}}\), \(\mathrm{Fe^{3+}}\); bases \(\mathrm{F^-}\),
+  \(\mathrm{O^{2-}}\), \(\mathrm{OH^-}\), \(\mathrm{H_2O}\), \(\mathrm{NH_3}\).
+\item \textbf{Soft} acids and bases are large, of low charge, and easily polarised: acids \(\mathrm{Cu^+}\),
+  \(\mathrm{Ag^+}\), \(\mathrm{Au^+}\), \(\mathrm{Hg^{2+}}\), \(\mathrm{Cd^{2+}}\), \(\mathrm{Pt^{2+}}\) and metal atoms in
+  the zero oxidation state; bases \(\mathrm{I^-}\), \(\mathrm{S^{2-}}\), thiols \(\mathrm{RSH}\), \(\mathrm{CN^-}\), CO.
+\item \textbf{Borderline} cases lie between: \(\mathrm{Fe^{2+}}\), \(\mathrm{Cu^{2+}}\), \(\mathrm{Zn^{2+}}\),
+  \(\mathrm{Pb^{2+}}\); \(\mathrm{Br^-}\).
+\end{itemize}
+The soft metal ions are, by and large, the ones with a filled or nearly filled \(d\) shell that Fajans' last rule
+singled out as unusually polarising.
+
+\begin{keybox}{The HSAB principle}
+Hard acids bind preferentially to hard bases, and soft acids to soft bases.
+\end{keybox}
+
+The reason lies in two kinds of bond. Two hard partners are small and approach closely, so their Coulomb attraction
+is large: the bond is essentially \emph{ionic}, the lattice-enthalpy picture of this part. Two soft partners are
+both easily distorted, so electron density readily piles up between them: the bond is largely \emph{covalent}, the
+far end of Fajans' polarisation. A hard--soft pair gets neither benefit in full: the soft partner is too large for a
+strong Coulomb attraction, and the hard partner holds its electrons too tightly to share them well.
+
+\inwords{Small and tight goes with small and tight (an ionic bond); large and squashy goes with large and squashy (a
+covalent bond). Mismatched pairs bond less well.}
+
+\begin{exbox}{Using the HSAB principle}\label{ex:bond-hsab}
+Explain: (a) silver iodide is far less soluble in water than silver fluoride; (b) aluminium occurs in nature as
+oxides and silicates, mercury as its sulphide; (c) carbon monoxide binds to iron in haemoglobin and to nickel atoms
+in \(\mathrm{[Ni(CO)_4]}\), but forms no complexes with \(\mathrm{Mg^{2+}}\) or \(\mathrm{Al^{3+}}\).
+
+\textbf{What to look for.} Classify each acid and base as hard or soft, then match.
+
+\textbf{Reasoning.} (a) \(\mathrm{Ag^+}\) is soft. \(\mathrm{I^-}\) is a soft partner, so Ag--I is strongly covalent
+and the solid is hard for water to break up; \(\mathrm{F^-}\) is hard, the Ag--F bond is ionic, and water's ion--dipole
+attractions dissolve it. (b) \(\mathrm{Al^{3+}}\) is hard and pairs with the hard oxide ion; \(\mathrm{Hg^{2+}}\) is
+soft and pairs with the soft sulphide ion (cinnabar, HgS). (c) CO is a soft base, matched to soft, electron-rich
+metal centres (nickel atoms, and the borderline \(\mathrm{Fe^{2+}}\) of haem), not to the hard \(\mathrm{Mg^{2+}}\) and \(\mathrm{Al^{3+}}\).
+
+\textbf{Answer.} In each case the observed pair is soft--soft or hard--hard.
+
+\textbf{Check.} The same rule sorts the ores of the metals: the hard ions of Na, Mg, Ca and Al occur as oxides,
+carbonates, silicates and halides, while the soft or borderline ions of Cu, Ag, Zn, Cd, Hg and Pb occur mostly as
+sulphides (copper pyrites, argentite, zinc blende, greenockite, cinnabar, galena).
+\end{exbox}
+
+\begin{misconception}
+``Hard means strong and soft means weak.'' Hardness describes polarisability, not strength. A soft acid can bind a
+soft base extremely strongly: \(\mathrm{Hg^{2+}}\) and \(\mathrm{Cd^{2+}}\) bind to the sulphur of thiol groups in
+proteins so firmly that the body cannot remove them, which is why these metals are so toxic.
+\end{misconception}
+
+Volume~III uses the principle for the stability of complexes (\chref{ch:coordination},
+Section~\ref{sec:coord-stability-factors}), for oxide and sulphide ores (\chref{ch:metallurgy},
+Section~\ref{sec:metal-occurrence}) and for the toxicity of heavy metals (\chref{ch:environment},
+Section~\ref{sec:envir-heavy-metals}).
+
+Fajans' rules and the HSAB principle are qualitative. They rank compounds that differ in one factor but cannot weigh two factors
 against each other (is \(\mathrm{MgI_2}\) more or less covalent than \(\mathrm{AlF_3}\)?), and they give no numbers.
 They also stop short of the other end of the continuum: once the sharing of electrons is the main thing, as in
 \(\mathrm{Al_2Cl_6}\) or HF, the ionic picture is no longer the right starting point at all, and we need a model
@@ -1362,6 +1430,8 @@ built on shared pairs from the beginning. That is the subject of the next part.
 \item Why is \(\mathrm{AlCl_3}\) more covalent than NaCl, although both are metal chlorides? (\(\mathrm{Al^{3+}}\) is
   small and triply charged, so it polarises the chloride cloud strongly, putting electron density between the
   nuclei; \(\mathrm{Na^+}\) is larger and singly charged.)
+\item Why does mercury occur as HgS but aluminium as \(\mathrm{Al_2O_3}\)? (HSAB: soft \(\mathrm{Hg^{2+}}\) pairs
+  with soft sulphide, hard \(\mathrm{Al^{3+}}\) with hard oxide.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -2003,11 +2073,54 @@ single-bond framework that holds them there (rule 2), and the number of electron
 the parts that Lewis notation cannot draw correctly, the delocalised \(\pi\) electrons and lone pairs, are
 allowed to differ.
 
-Not all valid forms contribute equally. A canonical form contributes \emph{more} to the hybrid when it has more
-covalent bonds, a complete octet on every atom, the least separation of formal charge, and any negative charge on
-the more electronegative atom: exactly the formal-charge criteria of Section~\ref{sec:bond-formal-charge}. When
-two or more forms are \textbf{equivalent}, as in ozone and carbonate, they contribute equally, and the
-delocalisation and its stabilising effect are at their greatest.
+Not all valid forms contribute equally. The more stable a canonical form would be on its own, the more closely
+the hybrid resembles it. The criteria are those of formal charge (Section~\ref{sec:bond-formal-charge}), applied in a
+fixed order.
+
+\begin{methodbox}{Ranking resonance contributors}
+Compare the canonical forms one criterion at a time, in this order, and stop at the first that separates them.
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item \textbf{More covalent bonds}\index{resonance structure!ranking} is better.
+\item \textbf{A complete octet on every second-period atom} is better. This outranks criterion 4.
+\item \textbf{Less separation of charge} is better: fewer formal charges, and opposite charges closer together; a
+  neutral form beats a charge-separated one, and like charges on neighbouring atoms make a form very poor.
+\item \textbf{Negative charge on the more electronegative atom} (and positive charge on the less electronegative
+  one) is better.
+\end{enumerate}
+Equivalent forms contribute equally; the more nearly equal the important contributors, the larger the resonance
+stabilisation.
+\end{methodbox}
+
+Why that order? Each criterion is an energy argument. A covalent bond is worth several hundred
+\(\mathrm{kJ\,mol^{-1}}\) (Table~\ref{tab:bond-lengths-enthalpies}, later in this chapter), so a form with one bond
+fewer is far higher in energy. An atom short of its octet has an empty, low-lying orbital and is badly electron
+deficient. Separating a \(+\) from a \(-\) costs the work of pulling opposite charges apart against their Coulomb
+attraction. And an electronegative atom holds an extra electron at lower energy than an electropositive one. The
+first two criteria involve whole bonds and whole electron pairs; the last two involve only where a charge sits,
+which is why they come last. When two or more forms are \textbf{equivalent}, as in ozone and carbonate, they
+contribute equally, and the delocalisation and its stabilising effect are at their greatest.
+
+\begin{exbox}{Octets before electronegativity: carbon monoxide}\label{ex:bond-resonance-co}
+Two Lewis structures can be drawn for carbon monoxide: \(\mathrm{{}^{-}C{\equiv}O^{+}}\) (a lone pair on each atom)
+and \(\mathrm{C{=}O}\) (two lone pairs on oxygen, one on carbon). Which contributes more?
+
+\textbf{What to look for.} The ranking criteria, in order.
+
+\textbf{Reasoning.} Both forms have 10 valence electrons. Criterion 1: the triple-bonded form has three bonds, the
+other two. Criterion 2: in \(\mathrm{C{\equiv}O}\) both atoms have octets; in \(\mathrm{C{=}O}\) carbon has only six
+electrons. The first two criteria already decide, so criterion 4, which would dislike the \(+1\) on oxygen, is never
+reached.
+
+\textbf{Answer.} \(\mathrm{{}^{-}C{\equiv}O^{+}}\) is the major contributor, although it puts the positive charge on
+the more electronegative atom.
+
+\textbf{Check.} The C--O bond of carbon monoxide (113 pm) is shorter than the C=O bond of \(\mathrm{CO_2}\) (116 pm),
+as a bond order near 3 requires, and its molecular-orbital bond order is 3
+(Section~\ref{sec:bond-worked-configurations}). Had the electronegativity criterion been applied first, the wrong
+structure would have been chosen.
+\end{exbox}
 
 \begin{exbox}{Ranking unequal canonical forms}\label{ex:bond-resonance-rank}
 For dinitrogen oxide the two octet structures are \(\mathrm{N{\equiv}N{-}O}\) (charges \(0, +1, -1\)) and
@@ -2335,6 +2448,8 @@ the next part.
   has moved from O to N, so they are different compounds, not two drawings of one.)
 \item What is the average C--O bond order in the ethanoate ion, and why are its two C--O bonds the same length?
   (\(1\tfrac12\); the ion is one hybrid of two equivalent forms, not a molecule flipping between them.)
+\item Which contributes more, \(\mathrm{H_2C{=}O}\) or \(\mathrm{H_2C^{+}{-}O^{-}}\)? (The neutral form: it has one
+  more bond, an octet on carbon and no separation of charge.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -2551,7 +2666,84 @@ chloride, the hydrogenation of ethene and the burning of methane.
 The limits are those already met: tabulated values are averages, valid for gases, and blind to the special
 stability of a particular molecule. An estimate for benzene that counts three C=C and three C--C bonds is wrong by
 about the resonance energy, because benzene does not have those bonds. Bond enthalpies describe how strongly two
-atoms are held together; the next parameter describes the directions in which the bonds from one atom point.
+atoms are held together; the shape of the well near its bottom describes how they move.
+
+\subsubsection{The bond as a spring: vibration and zero-point energy}\label{sec:bond-vibration-zpe}
+
+Near the bottom of the potential-energy curve the well is almost a parabola. Stretch or compress the bond a little,
+by \(x = r - r_\mathrm{e}\) from its equilibrium length \(r_\mathrm{e}\), and the energy rises as the square of the
+displacement, exactly as for a stretched spring:
+\[
+E \approx \tfrac12 k x^2 ,
+\]
+where the \textbf{force constant} \(k\) measures the stiffness of the bond (a narrow, deep well is a stiff spring).
+Two masses \(m_1\) and \(m_2\) joined by a spring vibrate with frequency
+\[
+\nu = \frac{1}{2\pi}\sqrt{\frac{k}{\mu}}, \qquad \mu = \frac{m_1 m_2}{m_1 + m_2},
+\]
+where \(\mu\), the \textbf{reduced mass}\index{reduced mass}, is close to the mass of the lighter atom when the other is
+much heavier. Like the energy of an electron in an atom (\chref{ch:atom}), the energy of a vibrating bond is
+quantised (stated here without proof):
+\[
+E_v = \left(v + \tfrac12\right) h\nu, \qquad v = 0, 1, 2, \ldots
+\]
+Even in the lowest level, \(v = 0\), the bond keeps an energy \(E_0 = \tfrac12 h\nu\), the \textbf{zero-point
+energy}\index{zero-point energy}. It cannot be zero: a bond at rest at the very bottom of the well would have an exactly known
+length and an exactly zero momentum, which the uncertainty principle forbids (\chref{ch:atom},
+Section~\ref{sec:atom-heisenberg-s-uncertainty}). So a molecule never sits at the bottom of its well but
+\(\tfrac12 h\nu\) above it, and the bond enthalpy measured in the laboratory is the climb from that level, slightly
+less than the full depth of the curve.
+
+\emph{Isotopes.} Replacing an atom by a heavier isotope changes no electron, so the potential-energy curve, and with
+it \(k\) and the bond length, stays the same. Only \(\mu\) grows, so \(\nu\) and the zero-point energy fall: the
+heavier molecule starts lower in the same well and needs more energy to climb out
+(Figure~\ref{fig:bond-zero-point}). That is why \(\mathrm{D_2}\) (\(443\ \mathrm{kJ\,mol^{-1}}\)) is more strongly bonded
+than \(\mathrm{H_2}\) (\(436\)), although both bonds are 74 pm long.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_zero_point}
+\figcaption{fig:bond-zero-point}{Why \(\mathrm{D_2}\) has the stronger bond. Both molecules have the same electrons, so they share one potential-energy curve with its minimum at \(74\ \mathrm{pm}\). Neither can rest at the bottom: each keeps a zero-point energy, and the heavier \(\mathrm{D_2}\) keeps less (in the ratio \(1/\sqrt2\) for twice the reduced mass). Starting lower in the same well, \(\mathrm{D_2}\) needs more energy to reach the separate atoms: \(443\) against \(436\ \mathrm{kJ\,mol^{-1}}\). The zero-point levels are drawn about four times higher than scale so that they can be seen.}
+\end{figure}
+
+\begin{exbox}{Zero-point energies of C--H and C--D bonds}\label{ex:bond-zpe-ch-cd}
+A C--H bond stretches with a wavenumber \(\bar\nu = 2900\ \mathrm{cm^{-1}}\). Estimate the wavenumber of the
+corresponding C--D stretch, the zero-point energies of both bonds per mole, and their difference.
+
+\textbf{What we know.} \(E_0 = \tfrac12 h\nu = \tfrac12 hc\bar\nu\) (wavenumber, \chref{ch:atom});
+\(h = 6.626\times10^{-34}\ \mathrm{J\,s}\), \(c = 2.998\times10^{10}\ \mathrm{cm\,s^{-1}}\),
+\(N_A = 6.022\times10^{23}\ \mathrm{mol^{-1}}\); relative masses C 12, H 1, D 2.
+
+\textbf{What we want.} \(\bar\nu(\mathrm{C{-}D})\), \(N_A E_0\) for each bond, and the difference.
+
+\textbf{Plan.} The force constant is the same, so \(\bar\nu \propto 1/\sqrt{\mu}\). Compute the reduced masses (in
+atomic mass units; only their ratio matters), scale the wavenumber, then find \(N_A\cdot\tfrac12 hc\bar\nu\).
+
+\textbf{Solve.} \(\mu(\mathrm{C{-}H}) = 12\times1/13 = 0.923\); \(\mu(\mathrm{C{-}D}) = 12\times2/14 = 1.714\).
+\[
+\bar\nu(\mathrm{C{-}D}) = 2900\sqrt{\frac{0.923}{1.714}} = 2900\times0.734 = 2130\ \mathrm{cm^{-1}}.
+\]
+\[
+N_A E_0(\mathrm{C{-}H}) = \tfrac12(6.626\times10^{-34})(2.998\times10^{10})(2900)(6.022\times10^{23})
+= 17.3\ \mathrm{kJ\,mol^{-1}},
+\]
+and in the same way \(N_A E_0(\mathrm{C{-}D}) = 12.7\ \mathrm{kJ\,mol^{-1}}\). The C--D bond starts about
+\(4.6\ \mathrm{kJ\,mol^{-1}}\) lower in its well.
+
+\textbf{Check.} The ratio \(0.734\) is close to \(1/\sqrt2 = 0.707\), as expected when the heavy partner (carbon) makes
+\(\mu\) nearly equal to the mass of the H or D atom. Measured C--D stretches lie near \(2100\ \mathrm{cm^{-1}}\).
+\end{exbox}
+
+The difference matters for rates. In a reaction whose slow step breaks a C--H bond, the C--D compound starts about
+\(4.6\ \mathrm{kJ\,mol^{-1}}\) lower and so needs about that much more energy to reach the point where the bond
+breaks. By the Arrhenius equation of \chref{ch:kinetics} (Section~\ref{sec:kin-isotope-effect}) this slows the reaction
+by a factor of about \(e^{4600/(8.314\times298)} \approx 6\) at \(298\ \mathrm{K}\). Reactions that break a bond to
+hydrogen are typically five to ten times slower for deuterium: the \textbf{kinetic isotope effect}\index{kinetic isotope effect}.
+It is how heavy water is concentrated by electrolysis (\chref{ch:hydrogen}, Section~\ref{sec:hgen-heavy-water}), and
+a large effect shows that a bond to hydrogen breaks in the slow step of a mechanism.
+
+Bond enthalpy and vibration both describe the well along one bond; the next parameter describes the directions
+in which the bonds from one atom point.
 
 \subsection{Bond angle}\label{sec:bond-bond-angle}
 
@@ -2729,8 +2921,63 @@ A rule of thumb sometimes quoted says a bond is ``ionic'' when the electronegati
 Treat it as a rough guide only: H--F, with a difference of 1.9, is a covalent molecule in the gas, while some
 metal compounds with smaller differences behave as ionic solids. Electronegativity itself is not a measured
 property of a free atom but a scale, built (by Pauling) from bond enthalpies, that summarises how atoms behave
-in bonds; the Pauling and other scales differ slightly in their numbers. Since ``more polar'' is still only a
-comparison, we now need a number that can be measured.
+in bonds; the Pauling and other scales differ slightly in their numbers. One consequence of a polar bond reaches
+beyond the bond itself.
+
+\subsubsection{Polarity passed along a chain: the inductive effect}\label{sec:bond-inductive-effect}
+
+A polar bond does not keep its polarity to itself. In 1-chlorobutane, \(\mathrm{CH_3CH_2CH_2CH_2Cl}\), the C--Cl
+bond is polarised with carbon C1 \(\delta+\). The electron-poor C1 now pulls the electron pair of the C1--C2 bond a
+little towards itself, so C2 becomes slightly positive in turn (written \(\delta\delta+\), meaning ``smaller than
+\(\delta+\)''); C2 pulls, more gently, on the C2--C3 pair, and so on down the chain. This transmission of bond
+polarity through a chain of \(\sigma\) bonds is the \textbf{inductive effect}\index{inductive effect} (I effect). Three
+features follow from the picture.
+\begin{itemize}
+\tightlist
+\item \textbf{It is permanent}: it is a property of the molecule at rest, present before any reagent arrives.
+\item \textbf{It is a polarisation, not a transfer.} No electron leaves its bond; each \(\sigma\) pair, held tightly
+  between its own two nuclei, only leans a little towards the positive end.
+\item \textbf{It dies away quickly.} Because each pair can lean only slightly, each bond passes on only a fraction
+  \(f\) of the polarisation it receives, so the partial charge on the \(n\)th carbon is roughly
+  \[
+  \delta_n \approx f^{\,n-1}\,\delta_1, \qquad f \approx 0.4 .
+  \]
+  The value of \(f\) comes from acid strengths: a chlorine on the carbon next to the acid group of butanoic acid
+  makes the acid about 90 times stronger, one carbon further away about 6 times, and one further still only about
+  twice (\chref{ch:electronic}, Section~\ref{sec:elec-polar-bonds-inductive}). Beyond about three bonds the effect is
+  negligible. Part of it also acts directly through space (the \emph{field effect}\index{field effect}), which by
+  Coulomb's law also weakens with distance.
+\end{itemize}
+
+Hydrogen is the zero of the scale, because almost every group in an organic molecule replaces a hydrogen atom.
+A group that withdraws electrons through \(\sigma\) bonds more strongly than hydrogen exerts a \textbf{−I
+effect}\index{inductive effect!-I@$-$I}; one that releases them exerts a \textbf{+I effect}\index{inductive effect!+I@$+$I}. The
+measured orders are
+\[
+\begin{aligned}
+-\mathrm{I}:&\ \ \mathrm{{-}NR_3^+ > {-}NO_2 > {-}CN > {-}F > {-}Cl > {-}Br > {-}I > {-}OR > {-}OH > {-}C_6H_5 > {-}H},\\
++\mathrm{I}:&\ \ \mathrm{{-}O^- > {-}COO^- > {-}C(CH_3)_3 > {-}CH(CH_3)_2 > {-}CH_2CH_3 > {-}CH_3 > {-}H}.
+\end{aligned}
+\]
+Both follow from electronegativity and charge. A group withdraws strongly when the atom attached to the chain is
+very electronegative (F, O, N) or carries a positive charge (\(\mathrm{{-}NR_3^+}\), and the nitrogen of
+\(\mathrm{{-}NO_2}\), which carries a formal \(+1\)); the halogens fall in the order of their electronegativities. A
+negatively charged group pushes electrons away from itself. Alkyl groups release electrons slightly relative to
+hydrogen, and more branches give a larger effect.
+
+\inwords{An electronegative atom tugs on its bond; the carbon it tugs becomes slightly positive and tugs, more
+weakly, on the next bond, and so on, each tug weaker than the last. By three bonds away almost nothing is left.}
+
+\begin{misconception}
+``The inductive effect moves electrons from atom to atom along the chain.'' No electron changes its bond: every
+\(\sigma\) pair stays between its own two nuclei and is only displaced slightly. That is why the effect fades so
+fast. It is also not the same as resonance (Section~\ref{sec:bond-resonance}), in which \(\pi\) electrons and lone
+pairs are genuinely shared over several atoms.
+\end{misconception}
+
+Volume~II uses the inductive effect to rank the strengths of acids and bases and the stabilities of carbocations
+and carbanions (\chref{ch:electronic}, Section~\ref{sec:elec-polar-bonds-inductive}). Since ``more polar'' is
+still only a comparison, we now need a number that can be measured.
 
 \subsection{Dipole moment}\label{sec:bond-dipole-moment}
 
@@ -2967,6 +3214,70 @@ assign a number to, and a measured dipole moment reveals only the net result, no
 bonds. It remains the right way to reason qualitatively, and it shows clearly why the next step must be a theory
 of shape: almost every question about polarity turns into the question ``what is the geometry?''.
 
+\subsubsection{Infrared absorption: a vibration must change the dipole moment}\label{sec:bond-infrared}
+
+The gaps between vibrational levels, \(h\nu\), are typically \(5\)--\(50\ \mathrm{kJ\,mol^{-1}}\): wavenumbers of
+about \(400\)--\(4000\ \mathrm{cm^{-1}}\), wavelengths of about \(2.5\)--\(25\ \mu\mathrm{m}\), the infrared. A molecule
+can absorb an infrared photon whose energy matches such a gap, and set its bonds vibrating harder. Matching energy is
+necessary but not enough. Light is an oscillating electric field and can push on a molecule only through its
+charges: if a vibration makes the dipole moment oscillate, the field can drive it, like a swing pushed in time,
+and the photon is absorbed; if the dipole moment stays the same throughout, the field has nothing to push on.
+
+\begin{ideabox}{The rule for infrared absorption}
+A vibration absorbs infrared radiation only if it \textbf{changes the dipole moment}\index{dipole moment!and infrared absorption}
+of the molecule. Such a vibration is \textbf{infrared active}\index{infrared active}. The molecule need not be polar at rest.
+\end{ideabox}
+
+Applied to the gases of the air (Figure~\ref{fig:bond-ir-modes}): \(\mathrm{N_2}\) and \(\mathrm{O_2}\) have one
+vibration each, a stretch, and their dipole moment is zero at every bond length, so they are transparent to
+infrared. Carbon dioxide is non-polar at rest, and its symmetric stretch keeps the two bond dipoles equal and
+opposite (inactive); but in the asymmetric stretch and the bend the bond dipoles no longer cancel, a dipole appears and
+reverses with each vibration, and infrared at \(4.3\) and \(15\ \mu\mathrm{m}\) is absorbed. Water, bent and polar,
+absorbs through all its vibrations; methane, non-polar at rest, absorbs when its C--H bonds stretch unequally. That
+is why \(\mathrm{CO_2}\), \(\mathrm{H_2O}\) and \(\mathrm{CH_4}\) are greenhouse gases, absorbing the infrared the
+Earth radiates, while nitrogen and oxygen, 99\% of the air, are not (\chref{ch:environment},
+Section~\ref{sec:envir-ir}).
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_ir_modes}
+\figcaption{fig:bond-ir-modes}{Why carbon dioxide absorbs infrared and nitrogen does not. Arrows show how the atoms move; \(\mu\) is the dipole moment during the vibration. In \(\mathrm{N_2}\) and in the symmetric stretch of \(\mathrm{CO_2}\) the dipole moment stays zero, so infrared cannot drive the motion. In the asymmetric stretch and the bend of \(\mathrm{CO_2}\) the two bond dipoles no longer cancel, a dipole appears and reverses with every vibration, and infrared at 4.3 and 15 \(\mu\)m is absorbed.}
+\end{figure}
+
+The frequency at which a bond absorbs also measures its stiffness, through \(\nu \propto \sqrt{k/\mu}\): for the same
+pair of atoms a higher bond order gives a stiffer bond and a higher wavenumber, about \(2143\ \mathrm{cm^{-1}}\) for
+the triple bond of carbon monoxide against about \(1715\ \mathrm{cm^{-1}}\) for the C=O of a ketone. Infrared
+spectroscopy uses such characteristic wavenumbers to identify bonds, and a shift in one reveals a change in bond
+order, as when CO bonds to a metal (\chref{ch:coordination}, Section~\ref{sec:coord-part-carbonyls}).
+
+\begin{exbox}{The infrared absorption of carbon monoxide}\label{ex:bond-co-ir}
+Carbon monoxide absorbs at \(2143\ \mathrm{cm^{-1}}\). Find the wavelength and the energy per mole of the photons
+absorbed, and compare the energy with the C\(\equiv\)O bond enthalpy, \(1076\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{What we know.} \(\lambda = 1/\bar\nu\); \(E = hc\bar\nu\) per photon; constants as in
+Example~\ref{ex:bond-zpe-ch-cd}.
+
+\textbf{What we want.} \(\lambda\) and \(N_A E\).
+
+\textbf{Plan.} Invert the wavenumber; multiply \(hc\bar\nu\) by \(N_A\).
+
+\textbf{Solve.} \(\lambda = 1/(2143\ \mathrm{cm^{-1}}) = 4.67\times10^{-4}\ \mathrm{cm} = 4.67\ \mu\mathrm{m}\).
+\(N_A hc\bar\nu = (6.022\times10^{23})(6.626\times10^{-34})(2.998\times10^{10})(2143) = 25.6\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{Check.} The photon carries about \(2.4\%\) of the energy needed to break the bond: infrared makes bonds
+vibrate, it does not break them; breaking bonds takes visible or ultraviolet light (Example~\ref{ex:bond-light-break}).
+CO is heteronuclear, so its stretch changes the dipole moment and is infrared active.
+\end{exbox}
+
+\begin{misconception}
+``Only polar molecules absorb infrared.'' Carbon dioxide and methane are non-polar, yet both absorb, because some of
+their vibrations create a dipole moment as they happen. The test is a \emph{change} of dipole moment during a
+vibration, not a dipole moment at rest.
+\end{misconception}
+
+Here too every verdict turned on geometry: whether the bond dipoles of a molecule, and of a molecule caught in
+mid-vibration, cancel. Predicting that geometry is the business of the next part.
+
 \begin{remarkbox}{Review questions}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
 \item Arrange C--C, C=C and C\(\equiv\)C in order of bond enthalpy, and say why a C=C bond is not twice as strong
@@ -2977,6 +3288,11 @@ of shape: almost every question about polarity turns into the question ``what is
   (502)? (The second O--H bond, in the OH radical, is weaker; the mean averages the two.)
 \item \(\mathrm{CO_2}\) and \(\mathrm{SO_2}\) both have polar bonds. Why is only one a polar molecule? (\(\mathrm{CO_2}\)
   is linear, so its bond dipoles cancel; \(\mathrm{SO_2}\) is bent, so they add.)
+\item Which is the stronger acid, \(\mathrm{ClCH_2COOH}\) or \(\mathrm{FCH_2COOH}\)? (The fluoro acid: F is more
+  electronegative, so its −I effect is larger.)
+\item Why is a C--D bond harder to break than a C--H bond, and why does \(\mathrm{N_2}\) not absorb infrared? (The
+  heavier D lowers the zero-point energy in the same well; the \(\mathrm{N_2}\) stretch never changes its zero
+  dipole moment.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -3844,10 +4160,12 @@ Carbon uses all three hybridisations, and the difference between them underlies 
 \midrule
 \(s\)-character of the hybrids & 25\% & 33\% & 50\% \\
 \(\sigma\) and \(\pi\) bonds at each carbon & \(4\sigma\) & \(3\sigma + 1\pi\) & \(2\sigma + 2\pi\) \\
+Unhybridised \(p\) orbitals & 0 & 1 & 2 \\
 Bond angle at carbon & \(109.5^\circ\) & \(\approx120^\circ\) & \(180^\circ\) \\
 C--C bond length & 154 pm & 134 pm & 120 pm \\
 C--H bond length & 109 pm & 108 pm & 106 pm \\
 Electronegativity of the carbon & lowest & middle & highest \\
+Acidity of the C--H bond (p\(K_a\)) & about 50 & about 44 & about 25 \\
 \bottomrule
 \end{tabular}\label{tab:bond-carbon-hybrids}
 \end{tablebox}
@@ -3856,7 +4174,11 @@ The pattern in Table~\ref{tab:bond-carbon-hybrids} has one cause. An \(s\) orbit
 the nucleus than a \(p\) orbital does, so the more \(s\)-character a hybrid has, the more tightly it holds its
 electrons and the shorter its bonds. An sp carbon therefore behaves as if it were more electronegative than an
 sp\(^3\) carbon: this is why the C--H bond of ethyne is weakly acidic while that of ethane is not
-(\chref{ch:hydrocarbons}).
+(\chref{ch:hydrocarbons}). When ethyne loses \(\mathrm{H^+}\), the pair of electrons left behind sits in an sp
+orbital, half \(s\), held close to the nucleus and so at low energy; the pair left by ethane would sit in an
+sp\(^3\) orbital, only a quarter \(s\). On the p\(K_a\) scale of acid strength (\chref{ch:equilibrium}; a smaller
+p\(K_a\) means a stronger acid, each unit a factor of ten), ethyne at about 25 is some \(10^{25}\) times more acidic
+than ethane at about 50, with ethene between (Table~\ref{tab:bond-carbon-hybrids}).
 
 \inwords{More \(s\) in the mix means electrons held closer to the carbon nucleus: shorter bonds, and a carbon that
 pulls harder on its bonding electrons. sp carbon is the ``most electronegative'' carbon.}
@@ -3955,6 +4277,85 @@ chlorine atoms around it. Period-2 atoms never exceed four domains.
 (The caution of the box in Section~\ref{sec:bond-limitations-octet-rule} applies here too: the real \(d\)-orbital
 contribution is small. sp\(^3\)d and sp\(^3\)d\(^2\) remain the expected examination answers.)
 
+\subsubsection{\texorpdfstring{Inner $d$ orbitals: dsp$^2$, dsp$^3$ and d$^2$sp$^3$}{Inner d orbitals: dsp2, dsp3 and d2sp3}}\label{sec:bond-inner-d-hybrids}
+
+In phosphorus and sulphur the \(d\) orbitals that join the mixing belong to the same shell as the \(s\) and \(p\)
+(\(3s\), \(3p\), \(3d\)), and the \(d\) is written last: sp\(^3\)d, sp\(^3\)d\(^2\). A transition-metal ion has a
+second possibility. Its \((n-1)d\) orbitals (\(3d\) for the first transition series) lie close in energy to its
+\(ns\) and \(np\) orbitals, and any that are empty can be mixed with them. The letters are written in order of shell,
+so the \(d\) now comes first (Table~\ref{tab:bond-inner-d-hybrids}). Which \(d\) orbital is used is decided by
+geometry, exactly as for \(s\) and \(p\): \(d_{x^2-y^2}\) has its lobes along the \(x\) and \(y\) axes, so mixed with
+\(s\), \(p_x\) and \(p_y\) it gives four hybrids in one plane, pointing to the corners of a square; \(d_{z^2}\) points
+along \(z\), and adding \(d_{x^2-y^2}\) as well gives lobes along all three axes, the six directions of an
+octahedron.
+
+\begin{tablebox}{Hybrids that use \texorpdfstring{$d$}{d} orbitals}
+\centering\small
+\begin{tabular}{@{}llll@{}}\toprule
+Hybridisation & Orbitals mixed & Geometry & Example \\
+\midrule
+dsp\(^2\) & \((n-1)d_{x^2-y^2}\), \(ns\), \(np_x\), \(np_y\) & square planar, \(90^\circ\) & \(\mathrm{[Ni(CN)_4]^{2-}}\) \\
+dsp\(^3\) & \((n-1)d_{z^2}\), \(ns\), three \(np\) & trigonal bipyramidal & \(\mathrm{[Fe(CO)_5]}\) \\
+sp\(^3\)d & \(ns\), three \(np\), \(nd_{z^2}\) & trigonal bipyramidal & \(\mathrm{PCl_5}\) \\
+d\(^2\)sp\(^3\) & two \((n-1)d\), \(ns\), three \(np\) & octahedral (inner orbital) & \(\mathrm{[Co(NH_3)_6]^{3+}}\) \\
+sp\(^3\)d\(^2\) & \(ns\), three \(np\), two \(nd\) & octahedral (outer orbital) & \(\mathrm{SF_6}\), \(\mathrm{[CoF_6]^{3-}}\) \\
+\bottomrule
+\end{tabular}\label{tab:bond-inner-d-hybrids}
+\end{tablebox}
+
+The hybrid that uses the inner \((n-1)d\) orbitals is called \textbf{inner-orbital}\index{hybridisation!inner and outer orbital}
+(d\(^2\)sp\(^3\)); the one that uses the outer \(nd\) orbitals, \textbf{outer-orbital} (sp\(^3\)d\(^2\)). The metal ion can
+use inner \(d\) orbitals only if its own \(d\) electrons leave enough of them empty, which may require those
+electrons to pair up; the magnetism of the compound shows whether they have.
+
+\begin{exbox}{The hybridisation of nickel in \texorpdfstring{$\mathrm{[Ni(CN)_4]^{2-}}$}{[Ni(CN)4]2-}}\label{ex:bond-dsp2}
+The complex ion \(\mathrm{[Ni(CN)_4]^{2-}}\) is diamagnetic; \(\mathrm{[NiCl_4]^{2-}}\) has two unpaired electrons.
+Each ligand gives one lone pair to the metal in a coordinate bond (Section~\ref{sec:bond-coordinate-dative-covalent}).
+Find the hybridisation and the shape of each.
+
+\textbf{What we know.} Ni (\(Z = 28\)) is \([\mathrm{Ar}]\,3d^8\,4s^2\), so \(\mathrm{Ni^{2+}}\) is \([\mathrm{Ar}]\,3d^8\);
+four lone pairs must be received, one into each empty hybrid.
+
+\textbf{What we want.} Which four empty orbitals are mixed, and the geometry they give.
+
+\textbf{Plan.} Place the eight \(3d\) electrons to match the magnetism; count the empty orbitals.
+
+\textbf{Solve.} By Hund's rule, eight electrons in five \(3d\) orbitals leave two unpaired. In
+\(\mathrm{[NiCl_4]^{2-}}\), which keeps two unpaired electrons, all five \(3d\) orbitals are occupied, so the four
+empty orbitals are \(4s\) and the three \(4p\): sp\(^3\), tetrahedral. In diamagnetic \(\mathrm{[Ni(CN)_4]^{2-}}\) the
+eight electrons are paired in four \(3d\) orbitals, leaving \(3d_{x^2-y^2}\) empty; with \(4s\), \(4p_x\) and \(4p_y\) it
+gives dsp\(^2\), square planar.
+
+\textbf{Check.} The square-planar shape is the one found by X-ray diffraction for the cyanide complex, and the
+electron count agrees: \(8\) metal electrons in four paired orbitals plus \(4\times2\) donated electrons fill the
+four hybrids. Why cyanide forces the pairing and chloride does not is the business of crystal-field theory
+(\chref{ch:coordination}).
+\end{exbox}
+
+\subsubsection{\texorpdfstring{$d\pi$--$p\pi$ bonding}{d pi - p pi bonding}}\label{sec:bond-dpi-ppi}
+
+The oxoanions of the third-period elements, \(\mathrm{PO_4^{3-}}\), \(\mathrm{SO_4^{2-}}\) and \(\mathrm{ClO_4^-}\),
+have short, strong bonds to oxygen. All four S--O bonds of the sulphate ion are equal, 149 pm, between the S--OH
+(157 pm) and S=O (142 pm) bonds of a sulphuric acid molecule. The traditional (NCERT) explanation adds \(\pi\)
+bonds to a \(\sigma\) framework. The central atom is sp\(^3\) hybridised and forms four \(\sigma\) bonds to the
+oxygens; each oxygen still holds filled \(2p\) orbitals at right angles to its \(\sigma\) bond, and these overlap
+sideways with empty \(3d\) orbitals of the central atom. The result is a \(\pi\) bond made from a \(d\) orbital and
+a \(p\) orbital, a \textbf{\(d\pi\)--\(p\pi\) bond}\index{dpi-ppi bonding@$d\pi$--$p\pi$ bonding}. It is the \(\pi\) part of the S=O
+double bonds in structure (B) of Example~\ref{ex:bond-lewis-sulphate}, and because it can form equally to every
+oxygen it is shared over all four, which is why the four bonds are identical. The same description is used for the
+P=O bond of phosphoric acid and of \(\mathrm{R_3P{=}O}\). A second-period atom has no \(d\) orbitals in its valence
+shell, so nitrogen cannot form such a bond: its analogue \(\mathrm{R_3N{-}O}\) has a single, highly polar
+\(\mathrm{N^{+}{-}O^{-}}\) bond. Compare the \(p\pi\)--\(p\pi\) back-bonding of \(\mathrm{BF_3}\)
+(Section~\ref{sec:bond-coordinate-dative-covalent}), in which both orbitals are \(2p\).
+
+The modern caveat of Section~\ref{sec:bond-limitations-octet-rule} applies here too. Calculations find the \(3d\)
+orbitals too high in energy and too diffuse to take much part. The short bonds come instead from the strong
+attraction of the highly polar \(\mathrm{S}^{\delta+}{-}\mathrm{O}^{\delta-}\) bonds and from a partial donation of oxygen lone
+pairs into the empty antibonding \(\sigma^*\) orbitals of the neighbouring bonds, the filled-into-empty mixing of
+Section~\ref{sec:bond-filled-empty-mixing}. The \(d\pi\)--\(p\pi\) picture remains the examination answer, and the
+oxoacids of phosphorus and sulphur are described in it in \chref{ch:pblock-no}
+(Sections~\ref{sec:pno-p-oxoacids} and \ref{sec:pno-s-oxoacids}).
+
 \subsection{Limits of hybridisation: Drago's rule and Bent's rule}\label{sec:bond-bent-drago}
 
 Hybridisation is a description, so it should follow the facts rather than lead them. It was invented to explain
@@ -3996,6 +4397,8 @@ other, so any two hydrogens replaced give the same molecule. A square methane wo
 and holds the bonding electrons closest.)
 \item Why is the bond angle in \(\mathrm{PH_3}\) close to \(90^\circ\)? (Drago's rule: the large phosphorus atom,
 bonded to H, bonds with almost unmixed \(3p\) orbitals.)
+\item Why is diamagnetic \(\mathrm{[Ni(CN)_4]^{2-}}\) square planar? (Its eight \(3d\) electrons pair in four
+orbitals, leaving \(3d_{x^2-y^2}\) empty for dsp\(^2\) hybrids, which point to the corners of a square.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -4013,7 +4416,8 @@ of pairs. VB theory also has no natural way to describe a bond made of one
 electron (\(\mathrm{H_2^+}\) exists) or bond orders such as 2.5. Molecular-orbital (MO) theory, developed by
 Hund and Mulliken, gets all of these right. This part builds molecular orbitals from atomic ones, shows how to read
 an MO diagram and compute a bond order step by step, and then explains oxygen's magnetism and the change in orbital
-order at nitrogen.
+order at nitrogen. It ends with bonds between unlike atoms and the frontier orbitals that govern reactivity, and
+with orbitals spread over three or more atoms, which explain three-centre bonds and aromaticity.
 
 \subsection{The core idea (LCAO)}\label{sec:bond-core-idea-lcao}
 
@@ -4363,7 +4767,8 @@ So CO, \(\mathrm{CN^-}\) and \(\mathrm{NO^+}\), isoelectronic with \(\mathrm{N_2
 order 3 and are diamagnetic, while NO (15 electrons) has one electron in \(\pi^*\): bond order 2.5, paramagnetic,
 an odd-electron molecule (Section~\ref{sec:bond-limitations-octet-rule}). This is a simplification: in CO, for
 example, the oxygen orbitals lie lower than the carbon ones, the molecular orbitals are lopsided towards one atom,
-and the true diagram is more complicated. The bond orders and magnetism it gives are nevertheless correct.
+and the true diagram is more complicated. The bond orders and magnetism it gives are nevertheless correct;
+Section~\ref{sec:bond-heteronuclear-mo} shows what the lopsided orbitals look like and what they explain.
 
 \begin{exbox}{\texorpdfstring{Bond order step by step: $\mathrm{NO^+}$, NO and $\mathrm{NO^-}$}{Bond order step by step: NO+, NO and NO-}}\label{ex:bond-mo-no-family}
 \textbf{Question.} Find the bond order and the number of unpaired electrons of \(\mathrm{NO^+}\), NO and
@@ -4483,6 +4888,266 @@ once. Liquid oxygen does not stick to iron filings, and it stays non-magnetic wh
 Permanent magnets such as iron are a different, collective effect (ferromagnetism).
 \end{misconception}
 
+\subsection{Unlike atoms: lopsided orbitals and frontier orbitals}\label{sec:bond-heteronuclear-mo}
+
+The diagrams so far put the orbitals of the two atoms at the same height, because the atoms were the same. In a bond
+between different atoms they are not, and that difference is where, in the molecular-orbital picture, bond polarity
+and much of chemical reactivity come from.
+
+\subsubsection{Atomic orbitals of unequal energy}
+
+How low an atomic orbital lies is measured, roughly, by the energy needed to remove an electron from it, the
+ionisation enthalpy of \chref{ch:periodic}. A more electronegative atom, whose valence electrons feel a larger
+effective nuclear charge, holds them more tightly, so its atomic orbitals lie \emph{lower}. Oxygen's first
+ionisation enthalpy is \(1314\ \mathrm{kJ\,mol^{-1}}\) against carbon's \(1086\), so the O \(2p\) orbital lies below
+the C \(2p\); fluorine (\(1681\)) puts its \(2p\) orbital below the \(1s\) orbital of hydrogen (\(1312\)).
+
+When two atomic orbitals of unequal energy combine, the two still give one bonding and one antibonding molecular
+orbital, but the two atomic orbitals no longer contribute equally:
+\[
+\psi = c_\mathrm{A}\,\psi_\mathrm{A} + c_\mathrm{B}\,\psi_\mathrm{B}, \qquad c_\mathrm{A} \ne c_\mathrm{B}.
+\]
+The rule, stated here without proof because showing it needs the mathematics of quantum mechanics, is that
+\textbf{each molecular orbital resembles most the atomic orbital nearest to it in energy}:
+\begin{itemize}
+\tightlist
+\item the \textbf{bonding} orbital lies nearer the lower atomic orbital, that of the more electronegative atom, and is
+  larger on that atom. The electron pair in it spends more of its time there: that atom is \(\delta-\). Bond
+  polarity, met in Section~\ref{sec:bond-bond-polarity} as a table of electronegativities, here follows from orbital
+  energies;
+\item the \textbf{antibonding} orbital lies nearer the higher atomic orbital and is larger on the
+  \emph{less} electronegative atom.
+\end{itemize}
+The wider the gap, the more lopsided the orbitals and, by condition (i) of Section~\ref{sec:bond-core-idea-lcao},
+the smaller the energy gained. In the limit of a very wide gap, as between the \(3s\) orbital of sodium and the
+\(3p\) orbital of chlorine, the bonding orbital is almost purely the chlorine orbital: the pair belongs to
+chlorine, and the bond is ionic. The continuum from non-polar through polar to ionic bonds is, in this language, a
+widening gap between the two atomic orbitals.
+
+Figure~\ref{fig:bond-heteronuclear-pi-mo} applies the rule to the \(\pi\) bond of a C=O group, as found in carbon
+dioxide and in aldehydes and ketones. The filled \(\pi\) orbital is larger on oxygen; the empty \(\pi^*\) orbital is
+larger on carbon. The two lone pairs of oxygen, which do not combine with carbon orbitals and so stay near the
+oxygen \(2p\) level (\textbf{non-bonding} orbitals, labelled \(n\)), lie above the bonding \(\pi\) orbital.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_heteronuclear_pi_mo}
+\figcaption{fig:bond-heteronuclear-pi-mo}{The \(\pi\) orbitals of a C=O group (schematic energies). The oxygen \(2p\) orbital starts lower than the carbon \(2p\). The filled bonding \(\pi\) orbital lies nearer the oxygen level and is larger on oxygen, so the \(\pi\) pair is shared unequally (\(\delta-\) on O). The empty \(\pi^*\) orbital lies nearer the carbon level and is larger on carbon. The oxygen lone pair \(n\) is the highest filled level (the HOMO) and \(\pi^*\) the lowest empty one (the LUMO). Blue and red lobes have opposite signs; in \(\pi^*\) the sign changes across the bond.}
+\end{figure}
+
+\subsubsection{Frontier orbitals: HOMO and LUMO}\label{sec:bond-homo-lumo}
+
+\begin{defbox}{Frontier orbitals}
+The \textbf{HOMO}\index{HOMO and LUMO} is the highest occupied molecular orbital of a molecule or ion, and the \textbf{LUMO}
+its lowest unoccupied molecular orbital. Together they are the \textbf{frontier orbitals}\index{frontier orbitals}.
+\end{defbox}
+
+Why single out two orbitals among many? In most reactions a pair of electrons moves from one species to another and
+becomes a new bond. The pair given most easily is the one highest in energy, in the donor's HOMO; it is received at
+the lowest available level, the acceptor's LUMO. An electron-pair donor is a \textbf{Lewis base}\index{Lewis base} and an
+acceptor a \textbf{Lewis acid}\index{Lewis acid} (\chref{ch:equilibrium}); in organic chemistry the donor is called a
+nucleophile and the acceptor an electrophile. The new bond forms where the donor's HOMO and the acceptor's LUMO
+overlap best, which is at the atom where each orbital is largest.
+
+The C=O group of Figure~\ref{fig:bond-heteronuclear-pi-mo} shows both halves at once. Its LUMO, \(\pi^*\), is largest
+on carbon, so electron-pair donors bond to the carbon atom; its HOMO, the oxygen lone pairs, sits on oxygen, so
+protons and Lewis acids bond to oxygen. Electrons \emph{arrive} at carbon and \emph{leave} from oxygen, and this is
+the pattern of nearly every reaction of aldehydes and ketones (\chref{ch:carbonyl}). Carbon monoxide follows the same
+rule with a twist: its HOMO is a \(\sigma\) orbital concentrated on carbon (the carbon lone pair of the Lewis
+structure \(\mathrm{{}^{-}C{\equiv}O^{+}}\)), and its LUMO, \(\pi^*\), is also larger on carbon. So CO bonds to metals
+through carbon, giving its HOMO pair and taking electrons back into its LUMO (\chref{ch:coordination},
+Section~\ref{sec:coord-part-carbonyls}).
+
+\inwords{The top filled orbital is where a molecule's most available electrons are; the bottom empty orbital is
+where it can take electrons in. Reactions join one molecule's top filled orbital to another's bottom empty one, at
+the atoms where those orbitals are biggest.}
+
+\begin{exbox}{Reading a lopsided diagram: hydrogen fluoride}\label{ex:bond-hf-mo}
+The \(1s\) orbital of hydrogen and a \(2p\) orbital of fluorine, pointing along the bond, combine to make the
+H--F \(\sigma\) bond. Using ionisation enthalpies of \(1312\) (H) and \(1681\ \mathrm{kJ\,mol^{-1}}\) (F) as measures
+of how low the orbitals lie, say which atom the bonding orbital resembles, which end of the bond is \(\delta-\), and
+at which atom a base (an electron-pair donor) attacks HF.
+
+\textbf{What we know.} Each orbital lies below zero by roughly the ionisation enthalpy: H \(1s\) at about \(-1312\),
+F \(2p\) at about \(-1681\ \mathrm{kJ\,mol^{-1}}\). The molecule has two electrons in the \(\sigma\) orbitals; the
+other fluorine \(2p\) orbitals hold its three lone pairs.
+
+\textbf{Plan.} Apply the rule: each molecular orbital resembles the atomic orbital nearer in energy. Then find the
+LUMO.
+
+\textbf{Solve.} The F \(2p\) orbital is the lower by about \(370\ \mathrm{kJ\,mol^{-1}}\), so the filled bonding
+\(\sigma\) orbital is mostly fluorine \(2p\): the pair spends most of its time on fluorine, which is \(\delta-\),
+and hydrogen is \(\delta+\). The empty antibonding \(\sigma^*\) orbital is the LUMO and is mostly hydrogen \(1s\),
+so a base delivers its pair to the hydrogen end. Filling \(\sigma^*\) breaks the H--F bond: the base takes
+\(\mathrm{H^+}\) and leaves \(\mathrm{F^-}\), which is what an acid does.
+
+\textbf{Check.} The electronegativity difference (\(4.0 - 2.1 = 1.9\)) gives the same polarity, and HF is an acid.
+The orbital argument has added something the electronegativity table cannot: \emph{where} the incoming pair goes.
+\end{exbox}
+
+\begin{misconception}
+``An empty orbital cannot matter, since no electrons are in it.'' The LUMO is precisely where the electrons of
+the next reaction will go, so its energy and its shape (which atom it is largest on) decide whether, and where,
+the molecule accepts a pair. Empty antibonding orbitals explain the site of attack on C=O and the acidity of HF.
+\end{misconception}
+
+\subsubsection{Mixing a filled orbital with an empty one}\label{sec:bond-filled-empty-mixing}
+
+Every pair of overlapping orbitals gives one combination below the lower of the two and one above the higher.
+Whether the molecule gains depends only on how many electrons must be placed in them
+(Figure~\ref{fig:bond-filled-empty-mixing}). With one electron from each orbital (\(\mathrm{H_2}\)) both go into the
+lower combination: a bond. With two filled orbitals (\(\mathrm{He_2}\)) two electrons go down and two go up, by
+slightly more, so nothing is gained. With a \textbf{filled orbital and an empty one}, both electrons go into the lower
+combination and the raised one stays empty, which costs nothing: a net gain. This is the coordinate bond of
+Section~\ref{sec:bond-coordinate-dative-covalent} in orbital language: the lone pair of \(\mathrm{NH_3}\) (its HOMO)
+mixing with the empty \(2p\) orbital of \(\mathrm{BF_3}\) (its LUMO). With a singly occupied partner, as in a radical,
+two electrons go down and one goes up, so the gain is smaller.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_filled_empty_mixing}
+\figcaption{fig:bond-filled-empty-mixing}{What two interacting orbitals gain depends on the electrons they hold. (a) A filled orbital and an empty one: both electrons drop into the lower combination and the raised one stays empty, a net gain (a dative bond, back-bonding, hyperconjugation). (b) A filled orbital and a singly occupied one: two electrons go down and one goes up, a smaller gain. (c) Two filled orbitals: two down and two up, slightly more, so no gain, as in He$_2$.}
+\end{figure}
+
+The same mixing works between neighbouring orbitals \emph{inside} one molecule, whenever a filled orbital lies
+parallel to an empty one. The \(p\pi\)--\(p\pi\) back-bonding of \(\mathrm{BF_3}\) is one case (a filled fluorine \(2p\)
+mixing with boron's empty \(2p\)). \textbf{Hyperconjugation}\index{hyperconjugation} is another. In the ethyl cation,
+\(\mathrm{CH_3{-}CH_2^+}\), the positive carbon is sp\(^2\) with an empty \(2p\) orbital. A C--H bond of the
+neighbouring \(\mathrm{CH_3}\) group that lies parallel to that \(p\) orbital can overlap it sideways; its filled
+\(\sigma\) orbital mixes with the empty \(p\) orbital as in Figure~\ref{fig:bond-filled-empty-mixing}(a), the C--H pair
+is lowered, and part of the positive charge spreads onto the C--H bond. Three consequences follow, and each is
+observed. Only C--H bonds on the \emph{neighbouring} carbon can take part: those on the positive carbon itself lie in
+the nodal plane of its \(p\) orbital. The more such C--H bonds, the greater the stabilisation, so carbocation
+stability runs \(\mathrm{(CH_3)_3C^+ > (CH_3)_2CH^+ > CH_3CH_2^+ > CH_3^+}\) (nine, six, three and no neighbouring
+C--H bonds). And a radical, whose \(p\) orbital holds one electron, gains less than a cation, as panel (b) shows. A C--H
+bond next to a C=C bond mixes in the same way with the empty \(\pi^*\) orbital, which is why alkenes with more alkyl
+groups on the double bond are more stable. Volume~II develops hyperconjugation as an electronic effect
+(\chref{ch:electronic}, Section~\ref{sec:elec-hyperconjugation}).
+
+\inwords{A full orbital next to an empty one shares a little of its pair: the pair spreads out and drops in energy,
+and nothing has to go up. Two full orbitals gain nothing; a full one and a half-full one gain a little.}
+
+\subsection{\texorpdfstring{Delocalised $\pi$ orbitals: three centres, chains and rings}{Delocalised pi orbitals: three centres, chains and rings}}\label{sec:bond-delocalised-pi}
+
+Resonance (Section~\ref{sec:bond-resonance}) described electrons spread over several atoms by blending canonical
+forms, and noted that the full description is molecular-orbital theory. Here it is. When \(N\) atomic orbitals on
+neighbouring atoms overlap in a row or a ring, they combine into \(N\) molecular orbitals, each spread over all
+\(N\) atoms. The lowest has no node between atoms; each higher one has more nodes and a higher energy.
+
+\subsubsection{Three orbitals on three atoms}\label{sec:bond-three-centre-mo}
+
+Three orbitals in a row give three molecular orbitals: a \textbf{bonding} one with the same sign on all three atoms;
+a \textbf{non-bonding} one with a node at the central atom, which neither helps nor hinders bonding; and an
+\textbf{antibonding} one with a node between each pair of neighbours.
+
+\emph{Diborane.} In each B--H--B bridge of \(\mathrm{B_2H_6}\) (Section~\ref{sec:bond-limitations-octet-rule}),
+an sp\(^3\) hybrid from each boron and the \(1s\) orbital of the bridging hydrogen overlap together. The three orbitals
+give three molecular orbitals, and the bridge has only two electrons: they fill the bonding orbital, spread over all
+three atoms, and the other two stay empty. That is the \textbf{three-centre two-electron
+bond}\index{three-centre two-electron bond}. One pair binding three nuclei amounts to about half a bond for each B--H link,
+which is why a bridging B--H bond (133 pm) is longer than a terminal one (119 pm).
+
+\emph{Ozone.} The three parallel \(2p\) orbitals of \(\mathrm{O_3}\) (Section~\ref{sec:bond-resonance}) hold four
+\(\pi\) electrons. They fill the bonding and the non-bonding \(\pi\) orbitals. The bonding pair, spread over both
+O--O links, adds half a \(\pi\) bond to each, so each bond has order \(1 + \tfrac12 = 1\tfrac12\); the non-bonding pair
+has a node at the central atom and so places its density on the two terminal oxygens, which is why they carry the
+negative charge, \(-\tfrac12\) each in the resonance picture. These are exactly the results of resonance (Figure~\ref{fig:bond-ozone-resonance}), obtained without drawing a single
+canonical form.
+
+\subsubsection{\texorpdfstring{Rings: why $4n+2$ electrons are special}{Rings: why 4n+2 electrons are special}}\label{sec:bond-aromaticity-mo}
+
+Benzene is far less reactive than its alternating double bonds suggest, and its resonance energy of about
+\(150\ \mathrm{kJ\,mol^{-1}}\) (Section~\ref{sec:bond-resonance}; measured from enthalpies of hydrogenation in
+\chref{ch:thermo}, Problem~\ref{prob:thermo-15-3}) is unusually large. Cyclobutadiene, with two alternating double
+bonds in a ring, is the opposite: so unstable that it survives only at very low temperatures. The difference
+lies in the \(\pi\) orbitals of a closed ring.
+
+A \(\pi\) electron in a planar ring of \(p\) orbitals can travel all the way round, and, like the electron wave of a
+Bohr orbit (\chref{ch:atom}, Figure~\ref{fig:atom-de-broglie-standing}), its wave must fit the loop a whole number of
+times. Three facts about such ring waves follow.
+\begin{enumerate}
+\tightlist
+\item The lowest wave has \emph{no} node: the same sign all the way round. There is only one such wave, so the
+  lowest \(\pi\) orbital is single.
+\item Every other wave can run round the ring either way, clockwise or anticlockwise, with the same energy, so the
+  higher orbitals come in \emph{degenerate pairs}. (In a ring with an even number of atoms the very top orbital,
+  whose sign alternates from atom to atom, is single again, but it is antibonding and normally empty.)
+\item Each orbital holds two electrons (Pauli), so the lowest takes 2 and each pair above it 4.
+\end{enumerate}
+A completely filled set of bonding orbitals, a \textbf{closed shell} like that of a noble gas, therefore needs
+\(2,\ 2+4 = 6,\ 2+4+4 = 10, \ldots\) electrons: \(4n+2\). With \(4n\) electrons the last degenerate pair is only half
+full, one electron in each by Hund's rule, and the ring is a reactive diradical.
+
+The energies can be read off a simple construction (Figure~\ref{fig:bond-frost-circles}): draw the ring as a regular
+polygon inside a circle, one corner pointing down; each corner marks the energy of one \(\pi\) orbital, and the
+centre of the circle is the energy of an isolated \(p\) orbital (a \textbf{Frost circle}\index{Frost circle}). If \(b\)
+is the energy by which each electron of an isolated C=C \(\pi\) bond lies below that of an isolated \(p\) orbital,
+molecular-orbital theory (stated without proof) gives the circle a radius of \(2b\), so the \(k\)th orbital of an
+\(N\)-membered ring lies at
+\[
+E_k = -2b\cos\frac{2\pi k}{N}, \qquad k = 0, 1, \ldots, N-1 .
+\]
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_frost_circles}
+\figcaption{fig:bond-frost-circles}{The \(\pi\) molecular orbitals of rings, found by inscribing the ring, corner down, in a circle (a Frost circle); each corner is one orbital, and the dashed line is the energy of an isolated \(p\) orbital. Benzene and the cyclopentadienyl anion put their six \(\pi\) electrons in bonding orbitals, all paired: aromatic. Cyclobutadiene's four electrons fill the lowest orbital and leave one electron in each of two non-bonding orbitals: antiaromatic.}
+\end{figure}
+
+\begin{derivbox}{Why six \texorpdfstring{$\pi$}{pi} electrons in a ring are stabilised and four are not}
+\emph{Benzene} (\(N = 6\)). The formula gives \(-2b\) (one orbital), \(-b\) (two), \(+b\) (two), \(+2b\) (one). The six
+\(\pi\) electrons fill the three lowest: total lowering \(2(2b) + 4(b) = 8b\). Three isolated C=C bonds would hold
+their six electrons at \(-b\) each, \(6b\). Benzene gains an extra \(8b - 6b = 2b\).
+
+\emph{Cyclobutadiene} (\(N = 4\)). Orbitals at \(-2b\) (one), \(0\) (two), \(+2b\) (one). Four electrons: two at
+\(-2b\) and one in each orbital at \(0\), unpaired. Total lowering \(2(2b) = 4b\), exactly what two isolated C=C bonds
+give (\(4\times b\)). Delocalisation gains nothing and leaves two unpaired electrons.
+
+\emph{Calibration.} Benzene's resonance energy, about \(150\ \mathrm{kJ\,mol^{-1}}\), is the \(2b\) gained, so
+\(b \approx 75\ \mathrm{kJ\,mol^{-1}}\). The simple theory is rough, but it gets the essential contrast right: six
+\(\pi\) electrons in a ring are worth about \(150\ \mathrm{kJ\,mol^{-1}}\) of extra stability, four are worth nothing.
+\end{derivbox}
+
+\begin{keybox}{Hückel's rule}
+A planar ring in which every atom has a \(p\) orbital, overlapping all the way round, is \textbf{aromatic}\index{aromaticity}
+(a closed shell, unusually stable) when it holds \(4n+2\) \(\pi\) electrons (\(n = 0, 1, 2, \ldots\): 2, 6, 10, \ldots), and
+\textbf{antiaromatic}\index{antiaromaticity} (unusually unstable) when it holds \(4n\) (4, 8, \ldots). This is
+\textbf{Hückel's rule}\index{Huckel's rule@Hückel's rule}: an electron count, justified by the ring orbitals.
+\end{keybox}
+
+\begin{exbox}{The cyclopropenyl cation and anion}\label{ex:bond-cyclopropenyl}
+The three-membered ring \(\mathrm{C_3H_3}\) has a \(p\) orbital on each carbon. Use the Frost circle to compare the
+cation \(\mathrm{C_3H_3^+}\) (two \(\pi\) electrons) with the anion \(\mathrm{C_3H_3^-}\) (four).
+
+\textbf{What we know.} \(N = 3\); \(E_k = -2b\cos(2\pi k/3)\). A localised structure has one C=C bond (two electrons
+at \(-b\)) and, on the third carbon, an empty \(p\) orbital (cation) or a lone pair at the \(p\) level, \(0\) (anion).
+
+\textbf{What we want.} The \(\pi\)-electron lowering, compared with the localised structure, and the unpaired
+electrons.
+
+\textbf{Plan.} Find the orbital energies, fill them, add up, and subtract the localised total.
+
+\textbf{Solve.} \(k = 0\): \(-2b\); \(k = 1, 2\): \(-2b\cos 120^\circ = +b\), a degenerate pair. Cation: two electrons at
+\(-2b\), lowering \(4b\), against \(2b\) localised: a gain of \(2b \approx 150\ \mathrm{kJ\,mol^{-1}}\), all paired.
+Anion: two at \(-2b\) and one in each orbital at \(+b\): lowering \(4b - 2b = 2b\), against \(2b + 0 = 2b\) localised:
+no gain, and two unpaired electrons.
+
+\textbf{Answer.} The cation (2 electrons, \(4n+2\) with \(n = 0\)) is aromatic; the anion (4 electrons) is antiaromatic.
+
+\textbf{Check.} Hückel's rule gives the same verdicts from the count alone, and salts of the cyclopropenyl cation are
+indeed known as stable solids although the ring is highly strained.
+\end{exbox}
+
+\begin{misconception}
+``Any ring of alternating single and double bonds is aromatic.'' The count matters, and so does the shape.
+Cyclobutadiene (4 \(\pi\) electrons) is antiaromatic. Cyclo-octatetraene (8) avoids antiaromaticity by folding into a
+non-planar tub, so its \(p\) orbitals no longer overlap all the way round, and it reacts like an ordinary alkene. A
+ring broken by an sp\(^3\) carbon has no continuous loop, and the rule does not apply at all.
+\end{misconception}
+
+Volume~II applies the rule to benzene, heterocycles and charged rings (\chref{ch:electronic},
+Section~\ref{sec:elec-aromaticity-special-stability}; \chref{ch:hydrocarbons}, Section~\ref{sec:hydro-aromaticity-huckel}).
+
 \subsubsection{VB or MO?}
 
 The two theories are complementary, not rivals. VB theory, with hybridisation, keeps the chemist's picture of
@@ -4491,9 +5156,10 @@ treats electrons as belonging to the whole molecule, which is the natural way to
 fractional bond orders and spectra, at the cost of a less pictorial description. Resonance, in fact, is VB theory's
 way of reaching an answer that MO theory gives directly.
 
-MO theory has limits of its own at this level. The simple diagrams of this part work for diatomic molecules; for
-molecules of three or more atoms the orbitals spread over every nucleus and the diagrams quickly become too
-complicated to draw by hand, which is why organic chemistry keeps to VB pictures. The heteronuclear rule of
+MO theory has limits of its own at this level. The diagrams of this part work for diatomic molecules and for
+\(\pi\) systems treated on their own; for whole molecules of several atoms the orbitals spread over every nucleus and
+the diagrams quickly become too complicated to draw by hand, which is why organic chemistry keeps to VB pictures and
+calls on MO theory for particular questions (frontier orbitals, aromaticity). The heteronuclear rule of
 borrowing the homonuclear ordering is an approximation. And MO theory, as used here, does not give shapes: the
 geometry must be known before the orbitals can be built.
 
@@ -4509,6 +5175,10 @@ lost an antibonding \(\pi^*\) electron, so its bond order rises to 2.5.)
 \item Why is the paramagnetism of \(\mathrm{B_2}\) evidence for \(s\)--\(p\) mixing? (Only with \(\pi_{2p}\) below
 \(\sigma_{2p_z}\) do its last two electrons go singly into the degenerate \(\pi\) pair; the unmixed order would pair
 them in \(\sigma_{2p_z}\) and make \(\mathrm{B_2}\) diamagnetic.)
+\item Why does a nucleophile attack the carbon of C=O rather than the oxygen? (The LUMO, \(\pi^*\), lies nearer the
+higher C \(2p\) level and is largest on carbon.)
+\item Is the cyclopentadienyl anion, \(\mathrm{C_5H_5^-}\), aromatic? (Yes: a planar ring of five \(p\) orbitals
+with six \(\pi\) electrons, \(4n+2\) with \(n = 1\), filling all three bonding orbitals.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -4930,17 +5600,22 @@ fails for incomplete octets (\(\mathrm{BF_3}\)), odd-electron molecules (NO) and
 (\(\mathrm{SF_6}\)), and electron-deficient diborane needs three-centre two-electron bonds.
 \item \textbf{Ionic bonding:} making the ions costs energy (\(+496 - 349 = +147\) \(\mathrm{kJ\,mol^{-1}}\) for NaCl), and the
 lattice enthalpy (\(+788\) \(\mathrm{kJ\,mol^{-1}}\)) pays for it, as the Born--Haber cycle shows. Lattice enthalpy is proportional to \(|z_+z_-|/(r_++r_-)\), so it is largest for small, highly charged ions. Small, highly charged cations and large anions add covalent
-character (Fajans' rules).
+character (Fajans' rules); more generally, hard acids bind hard bases (ionic) and soft acids soft bases
+(covalent).
 \item \textbf{Lewis structures:} count valence electrons, build the skeleton, complete octets, add multiple bonds;
 choose between structures by formal charge \(= V - N - B/2\). A coordinate bond is a covalent bond whose pair came
 from one atom.
 \item \textbf{Resonance:} when one Lewis structure cannot describe a molecule, the real structure is a single hybrid
 of canonical forms that differ only in the placing of \(\pi\) electrons and lone pairs. Equivalent forms contribute
-equally; the hybrid is more stable than any form (resonance energy) and has fractional bond orders (carbonate
-\(4/3\), ozone \(1\tfrac12\)).
+equally; unequal forms are ranked by more bonds, then octets, then least charge separation, then negative charge
+on the more electronegative atom. The hybrid is more stable than any form (resonance energy) and has fractional bond
+orders (carbonate \(4/3\), ozone \(1\tfrac12\)).
 \item \textbf{Bond parameters:} for the same pair of atoms, higher bond order means a shorter, stronger bond. Bond
 polarity follows the electronegativity difference; the dipole moment \(\mu = q\times d\) is a vector, so symmetrical
-molecules (\(\mathrm{CO_2}\), \(\mathrm{BF_3}\), \(\mathrm{CCl_4}\)) are non-polar.
+molecules (\(\mathrm{CO_2}\), \(\mathrm{BF_3}\), \(\mathrm{CCl_4}\)) are non-polar. Bond polarity is relayed along
+\(\sigma\) bonds, fading by roughly 0.4 per bond (the inductive effect). A bond vibrates like a spring and keeps a
+zero-point energy \(\tfrac12 h\nu\), lower for a heavier isotope; a vibration absorbs infrared only if it changes
+the dipole moment.
 \item \textbf{VSEPR:} electron domains around a central atom spread as far apart as possible (2 linear, 3 trigonal
 planar, 4 tetrahedral, 5 trigonal bipyramidal, 6 octahedral); repulsion runs lone pair--lone pair \(>\) lone
 pair--bond pair \(>\) bond pair--bond pair, so lone pairs close the angles, take equatorial sites in a trigonal
@@ -4949,12 +5624,16 @@ bipyramid and opposite sites in an octahedron.
 overlap gives a \(\sigma\) bond, sideways overlap of parallel \(p\) orbitals a weaker \(\pi\) bond that prevents
 rotation. A double bond is \(1\sigma + 1\pi\), a triple bond \(1\sigma + 2\pi\).
 \item \textbf{Hybridisation:} the steric number (bonded atoms plus lone pairs) gives sp (2), sp\(^2\) (3), sp\(^3\)
-(4), sp\(^3\)d (5) and sp\(^3\)d\(^2\) (6). More \(s\)-character means shorter bonds and a more electronegative atom
+(4), sp\(^3\)d (5) and sp\(^3\)d\(^2\) (6); transition-metal ions can also use inner \((n-1)d\) orbitals (dsp\(^2\)
+square planar, dsp\(^3\), d\(^2\)sp\(^3\)). More \(s\)-character means shorter bonds and a more electronegative atom
 (sp \(>\) sp\(^2\) \(>\) sp\(^3\) carbon). Hybridisation describes orbitals, not shape.
 \item \textbf{Molecular-orbital theory:} atomic orbitals combine into bonding and antibonding MOs; bond order
 \(= (N_\mathrm{b}-N_\mathrm{a})/2\). Up to \(\mathrm{N_2}\), \(s\)--\(p\) mixing puts \(\sigma_{2p_z}\) above
 \(\pi_{2p}\). \(\mathrm{O_2}\) has bond order 2 and two unpaired \(\pi^*\) electrons (paramagnetic); adding electrons
-to \(\mathrm{O_2}\) lowers the bond order, removing them raises it.
+to \(\mathrm{O_2}\) lowers the bond order, removing them raises it. Between unlike atoms the bonding MO is larger
+on the more electronegative atom and the antibonding MO on the other; reactions join a donor's HOMO to an
+acceptor's LUMO. A planar ring of \(p\) orbitals with \(4n+2\) \(\pi\) electrons has a closed shell and is
+aromatic (Hückel's rule).
 \item \textbf{van der Waals forces:} dipole--dipole, dipole--induced dipole and London (dispersion) forces between molecules; London forces act between all molecules and grow with the number of electrons, size and surface area of contact (halogens from gas to solid, branched alkanes boiling lower).
 \item \textbf{Hydrogen bonding:} an H on F, O or N attracted to a lone pair on F, O or N; about
 \(10\)--\(40\ \mathrm{kJ\,mol^{-1}}\). Intermolecular hydrogen bonds raise boiling points and solubility and make ice
@@ -4966,7 +5645,10 @@ less dense than water; intramolecular ones (2-nitrophenol) lower boiling points.
 give the oxidation numbers of \chref{ch:redox}; hydrogen bonding and dipoles underlie the intermolecular forces of
 \chref{ch:gases}. In Volume~II, hybridisation and bond polarity open \chref{ch:orgfound}, resonance is the central
 tool of \chref{ch:electronic}, and \(\sigma\) and \(\pi\) bonds explain the reactions of alkenes and alkynes in
-\chref{ch:hydrocarbons}.
+\chref{ch:hydrocarbons}; the inductive effect, hyperconjugation and aromaticity of \chref{ch:electronic} and the
+frontier orbitals of \chref{ch:carbonyl} rest on this chapter. In Volume~III, inner-orbital hybrids and back-bonding
+return in \chref{ch:coordination}, the HSAB principle in \chref{ch:metallurgy}, and infrared absorption in
+\chref{ch:environment}.
 
 \section{Problem Types}\label{sec:bond-problem-types}
 

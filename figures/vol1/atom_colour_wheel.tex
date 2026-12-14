@@ -1,0 +1,32 @@
+% fig:atom-colour-wheel: (a) colour wheel of complementary colours; (b) HOMO-LUMO gap against conjugation length
+\begin{tikzpicture}
+% (a) colour wheel
+\begin{scope}
+\def\R{1.75}
+\foreach \a/\c/\n/\w/\tc in {90/red!85!black/red/620--700/white,30/orange/orange/590--620/cInk,-30/yellow!90!orange/yellow/570--590/cInk,-90/green!60!black/green/495--570/white,-150/blue!80!cyan/blue/450--495/white,150/violet!80!blue/violet/400--450/white}{
+  \fill[\c] (0,0) -- (\a-30:\R) arc[start angle=\a-30,end angle=\a+30,radius=\R] -- cycle;
+  \node[font=\footnotesize,text=\tc,align=center] at (\a:1.12) {\n\\[-1pt]\scriptsize \w};
+}
+\draw[white,line width=1pt] (0,0) circle[radius=\R];
+\draw[cInk,thin line] (0,0) circle[radius=\R];
+\node[font=\small] at (0,-2.25) {(a) opposite sectors are};
+\node[font=\small] at (0,-2.7) {complementary (nm)};
+\end{scope}
+% (b) gap against conjugation
+\begin{scope}[xshift=3.0cm,yshift=-1.75cm]
+\def\s{0.45}
+\fill[cAmber!25] (0,1.77*\s) rectangle (5.7,3.10*\s);
+\node[font=\scriptsize,anchor=west,align=left,text=cAmber!70!black] at (4.85,2.43*\s) {visible\\[-2pt]window};
+\draw[thin line,-bookhead] (0,0) -- (0,8.2*\s) node[above,font=\footnotesize] {gap / eV};
+\draw[thin line] (0,0) -- (5.7,0);
+\foreach \y in {0,2,4,6,8} {\draw[thin line] (0,\y*\s) -- (-0.08,\y*\s) node[left,font=\scriptsize] {\y};}
+\foreach \x/\e/\l/\n/\c in {0.7/7.25/171/1/cPrim,1.7/5.71/217/2/cPrim,2.7/4.81/258/3/cPrim,4.4/2.76/450/11/cCrim}{
+  \fill[\c] (\x-0.28,0) rectangle (\x+0.28,\e*\s);
+  \node[font=\scriptsize,above] at (\x,\e*\s) {\l\,nm};
+  \node[font=\scriptsize,below] at (\x,0) {\n};
+}
+\node[font=\scriptsize] at (3.55,0.6) {$\cdots$};
+\node[font=\footnotesize] at (2.6,-0.62) {number of conjugated C{=}C};
+\node[font=\small] at (2.6,-1.1) {(b) longer chain, smaller gap};
+\end{scope}
+\end{tikzpicture}

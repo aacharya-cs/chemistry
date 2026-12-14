@@ -1,6 +1,6 @@
-% fig:carbonyl-pi-mo-levels: the pi molecular orbitals of C=O from a carbon 2p and a lower-lying oxygen 2p
-% orbital. The bonding pi lies nearer O 2p and is larger on O; the empty pi* lies nearer C 2p and is larger
-% on C. The oxygen lone pair (n) is the highest filled level. Schematic energies.  Cached by \tikzfig.
+% fig:bond-heteronuclear-pi-mo: the pi molecular orbitals of C=O from a carbon 2p and a lower-lying oxygen 2p
+% orbital (adapted from Vol II fig:carbonyl-pi-mo-levels). Bonding pi nearer O 2p and larger on O; empty pi* nearer
+% C 2p and larger on C (the LUMO); the oxygen lone pair n is the HOMO. Schematic energies.  Cached by \tikzfig.
 \begin{tikzpicture}[font=\footnotesize]
 % energy axis
 \draw[-bookhead,thin line,cInk] (-2.1,-2.4) -- (-2.1,3.9) node[above] {energy};
@@ -28,7 +28,7 @@
 % level labels
 \node[anchor=east] at (2.75,2.75) {$\pi^*$};
 \node[anchor=east] at (2.75,-1.65) {$\pi$};
-\node[anchor=west,cTeal] at (4.05,0.15) {$n$: O lone pair};
+\node[anchor=north,cTeal,align=center] at (3.4,0.0) {$n$: O lone pair\\(the \textbf{HOMO})};
 % pi* sketch (above its level): large lobe on C, small on O, phases opposite across the bond
 \begin{scope}[shift={(3.4,3.55)}]
 \draw[thin line,cInk] (-0.35,0) -- (0.35,0);
@@ -37,7 +37,7 @@
 \fill[cCrim!30,draw=cCrim,thin line] (0.35,0.13) ellipse (0.07 and 0.13);
 \fill[cPrim!35,draw=cPrim,thin line] (0.35,-0.13) ellipse (0.07 and 0.13);
 \end{scope}
-\node[anchor=west,align=left] at (4.3,3.55) {$\pi^*$ (empty): larger lobe on \textbf{C};\\the orbital a nucleophile fills};
+\node[anchor=west,align=left] at (4.3,3.55) {$\pi^*$ (empty), the \textbf{LUMO}: larger lobe on \textbf{C};\\an electron-pair donor fills it at carbon};
 % pi sketch (below its level): small lobe on C, large on O, same phase across the bond
 \begin{scope}[shift={(3.4,-2.6)}]
 \fill[cPrim!35,draw=cPrim,thin line] (-0.35,0.13) ellipse (0.07 and 0.13);

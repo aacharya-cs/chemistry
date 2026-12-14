@@ -19,12 +19,12 @@ those trends can predict. It starts from the configurations \(ns^1\) and \(ns^2\
 radii, ionisation enthalpies and electronegativities of \chref{ch:periodic}, and uses them to explain the physical
 properties of the metals and the colours they give to a flame (the line spectra of \chref{ch:atom}). It then turns
 to their reactions with air, water, hydrogen, the halogens and acids, all of them the metal giving up electrons:
-the electrode potentials of \chref{ch:redox} measure how readily, and an energy cycle built with Hess's law
-(\chref{ch:thermo}) explains why lithium, with the highest ionisation enthalpy of its group, nevertheless has the
+the electrode potentials of \chref{ch:redox} measure how readily, and the energy cycle of \chref{ch:redox}
+(Section~\ref{sec:redox-energy-cycles}) explains why lithium, with the highest ionisation enthalpy of its group, nevertheless has the
 most negative standard potential of all. The blue solutions of the metals in liquid ammonia, which Volume~II used to
 reduce alkynes (\chref{ch:hydrocarbons}), get their explanation here. The compounds come next. Whether a salt
 dissolves, and whether it falls apart on heating, is a contest between the lattice enthalpy of \chref{ch:bonding}
-and the hydration enthalpy of \chref{ch:thermo}; that one contest explains the solubility and stability trends
+and the hydration enthalpy, decided by the size rules of \chref{ch:thermo} (Section~\ref{sec:thermo-size-rules}); that one contest explains the solubility and stability trends
 that older books simply list. The small size of lithium and beryllium explains their anomalies and the diagonal
 relationship of \chref{ch:periodic}. The chapter ends with six compounds of industrial importance: sodium chloride,
 sodium hydroxide (made by the electrolysis of brine, \chref{ch:electrochem}), sodium carbonate (made by the Solvay
@@ -239,7 +239,7 @@ Section~\ref{sec:sblk-reducing}. First, what the low ionisation enthalpies do to
 
 Metals are usually described as hard, dense and high-melting. Sodium breaks every rule\index{s-block elements!physical properties}: it cuts like cheese, floats on
 water and melts at \(371\ \mathrm{K}\), below the boiling point of water. Why? A metal is a lattice of cations held
-together by a ``sea'' of delocalised valence electrons; the strength of this metallic bonding grows with the number
+together by a ``sea'' of delocalised valence electrons (\chref{ch:solidstate}, Section~\ref{sec:solid-metallic-bond}); the strength of this metallic bonding grows with the number
 of electrons each atom contributes and with how close the cations sit to them. An alkali metal contributes only one
 electron per atom, and its cations are large, so the bonding is weak. Weak bonding means a low melting point, a low
 enthalpy of atomisation (the \(108\ \mathrm{kJ\,mol^{-1}}\) for sodium in the Born--Haber cycle of
@@ -388,51 +388,33 @@ weakest of the group in water (\(-2.71\ \mathrm{V}\)).
 
 \subsubsection{Why lithium has the most negative potential: an energy cycle}
 
-The resolution is that an ionisation enthalpy describes a gaseous atom losing an electron into a vacuum, while an
-electrode potential\index{standard electrode potential} describes a solid metal losing an electron and leaving an ion in water. Hess's law
-(\chref{ch:thermo}, Section~\ref{sec:thermo-law-must-true}) lets us split the second process into steps we know.
+The resolution was given in \chref{ch:redox} (Section~\ref{sec:redox-energy-cycles}): an ionisation enthalpy describes a
+gaseous atom losing an electron into a vacuum, while an electrode potential\index{standard electrode potential} describes
+a solid metal leaving an ion in water. Hess's law splits that change into atomisation (for a metal, sublimation),
+ionisation and hydration,
+\[
+\mathrm{M(s)} \xrightarrow{\ \Delta_\mathrm{a}H\ } \mathrm{M(g)} \xrightarrow{\ \Delta_\mathrm{i}H_1\ }
+\mathrm{M^+(g)} \xrightarrow{\ \Delta_\mathrm{hyd}H\ } \mathrm{M^+(aq)},\qquad
+X_\mathrm{M} = \Delta_\mathrm{a}H + \Delta_\mathrm{i}H_1 + \Delta_\mathrm{hyd}H .
+\]
+The smaller \(X_\mathrm{M}\), the more negative \(E^\circ\); comparing two metals, the hydrogen side cancels and
+\(\Delta E^\circ \approx \Delta X/nF\) (\(96.5\ \mathrm{kJ\,mol^{-1}}\) per volt), if the entropy changes are similar.
+Lithium\index{lithium!reducing power} pays the most for the first two steps but gets back far more than any other alkali
+metal in the third, because its ion is tiny and water can crowd close to it (\chref{ch:redox},
+Figure~\ref{fig:redox-li-na-cycle}). Here the cycle is applied to the whole group.
 
-\begin{derivbox}{The energy cycle behind an electrode potential}
-\begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item The half-reaction whose potential we want is, read as an oxidation, \(\mathrm{M(s)} \to \mathrm{M^+(aq) + e^-}\).
-  In a cell the electron is passed to the standard hydrogen electrode, and that part of the process is the same
-  whichever metal is used; so in \emph{comparing} metals only the steps that turn \(\mathrm{M(s)}\) into
-  \(\mathrm{M^+(aq)}\) differ.
-\item Break the change into three steps, each with a known enthalpy:
-  \[
-  \mathrm{M(s)} \xrightarrow{\ \Delta_\mathrm{sub}H\ } \mathrm{M(g)} \xrightarrow{\ \Delta_\mathrm{i}H_1\ }
-  \mathrm{M^+(g)} \xrightarrow{\ \Delta_\mathrm{hyd}H\ } \mathrm{M^+(aq)}.
-  \]
-  Sublimation pulls an atom out of the metal (costs energy); ionisation removes its electron (costs energy);
-  hydration surrounds the ion with water molecules whose negative oxygen ends point at it (releases energy).
-\item By Hess's law the enthalpy of the whole change is the sum,
-  \[
-  \Delta H(\mathrm{M(s) \to M^+(aq)}) = \Delta_\mathrm{sub}H + \Delta_\mathrm{i}H_1 + \Delta_\mathrm{hyd}H .
-  \]
-\item The smaller (less positive) this sum, the more easily the metal becomes an aqueous ion, and the more negative
-  its \(E^\circ\). For two metals, \(\Delta_\mathrm{r}G^\circ = -nFE^\circ\) (\chref{ch:redox},
-  Section~\ref{sec:redox-cell-potential-gibbs}) with \(n = 1\) gives
-  \(E^\circ_1 - E^\circ_2 \approx (\Delta H_1 - \Delta H_2)/F\), if the entropy changes of the two are similar.
-\end{enumerate}
-\end{derivbox}
+\begin{exbox}{The cycle across group 1}\label{ex:sblk-li-cycle}
+Use \(\Delta_\mathrm{a}H\) (Li \(159\), Na \(108\), K \(89\), Rb \(81\), Cs \(77\ \mathrm{kJ\,mol^{-1}}\)) with the
+ionisation and hydration enthalpies of Table~\ref{tab:sblk-group1-data} to find \(X_\mathrm{M}\) for each alkali metal.
+Which should have the most negative potential? Estimate \(E^\circ(\mathrm{Li^+/Li}) - E^\circ(\mathrm{Na^+/Na})\).
 
-\inwords{Getting an aqueous ion from a lump of metal means pulling the atom out, stripping its electron, and then letting water
-wrap round the ion. Lithium\index{lithium!reducing power} pays the most for the first two steps but gets back far more than anyone else in the third,
-because its ion is tiny and water can crowd close to it.}
-
-\begin{exbox}{The cycle for lithium and sodium}\label{ex:sblk-li-cycle}
-Use \(\Delta_\mathrm{sub}H\) (Li \(159\), Na \(108\), K \(89\), Rb \(81\), Cs \(77\ \mathrm{kJ\,mol^{-1}}\)) with the
-ionisation and hydration enthalpies of Table~\ref{tab:sblk-group1-data} to find
-\(\Delta H(\mathrm{M(s) \to M^+(aq)})\) for each alkali metal. Which should have the most negative potential? Estimate
-\(E^\circ(\mathrm{Li^+/Li}) - E^\circ(\mathrm{Na^+/Na})\) and compare with the measured difference.
-
-\textbf{What we know.} Three enthalpies for each metal; \(F = 96\,485\ \mathrm{C\,mol^{-1}}\).
-\textbf{What we want.} The sum for each metal; the potential difference for Li and Na.
-\textbf{Plan.} Add the three steps (derivation above); divide the Li--Na difference by \(F\).
+\textbf{What we know.} Three enthalpies for each metal; \(F = 96.5\ \mathrm{kJ\,mol^{-1}\,V^{-1}}\).
+\textbf{What we want.} \(X_\mathrm{M}\) for each metal; the potential difference for Li and Na.
+\textbf{Plan.} Add the three steps; divide the Li--Na difference by \(F\).
 
 \begin{center}\small
 \begin{tabular}{@{}lrrrr@{}}\toprule
-metal & \(\Delta_\mathrm{sub}H\) & \(\Delta_\mathrm{i}H_1\) & \(\Delta_\mathrm{hyd}H\) & sum / \(\mathrm{kJ\,mol^{-1}}\)\\\midrule
+metal & \(\Delta_\mathrm{a}H\) & \(\Delta_\mathrm{i}H_1\) & \(\Delta_\mathrm{hyd}H\) & \(X_\mathrm{M}\) / \(\mathrm{kJ\,mol^{-1}}\)\\\midrule
 Li & 159 & 520 & \(-506\) & \textbf{173}\\
 Na & 108 & 496 & \(-406\) & 198\\
 K & 89 & 419 & \(-330\) & 178\\
@@ -442,34 +424,16 @@ Cs & 77 & 374 & \(-276\) & 175\\\bottomrule
 \end{center}
 
 \textbf{Solve.} Lithium has the smallest sum, \(173\ \mathrm{kJ\,mol^{-1}}\), so it should have the most negative
-potential, and sodium (198) the least negative. Compared with sodium, lithium pays \(51\ \mathrm{kJ}\) more to
-sublime and \(24\ \mathrm{kJ}\) more to ionise, \(75\ \mathrm{kJ}\) in all, but gets back \(100\ \mathrm{kJ}\) more on
-hydration: net, \(25\ \mathrm{kJ}\) in its favour. So
-\[
-E^\circ(\mathrm{Li^+/Li}) - E^\circ(\mathrm{Na^+/Na}) \approx \frac{(173 - 198)\times10^{3}\ \mathrm{J\,mol^{-1}}}{96\,485\ \mathrm{C\,mol^{-1}}} = -0.26\ \mathrm{V}.
-\]
-\textbf{Check.} Measured, with the NCERT values: \(-3.05 - (-2.71) = -0.34\ \mathrm{V}\). The sign and most of the size are right; the rest
-is the entropy change left out of the cycle. The sums for Li, Rb, Cs and K lie within \(5\ \mathrm{kJ\,mol^{-1}}\) of
-one another and sodium's is well above them; the modern measured potentials show the same pattern, Li \(-3.04\) (NCERT \(-3.05\)), Cs
-\(-3.03\), Rb \(-2.98\), K \(-2.93\), with Na last at \(-2.71\ \mathrm{V}\). (Rb and Cs, \(1\ \mathrm{kJ}\) apart in
-the cycle, appear in the opposite order: a difference that small is within the uncertainty of the data.)
+potential, and sodium (198) the least negative: \(E^\circ(\mathrm{Li^+/Li}) - E^\circ(\mathrm{Na^+/Na}) \approx
+(173 - 198)/96.5 = -0.26\ \mathrm{V}\). The gain is all in hydration: the water molecules approach the \(60\) pm
+\(\mathrm{Li^+}\) far more closely than the \(95\) pm \(\mathrm{Na^+}\).
+
+\textbf{Check.} Measured, with the NCERT values: \(-3.05 - (-2.71) = -0.34\ \mathrm{V}\); the rest is the entropy left out
+of the cycle. The sums for Li, Rb, Cs and K lie within \(5\ \mathrm{kJ\,mol^{-1}}\) of one another and sodium's is well
+above them; the modern measured potentials show the same pattern, Li \(-3.04\) (NCERT \(-3.05\)), Cs \(-3.03\), Rb
+\(-2.98\), K \(-2.93\), with Na last at \(-2.71\ \mathrm{V}\). (Rb and Cs, \(1\ \mathrm{kJ}\) apart in the cycle, appear
+in the opposite order: a difference that small is within the uncertainty of the data.)
 \end{exbox}
-
-\begin{figure}[htbp]
-\centering
-\tikzfig{sblk_li_cycle}
-\figcaption{fig:sblk-li-cycle}{The energy cycle for \(\mathrm{M(s)} \to \mathrm{M^+(aq)}\), drawn to scale for lithium and sodium
-(\(\mathrm{kJ\,mol^{-1}}\)). Lithium climbs higher (larger sublimation and ionisation enthalpies) but falls much further on
-hydration, because water molecules pack tightly round the small \(\mathrm{Li^+}\) ion; it ends \(25\ \mathrm{kJ\,mol^{-1}}\)
-lower than sodium, which is why its electrode potential is more negative.}
-\end{figure}
-
-Figure~\ref{fig:sblk-li-cycle} shows where the difference comes from: the hydration step. Why is the hydration of
-\(\mathrm{Li^+}\) so large? Hydration is the attraction between the ion and the dipoles of the surrounding water
-molecules, and like any electrostatic attraction it grows as the charges come closer. A water molecule can approach
-the \(60\) pm lithium ion far more closely than the \(95\) pm sodium ion, so each of its neighbours is held more
-tightly. This is the same \(z/r\), the charge density, that decided polarising power in Fajans' rules
-(\chref{ch:bonding}, Section~\ref{sec:bond-covalent-character-ionic}).
 
 The same cycle works for group~2 with two ionisations and the hydration of \(\mathrm{M^{2+}}\). Per electron it gives
 beryllium \(243\), magnesium \(208\) and calcium \(168\ \mathrm{kJ\,mol^{-1}}\) (with sublimation enthalpies 324, 147 and
@@ -579,21 +543,13 @@ lattice can hold.}
 
 \subsubsection{Why the oxide depends on the size of the cation}
 
-Why should lithium stop at the oxide while potassium goes on to the superoxide? The answer is the lattice enthalpy
-(\chref{ch:bonding}, Section~\ref{sec:bond-lattice-enthalpy}), which grows as the ions get smaller and closer. Think of
-the peroxide falling apart: \(\mathrm{M_2O_2} \to \mathrm{M_2O + \tfrac12O_2}\). The large \(\mathrm{O_2^{2-}}\) ion is replaced by
-the small \(\mathrm{O^{2-}}\), so the ions come closer and the lattice enthalpy rises. How much it rises depends on the
-cation. With a small cation such as \(\mathrm{Li^+}\) the distance \(r_+ + r_-\) is dominated by the anion, so shrinking the
-anion shrinks the distance a lot and the gain is large: lithium peroxide decomposes and lithium burns to the oxide. With a
-large cation such as \(\mathrm{K^+}\) the cation dominates the distance, so changing the anion gains little lattice enthalpy,
-and the larger anions survive. The rule is general, and it recurs in the stability of carbonates and nitrates
+Why should lithium stop at the oxide while potassium goes on to the superoxide? The answer is the size rule of
+\chref{ch:thermo} (Section~\ref{sec:thermo-size-rules}): \emph{large cations stabilise large anions}. When the peroxide
+falls apart, \(\mathrm{M_2O_2} \to \mathrm{M_2O + \tfrac12O_2}\), the large \(\mathrm{O_2^{2-}}\) ion is replaced by the small
+\(\mathrm{O^{2-}}\) and the lattice enthalpy (\(\propto 1/(r_+ + r_-)\)) rises. With the small \(\mathrm{Li^+}\) the anion
+dominates \(r_+ + r_-\), the gain is large, lithium peroxide decomposes and lithium burns to the oxide; with the large
+\(\mathrm{K^+}\) the gain is small and the superoxide survives. The rule recurs in the stability of carbonates and nitrates
 (Section~\ref{sec:sblk-oxoacid-salts}).
-
-\begin{ideabox}{Large cations stabilise large anions}
-A large, easily decomposed anion (peroxide, superoxide, carbonate, hydrogencarbonate, nitrate) survives best in a lattice
-with a large cation. With a small cation, conversion to a smaller anion (usually \(\mathrm{O^{2-}}\)) gains so much lattice
-enthalpy that the compound decomposes. The small cation also polarises the large anion and weakens its internal bonds.
-\end{ideabox}
 
 \inwords{A small cation wants a small partner: swap a bulky anion for a compact one and the ions pull much closer together.
 A large cation is already big, so the swap gains it little, and it keeps its bulky partner.}
@@ -878,54 +834,26 @@ solids. Older textbooks give their properties as a set of trends to be learned: 
 sulphates less soluble, carbonates more stable to heat, and so on. Each of these is the result of the same contest
 between two energies that \chref{ch:bonding} and \chref{ch:thermo} have already met: the lattice enthalpy that holds
 the solid together, and the hydration enthalpy released when its ions go into water (or, for a decomposition, the
-lattice enthalpies of the solid before and after). This part sets up the contest once, and then reads the oxides,
+lattice enthalpies of the solid before and after). This part recalls that contest, and then reads the oxides,
 hydroxides, halides and salts of oxoacids from it.
 
 \subsection{Lattice enthalpy against hydration enthalpy}\label{sec:sblk-contest}
 
 \subsubsection{Why a salt dissolves, or does not}
 
-Dissolving an ionic solid can be pictured in two steps (\chref{ch:thermo}, Section~\ref{sec:thermo-family-solution}):
-pull the lattice apart\index{enthalpy of solution}\index{enthalpy!of solution} into gaseous ions, which costs the lattice enthalpy, then let water surround the ions, which
-releases the hydration enthalpy.
-
-\begin{keybox}{The enthalpy of solution}
-\[
-\Delta_\mathrm{sol}H = \Delta_\mathrm{lattice}H + \Delta_\mathrm{hyd}H ,
-\]
-with \(\Delta_\mathrm{lattice}H\) positive (the NCERT convention of \chref{ch:bonding}) and \(\Delta_\mathrm{hyd}H\), the
-sum for all the ions, negative. A salt tends to be soluble when hydration outweighs the lattice.
-\end{keybox}
-
-\inwords{Water has to beat the crystal. If the ions gain more from being wrapped in water than they lose by leaving the
-lattice, the salt dissolves.}
-
-Both energies are electrostatic and both grow as the ions get smaller, so going down a group both shrink. The question
-is always which shrinks faster, and the answer depends on how they depend on size.
-\begin{itemize}[itemsep=1pt]
-\item The \textbf{lattice enthalpy}\index{lattice enthalpy} depends on the distance between the ion centres,
-  \(\Delta_\mathrm{lattice}H \propto z_+z_-/(r_+ + r_-)\) (\chref{ch:bonding}). In a sum, the \emph{larger} radius
-  dominates: if the anion is large, changing the cation hardly changes the lattice enthalpy.
-\item The \textbf{hydration enthalpy}\index{hydration enthalpy} is the sum of separate terms for the cation and the anion, each larger for a smaller
-  ion (roughly \(\propto z^2/r\) for each). Here the \emph{smaller} ion dominates, because its term is the big one.
-\end{itemize}
-Put the two together. When the ions are very different in size, the small one contributes a large hydration enthalpy,
-while the lattice enthalpy is held down by the large one: hydration wins and the salt dissolves. When the ions are
-similar in size, the lattice gains as much as hydration does, and the salt is often insoluble.
-
-\begin{ideabox}{Matched sizes are insoluble}
-Salts whose cation and anion are of similar size tend to be insoluble\index{solubility!of s-block salts} (LiF, \(\mathrm{Mg(OH)_2}\), \(\mathrm{BaSO_4}\)); salts
-with a large mismatch tend to be soluble (CsF, \(\mathrm{Ba(OH)_2}\), \(\mathrm{MgSO_4}\)). Down a group, solubility therefore
-\emph{rises} for salts of a small anion (\(\mathrm{F^-}\), \(\mathrm{OH^-}\)) and \emph{falls} for salts of a large anion
-(\(\mathrm{SO_4^{2-}}\), \(\mathrm{CO_3^{2-}}\)).
-\end{ideabox}
+\chref{ch:thermo} (Sections~\ref{sec:thermo-family-solution} and~\ref{sec:thermo-size-rules}) set up the contest:
+the enthalpy of solution\index{enthalpy of solution}\index{enthalpy!of solution} is
+\(\Delta_\mathrm{sol}H = \Delta_\mathrm{lattice}H + \Delta_\mathrm{hyd}H\), two large terms of opposite
+sign. The lattice enthalpy\index{lattice enthalpy} goes as \(|z_+z_-|/(r_+ + r_-)\), so the \emph{larger} ion dominates it;
+the hydration enthalpy\index{hydration enthalpy} is a sum of terms each roughly \(\propto z^2/r\), so the \emph{smaller} ion
+dominates it. Hence the size-match rule: salts\index{solubility!of s-block salts} whose cation and anion are of similar size
+tend to be insoluble, those with a large mismatch soluble; down a group, solubility \emph{rises} for salts of a small anion
+(\(\mathrm{F^-}\), \(\mathrm{OH^-}\)) and \emph{falls} for salts of a large anion (\(\mathrm{SO_4^{2-}}\),
+\(\mathrm{CO_3^{2-}}\)). It is an empirical summary (entropy of solution also counts), reliable for trends and poor for
+close cases.
 
 \inwords{A small ion loves water; a big ion barely notices it. Pair a small ion with a big one and the small one drags the
 salt into solution, because the big partner keeps the crystal weak. Pair like with like and the crystal holds.}
-
-This rule is an empirical summary, made plausible by the two dependences above rather than derived from them: the
-energies are large numbers whose small difference decides the result, and the entropy of solution (which is not small for
-highly charged ions that order the water round them) also matters. So it predicts trends reliably and close cases poorly.
 
 \begin{exbox}{Using the size rule}\label{ex:sblk-size-rule}
 Which is more soluble in water in each pair, and why? (a) LiF or CsF; (b) \(\mathrm{MgSO_4}\) or \(\mathrm{BaSO_4}\);
@@ -947,17 +875,17 @@ while CsF is very soluble; \(\mathrm{BaSO_4}\) is the classic insoluble precipit
 
 \subsubsection{Why a salt decomposes on heating, or does not}
 
-The second question, whether a salt survives heating, is answered by the same energies in a different combination.
-Take the carbonates, \(\mathrm{MCO_3(s)} \to \mathrm{MO(s) + CO_2(g)}\). Every such decomposition releases a gas, so its entropy change
-is large, positive and about the same for every metal (near \(+170\ \mathrm{J\,K^{-1}\,mol^{-1}}\)). By
-\(\Delta_\mathrm{r}G^\circ = \Delta_\mathrm{r}H^\circ - T\Delta_\mathrm{r}S^\circ\) (\chref{ch:thermo}, Section~\ref{sec:thermo-temperature-dependence-crossover}) each
-carbonate decomposes above the temperature \(T = \Delta_\mathrm{r}H^\circ/\Delta_\mathrm{r}S^\circ\), so the order of stability is the order of
-\(\Delta_\mathrm{r}H^\circ\). And \(\Delta_\mathrm{r}H^\circ\) is dominated by the change of lattice: the large carbonate ion is replaced by the small oxide
-ion. With a small cation that change gains a great deal of lattice enthalpy, \(\Delta_\mathrm{r}H^\circ\) is small and the carbonate breaks up
-easily; with a large cation it gains little and the carbonate survives. This is the ``large cations stabilise large anions''
-rule of Section~\ref{sec:sblk-air} again. There is also a picture in terms of polarisation\index{polarisation of ions} (Fajans' rules\index{Fajans' rules}): a small,
-highly charged cation pulls electron density from the carbonate ion towards itself, weakening the C--O bond nearest to it
-and preparing the ion to fall apart into \(\mathrm{O^{2-}}\) and \(\mathrm{CO_2}\).
+The second question, whether a salt survives heating, is answered by the same rule (\chref{ch:thermo},
+Section~\ref{sec:thermo-size-rules}). Take the carbonates, \(\mathrm{MCO_3(s)} \to \mathrm{MO(s) + CO_2(g)}\). Every such
+decomposition releases a gas, so \(\Delta_\mathrm{r}S^\circ\) is large, positive and about the same for every metal (near
+\(+170\ \mathrm{J\,K^{-1}\,mol^{-1}}\)); each carbonate decomposes above \(T = \Delta_\mathrm{r}H^\circ/\Delta_\mathrm{r}S^\circ\)
+(\chref{ch:thermo}, Section~\ref{sec:thermo-temperature-dependence-crossover}), so the order of stability is the order of
+\(\Delta_\mathrm{r}H^\circ\). Replacing the large carbonate ion by the small oxide ion gains much lattice enthalpy with a
+small cation (\(\Delta_\mathrm{r}H^\circ\) small, easy decomposition) and little with a large one: large cations stabilise
+large anions, as in Section~\ref{sec:sblk-air}. In the polarisation\index{polarisation of ions} picture (Fajans'
+rules\index{Fajans' rules}, \chref{ch:bonding}, Section~\ref{sec:bond-covalent-character-ionic}) a small, highly charged
+cation pulls electron density from the carbonate ion, weakening the C--O bond nearest to it and preparing the ion to fall
+apart into \(\mathrm{O^{2-}}\) and \(\mathrm{CO_2}\).
 
 \begin{exbox}{How hot must a carbonate be heated?}\label{ex:sblk-carbonate-stability}
 Standard enthalpy and entropy changes for \(\mathrm{MCO_3(s)} \to \mathrm{MO(s) + CO_2(g)}\) are: \(\mathrm{MgCO_3}\) \(+100.6\ \mathrm{kJ\,mol^{-1}}\),
@@ -1000,12 +928,8 @@ small oxide ion.}
 Figure~\ref{fig:sblk-carbonates} shows the same numbers. The two energies have now been put to work on both questions; the
 rest of the part applies them to each family of compounds in turn.
 
-\begin{misconception}
-``A carbonate that is more stable to heat\index{thermal stability!of carbonates} must have a stronger lattice.'' The barium carbonate lattice is in fact
-\emph{weaker} than the magnesium carbonate lattice (larger cation). What matters is the \emph{change} in lattice enthalpy
-between the carbonate and the oxide formed from it. That change is large for magnesium and small for barium, so barium
-carbonate has less to gain by decomposing. Stability questions are always about the difference between the two sides.
-\end{misconception}
+As \chref{ch:thermo} warns, the more stable barium carbonate\index{thermal stability!of carbonates} has the
+\emph{weaker} lattice: what matters is the \emph{change} in lattice enthalpy from carbonate to oxide.
 
 \subsection{Oxides and hydroxides}\label{sec:sblk-oxides-hydroxides}
 
@@ -1097,7 +1021,8 @@ hydrate hydrolyses instead of dehydrating,
 \mathrm{MgCl_2\cdot6H_2O \xrightarrow{\ heat\ } MgO + 2HCl + 5H_2O}.
 \]
 Anhydrous \(\mathrm{MgCl_2}\) (and \(\mathrm{BeCl_2}\)) must be made by heating the hydrate in a stream of dry hydrogen chloride,
-which pushes the equilibrium back (Le Chatelier, \chref{ch:equilibrium}). Calcium chloride, with its larger cation, can be
+which pushes the equilibrium back (Le Chatelier, \chref{ch:equilibrium}, Section~\ref{sec:eqm-predicting-direction-reaction}; the
+hydrolysis of a hydrated cation is that of Section~\ref{sec:eqm-salt-hydrolysis}). Calcium chloride, with its larger cation, can be
 dehydrated by heat alone.
 
 \subsection{Salts of oxoacids: carbonates, hydrogencarbonates, nitrates and sulphates}\label{sec:sblk-oxoacid-salts}
@@ -1203,7 +1128,7 @@ sulphate, in \(\mathrm{mg\,L^{-1}}\).
 \(1.05\times10^{-5}\times137.33 = 1.44\times10^{-3}\ \mathrm{g\,L^{-1}}\), or \(1.4\ \mathrm{mg\,L^{-1}}\).
 \textbf{Check.} A very small concentration, which is why the meal is safe; a soluble barium salt such as the chloride would be lethal.
 Barium shows well on X-rays because its atoms have 56 electrons each to scatter them. In the stomach the sulphate in the meal also
-suppresses the solubility further (the common-ion effect, \chref{ch:equilibrium}).
+suppresses the solubility further (the common-ion effect, \chref{ch:equilibrium}, Section~\ref{sec:eqm-common-ion-effect-28}).
 \end{exbox}
 
 \begin{misconception}
@@ -1310,9 +1235,10 @@ and every chlorine bridges two beryllium atoms, so each beryllium has an octet. 
 chlorine lone pairs; once formed, the two Be--Cl bonds of each bridge are equivalent. Lone pairs on chlorine are not drawn.}
 \end{figure}
 
-The electron deficiency makes beryllium chloride a Lewis acid (\chref{ch:equilibrium}): it accepts lone pairs from ether,
+The electron deficiency makes beryllium chloride a Lewis acid (\chref{ch:equilibrium}, Section~\ref{sec:eqm-three-theories-increasing}): it accepts lone pairs from ether,
 ammonia or chloride, forming \(\mathrm{[BeCl_4]^{2-}}\). In water the tiny ion is surrounded by exactly four water molecules,
-\(\mathrm{[Be(H_2O)_4]^{2+}}\), and it polarises them so strongly that the solution is acidic:
+\(\mathrm{[Be(H_2O)_4]^{2+}}\), and it polarises them so strongly that the solution is acidic (as for the aqua ions of \chref{ch:equilibrium},
+Section~\ref{sec:eqm-salt-hydrolysis}):
 \[
 \mathrm{[Be(H_2O)_4]^{2+} + H_2O \rightleftharpoons [Be(H_2O)_3(OH)]^+ + H_3O^+}.
 \]
@@ -1595,8 +1521,8 @@ solution of sodium carbonate with carbon dioxide, when the less soluble hydrogen
 \]
 It is a white powder, much less soluble than the carbonate. Its solution is only mildly alkaline, pH about \(8.3\), because the
 hydrogencarbonate ion is amphiprotic: it can lose a proton or gain one, and for such an ion
-\(\mathrm{pH} \approx \tfrac12(\mathrm{p}K_{a1} + \mathrm{p}K_{a2}) = \tfrac12(6.37 + 10.33) = 8.35\), independent of concentration (stated
-here without derivation; it follows from the two equilibria with \([\mathrm{H_2CO_3}] \approx [\mathrm{CO_3^{2-}}]\)). On heating above about
+\(\mathrm{pH} \approx \tfrac12(\mathrm{p}K_{a1} + \mathrm{p}K_{a2}) = \tfrac12(6.37 + 10.33) = 8.35\), independent of concentration (derived in \chref{ch:equilibrium},
+Section~\ref{sec:eqm-species-fractions}). On heating above about
 \(370\ \mathrm{K}\) it decomposes, \(\mathrm{2NaHCO_3} \to \mathrm{Na_2CO_3 + H_2O + CO_2}\).
 
 Each use comes from one of these properties. The carbon dioxide released by heat, or by an acid, raises dough and cakes: baking powder is
@@ -1902,7 +1828,7 @@ levels in \(\mathrm{J\,mol^{-1}}\), and compare it with the energy of the transi
 
 \begin{archetype}{Energy cycles and electrode potentials}\label{arch:sblk-3}
 \tell The question asks why lithium (or calcium) has an unexpectedly negative \(E^\circ\), or gives enthalpies and asks for a potential difference.
-\method Sum \(\Delta_\mathrm{sub}H + \Delta_\mathrm{i}H + \Delta_\mathrm{hyd}H\) for \(\mathrm{M(s)} \to \mathrm{M^{n+}(aq)}\), per electron. The smaller the
+\method Sum \(\Delta_\mathrm{a}H + \Delta_\mathrm{i}H + \Delta_\mathrm{hyd}H\) for \(\mathrm{M(s)} \to \mathrm{M^{n+}(aq)}\), per electron. The smaller the
 sum, the more negative \(E^\circ\); differences in volts \(\approx\) difference in \(\mathrm{J\,mol^{-1}}\) divided by \(F\), neglecting entropy.
 \trap Using the ionisation enthalpy alone, which predicts lithium to be the weakest reducing agent of its group.
 
@@ -1911,7 +1837,7 @@ ionisation enthalpy (b) low sublimation enthalpy (c) very large hydration enthal
 \sol (c). Li has the highest ionisation and sublimation enthalpies of the group; only its hydration enthalpy, the largest by far, makes the cycle
 sum smallest.
 
-\prob{JEE Advanced}\label{prob:sblk-3-2} For potassium, \(\Delta_\mathrm{sub}H = 89\), \(\Delta_\mathrm{i}H_1 = 419\), \(\Delta_\mathrm{hyd}H = -330\);
+\prob{JEE Advanced}\label{prob:sblk-3-2} For potassium, \(\Delta_\mathrm{a}H = 89\), \(\Delta_\mathrm{i}H_1 = 419\), \(\Delta_\mathrm{hyd}H = -330\);
 for sodium 108, 496, \(-406\ \mathrm{kJ\,mol^{-1}}\). Estimate \(E^\circ(\mathrm{K^+/K}) - E^\circ(\mathrm{Na^+/Na})\).
 \sol Sums: K \(178\), Na \(198\ \mathrm{kJ\,mol^{-1}}\). Difference \(-20\ \mathrm{kJ\,mol^{-1}}\), so \(\Delta E^\circ \approx -20\,000/96\,485 =
 -0.21\ \mathrm{V}\) (measured \(-2.93 - (-2.71) = -0.22\ \mathrm{V}\)).
