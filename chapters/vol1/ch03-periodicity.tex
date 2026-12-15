@@ -152,9 +152,9 @@ Formula of chloride & \(\mathrm{ECl_3}\) & \(\mathrm{GaCl_3}\) & \(\mathrm{ECl_4
 \end{tablebox}
 
 \begin{exbox}{Predicting an atomic mass from the neighbours of a gap}\label{ex:periodic-eka-silicon}
-\textbf{Question.} In Mendeleev's table the gap below silicon (28.1) and above tin (118.7) had gallium (69.7)
-on its left and arsenic (74.9) on its right. Estimate the atomic mass of the missing element as Mendeleev did,
-by averaging its four neighbours.
+\textbf{Question.} In Mendeleev's table, once gallium had been found (1875), the gap below silicon (28.1) and above
+tin (118.7) had gallium (69.7) on its left and arsenic (74.9) on its right. Estimate the atomic mass of the missing
+element in Mendeleev's way, by averaging its four neighbours.
 
 \textbf{What we know.} The masses of the four neighbours: above, below, left and right.
 
@@ -1306,6 +1306,15 @@ or hydration enthalpy more than repays the second ionisation (\chref{ch:bonding}
 from the neon core (7733), and nothing can repay that.
 \end{remarkbox}
 
+The same arithmetic shows why some elements form no simple cations at all. Carbon has four valence electrons, so
+\(\mathrm{C^{4+}}\) would need no core electron; but its first four ionisation enthalpies are 1086, 2352, 4620 and
+6223 \(\mathrm{kJ\,mol^{-1}}\), about \(14\,300\ \mathrm{kJ\,mol^{-1}}\) in all, because each electron leaves an ion more
+highly charged than the last, from a small atom. No lattice or hydration enthalpy comes near repaying that, and
+\(\mathrm{C^{4-}}\) is no better (four extra electrons forced onto a small atom repel one another). Carbon therefore
+shares its electrons instead, in covalent bonds (\chref{ch:bonding}, and the whole of Volume~II). The rule of thumb is
+that a simple cation forms only when no more than about three electrons have to be removed (fewer for a small atom);
+beyond that, sharing wins.
+
 \begin{misconception}
 ``A low ionisation enthalpy means the element forms ions easily in water or in a crystal.'' Ionisation enthalpy
 describes isolated gaseous atoms only. Whether a metal actually reacts depends also on the energy released when its
@@ -1537,9 +1546,8 @@ slightly positive.}
 
 Unlike ionisation and electron-gain enthalpies it cannot be measured directly; it is a relative number, put on a
 scale. Pauling's scale\index{electronegativity!Pauling scale}, the one NCERT uses, was built from bond enthalpies: a bond between unlike atoms is stronger
-than the average of the two like bonds, by an amount that grows with the difference in electronegativity.
-(The construction is stated without proof here, because it needs bond-enthalpy data from \chref{ch:thermo}.) Pauling
-set fluorine, the most electronegative element, at \(4.0\). Mulliken's scale\index{electronegativity!Mulliken scale} is easier to understand: an atom that
+than the average of the two like bonds, by an amount that grows with the difference in electronegativity
+(the recipe and a worked example follow below). Pauling set fluorine, the most electronegative element, at \(4.0\). Mulliken's scale\index{electronegativity!Mulliken scale} is easier to understand: an atom that
 pulls hard on a bonding pair must both hold its own electron firmly (high ionisation energy) and attract an extra one
 (large electron affinity), so Mulliken took the average,
 \[
@@ -1554,6 +1562,42 @@ say, would be just the average of an H--H bond and a Cl--Cl bond. In fact it is 
 adds an electrical attraction between the slightly positive H end and the slightly negative Cl end. The size of
 that ``extra'' bond strength measures how unequally the pair is shared, and so measures the difference in
 electronegativity.
+
+Why a square root in Pauling's recipe? The unequal sharing leaves charges \(+\delta\) and \(-\delta\) on the two ends,
+and \(\delta\) grows roughly in proportion to the electronegativity difference \(\Delta\chi\). The extra attraction
+between the two charges is proportional to their product, \(\delta\times\delta\), so the extra bond strength grows as
+\((\Delta\chi)^2\). Turned round, \(\Delta\chi\) is proportional to the square root of the extra bond strength. Pauling
+measured the extra strength in electronvolts and set the constant of proportionality to 1, so that
+\begin{gather*}
+\Delta' = \Delta_\mathrm{bond}H(\mathrm{A{-}B}) - \tfrac12\left[\Delta_\mathrm{bond}H(\mathrm{A{-}A}) + \Delta_\mathrm{bond}H(\mathrm{B{-}B})\right],\\
+|\chi_\mathrm{A} - \chi_\mathrm{B}| = \sqrt{\Delta'/\mathrm{eV}} = 0.102\sqrt{\Delta'/(\mathrm{kJ\,mol^{-1}})},
+\end{gather*}
+where \(\Delta_\mathrm{bond}H\) is the bond enthalpy, the energy needed to break one mole of the bond in gaseous
+molecules (made precise in \chref{ch:thermo}), and \(0.102 = 1/\sqrt{96.5}\) converts \(\mathrm{kJ\,mol^{-1}}\) to eV per
+bond. The recipe gives only differences; the scale is anchored by fixing one element (fluorine at \(4.0\)). It is an
+empirical recipe, stated without proof: the proportionality of \(\delta\) to \(\Delta\chi\) is itself only
+approximate, and Pauling's original version used a geometric rather than an arithmetic mean of the two like bonds.
+
+\begin{exbox}{Pauling's scale from three bond enthalpies}\label{ex:periodic-pauling-hcl}
+\textbf{Question.} The bond enthalpies of H--H, Cl--Cl and H--Cl are \(436\), \(242\) and \(431\ \mathrm{kJ\,mol^{-1}}\).
+Estimate the difference in electronegativity between chlorine and hydrogen, and compare it with the tabulated
+values (H 2.1, Cl 3.0).
+
+\textbf{What we know.} The three bond enthalpies; Pauling's recipe above.
+
+\textbf{What we want.} \(|\chi_\mathrm{Cl} - \chi_\mathrm{H}|\).
+
+\textbf{Plan.} Find the ``extra'' strength \(\Delta'\) of the H--Cl bond over the mean of the like bonds; take
+\(0.102\sqrt{\Delta'}\).
+
+\textbf{Solve.} Mean of the like bonds: \((436 + 242)/2 = 339\ \mathrm{kJ\,mol^{-1}}\). Extra strength:
+\(\Delta' = 431 - 339 = 92\ \mathrm{kJ\,mol^{-1}}\). Then \(|\Delta\chi| = 0.102\sqrt{92} = 0.102 \times 9.59 = 0.98\).
+
+\textbf{Check.} The tabulated difference is \(3.0 - 2.1 = 0.9\), close to \(0.98\). The recipe gives only the size of
+the difference; that chlorine, not hydrogen, is the negative end follows from its position (higher \(Z_\mathrm{eff}\),
+Section~\ref{sec:periodic-part-effective-nuclear-charge}). Had the H--Cl bond been exactly the mean of H--H and Cl--Cl,
+\(\Delta'\) would be zero and the two atoms equally electronegative.
+\end{exbox}
 
 \inwords{Mulliken's recipe says: an atom that hangs on tightly to its own electrons (large IE) and also welcomes an
 extra one (large \(A_\mathrm{e}\)) will pull hard on a shared pair. The average of the two measures that
@@ -2064,6 +2108,16 @@ is also why gold is yellow rather than silvery and why mercury is a liquid at ro
 \textbf{Limits.} The inert pair is not truly inert: lead(IV) compounds such as \(\mathrm{PbO_2}\) and
 \(\mathrm{PbCl_4}\) exist, and lead(IV) oxide is the positive plate of a car battery. The effect describes which
 state is \emph{more stable}, not which states are possible.
+
+\begin{misconception}
+``Lead's \(6s\) electrons are farther from the nucleus than tin's \(5s\), so they should be \emph{easier} to use, and
+the inert-pair effect makes no sense.'' The premise is the error. Down groups 13 and 14 the cost of removing the
+\(ns^2\) pair does not fall, as distance alone would suggest; it rises at gallium and germanium and again at thallium
+and lead (Figure~\ref{fig:periodic-ns-pair-energy}), because the \(s\) electrons penetrate through filled \(d\) and \(f\)
+subshells that screen them poorly. Nor is the pair inert because it is ``paired'': aluminium's \(3s^2\) pair is paired
+too and is used in every aluminium compound. The effect is the balance sheet of cost against return, not a property of
+paired electrons.
+\end{misconception}
 
 \subsection{A unified method for trend questions}\label{sec:periodic-unified-method-trend}
 

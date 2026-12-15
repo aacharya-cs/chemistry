@@ -346,3 +346,6 @@ ch07, Vol II ch06; both get the full review pass too. Owner's decisions (2026-12
 (before the Class 12 electrochemistry chapter, now Vol I ch10). Owner's decisions (2026-12-11): Vol I ch12 (solid state) originally left out band theory, n/p doping and magnetic properties of solids (in no 2026 syllabus); superseded 2026-12-14 by the owner's rule that every physical/bonding concept Vol II/III use is taught in Vol I, so they are now in ch12 under a \scopebox (Vol III relies on them); Vol II ch11 keeps the measured glucose rotations (+112, +18.7, +52.7) with NCERT's +52.5 noted. Policy for NCERT-versus-measured data (e.g. C-Cl in
 chlorobenzene 169 pm in NCERT): use the NCERT value in exam-facing text and give the measured value in
 a note.
+
+**Copyright (owner's decision, 2026-12-16):** the book is "Copyright © 2026 Ayan Acharya. All rights reserved." (copyright
+page behind the title page, README section). The owner intends to publish and sell it: never add an open licence.

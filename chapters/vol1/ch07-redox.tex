@@ -286,6 +286,14 @@ oxygen; the intermediate stages, methanal \(\mathrm{HCHO}\) (\(0\)) and methanoi
 \chref{ch:alcohols} and \chref{ch:carbonyl}.
 \end{exbox}
 
+The table condenses into a count that works for any single carbon atom, and it is the form in which Volume~II uses
+oxidation numbers. Each bond from carbon to hydrogen hands carbon one electron (\(-1\)); each bond to a more electronegative
+atom (O, N, a halogen) takes one away (\(+1\)), iodine and sulphur, which tie with carbon at \(2.5\), being counted the
+same way by convention (Section~\ref{sec:redox-on-limits}); a bond to another carbon is split equally (\(0\)); a double bond counts twice
+and a triple bond three times. The oxidation number of that carbon is the sum. For the carbon of methanal,
+\(\mathrm{H_2C{=}O}\): \(2(-1) + 2(+1) = 0\), as stated above. The count is only the definition applied bond by bond, so it
+needs no new rule; its value is that it ignores the rest of a large molecule.
+
 Drawing a Lewis structure for every atom would be slow, so the definition is condensed into a few rules that
 cover almost every compound:
 
@@ -1791,7 +1799,7 @@ permanganate titration is the signal to add more acid). The choice of acid is de
 be neither oxidised by the titrant nor an oxidant itself, or it would take part in the electron bookkeeping.
 
 \begin{misconception}
-Any acid will not do for a permanganate titration. Hydrochloric acid is itself oxidised,
+Not every acid will do for a permanganate titration. Hydrochloric acid is itself oxidised,
 \(\mathrm{2MnO_4^- + 10Cl^- + 16H^+ \to 2Mn^{2+} + 5Cl_2 + 8H_2O}\), so some titrant is used up on the acid
 and the result comes out too high; nitric acid is an oxidant in its own right. Dilute sulphuric acid, which
 neither oxidises nor is oxidised under these conditions, is used.
@@ -2868,7 +2876,7 @@ equation), and the same cells can be run backwards by an external supply (electr
 conductance of solutions, are treated in \chref{ch:electrochem}. Two limits
 apply already. A positive \(E^\circ_\mathrm{cell}\) says a reaction is allowed, not that it is fast: the oxidation
 of water by permanganate is thermodynamically favourable (\(+1.51\) against \(+1.23\ \mathrm{V}\)), yet a
-permanganate solution kept in the dark keeps for weeks. And standard potentials describe standard conditions; far from \(1\ \mathrm{M}\) the order of two close
+permanganate solution stored in the dark keeps for weeks. And standard potentials describe standard conditions; far from \(1\ \mathrm{M}\) the order of two close
 couples can reverse.
 
 The second limit can be seen without the Nernst equation, from Le Chatelier's principle of \chref{ch:equilibrium}.
@@ -2900,14 +2908,20 @@ ion with water molecules whose negative oxygen ends point at it (releases energy
 Section~\ref{sec:thermo-family-solution}). By Hess's law
 \(X_\mathrm{M} = \Delta_\mathrm{a}H + \Delta_\mathrm{i}H_1 + \Delta_\mathrm{hyd}H\).
 
-\emph{Step 2: the hydrogen side.} The potential is measured against the SHE, so the cell reaction is
-\(\mathrm{M(s) + H^+(aq) \to M^+(aq) + \tfrac12H_2(g)}\). Its hydrogen half runs the same way backwards:
-\(\mathrm{H^+(aq) \to H^+(g) \to H(g) \to \tfrac12H_2(g)}\), with \(+1091\) (dehydrating the proton), \(-1312\) (adding the
-electron) and \(-218\ \mathrm{kJ\,mol^{-1}}\) (half an H--H bond): \(-439\ \mathrm{kJ\,mol^{-1}}\), the same for every metal.
+\emph{Step 2: the hydrogen side.} A single electrode potential cannot be measured
+(Section~\ref{sec:redox-need-reference}), so the change that a potential really describes is the cell reaction against the
+SHE, \(\mathrm{M(s) + H^+(aq) \to M^+(aq) + \tfrac12H_2(g)}\). The electron that step 1 left in the gas phase is the one the
+hydrogen ion takes, so the hydrogen half is run through the gas phase too:
+\(\mathrm{H^+(aq) \to H^+(g)}\), then \(\mathrm{H^+(g) + e^- \to H(g)}\), then \(\mathrm{H(g) \to \tfrac12H_2(g)}\), with
+\(+1091\) (pulling the proton out of its water, the reverse of its hydration), \(-1312\) (the reverse of the ionisation of
+hydrogen) and \(-218\ \mathrm{kJ\,mol^{-1}}\) (half an H--H bond formed). The total, \(+1091 - 1312 - 218 = -439\ \mathrm{kJ\,mol^{-1}}\), is
+the same whichever metal is on the other side. The free electron appears once as a product and once as a reactant, so it
+drops out of the overall change, exactly as electrons drop out when two half-reactions are added.
 
 \emph{Step 3: to volts.} With M as anode, \(E^\circ_\mathrm{cell} = 0 - E^\circ(\mathrm{M^+/M})\) and
-\(\Delta_\mathrm{r}G^\circ = -FE^\circ_\mathrm{cell}\), so \(E^\circ(\mathrm{M^+/M}) = \Delta_\mathrm{r}G^\circ/F\). If the entropy change is
-neglected, \(\Delta_\mathrm{r}G^\circ \approx \Delta_\mathrm{r}H^\circ = X_\mathrm{M} - 439\ \mathrm{kJ\,mol^{-1}}\). For an \(\mathrm{M^{2+}/M}\)
+\(\Delta_\mathrm{r}G^\circ = -FE^\circ_\mathrm{cell}\), so \(E^\circ(\mathrm{M^+/M}) = +\Delta_\mathrm{r}G^\circ/F\): the more negative the
+Gibbs energy change for dissolving the metal at the expense of \(\mathrm{H^+}\), the more negative the potential. If the
+entropy change is neglected, \(\Delta_\mathrm{r}G^\circ \approx \Delta_\mathrm{r}H^\circ = X_\mathrm{M} - 439\ \mathrm{kJ\,mol^{-1}}\). For an \(\mathrm{M^{2+}/M}\)
 couple, two ionisations enter \(X_\mathrm{M}\), the hydrogen side doubles to \(-878\), and the divisor is \(2F\):
 \[
 E^\circ(\mathrm{M^+/M}) \approx \frac{X_\mathrm{M} - 439\ \mathrm{kJ\,mol^{-1}}}{F},\qquad
@@ -2936,8 +2950,19 @@ the ion. The smaller the total bill, the more easily the metal dissolves, and th
 E^\circ(\mathrm{Li^+/Li}) - E^\circ(\mathrm{Na^+/Na}) \approx \frac{173 - 198}{96.5} = -0.26\ \mathrm{V}.
 \]
 
-\textbf{Check.} Measured: \(-3.05 - (-2.71) = -0.34\ \mathrm{V}\). The sign and most of the size are right; the rest is the
-entropy left out of the cycle. Figure~\ref{fig:redox-li-na-cycle} shows where the difference comes from: hydration.
+\textbf{Check.} Measured: \(-3.05 - (-2.71) = -0.34\ \mathrm{V}\). The sign and most of the size are right. The absolute
+values are sensible too: \((173 - 439)/96.5 = -2.76\ \mathrm{V}\) for lithium and \((198 - 439)/96.5 = -2.50\ \mathrm{V}\) for
+sodium, against \(-3.05\) and \(-2.71\ \mathrm{V}\). Figure~\ref{fig:redox-li-na-cycle} shows where the difference comes from:
+hydration.
+
+Is the missing \(0.08\ \mathrm{V}\) the entropy left out of the cycle? No: water ordered round the small \(\mathrm{Li^+}\) ion lowers
+the entropy more than round \(\mathrm{Na^+}\) (by about \(23\ \mathrm{J\,K^{-1}\,mol^{-1}}\) for the whole change), and
+\(-T\Delta S\) then works \emph{against} lithium by about \(7\ \mathrm{kJ\,mol^{-1}}\), \(0.07\ \mathrm{V}\). The gap lies in the
+hydration enthalpies. The NCERT values used here (\(-506\) and \(-406\)) are rounded estimates; data tables built to agree
+with the measured enthalpies of formation of the aqueous ions give about \(-519\) and \(-404\ \mathrm{kJ\,mol^{-1}}\). With
+those, the enthalpy cycle alone gives \(-0.40\ \mathrm{V}\), and the entropy term brings it back to \(-0.33\ \mathrm{V}\), the
+measured value (\(-3.04 - (-2.71)\) in modern tables). Lithium's lead is a hydration enthalpy large enough to pay for an
+entropy penalty as well.
 \end{exbox}
 
 \begin{figure}[htbp]
@@ -2958,17 +2983,38 @@ enthalpy), electron gain and hydration. For fluorine (F--F bond \(158\ \mathrm{k
 \text{F:}\quad & 79 + (-328) + (-515) = -764\ \mathrm{kJ\,mol^{-1}},\\
 \text{Cl:}\quad & 121 + (-349) + (-381) = -609\ \mathrm{kJ\,mol^{-1}}.
 \end{align*}
-Fluorine releases \(155\ \mathrm{kJ\,mol^{-1}}\) more, worth about \(155/96.5 = 1.6\ \mathrm{V}\) (measured
-\(2.87 - 1.36 = 1.51\ \mathrm{V}\)). Chlorine wins only the middle step, by \(21\ \mathrm{kJ}\); fluorine wins the first by
-\(42\) (its weak bond, lone pairs on two small atoms repelling) and the last by \(134\) (its small ion is gripped by water).
+Here the halogen is the cathode and is reduced, so the sign runs the other way from the metals: the more energy the change
+\(\mathrm{\tfrac12X_2 \to X^-(aq)}\) releases, the more positive \(E^\circ(\mathrm{X_2/X^-})\). (The electron for the middle step
+comes from the hydrogen side, which is the same for both halogens and cancels in a comparison.) Fluorine releases
+\(155\ \mathrm{kJ\,mol^{-1}}\) more, worth about \(155/96.5 = 1.6\ \mathrm{V}\) (measured \(2.87 - 1.36 = 1.51\ \mathrm{V}\)).
+
+Each step has a physical reason. Chlorine wins only the middle step, by \(21\ \mathrm{kJ}\): an electron added to the small,
+crowded second shell of fluorine is repelled by the seven valence electrons already packed into it, which is why fluorine's electron-gain enthalpy is
+less negative than chlorine's (\chref{ch:periodic}, Section~\ref{sec:periodic-chlorine-fluorine-anomaly}). Fluorine wins the
+first step by \(42\): the F--F bond is unusually weak, because the two atoms are so small that the lone pairs on one sit close
+to the lone pairs on the other and repel them. And it wins the last step by \(134\): the small \(\mathrm{F^-}\) ion lets the
+hydrogen ends of the water molecules come very close, the same \(z/r\) argument as for \(\mathrm{Li^+}\). The size that
+spoils the middle step is the size that wins the other two. The small estimate-to-measurement gap has the expected sign:
+water ordered round the small fluoride ion costs entropy, which the enthalpy cycle leaves out, so the cycle slightly
+overstates fluorine's lead.
 
 \subsubsection{\texorpdfstring{The $3d$ metals: why copper is positive}{The 3d metals: why copper is positive}}\label{sec:redox-cycle-3d}
 The same cycle, with two ionisations, follows the \(\mathrm{M^{2+}/M}\) potentials across the \(3d\) series
-(Table~\ref{tab:redox-3d-cycle}). The trend towards less negative values comes from \(\Delta_\mathrm{i}H_1 + \Delta_\mathrm{i}H_2\),
-which rises faster than hydration grows. Copper is the only one with a positive potential: its atomisation enthalpy and
-above all its second ionisation enthalpy (\(1958\ \mathrm{kJ\,mol^{-1}}\), breaking into \(3d^{10}\)) add to more than the
-hydration of \(\mathrm{Cu^{2+}}\) repays, so copper does not liberate hydrogen from dilute acids. Zinc, whose first
-ionisation enthalpy is \emph{higher} than copper's, dissolves readily because its atomisation enthalpy is tiny.
+(Table~\ref{tab:redox-3d-cycle}). What sets the trend? Across a period the nuclear charge
+rises while the added electrons go into an inner (\(3d\)) shell that screens poorly, so the sum
+\(\Delta_\mathrm{i}H_1 + \Delta_\mathrm{i}H_2\) climbs from iron to copper by about \(380\ \mathrm{kJ\,mol^{-1}}\). The ions also shrink,
+so hydration grows more negative, but only by about \(150\ \mathrm{kJ\,mol^{-1}}\) over the same span: ionisation outruns
+hydration, and the potentials become less negative. The atomisation enthalpies of iron and copper are large (several hundred
+\(\mathrm{kJ\,mol^{-1}}\), against about \(100\) for sodium) because unpaired \(d\) electrons, as well as the \(4s\) electrons, take
+part in the metallic bonding that holds the solid together (\chref{ch:solidstate}, Section~\ref{sec:solid-metallic-bond}).
+
+Two metals stand out. Copper is the only one with a positive potential. Its second ionisation removes an electron from the
+complete \(3d^{10}\) set left once the \(4s\) electron has gone (\(\Delta_\mathrm{i}H_2 = 1958\ \mathrm{kJ\,mol^{-1}}\)), and its
+atomisation enthalpy is still large; together they cost more than the hydration of \(\mathrm{Cu^{2+}}\) repays, so
+\(X_\mathrm{Cu}\) exceeds the \(878\ \mathrm{kJ\,mol^{-1}}\) of the hydrogen side and copper does not liberate hydrogen from dilute
+acids. Zinc, whose \emph{first} ionisation enthalpy (\(906\)) is higher than copper's (\(745\ \mathrm{kJ\,mol^{-1}}\)), dissolves
+readily: its \(3d^{10}\) electrons are held too tightly to join the metallic bond, so its atomisation enthalpy is tiny, and its
+second electron comes from \(4s\), not from the filled \(3d\) set, so \(\Delta_\mathrm{i}H_2\) is lower than copper's as well.
 
 \begin{tablebox}{The energy cycle for three \texorpdfstring{M$^{2+}$/M}{M2+/M} couples}
 \centering\small
@@ -2994,9 +3040,11 @@ dissolves; lithium has the highest \(\Delta_\mathrm{i}H_1\) of its group and the
 \end{misconception}
 
 The cycles use enthalpies, while a potential measures a Gibbs energy; hydration also orders the water round an ion and
-lowers the entropy, most of all round small ions, and single-ion hydration enthalpies rest on a convention. So the
+lowers the entropy, most of all round small ions, so the neglected \(-T\Delta S\) term always works against the small ions
+that hydration favours; and single-ion hydration enthalpies rest on a convention (only the sum for a cation and an anion
+can be measured), so different tables differ by several \(\mathrm{kJ\,mol^{-1}}\). So the
 estimates are good to about \(0.1\ \mathrm{V}\) and differences of a few \(\mathrm{kJ\,mol^{-1}}\) mean little; what the cycles
-show robustly is which step decides. Volume~III applies them to the alkali metals (\chref{ch:sblock},
+show robustly is which step decides. They are applied to the alkali metals (\chref{ch:sblock},
 Section~\ref{sec:sblk-reducing}), the halogens (\chref{ch:pblock-halnoble}, Section~\ref{sec:phx-oxidising}) and the
 whole \(3d\) series (\chref{ch:dfblock}, Section~\ref{sec:dfblk-electrode-potentials}).
 
@@ -3066,6 +3114,10 @@ hydrogen electrode (\(E^\circ = 0\)); the higher \(E^\circ\), the stronger the o
 scaled by coefficients); \(\Delta_\mathrm{r}G^\circ = -nFE^\circ_\mathrm{cell}\), so a reaction is feasible when
 \(E^\circ_\mathrm{cell} > 0\). A species disproportionates when the cell built from its own two couples has a
 positive \(E^\circ\).
+\item \textbf{Energy cycles:} by Hess's law \(\mathrm{M(s) \to M^{n+}(aq)}\) is atomisation \(+\) ionisation \(+\) hydration,
+and \(E^\circ \approx (X_\mathrm{M} - 439n)/nF\) with \(X_\mathrm{M}\) in \(\mathrm{kJ\,mol^{-1}}\). No single step decides: lithium is
+most negative because its small ion is so strongly hydrated, fluorine the strongest oxidant because of its weak bond and
+small ion, and copper positive because of its large atomisation and second ionisation enthalpies.
 \end{itemize}
 
 \smallskip\noindent\textbf{What to carry forward.} The electron count of this chapter is the n-factor that
@@ -3154,8 +3206,8 @@ redox), or calling a decomposition redox without checking that an oxidation numb
 \needspace{5\baselineskip}
 \prob{NEET}\label{prob:redox-3-1} \(\mathrm{2H_2O_2 \to 2H_2O + O_2}\) looks like a decomposition. Which
 special type of redox reaction is it? \sol Disproportionation of oxygen: peroxide O (\(-1\)) goes both down to
-\(-2\) (in \(\mathrm{H_2O}\)) and up to \(0\) (in \(\mathrm{O_2}\)). Every disproportionation of a single compound is
-also a decomposition; the more specific name is the one asked for.
+\(-2\) (in \(\mathrm{H_2O}\)) and up to \(0\) (in \(\mathrm{O_2}\)). A compound that disproportionates on its own, with no
+other reactant, is also decomposing; the more specific name is the one asked for.
 
 \needspace{5\baselineskip}
 \prob{NEET}\label{prob:redox-3-2} Classify \(\mathrm{Cl_2 + 2KBr \to 2KCl + Br_2}\). \sol Non-metal

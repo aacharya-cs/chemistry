@@ -295,6 +295,17 @@ any solvent, is \textbf{solvation}\index{solvation}. The energy released, the hy
 enthalpy (\(-784\) against \(+788\ \mathrm{kJ\,mol^{-1}}\) for NaCl, \chref{ch:thermo}); it is largest for small, highly
 charged ions (\(\mathrm{Li^+}\) \(-506\), \(\mathrm{Na^+}\) \(-406\), \(\mathrm{Mg^{2+}}\) \(-1921\ \mathrm{kJ\,mol^{-1}}\)).
 
+Why size and charge? The attraction between an ion and a water dipole grows with the ion's charge and with how close
+the dipole can come to it (for a dipole pointing at the ion the energy falls as \(1/r^2\), \chref{ch:gases},
+Section~\ref{sec:gas-four-kinds-attraction}). A small ion lets the water molecules of its first shell sit close to a
+concentrated charge, and a doubly charged ion pulls twice as hard on each of them, so the \emph{charge density} of the
+ion, its charge divided by its size, sets the hydration enthalpy. The halide ions, all singly charged, show the size
+effect alone: \(\mathrm{F^-}\) \(-515\), \(\mathrm{Cl^-}\) \(-381\), \(\mathrm{Br^-}\) \(-347\), \(\mathrm{I^-}\)
+\(-305\ \mathrm{kJ\,mol^{-1}}\). The small fluoride ion, with its charge packed into a radius of \(136\ \mathrm{pm}\), holds
+its shell of hydrogen-bonded water most tightly; the large iodide ion (\(216\ \mathrm{pm}\)), whose charge is spread
+thinly over a big, soft electron cloud, holds it loosely. This order matters whenever a reaction needs an anion to shed
+its solvent shell first.
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{soln_hydration_shells}
@@ -314,14 +325,47 @@ molecular dipoles and the more freely they turn, the larger \(\varepsilon_\mathr
 \(298\ \mathrm{K}\), so two ions in water attract each other about 78 times less strongly than in vacuum; hexane's is
 \(1.9\).
 
-The numbers decide the matter. The energy needed to separate \(\mathrm{Na^+}\) and \(\mathrm{Cl^-}\) from contact
-(\(282\ \mathrm{pm}\), as in the crystal) is \(493\ \mathrm{kJ\,mol^{-1}}\) in vacuum. Divided by 78.4 it is
-\(6.3\ \mathrm{kJ\,mol^{-1}}\), only about \(2.5RT\) at \(298\ \mathrm{K}\) (\(RT = 2.48\ \mathrm{kJ\,mol^{-1}}\)), so thermal
-motion easily pulls the ions apart and keeps them apart. Divided by 1.9 it is \(259\ \mathrm{kJ\,mol^{-1}}\), about
-\(100RT\): in hexane any ions that did get into solution would stay locked in pairs. (Treating the solvent as a smooth
-medium is only a rough picture at contact, where there is no room for solvent between the ions, but the factor of 40
-between the two solvents is real.) Water dissolves salts because it does both jobs well: strong hydration repays the
-lattice, and a high dielectric constant lets the hydrated ions drift apart.
+The numbers decide the matter. The energy needed to pull two ions of charges \(z_1e\) and \(z_2e\) apart from a distance
+\(r\) to infinity is the work done against the Coulomb force, \(z_1z_2e^2/(4\pi\varepsilon_0\varepsilon_\mathrm{r}r)\) for
+one pair (the potential energy of \chref{ch:bonding}, divided by \(\varepsilon_\mathrm{r}\)); per mole of pairs it is
+\(N_\mathrm{A}\) times as much. Thermal motion supplies energies of the order of \(RT\) (\(2.48\ \mathrm{kJ\,mol^{-1}}\) at
+\(298\ \mathrm{K}\)), so the question is how the separation energy compares with \(RT\).
+
+\begin{exbox}{How much does a solvent weaken an ion pair?}\label{ex:soln-ion-pair-dielectric}
+Find the energy needed to separate a mole of \(\mathrm{Na^+Cl^-}\) pairs from contact (\(r = 282\ \mathrm{pm}\), the
+distance in the crystal) to infinity (a) in vacuum, (b) in water, (c) in hexane, and compare each with \(RT\) at
+\(298\ \mathrm{K}\).
+
+\textbf{What we know.} \(z_1 = z_2 = 1\); \(e = 1.602\times10^{-19}\ \mathrm{C}\),
+\(\varepsilon_0 = 8.854\times10^{-12}\ \mathrm{C^2\,J^{-1}\,m^{-1}}\), \(N_\mathrm{A} = 6.022\times10^{23}\ \mathrm{mol^{-1}}\);
+\(\varepsilon_\mathrm{r} = 78.4\) (water), \(1.9\) (hexane); \(RT = 2.48\ \mathrm{kJ\,mol^{-1}}\).
+
+\textbf{What we want.} \(E_\mathrm{sep}\) in each medium, and \(E_\mathrm{sep}/RT\).
+
+\textbf{Plan.} \(E_\mathrm{sep} = N_\mathrm{A}e^2/(4\pi\varepsilon_0\varepsilon_\mathrm{r}r)\): work out the vacuum value once,
+then divide by \(\varepsilon_\mathrm{r}\).
+
+\textbf{Solve.} (a) \(E_\mathrm{sep} = \dfrac{6.022\times10^{23}\times(1.602\times10^{-19})^2}{4\pi\times8.854\times10^{-12}\times
+282\times10^{-12}} = 4.93\times10^{5}\ \mathrm{J\,mol^{-1}} = 493\ \mathrm{kJ\,mol^{-1}}\), about \(200RT\). (b) In water,
+\(493/78.4 = 6.3\ \mathrm{kJ\,mol^{-1}}\), only about \(2.5RT\). (c) In hexane, \(493/1.9 = 259\ \mathrm{kJ\,mol^{-1}}\), about
+\(100RT\).
+
+\textbf{Check.} In water the pair is held by little more than the energy of ordinary jostling, so thermal motion easily
+pulls the ions apart and keeps them apart; in hexane any ions that did get into solution would stay locked in pairs.
+The vacuum value is of the same size as the lattice enthalpy (\(788\ \mathrm{kJ\,mol^{-1}}\)) but smaller, because
+the lattice enthalpy counts every neighbour in the crystal, not one partner. (Treating the solvent as a smooth medium is only a rough picture at
+contact, where there is no room for solvent between the ions, but the factor of 40 between the two solvents is real.)
+\end{exbox}
+
+Water dissolves salts because it does both jobs well: strong hydration repays the lattice, and a high dielectric
+constant lets the hydrated ions drift apart.
+
+The same two jobs let water break a \emph{covalent} bond into ions. Splitting gaseous HCl into \(\mathrm{H^+}\) and
+\(\mathrm{Cl^-}\) costs \(1394\ \mathrm{kJ\,mol^{-1}}\), more than three times the cost of splitting it into atoms; in water
+the hydration of the two ions returns \(1472\ \mathrm{kJ\,mol^{-1}}\), more than the whole cost (\chref{ch:thermo},
+Example~\ref{ex:thermo-heterolysis-hcl}). That is why hydrogen chloride ionises completely in water but never in the gas
+or in hexane, and in general why a bond breaks into ions (heterolysis) only in a polar solvent, which can surround and
+pay for the ions, while in the gas or a non-polar solvent bonds break into neutral atoms or radicals.
 
 \begin{tablebox}{Relative permittivity (dielectric constant) of some solvents at 298 K (rounded)}
 \centering
@@ -361,11 +405,15 @@ hydrogen-bond to their anions.
 \end{misconception}
 
 The difference between protic and aprotic solvents matters most in organic chemistry. An anion that is a nucleophile
-attacks faster in an aprotic solvent, where it has no shell of hydrogen-bonded solvent to shed, and the order of
+attacks faster in an aprotic solvent, where it has no shell of hydrogen-bonded solvent to shed. The energy argument is
+short: solvation lowers the energy of the anion, and that lowering must be partly given back (some solvent stripped
+away) before the anion can bond to anything, so a well-solvated anion starts further below the top of the energy
+barrier and reacts more slowly; a bare anion starts higher and reacts faster. Because the small \(\mathrm{F^-}\) is
+the most strongly hydrated halide and the large \(\mathrm{I^-}\) the least (the enthalpies above), the order of
 reactivity of the halide ions even reverses between the two kinds of solvent (\chref{ch:halo},
 Section~\ref{sec:halo-sn2-mechanism}); protic solvents, by solvating ions, favour reactions that pass through ions
-(Section~\ref{sec:halo-sn1-mechanism} of the same chapter). Hydration also explains why the small \(\mathrm{F^-}\) makes HF the weakest
-hydrogen halide acid (\chref{ch:equilibrium}, Section~\ref{sec:eqm-acid-strength-structure}).
+(Section~\ref{sec:halo-sn1-mechanism} of the same chapter). Hydration also helps, with the strong H--F bond, to make HF the weakest
+hydrogen halide acid: the small \(\mathrm{F^-}\) locks water round it (\chref{ch:equilibrium}, Section~\ref{sec:eqm-acid-strength-structure}).
 
 \subsubsection{The effect of temperature}
 
@@ -1162,9 +1210,9 @@ In the vapour, the amount of each gas is proportional to its partial pressure (D
 \[
 \frac{n_\mathrm{A}}{n_\mathrm{B}} = \frac{p^\circ_\mathrm{A}}{p^\circ_\mathrm{B}} .
 \]
-Writing each amount as mass over molar mass, \(n = m/M\), and rearranging,
+Writing each amount as mass over molar mass, \(n = w/M\) (mass \(w\), since \(m\) in this chapter is molality), and rearranging,
 \[
-\frac{m_\mathrm{A}}{m_\mathrm{B}} = \frac{p^\circ_\mathrm{A}\,M_\mathrm{A}}{p^\circ_\mathrm{B}\,M_\mathrm{B}} .
+\frac{w_\mathrm{A}}{w_\mathrm{B}} = \frac{p^\circ_\mathrm{A}\,M_\mathrm{A}}{p^\circ_\mathrm{B}\,M_\mathrm{B}} .
 \]
 Both vapour pressures are fixed by the (constant) boiling temperature, so the distillate has a constant composition
 while both liquids remain in the flask.
@@ -1173,7 +1221,7 @@ while both liquids remain in the flask.
 \begin{keybox}{Immiscible liquids}
 \[
 p_\mathrm{total} = p^\circ_\mathrm{A} + p^\circ_\mathrm{B}\ \ (\text{boils below either liquid}), \qquad
-\frac{m_\mathrm{A}}{m_\mathrm{B}} = \frac{p^\circ_\mathrm{A}M_\mathrm{A}}{p^\circ_\mathrm{B}M_\mathrm{B}} .
+\frac{w_\mathrm{A}}{w_\mathrm{B}} = \frac{p^\circ_\mathrm{A}M_\mathrm{A}}{p^\circ_\mathrm{B}M_\mathrm{B}} .
 \]
 \end{keybox}
 
@@ -1188,13 +1236,13 @@ temperature under \(760\ \mathrm{mmHg}\), and find the mass of aniline that dist
 \textbf{What we know.} \(p^\circ_\mathrm{water} = 718\ \mathrm{mmHg}\), \(p^\circ_\mathrm{aniline} = 42\ \mathrm{mmHg}\);
 \(M = 93\) and \(18\ \mathrm{g\,mol^{-1}}\).
 
-\textbf{What we want.} Whether the total reaches \(760\ \mathrm{mmHg}\); \(m_\mathrm{aniline}/m_\mathrm{water}\).
+\textbf{What we want.} Whether the total reaches \(760\ \mathrm{mmHg}\); \(w_\mathrm{aniline}/w_\mathrm{water}\).
 
 \textbf{Plan.} Add the full vapour pressures (no mole fractions: the liquids do not mix), then use the mass ratio.
 
 \textbf{Solve.} \(718 + 42 = 760\ \mathrm{mmHg}\), atmospheric pressure, so the mixture boils at \(371.6\ \mathrm{K}\).
 \[
-\frac{m_\mathrm{aniline}}{m_\mathrm{water}} = \frac{42\times93}{718\times18} = 0.30 ,
+\frac{w_\mathrm{aniline}}{w_\mathrm{water}} = \frac{42\times93}{718\times18} = 0.30 ,
 \]
 so about \(0.30\ \mathrm{g}\) of aniline distils with each gram of water: the distillate is
 \(0.30/1.30 = 23\%\) aniline by mass.
@@ -2095,7 +2143,7 @@ negative deviations (\(\Delta_\mathrm{mix}H < 0\), usually \(\Delta_\mathrm{mix}
 \item \textbf{Azeotropes:} a large positive deviation gives a minimum-boiling azeotrope (ethanol--water, \(95.6\%\)
 ethanol, \(351.4\ \mathrm{K}\)); a large negative deviation a maximum-boiling one (nitric acid--water, \(68\%\),
 \(393.5\ \mathrm{K}\)). At an azeotrope vapour and liquid have the same composition, so distillation cannot pass it. Immiscible liquids each exert their full \(p^\circ\): the mixture boils below either, and
-\(m_\mathrm{A}/m_\mathrm{B} = p^\circ_\mathrm{A}M_\mathrm{A}/(p^\circ_\mathrm{B}M_\mathrm{B})\) (steam distillation).
+\(w_\mathrm{A}/w_\mathrm{B} = p^\circ_\mathrm{A}M_\mathrm{A}/(p^\circ_\mathrm{B}M_\mathrm{B})\) (steam distillation).
 \item \textbf{Colligative properties:} for a dilute solution of a non-volatile solute,
 \((p^\circ - p)/p^\circ = x_\mathrm{B}\); \(\Delta T_\mathrm{b} = K_\mathrm{b}m\) and \(\Delta T_\mathrm{f} = K_\mathrm{f}m\), with
 \(K = RT^2M_\mathrm{A}/(1000\,\Delta H)\) (\(\Delta_\mathrm{vap}H\) for boiling, \(\Delta_\mathrm{fus}H\) for freezing; water
@@ -2336,7 +2384,7 @@ Find the depression of the freezing point (\(K_\mathrm{f} = 1.86\)).
 \(c \approx m\) and \(x_\mathrm{B} \approx mM_\mathrm{A}/1000\)), then use that concentration in the other law.
 \trap Treating \(K_\mathrm{f}\) and \(K_\mathrm{b}\) as interchangeable, or forgetting that \(x_\mathrm{B}\) is a mole fraction, not a molality.
 
-\prob{NEET}\label{prob:soln-9-1} An aqueous solution of a non-electrolyte freezes at \(272.964\ \mathrm{K}\). By how much is its
+\prob{NEET}\label{prob:soln-9-1} An aqueous solution of a non-electrolyte freezes at \(272.964\ \mathrm{K}\) (pure water at \(273.150\ \mathrm{K}\)). By how much is its
 boiling point raised? (\(K_\mathrm{f} = 1.86\), \(K_\mathrm{b} = 0.52\ \mathrm{K\,kg\,mol^{-1}}\))
 \sol \(\Delta T_\mathrm{f} = 273.150 - 272.964 = 0.186\ \mathrm{K}\), so \(m = 0.186/1.86 = 0.100\ \mathrm{mol\,kg^{-1}}\), so \(\Delta T_\mathrm{b} = 0.52\times0.100 = 0.052\ \mathrm{K}\).
 
@@ -2378,7 +2426,7 @@ water falls in the ratio \(0.100/0.269 = 0.372\): \(37.2\%\) of the water is sti
   Find its molar mass.
 \item Find the depression of the freezing point of a \(0.010\ \mathrm{mol\,kg^{-1}}\) solution of \(\mathrm{Na_2SO_4}\), assuming complete
   dissociation.
-\item A \(0.10\ \mathrm{mol\,kg^{-1}}\) solution of \(\mathrm{MgCl_2}\) freezes at \(272.68\ \mathrm{K}\). Find \(i\) and the apparent
+\item A \(0.10\ \mathrm{mol\,kg^{-1}}\) solution of \(\mathrm{MgCl_2}\) freezes at \(272.68\ \mathrm{K}\) (pure water at \(273.15\ \mathrm{K}\)). Find \(i\) and the apparent
   degree of dissociation.
 \item Phenol is \(70\%\) dimerised in a \(0.20\ \mathrm{mol\,kg^{-1}}\) solution in benzene (\(K_\mathrm{f} = 5.12\)). Find the
   depression of the freezing point.

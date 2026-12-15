@@ -1361,7 +1361,7 @@ arithmetic needed is the weighted average.
 \subsection{Atomic mass unit and average atomic mass}\label{sec:basic-atomic-mass-unit}
 
 Why a relative scale at all? Because for a century and a half chemists could compare the masses of atoms long
-before they could measure any one of them. Dalton's laws of combination (Section~\ref{sec:basic-part-laws-chemical-combination})
+before they could measure any one of them. The laws of combination (Section~\ref{sec:basic-part-laws-chemical-combination})
 say that almost exactly \(8\ \mathrm{g}\) of oxygen combines with every \(1\ \mathrm{g}\) of hydrogen in water; once
 it is known that a water molecule has two hydrogen atoms for each oxygen atom, it follows that one oxygen atom is
 about \(16\) times as heavy as one hydrogen atom, whatever their actual masses are. Comparing is easier than weighing,
@@ -2134,6 +2134,43 @@ ratios must be multiplied by a small integer. Keep three or four significant fig
 the last step.
 \end{misconception}
 
+The examples so far began from percentages, but an analyst does not measure percentages directly: what the
+balance reads is the mass of some \emph{product} that has collected all of one element. For a compound of carbon,
+hydrogen and oxygen the classic method is \textbf{combustion analysis}\index{combustion analysis}. A weighed sample is burnt in a stream
+of pure oxygen; every carbon atom ends up in \(\mathrm{CO_2}\) and every hydrogen atom in \(\mathrm{H_2O}\), and the
+two products are absorbed separately and weighed. Atom conservation does the rest. Carbon is
+\(12.01/44.01 = 0.2729\) of the mass of \(\mathrm{CO_2}\), so the mass of carbon in the sample is
+\(0.2729\times m(\mathrm{CO_2})\), whatever the compound was; likewise hydrogen is \(2.016/18.02 = 0.1119\) of the
+mass of water (two H atoms per molecule). These fractions are just the percentage composition of the
+\emph{products}, found as in Section~\ref{sec:basic-percentage-composition}. Oxygen cannot be found this way,
+because the stream of oxygen gas supplies most of the oxygen in the products; it is found \emph{by difference},
+the mass of sample minus the masses of every other element. (The apparatus, and the corresponding methods for
+nitrogen, sulphur and the halogens, belong to organic analysis, \chref{ch:purification}.)
+
+\begin{exbox}{An empirical formula from combustion data}\label{ex:basic-combustion-analysis}
+\textbf{What we know.} \(0.230\ \mathrm{g}\) of a compound of C, H and O burns completely to
+\(0.440\ \mathrm{g}\) of \(\mathrm{CO_2}\) and \(0.270\ \mathrm{g}\) of \(\mathrm{H_2O}\). Its molar mass, from a mass spectrum, is
+\(46\ \mathrm{g\,mol^{-1}}\). C \(12.01\), H \(1.008\), O \(16.00\ \mathrm{g\,mol^{-1}}\).
+
+\textbf{What we want.} Its empirical and molecular formulae.
+
+\textbf{Plan.} Mass of C from the \(\mathrm{CO_2}\), mass of H from the water, mass of O by difference; then the
+usual moles, divide by the smallest; then compare with the molar mass.
+
+\textbf{Solve.} C: \(0.2729\times0.440 = 0.1201\ \mathrm{g}\), that is \(0.1201/12.01 = 0.01000\ \mathrm{mol}\).
+H: \(0.1119\times0.270 = 0.0302\ \mathrm{g}\), that is \(0.0302/1.008 = 0.0300\ \mathrm{mol}\).
+O: \(0.230 - 0.1201 - 0.0302 = 0.0797\ \mathrm{g}\), that is \(0.0797/16.00 = 0.00498\ \mathrm{mol}\).
+Dividing by \(0.00498\): C \(2.01\), H \(6.02\), O \(1\). The empirical formula is \(\mathrm{C_2H_6O}\)
+(\(46.07\ \mathrm{g\,mol^{-1}}\)). The molar mass is \(46\ \mathrm{g\,mol^{-1}}\), so \(k = 1\) and the
+molecular formula is also \(\mathrm{C_2H_6O}\).
+
+\textbf{Check.} The masses of C, H and O add back to \(0.230\ \mathrm{g}\) by construction, so the real check is
+that the ratio came out whole. A common slip is to take the mass of H as \(1.008/18.02\) of the water, forgetting
+that each water molecule carries two H atoms. That halves the hydrogen, wrongly inflates the oxygen found by
+difference, and gives the ratio C \(1.69\) : H \(2.53\) : O \(1\), which no small multiplier turns into whole
+numbers: a ratio that refuses to come out whole is a sign of an error upstream.
+\end{exbox}
+
 Two limits of the method should be kept in mind. An empirical formula cannot tell isomers apart: ethanol and
 methoxymethane are both \(\mathrm{C_2H_6O}\), and only their structures differ (\chref{ch:isomerism}).
 And the molecular formula needs an independent molar mass. For a volatile compound it comes from the
@@ -2330,6 +2367,50 @@ route. Volumes are proportional to moles (Avogadro's law), so the coefficients c
 volume ratio, as Gay-Lussac found (Section~\ref{sec:basic-gay-lussac-s}): \(10\ \mathrm{L}\) of propane needs
 \(50\ \mathrm{L}\) of oxygen and gives \(30\ \mathrm{L}\) of carbon dioxide, with no molar volume needed at all.
 The water does not join in this ratio if it condenses to a liquid.
+
+This is the basis of \textbf{eudiometry}\index{eudiometry}, the analysis of gases by volume, which can identify a gaseous
+hydrocarbon without weighing anything. A measured volume of the gas is mixed with a known excess of oxygen in a
+graduated tube (a eudiometer) and exploded with a spark. On cooling to the starting temperature the water condenses,
+and the volume falls; the remaining gas is then shaken with potassium hydroxide solution, which absorbs the carbon
+dioxide (an acidic oxide), so the volume falls again and the oxygen left over remains. Each reading is a volume, and
+each volume, by Avogadro's law, is a number of molecules.
+
+\begin{derivbox}{The combustion equation of any hydrocarbon}
+Let the hydrocarbon be \(\mathrm{C_xH_y}\) and balance its combustion in the usual order (Example~\ref{ex:basic-balance-propane}).
+\begin{enumerate}
+\tightlist
+\item Carbon: the \(x\) carbon atoms give \(x\,\mathrm{CO_2}\).
+\item Hydrogen: the \(y\) hydrogen atoms give \(\tfrac{y}{2}\,\mathrm{H_2O}\).
+\item Oxygen, last: the products hold \(2x + \tfrac{y}{2}\) O atoms, that is \(x + \tfrac{y}{4}\) molecules of
+  \(\mathrm{O_2}\).
+\end{enumerate}
+\[
+\mathrm{C_xH_y} + \left(x + \tfrac{y}{4}\right)\mathrm{O_2} \to x\,\mathrm{CO_2} + \tfrac{y}{2}\,\mathrm{H_2O(l)} .
+\]
+Read as volumes of gas at the same \(T\) and \(p\), one volume of hydrocarbon uses \(x + \tfrac{y}{4}\) volumes of
+oxygen and gives \(x\) volumes of \(\mathrm{CO_2}\). Counting only the gas that reacts (any excess oxygen is the
+same before and after, so it cancels), the gas volume before reaction per volume of hydrocarbon is
+\(1 + x + \tfrac{y}{4}\) and after cooling it is \(x\), so the \textbf{contraction} on cooling is \(1 + \tfrac{y}{4}\)
+volumes, and the further fall on adding KOH is \(x\) volumes. Contraction gives \(y\); absorption by KOH gives \(x\).
+\end{derivbox}
+
+\begin{exbox}{Identifying a hydrocarbon by eudiometry}\label{ex:basic-eudiometry}
+\textbf{What we know.} \(10\ \mathrm{mL}\) of a gaseous hydrocarbon is exploded with \(50\ \mathrm{mL}\) of oxygen
+(an excess). After cooling to the starting temperature and pressure the gas measures \(40\ \mathrm{mL}\); after
+shaking with KOH solution, \(20\ \mathrm{mL}\).
+
+\textbf{What we want.} The formula of the hydrocarbon.
+
+\textbf{Plan.} The fall on adding KOH is the \(\mathrm{CO_2}\); the gas that survives KOH is unused oxygen; the
+oxygen used then follows by subtraction. Compare each with \(10\ \mathrm{mL}\) of hydrocarbon using the derivation.
+
+\textbf{Solve.} \(\mathrm{CO_2} = 40 - 20 = 20\ \mathrm{mL}\), so \(x = 20/10 = 2\). Oxygen used \(= 50 - 20 =
+30\ \mathrm{mL}\), so \(x + \tfrac{y}{4} = 30/10 = 3\) and \(y = 4\). The hydrocarbon is \(\mathrm{C_2H_4}\),
+ethene.
+
+\textbf{Check.} Contraction on cooling: before, \(10 + 50 = 60\ \mathrm{mL}\); after, \(40\ \mathrm{mL}\); a fall of
+\(20\ \mathrm{mL} = 10(1 + \tfrac44)\), as the derivation predicts for \(y = 4\). Two independent readings agree.
+\end{exbox}
 
 Because atoms are conserved, a shortcut is often available when a problem involves several steps. The moles of
 any one element are the same at the start and at the end of a reaction sequence, however many steps lie between,
@@ -2569,7 +2650,9 @@ molar masses.
 \item
   \textbf{Parts per million}\index{parts per million} (ppm): \(\dfrac{\text{mass of solute}}{\text{mass of solution}}\times10^6\), for
   very dilute solutions such as pollutants and trace ions. For dilute aqueous solutions, whose density is
-  close to \(1\ \mathrm{g\,mL^{-1}}\), \(1\ \mathrm{ppm} = 1\ \mathrm{mg}\) of solute per litre.
+  close to \(1\ \mathrm{g\,mL^{-1}}\), \(1\ \mathrm{ppm} = 1\ \mathrm{mg}\) of solute per litre, because a litre of
+  such a solution has a mass of \(1000\ \mathrm{g} = 10^6\ \mathrm{mg}\), and one milligram in a million is one part
+  per million.
   \emph{Why it exists:} fluoride in drinking water at about \(0.0001\%\) is clumsy to write and easy to misread;
   ``\(1\ \mathrm{ppm}\)'' says the same thing cleanly. (For still smaller amounts, parts per billion, ppb, use
   \(10^9\).)
@@ -2620,6 +2703,16 @@ ppm \(= (0.75/5.00\times10^5)\times10^6 = 1.5\ \mathrm{ppm}\). Mass percentage \
 \textbf{Check.} By the shortcut, \(0.75\ \mathrm{mg}\) in \(0.500\ \mathrm{L}\) is \(1.5\ \mathrm{mg\,L^{-1}}\),
 which is \(1.5\ \mathrm{ppm}\) for a dilute aqueous solution. The percentage form shows why ppm was invented.
 \end{exbox}
+
+One use of ppm combines it with the mole. The \textbf{hardness of water}\index{hardness of water} comes from dissolved calcium and
+magnesium salts (its chemistry is in \chref{ch:hydrogen}), and a sample may hold several different ones. To give a
+single number, every salt is converted into the mass of calcium carbonate that would contain the same number of
+moles of \(\mathrm{M^{2+}}\) ions, and the hardness is quoted as ppm of \(\mathrm{CaCO_3}\). Calcium carbonate is
+chosen as the common currency because its molar mass, \(100\ \mathrm{g\,mol^{-1}}\), makes the arithmetic easy:
+\(1\ \mathrm{mmol}\) of \(\mathrm{M^{2+}}\) per litre is \(100\ \mathrm{mg}\) of \(\mathrm{CaCO_3}\) per litre, that
+is \(100\ \mathrm{ppm}\). So \(120\ \mathrm{mg}\) of \(\mathrm{MgSO_4}\) (\(M = 120.4\ \mathrm{g\,mol^{-1}}\)) in a
+litre, \(0.997\ \mathrm{mmol}\) of \(\mathrm{Mg^{2+}}\), counts as \(99.7\ \mathrm{mg}\) of \(\mathrm{CaCO_3}\) per
+litre, a hardness of about \(100\ \mathrm{ppm}\), although no calcium carbonate is present at all.
 
 None of these measures gives moles of solute from a volume of solution, which is exactly what stoichiometry in
 solution needs. That is the job of the next two.
@@ -2877,7 +2970,10 @@ up in that reaction.
   unit (its acidity): \(\mathrm{NaOH}\) \(1\), \(\mathrm{Ca(OH)_2}\) \(2\).
 \item
   For a \textbf{salt} reacting without electron transfer, the total positive (or negative) charge per formula
-  unit: \(\mathrm{Na_2CO_3}\) \(2\), \(\mathrm{Al_2(SO_4)_3}\) \(2\times3 = 6\).
+  unit: \(\mathrm{Na_2CO_3}\) \(2\), \(\mathrm{Al_2(SO_4)_3}\) \(2\times3 = 6\). The reason is charge balance: when
+  the salt reacts completely (carbonate taking up \(\mathrm{H^+}\), or the metal ions being precipitated), each
+  unit of charge on the ions is matched by one singly charged partner, one \(\mathrm{H^+}\) or one
+  \(\mathrm{OH^-}\), so the total charge counts the reacting units.
 \item
   For an \textbf{oxidising or reducing agent}, the number of electrons gained or lost per formula unit
   (Section~\ref{sec:basic-oxidation-number-balancing}).
@@ -2934,6 +3030,51 @@ has n-factor \(3\) when fully neutralised to \(\mathrm{Na_3PO_4}\) but \(1\) whe
 \(1\) in strongly basic solution (\(\mathrm{Mn^{+7}\to Mn^{+6}}\)). Always read the reaction before assigning an
 n-factor.
 \end{misconception}
+
+The same idea applies to an \emph{element}, and historically this came first. When a metal dissolves in an acid,
+\(\mathrm{Zn + 2H^+ \to Zn^{2+} + H_2}\), each atom loses as many electrons as its \textbf{valency}\index{valency} (its combining
+capacity, \chref{ch:periodic}), and each electron turns one \(\mathrm{H^+}\) into one hydrogen atom. So the n-factor
+of a metal is its valency, and its equivalent mass, \(E = A/\text{valency}\) (with \(A\) the atomic mass), is the
+mass of metal that displaces one mole of hydrogen atoms: \(1.008\ \mathrm{g}\) of hydrogen, which is half a mole of
+\(\mathrm{H_2}\), \(11.35\ \mathrm{L}\) at STP. In the same way, an element's equivalent mass is the mass that
+combines with \(8.00\ \mathrm{g}\) of oxygen, because an oxygen atom (\(16.00\ \mathrm{g\,mol^{-1}}\)) takes up two
+electrons, so \(16.00/2 = 8.00\ \mathrm{g}\) of it is one equivalent. These are the classical definitions, and they
+need no formula: the equivalent mass of a metal is measured directly, and very accurately, by weighing the metal
+and measuring the hydrogen.
+
+Turning an equivalent mass into an atomic mass needs the valency, \(A = \text{valency}\times E\), and that was the
+difficulty that Dalton met with water (Example~\ref{ex:basic-dalton-oxygen}). In 1819 Dulong and Petit noticed that
+for most solid metals near room temperature the heat needed to warm one \emph{mole} by one kelvin is nearly the same,
+about \(25\ \mathrm{J\,K^{-1}\,mol^{-1}}\). This \textbf{law of Dulong and Petit}\index{law of Dulong and Petit} is
+stated here without a full proof, because that needs the kinetic theory of solids; in outline, each atom in a crystal vibrates in
+three directions, and each direction takes up the same share of heat at a given temperature, so a mole of atoms
+needs about \(3R = 24.9\ \mathrm{J\,K^{-1}\,mol^{-1}}\), whatever the atoms are. Since the molar heat capacity is
+the specific heat \(c\) (per gram) times the atomic mass,
+\[
+A \times c \approx 25 \quad (A \text{ in } \mathrm{g\,mol^{-1}},\ c \text{ in } \mathrm{J\,g^{-1}\,K^{-1}}),
+\qquad\text{traditionally } A\times c \approx 6.4 \text{ with } c \text{ in } \mathrm{cal\,g^{-1}\,K^{-1}}.
+\]
+The rule is rough (it is good to about ten per cent, and fails badly for light, hard solids such as diamond, boron
+and silicon, whose atoms vibrate too stiffly to take their full share of heat at room temperature), so it is used
+only to fix the whole-number valency; the accurate equivalent mass then gives the accurate atomic mass.
+
+\begin{exbox}{Atomic mass from equivalent mass and specific heat}\label{ex:basic-dulong-petit}
+\textbf{What we know.} \(0.243\ \mathrm{g}\) of a metal displaces \(227\ \mathrm{mL}\) of hydrogen, measured at STP,
+from excess acid. The specific heat of the metal is \(1.02\ \mathrm{J\,g^{-1}\,K^{-1}}\).
+
+\textbf{What we want.} Its equivalent mass, valency and atomic mass.
+
+\textbf{Plan.} Equivalents of metal \(=\) equivalents of hydrogen; approximate atomic mass from Dulong and Petit;
+valency \(=\) approximate \(A/E\), rounded; then exact \(A = \text{valency}\times E\).
+
+\textbf{Solve.} \(n(\mathrm{H_2}) = 0.227/22.7 = 0.0100\ \mathrm{mol}\), which is \(0.0200\) equivalents (two H atoms
+per molecule). \(E = 0.243/0.0200 = 12.15\ \mathrm{g}\). Approximate \(A = 25/1.02 \approx 24.5\). Valency
+\(= 24.5/12.15 = 2.0\), so \(2\). Exact \(A = 2\times12.15 = 24.3\): magnesium.
+
+\textbf{Check.} The approximate value, \(24.5\), and the exact one, \(24.3\), differ by under \(1\%\); had the
+valency been taken as \(1\) or \(3\), the atomic mass would have been \(12.2\) or \(36.5\), far from what Dulong and
+Petit allow.
+\end{exbox}
 
 With the n-factor in hand, the reason for introducing equivalents at all can be stated: they turn every
 reaction into a one-to-one reaction.

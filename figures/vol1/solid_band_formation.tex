@@ -1,0 +1,24 @@
+% fig:solid-band-formation: levels of a chain of N atoms (one orbital each) spreading into a band of fixed width
+\begin{tikzpicture}[font=\footnotesize,yscale=0.62]
+\draw[thin line,-bookhead] (-0.5,-2.6) -- (-0.5,2.9) node[above] {energy};
+% limits of the band
+\draw[guide] (-0.3,-2) -- (9.2,-2);
+\draw[guide] (-0.3,2) -- (9.2,2);
+% columns: N = 1, 2, 3, 4, 6 (levels -2cos(k pi/(N+1)))
+\foreach \x/\lev/\n in {0.3/{0}/1, 1.6/{-1,1}/2, 2.9/{-1.414,0,1.414}/3, 4.2/{-1.618,-0.618,0.618,1.618}/4,
+  5.5/{-1.802,-1.247,-0.445,0.445,1.247,1.802}/6} {
+  \foreach \e in \lev {\draw[cPrim,very thick] (\x-0.35,\e) -- (\x+0.35,\e);}
+  \node at (\x,-3.0) {\(\n\)};
+}
+\node at (6.65,0) {\(\cdots\)};
+% the band for N ~ 10^23
+\fill[cPrim!20] (7.4,-2) rectangle (8.6,2);
+\foreach \e in {-1.9,-1.7,...,1.95} {\draw[cPrim,thin line] (7.4,\e) -- (8.6,\e);}
+\draw[cPrim,thin line] (7.4,-2) rectangle (8.6,2);
+\node at (8.0,-3.0) {\(N \approx 10^{23}\)};
+\node at (4.3,-3.75) {number of atoms in the chain};
+% annotations
+\node[anchor=west,align=left] at (9.3,2) {highest level: phases alternate,\\[-2pt]antibonding between every pair};
+\node[anchor=west,align=left] at (9.3,-2) {lowest level: all in phase,\\[-2pt]bonding between every pair};
+\node[anchor=west,align=left,text=cGrey] at (9.3,0) {a band: levels too close\\[-2pt]to tell apart};
+\end{tikzpicture}

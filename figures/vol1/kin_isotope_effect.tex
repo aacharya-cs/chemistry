@@ -1,0 +1,21 @@
+% fig:kin-isotope-effect: one profile shared by C-H and C-D; zero-point levels in the reactant valley (C-H higher),
+% nearly common level at the TS; Ea(H) < Ea(D) by the ZPE difference; half-cosine segments; cached by \tikzfig
+\begin{tikzpicture}[>=Stealth,seg/.style={cInk,very thick}]
+\def\hc#1#2#3#4{\draw[seg] plot[domain=#1:#2,samples=50,smooth] (\x,{#3+(#4-#3)*(1-cos(180*(\x-#1)/(#2-#1)))/2});}
+\draw[->,thick,cInk] (0,0)--(9.8,0) node[below left,font=\footnotesize]{reaction coordinate};
+\draw[->,thick,cInk] (0,0)--(0,5.2) node[above,font=\footnotesize]{energy};
+% valley bottom 0.5 (x 1.4-2.4), summit 4.3 at x 6.4, products 1.8 from x 8.6
+\hc{0.4}{1.4}{3.4}{0.5}\draw[seg] (1.4,0.5)--(2.4,0.5);
+\hc{2.4}{6.4}{0.5}{4.3}\hc{6.4}{8.6}{4.3}{1.8}\draw[seg] (8.6,1.8)--(9.4,1.8);
+\node[font=\scriptsize,anchor=north,text=cGrey] at (1.9,0.45){bottom of the well};
+% zero-point levels (line ends computed on the curve)
+\draw[cPrim,thick] (0.99,1.55)--(3.81,1.55);
+\draw[cCrim,thick] (1.09,1.15)--(3.49,1.15);
+\node[font=\scriptsize,text=cPrim,anchor=south] at (1.9,1.57){C--H};
+\node[font=\scriptsize,text=cCrim,anchor=north] at (1.9,1.13){C--D};
+% common transition-state level, carried back over the valley to the barrier arrows
+\draw[densely dotted,cGrey] (2.5,4.3)--(7.0,4.3);
+\node[font=\scriptsize,anchor=south,align=center] at (6.4,4.35){transition state: nearly the same level for H and D};
+\draw[<->,cCrim,thick] (2.7,1.18)--(2.7,4.27) node[pos=0.55,left,font=\scriptsize,text=cCrim]{$E_a(\mathrm{D})$};
+\draw[<->,cPrim,thick] (3.1,1.58)--(3.1,4.27) node[pos=0.5,right,font=\scriptsize,text=cPrim]{$E_a(\mathrm{H})$};
+\end{tikzpicture}

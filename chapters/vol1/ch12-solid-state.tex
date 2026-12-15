@@ -283,7 +283,7 @@ the solution do (\chref{ch:bonding}, Section~\ref{sec:bond-properties-ionic-comp
 
 The particles are metal atoms\index{metallic solid} that have given up their valence electrons to the whole crystal. Why should they?
 A metal atom has few valence electrons (one in sodium, two in magnesium, three in aluminium) but many empty valence
-orbitals, and in a close-packed crystal it has eight or twelve neighbours whose orbitals overlap with its own. There
+orbitals, and in a metal crystal (bcc or close-packed) it has eight or twelve neighbours whose orbitals overlap with its own. There
 are far too few electrons to make an ordinary two-electron bond to every neighbour, so no electron pair stays
 between two particular atoms; instead the valence electrons spread over the whole crystal. The result is a
 lattice of positive ions immersed in a ``sea'' of electrons that belong to no single atom and move freely through
@@ -308,6 +308,11 @@ turn the solid into gaseous atoms):
 \item the transition metals add their \(d\) electrons to the bonding, and tungsten (six valence electrons) melts at
 \(3695\ \mathrm{K}\).
 \end{itemize}
+Of the two measures, the enthalpy of atomisation is the cleaner. Melting only loosens the lattice, and how much
+loosening is needed depends on the crystal structure as well as on the bond, so melting points follow the trend less
+faithfully: aluminium melts only \(9\ \mathrm{K}\) above magnesium, yet needs more than twice the enthalpy to be
+turned into separate atoms. Atomisation breaks every metallic bond, whatever the structure.
+
 The electron-sea picture is qualitative: it does not say why some solids with free electrons conduct and others,
 built the same way, insulate. Section~\ref{sec:solid-band-theory} answers that with the band picture.
 
@@ -378,9 +383,25 @@ better as it is warmed. The electron sea cannot explain why; the molecular orbit
 
 \textbf{From orbitals to bands.} When two atoms combine, two atomic orbitals give two molecular orbitals, one bonding
 and one antibonding (\chref{ch:bonding}, Section~\ref{sec:bond-core-idea-lcao}). Three atoms in a row give three, and
-\(N\) atoms give \(N\) molecular orbitals spread over all of them. The \(N\) orbitals occupy a range of energy whose
-width is set by how strongly neighbouring atoms overlap, not by \(N\); so in a crystal of \(10^{23}\) atoms the levels
-lie so close together that they form, in effect, a continuous \textbf{band}\index{band theory} of allowed energies. Each set of atomic
+\(N\) atoms give \(N\) molecular orbitals spread over all of them (Figure~\ref{fig:solid-band-formation}). Why do the
+levels not spread further and further apart as \(N\) grows? Look at the two extremes. In the lowest orbital every atomic
+orbital has the same phase, so every pair of neighbours is joined by bonding overlap; in the highest the phases
+alternate from atom to atom, so every pair of neighbours is antibonding. No orbital can be more bonding than ``bonding
+between every pair of neighbours'', or more antibonding than the reverse, so the lowest and highest levels approach fixed
+limits set by how strongly \emph{one pair} of neighbours overlaps. Adding atoms only adds levels in between, with more and
+more nodes as the energy rises. A crystal of \(10^{23}\) atoms therefore packs \(10^{23}\) levels into a range of a few
+electronvolts (\(1\ \mathrm{eV} = 1.602\times10^{-19}\ \mathrm{J}\), or \(96.5\ \mathrm{kJ\,mol^{-1}}\) per mole of
+electrons; \chref{ch:atom}). Neighbouring levels are then about \(4\ \mathrm{eV}/10^{23} \approx 10^{-23}\ \mathrm{eV}\)
+apart, far less than any thermal energy, and in effect they form a continuous \textbf{band}\index{band theory} of allowed
+energies.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{solid_band_formation}
+\figcaption{fig:solid-band-formation}{From atomic orbitals to a band, for a chain of atoms each contributing one orbital (energy upwards; schematic). Each atom added adds one level. Notice that the levels spread at first but soon stop spreading: the lowest level (all orbitals in phase) and the highest (phases alternating) approach fixed limits (dashed), so for \(N \approx 10^{23}\) the levels crowd into a band of fixed width.}
+\end{figure}
+
+\noindent Each set of atomic
 orbitals (the \(3s\) of sodium, the \(3p\), and so on) gives its own band, and between bands there may be a range of
 energies with no orbitals at all, a \textbf{band gap}\index{band gap}, \(E_\mathrm{g}\). The highest band that holds electrons is the
 \textbf{valence band}; the band above it is the \textbf{conduction band}.
@@ -388,14 +409,18 @@ energies with no orbitals at all, a \textbf{band gap}\index{band gap}, \(E_\math
 \textbf{Why the filling decides conduction.} To carry a current, electrons must be pushed into slightly higher-energy
 states that move them along the field. An electron in a \emph{partly} filled band has empty levels an infinitesimal
 step above it, and moves freely. An electron in a \emph{completely} filled band has nowhere to go: every state is
-taken, and the nearest empty one is across the gap. Three cases follow (Figure~\ref{fig:solid-bands}).
+taken, and the nearest empty one is across the gap. Put another way, in a full band every electron moving one way is
+matched by another moving the other way, and an electric field cannot unbalance them without an empty level to move
+into; there is no net flow. Three cases follow (Figure~\ref{fig:solid-bands}); the conductivities quoted are in siemens
+per metre, the unit of \chref{ch:electrochem} (Section~\ref{sec:echem-part-conductance}).
 \begin{itemize}[itemsep=2pt]
 \item \emph{Conductors (metals).} Sodium has one \(3s\) electron per atom, so its \(3s\) band of \(N\) orbitals, able
 to hold \(2N\) electrons, is half full. Magnesium's \(3s\) band would be full, but it overlaps the empty \(3p\) band, so
 again there are empty levels just above the filled ones. Conductivity: about \(10^{4}\) to \(10^{7}\ \mathrm{S\,m^{-1}}\).
 \item \emph{Insulators.} The valence band is full and the gap is wide: \(5.5\ \mathrm{eV}\) in diamond, about
 \(9\ \mathrm{eV}\) in sodium chloride. At room temperature the thermal energy, \(k_\mathrm{B}T \approx 0.026\ \mathrm{eV}\),
-lifts essentially no electrons across. Conductivity: about \(10^{-20}\) to \(10^{-10}\ \mathrm{S\,m^{-1}}\).
+lifts essentially no electrons across (\(k_\mathrm{B}\) is Boltzmann's constant, the gas constant per particle,
+\(R/N_A\)). Conductivity: about \(10^{-20}\) to \(10^{-10}\ \mathrm{S\,m^{-1}}\).
 \item \emph{Semiconductors.} The valence band is full but the gap is small: \(1.1\ \mathrm{eV}\) in silicon,
 \(0.7\ \mathrm{eV}\) in germanium. A small fraction of electrons is thermally excited into the conduction band, where it
 conducts, and leaves behind in the valence band an empty state, a \textbf{hole}, which also lets the remaining electrons
@@ -410,6 +435,60 @@ hot, a metal (whose electrons are scattered more by the vibrating ions) slightly
 \figcaption{fig:solid-bands}{Bands in the three kinds of solid (energy upwards; shaded = filled with electrons). (a) In a metal the highest occupied band is only partly filled (or a full band overlaps an empty one), so empty levels lie just above the filled ones. (b) In a semiconductor a full valence band is separated from an empty conduction band by a small gap (silicon \(1.1\ \mathrm{eV}\)); at room temperature a few electrons cross it, leaving holes. (c) In an insulator the gap is wide (diamond \(5.5\ \mathrm{eV}\)) and no electron crosses.}
 \end{figure}
 
+\textbf{What sets the size of the gap.} In a covalent solid such as diamond or silicon the valence band is built from
+the bonding orbitals of the bonds and the conduction band from their antibonding partners, so the gap is, roughly, the
+bonding--antibonding splitting of one bond, smeared into bands. Short, strong bonds split widely and give a wide gap;
+long, weak bonds between large atoms give a narrow one. Down group 14 the gap closes step by step: diamond
+\(5.5\ \mathrm{eV}\), silicon \(1.1\), germanium \(0.7\), grey tin about \(0.1\ \mathrm{eV}\), and lead, with no gap
+at all, is a metal. That is the band-theory reading of the familiar change from non-metal through metalloids to metal
+(\chref{ch:pblock-bc}). In a compound a difference in electronegativity widens the gap: in sodium chloride the filled
+band is made of chlorine \(3p\) orbitals and the empty one of sodium \(3s\) orbitals far above them, and the gap is about
+\(9\ \mathrm{eV}\). As the bonding becomes more covalent and the atoms larger the gap narrows: zinc sulphide
+\(3.6\ \mathrm{eV}\), cadmium sulphide \(2.4\), mercury(II) sulphide \(2.0\), lead sulphide \(0.4\ \mathrm{eV}\). The
+next two paragraphs show what such numbers mean for conduction and for colour.
+
+\textbf{Electrons and holes as an equilibrium.} Exciting an electron across the gap of a pure semiconductor makes two
+carriers at once, an electron in the conduction band and a hole in the valence band, and an electron that falls back
+destroys both. The process behaves like a chemical equilibrium,
+\[
+\text{filled bond} \rightleftharpoons \mathrm{e^-}\ (\text{conduction band}) + \mathrm{h^+}\ (\text{valence band}),
+\]
+and, like the self-ionisation of water in \chref{ch:equilibrium}, it obeys a law of mass action: the product of the
+concentration of electrons, \(n\), and of holes, \(p\), is fixed at a given temperature. We state without proof (the
+derivation counts the levels near the edges of the bands, which needs more than this book uses) that
+\(np \propto e^{-E_\mathrm{g}/k_\mathrm{B}T}\), a Boltzmann factor like that of \chref{ch:kinetics}. In the pure
+semiconductor \(n = p\), just as \([\mathrm{H^+}] = [\mathrm{OH^-}]\) in pure water, so
+\[
+n = p \propto e^{-E_\mathrm{g}/2k_\mathrm{B}T}.
+\]
+The factor \(2\) comes from the square root, exactly as \([\mathrm{H^+}] = \sqrt{K_w}\). In pure silicon at
+\(300\ \mathrm{K}\), \(n\) is about \(1\times10^{10}\ \mathrm{cm^{-3}}\), one conduction electron for every
+\(5\times10^{12}\) atoms.
+
+\begin{exbox}{How the gap and the temperature control conduction}\label{ex:solid-gap-temperature}
+Using \(n \propto e^{-E_\mathrm{g}/2k_\mathrm{B}T}\), compare the number of thermally excited electrons (a) in silicon
+(\(E_\mathrm{g} = 1.1\ \mathrm{eV}\)) and in diamond (\(5.5\ \mathrm{eV}\)) at \(300\ \mathrm{K}\); (b) in silicon at
+\(350\ \mathrm{K}\) and at \(300\ \mathrm{K}\).
+
+\textbf{What we know.} \(k_\mathrm{B} = 8.617\times10^{-5}\ \mathrm{eV\,K^{-1}}\), so \(k_\mathrm{B}T = 0.02585\
+\mathrm{eV}\) at \(300\ \mathrm{K}\) and \(0.03016\ \mathrm{eV}\) at \(350\ \mathrm{K}\). The constant in front of the
+exponential is about the same in each comparison and cancels.
+
+\textbf{What we want.} Two ratios of \(n\).
+
+\textbf{Plan.} Write each ratio as one exponential and evaluate it.
+
+\textbf{Solve.} (a) For silicon \(E_\mathrm{g}/2k_\mathrm{B}T = 1.1/0.0517 = 21.3\), and \(e^{-21.3} = 5.8\times10^{-10}\);
+for diamond \(5.5/0.0517 = 106.4\), and \(e^{-106.4} = 6\times10^{-47}\). Ratio \(\approx 10^{37}\).
+(b) At \(350\ \mathrm{K}\), \(1.1/0.0603 = 18.2\), and \(e^{-18.2} = 1.2\times10^{-8}\). Ratio
+\(1.2\times10^{-8}/5.8\times10^{-10} = 21\): about twenty times more carriers.
+
+\textbf{Check.} A fivefold larger gap has made a difference of \(10^{37}\), the whole distance from semiconductor to
+insulator: the exponential, not the gap itself, sets the scale. And \(50\ \mathrm{K}\) of warming, which changes the
+resistance of a copper wire by only about \(20\%\), multiplies the carriers in silicon twentyfold, which is why
+semiconductor thermometers (thermistors) are so sensitive.
+\end{exbox}
+
 \textbf{Doping.} The conductivity of a semiconductor can be raised a millionfold, and its type chosen, by adding a
 trace of a carefully chosen impurity (\textbf{doping}\index{doping}), an impurity defect in the sense of
 Section~\ref{sec:solid-impurity}. Silicon (group 14) uses all four valence electrons in its four bonds. A phosphorus or
@@ -417,9 +496,35 @@ arsenic atom (group 15) in a silicon site has one electron more than the bonds n
 that it enters the conduction band, and the solid conducts by negative carriers: an \textbf{\(n\)-type semiconductor}\index{semiconductor!n-type}.
 A boron or gallium atom (group 13) has one electron too few, leaving a hole in one bond; electrons from neighbouring
 bonds move into it, the hole moves the other way like a positive charge, and the solid is a
-\textbf{\(p\)-type semiconductor}\index{semiconductor!p-type}. A junction of \(p\)-type and \(n\)-type silicon conducts in one direction only, the
+\textbf{\(p\)-type semiconductor}\index{semiconductor!p-type}. Doping is the semiconductor's version of adding an acid to water. Phosphorus raises
+\(n\) far above its value in the pure solid; because \(np\) stays fixed, the holes become correspondingly rarer, as an
+added acid suppresses \([\mathrm{OH^-}]\) (the common-ion effect of \chref{ch:equilibrium}). The carriers present in
+excess, electrons in \(n\)-type and holes in \(p\)-type, carry almost all the current. A junction of \(p\)-type and \(n\)-type silicon conducts in one direction only, the
 basis of the diode, the transistor and the solar cell. Non-stoichiometric oxides are doped by nature:
 \(\mathrm{Zn_{1+x}O}\) is \(n\)-type and \(\mathrm{Fe_{0.95}O}\) \(p\)-type (Section~\ref{sec:solid-nonstoichiometric}).
+
+\begin{exbox}{How much does one part per million of phosphorus do?}\label{ex:solid-doping}
+Silicon (\(5.0\times10^{22}\) atoms per \(\mathrm{cm^3}\)) is doped with one phosphorus atom per million silicon atoms.
+At \(300\ \mathrm{K}\) pure silicon has \(n = p = 1.0\times10^{10}\ \mathrm{cm^{-3}}\). Find the concentrations of electrons
+and holes in the doped crystal, assuming every phosphorus atom gives one electron to the conduction band.
+
+\textbf{What we know.} \(np\) is fixed at a given temperature: \(np = (1.0\times10^{10})^2 = 1.0\times10^{20}\
+\mathrm{cm^{-6}}\).
+
+\textbf{What we want.} \(n\) and \(p\) in the doped crystal.
+
+\textbf{Plan.} The donated electrons swamp the few made thermally, so \(n\) equals the concentration of phosphorus;
+then \(p = 1.0\times10^{20}/n\), as \([\mathrm{OH^-}] = K_w/[\mathrm{H^+}]\) in an acid.
+
+\textbf{Solve.} Phosphorus \(= 5.0\times10^{22}\times10^{-6} = 5.0\times10^{16}\ \mathrm{cm^{-3}}\), so
+\(n = 5.0\times10^{16}\ \mathrm{cm^{-3}}\), five million times the value in pure silicon.
+\(p = 1.0\times10^{20}/5.0\times10^{16} = 2.0\times10^{3}\ \mathrm{cm^{-3}}\).
+
+\textbf{Check.} One impurity atom in a million raises the carriers more than a millionfold, the ``millionfold'' of the
+text, and leaves the holes \(10^{13}\) times rarer than the electrons: the crystal is firmly \(n\)-type. The same
+arithmetic explains why silicon for devices must first be purified to better than one part in \(10^{9}\) (by zone
+refining, \chref{ch:metallurgy}): an accidental impurity would otherwise set the conductivity.
+\end{exbox}
 
 \textbf{Band gap and colour.} A photon can lift an electron across the gap only if its energy is at least
 \(E_\mathrm{g}\), so a solid absorbs every photon above \(E_\mathrm{g}\) and transmits those below
@@ -456,6 +561,21 @@ conductivity slightly, while warming a semiconductor raises it steeply, because 
 insulator differs from a semiconductor only in the size of its gap, not in kind.
 \end{misconception}
 
+\begin{misconception}
+``A hole is a positive particle that moves through the crystal.'' A hole is an \emph{absence}: one missing electron in
+an otherwise full band. When the electron next to it moves left into the vacancy, the vacancy moves right. Because the
+rest of the band is neutral, the missing negative charge behaves exactly like a positive charge moving the other way, and
+that is all ``hole'' means. No positive particle is added to a \(p\)-type crystal; boron simply has one electron fewer.
+\end{misconception}
+
+The band picture has its own limits. It works best where orbitals on neighbouring atoms overlap strongly, as the
+\(s\) and \(p\) orbitals of metals and of covalent solids do. The \(d\) orbitals of many transition-metal ions in oxides
+are small and overlap their neighbours only weakly; their electrons then stay on their own ions, held there by their
+repulsion for one another, and the solid is not the metal that band counting predicts. Nickel(II) oxide, with a partly
+filled set of \(3d\) levels, is a green insulator, and its colour and magnetism are better described ion by ion, by the
+crystal-field ideas of \chref{ch:coordination}. Where such oxides do conduct (\(\mathrm{Fe_{0.95}O}\), NiO with
+\(\mathrm{Ni^{3+}}\)), they do so by electrons hopping from ion to ion, not by moving freely in a band.
+
 The band picture returns in Volume~III: the black sulphides of qualitative analysis (\chref{ch:qualanalysis}), the
 semiconductors silicon and germanium of group 14 (\chref{ch:pblock-bc}), and the metallic bonding and conductivity of
 the \(s\)-, \(d\)- and \(f\)-block metals (\chref{ch:sblock}, \chref{ch:dfblock}).
@@ -469,9 +589,13 @@ neighbouring atoms act independently, or do they line up with one another? The a
 (Figure~\ref{fig:solid-magnetic-order}).
 \begin{itemize}[itemsep=2pt]
 \item \textbf{Diamagnetic}\index{diamagnetism}: all electrons paired; no moments. Weakly repelled by a magnetic field. NaCl,
-\(\mathrm{H_2O}\), benzene, \(\mathrm{TiO_2}\), \(\mathrm{Zn^{2+}}\) salts.
+\(\mathrm{H_2O}\), benzene, \(\mathrm{TiO_2}\), \(\mathrm{Zn^{2+}}\) salts. The repulsion comes from a field-induced
+change in the motion of the paired electrons that sets up a small moment \emph{opposing} the field (stated without proof;
+it is the atomic form of the induced currents met in physics). Every substance has it, but it is hundreds of times weaker
+than paramagnetism and is seen only when there are no unpaired electrons to mask it.
 \item \textbf{Paramagnetic}\index{paramagnetism}: unpaired electrons whose moments point at random and act independently. A field lines
-them up partly, so the solid is weakly attracted; remove the field and the order is lost at once. \(\mathrm{O_2}\),
+them up partly, so the solid is weakly attracted; remove the field and the order is lost at once. Thermal motion
+fights the alignment, so a paramagnet is attracted less strongly the hotter it is. \(\mathrm{O_2}\),
 \(\mathrm{Cu^{2+}}\), \(\mathrm{Fe^{3+}}\) and \(\mathrm{Cr^{3+}}\) salts.
 \item \textbf{Ferromagnetic}\index{ferromagnetism}: the moments on neighbouring atoms line up \emph{parallel} of their own accord, through
 an interaction between neighbours, over regions called \textbf{domains}\index{magnetic domain}, each containing perhaps \(10^{15}\) atoms. In an
@@ -479,15 +603,35 @@ unmagnetised piece the domains point in different directions and cancel; a field
 grow at the expense of the others, the solid is strongly attracted, and in a hard magnetic material the alignment
 survives when the field is removed: a permanent magnet. Fe, Co, Ni, Gd, \(\mathrm{CrO_2}\) (used in magnetic tapes).
 \item \textbf{Antiferromagnetic}\index{antiferromagnetism}: neighbouring moments line up \emph{antiparallel} and equal, so they cancel and the
-net moment is zero, although the electrons are unpaired. MnO.
+net moment is zero, although the electrons are unpaired. MnO, in which each pair of \(\mathrm{Mn^{2+}}\) ions is
+bridged by an oxide ion whose electrons pass on an opposite-spin preference from one to the other.
 \item \textbf{Ferrimagnetic}\index{ferrimagnetism}: neighbouring moments antiparallel but \emph{unequal}, so a net moment remains, smaller
 than in a ferromagnet. Magnetite, \(\mathrm{Fe_3O_4}\), and the ferrites such as \(\mathrm{MgFe_2O_4}\) and
 \(\mathrm{NiFe_2O_4}\).
 \end{itemize}
-The ordered arrangements survive only while thermal motion is too weak to scramble them. Every ferromagnetic,
-ferrimagnetic or antiferromagnetic solid becomes paramagnetic when heated above a characteristic temperature: iron
-loses its ferromagnetism at \(1043\ \mathrm{K}\) (the Curie temperature\index{Curie temperature}), and magnetite becomes paramagnetic
-at about \(860\ \mathrm{K}\).
+\textbf{Why neighbouring moments line up.} It is tempting to picture the atomic magnets attracting one another as
+bar magnets do. They do, but far too weakly to matter (Example~\ref{ex:solid-curie}). The coupling is electrostatic, and
+it is the same effect that gives Hund's rule within one atom (\chref{ch:atom}, Section~\ref{sec:atom-aufbau-pauli-hund}):
+electrons with parallel spins tend to avoid one another (a consequence of the Pauli principle), so they stay further
+apart and repel one another less. In iron, cobalt and nickel this saving of repulsion between electrons on neighbouring atoms favours parallel spins;
+through a bridging oxide ion, as in MnO, the same kind of argument favours opposite spins. The interaction is a quantum
+effect (it is called \emph{exchange}) and is stated here without proof. It needs unpaired electrons in orbitals that are
+compact enough to stay unpaired in the solid yet overlap their neighbours a little, which is why ferromagnetism is
+confined to a few metals of the \(3d\) and \(4f\) series.
+
+\textbf{Domains and permanent magnets.} If a whole crystal of iron were magnetised in one direction, it would surround
+itself with a large magnetic field, which stores energy. Splitting into domains magnetised in different directions
+cancels most of that outside field, at the small cost of the walls between domains. A field applied from outside moves
+the walls, so that favourably aligned domains grow. In pure, soft iron the walls move freely, and the magnetisation comes
+and goes with the field (transformer cores, electromagnets); in steels, alloys such as alnico and ferrites, impurities and
+grain boundaries pin the walls, and the alignment stays: a permanent magnet.
+
+\textbf{The Curie temperature.} The ordered arrangements survive only while thermal motion is too weak to scramble them.
+Every ferromagnetic, ferrimagnetic or antiferromagnetic solid becomes paramagnetic when heated above a characteristic
+temperature, at which \(k_\mathrm{B}T\) becomes comparable with the coupling energy between neighbours: iron loses its
+ferromagnetism at \(1043\ \mathrm{K}\) (the Curie temperature\index{Curie temperature}), magnetite becomes paramagnetic at about
+\(860\ \mathrm{K}\), and MnO is antiferromagnetic only below about \(120\ \mathrm{K}\) (for an antiferromagnet the
+temperature is called the N\'eel temperature).
 
 \begin{figure}[htbp]
 \centering
@@ -516,6 +660,28 @@ formula unit, all pointing the same way: magnetite is ferrimagnetic.
 Charge: \(2 + 2(3) = 8 = 4\times2\), balancing four \(\mathrm{O^{2-}}\).
 \end{exbox}
 
+\begin{exbox}{The coupling in iron is not magnetic}\label{ex:solid-curie}
+Iron stays ferromagnetic up to \(T_\mathrm{C} = 1043\ \mathrm{K}\). Treated as two small bar magnets
+\(248\ \mathrm{pm}\) apart, two neighbouring iron atoms attract each other magnetically with an energy of about
+\(2\times10^{-5}\ \mathrm{eV}\) (a physics estimate, taken as given). Compare this with the thermal energy at the Curie
+temperature, and decide whether the magnetic attraction can be what holds the moments in line.
+
+\textbf{What we know.} \(k_\mathrm{B} = 8.617\times10^{-5}\ \mathrm{eV\,K^{-1}}\); the order is lost when \(k_\mathrm{B}T\)
+reaches the coupling energy.
+
+\textbf{What we want.} The coupling energy implied by \(T_\mathrm{C}\), and its ratio to the magnetic attraction.
+
+\textbf{Plan.} Coupling \(\approx k_\mathrm{B}T_\mathrm{C}\); divide.
+
+\textbf{Solve.} \(k_\mathrm{B}T_\mathrm{C} = 8.617\times10^{-5}\times1043 = 0.090\ \mathrm{eV}\). Ratio
+\(0.090/(2\times10^{-5}) \approx 5\times10^{3}\).
+
+\textbf{Check.} A purely magnetic coupling of \(2\times10^{-5}\ \mathrm{eV}\) would be scrambled by thermal motion at
+\(2\times10^{-5}/8.6\times10^{-5} \approx 0.2\ \mathrm{K}\). The real coupling is thousands of times stronger, so it must
+be electrostatic, the exchange effect described above. (The estimate is rough, but no plausible correction closes a gap
+of three orders of magnitude.)
+\end{exbox}
+
 \begin{misconception}
 ``A substance with unpaired electrons is always attracted to a magnet.'' Antiferromagnetic MnO has five unpaired
 electrons on every \(\mathrm{Mn^{2+}}\), yet below about \(120\ \mathrm{K}\) its moments cancel in pairs and it is
@@ -542,6 +708,12 @@ each sheet; in diamond all four valence electrons are in localised C--C bonds.)
 \item Why does silicon conduct better when warmed, and copper worse? (Silicon's small gap, \(1.1\ \mathrm{eV}\), is crossed
 by more electrons at higher temperature; copper's carriers are already present and are scattered more by vibrating ions.)
 \item Classify \(\mathrm{Fe_3O_4}\), MnO and NaCl magnetically. (Ferrimagnetic; antiferromagnetic; diamagnetic.)
+\item Why does doping silicon with phosphorus make holes \emph{rarer}? (The product \(np\) is fixed at a given
+temperature, like \([\mathrm{H^+}][\mathrm{OH^-}]\) in water; raising \(n\) lowers \(p\).)
+\item Why is the band gap of germanium smaller than that of diamond? (Larger atoms and longer, weaker bonds give a smaller
+bonding--antibonding splitting.)
+\item Why does iron stop being ferromagnetic above \(1043\ \mathrm{K}\)? (Thermal energy \(k_\mathrm{B}T\) becomes comparable
+with the exchange coupling that holds neighbouring moments parallel, and the order is scrambled.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1066,6 +1238,44 @@ structures.
 
 \inwords{In close packing, every sphere ``brings'' one octahedral hole and two tetrahedral holes with it; filling a
 fraction of them with smaller atoms fixes the formula.}
+
+\subsubsection{Small atoms in the voids of a metal: interstitial compounds}
+
+The same voids exist in a close-packed metal, and the smallest non-metal atoms, hydrogen, boron, carbon and nitrogen,
+can slip into them without changing the arrangement of the metal atoms much. The products are \textbf{interstitial
+compounds}\index{interstitial compound}: hydrides such as \(\mathrm{PdH_{0.6}}\), carbides such as TiC, nitrides such as
+\(\mathrm{Mn_4N}\), and steel, which is iron with a little carbon in its voids. Two facts follow from the geometry. First,
+the small atom chooses the larger, octahedral void when it is too big for a tetrahedral one. Second, nothing forces every
+void of a kind to be filled: the voids are filled partly and at random, so the composition is set by how many are filled,
+not by valency, and it can vary over a range. Interstitial compounds are therefore often \emph{non-stoichiometric}, a
+second route (besides the oxides of Section~\ref{sec:solid-nonstoichiometric}) to formulae that are not ratios of small
+whole numbers. The small atoms bond to the metal atoms round them and stiffen the lattice, which is why such compounds are
+harder and higher melting than the metals themselves (\chref{ch:dfblock}, Section~\ref{sec:dfblk-interstitial-alloys}).
+
+\begin{exbox}{Where does hydrogen go in palladium?}\label{ex:solid-pd-hydride}
+Palladium is fcc (ccp) with metallic radius \(137\ \mathrm{pm}\). Taking the radius of a hydrogen atom as
+\(37\ \mathrm{pm}\) (half the H--H bond length), decide which voids the hydrogen atoms occupy, and find the upper limit of
+\(x\) in \(\mathrm{PdH}_x\) if only that kind of void is used. The observed composition at room temperature is about
+\(\mathrm{PdH_{0.6}}\) to \(\mathrm{PdH_{0.8}}\); comment.
+
+\textbf{What we know.} Octahedral voids take a sphere of radius \(0.414r\), tetrahedral \(0.225r\); per metal atom there
+is one octahedral and two tetrahedral voids.
+
+\textbf{What we want.} The sizes of the voids; the largest \(x\).
+
+\textbf{Plan.} Multiply \(r = 137\ \mathrm{pm}\) by the two ratios and compare with \(37\ \mathrm{pm}\); count voids per
+Pd.
+
+\textbf{Solve.} Octahedral void: \(0.414\times137 = 56.7\ \mathrm{pm}\); tetrahedral: \(0.225\times137 = 30.8\
+\mathrm{pm}\). A \(37\ \mathrm{pm}\) atom fits the octahedral void easily but would have to push the tetrahedral void
+open, so hydrogen goes into the octahedral voids. There is one per Pd, so \(x \le 1\): at most PdH.
+
+\textbf{Check.} The observed \(\mathrm{PdH_{0.6}}\) to \(\mathrm{PdH_{0.8}}\) fills between \(60\%\) and \(80\%\) of the
+octahedral voids, at random, so the hydride is non-stoichiometric, as the argument above predicts. Carbon (radius about
+\(77\ \mathrm{pm}\)) in iron is a much tighter fit: even in the fcc form of iron the octahedral void is only about
+\(53\ \mathrm{pm}\), the lattice must be strained to take each carbon atom, and at most about one octahedral void in ten
+is filled (about \(2\%\) carbon by mass).
+\end{exbox}
 
 The hard-sphere model of this part has two limits worth stating. Real atoms are not hard: they are squeezed a little
 in some directions, which is why \(c/a\) of zinc differs from 1.633. And the fraction of voids filled in a real compound
@@ -1880,6 +2090,14 @@ of NaCl. Each \(\mathrm{Sr^{2+}}\) creates one cation vacancy.
 balances its one extra charge.
 \end{exbox}
 
+Impurities in metals and in covalent crystals need no charge balance, and the question is one of size. A foreign atom
+may take the place of a host atom (a \emph{substitutional} impurity\index{defect!substitutional}, such as zinc in the copper of brass, or
+phosphorus in the doped silicon of Section~\ref{sec:solid-band-theory}), or sit in a void between host atoms (an
+\emph{interstitial} impurity, such as carbon in iron, Section~\ref{sec:solid-voids}). Substitution is easy only when the
+two atoms are of similar size; an atom that is too large or too small strains the lattice round it, and that strain costs
+energy. A growing crystal therefore takes up such atoms reluctantly and leaves most of them in the liquid it grows from,
+which is the principle of zone refining (\chref{ch:metallurgy}).
+
 \subsection{Non-stoichiometric defects}\label{sec:solid-nonstoichiometric}
 
 The third family changes the ratio of the elements\index{non-stoichiometric compound}\index{defect!non-stoichiometric}, so the formula is no longer a ratio of small whole numbers:
@@ -1994,8 +2212,10 @@ The metallic bond strengthens with more valence electrons per atom and smaller i
 \item \textbf{Bands and magnetism:} \(N\) atomic orbitals give a band of \(N\) levels. A partly filled band conducts
 (metals); a full band with a small gap is a semiconductor (Si \(1.1\ \mathrm{eV}\), better when hot; \(n\)-type with P,
 \(p\)-type with B), a wide gap an insulator. A gap below \(1.8\ \mathrm{eV}\) makes a solid black (PbS), above
-\(3.1\ \mathrm{eV}\) white (ZnS), in between coloured (CdS yellow). Solids are dia-, para-, ferro- (domains; Fe),
-antiferro- (MnO) or ferrimagnetic (\(\mathrm{Fe_3O_4}\)).
+\(3.1\ \mathrm{eV}\) white (ZnS), in between coloured (CdS yellow). The gap narrows for larger atoms and more covalent
+bonds (C, Si, Ge, Sn); \(np\) is fixed at a given temperature, so \(n = p \propto e^{-E_\mathrm{g}/2k_\mathrm{B}T}\) in a pure
+semiconductor. Solids are dia-, para-, ferro- (domains; Fe), antiferro- (MnO) or ferrimagnetic (\(\mathrm{Fe_3O_4}\)); the
+alignment is an electrostatic (exchange) coupling, lost above the Curie temperature.
 \item \textbf{Lattice and unit cell:} crystal \(=\) lattice \(+\) motif; the unit cell is fixed by \(a\), \(b\), \(c\),
 \(\alpha\), \(\beta\), \(\gamma\). Seven crystal systems (cubic, tetragonal, orthorhombic, hexagonal, rhombohedral,
 monoclinic, triclinic) and fourteen Bravais lattices; the cubic system has sc, bcc and fcc.
@@ -2005,7 +2225,8 @@ monoclinic, triclinic) and fourteen Bravais lattices; the cubic system has sc, b
 filled in both; bcc has CN 8 and \(68.0\%\), simple cubic CN 6 and \(52.4\%\).
 \item \textbf{Voids:} \(N\) close-packed spheres have \(N\) octahedral and \(2N\) tetrahedral voids, fitting spheres of
 radius \(0.414r\) and \(0.225r\); in the fcc cell the octahedral voids are at the body centre and edge centres, the
-tetrahedral voids at the centres of the eight small cubes.
+tetrahedral voids at the centres of the eight small cubes. Small atoms (H, C, N) in the voids of a metal give
+interstitial, often non-stoichiometric, compounds (\(\mathrm{PdH_{0.6}}\), steel).
 \item \textbf{Geometry and density:} atoms touch along the edge (sc, \(a = 2r\)), the body diagonal (bcc, \(\sqrt3\,a =
 4r\)) or the face diagonal (fcc, \(\sqrt2\,a = 4r\)); \(\rho = ZM/(a^3N_A)\), with \(a\) in cm
 (\(1\ \mathrm{pm^3} = 10^{-30}\ \mathrm{cm^3}\)).

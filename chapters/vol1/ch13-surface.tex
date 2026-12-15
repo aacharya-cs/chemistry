@@ -413,7 +413,10 @@ temperature lowers the amount chemisorbed.
 The distinction has limits. Real systems show a continuous range of enthalpies, and a weak chemical bond (for
 example in some hydrogen-bonded adsorbates) can sit between the two ranges; the figures \(20\)--\(40\) and
 \(80\)--\(240\ \mathrm{kJ\,mol^{-1}}\) are guides, not walls. And a chemisorbed monolayer can carry physisorbed
-layers on top of it. With the two kinds of adsorption distinguished, we can ask what controls how much gas a
+layers on top of it. The irreversibility of chemisorption has a practical cost. A substance that is chemisorbed more strongly than
+the reactants, and does not come off, occupies the sites of a catalyst for good: it is a catalyst \emph{poison}. Lead
+compounds poison the platinum of a car's catalytic converter, and arsenic poisoned the platinum of the old contact process,
+in just this way (\chref{ch:kinetics}). With the two kinds of adsorption distinguished, we can ask what controls how much gas a
 given solid holds.
 
 \subsection{Factors affecting the adsorption of gases on solids}\label{sec:surf-factors}
@@ -574,7 +577,10 @@ tenfold and \(x/m\) grows only by \(10^{1/n}\), perhaps two- or threefold.}
 Since \(n > 1\), the exponent \(1/n\) lies between \(0\) and \(1\), and the two ends of that range are the two
 ends of the isotherm. When \(1/n = 1\), \(x/m = kp\): adsorption is proportional to pressure, the behaviour at
 low pressure. When \(1/n = 0\), \(x/m = k\): adsorption is independent of pressure, the behaviour at saturation.
-The Freundlich equation with \(1/n\) between them describes the bend in the middle. The second form of the
+The Freundlich equation with \(1/n\) between them describes the bend in the middle. Why should a real surface give a fractional power? Because its sites are not all alike: edges, corners and
+defects hold a molecule more strongly than the flat parts. The strongest sites fill first, at low pressure, and each further
+rise in pressure has only weaker sites left to fill, so the uptake grows ever more slowly. Averaging over a spread of site
+strengths gives, over a middle range, very nearly a power law (a result stated here without proof). The second form of the
 keybox comes from two rules of logarithms.
 
 \begin{methodbox}{Maths toolkit: a power law becomes a straight line}
@@ -762,7 +768,11 @@ removes coloured impurities in recrystallisation (\chref{ch:purification}) and t
 gas, which is how the vacuum between the walls of a Dewar flask can be improved.
 \item \textbf{Heterogeneous catalysis.} Reactant gases are chemisorbed on a solid catalyst such as iron (Haber
 process), nickel (hydrogenation of oils) or platinum (catalytic converters), where their bonds are weakened and
-they meet at high concentration; the products then desorb. \chref{ch:kinetics} explains how this lowers the
+they meet at high concentration; the products then desorb. Often the chemisorption itself breaks a bond: hydrogen is
+held on nickel as separate H atoms (\emph{dissociative} chemisorption\index{chemisorption!dissociative},
+Figure~\ref{fig:surf-energy-curves}), which is why a metal surface can start a hydrogenation that \(\mathrm{H_2}\) alone
+cannot. The chemisorption must be of intermediate strength: too weak and the reactant is not activated, too strong and
+the products never leave the sites. \chref{ch:kinetics} (Section~\ref{sec:kin-heterogeneous}) explains how this lowers the
 activation energy.
 \item \textbf{Chromatography.}\index{chromatography} Substances in a mixture are adsorbed on silica or alumina with different strengths
 and so travel at different speeds (\chref{ch:purification}, Section~\ref{sec:purif-chromatography}).
@@ -771,8 +781,23 @@ at the end point of a silver nitrate titration; in the ``lake test'' for alumini
 freshly precipitated aluminium hydroxide, colouring it.
 \item \textbf{Froth flotation.}\index{froth flotation} Ore particles coated with pine oil are carried up by air bubbles while the earthy
 gangue, wetted by water, sinks; the method concentrates sulphide ores (\chref{ch:metallurgy},
-Section~\ref{sec:metal-froth}).
+Section~\ref{sec:metal-froth}). The principle is explained below.
 \end{itemize}
+
+\textbf{Why froth flotation works: wetting and surface energy.} Whether a solid is \emph{wetted}\index{wetting} by water is
+the balance of adhesion and cohesion met with the contact angle in \chref{ch:gases} (Section~\ref{sec:gas-surface-tension}):
+water spreads over a surface that attracts it more than water attracts itself, and draws back into beads on one that does
+not. The polar, oxygen-rich surface of a silicate grain of gangue hydrogen-bonds to water and is wetted. A sulphide grain
+can be made water-repellent by adsorption. A \emph{collector}\index{collector} (pine oil, a fatty acid or a xanthate) is a molecule
+with a polar end and a hydrocarbon tail; its polar end is adsorbed on the sulphide (a xanthate is chemisorbed through its
+sulphur atoms on the metal ions of the surface), and the tails point outwards, so the grain now presents a surface of
+hydrocarbon to the water. Every boundary carries a surface energy (Section~\ref{sec:surf-unbalanced}), and the boundary
+between hydrocarbon and water carries a large one, because the water molecules at it lose hydrogen bonds. When such a grain
+meets an air bubble, it can replace part of that costly grain--water boundary, and part of the air--water boundary of the
+bubble, by a cheaper grain--air boundary: the total surface energy falls, so the grain sticks to the bubble and is carried
+up into the froth. A wetted gangue grain gains nothing by leaving the water and sinks. Surfactants added as \emph{froth
+stabilisers} collect at the air--water surface and make the bubbles last (Section~\ref{sec:surf-surfactants}). The method is
+adsorption used twice: to change the surface of one mineral, and to choose which surfaces leave the water.
 
 \begin{exbox}{Choosing an adsorbent}\label{ex:surf-choose}
 Which adsorbent suits each task, and why: (a) to keep a box of camera lenses dry; (b) to remove chlorine from air
@@ -1205,7 +1230,10 @@ The colour of a sol depends\index{colloid!colour of} on the wavelength of light 
 their size and shape as well as on the substance. Finely divided gold is red; as the particles grow, the sol turns
 purple, then blue, then golden-brown when the particles approach visible size. Diluted milk looks bluish in light
 reflected from it and reddish in light transmitted through it, because the small particles scatter the blue end of
-the spectrum more strongly than the red.
+the spectrum more strongly than the red. For particles much smaller than the wavelength the scattered intensity varies as
+\(1/\lambda^4\) (Rayleigh's law, stated without proof), so blue light of \(450\ \mathrm{nm}\) is scattered
+\((650/450)^4 = 4.4\) times more strongly than red light of \(650\ \mathrm{nm}\); the same law makes the sky blue
+(Section~\ref{sec:surf-around-us}).
 
 \begin{misconception}
 ``A liquid that is clear to the eye must be a true solution.'' Many colloids are perfectly clear: a dilute gold or

@@ -829,7 +829,7 @@ Overall: enthalpy of formation & \(\mathrm{Na(s)+\tfrac12Cl_2(g)\to NaCl(s)}\) &
 \begin{figure}[htbp]
 \centering
 \tikzfig{bond_born_haber_cycle}
-\figcaption{fig:bond-born-haber-cycle}{Born--Haber cycle for NaCl, drawn to scale (kJ\,mol$^{-1}$). Every step up to the gaseous ions is uphill or nearly so; the single large drop as the ions pack into the lattice overpays the cost and leaves $\Delta_\mathrm{f}H^\circ = -412$ kJ\,mol$^{-1}$.}
+\figcaption{fig:bond-born-haber-cycle}{Born--Haber cycle for NaCl, drawn to scale (kJ\,mol$^{-1}$). Three steps up and one smaller step down leave the gaseous ions 376 above the elements; the single large drop as the ions pack into the lattice overpays the cost and leaves $\Delta_\mathrm{f}H^\circ = -412$ kJ\,mol$^{-1}$.}
 \end{figure}
 
 In Figure~\ref{fig:bond-born-haber-cycle} height is enthalpy, measured from the elements in their ordinary states
@@ -1127,8 +1127,8 @@ qualitative story.) Reading the formula:
   about \(3120\ \mathrm{K}\) against \(1074\ \mathrm{K}\).
 \item
   \textbf{Smaller ions bind more tightly.} Because \(r_+ + r_-\) is in the denominator, smaller ions sit
-  closer and attract more strongly: lattice enthalpy rises as the ionic radii fall (Figure
-  \ref{fig:bond-lattice-enthalpy-falls}): \(\mathrm{LiF} > \mathrm{NaF} > \mathrm{KF}\) as the cation grows,
+  closer and attract more strongly: lattice enthalpy rises as the ionic radii fall
+  (Figure~\ref{fig:bond-lattice-enthalpy-falls}): \(\mathrm{LiF} > \mathrm{NaF} > \mathrm{KF}\) as the cation grows,
   and \(\mathrm{NaF} > \mathrm{NaCl} > \mathrm{NaBr} > \mathrm{NaI}\) as the anion grows.
 \end{itemize}
 
@@ -1371,11 +1371,26 @@ singled out as unusually polarising.
 Hard acids bind preferentially to hard bases, and soft acids to soft bases.
 \end{keybox}
 
+The principle is a summary of observations, and one experiment shows it in a single number. Mix lithium iodide
+with caesium fluoride, and the ions change partners:
+\[
+\mathrm{LiI(s) + CsF(s) \to LiF(s) + CsI(s)}\qquad \Delta_\mathrm{r}H^\circ \approx -139\ \mathrm{kJ\,mol^{-1}},
+\]
+from the enthalpies of formation \(-270\) (LiI), \(-554\) (CsF), \(-616\) (LiF) and \(-347\ \mathrm{kJ\,mol^{-1}}\)
+(CsI). The small, hard \(\mathrm{Li^+}\) ends up with the small, hard \(\mathrm{F^-}\), and the large, soft
+\(\mathrm{Cs^+}\) with the large, soft \(\mathrm{I^-}\). Nothing about the total charge or the number of ions has
+changed; only the matching has, and the matched pairs are lower in energy by well over a hundred kilojoules.
+
 The reason lies in two kinds of bond. Two hard partners are small and approach closely, so their Coulomb attraction
 is large: the bond is essentially \emph{ionic}, the lattice-enthalpy picture of this part. Two soft partners are
 both easily distorted, so electron density readily piles up between them: the bond is largely \emph{covalent}, the
 far end of Fajans' polarisation. A hard--soft pair gets neither benefit in full: the soft partner is too large for a
-strong Coulomb attraction, and the hard partner holds its electrons too tightly to share them well.
+strong Coulomb attraction, and the hard partner holds its electrons too tightly to share them well. The exchange
+above is this argument in numbers. Lattice enthalpy varies as \(1/(r_+ + r_-)\), which rises very steeply as the
+distance gets small. Putting the two small ions together (LiF) gains much more than putting the two large ones
+together (CsI) loses, compared with the mixed pairs: with radii \(\mathrm{Li^+}\) 60, \(\mathrm{Cs^+}\) 169,
+\(\mathrm{F^-}\) 136 and \(\mathrm{I^-}\) 216 pm, \(1/196 + 1/385\) exceeds \(1/276 + 1/305\) by about 12\%. The two
+soft ions, for their part, add some covalent sharing that the Coulomb sum leaves out.
 
 \inwords{Small and tight goes with small and tight (an ionic bond); large and squashy goes with large and squashy (a
 covalent bond). Mismatched pairs bond less well.}
@@ -2151,7 +2166,7 @@ The difference between the energy of the real molecule and that of its most stab
 \textbf{resonance energy}\index{resonance energy} (or delocalisation energy). Spreading electrons over more atoms lowers their energy,
 just as letting an electron spread over two nuclei lowered it in \(\mathrm{H_2}\). For benzene, whose six
 equal C--C bonds (139 pm) are described by two equivalent Kekulé structures, the resonance energy is about
-\(150\ \mathrm{kJ\,mol^{-1}}\), measured from enthalpies of hydrogenation in \chref{ch:electronic}; it is why
+\(150\ \mathrm{kJ\,mol^{-1}}\), measured from enthalpies of hydrogenation (\chref{ch:thermo}, Problem~\ref{prob:thermo-15-3}); it is why
 benzene is so unusually unreactive for a ring of alternating double bonds.
 
 Why should spreading out lower the energy? Recall the uncertainty principle of \chref{ch:atom}
@@ -2682,7 +2697,10 @@ Two masses \(m_1\) and \(m_2\) joined by a spring vibrate with frequency
 \nu = \frac{1}{2\pi}\sqrt{\frac{k}{\mu}}, \qquad \mu = \frac{m_1 m_2}{m_1 + m_2},
 \]
 where \(\mu\), the \textbf{reduced mass}\index{reduced mass}, is close to the mass of the lighter atom when the other is
-much heavier. Like the energy of an electron in an atom (\chref{ch:atom}), the energy of a vibrating bond is
+much heavier. (This is the result for a mass on a spring, taken from mechanics and stated here without proof; when
+both ends move, the single mass is replaced by \(\mu\).) The formula says what intuition expects: a stiffer spring
+(larger \(k\)) snaps back harder and vibrates faster, and heavier atoms (larger \(\mu\)) respond more sluggishly and
+vibrate more slowly. Bonds to hydrogen, with the smallest \(\mu\), therefore vibrate fastest of all. Like the energy of an electron in an atom (\chref{ch:atom}), the energy of a vibrating bond is
 quantised (stated here without proof):
 \[
 E_v = \left(v + \tfrac12\right) h\nu, \qquad v = 0, 1, 2, \ldots
@@ -2692,7 +2710,24 @@ energy}\index{zero-point energy}. It cannot be zero: a bond at rest at the very 
 length and an exactly zero momentum, which the uncertainty principle forbids (\chref{ch:atom},
 Section~\ref{sec:atom-heisenberg-s-uncertainty}). So a molecule never sits at the bottom of its well but
 \(\tfrac12 h\nu\) above it, and the bond enthalpy measured in the laboratory is the climb from that level, slightly
-less than the full depth of the curve.
+less than the full depth of the curve. For \(\mathrm{H_2}\), whose vibration has a wavenumber of about
+\(4400\ \mathrm{cm^{-1}}\), the zero-point energy is about \(26\ \mathrm{kJ\,mol^{-1}}\) (by the calculation of
+Example~\ref{ex:bond-zpe-ch-cd} below). The well itself is about \(458\ \mathrm{kJ\,mol^{-1}}\) deep, so the energy
+actually needed to separate the atoms, measured from the zero-point level, is about \(458 - 26 = 432\); the
+\(436\ \mathrm{kJ\,mol^{-1}}\) quoted throughout this chapter is the same quantity expressed as an enthalpy at
+\(298\ \mathrm{K}\), which adds a few kilojoules for the heat content of the gases.
+
+The spring is a model of the bottom of the well only. Stretch the bond further and the real curve flattens out
+towards the separated atoms, rising more slowly than \(\tfrac12 kx^2\); the higher vibrational levels therefore
+crowd closer together than \((v + \tfrac12)h\nu\) predicts, and a real bond, unlike a spring, breaks when it is
+stretched far enough. For the lowest few levels, which are the only ones occupied at room temperature, the spring
+picture is accurate to a few per cent.
+
+\begin{misconception}
+``A molecule at absolute zero has stopped vibrating.'' It has not. Cooling removes the energy above the lowest
+level, but the zero-point energy \(\tfrac12 h\nu\) cannot be taken away: even at \(0\ \mathrm{K}\) every bond
+vibrates, and its length is an average over that motion.
+\end{misconception}
 
 \emph{Isotopes.} Replacing an atom by a heavier isotope changes no electron, so the potential-energy curve, and with
 it \(k\) and the bond length, stays the same. Only \(\mu\) grows, so \(\nu\) and the zero-point energy fall: the
@@ -2917,8 +2952,8 @@ divided; strength describes how deep the energy well is.
 
 \end{misconception}
 
-A rule of thumb sometimes quoted says a bond is ``ionic'' when the electronegativity difference exceeds about 1.7.
-Treat it as a rough guide only: H--F, with a difference of 1.9, is a covalent molecule in the gas, while some
+The rule of thumb of Section~\ref{sec:bond-factors-favouring-ionic}, that a bond is ``ionic'' when the
+electronegativity difference exceeds about 1.7, is a rough guide only: H--F, with a difference of 1.9, is a covalent molecule in the gas, while some
 metal compounds with smaller differences behave as ionic solids. Electronegativity itself is not a measured
 property of a free atom but a scale, built (by Pauling) from bond enthalpies, that summarises how atoms behave
 in bonds; the Pauling and other scales differ slightly in their numbers. One consequence of a polar bond reaches
@@ -2967,6 +3002,30 @@ hydrogen, and more branches give a larger effect.
 
 \inwords{An electronegative atom tugs on its bond; the carbon it tugs becomes slightly positive and tugs, more
 weakly, on the next bond, and so on, each tug weaker than the last. By three bonds away almost nothing is left.}
+
+\begin{exbox}{How fast does the inductive effect fade?}\label{ex:bond-inductive-fade}
+In 1-chlorobutane let the partial charge on C1 be \(\delta_1\). Estimate the charges on C2, C3 and C4 with
+\(f = 0.4\). Then test the factor on acids: a chlorine next to the acid group of butanoic acid makes the acid
+about 90 times stronger. If each step along the chain keeps the fraction \(f\) of the effect on the exponent (the
+power of ten), how much stronger should the acid be with the chlorine one and two carbons further away?
+
+\textbf{What we know.} \(\delta_n \approx f^{\,n-1}\delta_1\), \(f \approx 0.4\); the strengthening factor for the
+nearest chlorine, 90, is \(10^{1.95}\).
+
+\textbf{What we want.} \(\delta_2, \delta_3, \delta_4\) as fractions of \(\delta_1\); the strengthening factors for
+chlorine one and two carbons further away.
+
+\textbf{Plan.} Multiply by \(0.4\) at each step. For the acids, multiply the exponent \(1.95\) by \(0.4\) per extra
+carbon, then raise ten to the new power.
+
+\textbf{Solve.} \(\delta_2 \approx 0.4\,\delta_1\), \(\delta_3 \approx 0.16\,\delta_1\), \(\delta_4 \approx
+0.064\,\delta_1\): by C4 only about 6\% is left. For the acids: one carbon further, \(10^{1.95\times0.4} =
+10^{0.78} \approx 6\); two carbons further, \(10^{1.95\times0.16} = 10^{0.31} \approx 2\).
+
+\textbf{Check.} The measured factors are about 6 and 2. What matters is that one and the same fraction fits both
+steps (\(0.78/1.95 \approx 0.4\) and \(0.31/0.78 \approx 0.4\)): the effect behaves as a relay passing on a fixed
+fraction at each bond, which is what a polarisation handed from bond to bond should do.
+\end{exbox}
 
 \begin{misconception}
 ``The inductive effect moves electrons from atom to atom along the chain.'' No electron changes its bond: every
@@ -3126,7 +3185,7 @@ Two dipoles \(\mu_1\) and \(\mu_2\) at an angle \(\theta\) add like any two vect
 For two \emph{equal} bond dipoles it gives the same \(2\mu_\text{b}\cos(\theta/2)\) as the derivation above.
 \end{keybox}
 
-The general formula, the vector addition of Class 11 physics, is stated here without proof; the component method of
+The general formula, the vector addition of elementary physics, is stated here without proof; the component method of
 the toolkit reaches the same result for any pair of dipoles. For an angle greater than \(90^\circ\), \(\cos\theta\) is
 negative (for example \(\cos104.5^\circ \approx -0.25\)), which is how the formula ``knows'' that wide angles make
 dipoles partly oppose each other. Its limits check it: \(\theta = 180^\circ\) with equal dipoles gives zero, a
@@ -3216,7 +3275,10 @@ of shape: almost every question about polarity turns into the question ``what is
 
 \subsubsection{Infrared absorption: a vibration must change the dipole moment}\label{sec:bond-infrared}
 
-The gaps between vibrational levels, \(h\nu\), are typically \(5\)--\(50\ \mathrm{kJ\,mol^{-1}}\): wavenumbers of
+Carbon dioxide makes up less than a tenth of one per cent of the air, yet it warms the planet, while nitrogen and
+oxygen, nearly all the rest, do nothing of the kind. The difference is a question about dipole moments, and it
+joins the dipole moment to the vibrating bond of Section~\ref{sec:bond-vibration-zpe}. The gaps between vibrational
+levels, \(h\nu\), are typically \(5\)--\(50\ \mathrm{kJ\,mol^{-1}}\): wavenumbers of
 about \(400\)--\(4000\ \mathrm{cm^{-1}}\), wavelengths of about \(2.5\)--\(25\ \mu\mathrm{m}\), the infrared. A molecule
 can absorb an infrared photon whose energy matches such a gap, and set its bonds vibrating harder. Matching energy is
 necessary but not enough. Light is an oscillating electric field and can push on a molecule only through its
@@ -3246,8 +3308,12 @@ Section~\ref{sec:envir-ir}).
 
 The frequency at which a bond absorbs also measures its stiffness, through \(\nu \propto \sqrt{k/\mu}\): for the same
 pair of atoms a higher bond order gives a stiffer bond and a higher wavenumber, about \(2143\ \mathrm{cm^{-1}}\) for
-the triple bond of carbon monoxide against about \(1715\ \mathrm{cm^{-1}}\) for the C=O of a ketone. Infrared
-spectroscopy uses such characteristic wavenumbers to identify bonds, and a shift in one reveals a change in bond
+the triple bond of carbon monoxide against about \(1715\ \mathrm{cm^{-1}}\) for the C=O of a ketone. The mass enters
+just as strongly: bonds to hydrogen, with \(\mu\) close to \(1\ \mathrm{u}\), stretch at the top of the range (O--H
+near \(3600\), C--H near \(2900\ \mathrm{cm^{-1}}\)), while a single bond between two heavy atoms, such as C--Cl,
+absorbs far down, near \(750\ \mathrm{cm^{-1}}\). The rule decides \emph{whether} a vibration absorbs; how strongly it
+absorbs grows with the size of the dipole change, which is why the very polar C=O and O--H bonds give the most
+prominent bands. Infrared spectroscopy uses such characteristic wavenumbers to identify bonds, and a shift in one reveals a change in bond
 order, as when CO bonds to a metal (\chref{ch:coordination}, Section~\ref{sec:coord-part-carbonyls}).
 
 \begin{exbox}{The infrared absorption of carbon monoxide}\label{ex:bond-co-ir}
@@ -4282,7 +4348,10 @@ contribution is small. sp\(^3\)d and sp\(^3\)d\(^2\) remain the expected examina
 In phosphorus and sulphur the \(d\) orbitals that join the mixing belong to the same shell as the \(s\) and \(p\)
 (\(3s\), \(3p\), \(3d\)), and the \(d\) is written last: sp\(^3\)d, sp\(^3\)d\(^2\). A transition-metal ion has a
 second possibility. Its \((n-1)d\) orbitals (\(3d\) for the first transition series) lie close in energy to its
-\(ns\) and \(np\) orbitals, and any that are empty can be mixed with them. The letters are written in order of shell,
+\(ns\) and \(np\) orbitals: \(4s\) fills before \(3d\) in the atoms, yet in the ions the \(3d\) electrons are held
+more tightly and the \(4s\) electrons leave first (\chref{ch:periodic}, Example~\ref{ex:periodic-fe-4s-3d}), so the
+two sets are near neighbours in energy. Any \((n-1)d\) orbitals that are empty can therefore be mixed with the
+\(ns\) and \(np\). The letters are written in order of shell,
 so the \(d\) now comes first (Table~\ref{tab:bond-inner-d-hybrids}). Which \(d\) orbital is used is decided by
 geometry, exactly as for \(s\) and \(p\): \(d_{x^2-y^2}\) has its lobes along the \(x\) and \(y\) axes, so mixed with
 \(s\), \(p_x\) and \(p_y\) it gives four hybrids in one plane, pointing to the corners of a square; \(d_{z^2}\) points
@@ -4356,6 +4425,36 @@ Section~\ref{sec:bond-filled-empty-mixing}. The \(d\pi\)--\(p\pi\) picture remai
 oxoacids of phosphorus and sulphur are described in it in \chref{ch:pblock-no}
 (Sections~\ref{sec:pno-p-oxoacids} and \ref{sec:pno-s-oxoacids}).
 
+\begin{exbox}{The S--O bonds of the sulphate ion}\label{ex:bond-sulphate-dpi}
+In the \(d\pi\)--\(p\pi\) description, the sulphate ion has two S=O and two S--\(\mathrm{O^-}\) bonds in each
+canonical form. Find the average S--O bond order, and check it against the bond lengths 157 pm (S--OH in
+\(\mathrm{H_2SO_4}\)), 142 pm (S=O in \(\mathrm{H_2SO_4}\)) and 149 pm (sulphate).
+
+\textbf{What we know.} Each canonical form: two bonds of order 2, two of order 1; the double bonds can be placed on
+any two of the four oxygens, so all four positions are equivalent.
+
+\textbf{What we want.} The average bond order, and whether the measured length fits it.
+
+\textbf{Plan.} Average the bond orders over the four equivalent positions, as for carbonate
+(Section~\ref{sec:bond-resonance}); a bond order between 1 and 2 should give a length between the single and double
+values.
+
+\textbf{Solve.} Bond order \(= (2 + 2 + 1 + 1)/4 = 1.5\). The charge \(-2\) is spread equally, \(-\tfrac12\) on each
+oxygen. The single- and double-bond lengths average to \((157 + 142)/2 = 149.5\ \mathrm{pm}\), and the measured
+sulphate bond is 149 pm.
+
+\textbf{Check.} Four equal bonds of order 1.5 agree with the experiment that found all four S--O bonds identical.
+The modern picture reaches the same bond length by a different route (polar bonds plus donation into \(\sigma^*\)),
+which is a reminder that a correct prediction does not by itself prove the mechanism a model proposes.
+\end{exbox}
+
+\begin{misconception}
+``The sulphur atom of sulphate holds twelve electrons in six bonding pairs.'' That count belongs to one drawing,
+structure (B), not to the ion. The \(d\pi\)--\(p\pi\) bonds are a way of describing four equal, partly double S--O
+bonds; calculations put far fewer than twelve electrons near the sulphur, because the polar bonds hold much of the
+bonding density on the oxygens.
+\end{misconception}
+
 \subsection{Limits of hybridisation: Drago's rule and Bent's rule}\label{sec:bond-bent-drago}
 
 Hybridisation is a description, so it should follow the facts rather than lead them. It was invented to explain
@@ -4365,7 +4464,7 @@ magnetism, so it cannot explain why oxygen is paramagnetic (the next part). Its 
 \(\mathrm{PCl_5}\) and \(\mathrm{SF_6}\) is doubtful, as just noted. And it pictures every electron pair as
 sitting in one localised hybrid, while experiments that measure how tightly a molecule holds its electrons find
 that the four bonding pairs of methane are not all held equally, as four identical sp\(^3\) bonds would require;
-the molecular-orbital theory of the next part explains that result. Two refinements, beyond the NCERT syllabus but
+orbitals spread over the whole molecule, the picture of the next part, are needed to describe that result. Two refinements, beyond the NCERT syllabus but
 often used in JEE problems, show where the simple scheme bends.
 
 \textbf{Drago's rule.}\index{Drago's rule} The hydrides of the heavier elements of groups 15 and 16 have bond angles close to
@@ -4376,12 +4475,63 @@ in energy and size, and mixing them gains too little to be worth while. The cent
 \(p\) orbitals, at nearly \(90^\circ\), and keeps its lone pair in the \(s\) orbital. (The hydrides of groups 15
 and 16 are compared in full in \chref{ch:pblock-no}, Section~\ref{sec:pno-hydride-angles}.)
 
+Why should mixing ``not pay''? Hybridising is a trade. Putting some \(p\)-character into the lone pair and some
+\(s\)-character into the bonds raises the energy of the electrons that leave the low-lying \(s\) orbital; in return
+the bonds point further apart (\(109.5^\circ\) rather than \(90^\circ\)) and their pairs repel each other less. For a
+small atom such as nitrogen, whose N--H bond pairs are crowded close to the centre, the saving in repulsion is large
+and the trade is worth making. Phosphorus is larger, its P--H bonds are longer, and phosphorus and hydrogen have the
+same electronegativity (2.1), so the bond pairs sit well out from the central atom and hardly crowd each other.
+Meanwhile its \(3s\) and \(3p\) orbitals differ more in size, so they overlap the same hydrogen orbital less
+well together. Little is saved and something is lost, so the mixing does not happen. The rule is usually stated with
+three conditions, all met by \(\mathrm{PH_3}\), \(\mathrm{AsH_3}\), \(\mathrm{H_2S}\) and \(\mathrm{H_2Se}\): the central
+atom is in period 3 or below, it carries at least one lone pair, and the atoms bonded to it have an electronegativity
+of about 2.5 or less.
+
 \textbf{Bent's rule.}\index{Bent's rule} An atom puts more \(p\)-character into the hybrids directed at \emph{more electronegative}
 substituents, and more \(s\)-character into those holding lone pairs or bonding to electropositive atoms. In a
 trigonal bipyramid, the axial positions have more \(p\)-character than the equatorial ones, so in
 \(\mathrm{PCl_3F_2}\) the two fluorines occupy the axial positions. The same rule explains why the bond angle in
 \(\mathrm{NF_3}\) (\(102^\circ\)) is smaller than in \(\mathrm{NH_3}\) (\(107^\circ\)): the N--F bonds take more
 \(p\)-character, and more \(p\)-character means smaller angles.
+
+The reason is again an energy trade. \(s\)-Character is the central atom's most valuable asset: an \(s\) orbital is
+lower in energy and holds its electrons closer to the nucleus (Section~\ref{sec:bond-worked-assignments}). It is
+best spent where the electron pair stays near the central atom, in a lone pair or in a bond to an electropositive
+partner. A bond to an electronegative partner has its pair pulled away towards that partner, so \(s\)-character
+spent on it would be largely wasted; the atom gives that bond \(p\)-character instead.
+
+How much \(s\)-character goes into a bond can be estimated from the angle between two equivalent bonds. For two
+equivalent hybrids each with a fraction \(s\) of \(s\)-character, the angle \(\theta\) between them obeys
+\[
+\cos\theta = -\frac{s}{1-s}, \qquad\text{or}\qquad s = \frac{-\cos\theta}{1-\cos\theta}.
+\]
+(This is stated without proof: it comes from requiring the two hybrids to be independent orbitals, a condition
+expressed in the mathematics of quantum mechanics.) The familiar cases check it: \(s = \tfrac14\) gives
+\(\cos\theta = -\tfrac13\), \(\theta = 109.5^\circ\); \(s = \tfrac13\) gives \(120^\circ\); \(s = \tfrac12\) gives
+\(180^\circ\); and \(s = 0\), pure \(p\), gives \(90^\circ\).
+
+\begin{exbox}{How much \texorpdfstring{$s$}{s}-character do the bonds of water and phosphine use?}\label{ex:bond-s-character-angle}
+Use \(s = -\cos\theta/(1-\cos\theta)\) to find the \(s\)-character in the bonds of \(\mathrm{H_2O}\)
+(\(104.5^\circ\)), \(\mathrm{NH_3}\) (\(107^\circ\)) and \(\mathrm{PH_3}\) (\(93.6^\circ\)), and say where the rest of
+the central atom's \(s\) orbital has gone.
+
+\textbf{What we know.} The three bond angles; the relation above; the central atom has one \(s\) orbital in all, so
+the \(s\)-character of its four hybrids (bonds plus lone pairs) adds up to 1.
+
+\textbf{What we want.} \(s\) for each bond, and the \(s\)-character left for the lone pairs.
+
+\textbf{Plan.} Find \(\cos\theta\), then \(s\); subtract the bonds' share from 1.
+
+\textbf{Solve.} \(\mathrm{H_2O}\): \(\cos104.5^\circ = -0.250\), \(s = 0.250/1.250 = 0.20\); two O--H bonds use
+\(0.40\), leaving \(0.60\) for the two lone pairs, \(0.30\) each. \(\mathrm{NH_3}\): \(\cos107^\circ = -0.292\),
+\(s = 0.292/1.292 = 0.23\); three bonds use \(0.68\), leaving \(0.32\) for the lone pair. \(\mathrm{PH_3}\):
+\(\cos93.6^\circ = -0.063\), \(s = 0.063/1.063 = 0.06\); three bonds use \(0.18\), leaving about \(0.82\) for the lone
+pair.
+
+\textbf{Check.} Every lone pair has more than the \(\tfrac14\) of an ideal sp\(^3\) hybrid, as Bent's rule says, and
+in \(\mathrm{PH_3}\) the lone pair is almost a pure \(3s\) orbital, as Drago's rule says. The two rules are one idea
+seen in two settings.
+\end{exbox}
 
 \inwords{Drago: big central atoms bonded to hydrogen hardly hybridise at all, so their bonds sit near the
 \(90^\circ\) of plain \(p\) orbitals. Bent: an atom gives its \(s\)-character to its lone pairs and to its
@@ -5027,6 +5177,29 @@ groups on the double bond are more stable. Volume~II develops hyperconjugation a
 \inwords{A full orbital next to an empty one shares a little of its pair: the pair spreads out and drops in energy,
 and nothing has to go up. Two full orbitals gain nothing; a full one and a half-full one gain a little.}
 
+\begin{exbox}{Counting the C--H bonds that can feed an empty orbital}\label{ex:bond-hyperconj-count}
+Which is the more stable cation, the propan-1-yl cation \(\mathrm{CH_3CH_2CH_2^+}\) or the propan-2-yl cation
+\(\mathrm{(CH_3)_2CH^+}\)? Which is the more stable alkene, but-1-ene \(\mathrm{CH_2{=}CHCH_2CH_3}\) or but-2-ene
+\(\mathrm{CH_3CH{=}CHCH_3}\)?
+
+\textbf{What we know.} A filled C--H \(\sigma\) orbital lowers its energy by mixing with a parallel empty orbital on
+the \emph{next} carbon: the empty \(p\) orbital of a cation, or the empty \(\pi^*\) of a C=C bond.
+
+\textbf{What we want.} The number of C--H bonds next to the empty orbital in each species.
+
+\textbf{Plan.} Find the carbon that carries the empty orbital; count the C--H bonds on the carbons bonded to it.
+
+\textbf{Solve.} Propan-1-yl: the positive carbon has one neighbour, a \(\mathrm{CH_2}\) group, so 2 C--H bonds.
+Propan-2-yl: two neighbouring \(\mathrm{CH_3}\) groups, 6 C--H bonds. But-1-ene: the only carbon next to the
+double bond that carries hydrogens is the \(\mathrm{CH_2}\) of the ethyl group, 2 C--H bonds. But-2-ene: two
+\(\mathrm{CH_3}\) groups on the double-bond carbons, 6 C--H bonds.
+
+\textbf{Check.} The propan-2-yl cation and but-2-ene, each with 6, are the more stable, as measured: but-2-ene
+releases less heat on hydrogenation than but-1-ene, and propan-2-yl cations form much more readily. The
+count is a ranking tool, not an energy: it compares species built alike. A cation's empty \(p\) orbital lies lower than
+the \(\pi^*\) of an alkene, so each C--H bond gains more next to a cation, and the effect is far larger there.
+\end{exbox}
+
 \subsection{\texorpdfstring{Delocalised $\pi$ orbitals: three centres, chains and rings}{Delocalised pi orbitals: three centres, chains and rings}}\label{sec:bond-delocalised-pi}
 
 Resonance (Section~\ref{sec:bond-resonance}) described electrons spread over several atoms by blending canonical
@@ -5036,9 +5209,19 @@ neighbouring atoms overlap in a row or a ring, they combine into \(N\) molecular
 
 \subsubsection{Three orbitals on three atoms}\label{sec:bond-three-centre-mo}
 
-Three orbitals in a row give three molecular orbitals: a \textbf{bonding} one with the same sign on all three atoms;
-a \textbf{non-bonding} one with a node at the central atom, which neither helps nor hinders bonding; and an
-\textbf{antibonding} one with a node between each pair of neighbours.
+Two orbitals gave two molecular orbitals; three orbitals in a row give three (Figure~\ref{fig:bond-three-centre-mo}).
+The lowest, \textbf{bonding} one has the same sign on all three atoms, so it builds up density in both gaps at once.
+The highest, \textbf{antibonding} one changes sign between each pair of neighbours, so it has a node in both gaps.
+The middle one must differ from both, and the only way left is a node \emph{at} the central atom: it has density on
+the two end atoms only, with opposite signs. The end atoms are not neighbours, so their orbitals barely overlap, and
+this orbital stays at the energy of an isolated orbital: it is \textbf{non-bonding}, neither helping nor hindering
+the bonds. How many electrons there are decides the result.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{bond_three_centre_mo}
+\figcaption{fig:bond-three-centre-mo}{Three orbitals on three atoms in a row combine into three molecular orbitals (circle size shows how much each atom contributes; blue and red are opposite signs). Each step up adds a node. Two electrons, as in a B--H--B bridge, fill only the bonding orbital: one pair holds three atoms. Four electrons, as in the $\pi$ system of ozone, also fill the non-bonding orbital, which puts extra density on the two end atoms only.}
+\end{figure}
 
 \emph{Diborane.} In each B--H--B bridge of \(\mathrm{B_2H_6}\) (Section~\ref{sec:bond-limitations-octet-rule}),
 an sp\(^3\) hybrid from each boron and the \(1s\) orbital of the bridging hydrogen overlap together. The three orbitals
@@ -5053,6 +5236,16 @@ O--O links, adds half a \(\pi\) bond to each, so each bond has order \(1 + \tfra
 has a node at the central atom and so places its density on the two terminal oxygens, which is why they carry the
 negative charge, \(-\tfrac12\) each in the resonance picture. These are exactly the results of resonance (Figure~\ref{fig:bond-ozone-resonance}), obtained without drawing a single
 canonical form.
+
+\emph{Three centres, four electrons.} The same filling, two electrons bonding and two non-bonding, can hold three
+atoms together through \(\sigma\) orbitals as well. In \(\mathrm{XeF_2}\) a \(5p\) orbital of xenon points at both
+fluorines, which lie in a straight line on either side, and overlaps a \(2p\) orbital of each. Four electrons fill
+the bonding and non-bonding orbitals: one bonding pair for two Xe--F links, so each has bond order \(\tfrac12\), and
+a non-bonding pair that sits on the two fluorines and makes them negative. This \textbf{three-centre four-electron
+bond}\index{three-centre four-electron bond} needs no \(d\) orbitals and never puts more than eight electrons in
+xenon's own valence orbitals. It is the description the box ``How real is the expanded octet?'' in
+Section~\ref{sec:bond-limitations-octet-rule} referred to; for examinations the sp\(^3\)d picture of
+\(\mathrm{XeF_2}\) remains the expected answer.
 
 \subsubsection{\texorpdfstring{Rings: why $4n+2$ electrons are special}{Rings: why 4n+2 electrons are special}}\label{sec:bond-aromaticity-mo}
 
@@ -5276,6 +5469,15 @@ dipole--dipole forces entirely: iodine (non-polar) is a solid at room temperatur
 but small) is a gas. Dipole--dipole forces matter most when the molecules being compared have similar sizes.
 
 \end{misconception}
+
+Why are all three forces so much weaker than a covalent or ionic bond, and why do they act only at close range?
+Each joins partial charges, fractions of an electronic charge, rather than whole charges or a shared pair; and a
+dipole seen from far away looks almost neutral, because its \(+\) and \(-\) ends are at nearly the same distance and
+their effects nearly cancel. So the attractions are weak and fade far faster with distance than the attraction of
+two ions (\chref{ch:gases}, Section~\ref{sec:gas-intermolecular-forces}, gives the distance laws). Per pair of
+neighbouring molecules they amount to a few \(\mathrm{kJ\,mol^{-1}}\) for small molecules, rising to tens for large
+ones, against several hundred for a covalent bond. That is why boiling a molecular liquid, which only separates the
+molecules, takes far less energy than breaking the molecules apart.
 
 \subsection{Hydrogen bonds}\label{sec:bond-hydrogen-bond-intro}
 

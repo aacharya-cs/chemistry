@@ -57,3 +57,9 @@ CLAUDE.md                conventions and workflow: read before editing
 
 The book was converted from two earlier source books in pandoc Markdown; those are kept privately by
 the author and are not part of this repository.
+
+## Copyright
+
+Copyright © 2026 Ayan Acharya. All rights reserved. No licence is granted to copy, adapt, redistribute or sell
+the book, its source files or its figures, in whole or in part, without the author's written permission. Publishing
+the source here does not place it under an open-source licence.

@@ -280,8 +280,9 @@ Table~\ref{tab:kin-n2o5-data} showed a reaction slowing as its reactant is used 
 several on the familiar list, and the first job of this part is to see why each of them works. The concentration
 factor is then made exact in the \emph{rate law}, which brings with it the rate constant, the order of a reaction
 and the units of \(k\). Order is easily confused with molecularity, the number of molecules that collide in a single
-step, and the difference leads to the idea of a reaction mechanism with a slow, rate-determining step. The part
-ends with the method of initial rates, the commonest way of finding a rate law from experiment.
+step, and the difference leads to the idea of a reaction mechanism with a slow, rate-determining step, to chain
+reactions and to pseudo-first-order reactions. The part ends with the method of initial rates, the commonest way of
+finding a rate law from experiment.
 
 \subsection{Factors that affect the rate}\label{sec:kin-factors}
 
@@ -319,6 +320,21 @@ say nothing about how fast it goes. Diamond turning into graphite has \(\Delta_\
 -2.9\ \mathrm{kJ\,mol^{-1}}\) and does not happen at all at room temperature; a mixture of hydrogen and oxygen can
 stand for years. Thermodynamics and kinetics answer different questions.
 \end{misconception}
+
+The two questions need two words for ``stable'', and the rest of the book uses both. A substance is
+\textbf{thermodynamically stable}\index{thermodynamic stability} when no reaction open to it has a negative
+\(\Delta_\mathrm{r}G\): there is nothing lower in Gibbs energy for it to become. It is \textbf{kinetically stable}\index{kinetic stability},
+or \textbf{inert}\index{inert (kinetically)}, when a reaction that \emph{is} downhill is too slow to notice, because every path to the
+products has a high barrier. The opposite of inert is \textbf{labile}\index{labile}: reacting quickly. The two kinds of stability
+are independent, and the interesting cases are the mixed ones. Diamond is thermodynamically unstable (with respect to
+graphite) but inert; so is a mixture of hydrogen and oxygen until a spark or a catalyst opens a path. Tetrachloromethane
+ought to be hydrolysed by water, and sulphur hexafluoride too, but each central atom is so crowded by its halogens that no
+water molecule can reach it (\chref{ch:pblock-bc} and \chref{ch:pblock-no} give the details); both are inert. Conversely a
+complex ion can be very stable thermodynamically and yet exchange its ligands within seconds, stable but labile
+(\chref{ch:coordination}). Whenever a substance is called ``stable'' it is worth asking which kind is meant: an inert
+substance survives only because a barrier stands in the way, and a catalyst, a spark or a change of conditions can
+remove that protection. Section~\ref{sec:kin-control} returns to the same contrast when one reactant can give two
+products.
 
 \subsection{The rate law and the rate constant}\label{sec:kin-rate-law}
 
@@ -605,9 +621,16 @@ bond enthalpies of Table~\ref{tab:bond-lengths-enthalpies}:
 \end{aligned}
 \]
 The two propagation steps add to \(\mathrm{H_2 + Cl_2 \rightarrow 2HCl}\) and give the chlorine atom back, so each atom made
-by the light goes round the cycle again and again. Radicals are so few that they seldom meet one another, so termination
-is rare and the chains are long, some \(10^{4}\) to \(10^{6}\) cycles; the heat released faster than it can escape is
-why the mixture explodes. A trace of oxygen, which captures hydrogen atoms, cuts the chains short and slows the
+by the light goes round the cycle again and again.
+
+Counting radicals shows how a chain keeps going. Initiation makes two radicals from a molecule; each propagation step
+uses one radical and makes one, so it leaves the number of radicals unchanged however many times it runs; termination
+uses two and makes none. Only initiation and termination change the radical count, and in between the carriers simply
+pass the unpaired electron from one species to the next. Why is termination so much rarer than propagation, when
+two radicals combine with no barrier at all? Because radicals are very few: at any instant their concentration is
+perhaps a millionth or less of that of \(\mathrm{H_2}\) and \(\mathrm{Cl_2}\), so a radical is almost certain to hit a
+molecule, and propagate, long before it meets another radical. That is why the chains are long, some \(10^{4}\) to
+\(10^{6}\) cycles; the heat released faster than it can escape is why the mixture explodes. A trace of oxygen, which captures hydrogen atoms, cuts the chains short and slows the
 reaction greatly, a sign of a chain mechanism (such a substance is an \emph{inhibitor}). The chlorination of methane
 runs by the same three stages with \(\mathrm{Cl^{\bullet}}\) and \(\mathrm{{}^{\bullet}CH_3}\) as carriers (\chref{ch:hydrocarbons},
 Section~\ref{sec:hydro-free-radical-halogenation}), and so does the free-radical polymerisation of ethene and
@@ -657,6 +680,14 @@ atoms from chlorofluorocarbons destroy ozone in this way:
 One chlorine atom goes round this cycle about \(10^{5}\) times before a termination step locks it up as HCl or
 chlorine nitrate, which is why a few parts per billion of chlorine can thin the ozone layer (\chref{ch:environment},
 Section~\ref{sec:envir-cfc}).
+
+\begin{misconception}
+``The light makes the product: each photon gives one molecule of HCl.'' The photon only starts a chain; almost all the
+product comes from propagation steps that need no light, which is why one photon can give up to a million molecules. A second slip is to write termination steps as
+the main source of product: termination does make some HCl (\(\mathrm{H^{\bullet} + Cl^{\bullet}}\)), but it happens once
+per chain, against thousands of propagation cycles. Overall equations of chain reactions are the sum of the
+\emph{propagation} steps.
+\end{misconception}
 
 \subsection{Pseudo-first-order reactions}\label{sec:kin-pseudo-first-order}
 
@@ -1301,10 +1332,12 @@ of the next part.
 Cooking, refrigeration and the body's own fever all rely on one fact: reactions speed up a great deal when they are
 warmed. The rate constant of the \(\mathrm{N_2O_5}\) decomposition nearly quadruples between \(298\) and
 \(308\ \mathrm{K}\), although the absolute temperature has risen by only \(3\%\). This part explains why. It starts with
-the observation and the old rule of thumb; introduces the activation energy and the energy profile; uses the
-Maxwell--Boltzmann distribution of \chref{ch:gases} to see why a small warming makes so many more molecules able to
-climb the barrier; turns that into the Arrhenius equation and its straight-line plot, from which activation energies
-are measured; and ends with collision theory, which pictures what the two constants of the Arrhenius equation mean.
+the observation and the old rule of thumb; introduces the activation energy and the energy profile, for one step and
+for several (with the Hammond postulate); uses the Maxwell--Boltzmann distribution of \chref{ch:gases} to see why a
+small warming makes so many more molecules able to climb the barrier; turns that into the Arrhenius equation and its
+straight-line plot, from which activation energies are measured; pictures with collision theory what the two
+constants of the Arrhenius equation mean; and ends with two consequences of barrier heights, kinetic versus
+thermodynamic control and the kinetic isotope effect.
 
 \subsection{How much faster? The temperature coefficient}\label{sec:kin-temperature-coefficient}
 
@@ -1481,6 +1514,16 @@ on one scale, from the reactants: the highest one marks the slow step (Example~\
 And an intermediate is not a transition state: one is a valley, the other a summit.
 \end{misconception}
 
+The formula \(E_a = \Delta H(\text{step 1}) + E_{a,2}\) has a surprising consequence. If the pre-equilibrium is
+exothermic, \(\Delta H(\text{step 1})\) is negative, and if it outweighs \(E_{a,2}\) the measured activation energy is
+negative: the reaction goes \emph{more slowly} when it is warmed, because heating pushes the pre-equilibrium back
+towards the reactants faster than it speeds step 2. The reaction \(\mathrm{2NO + O_2 \rightarrow 2NO_2}\) of
+Table~\ref{tab:kin-rate-laws} behaves like this; it is thought to go through a loosely bound \(\mathrm{N_2O_2}\) formed
+exothermically from two NO molecules. The two cases above are also the limits of the model. When the two transition
+states are of similar height, neither ``every I goes on'' nor ``I stays at equilibrium'' is true, and the rate law is a
+more complicated expression that is beyond the syllabus. The profile itself is a simplification too: it squeezes all the
+changing bond lengths and angles of a real reaction into a single ``reaction coordinate''.
+
 \subsubsection{The Hammond postulate}\label{sec:kin-hammond}
 
 A transition state lives too briefly to be observed, so how can anything be said about its structure? A rule of thumb
@@ -1494,6 +1537,14 @@ products) that is \emph{closer to it in energy}. Figure~\ref{fig:kin-hammond} sh
 \item In a strongly \textbf{endothermic} step the summit is only a little above the products, so the transition state
   is \emph{late} and \emph{product-like}: the old bond is nearly broken and the product nearly formed.
 \end{itemize}
+
+Why should closeness in energy mean closeness in structure? Along the path of a step the energy changes smoothly as
+the atoms move: a small movement changes the energy a little, and a large change of energy needs a large movement. Follow
+a strongly exothermic step from the reactants. The energy rises only slightly to the summit before it starts its long
+fall to the products, so only a slight change of structure has happened by the summit: the transition state is still
+nearly the reactants. Run the same argument backwards for a strongly endothermic step: the summit lies only slightly
+above the products, so only a slight change of structure separates the two. For a step with \(\Delta H\) near zero the
+summit lies well above both ends and about halfway between them, and the postulate has nothing useful to say.
 
 \begin{figure}[htbp]
 \centering
@@ -1516,6 +1567,43 @@ Section~\ref{sec:elec-energy-profiles-one}), to explain why bromine is far more 
 halogenating alkanes and why alkenes add HX so as to form the more stable carbocation (\chref{ch:hydrocarbons},
 Sections~\ref{sec:hydro-free-radical-halogenation} and~\ref{sec:hydro-electrophilic-addition-master}), and to rank the
 S\(_\mathrm{N}\)1 reactivity of haloalkanes (\chref{ch:halo}, Section~\ref{sec:halo-sn1-mechanism}).
+
+\begin{exbox}{A late and an early transition state}\label{ex:kin-hammond}
+An S\(_\mathrm{N}\)1 reaction runs in two steps: (1) slow ionisation, \(\mathrm{R{-}X \rightarrow R^+ + X^-}\), strongly
+endothermic; (2) fast capture of the carbocation by water, strongly exothermic. A change of alkyl group stabilises the
+carbocation \(\mathrm{R^+}\) by \(20\ \mathrm{kJ\,mol^{-1}}\) and leaves \(\mathrm{R{-}X}\) unchanged (illustrative figures).
+(a) Which step has a late transition state, and which an early one? (b) Taking the late transition state to feel about
+nine-tenths of the stabilisation, estimate the change in the activation energy of step 1 and the factor by which the
+overall rate rises at \(298\ \mathrm{K}\) (same \(A\)). (c) Why does the activation energy of step 2 hardly change?
+
+\textbf{What we know.} The Hammond postulate; \(k = Ae^{-E_a/RT}\); \(R = 8.314\ \mathrm{J\,K^{-1}\,mol^{-1}}\).
+\textbf{What we want.} The type of each transition state; a change of \(E_a\) and a rate factor; a reason.
+\textbf{Plan.} Endothermic step: product-like TS, so it shares most of any change in the products' energy. The rate is
+the rate of step 1, so the factor is \(e^{\Delta E_a/RT}\). For step 2, compare the shifts of its starting level and its
+summit.
+
+\textbf{Solve.} (a) Step 1 is uphill: its transition state is late and looks like \(\mathrm{R^+}\). Step 2 is downhill:
+its transition state is early and looks like its own starting materials, \(\mathrm{R^+}\) and water.
+(b) The transition state of step 1 falls by about \(0.9\times20 = 18\ \mathrm{kJ\,mol^{-1}}\) while \(\mathrm{R{-}X}\) stays
+put, so \(E_{a,1}\) falls by about \(18\ \mathrm{kJ\,mol^{-1}}\). Factor \(= e^{18\,000/(8.314\times298)} = e^{7.27} \approx
+1.4\times10^{3}\). (c) The stabilisation lowers \(\mathrm{R^+}\), the starting level of step 2, by the full
+\(20\ \mathrm{kJ\,mol^{-1}}\), and its early, cation-like transition state by nearly as much; the barrier between them is
+almost unchanged.
+
+\textbf{Check.} The factor cannot exceed \(e^{20\,000/(8.314\times298)} \approx 3\times10^{3}\), what the full
+\(20\ \mathrm{kJ\,mol^{-1}}\) would give; a late transition state comes close to that limit. The same stabilisation that
+speeds step 1 a thousandfold does nothing for step 2, which was fast anyway: carbocation stability shows up in the rate
+only through the slow step that makes the carbocation.
+\end{exbox}
+
+\begin{misconception}
+``By the Hammond postulate, the more stable product is always formed faster.'' The postulate links product stability to
+the barrier only when the transition state is late, that is, for an uphill step. For a strongly downhill step the
+transition state is early and the products' stability hardly affects the barrier: the chlorine atom, whose hydrogen
+abstraction from an alkane is exothermic, prefers a secondary to a primary hydrogen only about four to one, while the
+bromine atom, whose abstraction is endothermic, prefers it about eighty to one even at \(400\ \mathrm{K}\) (\chref{ch:hydrocarbons}). Nor does the postulate say that the transition state \emph{is} the intermediate: it is a summit
+that resembles a nearby valley, not the valley itself.
+\end{misconception}
 
 \subsection{Why warming helps so much: the energy distribution}\label{sec:kin-maxwell-energy}
 
@@ -1864,17 +1952,87 @@ fraction of C \(= 173/174 = 0.994\), over \(99\%\).
 the products can interconvert, not on which is more stable alone.
 \end{exbox}
 
+What decides whether the products can interconvert? To turn back into the reactant, B must climb its own backward
+barrier, which is its forward barrier plus the depth by which B lies below the reactant (Figure~\ref{fig:kin-control});
+C, lower still, has an even higher climb back. When both products lie below the reactant, as in the figure, these
+backward barriers are larger than the forward ones, so there is a range of temperature in which the forward steps are fast but the backward ones are still negligible: that is
+the kinetically controlled regime. Warm the mixture, or wait long enough, and B begins to cross back, and the mixture
+drifts towards the equilibrium ratio. The two regimes are the ends of one continuous behaviour, and between them the
+product ratio depends on both the temperature and the time.
+
+\begin{misconception}
+``The kinetic product is always the less stable one.'' Kinetic and thermodynamic control give different answers only
+when the faster path leads to the less stable product. Very often the more stable product also has the lower barrier
+(Hammond's postulate makes this common for uphill steps), and then both regimes give the same product. A second slip is
+to think that low temperature favours the less stable product ``because it is less stable'': cooling simply stops the
+backward steps, and the faster-formed product, whatever its stability, is then trapped.
+\end{misconception}
+
 \subsubsection{The kinetic isotope effect}\label{sec:kin-isotope-effect}
 
-Replacing hydrogen by deuterium changes no electron in a molecule, yet a C--D bond is broken several times more
-slowly than a C--H bond: the \textbf{kinetic isotope effect}\index{kinetic isotope effect}. Its cause is the zero-point
-energy of \chref{ch:bonding} (Section~\ref{sec:bond-vibration-zpe}): a bond keeps a minimum vibrational energy even at the absolute zero, and the heavier
-deuterium vibrates more slowly and sits lower in the same potential-energy well, by about \(4.6\ \mathrm{kJ\,mol^{-1}}\) for
-C--D against C--H. If the bond is largely broken in the transition state, the vibration, and with it the difference,
-is lost there, so the C--D compound has a barrier higher by roughly that amount. At \(298\ \mathrm{K}\) this gives
-\(k_\mathrm{H}/k_\mathrm{D} \approx e^{4600/(8.314\times298)} \approx 6\), close to the values of 5--8 measured when a
-C--H bond breaks in the rate-determining step. A large isotope effect is therefore a test of mechanism: it shows
-that the bond to that hydrogen is broken in the slow step, and its absence that it is not.
+How can a chemist tell which bond is broken in the slow step of a mechanism? One way is to label the bond, by
+replacing a hydrogen atom with deuterium, \(^{2}\mathrm{H}\) or D, and to see whether the rate changes. The swap changes no
+electron in the molecule, so the chemistry (the products, the potential-energy curves, the bond lengths) is the same;
+yet a C--D bond is broken several times more slowly than a C--H bond. This slowing is the \textbf{kinetic isotope
+effect}\index{kinetic isotope effect}, measured as the ratio of rate constants \(k_\mathrm{H}/k_\mathrm{D}\).
+
+Its cause is the zero-point energy of \chref{ch:bonding} (Section~\ref{sec:bond-vibration-zpe}). A bond is like a
+spring, and even at the absolute zero it keeps the vibrational energy \(\tfrac12 h\nu\). Deuterium, twice as heavy,
+vibrates more slowly on the same spring, so it sits lower in the same well: by about \(4.6\ \mathrm{kJ\,mol^{-1}}\) for
+C--D against C--H (Example~\ref{ex:bond-zpe-ch-cd} there). In a transition state in which the C--H bond is largely broken,
+that stretching vibration has turned into the motion that carries the atoms over the summit, so it no longer has a
+zero-point energy of its own, and the H and D transition states lie at almost the same level. The C--D compound starts
+\(4.6\ \mathrm{kJ\,mol^{-1}}\) lower and finishes at the same summit, so its barrier is higher by roughly that amount
+(Figure~\ref{fig:kin-isotope-effect}). At \(298\ \mathrm{K}\) this gives
+\[
+\frac{k_\mathrm{H}}{k_\mathrm{D}} \approx e^{4600/(8.314\times298)} \approx 6,
+\]
+close to the values of about 5 to 8 measured when a C--H bond breaks in the rate-determining step.
+
+\begin{figure}[htbp]
+\centering
+\tikzfig{kin_isotope_effect}
+\figcaption{fig:kin-isotope-effect}{Origin of the kinetic isotope effect. The C--H and C--D compounds share one
+potential-energy profile, but in the reactant valley each bond keeps its zero-point energy, \(\tfrac12 h\nu\), and the
+lighter C--H sits higher (blue) than C--D (red). At a transition state in which the bond is largely broken that vibration
+is gone, so both reach nearly the same summit. The barrier for C--D is larger by the difference of the zero-point
+energies, about \(4.6\ \mathrm{kJ\,mol^{-1}}\). Energies schematic.}
+\end{figure}
+
+\begin{exbox}{Using an isotope effect to locate the slow step}\label{ex:kin-isotope-effect}
+(a) Taking the difference of zero-point energies, \(4.6\ \mathrm{kJ\,mol^{-1}}\), as the difference of barriers, estimate
+\(k_\mathrm{H}/k_\mathrm{D}\) at \(298\) and at \(373\ \mathrm{K}\). (b) Propan-2-ol, \(\mathrm{(CH_3)_2CHOH}\), is oxidised by
+acidified dichromate about six to seven times faster than \(\mathrm{(CH_3)_2CDOH}\), with D on the carbon that carries
+the OH group. Benzene, \(\mathrm{C_6H_6}\), and \(\mathrm{C_6D_6}\) are nitrated at practically the same rate. What does each
+result say about the slow step?
+
+\textbf{What we know.} \(k_\mathrm{H}/k_\mathrm{D} = e^{\Delta E_a/RT}\) (same \(A\)); \(\Delta E_a = 4600\ \mathrm{J\,mol^{-1}}\).
+\textbf{What we want.} Two ratios; two conclusions about mechanisms.
+\textbf{Plan.} Substitute; then ask in each case whether the bond to the labelled hydrogen is broken in the slow step.
+
+\textbf{Solve.} (a) At \(298\ \mathrm{K}\): \(e^{4600/(8.314\times298)} = e^{1.857} = 6.4\). At \(373\ \mathrm{K}\):
+\(e^{4600/(8.314\times373)} = e^{1.483} = 4.4\). (b) In the oxidation the ratio is close to the full value, so the C--H
+bond on that carbon is broken in the rate-determining step. In the nitration there is no isotope effect, so the C--H bond
+is not broken in the slow step: the slow step must be the attack of the electrophile on the ring, and the hydrogen leaves
+afterwards in a fast step (\chref{ch:hydrocarbons}, Section~\ref{sec:hydro-electrophilic-aromatic-substitution}).
+
+\textbf{Check.} The effect shrinks on warming, as any ratio \(e^{\Delta E_a/RT}\) must: a fixed difference of barriers
+matters less when \(RT\) is larger. The calculated value is a ceiling for this simple picture; a transition state in which
+the bond is only partly broken keeps part of its zero-point energy and gives a smaller ratio.
+\end{exbox}
+
+\begin{misconception}
+``Deuterium compounds react more slowly in every reaction.'' The isotope effect of this size appears only when the bond to
+the labelled hydrogen is broken in (or before) the rate-determining step; otherwise the ratio is close to 1, as in the
+nitration of benzene. Nor is the C--D bond ``stronger because deuterium holds its electrons more tightly'': the electrons
+and the well are identical, and the whole difference is the lower zero-point level of the heavier atom.
+\end{misconception}
+
+The isotope effect is large for hydrogen because replacing H by D doubles the mass; for heavier atoms, such as
+\(^{13}\mathrm{C}\) in place of \(^{12}\mathrm{C}\), the relative change of mass, and so the effect, is only a few per cent.
+Ratios much larger than about 8 at room temperature cannot be explained by zero-point energy alone; they are a sign that
+the light hydrogen atom passes partly \emph{through} the barrier rather than over it (quantum tunnelling, beyond the
+syllabus). The same difference in rate is put to use in \chref{ch:hydrogen} (Section~\ref{sec:hgen-heavy-water}), where it helps to concentrate heavy water.
 
 \begin{remarkbox}{Review questions}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
@@ -1893,6 +2051,8 @@ whose transition state lies higher above the reactants.)
 Hammond postulate.)
 \item Which product dominates at low temperature, the one formed over the lower barrier or the more stable one? (The
 one formed over the lower barrier: kinetic control.)
+\item Replacing a hydrogen by deuterium leaves a rate unchanged. What does that say about the mechanism? (The bond to
+that hydrogen is not broken in, or before, the rate-determining step.)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1980,9 +2140,32 @@ mixed as a gas. The catalyst forms an intermediate compound in one step and is g
   two steps add to \(\mathrm{2SO_2 + O_2 \rightarrow 2SO_3}\).
 \end{itemize}
 Homogeneous catalysts act on every reactant molecule they meet and can be very selective, but they are hard to separate
-from the product, which is the main reason industry prefers solids. (Transition-metal ions, which change oxidation
-state easily, are the classic homogeneous catalysts: \chref{ch:dfblock}, Section~\ref{sec:dfblk-catalysis}, works
-through \(\mathrm{Fe^{3+}}\) in the persulphate--iodide reaction.)
+from the product, which is the main reason industry prefers solids.
+
+Why is the catalysed path easier? Each example replaces one difficult encounter by two easy ones. The classic
+homogeneous catalysts are ions of transition metals, because they change oxidation state (oxidation number) easily
+and so can shuttle electrons from one reactant to another. Peroxodisulphate (persulphate) ions oxidise iodide ions only
+slowly,
+\[
+\mathrm{S_2O_8^{2-} + 2I^- \longrightarrow 2SO_4^{2-} + I_2},
+\]
+although the reaction is strongly downhill: both reactants are negative ions, which repel one another, so few collisions
+bring them close enough to react. A trace of iron(III) opens a path of two steps, each between oppositely charged ions:
+\[
+\mathrm{2Fe^{3+} + 2I^- \longrightarrow 2Fe^{2+} + I_2}, \qquad
+\mathrm{2Fe^{2+} + S_2O_8^{2-} \longrightarrow 2Fe^{3+} + 2SO_4^{2-}}.
+\]
+The iron is reduced in the first step and oxidised back in the second, so it is regenerated, and the two steps add to the
+overall equation. \chref{ch:dfblock} (Section~\ref{sec:dfblk-catalysis}) checks with electrode potentials that both steps
+are downhill, and explains why an ion with only one oxidation state, such as \(\mathrm{Zn^{2+}}\), cannot do the same job.
+
+A special case is \textbf{autocatalysis}\index{autocatalysis}, in which a \emph{product} catalyses the reaction. The oxidation of
+oxalate (ethanedioate) ions by acidified permanganate is the standard example: the first drops of permanganate in a
+titration are decolourised slowly even in warm solution, but once a little \(\mathrm{Mn^{2+}}\) has formed, it catalyses the
+reaction and each further drop is decolourised at once (\chref{ch:redox}, Section~\ref{sec:redox-titr-permanganate}). An
+autocatalysed reaction therefore behaves the opposite way to the reactions of Section~\ref{sec:kin-part-rate}: instead of
+being fastest at the start, it begins slowly, speeds up as the catalyst builds up, and slows again only when the reactants
+run low, so a graph of product concentration against time has an S shape.
 
 \subsection{Heterogeneous catalysis: activity and selectivity}\label{sec:kin-heterogeneous}
 
@@ -2203,6 +2386,10 @@ with the conditions.
 than the others, so that one product predominates.)
 \item Why is an enzyme reaction zero order in substrate at high \([\mathrm{S}]\)? (Every enzyme molecule is occupied; the
 rate is set by the amount of enzyme.)
+\item Why does iron(III) catalyse the reaction of peroxodisulphate with iodide? (It replaces a slow encounter of two
+anions by two fast steps between oppositely charged ions, being reduced and then reoxidised.)
+\item What is autocatalysis? (Catalysis by a product, such as \(\mathrm{Mn^{2+}}\) in the permanganate--oxalate reaction;
+the reaction starts slowly and speeds up.)
 \end{enumerate}
 \end{remarkbox}
 

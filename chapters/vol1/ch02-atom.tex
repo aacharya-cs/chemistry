@@ -135,8 +135,8 @@ electron spends \(t = 0.050/(2.0\times10^{7}) = 2.5\times10^{-9}\ \mathrm{s}\) b
 
 \textbf{Check.} Units: a field in \(\mathrm{V\,m^{-1}}\) is the same as \(\mathrm{N\,C^{-1}}\), and
 \(\mathrm{N} = \mathrm{kg\,m\,s^{-2}}\), so \(\mathrm{m\,(m\,s^{-1})^2/(N\,C^{-1}\,m^2)} = \mathrm{C\,kg^{-1}}\), as
-it should be. The speed, about \(7\%\) of the speed of light, is large but believable for electrons accelerated
-through a few thousand volts.
+it should be. The speed, about \(7\%\) of the speed of light, is large but believable: it is the speed of an electron
+accelerated through about a thousand volts (\(\tfrac12m_\mathrm{e}v^2 \approx 1.1\ \mathrm{keV}\)).
 \end{exbox}
 
 \begin{ideabox}{Electrons are in every atom}
@@ -892,7 +892,7 @@ The polarimeter returns throughout the book: it follows the inversion of sucrose
 (Section~\ref{sec:isomer-optical-activity-polarimeter}), and tracks the mutarotation of glucose in
 \chref{ch:biomolecules}.
 
-The wave picture explains diffraction and interference beautifully. But at the end of the nineteenth century
+The wave picture explains diffraction, interference and polarisation beautifully. But at the end of the nineteenth century
 three observations refused to fit it: the colour of hot objects, the photoelectric effect, and the line
 spectra of atoms. Each one forced a piece of the new physics.
 
@@ -913,7 +913,7 @@ emission is inversely proportional to the absolute temperature,
 \[
 \lambda_{\max}\,T = 2.898\times10^{-3}\ \mathrm{m\,K} \approx 2.9\times10^{-3}\ \mathrm{m\,K}
 \]
-(\textbf{Wien's law}\index{Wien's law}, found by experiment in 1893 and stated here without derivation; it follows from Planck's formula
+(\textbf{Wien's law}\index{Wien's law}, deduced by Wien in 1893 and stated here without derivation; it follows from Planck's formula
 below). Doubling the temperature halves the peak wavelength: a hotter body emits at shorter wavelengths. The Sun's
 surface, at about \(5800\ \mathrm{K}\), peaks at \(2.898\times10^{-3}/5800 = 5.0\times10^{-7}\ \mathrm{m} = 500\ \mathrm{nm}\),
 in the middle of the visible range (our eyes evolved to use the light that is most plentiful). The Earth's surface,
@@ -1726,6 +1726,33 @@ its ground state, so cool hydrogen absorbs only the lines that start on \(n = 1\
 ultraviolet. The visible Balmer lines are absorbed only by atoms already sitting in \(n = 2\), which needs gas at
 thousands of kelvin, such as the outer layers of a star; this is why stars show dark Balmer lines.
 
+\textbf{Flame tests: the pinch of salt explained.}\index{flame test} The opening of this chapter asked why a pinch of salt turns a
+flame yellow. Every atom has its own ladder of levels, worked out from its spectrum as hydrogen's was, though not
+given by Bohr's formula. In a hot flame (about \(2000\ \mathrm{K}\)) the salt is vaporised and broken into atoms, and
+the fast-moving flame gases collide with them. A collision can lift the outer electron of a sodium atom one step up
+its ladder, \(2.1\ \mathrm{eV}\) above the ground state; within about \(10^{-8}\ \mathrm{s}\) the electron falls back
+and gives out the step as one photon, of wavelength \(589\ \mathrm{nm}\) (\(1240/589 = 2.1\ \mathrm{eV}\)), which is yellow. Three questions
+answer themselves. \emph{Why a colour at all?} Sodium's outer electron is held loosely (it takes only
+\(5.1\ \mathrm{eV}\) to remove, against hydrogen's \(13.6\)), so its first step is small enough to fall in the visible
+window; hydrogen's first step, \(10.2\ \mathrm{eV}\), is far into the ultraviolet. \emph{Why does each metal give its
+own colour?} Each element's ladder is different, so its steps, and its photons, are different: lithium's first step
+gives crimson light at \(671\ \mathrm{nm}\), potassium's lilac light from a line at \(767\ \mathrm{nm}\) with weaker
+violet lines. \emph{Why does the flame need to be hot?} The thermal energy of a gas molecule at \(2000\ \mathrm{K}\) is
+only about \(0.17\ \mathrm{eV}\), a twelfth of sodium's step, so only the rare, unusually violent collision excites an
+atom: at any instant roughly one sodium atom in a hundred thousand is excited. Each excited atom emits within a
+hundred-millionth of a second and is soon excited again, so that small fraction is enough for a brilliant colour. A
+cooler flame excites far fewer atoms, and the colour fades. (The orbitals involved, \(3s\) and \(3p\) for sodium, are
+named in Section~\ref{sec:atom-part-electronic-configurations}; the flame tests themselves are used in \chref{ch:sblock}
+and \chref{ch:qualanalysis}.)
+
+\begin{misconception}
+``The flame colour is the colour of the burning salt.'' Nothing in the salt burns, and the colour does not come from
+the compound: sodium chloride, sodium nitrate and sodium carbonate all give the same yellow, because in the flame each
+releases sodium atoms, and it is the sodium atom's own step that is seen. The anion matters only in deciding how much
+metal gets into the flame, which is why the sample is moistened with hydrochloric acid (chlorides vaporise most
+easily).
+\end{misconception}
+
 Here is the payoff. Substituting the energy formula into \(\Delta E\):
 \[
 \Delta E = \left(-\frac{13.6Z^2}{n_2^2}\right) - \left(-\frac{13.6Z^2}{n_1^2}\right) = 13.6\,Z^2\left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right)\ \mathrm{eV}.
@@ -1829,8 +1856,20 @@ level to an empty one, and the photon's energy must match the gap. Visible photo
 \(400\ \mathrm{nm}\) (violet), carry \(1240/700 = 1.8\ \mathrm{eV}\) to \(1240/400 = 3.1\ \mathrm{eV}\), that is, about
 \(170\) to \(300\ \mathrm{kJ\,mol^{-1}}\). So a substance is coloured only if it has a pair of electronic levels, one
 filled and one empty, separated by an energy in this window. A larger gap absorbs only ultraviolet, and the
-substance looks white (as a powder) or colourless (as a crystal or solution); a smaller gap is crossed by photons of
-every visible colour, and the substance looks black.
+substance looks white (as a powder) or colourless (as a crystal or solution). A gap below the window has two quite
+different outcomes. In a single molecule or ion, whose levels are separate, the only jump that small absorbs in the
+infrared, which the eye cannot see, and the substance can still look colourless. In a solid whose empty levels
+above the gap merge into a continuous band (\chref{ch:solidstate}, Section~\ref{sec:solid-band-theory}), a photon of
+any energy larger than the gap can be absorbed, so every visible colour is taken out and the substance looks black,
+as lead sulphide and graphite do.
+
+\textbf{Why a band, not a line.} An isolated atom absorbs in sharp lines, yet a solution of copper sulphate takes out
+a broad band, hundreds of nanometres wide, running from the orange through the red into the near infrared. In a molecule or a dissolved ion the electron's jump
+also jostles the atoms: the bonds vibrate, and the solvent molecules around the ion are never arranged quite the same
+way twice. The same electronic jump therefore comes with a little more or a little less vibrational energy, and with
+slightly different surroundings, so it accepts photons spread over a range of energies. That spread is what lets a
+substance remove a whole colour from white light, and why the colour seen is a broad complementary hue rather than
+white light with one thin line missing (which the eye could not detect at all).
 
 \textbf{Absorbed colour and seen colour.} What reaches the eye is white light with a band removed, and the eye reads
 that mixture as the \textbf{complementary colour}\index{complementary colour} of the band absorbed. On the colour wheel of
@@ -1856,7 +1895,7 @@ seen in emission.
 \textbf{HOMO--LUMO gap} decides the colour. In \(\mathrm{H_2}\), \(\mathrm{N_2}\), water or ethene the gap is several
 electronvolts, deep in the ultraviolet, and they are colourless. The gap shrinks when the electrons are spread over a
 longer region. An electron confined to a box of length \(L\) has levels spaced in proportion to \(1/L^2\) (a result
-proved in Section~\ref{sec:atom-orbit-orbital}, Figure~\ref{fig:atom-electron-confined-one}: a longer box fits
+proved later, in Section~\ref{sec:atom-orbit-orbital}, Figure~\ref{fig:atom-electron-confined-one}: a longer box fits
 longer waves, of lower energy and closer together). In a chain of alternating single and double bonds, a \textbf{conjugated}\index{conjugation!and colour} system, the
 \(\pi\) electrons are delocalised over the whole chain, so the longer the chain, the smaller the HOMO--LUMO gap and
 the longer the wavelength absorbed (Figure~\ref{fig:atom-colour-wheel}(b)). Ethene absorbs at \(171\ \mathrm{nm}\);
@@ -1885,8 +1924,12 @@ strongly to the oscillating field of the light and is very likely: a few crystal
 bucket of water, and dyes work at tiny concentrations. A jump between two \(d\) orbitals, which have the same
 symmetry about the centre of the ion, is forbidden by a selection rule and happens only because the vibrating
 neighbours spoil the symmetry for an instant; \(d\)--\(d\) colours are therefore pale, and a nickel(II) solution has to
-be fairly concentrated to look green. A jump that would have to reverse an electron's spin is weaker still, which is
-why manganese(II) salts, with five parallel \(d\) electrons, are only the palest pink.
+be fairly concentrated to look green. A jump that would have to reverse an electron's spin
+(Section~\ref{sec:atom-four-quantum-numbers}) is weaker still, because the light's oscillating electric field pushes
+on the electron's charge, not on its tiny spin magnet, and so can hardly turn a spin over. In manganese(II), with
+five parallel \(d\) electrons, one in each \(d\) orbital, every \(d\)--\(d\) jump puts an electron into an orbital that
+already holds one of the same spin, which Pauli's principle allows only if the spin reverses; that is why
+manganese(II) salts are only the palest pink.
 
 \begin{exbox}{The colour of carrots}\label{ex:atom-carotene}
 \textbf{Question.} \(\beta\)-Carotene absorbs most strongly at about \(450\ \mathrm{nm}\). Find the HOMO--LUMO gap in eV
@@ -2908,6 +2951,18 @@ further quantum-mechanical stabilisation, the \textbf{exchange energy}\index{exc
 parallel-spin electrons in the subshell. So pairing in \(p\) begins only with the fourth \(p\) electron, and in
 \(d\) with the sixth.
 
+\emph{Where the exchange energy comes from.} The name is quantum-mechanical, but the effect is electrostatic. Pauli's
+principle, carried one step further than the orbital count, says that two electrons of the same spin can never be
+found at the same point, and are unlikely to be found close together: each parallel-spin electron is surrounded by a
+small region the others avoid. Electrons of opposite spin have no such restriction. So two parallel-spin electrons in
+different orbitals of a subshell keep further apart, on average, than two opposite-spin electrons in the same orbitals
+would, repel each other less, and can also sit a little closer to the nucleus. Every pair of parallel spins in a
+subshell earns this saving once, which is why the stabilisation is counted in pairs: \(k\) parallel spins make
+\(k(k-1)/2\) pairs (Section~\ref{sec:atom-chromium-copper-anomalies} counts them for chromium and copper). The name
+comes from the mathematics, in which the saving appears as a term that swaps (``exchanges'') the two electrons'
+labels; no electron is actually swapped. The saving is real and sizeable, a fraction of an electronvolt per pair in a
+\(3d\) subshell, which is why it can change a configuration.
+
 An everyday analogy: passengers boarding a bus with double seats take an empty double seat each before anyone
 sits next to a stranger. The analogy captures the repulsion part of Hund's rule (strangers prefer distance); it
 says nothing about the exchange energy, which has no everyday counterpart and is the reason the singly placed
@@ -3066,12 +3121,14 @@ while half-filled and filled subshells gain two kinds of extra stability:
 
 \begin{itemize}
 \tightlist
-\item \textbf{Exchange energy.} Electrons of parallel spin in degenerate orbitals can exchange places, and each
-such pair lowers the energy. In \(3d^4\), four parallel spins give \(4\times3/2 = 6\) exchange pairs; in
+\item \textbf{Exchange energy.} Each pair of parallel-spin electrons in a set of degenerate orbitals lowers the
+energy, because parallel spins keep apart and repel each other less
+(Section~\ref{sec:atom-aufbau-pauli-hund}). In \(3d^4\), four parallel spins give \(4\times3/2 = 6\) exchange pairs; in
 \(3d^5\), five give \(5\times4/2 = 10\) (Figure~\ref{fig:atom-chromium-moving-one}). The gain of four exchange
 pairs more than repays the small \(4s\to3d\) promotion.
 \item \textbf{Symmetry.} A half-filled or filled subshell distributes its electrons evenly over all the
-orbitals, which reduces repulsion and makes the arrangement especially stable.
+orbitals: one in each, or two in each. The combined cloud is then spherical, like that of an \(s\) subshell, with
+no direction more crowded than another, so the repulsion among the electrons is as low as their number allows.
 \end{itemize}
 
 \inwords{Moving one electron from \(4s\) to \(3d\) costs a little energy, because \(3d\) is slightly higher. In
@@ -3197,9 +3254,20 @@ measured, and the measurement is what confirmed the configurations above.
 Each spinning electron is a tiny magnet. In a filled orbital the two opposite spins cancel; an atom or ion
 with \textbf{unpaired electrons}\index{unpaired electron} therefore has a net magnetic moment and is drawn into a magnetic field
 (\textbf{paramagnetic}\index{paramagnetism}), while one with all electrons paired is weakly repelled (\textbf{diamagnetic}\index{diamagnetism}).
+
+Why the two behaviours? A permanent atomic magnet, free to turn, swings round to line up with an applied field, just
+as a compass needle does, and a magnet lined up with a non-uniform field is pulled towards the stronger part of it.
+That is paramagnetism, and it needs unpaired electrons. An atom with every electron paired has no permanent magnet to
+line up. The applied field still acts on it: it slightly alters the motion of all the electrons, and the change
+always produces a small magnet pointing \emph{against} the field (the atomic version of the induced currents that
+oppose a magnet pushed into a coil). That opposing response is diamagnetism. Every substance has it, but it is
+roughly a hundred times weaker than the paramagnetic pull of even one unpaired electron per atom, so it is seen only
+when no unpaired electron is present.
+
 Measuring the pull counts the unpaired electrons, which is how the configurations of Cr, Cu and many ions were
-confirmed. If only spin contributes, the moment of a species with \(n\) unpaired electrons is (stated without
-proof)
+confirmed: in a \textbf{Gouy balance}\index{Gouy balance} a tube of the sample hangs with its lower end between the poles of a magnet, and
+a paramagnetic sample appears to gain weight when the magnet is switched on. If only spin contributes, the moment of a
+species with \(n\) unpaired electrons is (stated without proof)
 
 \begin{keybox}{Spin-only magnetic moment}
 \[
@@ -3214,7 +3282,15 @@ moment in Bohr magnetons. More unpaired electrons, a stronger magnet.}
 Here \(n\) counts unpaired electrons, not the principal quantum number; the context always makes clear which is
 meant. Running the formula backwards identifies an ion's configuration from its measured moment. The
 \textbf{Bohr magneton}\index{Bohr magneton} is simply the natural unit of magnetism for one electron, as the electronvolt is a natural
-unit of energy.
+unit of energy (\(1\ \mathrm{BM} = 9.27\times10^{-24}\ \mathrm{J\,T^{-1}}\)).
+
+Where does \(\sqrt{n(n+2)}\) come from? Not from simply adding \(n\) little magnets, which would give \(n\) times the
+moment of one electron. Spin is an angular momentum, and quantum angular momenta have the same peculiar size rule met
+for orbitals in Section~\ref{sec:atom-four-quantum-numbers}: a total spin quantum number \(S\) gives a spin of
+magnitude \(\sqrt{S(S+1)}\,h/2\pi\), not \(S\,h/2\pi\). With \(n\) parallel spins of \(\tfrac12\) each, \(S = n/2\), and
+the magnetic moment is \(2\sqrt{S(S+1)}\ \mathrm{BM}\) (the 2 is the electron's spin magnetism per unit of spin). Then
+\(2\sqrt{\tfrac n2\left(\tfrac n2 + 1\right)} = \sqrt{n(n+2)}\). A useful check is that \(\sqrt{n(n+2)} =
+\sqrt{(n+1)^2 - 1}\) is always a little less than \(n + 1\): \(1.73\) against \(2\), \(5.92\) against \(6\).
 
 The formula is \emph{spin-only}\index{magnetic moment!spin-only}: it ignores any magnetism from the electrons' orbital motion. For first-series
 transition-metal ions in compounds the orbital part is largely quenched by the surrounding atoms, so the formula
@@ -3291,7 +3367,8 @@ and the Rydberg equation \(\bar\nu = R_\mathrm{H}Z^2(1/n_1^2 - 1/n_2^2)\) with \
 works only for one-electron species and rests on definite orbits.
 \item \textbf{Colour:} a substance shows the complementary colour of the light it absorbs; the gap (\(1.8\)--\(3.1\
 \mathrm{eV}\) for visible light) comes from atomic levels, a HOMO--LUMO gap (smaller for longer conjugation),
-\(d\)--\(d\) jumps (pale) or charge transfer (intense, as in \(\mathrm{MnO_4^-}\)).
+\(d\)--\(d\) jumps (pale) or charge transfer (intense, as in \(\mathrm{MnO_4^-}\)). Flame colours are the emission
+lines of metal atoms excited by collisions in the flame (sodium \(589\ \mathrm{nm}\), \(2.1\ \mathrm{eV}\)).
 \item \textbf{Duality and uncertainty:} matter has a wavelength \(\lambda = h/mv\) (electron diffraction), which
 explains Bohr's rule as a standing wave; \(\Delta x\,\Delta p \ge h/4\pi\) forbids definite orbits.
 \item \textbf{Orbitals:} the Schrödinger equation (stated, not derived) gives wavefunctions \(\psi\);

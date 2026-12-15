@@ -303,12 +303,29 @@ chloride in water, which dissolve far more than it predicts. (Henry's law is tre
 
 \subsubsection{A solute shared between two immiscible liquids}\label{sec:eqm-distribution-law}
 
+A chemist who has made an organic compound in water, or a plant extract that is mostly water, often needs to get
+the compound out. The usual trick is to shake the water with a second liquid that does not mix with it and dissolves
+the compound better. How completely does the compound move across, and how much solvent is needed? The answer is one
+more balance of opposite rates.
+
 Shake a brown solution of iodine in water with a little tetrachloromethane, which does not mix with water, and let
 the layers settle: the lower, organic layer turns violet, and the water above becomes paler. Iodine molecules cross
-the boundary in both directions. Molecules leave the water at a rate proportional to their concentration there,
-\(c_\mathrm{aq}\), and leave the organic layer at a rate proportional to \(c_\mathrm{org}\), each with its own rate
-constant; the traffic balances when the ratio of the two concentrations reaches a fixed value. This is the
-\textbf{distribution} (or \textbf{partition}) \textbf{law}\index{distribution law}, stated by Nernst:
+the boundary in both directions, and the colours stop changing once the two crossings run at equal rates.
+
+\begin{derivbox}{Why the ratio of concentrations is fixed}
+The argument is the one used for vapour pressure. Let \(A\) be the area of the boundary between the layers and
+\(c_\mathrm{aq}\), \(c_\mathrm{org}\) the concentrations of the solute in the water and in the organic layer.
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+\item Molecules cross from the water at a rate proportional to the area and to how crowded they are in the water:
+  rate (water \(\to\) organic) \(= k_1 A\,c_\mathrm{aq}\).
+\item Likewise, rate (organic \(\to\) water) \(= k_2 A\,c_\mathrm{org}\). The constants \(k_1\) and \(k_2\) depend on the
+  temperature and on how firmly each solvent holds the solute, not on the amounts.
+\item At equilibrium \(k_1 A\,c_\mathrm{aq} = k_2 A\,c_\mathrm{org}\). The area cancels, and dividing both sides by
+  \(k_2\,c_\mathrm{aq}\) gives \(c_\mathrm{org}/c_\mathrm{aq} = k_1/k_2\), a constant.
+\end{enumerate}
+\end{derivbox}
+
+This is the \textbf{distribution} (or \textbf{partition}) \textbf{law}\index{distribution law}, stated by Nernst:
 
 \begin{keybox}{Distribution law}
 At a given temperature a solute distributes itself between two immiscible liquids so that
@@ -327,20 +344,29 @@ molecules would rather hydrogen-bond to each other. The law holds for dilute sol
 Section~\ref{sec:soln-association-dissociation}) but stays single and partly ionised in water, so the ratio of its
 total concentrations is not constant.
 
-\textbf{Extraction.} The law decides how efficiently a solvent pulls a compound out of water. Let an amount \(m_0\)
-be dissolved in a volume \(V_\mathrm{aq}\) of water and shaken with a volume \(V_\mathrm{org}\) of solvent, leaving
-\(m_1\) in the water. Then
+\textbf{Extraction.} The law decides how efficiently a solvent pulls a compound out of water.
+
+\begin{derivbox}{The fraction left in the water after \texorpdfstring{$n$}{n} extractions}
+Let an amount \(m_0\) (in grams or moles) be dissolved in a volume \(V_\mathrm{aq}\) of water and shaken with a volume
+\(V_\mathrm{org}\) of solvent, leaving \(m_1\) in the water and so \(m_0 - m_1\) in the solvent. Each concentration is
+an amount divided by its own volume, so
 \[
-K_\mathrm{D} = \frac{(m_0 - m_1)/V_\mathrm{org}}{m_1/V_\mathrm{aq}} .
+K_\mathrm{D} = \frac{c_\mathrm{org}}{c_\mathrm{aq}} = \frac{(m_0 - m_1)/V_\mathrm{org}}{m_1/V_\mathrm{aq}} .
 \]
-Multiply both sides by \(m_1 V_\mathrm{org}/V_\mathrm{aq}\): \(K_\mathrm{D}V_\mathrm{org}m_1/V_\mathrm{aq} = m_0 - m_1\);
-collect the \(m_1\) terms, \(m_1(1 + K_\mathrm{D}V_\mathrm{org}/V_\mathrm{aq}) = m_0\), and multiply top and bottom by
-\(V_\mathrm{aq}\). A second extraction with fresh solvent removes the same \emph{fraction} of what is left, so after
-\(n\) extractions, each with volume \(V_\mathrm{org}\),
+Multiply both sides by \(m_1 V_\mathrm{org}/V_\mathrm{aq}\) to clear the fractions:
+\(K_\mathrm{D}V_\mathrm{org}\,m_1/V_\mathrm{aq} = m_0 - m_1\). Add \(m_1\) to both sides and take it out as a factor:
+\(m_1(1 + K_\mathrm{D}V_\mathrm{org}/V_\mathrm{aq}) = m_0\). Now multiply the bracket by \(V_\mathrm{aq}/V_\mathrm{aq}\),
+which is 1, to write it as \((V_\mathrm{aq} + K_\mathrm{D}V_\mathrm{org})/V_\mathrm{aq}\), and divide:
 \[
-\frac{m_1}{m_0} = \frac{V_\mathrm{aq}}{V_\mathrm{aq} + K_\mathrm{D}V_\mathrm{org}}, \qquad
+\frac{m_1}{m_0} = \frac{V_\mathrm{aq}}{V_\mathrm{aq} + K_\mathrm{D}V_\mathrm{org}} .
+\]
+The right-hand side contains no amount at all: one extraction leaves the same \emph{fraction} in the water whatever
+was there to begin with. A second portion of fresh solvent therefore leaves that same fraction of \(m_1\), so
+\(m_2/m_0\) is the fraction squared, and after \(n\) extractions, each with volume \(V_\mathrm{org}\),
+\[
 \frac{m_n}{m_0} = \left(\frac{V_\mathrm{aq}}{V_\mathrm{aq} + K_\mathrm{D}V_\mathrm{org}}\right)^{n} .
 \]
+\end{derivbox}
 
 \begin{exbox}{One portion or two?}\label{ex:eqm-extraction}
 A compound has \(K_\mathrm{D} = 4\) between ether and water. \(100\ \mathrm{mL}\) of its aqueous solution is extracted
@@ -1991,6 +2017,18 @@ electrons and an empty 2p orbital, so it is short of an octet and readily accept
 (\(\mathrm{CO_2}\), \(\mathrm{SO_3}\)). Lewis bases include \(\mathrm{NH_3}\), \(\mathrm{H_2O}\),
 \(\mathrm{OH^-}\), \(\mathrm{F^-}\), \(\mathrm{Cl^-}\) and every other species with an available lone pair.
 
+Each kind of Lewis acid has a reason to accept. An incomplete octet offers an empty orbital, as in \(\mathrm{BF_3}\). A
+metal ion is positively charged, so it attracts the negative end of a lone pair, and it has empty orbitals in its
+outer shell to take the pair into; the smaller the ion and the higher its charge, the stronger the pull (the charge
+density of \chref{ch:periodic}, Section~\ref{sec:periodic-first-member-anomalies}). In \(\mathrm{CO_2}\) the carbon has a
+full octet but sits between two strongly electronegative oxygens, so it carries a large partial positive charge; a
+lone pair can attack it if one C{=}O bond gives up its \(\pi\) electron pair to the oxygen at the same time, which is how
+hydroxide reacts with carbon dioxide: \(\mathrm{OH^- + CO_2 \to HCO_3^-}\). The oxide ion, \(\mathrm{O^{2-}}\), with four
+lone pairs and a double negative charge, is a powerful Lewis base, so the acidic and basic oxides of \chref{ch:periodic}
+(Section~\ref{sec:periodic-acidic-basic-oxides}) also react as Lewis acids and bases with no water and no proton present: in \(\mathrm{CaO + CO_2 \to CaCO_3}\) and
+\(\mathrm{CaO + SiO_2 \to CaSiO_3}\) the basic oxide supplies \(\mathrm{O^{2-}}\) and the acidic oxide accepts it. Metallurgy
+uses exactly this pairing to remove impurities as slag (\chref{ch:metallurgy}).
+
 \begin{figure}[htbp]
 \centering
 \tikzfig{eqm_lewis_adduct}
@@ -2253,8 +2291,8 @@ matters chemically is the \emph{power of ten}: a solution with \(10^{-3}\ \mathr
 much more acidic than one with \(10^{-5}\ \mathrm{M}\), and the exponents \(-3\) and \(-5\) carry that
 information compactly. The Danish chemist Sørensen\index{pH} (1909) built a scale on exactly this idea: report the
 exponent, with its sign changed so that the numbers are positive. The mathematical tool that extracts an
-exponent is the logarithm. Logarithms may be new, so here is everything this
-chapter needs.
+exponent is the logarithm. Only the natural logarithm has been used so far, so here is everything this
+chapter needs about the base-ten logarithm.
 
 \begin{methodbox}{Maths toolkit: logarithms}
 
@@ -2933,29 +2971,54 @@ others (Section~\ref{sec:eqm-common-ion-effect-28}).
 
 \subsubsection{The fraction of each form at a given pH}\label{sec:eqm-species-fractions}
 
-Figure~\ref{fig:eqm-phosphate-species} was calculated, not measured, and the calculation needs only \(K_a\) and
-the pH. For one acid--base pair HA and \(\mathrm{A^-}\), rearrange \(K_a\) to give the ratio of the two forms:
+So far the acid has set the pH: dissolve \(0.10\ \mathrm{M}\) ethanoic acid in pure water and its own ionisation
+decides \([\mathrm{H^+}]\). Very often the pH is set from outside instead. Blood is held at 7.40 by its buffers; a
+reaction is run in a buffered solution; an indicator is added in a drop to a titration flask. The question then turns
+round: at \emph{this} pH, what fraction of a weak acid is present as HA and what fraction as \(\mathrm{A^-}\)? It
+decides whether a drug crosses a cell membrane (only the neutral form does), whether an amino acid carries a charge,
+and which form of a reagent is there to react. Figure~\ref{fig:eqm-phosphate-species} was calculated in exactly this
+way, and the calculation needs only \(K_a\) and the pH.
+
+\begin{derivbox}{The fraction of each form of an acid at a given pH}
+\emph{One acid--base pair.} \(K_a = [\mathrm{H^+}][\mathrm{A^-}]/[\mathrm{HA}]\) holds in any solution that contains the
+pair, whatever else is present. Divide both sides by \([\mathrm{H^+}]\) to isolate the ratio of the two forms:
 \[
-\frac{[\mathrm{A^-}]}{[\mathrm{HA}]} = \frac{K_a}{[\mathrm{H^+}]} = 10^{\,\mathrm{pH} - \mathrm{p}K_a}
+\frac{[\mathrm{A^-}]}{[\mathrm{HA}]} = \frac{K_a}{[\mathrm{H^+}]} = \frac{10^{-\mathrm{p}K_a}}{10^{-\mathrm{pH}}}
+= 10^{\,\mathrm{pH} - \mathrm{p}K_a} .
 \]
-(divide \(K_a = 10^{-\mathrm{p}K_a}\) by \([\mathrm{H^+}] = 10^{-\mathrm{pH}}\)). In logarithmic form,
-\(\log([\mathrm{A^-}]/[\mathrm{HA}]) = \mathrm{pH} - \mathrm{p}K_a\), which is the Henderson--Hasselbalch equation
-that Section~\ref{sec:eqm-buffer-solutions-henderson} will use for buffers. A ratio of \(r\) parts \(\mathrm{A^-}\)
-to 1 part HA means a fraction \(r/(1 + r)\) of \(\mathrm{A^-}\), so, writing \(\alpha\) for the fraction of the
-total present in a given form,\index{species distribution}
+In logarithmic form, \(\log([\mathrm{A^-}]/[\mathrm{HA}]) = \mathrm{pH} - \mathrm{p}K_a\), which is the
+Henderson--Hasselbalch equation that Section~\ref{sec:eqm-buffer-solutions-henderson} will use for buffers. Write
+\(r\) for this ratio. If there are \(r\) parts of \(\mathrm{A^-}\) for every 1 part of HA, the total is \(1 + r\)
+parts, so the fraction of the acid present as \(\mathrm{A^-}\) is \(r/(1 + r)\). Divide the top and the bottom by
+\(r\) to get \(1/(1 + 1/r)\), and note that \(1/r = 10^{\,\mathrm{p}K_a - \mathrm{pH}}\). Writing
+\(\alpha(\mathrm{X})\) for the fraction of the total present as the form X,\index{species distribution}
 \[
 \alpha(\mathrm{A^-}) = \frac{1}{1 + 10^{\,\mathrm{p}K_a - \mathrm{pH}}}, \qquad
-\alpha(\mathrm{HA}) = \frac{1}{1 + 10^{\,\mathrm{pH} - \mathrm{p}K_a}} = 1 - \alpha(\mathrm{A^-}) .
+\alpha(\mathrm{HA}) = 1 - \alpha(\mathrm{A^-}) = \frac{1}{1 + 10^{\,\mathrm{pH} - \mathrm{p}K_a}} .
 \]
-At pH = p\(K_a\) the two forms are equal (\(\alpha = 0.50\)); one unit away, the major form is \(91\%\); two units
-away, \(99\%\). So a pair is effectively all acid two units below its p\(K_a\) and all base two units above it.
-For a diprotic acid \(\mathrm{H_2A}\) the same steps, with \(K_{a1}\), \(K_{a2}\) and \(h\) for \([\mathrm{H^+}]\),
-give \([\mathrm{HA^-}]/[\mathrm{H_2A}] = K_{a1}/h\) and \([\mathrm{A^{2-}}]/[\mathrm{H_2A}] = K_{a1}K_{a2}/h^2\), so
+\(\alpha(\mathrm{A^-})\) is the degree of ionisation of Section~\ref{sec:eqm-weak-acid-approximation}; the difference is
+only that there the acid's own concentration fixed the pH, while here the pH is given.
+
+\emph{A diprotic acid} \(\mathrm{H_2A}\). Write \(h\) for \([\mathrm{H^+}]\). The first constant gives
+\([\mathrm{HA^-}] = K_{a1}[\mathrm{H_2A}]/h\); the second gives \([\mathrm{A^{2-}}] = K_{a2}[\mathrm{HA^-}]/h =
+K_{a1}K_{a2}[\mathrm{H_2A}]/h^2\). The fraction present as \(\mathrm{H_2A}\) is its share of the total:
+\[
+\alpha(\mathrm{H_2A}) = \frac{[\mathrm{H_2A}]}{[\mathrm{H_2A}] + [\mathrm{HA^-}] + [\mathrm{A^{2-}}]}
+= \frac{1}{1 + K_{a1}/h + K_{a1}K_{a2}/h^2},
+\]
+after dividing the top and every term of the bottom by \([\mathrm{H_2A}]\). Multiplying the top and bottom by \(h^2\)
+gives the tidy form below; the other two fractions follow in the same way.
 \[
 \alpha(\mathrm{H_2A}) = \frac{h^2}{D}, \quad \alpha(\mathrm{HA^-}) = \frac{K_{a1}h}{D}, \quad
-\alpha(\mathrm{A^{2-}}) = \frac{K_{a1}K_{a2}}{D}, \qquad D = h^2 + K_{a1}h + K_{a1}K_{a2},
+\alpha(\mathrm{A^{2-}}) = \frac{K_{a1}K_{a2}}{D}, \qquad D = h^2 + K_{a1}h + K_{a1}K_{a2}.
 \]
-and phosphoric acid needs one more term of the same pattern.
+Phosphoric acid needs one more term of the same pattern, \(K_{a1}K_{a2}K_{a3}\), in \(D\).
+\end{derivbox}
+
+At pH = p\(K_a\) the two forms are equal (\(\alpha = 0.50\)); one unit away, the major form is \(91\%\); two units
+away, \(99\%\). So a pair is effectively all acid two units below its p\(K_a\) and all base two units above it. The
+total concentration of the acid does not appear anywhere: at a fixed pH, a dilute and a concentrated solution of the
+same acid are ionised to the same fraction.
 
 \textbf{Amphiprotic ions.} The middle forms, \(\mathrm{HCO_3^-}\), \(\mathrm{H_2PO_4^-}\), \(\mathrm{HPO_4^{2-}}\), are
 amphiprotic (Section~\ref{sec:eqm-conjugate-acid-base}): each can lose a proton or gain one. What is the pH of a
@@ -2981,9 +3044,14 @@ Taking \(-\log\) of both sides, \(\mathrm{p}K_{a1} + \mathrm{p}K_{a2} = 2\,\math
 \mathrm{pH} = \tfrac12\left(\mathrm{p}K_{a1} + \mathrm{p}K_{a2}\right) = \tfrac12(6.37 + 10.33) = 8.35 .
 \]
 The concentration has cancelled: the pH of a solution of an amphiprotic ion does not depend on how concentrated
-it is (as long as it is not so dilute that water's own ions matter). The same condition, \(h^2 = K_{a1}K_{a2}\), is
-where \(\alpha(\mathrm{HA^-})\) above is largest (set its derivative with respect to \(h\) to zero), so this pH is also
-where the amphiprotic form is most abundant.
+it is (as long as it is not so dilute that water's own ions matter).
+
+The same pH is where the amphiprotic form is most abundant. Divide the top and bottom of \(\alpha(\mathrm{HA^-})\) above by
+\(h\): \(\alpha(\mathrm{HA^-}) = K_{a1}/(h + K_{a1} + K_{a1}K_{a2}/h)\). It is largest when the bottom is smallest, that
+is, when \(h + K_{a1}K_{a2}/h\) is smallest. Two positive numbers whose product is fixed (here \(h \times K_{a1}K_{a2}/h
+= K_{a1}K_{a2}\)) have the smallest sum when they are equal, because \(u + v - 2\sqrt{uv} = (\sqrt u - \sqrt v)^2\) is
+never negative and is zero only for \(u = v\). So the peak is at \(h = K_{a1}K_{a2}/h\), that is, \(h^2 = K_{a1}K_{a2}\),
+the same condition as before.
 \end{derivbox}
 
 \begin{keybox}{Fractions and amphiprotic ions}
@@ -3015,6 +3083,12 @@ values that bracket each ion: \(\mathrm{H_2PO_4^-}\) lies between steps 1 and 2,
 \(\mathrm{HPO_4^{2-}}\) curve near pH 9.8, as the derivation says it must. In (a), pH 7.40 is about 2.6 units above
 the p\(K_a\) of ethanoic acid and 2.6 below that of phenol, so the two answers are mirror images.
 \end{exbox}
+
+\begin{misconception}
+``In an acidic solution (pH below 7) an acid is un-ionised, and in a basic one it is ionised.'' The dividing line for
+each acid is its own p\(K_a\), not 7. At pH 5.0, an acidic solution, ethanoic acid (p\(K_a\) 4.76) is already
+\(1/(1 + 10^{-0.24}) = 63\%\) ionised; at pH 9.0, a basic one, phenol (p\(K_a\) 10.0) is still \(91\%\) un-ionised.
+\end{misconception}
 
 The same result gives the \emph{isoelectric point} of an amino acid, the pH at which its zwitterion
 predominates and it carries no net charge: for glycine, \(\tfrac12(2.34 + 9.60) = 5.97\)
@@ -3108,6 +3182,15 @@ groups, not the hydrogens: phosphorous acid, \(\mathrm{H_3PO_3}\), is \(\mathrm{
 directly to P, so it is diprotic, with \(p = 1\) and p\(K_{a1}\) about 1.3. And carbonic acid, \(\mathrm{(HO)_2CO}\)
 with \(p = 1\), seems far weaker (6.37) than the rule predicts only because most of the dissolved \(\mathrm{CO_2}\) is
 not \(\mathrm{H_2CO_3}\) at all; the measured \(K_{a1}\) is quoted per mole of total dissolved \(\mathrm{CO_2}\).
+Boric acid, \(\mathrm{B(OH)_3}\), is weaker than predicted for a different reason: it does not lose a proton from an
+O--H group at all. Its boron has only six valence electrons, so it acts as a Lewis acid and takes a hydroxide ion from
+water, \(\mathrm{B(OH)_3 + 2H_2O \rightleftharpoons [B(OH)_4]^- + H_3O^+}\), releasing a proton from the water rather
+than from itself. That is why boric acid is monobasic although it has three OH groups.
+
+A companion rule of Pauling's covers the later protons of a polyprotic oxoacid. Once the first proton has gone, the
+anion's negative charge pulls on the next proton and holds it back, and for oxoacids each further step raises the
+p\(K_a\) by about five units: phosphoric acid has 2.12, 7.21 and 12.38, steps of 5.1 and 5.2. This is the electrostatic
+argument of Section~\ref{sec:eqm-polyprotic} given a number.
 
 \begin{tablebox}{Pauling's rule for oxoacids at 298 K}
 \centering
@@ -3127,6 +3210,39 @@ perchloric, \(\mathrm{HClO_4}\) & \(\mathrm{(HO)ClO_3}\) & 3 & \(-7\) & about \(
 
 \inwords{The more oxygens without a hydrogen that can share the charge once the proton has gone, the stronger the
 oxoacid: each one is worth about five units of p\(K_a\).}
+
+\begin{exbox}{Using Pauling's rule}\label{ex:eqm-pauling-rule}
+Estimate the first p\(K_a\) and give the basicity (the number of replaceable protons) of nitrous acid,
+\(\mathrm{HNO_2}\), phosphorous acid, \(\mathrm{H_3PO_3}\), and hypophosphorous acid, \(\mathrm{H_3PO_2}\), and rank
+them with sulphuric acid. In \(\mathrm{H_3PO_3}\) one hydrogen, and in \(\mathrm{H_3PO_2}\) two, are bonded directly
+to phosphorus.
+
+\textbf{What we know.} p\(K_{a1} \approx 8 - 5p\); only H on oxygen is acidic.
+
+\textbf{What we want.} \(p\), p\(K_{a1}\) and the basicity of each.
+
+\textbf{Plan.} Rewrite each formula as \(\mathrm{(HO)_mXO_p}\), with the P--H hydrogens written on the central atom.
+
+\textbf{Solve.} \(\mathrm{HNO_2} = \mathrm{(HO)NO}\): \(p = 1\), p\(K_{a1} \approx 3\), monobasic.
+\(\mathrm{H_3PO_3} = \mathrm{(HO)_2HPO}\): \(p = 1\), p\(K_{a1} \approx 3\), dibasic. \(\mathrm{H_3PO_2} =
+\mathrm{(HO)H_2PO}\): \(p = 1\), p\(K_{a1} \approx 3\), monobasic. \(\mathrm{H_2SO_4} = \mathrm{(HO)_2SO_2}\): \(p = 2\),
+p\(K_{a1} \approx -2\), strong. So the three acids with \(p = 1\) are of similar, moderate strength, and all are far
+weaker than sulphuric acid.
+
+\textbf{Check.} Nitrous acid measures about 3.3, close to the estimate; phosphorous acid, at 1.3, is nearly two units
+stronger than predicted, a reminder that the rule is a guide to a unit or two, not an exact law. Titration confirms the basicities: \(\mathrm{H_3PO_3}\) forms only two series of salts, and \(\mathrm{H_3PO_2}\) only
+one.
+\end{exbox}
+
+\begin{misconception}
+``The basicity of an acid is the number of hydrogen atoms in its formula.'' Only hydrogen bonded to oxygen (or to
+another strongly electronegative atom) is released as a proton in water. \(\mathrm{H_3PO_3}\) is dibasic and
+\(\mathrm{H_3PO_2}\) monobasic because their P--H hydrogens are not acidic; and boric acid, \(\mathrm{B(OH)_3}\), is
+monobasic for a different reason, since it acts by accepting \(\mathrm{OH^-}\) rather than by losing its own protons.
+\end{misconception}
+
+The rule has limits. It ignores the size of X and the number of OH groups, and it fails where the formula written is
+not the species actually present in water, as for carbonic acid above.
 
 Volume~III applies these ideas to the oxoacids of each group: nitrogen, phosphorus and sulphur
 (\chref{ch:pblock-no}) and the halogens (\chref{ch:pblock-halnoble}, Section~\ref{sec:phx-oxoacid-strength}).
@@ -3406,15 +3522,54 @@ spectator; only \(\mathrm{NH_4^+}\), a weak acid with \(K_a = 5.6\times10^{-10}\
 does nothing; the ion from the \emph{weak} parent sets the pH, and only feebly.
 \end{misconception}
 
+\textbf{Metal ions as acids.}\index{salt hydrolysis!of metal ions} The sodium ion was dismissed above as too large and too
+weakly charged to take part. Smaller and more highly charged metal ions do take part, and their salts give acidic
+solutions: aluminium chloride, iron(III) chloride and alum all turn blue litmus red, although none contains a
+hydrogen that could be released. The proton comes from the water around the metal ion. In solution a metal ion is a
+Lewis acid (Section~\ref{sec:eqm-three-theories-increasing}): it holds a shell of water molecules by their oxygen lone
+pairs, six of them for \(\mathrm{Al^{3+}}\), as the \textbf{aqua ion} \(\mathrm{[Al(H_2O)_6]^{3+}}\). A small, highly
+charged ion pulls electron density from each bound oxygen, the oxygen in turn pulls on its O--H bonding pairs, and
+the hydrogens become more positive and easier to remove than in free water. A neighbouring water molecule can then
+take one of them, and the aqua ion acts as a Brønsted acid:
+\[
+\mathrm{[Al(H_2O)_6]^{3+} + H_2O \rightleftharpoons [Al(H_2O)_5(OH)]^{2+} + H_3O^+}, \qquad K_a \approx 1\times10^{-5},
+\]
+about as strong as ethanoic acid. The strength of this effect follows the charge density \(z/r\) of
+\chref{ch:periodic} (Section~\ref{sec:periodic-first-member-anomalies}): \(\mathrm{Na^+}\) and \(\mathrm{K^+}\) give no
+measurable acidity, \(\mathrm{Mg^{2+}}\) very little, the tiny \(\mathrm{Be^{2+}}\) and the triply charged
+\(\mathrm{Al^{3+}}\) a good deal, and \(\mathrm{Fe^{3+}}\) more still (\(K_a\) several hundred times larger than for
+aluminium). This fits the rule of the table: \(\mathrm{Al(OH)_3}\) and \(\mathrm{Fe(OH)_3}\) are very weak bases, so
+their cations are acids.
+
+\begin{exbox}{An acidic metal salt}\label{ex:eqm-aqua-ion}
+Find the pH of \(0.10\ \mathrm{M}\) aluminium nitrate, taking \(K_a = 1.0\times10^{-5}\) for
+\(\mathrm{[Al(H_2O)_6]^{3+}}\) and neglecting any further loss of protons.
+
+\textbf{What we know.} Nitrate is the conjugate base of a strong acid and is a spectator; the aqua ion is a weak
+monoprotic acid of concentration \(0.10\ \mathrm{M}\).
+
+\textbf{What we want.} \([\mathrm{H_3O^+}]\) and the pH.
+
+\textbf{Plan.} The weak-acid formula \([\mathrm{H^+}] \approx \sqrt{K_ac}\), then the \(5\%\) check.
+
+\textbf{Solve.} \([\mathrm{H^+}] \approx \sqrt{1.0\times10^{-5}\times0.10} = 1.0\times10^{-3}\ \mathrm{M}\), so
+\(\mathrm{pH} = 3.0\).
+
+\textbf{Check.} \(\alpha = 1.0\times10^{-3}/0.10 = 1\%\), so the approximation holds. A salt solution as acidic as
+vinegar, from a compound with no acidic hydrogen in its formula, is the signature of a hydrated metal ion. Adding a
+strong acid raises \([\mathrm{H_3O^+}]\) and, by Le Chatelier's principle, pushes this hydrolysis back (the common-ion
+effect of the next subsection), which is why solutions of aluminium and iron salts are kept slightly acidified to stop
+basic salts and hydroxides from precipitating.
+\end{exbox}
+
 \begin{beyondbox}{Salts that are not neutral}
 
 Salt hydrolysis is why many household salts are not neutral. Washing soda, \(\mathrm{Na_2CO_3}\), the salt of
 a weak acid and a strong base, gives a strongly basic solution (pH about 11.7 at \(0.1\ \mathrm{M}\)) that
 attacks grease. Baking soda, \(\mathrm{NaHCO_3}\), is only mildly basic (pH about 8.3), gentle enough for
-food. Alum contains the small, highly charged \(\mathrm{Al^{3+}}\) ion, whose hydrated form
-\(\mathrm{[Al(H_2O)_6]^{3+}}\) gives up protons to water; the solution is acidic, and as the pH rises the
-aluminium comes down as a gelatinous hydroxide that drags suspended mud with it, the basis of traditional
-water clarification.
+food. Alum is acidic because of its aqua ion \(\mathrm{[Al(H_2O)_6]^{3+}}\) (Example~\ref{ex:eqm-aqua-ion}); stirred
+into muddy water, whose dissolved hydrogencarbonate takes up the protons, it loses more of them until the aluminium
+comes down as a gelatinous hydroxide that drags suspended mud with it, the basis of traditional water clarification.
 
 \end{beyondbox}
 
@@ -4159,12 +4314,32 @@ for X-ray imaging because its \(K_\mathrm{sp}\) (\(1.1\times10^{-10}\)) keeps th
 A common ion pushes a solubility equilibrium back. The opposite move dissolves a precipitate: take one of its ions
 out of solution, so that \(Q_\mathrm{sp}\) falls below \(K_\mathrm{sp}\) and more solid dissolves to restore it.
 
-\subsection{Dissolving a precipitate by forming a complex ion}\label{sec:eqm-dissolving-complexation}
+\subsection{Dissolving a precipitate with an acid or a complexing agent}\label{sec:eqm-dissolving-complexation}
 
-There are two ways to take an ion out of solution without a precipitate. A basic anion can be protonated: calcium
-carbonate dissolves in acid because \(\mathrm{H^+}\) turns \(\mathrm{CO_3^{2-}}\) into \(\mathrm{HCO_3^-}\), carbonic
-acid and finally escaping \(\mathrm{CO_2}\). Or the cation can be bound into a \textbf{complex ion}\index{complex ion}, a
-metal ion holding molecules or anions by coordinate bonds (\chref{ch:bonding}). Silver chloride, insoluble in water
+There are two ways to take an ion out of solution without a precipitate.
+
+\textbf{Protonating a basic anion.} If the anion of the salt is the conjugate base of a weak acid, a strong acid
+turns it into that weak acid, and the anion is removed from the solubility equilibrium. Calcium carbonate dissolves in
+dilute hydrochloric acid because \(\mathrm{H^+}\) turns \(\mathrm{CO_3^{2-}}\) into \(\mathrm{HCO_3^-}\), then carbonic
+acid and finally \(\mathrm{CO_2}\), which escapes. Adding the equilibria shows how far the first step alone goes:
+\[
+\begin{aligned}
+\mathrm{CaCO_3(s)} &\rightleftharpoons \mathrm{Ca^{2+} + CO_3^{2-}} && K_\mathrm{sp} = 2.8\times10^{-9}\\
+\mathrm{CO_3^{2-} + H^+} &\rightleftharpoons \mathrm{HCO_3^-} && 1/K_{a2} = 1/(4.7\times10^{-11})\\ \hline
+\mathrm{CaCO_3(s) + H^+} &\rightleftharpoons \mathrm{Ca^{2+} + HCO_3^-} && K = K_\mathrm{sp}/K_{a2} = 60
+\end{aligned}
+\]
+A constant of 60 instead of \(2.8\times10^{-9}\) means that in acid the carbonate dissolves readily, and the escape of
+\(\mathrm{CO_2}\) then pulls it to completion. Hydroxides dissolve in acid for the same reason, more strongly still,
+since their anion is the strong base \(\mathrm{OH^-}\): for \(\mathrm{Mg(OH)_2(s) + 2H^+ \rightleftharpoons Mg^{2+} +
+2H_2O}\), \(K = K_\mathrm{sp}/K_w^2 = 1.8\times10^{17}\). Silver chloride, by contrast, does not dissolve in nitric acid
+at all: \(\mathrm{Cl^-}\) is the conjugate base of a strong acid and has no tendency to take a proton, so acid cannot
+lower \([\mathrm{Cl^-}]\). The rule is that \emph{salts of weak acids dissolve in strong acid; salts of strong acids do
+not}, and it is used throughout qualitative analysis (\chref{ch:qualanalysis}).
+
+\textbf{Binding the cation into a complex.} The cation can instead be bound into a \textbf{complex ion}\index{complex ion}, a
+metal ion holding molecules or anions by coordinate bonds (\chref{ch:bonding}), the metal ion acting as a Lewis acid
+and each attached molecule or anion as a Lewis base. Silver chloride, insoluble in water
 and in nitric acid, dissolves in aqueous ammonia, because each \(\mathrm{Ag^+}\) accepts the lone pairs of two
 ammonia molecules to form the diamminesilver(I) ion:
 \[
@@ -4209,7 +4384,8 @@ compare it with that of AgI (\(K_\mathrm{sp} = 8.3\times10^{-17}\)). For \(\math
 \textbf{Solve.} AgCl: \(K = 1.8\times10^{-10}\times1.6\times10^{7} = 2.9\times10^{-3}\), and
 \(s/(1.0 - 2s) = \sqrt{2.9\times10^{-3}} = 0.0537\), so \(s = 0.0537/(1 + 2\times0.0537) = 0.048\ \mathrm{M}\).
 AgI: \(K = 1.3\times10^{-9}\), \(\sqrt K = 3.6\times10^{-5}\), and \(2s\) is negligible beside 1.0, so
-\(s = 3.6\times10^{-5}\ \mathrm{M}\).
+\(s = 3.6\times10^{-5}\ \mathrm{M}\). AgBr (\(K_\mathrm{sp} = 5.0\times10^{-13}\)) lies between: \(K = 8.0\times10^{-6}\)
+and \(s = 2.8\times10^{-3}\ \mathrm{M}\), so it dissolves only in part.
 
 \textbf{Check.} In pure water AgCl dissolves only to \(1.3\times10^{-5}\ \mathrm{M}\); ammonia raises this about
 3600-fold. The free silver ion is \(K_\mathrm{sp}/[\mathrm{Cl^-}] = 1.8\times10^{-10}/0.048 = 3.7\times10^{-9}\
@@ -4273,8 +4449,7 @@ mixtures are found with an ICE table (amounts divided by the volume); an approxi
 forward, \(Q>K\) reverse. \(\Delta_\mathrm{r}G = \Delta_\mathrm{r}G^\circ + RT\ln Q\), so at equilibrium \(\Delta_\mathrm{r}G^\circ =
 -RT\ln K\): equilibrium is the minimum of Gibbs energy, part-way because mixing lowers \(G\).
 \item \textbf{Le Chatelier:} a disturbed equilibrium shifts to partly counteract the change. Adding a species
-or changing the volume changes \(Q\); only temperature changes \(K\) (van 't Hoff: \(\ln(K_2/K_1) = (\Delta
-H^\circ/R)(1/T_1 - 1/T_2)\)). Compression favours fewer moles of gas; an inert gas at constant volume does
+or changing the volume changes \(Q\); only temperature changes \(K\) (van 't Hoff: \(\ln(K_2/K_1) = (\Delta_\mathrm{r}H^\circ/R)(1/T_1 - 1/T_2)\)). Compression favours fewer moles of gas; an inert gas at constant volume does
 nothing; a catalyst changes rate, not \(K\).
 \item \textbf{Acids and bases:} Arrhenius (\(\mathrm{H^+}\), \(\mathrm{OH^-}\) in water), Brønsted--Lowry
 (proton donor and acceptor; conjugate pairs differ by one \(\mathrm{H^+}\); the stronger the acid, the weaker
@@ -4294,7 +4469,7 @@ has \(K = K_a(\mathrm{HA})/K_a(\mathrm{HB})\): it goes towards the weaker acid. 
 period electronegativity, and for oxoacids the number of terminal oxygens (p\(K_a \approx 8 - 5p\)) controls acid
 strength.
 \item \textbf{Salts, common ion and buffers:} the ion from the weak parent hydrolyses (\(K_h = K_w/K_a\) or
-\(K_w/K_b\)); \(\mathrm{pH} = 7 + \tfrac12(\mathrm{p}K_a + \log c)\), \(7 - \tfrac12(\mathrm{p}K_b + \log c)\)
+\(K_w/K_b\)), and small, highly charged metal ions make their salts acidic through their aqua ions; \(\mathrm{pH} = 7 + \tfrac12(\mathrm{p}K_a + \log c)\), \(7 - \tfrac12(\mathrm{p}K_b + \log c)\)
 or \(7 + \tfrac12(\mathrm{p}K_a - \mathrm{p}K_b)\). A common ion suppresses the ionisation of a weak acid. A
 buffer (weak acid plus conjugate base, or weak base plus conjugate acid) obeys \(\mathrm{pH} = \mathrm{p}K_a +
 \log([\text{base}]/[\text{acid}])\) and works within about one unit of p\(K_a\).
@@ -4304,8 +4479,9 @@ indicator HIn changes colour over about \(\mathrm{p}K_\mathrm{In} \pm 1\) and mu
 phenolphthalein for a weak acid, methyl orange or methyl red for a weak base, almost any for strong with strong.
 \item \textbf{Solubility:} \(K_\mathrm{sp} = (xs)^x(ys)^y\) for \(\mathrm{A_xB_y}\); compare \(s\), not
 \(K_\mathrm{sp}\), across formula types. A common ion lowers solubility; a precipitate forms when
-\(Q_\mathrm{sp} > K_\mathrm{sp}\), and the salt needing the least precipitating ion comes out first. A complexing
-agent dissolves a precipitate: \(K = K_\mathrm{sp}\beta_n\) (AgCl in ammonia).
+\(Q_\mathrm{sp} > K_\mathrm{sp}\), and the salt needing the least precipitating ion comes out first. A strong acid
+dissolves salts of weak acids (\(K = K_\mathrm{sp}/K_a\)), not those of strong acids; a complexing agent dissolves a
+precipitate through \(K = K_\mathrm{sp}\beta_n\) (AgCl in ammonia).
 \end{itemize}
 
 \smallskip\noindent\textbf{What to carry forward.} Chemical and ionic equilibrium are one law applied twice:

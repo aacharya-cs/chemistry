@@ -96,7 +96,7 @@ has three features that metallic conduction lacks. (A few solids conduct by movi
   chemical reaction, an oxidation or a reduction. Every electrolytic current is therefore accompanied by electrode
   reactions, which is why the cells of this chapter exist at all.
 \item \emph{The resistance usually falls on heating.} Warm water is less viscous, so the ions, each dragging a shell
-  of water molecules with it (the hydration of \chref{ch:bonding}), move faster; and a weak electrolyte ionises a
+  of water molecules with it (the hydration shell of \chref{ch:solutions}, Section~\ref{sec:soln-ion-solvation}), move faster; and a weak electrolyte ionises a
   little more. A typical salt solution conducts about \(2\%\) better for each kelvin rise in temperature.
 \end{itemize}
 How well an electrolyte conducts depends on the nature of the electrolyte (strong or weak, the size and charge of
@@ -782,6 +782,19 @@ dissolves.
 ratio with \(n = 1\) gives exactly \(0.0591\ \mathrm{V}\), the meaning of that number.
 \end{exbox}
 
+Living cells run concentration cells all the time. The membrane of a nerve or muscle cell is a thin oily film that ions
+cannot cross except through special protein channels, and the cell keeps very different concentrations on its two sides:
+a pump in the membrane, the sodium--potassium pump\index{sodium--potassium pump}, spends chemical energy (from ATP) pushing
+\(\mathrm{Na^+}\) out and \(\mathrm{K^+}\) in, so that potassium is about \(140\ \mathrm{mM}\) inside and \(5\ \mathrm{mM}\)
+outside. At rest the membrane lets potassium through far more easily than sodium, and potassium ions leak outwards down
+their concentration gradient until the charge they carry out builds up a potential that holds the rest back. That
+potential is the EMF of a potassium concentration cell, and the same equation gives it: at body temperature,
+\(310\ \mathrm{K}\), \((RT/F)\ln(140/5) = 0.0267 \times 3.33 = 0.089\ \mathrm{V}\), the inside negative. The measured
+\textbf{membrane potential}\index{membrane potential} of a resting nerve cell, about \(-0.07\ \mathrm{V}\), is a little
+smaller because some sodium leaks in as well. A nerve impulse is a brief opening of the sodium channels, which lets the
+sodium concentration cell take over for a millisecond. The pump's job is to keep both cells charged; the Nernst equation
+says what voltage each concentration difference is worth.
+
 \subsection{Measuring pH with a cell}\label{sec:echem-ph}
 
 A hydrogen electrode responds to the hydrogen ion concentration, so it can measure pH\index{pH!measurement with a cell}. Dip one into the test
@@ -931,7 +944,11 @@ down if the oxidised form is trapped, up if the reduced form is.}
 For silver chloride, \(0.80 + 0.0591\log(1.8\times10^{-10}) = 0.80 - 0.58 = +0.22\ \mathrm{V}\), the measured value (this is
 Example~\ref{ex:echem-ksp} run backwards). For gold in cyanide, \(\log\beta_2 = 38.3\) for \(\mathrm{[Au(CN)_2]^-}\), so
 \(E^\circ = 1.69 - 0.0591(38.3) = -0.57\ \mathrm{V}\) (measured \(-0.60\)): a complex \(10^{38}\) times more stable than the free ion
-drags the potential of the noblest metal down by more than two volts, and air can then oxidise gold.
+drags the potential of the noblest metal down by more than two volts, and air can then oxidise gold. The check is one
+subtraction: cyanide solutions are alkaline, where oxygen is reduced by \(\mathrm{O_2 + 2H_2O + 4e^- \to 4OH^-}\)
+(\(+0.40\ \mathrm{V}\), Table~\ref{tab:echem-extra-potentials}), and \(0.40 - (-0.60) = +1.00\ \mathrm{V}\) is a large positive
+\(E^\circ_\mathrm{cell}\), whereas against free \(\mathrm{Au^+}\) (\(+1.69\ \mathrm{V}\)) the same oxygen couple loses by more
+than a volt.
 
 \begin{exbox}{Why copper(II) oxidises iodide}\label{ex:echem-cui}
 \textbf{Question.} \(E^\circ(\mathrm{Cu^{2+}/Cu^+}) = +0.16\ \mathrm{V}\) lies \emph{below} \(E^\circ(\mathrm{I_2/I^-}) = +0.54\ \mathrm{V}\), yet
@@ -1087,7 +1104,7 @@ The cure is \textbf{alternating current}, typically at about \(1000\) cycles per
 does at an electrode, the next half-cycle undoes before it can build up, so the solution behaves as a plain
 resistance. The electrodes are of platinum coated with platinum black, whose large rough surface spreads the tiny
 reactions thinly and reduces polarisation further. The resistance is then found with a \textbf{Wheatstone bridge}\index{Wheatstone bridge}
-(Figure~\ref{fig:echem-wheatstone}), the circuit of Class~12 physics. Four resistances form a loop: two known
+(Figure~\ref{fig:echem-wheatstone}), a circuit familiar from physics. Four resistances form a loop: two known
 resistances \(R_1\) and \(R_2\), an adjustable standard \(R_3\), and the conductivity cell, of unknown resistance
 \(R\). An AC source feeds the loop at two opposite corners, and a detector joins the other two. When \(R_3\) is
 adjusted until the detector shows no current, the two corners it joins are at the same potential at every instant, and
@@ -1253,7 +1270,7 @@ relation holds for dilute solutions, below about \(0.01\ \mathrm{M}\).
 \(\Lambda^\circ_\mathrm{m}\). Following the line back to \(c = 0\) gives the limiting molar conductivity.}
 
 The equation is stated without proof, because the calculation needs the electrostatics of a charged cloud around each
-ion, beyond Class~12. Its result can be put in words: the theory finds that the thickness of the ionic atmosphere
+ion, beyond this course. Its result can be put in words: the theory finds that the thickness of the ionic atmosphere
 is proportional to \(1/\sqrt{c}\), and the closer the atmosphere sits to its ion, the harder it holds the ion
 back; so the drag grows as \(\sqrt{c}\), not in proportion to \(c\). For water at \(298\ \mathrm{K}\) the theory gives
 \(A \approx 94\ \mathrm{S\,cm^2\,mol^{-1}}\) per \(\sqrt{\mathrm{mol\,L^{-1}}}\) for KCl, and the measured values of
@@ -1409,7 +1426,7 @@ consistently with equivalent conductivity.
 
 \subsubsection{Using Kohlrausch's law}
 
-The law turns a few measured numbers into many. Four uses matter.
+The law turns a few measured numbers into many. Five uses matter.
 
 \emph{(a) The limiting molar conductivity of a weak electrolyte.} Figure~\ref{fig:echem-molar-conductivity} showed that
 \(\Lambda^\circ_\mathrm{m}\) for ethanoic acid cannot be found by extrapolation. But it can be built from three strong
@@ -1505,6 +1522,15 @@ of perfectly pure water should be \(\kappa = 548.7 \times 10^{-7}/1000 = 5.5\tim
 which has absorbed carbon dioxide from the air, conducts some twenty to fifty times better; the conductivity of water is
 therefore a sensitive test of its purity. Run backwards, the measured conductivity of the purest water gives
 \([\mathrm{H^+}]\) and hence \(K_w\), one of the ways \(K_w\) was first measured.
+
+\emph{(e) Counting the ions a compound releases.} Because each ion adds its own \(\lambda^\circ\), the molar conductivity of
+a dilute solution of a salt tells how many ions, and how many charges, each formula unit gives. From
+Table~\ref{tab:echem-ion-conductivities}, a salt giving two singly charged ions (NaCl, \(126.4\); KCl, \(149.9\)) lies
+near \(100\)--\(150\ \mathrm{S\,cm^2\,mol^{-1}}\), while one giving three ions with four charges in all (\(\mathrm{CaCl_2}\),
+\(271.6\); \(\mathrm{BaCl_2}\), \(279.8\)) lies near twice that, and each further ion raises the value again. A compound
+that gives no ions conducts hardly at all. Measured at the same low concentration, then, \(\Lambda_\mathrm{m}\) sorts
+unknown salts by the number of ions they release; this is how Werner showed which chlorides in the cobalt--ammonia
+complexes are free ions and which are bound to the metal (\chref{ch:coordination}).
 
 \begin{misconception}
 ``\(\alpha = \Lambda_\mathrm{m}/\Lambda^\circ_\mathrm{m}\) gives the degree of ionisation of any electrolyte.'' It works for
@@ -1659,7 +1685,11 @@ than oxidising water (\(+0.82\) or more). So the anode dissolves, and for every 
 dissolves from the anode. The solution's concentration and colour stay the same; copper is simply moved from anode to
 cathode (Figure~\ref{fig:echem-cuso4}). This is the basis of \textbf{electrolytic refining}\index{electrolytic refining}: an impure copper anode
 dissolves, pure copper deposits on the cathode, and impurities either stay in solution (iron, zinc, which are harder to
-reduce than copper) or fall beneath the anode as ``anode mud''\index{anode mud} (silver, gold, which are harder to oxidise); the
+reduce than copper) or fall beneath the anode as ``anode mud''\index{anode mud} (silver, gold, which are harder to oxidise).
+Because the same couple works at both electrodes, the cell's own EMF is zero, and the supply need only overcome the
+resistance of the solution and a small overpotential, a few tenths of a volt. Keeping the voltage that low is what makes
+the method selective: it is enough to reduce \(\mathrm{Cu^{2+}}\) (\(+0.34\ \mathrm{V}\)) but not the \(\mathrm{Zn^{2+}}\)
+(\(-0.76\)) or \(\mathrm{Fe^{2+}}\) (\(-0.44\ \mathrm{V}\)) that have dissolved from the anode alongside it; the
 industrial process is in \chref{ch:metallurgy}, Section~\ref{sec:metal-electrorefining}. It is also
 the basis of \textbf{electroplating}\index{electroplating}, in which the object to be coated is made the cathode.
 
@@ -2183,6 +2213,9 @@ reactant), or it makes sure that the iron is never the anode.
 \item \emph{Alloying and passivation.}\index{passivation} Stainless steel\index{stainless steel} contains chromium, which forms a thin, tough, self-healing film of
   chromium(III) oxide. Aluminium protects itself in the same way with its own oxide film, which is why it survives in air
   although its potential is far more negative than iron's (\chref{ch:redox}, Section~\ref{sec:redox-redox-reactivity-activity}).
+  The film can be thickened on purpose by \textbf{anodising}\index{anodising}: the aluminium object is made the \emph{anode} of an
+  electrolytic cell in dilute sulphuric acid, so that the oxidation the supply forces at its surface builds up oxide,
+  \(\mathrm{2Al + 3H_2O \to Al_2O_3 + 6H^+ + 6e^-}\), instead of letting the metal dissolve.
 \end{itemize}
 
 \begin{exbox}{Which coating protects iron?}\label{ex:echem-protection}
@@ -2212,6 +2245,15 @@ better (cars by the sea, and roads salted in winter). The metal dissolves where 
 centre of a drop, under paint or in a crevice), not where it is plentiful. That is why rust pits grow under a blister of paint
 and inside rivet joints.
 \end{misconception}
+
+\textbf{Local cells.}\index{local cell} The anode and cathode of a corrosion cell need not be two regions of one drop; they can
+be two different metals, or a metal and the specks of impurity in it, touching inside the same electrolyte. Pure zinc
+dissolves in dilute acid only slowly, because hydrogen forms reluctantly on a zinc surface (its large overpotential,
+Section~\ref{sec:echem-products}). Commercial zinc contains specks of copper, iron and lead. Each speck in contact with the
+zinc is the cathode of a tiny short-circuited cell: electrons from the dissolving zinc flow into the speck, where hydrogen
+forms easily, and the zinc around it is the anode. The reaction is many times faster than on pure zinc, which is why
+impure (or copper-plated) zinc is used to make hydrogen in the laboratory, and why a scratched tin can or a steel bolt in a
+copper sheet corrodes faster than either metal alone.
 
 Corrosion closes the chapter where it began: a galvanic cell is a redox reaction whose electrons have been made to travel.
 In a battery we arrange the path and collect the energy; in rusting the path is the iron itself, and the energy is lost.

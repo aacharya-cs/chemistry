@@ -118,7 +118,10 @@ average. London forces grow with \textbf{polarisability}\index{polarisability}, 
 distorted, and so with its size: a large cloud whose outer electrons are far from the nucleus is loosely held and
 easily pushed lopsided. This is why the boiling points of the noble gases rise from helium (\(4\ \mathrm{K}\)) to
 xenon (\(165\ \mathrm{K}\)) and rise along a homologous series of alkanes, and why long, flat molecules attract
-more than compact ones of the same mass. The energy falls as \(1/r^6\).
+more than compact ones of the same mass. Anions are especially polarisable: the extra electrons are held by a
+nucleus whose charge they outnumber, so the cloud is loose, and down a group it grows looser still, from small,
+tight \(\mathrm{F^-}\) (136 pm) to large, soft \(\mathrm{I^-}\) (216 pm), the most polarisable of the common anions.
+The energy falls as \(1/r^6\).
 \item \textbf{Dipole--dipole forces} act between molecules with permanent dipoles, such as HCl
 (Section~\ref{sec:bond-dipole-moment}), which turn so that the \(\delta+\) end of one faces the \(\delta-\) end of
 the next (Figure~\ref{fig:gas-intermolecular-forces}(b)). For dipoles held in place, as in a solid, the energy
@@ -142,10 +145,101 @@ at the ion the energy falls only as \(1/r^2\). Summed over a whole shell it give
 \chref{ch:thermo} (Section~\ref{sec:thermo-family-solution}), hundreds of \(\mathrm{kJ\,mol^{-1}}\): \(-506\) for
 \(\mathrm{Li^+}\), \(-406\) for \(\mathrm{Na^+}\), \(-330\) for \(\mathrm{K^+}\) and \(-1921\) for \(\mathrm{Mg^{2+}}\).
 A small or highly charged ion lets water approach close to a concentrated charge, so it is hydrated most strongly.
+Anions follow the same rule: \(-515\) for \(\mathrm{F^-}\), \(-381\) for \(\mathrm{Cl^-}\), \(-347\) for
+\(\mathrm{Br^-}\) and \(-305\ \mathrm{kJ\,mol^{-1}}\) for \(\mathrm{I^-}\), so small \(\mathrm{F^-}\) holds a tight shell of
+water molecules while large, polarisable \(\mathrm{I^-}\) is only loosely wrapped (the difference that decides how
+readily each anion attacks a carbon atom in solution, \chref{ch:electronic}).
 An ion also induces a dipole in a non-polar neighbour (\textbf{ion--induced dipole} attraction, falling as
 \(1/r^4\)), weaker because the induced dipole is small. These forces act only in mixtures containing ions;
 \chref{ch:solutions} (Section~\ref{sec:soln-ion-solvation}) uses them to explain why water dissolves salts.
 \end{itemize}
+
+Why should the powers of \(r\) be so different, \(1/r\) for two ions, \(1/r^2\) for an ion and a dipole, \(1/r^6\)
+for two tumbling molecules? Each step down the list adds one more near-cancellation of opposite charges, and each
+cancellation costs a power of \(r\). The first step can be followed exactly; the rest follow the same pattern.
+
+\begin{derivbox}{How fast each attraction fades with distance}
+\stepn{1} \textbf{Ion and ion.} Two charges \(q_1\) and \(q_2\) a distance \(r\) apart: \(E \propto q_1q_2/r\)
+(Coulomb, \chref{ch:bonding}).
+
+\stepn{2} \textbf{Ion and dipole.} A polar molecule is a dipole: charges \(+\delta\) and \(-\delta\) a distance
+\(l\) apart, with dipole moment \(\mu = \delta l\) (Section~\ref{sec:bond-dipole-moment}). Put a cation of charge \(q\)
+a distance \(r\) from the centre of the dipole, with the \(-\delta\) end pointing at it. The near end is at
+\(r - l/2\) and attracts; the far end is at \(r + l/2\) and repels:
+\[
+E \propto -\frac{q\delta}{r - l/2} + \frac{q\delta}{r + l/2}
+= q\delta\,\frac{(r - l/2) - (r + l/2)}{(r - l/2)(r + l/2)}
+= -\frac{q\delta\, l}{r^2 - l^2/4}.
+\]
+When the ion is several molecular lengths away, \(l^2/4\) is negligible beside \(r^2\), and
+\(E \propto -q\mu/r^2\). The two \(1/r\) terms almost cancel, and what survives is smaller by a factor of about
+\(l/r\): one power of \(r\). (For \(r = 5l\) the approximation is \(1\%\) out; for \(r = 10l\), \(0.25\%\).)
+
+\stepn{3} \textbf{Dipole and fixed dipole.} Replace the ion by a second dipole. Its \(+\delta\) and \(-\delta\) ends
+each feel the \(1/r^2\) energy of step~2, with opposite signs and at slightly different distances, so they almost
+cancel again, and the survivor is smaller by another factor of \(l/r\): \(E \propto \mu_1\mu_2/r^3\), the law for
+dipoles held in place.
+
+\stepn{4} \textbf{Tumbling dipoles.} In a liquid or gas the molecules turn freely. An orientation that attracts is
+favoured over one that repels only slightly, by an amount that grows with the ratio of the attraction energy
+(\(\propto 1/r^3\)) to the thermal energy \(k_\mathrm{B}T\) (stated without proof: it is a Boltzmann weighting, like
+the one in the Maxwell distribution of Section~\ref{sec:gas-maxwell-curve}). The average attraction is (energy of a
+favourable orientation) \(\times\) (how strongly it is favoured), \(\propto (1/r^3)(1/r^3) = 1/r^6\), and it
+weakens as the temperature rises.
+
+\stepn{5} \textbf{Induced dipoles.} The \textbf{electric field}\index{electric field} of a charge, the force it exerts on each unit of
+charge placed near it, falls as \(1/r^2\) for an ion (Coulomb's law, force \(\propto q/r^2\)) and, by the
+cancellation of step~2, as \(1/r^3\) for a dipole. A field pushes the electron cloud of a neighbour one way and its
+nucleus the other, inducing a dipole \(\mu_\mathrm{ind} = \alpha\times(\text{field})\), where \(\alpha\) is the
+polarisability. The induced dipole then sits in that same field, so the energy goes as \(\alpha\times(\text{field})^2\):
+\((1/r^2)^2 = 1/r^4\) near an ion, \((1/r^3)^2 = 1/r^6\) near a permanent dipole, and also \(1/r^6\) for the
+London attraction, where the field comes from a momentary dipole.
+\end{derivbox}
+
+\inwords{An ion sees the nearer end of a water molecule a little more clearly than the farther end; that small
+difference is all the attraction there is, and it fades as \(1/r^2\). A polar molecule seen from another polar
+molecule is a cancellation within a cancellation, so the attraction fades faster still, and once the molecules
+tumble it fades as \(1/r^6\).}
+
+Doubling the distance therefore halves an ion--ion energy, quarters an ion--dipole energy and cuts an
+ion--induced dipole energy to \(1/16\) and every attraction between freely moving neutral molecules to \(1/64\). That is why
+ions in water gather a close, tightly held shell, while neutral molecules notice only their nearest neighbours.
+
+\begin{exbox}{Why \texorpdfstring{$\mathrm{Mg^{2+}}$}{Mg2+} is hydrated so much more strongly than \texorpdfstring{$\mathrm{Na^+}$}{Na+}}\label{ex:gas-hydration-ratio}
+\textbf{Question.} \(\mathrm{Na^+}\) (radius 95 pm) and \(\mathrm{Mg^{2+}}\) (65 pm) have the same electron
+arrangement. Their hydration enthalpies are \(-406\) and \(-1921\ \mathrm{kJ\,mol^{-1}}\). Account for the ratio.
+
+\textbf{What we know.} Charges \(z = 1\) and \(2\), radii, and the measured enthalpies. \textbf{What we want.} An
+estimate of \(\Delta_\mathrm{hyd}H(\mathrm{Mg^{2+}})/\Delta_\mathrm{hyd}H(\mathrm{Na^+})\) to compare with the
+measured \(1921/406 = 4.73\). \textbf{Plan.} The hydration enthalpy of an ion grows roughly as \(z^2/r\) (\chref{ch:thermo},
+Section~\ref{sec:thermo-size-rules}). The \(z^2\) is step~5 of the derivation above: the ion's field lines up and
+polarises the water around it, and the energy goes as the square of the field, so as \(z^2\). The \(1/r\) comes from
+adding up the contributions of all the water from the ion's surface outwards (stated without proof).
+
+\textbf{Solve.} \(z^2/r\) is \(1/95\) for \(\mathrm{Na^+}\) and \(4/65\) for \(\mathrm{Mg^{2+}}\), a ratio of
+\(4\times95/65 = 5.8\). The doubled charge counts four times, and the smaller radius adds almost half as much again.
+
+\textbf{Check.} The estimate has the right size but is too large. The attraction depends on the distance from the ion's
+centre to the \emph{water molecule's} centre, which is the ionic radius plus roughly the radius of a water molecule
+(about 140 pm). With \(r + 140\) in place of \(r\) the ratio becomes \(4\times235/205 = 4.6\), close to the measured
+\(4.73\): a small ion gains less than \(z^2/r\) suggests, because the water molecules cannot get any closer than
+their own size allows.
+\end{exbox}
+
+\begin{misconception}
+``The smallest ion is the smallest particle in water.'' Because \(\mathrm{Li^+}\) attracts water most strongly, it
+carries the largest and most tightly held hydration shell of the alkali-metal ions, and in solution it moves as a
+bigger particle than \(\mathrm{K^+}\) or \(\mathrm{Cs^+}\). It therefore moves most slowly through water and
+conducts least well (\chref{ch:electrochem}). The hydration shell is held by electrostatic attraction, not by
+covalent bonds: its water molecules exchange with the surrounding water continually, millions or more times a second
+for \(\mathrm{Na^+}\) and \(\mathrm{K^+}\).
+\end{misconception}
+
+The ion--dipole picture is itself a model. It treats water as point dipoles; the real first shell holds a definite
+small number of molecules (about six round \(\mathrm{Na^+}\)) in a definite geometry, anions are bound partly by hydrogen
+bonds from water's O--H groups, and very close in the repulsion described next takes over. The trends it predicts
+(smaller and more highly charged means more strongly hydrated) are reliable; precise energies need more than the
+\(z^2/r\) estimate.
 
 Very close in, all of these attractions are overwhelmed by a steep \textbf{repulsion}: when two electron clouds
 begin to overlap, the Pauli principle forbids their electrons from occupying the same region, and the energy
@@ -225,6 +319,8 @@ For molecules of similar size and shape the attractions rank
 \]
 Dispersion acts in every substance and grows with the number of electrons and the area of contact, so between
 molecules of very different size it can outweigh a dipole. All are much weaker than covalent and ionic bonds.
+Where ions are present, ion--dipole attraction (falling only as \(1/r^2\)) is stronger than any of them; it does not
+appear in the boiling points of pure molecular substances, which contain no ions.
 \end{ideabox}
 
 \begin{methodbox}{Ranking substances by boiling point}
@@ -991,6 +1087,20 @@ total scaled by the mole fraction (Figure~\ref{fig:gas-dalton-s-law}). This is t
 expression of \chref{ch:equilibrium}.
 \end{derivbox}
 
+The composition of a gas mixture is usually quoted \emph{by volume}: air is \(78.1\%\) nitrogen and \(20.9\%\)
+oxygen by volume, and pollutants are given in parts per million by volume. For ideal gases this is the same thing as
+the mole fraction. Imagine separating the gases and letting each one alone occupy the volume it needs at the total
+pressure and the same temperature; that volume, \(V_\mathrm{A} = n_\mathrm{A}RT/p_\mathrm{total}\), is its
+\textbf{partial volume}\index{partial volume}. Dividing by the volume of the whole mixture,
+\(V = n_\mathrm{total}RT/p_\mathrm{total}\), the common factor \(RT/p_\mathrm{total}\) cancels:
+\[
+\frac{V_\mathrm{A}}{V} = \frac{n_\mathrm{A}}{n_\mathrm{total}} = x_\mathrm{A} = \frac{p_\mathrm{A}}{p_\mathrm{total}}.
+\]
+So the volume fraction, the mole fraction and the pressure fraction of a gas in an ideal mixture are one and the
+same number: ``\(20.9\%\) oxygen by volume'' means \(x_{\mathrm{O_2}} = 0.209\). The mass fraction is different,
+because the molecules have different masses. (For liquids the equality fails: mixing \(50\ \mathrm{mL}\) of ethanol
+with \(50\ \mathrm{mL}\) of water gives about \(97\ \mathrm{mL}\), \chref{ch:solutions}.)
+
 \begin{figure}[htbp]
 \centering
 \figinput{gas_dalton_s_law}
@@ -1117,6 +1227,9 @@ double? (No: \(T\) rises from \(300\) to \(327\ \mathrm{K}\), so the volume grow
 \item Equal masses of helium (\(M = 4\)) and methane (\(M = 16\)) share a flask. What fraction of the pressure is due
 to helium? (Moles are in the ratio \(\tfrac14 : \tfrac1{16} = 4:1\), so \(x_\mathrm{He} = 0.8\): four-fifths of the
 pressure.)
+\item Dry air is \(0.93\%\) argon by volume. What is the partial pressure of argon when the air is at
+\(1.013\ \mathrm{bar}\)? (Volume fraction equals mole fraction for ideal gases, so
+\(0.0093\times1.013 = 0.0094\ \mathrm{bar}\).)
 \end{enumerate}
 \end{remarkbox}
 
@@ -1896,8 +2009,12 @@ collision.
 \(L/[(N/V)\pi d^2L] = 1/[(N/V)\pi d^2]\).
 
 \stepn{4} \textbf{The other molecules move too.} Steps 1--3 pretend the others stand still. Allowing for the motion
-of the other molecules (the average relative speed of two molecules is \(\sqrt2\,u_\mathrm{avg}\), stated without
-proof) brings in a factor \(\sqrt2\):
+of the other molecules brings in a factor \(\sqrt2\). What decides how many molecules are met per second is the speed
+\emph{relative to} them, and two molecules moving in random directions are, on average, moving at right angles to
+each other; by Pythagoras their relative speed is then \(\sqrt{u^2 + u^2} = \sqrt2\,u\). (A full average over all
+directions and speeds gives exactly \(\sqrt2\,u_\mathrm{avg}\), stated without proof.) The molecule therefore meets
+\(\sqrt2\) times as many others per second as if they stood still, while covering the same distance, so its free
+path is shorter by \(\sqrt2\):
 \[
 \lambda = \frac{1}{\sqrt2\,\pi d^2\,(N/V)} = \frac{k_\mathrm{B}T}{\sqrt2\,\pi d^2\,p},
 \qquad z = \frac{u_\mathrm{avg}}{\lambda} = \sqrt2\,\pi d^2\,u_\mathrm{avg}\,\frac{N}{V},
@@ -3111,6 +3228,23 @@ curve does not go on rising for ever; it ends at the critical point (\(647\ \mat
 for water, Table~\ref{tab:gas-critical-constants}), where liquid and vapour become identical and
 \(\Delta_\mathrm{vap}H\) falls to zero. And everything here is for a \emph{pure} liquid: dissolving a solute lowers
 the vapour pressure (Raoult's law, \chref{ch:solutions}, Section~\ref{sec:soln-raoult-volatile}).
+
+\textbf{Solids have vapour pressures too.} Nothing in the molecular argument needs the escaping molecule to come from a
+liquid. Molecules at the surface of a crystal also share out their energy unevenly, the fastest occasionally break
+free, and in a closed space the vapour builds up until return balances escape: the equilibrium
+solid\(\,\rightleftharpoons\,\)vapour, with its own vapour pressure that depends only on the temperature. The energy
+needed per mole is now the enthalpy of sublimation, \(\Delta_\mathrm{sub}H = \Delta_\mathrm{fus}H +
+\Delta_\mathrm{vap}H\) (\chref{ch:thermo}), larger than \(\Delta_\mathrm{vap}H\) because the molecules start more
+tightly held, so the vapour pressure of a solid is usually tiny and rises even more steeply with temperature (the
+Clausius--Clapeyron equation applies with \(\Delta_\mathrm{sub}H\) in place of \(\Delta_\mathrm{vap}H\)). Ice at
+\(263\ \mathrm{K}\) still has about \(2\ \mathrm{mmHg}\), which is why snow and frozen washing slowly vanish in dry,
+freezing air. Molecular solids held only by weak forces have much more: naphthalene (mothballs) has about
+\(0.08\ \mathrm{mmHg}\) at \(298\ \mathrm{K}\), enough to fill a cupboard with its smell, and iodine about
+\(90\ \mathrm{mmHg}\) at its melting point (\(387\ \mathrm{K}\)), so gently warmed iodine fills its container with
+violet vapour. If the vapour pressure of a solid reaches the external pressure before the solid melts, the solid
+turns straight into vapour without melting: it \textbf{sublimes}\index{sublimation}. Solid carbon dioxide (dry ice)
+does this at \(195\ \mathrm{K}\) under \(1\ \mathrm{atm}\); liquid carbon dioxide cannot exist below about
+\(5.2\ \mathrm{bar}\). Purification by sublimation (\chref{ch:purification}) uses exactly this property.
 
 \subsubsection{Boiling}
 

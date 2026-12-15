@@ -1,0 +1,40 @@
+% fig:bond-three-centre-mo: three orbitals on three atoms in a row give bonding, non-bonding and antibonding MOs.
+% Circle size ~ |coefficient| (0.5, 0.71, 0.5 / 0.71, 0, -0.71 / 0.5, -0.71, 0.5); blue and red are opposite signs.
+% Right: filling for a B-H-B bridge (2 electrons) and the ozone pi system (4 electrons).  Cached by \tikzfig.
+\begin{tikzpicture}[font=\footnotesize]
+% energy axis
+\draw[-bookhead,thin line,cInk] (-0.7,-2.0) -- (-0.7,2.6) node[above] {energy};
+% isolated-orbital level
+\draw[guide] (-0.55,0) -- (6.0,0);
+\node[cSteel,anchor=north west] at (-0.6,-0.04) {isolated orbital};
+% three MO levels
+\foreach \y in {-1.45,0,1.45} {\draw[line width=1.1pt,cInk] (0.2,\y) -- (2.6,\y);}
+% bonding: same sign on all three, largest in the middle
+\fill[cPrim!35,draw=cPrim,thin line] (0.6,-1.0) circle (0.18);
+\fill[cPrim!35,draw=cPrim,thin line] (1.4,-1.0) circle (0.25);
+\fill[cPrim!35,draw=cPrim,thin line] (2.2,-1.0) circle (0.18);
+% non-bonding: node at the centre atom
+\fill[cPrim!35,draw=cPrim,thin line] (0.6,0.45) circle (0.25);
+\draw[cGrey,thin line] (1.4,0.45) circle (0.05);
+\fill[cCrim!30,draw=cCrim,thin line] (2.2,0.45) circle (0.25);
+% antibonding: sign changes between each pair
+\fill[cPrim!35,draw=cPrim,thin line] (0.6,1.9) circle (0.18);
+\fill[cCrim!30,draw=cCrim,thin line] (1.4,1.9) circle (0.25);
+\fill[cPrim!35,draw=cPrim,thin line] (2.2,1.9) circle (0.18);
+% filling: diborane bridge (2 electrons)
+\node[align=center,anchor=north] at (3.55,-1.75) {B--H--B\\bridge\\2 electrons};
+\foreach \y in {-1.45,0,1.45} {\draw[line width=1.1pt,cInk] (3.15,\y) -- (3.95,\y);}
+\draw[-bookhead,thin line,cInk] (3.43,-1.67) -- (3.43,-1.23);
+\draw[-bookhead,thin line,cInk] (3.67,-1.23) -- (3.67,-1.67);
+% filling: ozone pi system (4 electrons)
+\node[align=center,anchor=north] at (5.3,-1.75) {ozone\\$\pi$ system\\4 electrons};
+\foreach \y in {-1.45,0,1.45} {\draw[line width=1.1pt,cInk] (4.9,\y) -- (5.7,\y);}
+\draw[-bookhead,thin line,cInk] (5.18,-1.67) -- (5.18,-1.23);
+\draw[-bookhead,thin line,cInk] (5.42,-1.23) -- (5.42,-1.67);
+\draw[-bookhead,thin line,cInk] (5.18,-0.22) -- (5.18,0.22);
+\draw[-bookhead,thin line,cInk] (5.42,0.22) -- (5.42,-0.22);
+% level labels
+\node[anchor=west,align=left] at (6.25,1.45) {\textbf{antibonding}: a node\\between each pair of atoms};
+\node[anchor=west,align=left] at (6.25,0) {\textbf{non-bonding}: a node at\\the central atom; density\\only on the end atoms};
+\node[anchor=west,align=left] at (6.25,-1.45) {\textbf{bonding}: one sign\\over all three atoms};
+\end{tikzpicture}
